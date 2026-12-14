@@ -33,11 +33,11 @@ one *mantra*. He reads *agnis* again in our **e** as in 16. 2 **e**.⌋
 May the Adityas from the sky protect me, Agni from the earth. May Indra-Agni guard me from the eastward, on all sides may the Asvins give me shelter. May Jatavedas guard, sidelong, our cattle. Our shield on all sides be the World-Creators!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वो मा॑दि॒त्या र॑क्षन्तु॒ भूम्या॑ रक्षन्त्व॒ग्नयः॑।  
-इ॑न्द्रा॒ग्नी र॑क्षतां मा पु॒रस्ता॑द॒श्विना॑व॒भितः॒ शर्म॑ यच्छताम्।  
-ति॑र॒श्चीन॒घ्न्या र॑क्षतु जा॒तवे॑दा भूत॒कृतो॑ मे स॒र्वतः॑ सन्तु॒ वर्म॑ ॥
+दिवो᳓ मादित्या᳓ रक्षन्तु भू᳓म्या रक्षन्त्व् अग्न᳓यः ।  
+इन्द्राग्नी᳓ रक्षतां मा पुर᳓स्ताद् अश्वि᳓नाव् अभि᳓तः श᳓र्म यछताम् ।  
+तिरश्ची᳓न् अघ्न्या᳓ रक्षतु जात᳓वेदा भूतकृ᳓तो मे सर्व᳓तः सन्तु व᳓र्म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

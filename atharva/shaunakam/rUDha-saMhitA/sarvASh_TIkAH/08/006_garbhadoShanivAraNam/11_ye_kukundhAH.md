@@ -21,10 +21,10 @@ dūṣyāni*.
 Kukundhas and Kukurabhas who dress themselves in hides and skins, Who dance about like eunuchs, who raise a wild clamour in the wood, all these we banish far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये कु॒कुन्धाः॑ कु॒कूर॑भाः॒ कृत्ती॑र्दू॒र्शानि॒ बिभ्र॑ति।  
-क्ली॒बा इ॑व प्र॒नृत्य॑न्तो॒ वने॒ ये कु॒र्वते॒ घोषं॒ तानि॒तो ना॑शयामसि ॥
+ये᳓ कुकु᳓न्धाः कुकि᳓रभाः कृ᳓त्तीर् दूर्शा᳓नि बि᳓भ्रति ।  
+क्लीबा᳓ इव प्रनृ᳓त्यन्तो व᳓ने ये᳓ कुर्व᳓ते घो᳓षं ता᳓न् इतो᳓ नाशयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

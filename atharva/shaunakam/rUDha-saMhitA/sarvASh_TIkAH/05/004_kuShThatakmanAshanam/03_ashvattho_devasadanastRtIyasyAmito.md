@@ -23,10 +23,10 @@ places, as ChU. viii. 5. 3, HGS. ii. 7. 2. With **c** compare RV. i. 13.
 In the third heaven above us stands the Asvattha tree, the seat of Gods. There the Gods sought the Kushtha Plant, embodiment of end- less life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्व॒त्थो दे॑व॒सद॑नस्तृ॒तीय॑स्यामि॒तो दि॒वि।  
-तत्रा॒मृत॑स्य॒ चक्ष॑णं दे॒वाः कुष्ठ॑मवन्वत ॥
+अश्वत्थो᳓ देवस᳓दनस् तृती᳓यस्याम् इतो᳓ दिवि᳓ ।  
+त᳓त्रामृ᳓तस्य च᳓क्षणं देवाः᳓ कु᳓ष्ठम् अवन्वत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

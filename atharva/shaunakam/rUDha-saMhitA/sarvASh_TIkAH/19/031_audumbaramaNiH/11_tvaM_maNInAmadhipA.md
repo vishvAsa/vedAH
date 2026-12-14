@@ -30,10 +30,10 @@ up the full count of a *śakvarī*, 56, by resolution.
 The Lord of amulets art thou, most mighty: in thee wealth's ruler hath engendered riches, These gains are lodged in thee, and all great treasures. Amulet, conquer thou: far from us banish malignity and indigence, and hunger.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं म॑णी॒नाम॑धि॒पा वृषा॑सि॒ त्वयि॑ पु॒ष्टं पु॑ष्ट॒पति॑र्जजान।  
-त्वयी॒मे वाजा॒ द्रवि॑णानि॒ सर्वौदु॑म्बरः॒ स त्वम॒स्मत्स॑हस्वा॒रादा॒रादरा॑ति॒मम॑तिं॒ क्षुधं॑ च ॥
+त्वं᳓ मणीणा᳓म् अधिपा᳓ वृ᳓षासि त्व᳓यि पुष्टं᳓ पुष्टप᳓तिर् जजान ।  
+त्व᳓यीमे᳓ वा᳓जा द्र᳓विणानि स᳓र्वौ᳓दुम्बरः स᳓ त्व᳓म् अस्म᳓त् सहस्वारा᳓द् आरा᳓द् अ᳓रातिम् अ᳓मतिं क्षु᳓धं च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -16,10 +16,10 @@ title = "०३ यमिन्द्राणी स्मरमसिञ्च
 The Philter, burning with the pangs of longing, which Indrani hath effused within the waters' depth, That spell for thee I heat by Varuna's decree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमि॑न्द्रा॒णी स्म॒रमसि॑ञ्चद॒प्स्व१॒॑न्तः शोशु॑चानं स॒हाध्या।  
-तं ते॑ तपामि॒ वरु॑णस्य॒ धर्म॑णा ॥
+य᳓म् इन्द्राणी᳓ स्मर᳓म् अ᳓सिञ्चद् अप्स्व् अ᳙न्तः᳓ शो᳓शुचानं सहा᳓ध्या᳓ ।  
+तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ edition follows the latter.
 ऋत॑जात॒ ऋता॑वरि॒ मधु॑ मे मधु॒ला क॑रः ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्च॑ च मे पञ्चा॒शच्च॑ मेऽपव॒क्तार॑ ओषधे।  
-ऋत॑जात॒ ऋता॑वरि॒ मधु॑ मे मधु॒ला क॑रः ॥
+प᳓ञ्च च मे पञ्चाश᳓च् च मे ऽपवक्ता᳓र ओषधे ।  
+ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

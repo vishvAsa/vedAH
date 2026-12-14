@@ -24,10 +24,10 @@ a thousand, those of the moon are four hundred and ninety.
 Forth from head of the high God seven-and-seventy bright beams. Sprang into being, of the King Soma produced from Purusha.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒र्ध्नो दे॒वस्य॑ बृह॒तो अं॒शवः॑ स॒प्त स॑प्त॒तीः।  
-राज्ञः॒ सोम॑स्याजायन्त जा॒तस्य॒ पुरु॑षा॒दधि॑ ॥
+मूर्ध्नो᳓ देव᳓स्य बृहतो᳓ अंश᳓वः सप्त᳓ सप्ततीः᳓ ।  
+रा᳓ज्ञः सो᳓मस्याजायन्त जात᳓स्य पु᳓रुषाद् अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

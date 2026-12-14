@@ -25,10 +25,10 @@ under vs. 24.
 I with oblation separate both classes, and with my prayer dis- part their several portions. I offer food that wastes not to the Fathers, a nd to these men give life of long duration.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्याक॑रोमि ह॒विषा॒हमे॒तौ तौ ब्रह्म॑णा॒ व्य१॒॑हं क॑ल्पयामि।  
-स्व॒धां पि॒तृभ्यो॑ अ॒जरां॑ कृणोमि दी॒र्घेणायु॑षा॒ समि॒मान्त्सृ॑जामि ॥
+व्या᳓करोमि हवि᳓षाह᳓म् एतौ᳓ तौ᳓ ब्र᳓ह्मणा व्य् अ᳙हं᳓ कल्पयामि ।  
+स्वधां᳓ पितृ᳓भ्यो अज᳓रां कृणोमि दीर्घे᳓णा᳓युषा स᳓म् इमा᳓न्त् सृजामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

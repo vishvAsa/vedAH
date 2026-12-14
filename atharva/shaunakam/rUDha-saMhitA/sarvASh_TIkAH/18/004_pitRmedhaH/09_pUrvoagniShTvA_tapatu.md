@@ -29,10 +29,10 @@ and the rectification in **b**, all 5 pādas are faultless *triṣṭubhs*.⌋
 Eastward let east fire happily consume thee, and westward happily the Garhapatya. Burn southern fire, thine armour and protection: from air's- mid-region from the north and centre, on all sides, Agni, guard thou him from horror.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पूर्वो॑अ॒ग्निष्ट्वा॑ तपतु॒ शं पु॒रस्ता॒च्छं प॒श्चात्त॑पतु॒ गार्ह॑पत्यः।  
-द॑क्षिणा॒ग्निष्टे॑ तपतु॒ शर्म॒ वर्मो॑त्तर॒तो म॑ध्य॒तोअ॒न्तरि॑क्षाद्दि॒शोदि॑शो अग्ने॒ परि॑ पाहि घो॒रात् ॥
+पू᳓र्वो अग्नि᳓ष् ट्वा तपतु शं᳓ पुर᳓स्ताच् छं᳓ पश्चा᳓त् तपतु गा᳓र्हपत्यः ।  
+दक्षिणाग्नि᳓ष् टे तपतु श᳓र्म व᳓र्मोत्तरतो᳓ मध्यतो᳓ अन्त᳓रिक्षाद् दिशो᳓दिशो अग्ने प᳓रि पाहि घोरा᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

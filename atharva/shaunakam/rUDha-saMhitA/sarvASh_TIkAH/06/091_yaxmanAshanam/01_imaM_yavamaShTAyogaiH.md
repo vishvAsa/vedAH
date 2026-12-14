@@ -19,10 +19,10 @@ apahvayatā*.
 They made this barley ready with a team of eight, a team of six. With this I drive to westward, far away, thy bodily disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं यव॑मष्टायो॒गैः ष॑ड्यो॒गेभि॑रचर्कृषुः।  
-तेना॑ ते त॒न्वो॒३॒॑ रपो॑ऽपा॒चीन॒मप॑ व्यये ॥
+इमं᳓ य᳓वम् अष्टायोगैः᳓ षद्योगे᳓भिर् अचर्कृषुः ।  
+ते᳓ना ते तन्वो᳙३ र᳓पो ऽपाची᳓नम् अ᳓प व्यये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

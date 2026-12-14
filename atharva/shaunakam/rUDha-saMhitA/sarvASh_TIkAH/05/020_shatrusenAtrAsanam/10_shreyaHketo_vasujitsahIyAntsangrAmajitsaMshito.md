@@ -28,10 +28,10 @@ beginning; in the third we have to read *’va* ⌊or *‘driḥ*⌋.
 Bent on advantage, mightier, gaining treasures, victor in war, the spell hath made thee keener. As, in the press, the stone to stalks of Soma, thus, Drum! go dancing to our foes' possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रेयः॑केतो वसु॒जित्सही॑यान्त्संग्राम॒जित्संशि॑तो॒ ब्रह्म॑णासि।  
-अं॒शूनि॑व॒ ग्रावा॑धि॒षव॑णे॒ अद्रि॑र्ग॒व्यन्दु॑न्दु॒भेऽधि॑ नृत्य॒ वेदः॑ ॥
+श्रे᳓यःकेतो वसुजि᳓त् स᳓हीयान्त् संग्रामजि᳓त् सं᳓शितो ब्र᳓ह्मणासि ।  
+अंशू᳓न् इव ग्रा᳓वाधिष᳓वणे अ᳓द्रिर् गव्य᳓न् दुन्दुभे᳓ऽधि नृत्य वे᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

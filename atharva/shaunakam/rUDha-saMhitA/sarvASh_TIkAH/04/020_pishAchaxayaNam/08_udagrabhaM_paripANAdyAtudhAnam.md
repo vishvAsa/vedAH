@@ -21,10 +21,10 @@ Ppp. has in **a, b** *-pāṇaṁ yātudhānāt kimīdinaḥ*. The comm. makes
 Kimidin, Yatudhana from their hiding-places have I dragged. I look on every one with this, Sudra and Aryan man alike.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑ग्रभं परि॒पाणा॑द्यातु॒धानं॑ किमी॒दिन॑म्।  
-तेना॒हं सर्वं॑ पश्याम्यु॒त शू॒द्रमु॒तार्य॑म् ॥
+उ᳓द् अग्रभं परिपा᳓णाद् यातुधा᳓नं किमीदि᳓नम् ।  
+ते᳓नाहं᳓ स᳓र्वं पश्याम्य् उत᳓ शूद्र᳓म् उता᳓र्यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

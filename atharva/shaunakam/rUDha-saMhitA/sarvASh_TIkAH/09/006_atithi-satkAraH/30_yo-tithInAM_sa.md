@@ -27,9 +27,9 @@ requires us to restore at the beginning *yó átith-*.
 The fire of the guests is the Ahavaniya, the fire in the dwelling is the Garhapatya, that whereon they cook food is the South- ern Sacrificial Fire.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-योऽति॑थीनां॒ स आ॑हव॒नीयो॒ यो वेश्म॑नि॒ स गार्ह॑पत्यो॒ यस्मि॒न्पच॑न्ति॒ स द॑क्षिणा॒ग्निः ॥
+यो᳓ ऽतिथीनां स᳓ आहवनी᳓यो यो᳓ वे᳓श्मनि स᳓ गा᳓र्हपत्यो य᳓स्मिन् प᳓चन्ति स᳓ दक्षिणाग्निः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

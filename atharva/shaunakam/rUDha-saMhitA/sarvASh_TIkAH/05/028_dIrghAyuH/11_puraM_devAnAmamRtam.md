@@ -22,10 +22,10 @@ binding-on,' dative infinitive.⌋
 The God who first bound on in the beginning the deities' im- mortal golden castle,-- Him I salute with ten extended fingers. Blest be the three- stringed charm I bind upon thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुरं॑ दे॒वाना॑म॒मृतं॒ हिर॑ण्यं॒ य आ॑बे॒धे प्र॑थ॒मो दे॒वो अग्रे॑।  
-तस्मै॒ नमो॒ दश॒ प्राचीः॑ कृणो॒म्यनु॑ मन्यतां त्रि॒वृदा॒बधे॑ मे ॥
+पु᳓रं देवा᳓नाम् अमृ᳓तं हि᳓रण्यम् य᳓ आबेधे᳓ प्रथमो᳓ देवो᳓ अ᳓ग्रे ।  
+त᳓स्मै न᳓मो द᳓श प्रा᳓चीः कृणोम्य् अ᳓नु मन्यतां त्रिवृ᳓द् आब᳓धे मे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

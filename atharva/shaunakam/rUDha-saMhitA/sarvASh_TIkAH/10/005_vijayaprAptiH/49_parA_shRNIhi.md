@@ -30,10 +30,10 @@ merely have followed the Berlin edition.⌋
 Destroy the Yatudhanas with thy fervour, consume the demons with thy wrath, O Agni. Destroy the fool's gods with thy fiery splendour, destroy the blazing ones, the insatiable.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑ शृणीहि॒ तप॑सा यातु॒धाना॒न्परा॑ग्ने॒ रक्षो॒ हर॑सा शृणीहि।  
-परा॑र्चिषा॒ मूर॑देवाञ्छृणीहि॒ परा॑सु॒तृपः॒ शोशु॑चतः शृणीहि ॥
+प᳓रा शृणीहि त᳓पसा यातुधा᳓नान् प᳓राग्ने र᳓क्षो ह᳓रसा शृणीहि ।  
+प᳓रार्चिषा मू᳓रदेवां छृणीहि प᳓रासुतृ᳓पः शो᳓शुचतः शृणीहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

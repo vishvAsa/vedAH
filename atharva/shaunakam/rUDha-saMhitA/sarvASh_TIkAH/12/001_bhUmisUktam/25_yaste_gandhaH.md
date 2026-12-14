@@ -24,11 +24,11 @@ the resolution *aś-u-eṣu* being rejected), it is *nicṛt* as a *śakvarī*.
 Thy scent in women and in men, the luck and light that is in. males, That is in heroes and in steeds in sylvan beasts and elephants, The splendid energy of maids, therewith do thou unite us,. Earth! Let no man look on us with hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ ग॒न्धः पुरु॑षेषु स्त्री॒षु पुं॒सु भगो॒ रुचिः॑।  
-यो अश्वे॑षु वी॒रेषु॒ यो मृ॒गेषू॒त ह॒स्तिषु॑।  
-क॒न्या᳡यां॒ वर्चो॒ यद्भू॑मे॒ तेना॒स्माँ अपि॒ सं सृ॑ज॒ मा नो॑ द्विक्षत॒ कश्च॒न ॥
+य᳓स् ते गन्धः᳓ पु᳓रुषेषु स्त्रीषु᳓ पुंसु᳓ भ᳓गो रु᳓चिः ।  
+यो᳓ अ᳓श्वेषु वीरे᳓षु यो᳓ मृगे᳓षूत᳓ हस्ति᳓षु ।  
+कन्या᳙यां व᳓र्चो य᳓द् भूमे ते᳓नास्माँ᳓ अ᳓पि सं᳓ सृज मा᳓ नो द्विक्षत क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

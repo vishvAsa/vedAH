@@ -24,10 +24,10 @@ of a syllable in **a**. ⌊Read *devā́so* as in 20?⌋
 The Deities begged the Cow from him with whom at first she was produced: Her, this one, Narada would know: with Deities he drove her forth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा व॒शाम॑याच॒न्यस्मि॒न्नग्रे॒ अजा॑यत।  
-तामे॒तां वि॑द्या॒न्नार॑दः स॒ह दे॒वैरुदा॑जत ॥
+देवा᳓ वशा᳓म् अयाचन् य᳓स्मिन्न् अ᳓ग्रे अ᳓जायत ।  
+ता᳓म् एतां᳓ विद्यान् ना᳓रदः सह᳓ देवै᳓र् उ᳓द् आजत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

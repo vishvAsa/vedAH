@@ -17,9 +17,9 @@ For *suvarṇam ātmann*, Ppp. reads: *ātmanas suparṇam*.
 Prajapati beheld gold in himself and engendered it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स प्र॒जाप॑तिःसु॒वर्ण॑मा॒त्मन्न॑पश्य॒त्तत्प्राज॑नयत् ॥
+स᳓ प्रजा᳓पतिः सुव᳓र्णम् आत्म᳓न्न् अपश्यत् त᳓त् प्रा᳓जनयत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

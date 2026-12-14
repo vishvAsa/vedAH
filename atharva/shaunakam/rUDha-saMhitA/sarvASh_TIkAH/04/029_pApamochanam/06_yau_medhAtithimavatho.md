@@ -21,10 +21,10 @@ cites it as *gótama*⌋).
 Ye, Mitra, Varuna, who help Trisoka, Medhatithi, and Usana son of Kavi, Ye, Gotama's and Mudgala's protectors, deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ मेधा॑तिथि॒मव॑थो॒ यौ त्रि॒शोकं॒ मित्रा॑वरुणावु॒शनां॑ का॒व्यं यौ।  
-यौ गोत॑म॒मव॑थः॒ प्रोत मुद्ग॑लं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+यौ᳓ मे᳓धातिथिम् अ᳓वथो यौ᳓ त्रिशो᳓कं मि᳓त्रावरुणाव् उश᳓नाम् काव्यं᳓ यौ᳓ ।  
+यौ᳓ गो᳓तमम् अ᳓वथो प्रो᳓त᳓ मु᳓ग्दलं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

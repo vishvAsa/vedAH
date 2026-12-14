@@ -24,10 +24,10 @@ there should be a space between *módāḥ* and *pra-*.⌋
 All pleasures and enjoyments, all delights and rapturous ecsta- sies, All the celestial Gods whose home is heaven sprang from the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑न॒न्दा मोदाः॑ प्र॒मुदो॑ऽभिमोद॒मुद॑श्च॒ ये।  
-उच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ॥
+आनन्दा᳓ मो᳓दाः प्रमु᳓दो ऽभिमोदमु᳓दश् च ये᳓ ।  
+उ᳓च्छिष्टाज् जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

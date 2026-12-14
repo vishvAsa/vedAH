@@ -25,10 +25,10 @@ it is used with one of the offerings of the sacrificer's wife. It (11 +
 Prolong the lives of those who live, O Agni, Let the dead go unto world of Fathers. As goodly household fire burn up Arati; give this man dawn brighter than all the mornings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जी॒वाना॒मायुः॒ प्र ति॑र॒ त्वम॑ग्ने पितॄ॒णां लो॒कमपि॑ गच्छन्तु॒ ये मृ॒ताः।  
-सु॑गार्हप॒त्यो वि॒तप॒न्नरा॑तिमु॒षामु॑षां॒ श्रेय॑सीं धेह्य॒स्मै ॥
+जीवा᳓नाम् आ᳓युः प्र᳓ तिर त्व᳓म् अग्ने पितॄणां᳓ लोक᳓म् अ᳓पि गछन्तु ये᳓ मृताः᳓ ।  
+सुगार्हपत्यो᳓ वित᳓पन्न् अ᳓रातिम् उषा᳓मुषां श्रे᳓यसीं धेह्य् अस्मै᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

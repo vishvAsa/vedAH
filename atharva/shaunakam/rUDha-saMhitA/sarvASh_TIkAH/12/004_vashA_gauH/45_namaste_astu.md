@@ -21,10 +21,10 @@ might better read *ádattvā*.
 Homage, O Narada, to thee who hast quick knowledge of the cows. Which of these is the direst, whose withholding bringeth death to man?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते अस्तु नारदानु॒ष्ठु वि॒दुषे॑ व॒शा।  
-क॑त॒मासां॑ भी॒मत॑मा॒ यामद॑त्त्वा परा॒भवे॑त् ॥
+न᳓मस् ते अस्तु नारदानुष्ठु᳓ विदु᳓षे वशा᳓ ।  
+कतमा᳓सां भीम᳓तमा या᳓म् अ᳓दत्त्वा पराभ᳓वेत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -16,10 +16,10 @@ title = "४१ वीमां मात्राम्"
 This date we measure, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वी॒३॒॑मां मात्रां॑ मिमीमहे॒ यथाप॑रं॒ न मासा॑तै।  
-श॒ते श॒रत्सु॑ नो पु॒रा ॥
+वी᳓मां᳓ मा᳓त्रां मिमीमहे य᳓था᳓परं न᳓ मा᳓सातै ।  
+शते᳓ शर᳓त्सु नो पुरा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

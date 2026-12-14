@@ -8,9 +8,9 @@ title = "२० दौव हस्तिनो"
 And two hides of an elephant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दौव॑ ह॒स्तिनो॑ दृ॒ती ॥
+दौ᳓व हस्ति᳓नो दृती᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

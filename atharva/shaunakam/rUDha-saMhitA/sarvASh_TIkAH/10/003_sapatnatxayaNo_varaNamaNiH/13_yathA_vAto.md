@@ -20,10 +20,10 @@ bhan̄dhi*. ⌊With **d**, cf. the Ppp. vs. cited under iii. 6. 2.⌋
 As with its might the wind breaks down the trees, the sovrans of the wood, So break and rend my rivals, born before me and born after. Let the Varana protect thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वातो॒ वन॒स्पती॑न्वृ॒क्षान्भ॒नक्त्योज॑सा।  
-ए॒वा स॒पत्ना॑न्मे भङ्ग्धि॒ पूर्वा॑ञ्जा॒ताँ उ॒ताप॑रान्वर॒णस्त्वा॒भि र॑क्षतु ॥
+य᳓था वा᳓तो व᳓नस्प᳓तीन् वृक्षा᳓न् भन᳓क्त्य् ओ᳓जसा ।  
+एवा᳓ सप᳓त्नान् मे भङ्ग्धि पू᳓र्वान् जाताँ᳓ उता᳓परान् वरण᳓स् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

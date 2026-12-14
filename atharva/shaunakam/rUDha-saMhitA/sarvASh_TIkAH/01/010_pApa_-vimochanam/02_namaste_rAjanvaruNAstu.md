@@ -25,10 +25,10 @@ AB. vii. 15.⌋
 Homage be paid, King Varuna, to thine anger; for thou, dread God, detectest every falsehood. I send a thousand others forth together: let this thy servant live a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते राजन्वरुणास्तु म॒न्यवे॒ विश्वं॒ ह्यु॑ग्र निचि॒केषि॑ द्रु॒ग्धम्।  
-स॒हस्र॑म॒न्यान्प्र सु॑वामि सा॒कं श॒तं जी॑वाति श॒रद॒स्तवा॒यम् ॥
+न᳓मस् ते रजन् वरुणास्तु मन्य᳓वे वि᳓श्वं ह्य् उ᳙ग्र निचिके᳓षि द्रुग्ध᳓म् ।  
+सह᳓स्रम् अन्या᳓न् प्र᳓ सुवामि साकं᳓ शतं᳓ जीवाति शर᳓दस् त᳓वाय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

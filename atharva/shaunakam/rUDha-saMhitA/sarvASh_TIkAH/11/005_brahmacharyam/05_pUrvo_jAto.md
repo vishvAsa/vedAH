@@ -21,10 +21,10 @@ probably be 'was born before the *bráhman*' (so the translators).
 The Brahmachari, earlier born than Brahma, sprang up through Fervour, robed in hot libation. From him sprang heavenly lore, the highest Brahma, and all the Gods, with life that lasts for ever.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पूर्वो॑ जा॒तो ब्रह्म॑णो ब्रह्मचा॒री घ॒र्मं वसा॑न॒स्तप॒सोद॑तिष्ठत्।  
-तस्मा॑ज्जा॒तं ब्राह्म॑णं॒ ब्रह्म॑ ज्ये॒ष्ठं दे॒वाश्च॒ सर्वे॑ अ॒मृते॑न सा॒कम् ॥
+पू᳓र्वो जातो᳓ ब्र᳓ह्मणो ब्रह्मचारी᳓ घर्मं᳓ व᳓सानस् त᳓पसो᳓द् अतिष्ठत् ।  
+त᳓स्माज् जातं᳓ ब्रा᳓ह्मणं ब्र᳓ह्म ज्येष्ठं᳓ देवा᳓श् च स᳓र्वे अमृ᳓तेन साक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

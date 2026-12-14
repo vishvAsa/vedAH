@@ -26,10 +26,10 @@ E.) read *āyam* (the *saṁhitā*-mss. *-aṁ*) at end of **c**.
 Seven are the Homas, seven the logs for burning, seven are the streams of mead, and seven the seasons. Into the world have come seven streams of butter; those we have heard of as the Seven Vultures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त होमाः॑ स॒मिधो॑ ह स॒प्त मधू॑नि स॒प्तर्तवो॑ ह स॒प्त।  
-स॒प्ताज्या॑नि॒ परि॑ भू॒तमा॑य॒न्ताः स॑प्तगृ॒ध्रा इति॑ शुश्रुमा व॒यम् ॥
+सप्त᳓ हो᳓माः समि᳓धो ह सप्त᳓ म᳓धूनि सप्त᳓ ऋत᳓वो ह सप्त᳓ ।  
+सप्ता᳓ज्यानि प᳓रि भूत᳓म् आयन् ताः᳓ सप्तगृध्रा᳓ इ᳓ति शुश्रुमा वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

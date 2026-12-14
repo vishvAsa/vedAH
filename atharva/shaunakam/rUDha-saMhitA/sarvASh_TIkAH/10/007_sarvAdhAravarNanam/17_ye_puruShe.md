@@ -21,11 +21,11 @@ For both **b** and **f**, Ppp. reads *te skambham arasaṁ viduḥ*
 They who in Purusha understand Brahma know Him who is. Supreme. He who knows Him who is Supreme, and he who knows the Lord of Life, These know the loftiest Power Divine, and thence know Skam- bha thoroughly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पुरु॑षे॒ ब्रह्म॑ वि॒दुस्ते वि॑दुः परमे॒ष्ठिन॑म्।  
-यो वेद॑ परमे॒ष्ठिनं॒ यश्च॒ वेद॑ प्र॒जाप॑तिम्।  
-ज्ये॒ष्ठं ये ब्राह्म॑णं वि॒दुस्ते॑ स्क॒म्भम॑नु॒संवि॑दुः ॥
+ये᳓ पु᳓रुषे ब्र᳓ह्म विदु᳓स् ते᳓ विदुः परमेष्ठि᳓नम् ।  
+यो᳓ वे᳓द परमेष्ठि᳓नं य᳓श् च वे᳓द प्रजा᳓पतिम् ।  
+ज्येष्ठं᳓ ये᳓ ब्रा᳓ह्मणं विदु᳓स् ते स्कम्भ᳓म् अनुसं᳓विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

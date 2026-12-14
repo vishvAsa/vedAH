@@ -35,10 +35,10 @@ There is no reason for calling the verse *bhurij*. ⌊AśS. reads *ugnam*
 He from the depth hath been reborn for ever, Brihaspati the world's sole Lord and Ruler. From light was born the Day with all its lustre: through this let sages live endowed with splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स बु॒ध्न्यादा॑ष्ट्र ज॒नुषो॒ऽभ्यग्रं॒ बृह॒स्पति॑र्दे॒वता॒ तस्य॑ स॒म्राट्।  
-अह॒र्यच्छु॒क्रं ज्योति॑षो॒ जनि॒ष्टाथ॑ द्यु॒मन्तो॒ वि व॑सन्तु॒ विप्राः॑ ॥
+स᳓ भुध्न्या᳓द् आष्ट्र जनु᳓षो ऽभ्य् अ᳓ग्रम् बृ᳓हस्प᳓तिर् देव᳓ता त᳓स्य सम्रा᳓ट् ।  
+अ᳓हर् य᳓च् छुक्रं᳓ ज्यो᳓तिषो ज᳓निष्टा᳓थ द्युम᳓न्तो वि᳓ वसन्तु वि᳓प्राः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

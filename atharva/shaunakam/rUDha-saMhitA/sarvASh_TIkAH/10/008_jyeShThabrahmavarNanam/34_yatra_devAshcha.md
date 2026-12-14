@@ -20,10 +20,10 @@ The Anukr. takes no notice of the redundant syllable ⌊perhaps the first
 I ask thee where the waters' flower by wondrous magic art was placed, Thereon the Gods and men are set as spokes are fastened in the nave.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ दे॒वाश्च॑ मनु॒ष्या᳡श्चा॒रा नाभा॑विव श्रि॒ताः।  
-अ॒पां त्वा॒ पुष्पं॑ पृच्छामि॒ यत्र॒ तन्मा॒यया॑ हि॒तम् ॥
+य᳓त्र देवा᳓श् च मनुष्या᳙श् चारा᳓ ना᳓भाव् इव श्रिताः᳓ ।  
+अपां᳓ त्वा पु᳓ष्पं पृछामि य᳓त्र त᳓न् माय᳓या हित᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

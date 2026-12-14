@@ -19,10 +19,10 @@ deficiency of a syllable in **a**.
 Consumptions, light and serious, and those which sounds accompany, All these the Amulet, Hundred-haired, scarer of fiends, hath banished hence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये यक्ष्मा॑सो अर्भ॒का म॒हान्तो॒ ये च॑ श॒ब्दिनः॑।  
-सर्वा॑न् दुर्णाम॒हा म॒णिः श॒तवा॑रो अनीनशत् ॥
+ये᳓ य᳓क्ष्मासो अर्भका᳓ महा᳓न्तो ये᳓ च शब्दि᳓नः ।  
+स᳓र्वां दुर्णामहा᳓ मणिः᳓ शत᳓वारो अनीनशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

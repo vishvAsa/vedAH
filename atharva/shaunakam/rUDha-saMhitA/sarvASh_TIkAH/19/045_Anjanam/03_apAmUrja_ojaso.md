@@ -23,10 +23,10 @@ in **c**.
 Increasing from the Waters' strength and vigour, sprung into life from Agni Jatavedas, Strong as four heroes, mountain born, this Ointment make for thee quarters and mind-points auspicious!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पामू॒र्ज ओज॑सो वावृधा॒नम॒ग्नेर्जा॒तमधि॑ जा॒तवे॑दसः।  
-चतु॑र्वीरं पर्व॒तीयं॒ यदाञ्ज॑नं॒ दिशः॑ प्रदिशः कर॒दिच्छि॒वास्ते॑ ॥
+अपा᳓म् ऊर्ज᳓ ओ᳓जसो वावृधान᳓म् अग्ने᳓र् जात᳓म् अ᳓धि जात᳓वेदसः ।  
+च᳓तुर्वीरं पर्वती᳓यं य᳓द् आ᳓ञ्जनं दि᳓शः प्रदिशः करद् इ᳓च् छिवा᳓स् ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

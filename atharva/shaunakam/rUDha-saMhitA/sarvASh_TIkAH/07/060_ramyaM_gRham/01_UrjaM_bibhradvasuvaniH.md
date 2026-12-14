@@ -27,10 +27,10 @@ whose **d** is Ppp's **a** (but Āp. has *āi ’mi*).⌋
 I, prudent, bringing power, a treasure-winner, with amicable eye that strikes no terror, Come, praising and kind-thoughted, to these houses: be not afraid of me, be glad and joyful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊर्जं॒ बिभ्र॑द्वसु॒वनिः॑ सुमे॒धा अघो॑रेण॒ चक्षु॑षा मि॒त्रिये॑ण।  
-गृ॒हानैमि॑ सु॒मना॒ वन्द॑मानो॒ रम॑ध्वं॒ मा बि॑भीत॒ मत् ॥
+ऊ᳓र्जं बि᳓भ्रद् वसुव᳓निः सुमेधा᳓ अ᳓घोरेण च᳓क्षुषा मित्रि᳓येण ।  
+गृहा᳓न् ऐ᳓मि सुम᳓ना व᳓न्दमानो र᳓मध्वम् मा᳓ बिभीत म᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

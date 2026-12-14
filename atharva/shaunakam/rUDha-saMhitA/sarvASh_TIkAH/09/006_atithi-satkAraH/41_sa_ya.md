@@ -19,10 +19,10 @@ Ppp. reads in **b** *āhnena samṛddhena* for *atirātreṇa*.
 The man who having this knowledge pours out clarified butter and offers it wins for himself thereby as much as he gains by the performance of a very successful Atiratra sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वान्त्स॒र्पिरु॑प॒सिच्यो॑प॒हर॑ति ।  
-याव॑दतिरा॒त्रेणे॒ष्ट्वा सुस॑मृद्धेनावरु॒न्धे ताव॑देने॒नाव॑ रुन्धे ।
+स᳓ य᳓ एवं᳓ विद्वा᳓न्त् सर्पि᳓र् उपसि᳓च्योपह᳓रति ।  
+या᳓वद् अतिरात्रे᳓णेष्ट्वा᳓ सु᳓समृद्धेनावरुन्द्धे᳓ ता᳓वद् एनेना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

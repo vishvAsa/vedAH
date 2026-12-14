@@ -18,10 +18,10 @@ About half the mss. accent *manthá*. The comm. gives, as if from the
 Shake thou, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन्थ॑ दर्भ स॒पत्ना॑न्मे॒ मन्थ॑ मे पृतनाय॒तः।  
-मन्थ॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ मन्थ॑ मे द्विष॒तो म॑णे ॥
+म᳓न्थ दर्भ सप᳓त्नान् मे म᳓न्थ मे पृतनायतः᳓ ।  
+म᳓न्थ मे स᳓र्वान् दुर्हा᳓र्दो म᳓न्थ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

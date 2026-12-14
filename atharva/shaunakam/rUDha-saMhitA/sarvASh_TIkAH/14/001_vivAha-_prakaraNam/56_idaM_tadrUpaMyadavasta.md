@@ -22,10 +22,10 @@ only a contraction for *ánu vartiṣye*.
 This lovely form the maiden wears in spirit I long to look on as my wife approaching, Her will I follow with my nine companions. Who is the sage that loosed the bonds that held her?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं तद्रू॒पंयदव॑स्त॒ योषा॑ जा॒यां जि॑ज्ञासे॒ मन॑सा॒ चर॑न्तीम्।  
-तामन्व॑र्तिष्ये॒सखि॑भि॒र्नव॑ग्वैः॒ क इ॒मान्वि॒द्वान्वि च॑चर्त॒ पाशा॑न् ॥
+इदं᳓ त᳓द् रूपं᳓ य᳓द् अ᳓वस्त यो᳓षा जायां᳓ जिज्ञासे म᳓नसा च᳓रन्तीम् ।  
+ता᳓म् अ᳓न्व् अर्तिष्ये स᳓खिभिर् न᳓वग्वैः क᳓ इमा᳓न् विद्वा᳓न् वि᳓ चचर्त पा᳓शान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

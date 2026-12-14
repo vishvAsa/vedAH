@@ -9,9 +9,9 @@ title = "०८ पशुपतिरेनमिष्वासः प्रत
 direction of the western quarter; not śarva etc. etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒शु॒पति॑रेनमिष्वा॒सः प्र॒तीच्या॑ दि॒शो अ॑न्तर्दे॒शाद॑नुष्ठा॒तानु॑ तिष्ठति॒ नैनं॑ श॒र्वो न भ॒वो नेशा॑नः॥८॥
+पशुप᳓तिर् एनम् इष्वासः᳓ प्रती᳓च्या दिशो᳓ अन्तर्देशा᳓द् अनुष्ठाता᳓नु तिष्ठति नै᳓नं शर्वो᳓ न᳓ भवो᳓ ने᳓शनो ॥
 </details>
 
 <details><summary>पदपाठः</summary>

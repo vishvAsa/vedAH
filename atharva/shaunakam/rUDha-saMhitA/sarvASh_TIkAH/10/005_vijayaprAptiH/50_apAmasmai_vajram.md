@@ -26,10 +26,10 @@ by Kāuś., see above ⌊introduction⌋.
 Well-skilled, against this man I hurl the Water's bolt with four spikes, to cleave his head asunder. May it destroy all members of his body. Let the whole host of Gods approve my purpose.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पाम॑स्मै॒ वज्रं॒ प्र ह॑रामि॒ चतु॑र्भृष्टिं शीर्षभिद्याय वि॒द्वान्।  
-सो अ॒स्याङ्गा॑नि॒ प्र शृ॑णातु॒ सर्वा॒ तन्मे॑ दे॒वा अनु॑ जानन्तु॒ विश्वे॑ ॥
+अपा᳓म् अस्मै व᳓ज्रं प्र᳓ हरामि च᳓तुर्भृष्टिं शीर्षभिद्याय विद्वा᳓न् ।  
+सो᳓ अस्या᳓ङ्गानि प्र᳓ शृणातु स᳓र्वा त᳓न् मे देवा᳓ अ᳓नु जानन्तु वि᳓श्वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

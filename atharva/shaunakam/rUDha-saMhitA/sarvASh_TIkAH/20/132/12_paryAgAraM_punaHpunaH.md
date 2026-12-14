@@ -8,9 +8,9 @@ title = "१२ पर्यागारं पुनःपुनः"
 beat again again about the house?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पर्या॑गारं॒ पुनः॑पुनः ॥
+प᳓र्यागारं पु᳓नःपुनः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

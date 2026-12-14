@@ -17,9 +17,9 @@ outbreathings (*vyāná*).
 There are seven vital airs, seven downward breaths, seven diff- used breaths.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त प्रा॒णाःस॒प्तापा॒नाः स॒प्त व्या॒नाः ॥
+सप्त᳓ प्राणाः᳓ सप्ता᳓पानाः᳓ सप्त᳓ व्यानाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

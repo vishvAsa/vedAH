@@ -23,10 +23,10 @@ burst.'⌋
 Spring high, O Barley, and become much through thine own magnificence: Burst all the vessels; let the bolt from heaven forbear to strike thee down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उच्छ्र॑यस्व ब॒हुर्भ॑व॒ स्वेन॒ मह॑सा यव।  
-मृ॑णी॒हि विश्वा॒ पात्रा॑णि॒ मा त्वा॑ दि॒व्याशनि॑र्वधीत् ॥
+उ᳓च् छ्रयस्व बहु᳓र् भव स्वे᳓न म᳓हसा यव ।  
+मृणीहि᳓ वि᳓श्वा पा᳓त्राणि मा᳓ त्वा दिव्या᳓श᳓निर् वधीत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

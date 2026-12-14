@@ -18,10 +18,10 @@ That is, probably, exceed or surpass even this important ceremony.
 The Vasus from the South will be thy guards, the Maruts from the North, Adityas from the West; o'ertake and pass the Agnishtoma, thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वस॑वस्त्वा दक्षिण॒त उ॑त्त॒रान्म॒रुत॑स्त्वा।  
-आ॑दि॒त्याः प॒श्चाद्गो॑प्स्यन्ति॒ साग्नि॑ष्टो॒ममति॑ द्रव ॥
+व᳓सवस् त्वा दक्षिणत᳓ उत्तरा᳓न् मरु᳓तस् त्वा ।  
+आदित्याः᳓ पश्चा᳓द् गोप्स्यन्ति सा᳓ग्निष्टोम᳓म् अ᳓ति द्रव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

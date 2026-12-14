@@ -19,10 +19,10 @@ know in the world of the well-done, at the meeting of the ways.
 The droppings of the Odanas attending the Goat which I have lodged with priest or people May all this know us in the world of virtue, O Agni, at the meeting of the pathways.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं ब्रा॑ह्म॒णे नि॑द॒धे यं च॑ वि॒क्षु या वि॒प्रुष॑ ओद॒नाना॑म॒जस्य॑।  
-सर्वं॒ तद॑ग्ने सुकृ॒तस्य॑ लो॒के जा॑नी॒तान्नः॑ सं॒गम॑ने पथी॒नाम् ॥
+यं᳓ ब्राह्मणे᳓ निदधे᳓ यं᳓ च विक्षु᳓ या᳓ विप्रु᳓ष ओदना᳓नाम् अज᳓स्य ।  
+स᳓र्वं त᳓द् अग्ने सुकृत᳓स्य लोके᳓ जानीता᳓न् नः संग᳓मने पथीना᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

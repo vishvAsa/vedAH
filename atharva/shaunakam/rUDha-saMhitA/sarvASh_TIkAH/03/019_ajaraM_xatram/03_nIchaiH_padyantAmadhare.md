@@ -24,10 +24,10 @@ prastārapan̄kti*, since it properly scans as 11 + 11: 8 + 8 = 38.
 Down fall the men, low let them lie, who fight against our mighty prince, I ruin foemen with my spell, and raise my friends to high estate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नी॒चैः प॑द्यन्ता॒मध॑रे भवन्तु॒ ये नः॑ सू॒रिं म॒घवा॑नं पृत॒न्यान्।  
-क्षि॒णामि॒ ब्रह्म॑णा॒मित्रा॒नुन्न॑यामि॒ स्वान॒हम् ॥
+नीचैः᳓ पद्यन्ताम् अ᳓धरे भवन्तु ये᳓ नः सूरिं᳓ मघ᳓वानं पृतन्या᳓न् ।  
+क्षिणा᳓मि ब्र᳓ह्मणामि᳓त्रान् उ᳓न् नयामि स्वा᳓न् अह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

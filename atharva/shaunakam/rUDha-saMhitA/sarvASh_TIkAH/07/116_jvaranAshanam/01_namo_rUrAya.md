@@ -29,10 +29,10 @@ syllables.
 Homage to him the burning one, shaker, exciter, violent! Homage to him the cold who acts according to his ancient will!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ रू॒राय॒ च्यव॑नाय॒ नोद॑नाय धृ॒ष्णवे॑।  
-नमः॑ शी॒ताय॑ पूर्वकाम॒कृत्व॑ने ॥
+न᳓मो रूरा᳓य च्य᳓वनाय नो᳓दनाय धृष्ण᳓वे ।  
+न᳓मः शीता᳓य पूर्वकामकृ᳓त्वने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

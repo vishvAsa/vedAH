@@ -18,10 +18,10 @@ splendor.
 As the Sun, rising, taketh to himself the brightness of the stars,. So I assume the glory of women and men mine enemies. All ye amang my rivals who behold me as I come to you, I seize the glory of my foes as the Sun, rising, theirs who sleep.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सूर्यो॒ नक्ष॑त्राणामु॒द्यंस्तेजां॑स्याद॒दे।  
-ए॒वा स्त्री॒णां च॑ पुं॒सां च॑ द्विष॒तां वर्च॒ आ द॑दे ॥
+य᳓था सू᳓र्यो न᳓क्षत्राणाम् उद्यं᳓स् ते᳓जांस्य् आददे᳓ ।  
+एवा᳓ स्त्रीणां᳓ च पुंसां᳓ च द्विषतां᳓ व᳓र्च आ᳓ ददे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

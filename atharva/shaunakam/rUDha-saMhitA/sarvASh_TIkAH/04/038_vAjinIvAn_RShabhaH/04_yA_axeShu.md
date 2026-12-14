@@ -25,10 +25,10 @@ K. who follows Sāyaṇa," is unintelligible, since the latter has also
 Hither I call that Apsaras, the joyous, the delightful one-- Those nymphs who revel in the dice, who suffer grief and yield to wrath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या अ॒क्षेषु॑ प्र॒मोद॑न्ते॒ शुचं॒ क्रोधं॑ च॒ बिभ्र॑ती।  
-आ॑न॒न्दिनीं॑ प्रमो॒दिनी॑मप्स॒रां तामि॒ह हु॑वे ॥
+या᳓ अक्षे᳓षु प्रमो᳓दन्ते शु᳓चं क्रो᳓धं च बि᳓भ्रती ।  
+आनन्दि᳓नीं प्रमोदि᳓नीम् अप्सरां᳓ ता᳓म् इह᳓ हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

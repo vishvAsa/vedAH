@@ -23,10 +23,10 @@ made. ⌊Error due to *srotasyā̀nām?*⌋
 Bathed in the Waters verily divine, in water of the streams, Bathed in the Waters verily, O Horses, be ye fleet and strong.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पामह॑ दि॒व्या᳡ना॑म॒पां स्रो॑त॒स्या᳡नाम्।  
-अ॒पामह॑ प्र॒णेज॒नेऽश्वा॑ भवथ वा॒जिनः॑ ॥
+अपा᳓म् अ᳓ह दिव्या᳓नाम् अपां᳓ स्रोतस्या᳙नाम् ।  
+अपा᳓म् अ᳓ह प्रणे᳓जने᳓ ऽश्वा भवथ वाजि᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

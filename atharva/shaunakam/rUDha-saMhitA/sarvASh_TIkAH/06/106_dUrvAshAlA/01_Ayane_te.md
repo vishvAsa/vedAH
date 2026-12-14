@@ -24,10 +24,10 @@ as having *puṣpíṇīḥ* (O.s.m.). The comm. says: *anenā ’gnikṛtabādh
 Let flowery Durva grass grow up about thine exit and approach. There let a spring of water rise, or lake with blooming lotuses.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आय॑ने ते प॒राय॑णे॒ दूर्वा॑ रोहन्तु पु॒ष्पिणीः॑।  
-उत्सो॑ वा॒ तत्र॒ जाय॑तां ह्र॒दो वा॑ पु॒ण्डरी॑कवान् ॥
+आ᳓यने ते परा᳓यने दू᳓र्वा रोहन्तु पुष्पि᳓णीः ।  
+उ᳓त्सो वा त᳓त्र जा᳓यताम् ह्रदो᳓ वा पुण्ड᳓रीकवान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

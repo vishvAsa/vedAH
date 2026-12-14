@@ -28,10 +28,10 @@ syllables of being a full *jagatī*.
 Well knows this son his sire, he knows his mother well: he hath been son, and he hath been illiberal. He hath encompassed heaven, and air's mid-realm, and sky; he hath become this All; he hath come nigh to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वे॑द पु॒त्रः पि॒तरं॒ स मा॒तरं॒ स सू॒नुर्भु॑व॒त्स भु॑व॒त्पुन॑र्मघः।  
-स द्यामौ॑र्णोद॒न्तरि॑क्षं॒ स्वः१॒॑ स इ॒दं विश्व॑मभव॒त्स आभ॑वत् ॥
+स᳓ वेद पुत्रः᳓ पित᳓रं स᳓ मात᳓रं स᳓ सूनु᳓र् भुवत् स᳓ भुवत् पु᳓नर्मघः ।  
+स᳓ द्या᳓म् और्णोद् अन्त᳓रिक्षं स्वः᳙ स᳓ इदं᳓ वि᳓श्वम् अभवत् स᳓ आ᳓भरत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

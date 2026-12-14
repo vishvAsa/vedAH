@@ -18,9 +18,9 @@ mss. read. ⌊SPP. reads *yát* with all his authorities.⌋
 To him whom we abhor, to him who hates us do we send it hence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं द्वि॒ष्मोयश्च॑ नो॒ द्वेष्टि॒ तस्मा॑ एनद्गमयामः ॥
+यं᳓ द्विष्मो᳓ य᳓श् च नो द्वे᳓ष्टि त᳓स्मा एनद् गमयामः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

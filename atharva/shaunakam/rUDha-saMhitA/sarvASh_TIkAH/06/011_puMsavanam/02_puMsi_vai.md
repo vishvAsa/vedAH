@@ -21,10 +21,10 @@ striyām anu ṣiñcatu: tathā tad abravīd dhātā tat prajāpatir abravīt*.
 The father sows the genial seed, the woman tends and fosters it. This is the finding of a son: thus hath Prajapati declared.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुं॒सि वै रेतो॑ भवति॒ तत्स्त्रि॒यामनु॑ षिच्यते।  
-तद्वै पु॒त्रस्य॒ वेद॑नं॒ तत्प्र॒जाप॑तिरब्रवीत् ॥
+पुंसि᳓ वै᳓ रे᳓तो भवति त᳓त् स्त्रिया᳓म् अ᳓नु षिच्यते ।  
+त᳓द् वै᳓ पुत्र᳓स्य वे᳓दनं त᳓त् प्रजा᳓पतिर् अब्रवीत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

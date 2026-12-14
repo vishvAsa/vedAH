@@ -43,10 +43,10 @@ vyatisaṁdahet: nāi ’vāi ’nam brūyuḥ pitṛha ’sī ’ti* etc.⌋
 Happily lit, let fires, each Jatavedas, seize on Prajapati's appoint- ed victim. Let them not cast it down while here they cook it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शम॒ग्नयः॒समि॑द्धा॒ आ र॑भन्तां प्राजाप॒त्यं मेध्यं॑ जा॒तवे॑दसः।  
-शृ॒तं कृ॒ण्वन्त॑ इ॒हमाव॑ चिक्षिपन् ॥
+श᳓म् अग्न᳓यः स᳓मिद्धा आ᳓ रभन्तां प्राजापत्यं᳓ मे᳓ध्यं जात᳓वेदसः ।  
+शृतं᳓ कृण्व᳓न्त इह᳓ मा᳓व चिक्षिपन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ hymn.
 Whether your thoughts are turned away, or bound and fastened here or there, We draw them hitherward again: let your mind firmly rest on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वो॒ मनः॒ परा॑गतं॒ यद्ब॒द्धमि॒ह वे॒ह वा॑।  
-तद्व॒ आ व॑र्तयामसि॒ मयि॑ वो रमतां॒ मनः॑ ॥
+य᳓द् वो म᳓नः प᳓रागतं य᳓द् बद्ध᳓म् इह᳓ वेह᳓ वा ।  
+त᳓द् व आ᳓ वर्तयामसि म᳓यि वो रमतां म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

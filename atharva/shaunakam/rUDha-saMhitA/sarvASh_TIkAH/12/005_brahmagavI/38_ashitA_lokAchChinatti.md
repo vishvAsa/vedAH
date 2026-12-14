@@ -27,9 +27,9 @@ bhurih sāmny anuṣṭubh; 42. āsurī bṛhatī; 43. sāmnī bṛhatī; 44.
 The Brahman's cow when eaten cuts off the injurer of Brahmans both from this world and from the world yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑शि॒ता लो॒काच्छि॑नत्ति ब्रह्मग॒वी ब्र॑ह्म॒ज्यम॒स्माच्चा॒मुष्मा॑च्च ॥
+अशिता᳓ लोका᳓च् छिनत्ति ब्रह्मगवी᳓ ब्रह्मज्य᳓म् अस्मा᳓च् चामु᳓ष्माच् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

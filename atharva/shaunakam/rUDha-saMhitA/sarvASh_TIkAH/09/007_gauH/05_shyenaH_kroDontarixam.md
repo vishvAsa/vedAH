@@ -21,9 +21,9 @@ number of 24 syllables is made out by reading *kroḍó ant-* and
 The Syena ceremony is the breast, Air is the region of the belly,. Brihaspati is the hump, Brihati the breast-bone and cartilages of the ribs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्ये॒नः क्रो॒डो॒३॒॑न्तरि॑क्षं पाज॒स्यं१॒॑ बृह॒स्पतिः॑ क॒कुद्बृ॑ह॒तीः कीक॑साः ॥
+श्येनः᳓ क्रोतो᳓ ऽन्त᳓रिक्षं पाजस्य᳙१ं बृ᳓हस्प᳓तिः ककु᳓द् बृहतीः᳓ की᳓कसाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

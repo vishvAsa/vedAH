@@ -17,9 +17,9 @@ overbid (*ati-vad*).
 He would not declare it to be greater than the giver imagines it to be.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑द्दा॒ताभि॑मन॒स्येत॒ तन्नाति॑ वदेत् ॥
+या᳓वद् दाता᳓भिमनस्ये᳓त त᳓न् ना᳓ति वदेत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

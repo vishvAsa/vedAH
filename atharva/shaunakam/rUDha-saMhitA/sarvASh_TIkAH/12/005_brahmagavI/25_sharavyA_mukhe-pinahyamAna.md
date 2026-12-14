@@ -24,9 +24,9 @@ The *pada*-text has *api॰nahyámāne*, and two or three of our
 Wounding like an arrow when she is fastened by her mouth, contention when she is beaten;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॑र॒व्या॒३॒॑ मुखे॑ऽपिन॒ह्यमा॑न॒ ऋति॑र्ह॒न्यमा॑ना ॥
+शरव्या᳙३ मु᳓खे ऽपिनह्य᳓मान ऋ᳓तिर् हन्य᳓माना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

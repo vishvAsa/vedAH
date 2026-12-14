@@ -18,9 +18,9 @@ property,—
 Devotion and princely sway, kingship and people, brilliance and honour, and splendour and wealth;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ च क्ष॒त्रं च॑ रा॒ष्ट्रं च॒ विश॑श्च॒ त्विषि॑श्च॒ यश॑श्च॒ वर्च॑श्च॒ द्रवि॑णं च ॥
+ब्र᳓ह्म च क्षत्रं᳓ च राष्ट्रं᳓ च वि᳓शश् च त्वि᳓षिश् च य᳓शश् च व᳓र्चश् च द्र᳓विणं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

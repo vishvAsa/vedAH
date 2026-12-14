@@ -24,11 +24,11 @@ nindanāt.* ⌊TB., in comm. to Calc. ed., and in Poona ed., has
 Thou hast been freed from Phthisis and from trouble, from shame, and from the snare of Druh and Grain. From family sickness, kinsmen's curse, Destruction, from Druh, from Varuna's noose I thus release thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अमु॑क्था॒ यक्ष्मा॑द्दुरि॒ताद॑व॒द्याद्द्रु॒हः पाशा॒द्ग्राह्या॒श्चोद॑मुक्थाः।  
-ए॒वाहं त्वां क्षे॑त्रि॒यान्निरृ॑त्या जामिशं॒साद्द्रु॒हो मु॑ञ्चामि॒ वरु॑णस्य॒ पाशा॑त्।  
-अ॑ना॒गसं॒ ब्रह्म॑णा त्वा कृणोमि शि॒वे ते॒ द्यावा॑पृथि॒वी उ॒भे स्ता॑म् ॥
+अ᳓मुक्था य᳓क्ष्माद् दुरिता᳓द् अवद्या᳓द् द्रुहः᳓ पा᳓शाद् ग्रा᳓ह्याश् चो᳓द् अमुक्थाः ।  
+एवा᳓हं᳓ त्वां᳓ क्षेत्रिया᳓न् नि᳓रृत्या जामिशंसा᳓द् द्रुहो᳓ मुञ्चामि व᳓रुणस्य पा᳓शात् ।  
+अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

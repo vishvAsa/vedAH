@@ -13,9 +13,9 @@ title = "५८ तां रजतनाभिः"
 तां र॑ज॒तना॑भिः काबेर॒कोऽधो॒क् तां ति॑रो॒धामे॒वाधो॑क् ॥११।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां र॑ज॒तना॑भिः काबेर॒को᳡धो॒क्तां ति॑रो॒धामे॒वाधो॑क्।
+तां᳓ रजत᳓नाभिः कबेरको᳓ ऽधोक् तां᳓ तिरोधा᳓म् एवा᳓धोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>

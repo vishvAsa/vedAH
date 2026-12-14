@@ -26,10 +26,10 @@ the syllable *-nra-* in **d**.
 Exalt and strengthen this my Prince, O Indra, Make him sole lord and leader of the people. Scatter his foes, deliver all his rivals into his hand in struggles for precedence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ममि॑न्द्र वर्धय क्ष॒त्रियं॑ म इ॒मं वि॒शामे॑कवृ॒षं कृ॑णु॒ त्वम्।  
-निर॒मित्रा॑नक्ष्णुह्यस्य॒ सर्वां॒स्तान्र॑न्धयास्मा अहमुत्त॒रेषु॑ ॥
+इम᳓म् इन्द्र वर्धय क्षत्रि᳓यं मे इमं᳓ विशा᳓म् एकवृषं᳓ कृणु त्व᳓म् ।  
+नि᳓र् अमि᳓त्रान् अक्ष्णुह्य् अस्य स᳓र्वांस् ता᳓न् रन्धयास्मा अहमुत्तरे᳓षु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

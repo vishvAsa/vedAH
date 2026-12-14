@@ -19,10 +19,10 @@ kuru*.
 O Kushtha, bring thou hitherward this man of mine, restore his health, Yes, free him from disease for me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं मे॑ कुष्ठ॒ पूरु॑षं॒ तमा व॑ह॒ तं निष्कु॑रु।  
-तमु॑ मे अग॒दं कृ॑धि ॥
+इमं᳓ मे कुष्ठ पू᳓रुषं त᳓म् आ᳓ वह तं᳓ नि᳓ष् कुरु ।  
+त᳓म् उ मे अगदं᳓ कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

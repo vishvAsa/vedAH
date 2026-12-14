@@ -27,10 +27,10 @@ out of place). \*⌊But TS. *suviram.*⌋
 Three Goddesses upon this grass, be seated, Ida, Sarasvati, Mahi, and Bharati adored with praise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तन्न॑स्तु॒रीप॒मद्भु॑तं पुरु॒क्षु।  
-देव॑ त्वष्टा रा॒यस्पो॑षं॒ वि ष्य॒ नाभि॑मस्य ॥
+त᳓न् नस् तुरी᳓पम् अ᳓द्भुतं पुरुक्षु᳓ ।  
+दे᳓व त्वष्टा राय᳓स् पोषं वि᳓ ष्य ना᳓भिम् अस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

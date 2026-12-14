@@ -23,9 +23,9 @@ simple *ārcī*.
 They made the two Rain months, his protectors from the western region, and Vairupa and Vairaja superintendents. The two Rain months, etc. as above.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॑स॒न्तावे॑नं॒मासौ॒ प्राच्या॑ दि॒शो गो॑पायतो बृ॒हच्च॑ रथन्त॒रं चानु॑ तिष्ठतो॒ य ए॒वं वेद॑॥
+वासन्ता᳓व् एनं मा᳓सौ प्रा᳓च्या दिशो᳓ गोपायतो बृह᳓च् च रथंतरं᳓ चा᳓नु तिष्ठतो य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

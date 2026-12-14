@@ -21,10 +21,10 @@ the old Anukr. is simply *daśa*.
 Indra's and Soma's mother! thou art daughter of Prajapati. Satisfy thou our hearts' desires. Gladly accept our sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑पुत्रे॒ सोम॑पुत्रे दुहि॒तासि॑ प्र॒जाप॑तेः।  
-कामा॑न॒स्माकं॑ पूरय॒ प्रति॑ गृह्णाहि नो ह॒विः ॥
+इ᳓न्द्रपुत्रे सो᳓मपुत्रे दुहिता᳓सि प्रजा᳓पतेः ।  
+का᳓मान् अस्मा᳓कं पूरय प्र᳓ति गृह्णाहि नो हविः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

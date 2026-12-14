@@ -8,10 +8,10 @@ title = "०९ आदित्या रुद्रा"
 Adityas, Rudras, Vasus, all pay worship unto thee. Accept this liberal gift, O Angiras, This bounty excellent and rich, this ample bounty spreading far.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदि॑त्या रु॒द्रा वस॑व॒स्त्वेनु॑ त इ॒दं राधः॒ प्रति॑ गृभ्णीह्यङ्गिरः।  
-इ॒दं राधो॑ वि॒भु प्रभु॑ इ॒दं राधो॑ बृ॒हत्पृथु॑ ॥
+आ᳓दित्या रुद्रा᳓ व᳓सवस् त्वे᳓नु त इदं᳓ रा᳓धः प्र᳓ति गृभ्णीह्य् अङ्गिरः ।  
+इदं᳓ रा᳓धो विभु᳓ प्र᳓भु इदं᳓ रा᳓धो बृह᳓त् पृ᳓थु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

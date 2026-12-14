@@ -31,10 +31,10 @@ p. 289. W. has interlined "slings" as an alternative rendering of
 We loose the loops which men have bound within thee, loops to tie and hold. Be gracious, when erected, to our bodies, Lady of the Home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॑ ते॒ऽन्तः शि॒क्या᳡न्याबे॒धू र॒ण्या॑य॒ कम्।  
-प्र ते॒ तानि॑ चृतामसि शि॒वा मा॑नस्य पत्नी न॒ उद्धि॑ता त॒न्वे᳡ भव ॥
+या᳓नि ते ऽन्तः᳓ शिक्या᳙न्य् आबेधू᳓ रण्या᳙य क᳓म् ।  
+प्र᳓ ते ता᳓नि चृतामसि शिवा᳓ मानस्य पत्नि न उ᳓द्धिता तन्वे᳙ भव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

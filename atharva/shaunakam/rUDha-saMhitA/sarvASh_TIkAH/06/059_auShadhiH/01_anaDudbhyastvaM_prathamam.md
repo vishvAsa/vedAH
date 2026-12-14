@@ -26,10 +26,10 @@ defective by a syllable.
 First, O Arundhati, protect our oxen and milky kine: Protect each one that is infirm, each quadruped that yields no milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒डुद्भ्य॒स्त्वं प्र॑थ॒मं धे॒नुभ्य॒स्त्वम॑रुन्धति।  
-अधे॑नवे॒ वय॑से॒ शर्म॑ यच्छ॒ चतु॑ष्पदे ॥
+अनडु᳓द्भ्यस् त्वं᳓ प्रथमं᳓ धेनु᳓भ्यस् त्व᳓म् अरुन्धति ।  
+अ᳓धेनवे व᳓यसे श᳓र्म यछ च᳓तुष्पदे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

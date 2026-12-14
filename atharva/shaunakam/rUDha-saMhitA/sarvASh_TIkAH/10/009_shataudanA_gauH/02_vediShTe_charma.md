@@ -21,10 +21,10 @@ adapted.
 Thy skin shall be the Altar; let thine hair become the Sacred Grass. This cord hath held thee firmly: let this pressing-stone dance round on thee:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेदि॑ष्टे॒ चर्म॑ भवतु ब॒र्हिर्लोमा॑नि॒ यानि॑ ते।  
-ए॒षा त्वा॑ रश॒नाग्र॑भी॒द्ग्रावा॑ त्वै॒षोऽधि॑ नृत्यतु ॥
+वे᳓दिष् टे च᳓र्म भवतु बर्हि᳓र् लो᳓मानि या᳓नि ते ।  
+एषा᳓ त्वा रशना᳓ग्रभीद् ग्रा᳓वा त्वैषो᳓ ऽधि नृत्यतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

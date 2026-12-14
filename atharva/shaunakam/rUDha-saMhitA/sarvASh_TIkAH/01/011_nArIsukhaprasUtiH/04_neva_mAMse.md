@@ -36,10 +36,10 @@ ii. 11. 19, 20, has the verse with variants.⌋
 Descendat viscosa placenta, cani, comedenda placenta; decidat placenta.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नेव॑ मां॒से न पीव॑सि॒ नेव॑ म॒ज्जस्वाह॑तम्।  
-अवै॑तु॒ पृश्नि॒ शेव॑लं॒ शुने॑ ज॒राय्वत्त॒वेऽव॑ ज॒रायु॑ पद्यताम् ॥
+ने᳓व मांसे᳓ न᳓ पी᳓वसि ने᳓व मज्ज᳓स्व् आ᳓हतम् ।  
+अ᳓वैतु पृ᳓श्नि शे᳓वलं सु᳓ने जरा᳓य्व् अ᳓त्तवे᳓ ऽव जरा᳓यु पद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ mss. (B.M.E.I.H.D.K.) accent *malvàḥ* in **c**.
 The fool who eats the Brahmans' food and thinks it pleasant to the taste, Eats, but can ne'er digest, the cow that bristles with a hundred barbs,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तापा॑ष्ठां॒ नि गि॑रति॒ तां न श॑क्नोति निः॒खिद॑न्।  
-अन्नं॒ यो ब्र॒ह्मणां॑ म॒ल्वः स्वा॒द्व१॒॑द्मीति॒ मन्य॑ते ॥
+शता᳓पाष्ठां नि᳓ गिरति तां᳓ न᳓ शक्नोति निःखि᳓दम् ।  
+अ᳓न्नं यो᳓ ब्रह्म᳓णाम् मल्वः᳓ स्वाद्व् अ᳙१द्मी᳓ति म᳓न्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

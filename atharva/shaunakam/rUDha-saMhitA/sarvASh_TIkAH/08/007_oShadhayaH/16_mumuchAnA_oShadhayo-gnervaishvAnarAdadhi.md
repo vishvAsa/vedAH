@@ -18,10 +18,10 @@ We should expect vocatives instead of nominatives in the first line.
 Emancipated from the sway of Agni, of Vaisvanara, go, covering the earth, ye Plants whose ruler is Vanaspati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॑मुचा॒ना ओष॑धयो॒ऽग्नेर्वै॑श्वान॒रादधि॑।  
-भूमिं॑ सन्तन्व॒तीरि॑त॒ यासां॒ राजा॒ वन॒स्पतिः॑ ॥
+मुमुचाना᳓ ओ᳓षधयो ऽग्ने᳓र् वैश्वानरा᳓द् अ᳓धि ।  
+भू᳓मिं संतवती᳓र् इत या᳓सां रा᳓जा व᳓नस्प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

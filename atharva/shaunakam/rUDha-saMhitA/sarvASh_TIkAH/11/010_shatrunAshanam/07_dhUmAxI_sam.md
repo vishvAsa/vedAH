@@ -23,10 +23,10 @@ translated by Bloomfield, as noted above (see 9. 7), at AJP. xi. 340.
 Down let the dim-eyed demon fly, and let her shorteared sister shriek: Red be the banners when the host of Arbudi hath won the day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धू॑मा॒क्षी सं प॑ततु कृधुक॒र्णी च॑ क्रोशतु।  
-त्रिष॑न्धेः॒ सेन॑या जि॒ते अ॑रु॒णाः स॑न्तु के॒तवः॑ ॥
+धूमाक्षी᳓ सं᳓ पततु कृधुकर्नी᳓ च क्रोशतु ।  
+त्रि᳓षन्धेः से᳓नया जिते᳓ अरुणाः᳓ सन्तु केत᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

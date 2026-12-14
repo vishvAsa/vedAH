@@ -18,9 +18,9 @@ Ppp. reads *carma oṣadhayo romāṇi*, and follows with our vs. 18.
 The All-embracing (Aditi) is the hide, the herbs are her hair,. and the Lunar Mansions her form.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वव्य॑चा॒श्चर्मौष॑धयो॒ लोमा॑नि॒ नक्ष॑त्राणि रू॒पम् ॥
+विश्व᳓व्यचास् च᳓र्मौ᳓षधयो लो᳓मानि न᳓क्षत्राणि रूप᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

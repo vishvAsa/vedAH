@@ -8,9 +8,9 @@ title = "०८ क एषाम्"
 Who among these will touch the lute?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क ए॑षां॒ कर्क॑री लिखत् ॥
+क᳓ एषां क᳓र्करी लिखत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

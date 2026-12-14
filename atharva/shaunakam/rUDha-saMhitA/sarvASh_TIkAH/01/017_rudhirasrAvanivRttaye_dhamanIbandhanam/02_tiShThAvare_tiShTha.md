@@ -19,10 +19,10 @@ The accent of *tíṣṭhati* seems to show *ca* to be the equivalent of
 Stay still, thou upper vein, stay still, thou lower, stay, thou midmost one, The smallest one of all stands still: let the great vessel e'en be still.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तिष्ठा॑वरे॒ तिष्ठ॑ पर उ॒त त्वं ति॑ष्ठ मध्यमे।  
-क॑निष्ठि॒का च॒ तिष्ठ॑ति तिष्ठा॒दिद्ध॒मनि॑र्म॒ही ॥
+ति᳓ष्ठावरे ति᳓ष्ठ पर उत᳓ त्वं᳓ तिष्ठ मध्यमे ।  
+कनिष्ठिका᳓ च ति᳓ष्ठति तिष्ठाद् इ᳓द् धम᳓निर् मही᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ accent *aghnyàs*.
 That Bull, the husband of the kine, pierces the demons with his horns, Banishes famine with his eye, and hears good tidings with his ears.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शृङ्गा॑भ्यां॒ रक्ष॑ ऋष॒त्यव॑र्तिं हन्ति॒ चक्षु॑षा।  
-शृ॒णोति॑ भ॒द्रं कर्णा॑भ्यां॒ गवां॒ यः पति॑र॒घ्न्यः ॥
+शृ᳓ङ्गाभ्यां र᳓क्ष ऋषत्य् अ᳓वर्तिम् हन्ति च᳓क्षुषा ।  
+शृणो᳓ति भद्रं᳓ क᳓र्णाभ्यां ग᳓वां यः᳓ प᳓तिर् अघ्न्यः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

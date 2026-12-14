@@ -21,10 +21,10 @@ SPP's authorities read *bhūtvā amṛt-* uncombined in **c**.
 The Brahmachari, fathering Prayer, world, Waters, Viraj, Praja- pati, and Parameshthin, Lay as a germ within the Immortal's bosom, then became Indra and destroyed the demons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मचा॒री ज॒नय॒न्ब्रह्मा॒पो लो॒कं प्र॒जाप॑तिं परमे॒ष्ठिनं॑ वि॒राज॑म्।  
-गर्भो॑ भू॒त्वामृत॑स्य॒ योना॒विन्द्रो॑ ह भू॒त्वासु॑रांस्ततर्ह ॥
+ब्रह्मचारी᳓ जन᳓यन् ब्र᳓ह्मापो᳓ लोकं᳓ प्रजा᳓पतिं परमेष्ठि᳓नम् विरा᳓जम् ।  
+ग᳓र्भो भूत्वा᳓मृ᳓तस्य यो᳓नाव् इ᳓न्द्रो ह भूत्वा᳓सुरांस् ततर्ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

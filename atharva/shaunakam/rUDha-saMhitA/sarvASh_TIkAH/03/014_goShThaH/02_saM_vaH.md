@@ -30,10 +30,10 @@ beginning of **d**.
 May Aryaman pour gifts on you, and Pushan, land Brihaspati, And Indra, winner of the prize. Make ye my riches grow with me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वः॑ सृजत्वर्य॒मा सं पू॒षा सं बृह॒स्पतिः॑।  
-समिन्द्रो॒ यो ध॑नंज॒यो मयि॑ पुष्यत॒ यद्वसु॑ ॥
+सं᳓ वः सृजत्व् अर्यमा᳓ सं᳓ पूषा᳓ सं᳓ बृ᳓हस्प᳓तिः ।  
+स᳓म् इ᳓न्द्रो यो᳓ धनंजयो᳓ म᳓यि पुष्यत य᳓द् व᳓सु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

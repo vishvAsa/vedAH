@@ -13,9 +13,9 @@ title = "१० य एवापरिमिताःपुण्या"
 य ए॒वाप॑रिमिताः॒ पुण्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे ॥१०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॒वाप॑रिमिताः॒पुण्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे॥
+य᳓ एवा᳓परिमिताः पु᳓न्या लोका᳓स् ता᳓न् एव᳓ ते᳓ना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

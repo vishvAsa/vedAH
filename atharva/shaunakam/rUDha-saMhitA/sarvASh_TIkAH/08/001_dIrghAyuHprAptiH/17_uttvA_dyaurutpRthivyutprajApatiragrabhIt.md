@@ -18,10 +18,10 @@ Put after vs. 20 in Ppp., as noted above.
 The Sky hath raised thee, and the Earth, Prajapati hath raised thee up. The Plants and Herbs with Soma as their King have rescued thee from Death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त्वा॒ द्यौरुत्पृ॑थि॒व्युत्प्र॒जाप॑तिरग्रभीत्।  
-उत्त्वा॑ मृ॒त्योरोष॑धयः॒ सोम॑राज्ञीरपीपरन् ॥
+उ᳓त् त्वा द्यौ᳓र् उ᳓त् पृथिव्य् उ᳓त् प्रजा᳓पतिर् अग्रभीत् ।  
+उ᳓त् त्वा मृत्यो᳓र् ओ᳓षधयः सो᳓मराज्ञीर् अपीपरन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

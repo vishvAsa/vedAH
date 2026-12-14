@@ -23,10 +23,10 @@ fuel, and seed with sacrificial butter.
 Fuel they turned to bone, and then they set light waters in the frame. The molten butter they made seed: then the Gods entered into man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्थि॑ कृ॒त्वा स॒मिधं॒ तद॒ष्टापो॑ असादयन्।  
-रेतः॑ कृत्वाज्यं॑ दे॒वाः पुरु॑ष॒मावि॑शन् ॥
+अ᳓स्थि कृत्वा᳓ षमि᳓धं त᳓द् अष्ट᳓ आ᳓पो असादयन् ।  
+रे᳓तः कृतिवा᳓ज्यं देवाः᳓ पु᳓रुषम् आ᳓विशन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

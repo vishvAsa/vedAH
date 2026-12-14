@@ -19,10 +19,10 @@ saṁpivāmy ahaṁ pivā*.
 I drink together what I drink, even as the sea that swallows all. Drinking the life-breath of that man, we drink that man and swallow him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्पिबा॑मि॒ सं पि॑बामि समु॒द्र इ॑व संपि॒बः।  
-प्रा॒णान॒मुष्य॑ सं॒पाय॒ सं पि॑बामो अ॒मुं व॒यम् ॥
+य᳓त् पि᳓बामि सं᳓ पिबामि समुद्र᳓ इव संपिबः᳓ ।  
+प्राणा᳓न् अमु᳓ष्य संपा᳓य सं᳓ पिबामो अमुं᳓ वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

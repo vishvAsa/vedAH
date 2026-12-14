@@ -16,10 +16,10 @@ title = "०३ म्रोकानुम्रोक पुनर्वो"
 O Mroka, Anumroka, back return your arts of witchery! Back, Kimidins! let your weapon fall, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म्रोकानु॑म्रोक॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनः।  
-यस्य॒ स्थ तम॑त्त॒ यो वः॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ॥
+म्रो᳓का᳓नुम्रोक पु᳓नर् वो यन्तु यात᳓वः पु᳓नर् हेतिः᳓ किमीदिनः ।  
+य᳓स्य स्थ᳓ त᳓म् अत्त यो᳓ वो प्रा᳓हैत् त᳓म् अत्त स्वा᳓ मांसा᳓न्य् अत्त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

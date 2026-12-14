@@ -21,10 +21,10 @@ and SPP's⌋.
 Let all thy marrow, every bone, let all thy flesh, and all thy blood, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ म॒ज्जा यदस्थि॒ यन्मां॒सं यच्च॒ लोहि॑तम्।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓त् ते मज्जा᳓ य᳓द् अ᳓स्थि य᳓न् मंसं᳓ य᳓च् च लो᳓हितम् ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

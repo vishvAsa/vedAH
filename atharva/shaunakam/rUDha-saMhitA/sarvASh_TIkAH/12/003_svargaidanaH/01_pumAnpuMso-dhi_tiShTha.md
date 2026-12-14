@@ -22,10 +22,10 @@ have been prepared to the accompaniment of the first verses of xi. 1.
 Mount, male from male, the skin. Go thither: summon those whom thou lovest, one and all, to meet thee, Strong as ye were when first ye met each other, still be your strength the same in Yama's kingdom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुमा॑न्पुं॒सोऽधि॑ तिष्ठ॒ चर्मे॑हि॒ तत्र॑ ह्वयस्व यत॒मा प्रि॒या ते॑।  
-याव॑न्ता॒वग्रे॑ प्रथ॒मं स॑मे॒यथु॒स्तद्वां॒ वयो॑ यम॒राज्ये॑ समा॒नम् ॥
+पु᳓मान् पुंसो᳓ ऽधि तिष्ठ च᳓र्मेहि त᳓त्र ह्वयस्व यतमा᳓ प्रिया᳓ ते ।  
+या᳓वन्ताव् अ᳓ग्रे प्रथमं᳓ समेय᳓थुस् त᳓द् वां व᳓यो यमरा᳓ज्ये समान᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

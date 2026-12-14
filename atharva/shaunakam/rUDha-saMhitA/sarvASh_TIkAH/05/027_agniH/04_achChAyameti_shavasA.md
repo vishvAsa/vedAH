@@ -153,9 +153,9 @@ count 11 + 9 + 8: 11 + 14 = 53, mechanically a *bhurig atijagatī*.
 Hither he comes with power and fatness also, the luminous,. implored with adoration.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अच्छा॒यमे॑ति॒ शव॑सा घृ॒ता चि॒दीडा॑नो॒ वह्नि॒र्नम॑सा ॥
+अ᳓छाय᳓म् एति श᳓वसा घृता᳓ चिद् ई᳓दानो व᳓ह्निर् न᳓मसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

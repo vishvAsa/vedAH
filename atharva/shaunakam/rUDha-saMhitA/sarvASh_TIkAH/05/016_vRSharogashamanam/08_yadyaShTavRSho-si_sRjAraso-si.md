@@ -16,9 +16,9 @@ title = "०८ यद्यष्टवृषोऽसि सृजारसो
 यद्य॑ष्टवृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्य॑ष्टवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓द्य् अष्टवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

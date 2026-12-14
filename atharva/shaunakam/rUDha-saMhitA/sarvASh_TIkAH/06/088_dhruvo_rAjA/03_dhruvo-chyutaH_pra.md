@@ -22,10 +22,10 @@ of **b**. The last pāda is *jagatī*. The comm. renders *kalpatām* by
 Firm, never to be shaken, crush thy foemen, under thy feet lay those who strive against thee. One-minded, true to thee be all the regions: faithful to thee, the firm, be this assembly!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वोऽच्यु॑तः॒ प्र मृ॑णीहि॒ शत्रू॑न्छत्रूय॒तोऽध॑रान्पादयस्व।  
-सर्वा॒ दिशः॒ संम॑नसः स॒ध्रीची॑र्ध्रु॒वाय॑ ते॒ समि॑तिः कल्पतामि॒ह ॥
+ध्रुवो᳓ ऽच्युतः प्र᳓ मृणीहि श᳓त्रून् छत्रूयतो᳓ ऽधरान् पादयस्व ।  
+स᳓र्वा दि᳓शः सं᳓मनसः सध्री᳓चीर् ध्रुवा᳓य ते स᳓मितिः कल्पताम् इह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

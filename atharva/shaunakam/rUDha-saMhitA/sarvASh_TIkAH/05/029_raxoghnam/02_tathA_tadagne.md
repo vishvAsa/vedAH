@@ -27,10 +27,10 @@ for *‘sya yatamo:* cf. 4 **c**.⌋
 Accordant with all Gods, O Jatavedas Agni, perform this work as we beseech thee, That this defence of his may fall, whoever hath caused us pain, whoever hath consumed us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तथा॒ तद॑ग्ने कृणु जातवेदो॒ विश्वे॑भिर्दे॒वैः स॒ह सं॑विदा॒नः।  
-यो नो॑ दि॒देव॑ यत॒मो ज॒घास॒ यथा॒ सो अ॒स्य प॑रि॒धिष्पता॑ति ॥
+त᳓था त᳓द् अग्ने कृणु जातवेदो वि᳓श्वेभिर् देवैः᳓ सह᳓ संविदानः᳓ ।  
+यो᳓ नो दिदे᳓व यतमो᳓ जघा᳓स य᳓था सो᳓ अस्य᳓ परिधि᳓ष् प᳓ताति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -29,10 +29,10 @@ anything beyond that (*enā́*, substantive pronoun) which is beyond
 O self-dependent Varuna, wise director, thou knowest verily all generations. What is, unerring one! beyond this region? What more remote than that which is most distant?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं ह्य१॒॑ङ्ग व॑रुण स्वधाव॒न्विश्वा॒ वेत्थ॒ जनि॑मा सुप्रणीते।  
-किं रज॑स ए॒ना प॒रो अ॒न्यद॑स्त्ये॒ना किं परे॒णाव॑रममुर ॥
+त्वं᳓ ह्य् अ᳙ङ्ग᳓ वरुण स्वधावन् वि᳓श्वा वे᳓त्थ ज᳓निम सुप्रणीते ।  
+किं᳓ र᳓जस एना᳓ परो᳓ अन्य᳓द् अस्त्य् एना᳓ किं᳓ प᳓रेणा᳓वरम् अमुर ॥
 </details>
 
 <details><summary>पदपाठः</summary>

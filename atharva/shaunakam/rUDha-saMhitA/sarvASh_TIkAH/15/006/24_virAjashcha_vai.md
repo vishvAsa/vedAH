@@ -15,9 +15,9 @@ become the dear abode who knoweth thus.
 He who, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒राज॑श्च॒ वै ससर्वे॑षां च दे॒वानां॒ सर्वा॑सां च दे॒वता॑नां प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑॥
+विरा᳓जश् च वै᳓ स᳓ स᳓र्वेषां च देवा᳓नां स᳓र्वासां च देव᳓तानां प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

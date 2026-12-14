@@ -26,10 +26,10 @@ verse (10 + 10: 12 + 11 = 43) is ill-defined as a mere *triṣṭubh*.
 With butter, in his hall v4here fire is burning, perform that sacri- fice which quells the goblins. Burn from afar against the demons Agni! Afflict not in thy fury us who praise thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न्तर्दा॒वे जु॑हु॒ता स्वे॒३॒॑तद्या॑तुधान॒क्षय॑णं घृ॒तेन॑।  
-आ॒राद्रक्षां॑सि॒ प्रति॑ दह॒ त्वम॑ग्ने॒ न नो॑ गृ॒हाणा॒मुप॑ तीतपासि ॥
+अन्तर्दावे᳓ जुहुत स्व् ए᳙त᳓द् यातुधानक्ष᳓यणं घृते᳓न ।  
+आरा᳓द् र᳓क्षांसि प्र᳓ति दह त्व᳓म् अग्ने न᳓ नो गृहा᳓णाम् उ᳓प तीतपासि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

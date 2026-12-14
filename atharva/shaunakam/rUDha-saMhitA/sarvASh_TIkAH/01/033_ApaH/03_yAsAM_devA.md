@@ -22,10 +22,10 @@ MP. substitutes *níviṣṭās* for *bhavantī* in **b**. The comm. renders
 Whom the Gods make their beverage in heaven, they who wax manifold in air's mid-region, They who took Agni as a germ, fair-coloured,--those Waters bring felicity and bless us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यासां॑ दे॒वा दि॒वि कृ॒ण्वन्ति॑ भ॒क्षं या अ॒न्तरि॑क्षे बहु॒धा भ॑वन्ति।  
-या अ॒ग्निं गर्भं॑ दधि॒रे सु॒वर्णा॒स्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ॥
+या᳓सां देवा᳓ दिवि᳓ कृण्व᳓न्ति भक्षं᳓ या᳓ अन्त᳓रिक्षे बहुधा᳓ भवन्ति ।  
+या᳓ अग्निं᳓ ग᳓र्भं दधिरे᳓ सुव᳓र्णास् ता᳓ न आ᳓पः शं᳓ स्योना᳓ भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

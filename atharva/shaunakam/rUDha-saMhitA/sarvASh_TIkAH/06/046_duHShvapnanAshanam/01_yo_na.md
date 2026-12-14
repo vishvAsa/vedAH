@@ -27,10 +27,10 @@ have been preferred.
 Thou, neither quick nor dead, O Sleep, art fraught with Amrit of the Gods. Thy name is Araru: thy sire is Yama; Varunani bare thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो न जी॒वोऽसि॒ न मृ॒तो दे॒वाना॑ममृतग॒र्भो᳡ऽसि॑ स्वप्न।  
-व॑रुणा॒नी ते॑ मा॒ता य॒मः पि॒ताररु॒र्नामा॑सि ॥
+यो᳓ न᳓ जीवो᳓ ऽसि न᳓ मृतो᳓ देवा᳓नाम् अमृतगर्भो᳓ ऽसि स्वप्न ।  
+वरुणानी᳓ ते माता᳓ यमः᳓ पिता᳓र᳓रुर् ना᳓मासि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

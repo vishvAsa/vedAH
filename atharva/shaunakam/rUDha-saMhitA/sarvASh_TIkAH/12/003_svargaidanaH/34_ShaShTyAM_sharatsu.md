@@ -27,10 +27,10 @@ setting down of the rice-dish westward from the fire.
 In sixty autumns may the Treasure-Guardian seek to gain heavenly light by cooked oblation. On this may sons and fathers live dependent. Send thou this mess to Fire that leads to heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ष॒ष्ट्यां श॒रत्सु॑ निधि॒पा अ॒भी᳡च्छा॒त्स्वः᳡ प॒क्वेना॒भ्य᳡श्नवातै।  
-उपै॑नं जीवान्पि॒तर॑श्च पु॒त्रा ए॒तं स्व॒र्गं ग॑म॒यान्त॑म॒ग्नेः ॥
+षष्ट्यां᳓ शर᳓त्सु निधिपा᳓ अभी᳓छात् स्वः᳙ पक्वे᳓नाभ्य् अ᳙श्नवातै ।  
+उ᳓पैनं जीवान् पित᳓रश् च पुत्रा᳓ एतं᳓ स्वर्गं᳓ गमया᳓न्तम् अग्नेः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

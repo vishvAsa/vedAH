@@ -20,10 +20,10 @@ instead of *vṛkṣān* in **b**; also it has in **c** *-tnāṅs tvam* for
 As Agni and the wind devour the trees, the sovrans of the wood, Even so devour my rivals, born before me and born after. Let the Varana protect thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वात॑श्चा॒ग्निश्च॑ वृ॒क्षान्प्सा॒तो वन॒स्पती॑न्।  
-ए॒वा स॒पत्ना॑न्मे प्साहि॒ पूर्वा॑ञ्जा॒ताँ उ॒ताप॑रान्वर॒णस्त्वा॒भि र॑क्षतु ॥
+य᳓था वा᳓तश् चाग्नि᳓श् च वृक्षा᳓न् प्सातो᳓ व᳓नस्प᳓तीन् ।  
+एवा᳓ सप᳓त्नान् मे प्साहि पू᳓र्वान् जाताँ᳓ उता᳓परान् वरण᳓स् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

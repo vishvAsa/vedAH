@@ -27,10 +27,10 @@ definition of the Anukr. is not very successful.
 Thou fain for glory, an imperial ruler, hast won dominion over men, O Indra, Of these celestial tribes be thou the sovran: long-lasting be thy sway and undecaying!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्राधिरा॒जः श्र॑व॒स्युस्त्वं भू॑र॒भिभू॑ति॒र्जना॑नाम्।  
-त्वं दैवी॑र्विश इ॒मा वि रा॒जायु॑ष्मत्क्ष॒त्रम॒जरं॑ ते अस्तु ॥
+त्व᳓म् इन्द्राधिराजः᳓ श्रवस्यु᳓स् त्वं᳓ भूर् अभि᳓भूतिर् ज᳓नानाम् ।  
+त्वं᳓ दै᳓वीर् विश इमा᳓ वि᳓ राजा᳓युष्मत् क्षत्र᳓म् अज᳓रं ते अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

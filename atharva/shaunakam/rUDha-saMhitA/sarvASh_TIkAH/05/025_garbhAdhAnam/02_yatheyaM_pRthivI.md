@@ -23,10 +23,10 @@ AGS. i. 14. 3: see Stenzler's translation, p. 36), and in MP. (⌊i. 12.
 Even as this broad earth received the germ of all the things that be, Thus within thee I lay the germ. I call thee, Earth, to strengthen it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒यं पृ॑थि॒वी म॒ही भू॒तानां॒ गर्भ॑माद॒धे।  
-ए॒वा द॑धामि ते॒ गर्भं॒ तस्मै॒ त्वामव॑से हुवे ॥
+य᳓थेयं᳓ पृथिवी᳓ मही᳓ भूता᳓नां ग᳓र्भम् आदधे᳓ ।  
+एवा᳓ दधामि ते ग᳓र्भं त᳓स्मै त्वा᳓म् अ᳓वसे हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

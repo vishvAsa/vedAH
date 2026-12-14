@@ -31,10 +31,10 @@ elsewhere.
 Though he be far away, let the red horses bring Indra, bring the sage to us and friendship, Since with Sautramani Gods for him o'erpower Gayatri, Brihati, and hymn of praises.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दू॒रे चि॒त्सन्त॑मरु॒षास॒ इन्द्र॒मा च्या॑वयन्तु स॒ख्याय॒ विप्र॑म्।  
-यद्गा॑य॒त्रीं बृ॑ह॒तीम॒र्कम॑स्मै सौत्राम॒ण्या दधृ॑षन्त दे॒वाः ॥
+दूरे᳓ चित् स᳓न्तम् अरुषा᳓स इ᳓न्द्रम् आ᳓ च्यावयन्तु सख्या᳓य वि᳓प्रम् ।  
+य᳓द् गायत्रीं᳓ बृहती᳓म् अर्क᳓म् अस्मै सौत्रामण्या᳓ द᳓धृषन्त देवाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -28,10 +28,10 @@ also as the fourth pāda of our vs. 10⌋.
 Whatever robber comes to-day, mischievous mortal enemy. Let Night go forth, encounter him, and smite away his neck and head;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒द्य स्ते॒न आय॑त्यघा॒युर्मर्त्यो॑ रि॒पुः।  
-रात्री॒ तस्य॑ प्र॒तीत्य॒ प्र ग्री॒वाः प्र शिरो॑ हनत् ॥
+यो᳓ अद्य᳓ स्तेन᳓ आ᳓यत्य् अघायु᳓र् म᳓र्त्यो रिपुः᳓ ।  
+रा᳓त्री त᳓स्य प्रती᳓त्य प्र᳓ ग्रीवाः᳓ प्र᳓ शि᳓रो हनत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

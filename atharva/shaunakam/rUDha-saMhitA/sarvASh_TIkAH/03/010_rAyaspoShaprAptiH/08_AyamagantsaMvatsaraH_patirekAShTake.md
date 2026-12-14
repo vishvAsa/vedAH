@@ -21,10 +21,10 @@ with his former explanation.
 This Year hath come to us, thy lord and consort, O Ekashtaka. Vouchsafe us children long to live, bless us with increase of our wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयम॑गन्त्संवत्स॒रः पति॑रेकाष्टके॒ तव॑।  
-सा न॒ आयु॑ष्मतीं प्र॒जां रा॒यस्पोषे॑ण॒ सं सृ॑ज ॥
+आ᳓य᳓म् अगन्त् संवत्सरः᳓ प᳓तिर् एकाष्टके त᳓व ।  
+सा᳓ न आ᳓युष्मतीं प्रजां᳓ राय᳓स् पो᳓षेण सं᳓ सृज ॥
 </details>
 
 <details><summary>पदपाठः</summary>

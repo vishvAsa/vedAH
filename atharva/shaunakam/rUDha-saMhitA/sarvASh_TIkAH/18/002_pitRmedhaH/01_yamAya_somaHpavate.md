@@ -26,10 +26,10 @@ ceremony: for details, see my note to xviii. 1. 49.⌋
 For Yama Soma juice flows clear, to Yama is oblation paid. To Yama sacrifice prepared, and heralded by Agni, goes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒माय॒ सोमः॑पवते य॒माय॑ क्रियते ह॒विः।  
-य॒मं ह॑ य॒ज्ञो ग॑च्छत्य॒ग्निदू॑तो॒ अरं॑कृतः ॥
+यमा᳓य सो᳓मः पवते यमा᳓य क्रियते हविः᳓ ।  
+यमं᳓ ह यज्ञो᳓ गछत्य् अग्नि᳓दूतो अ᳓रंकृतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

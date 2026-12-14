@@ -17,10 +17,10 @@ that treasure, which, O gods, ye defend, who at present knoweth?
 Whose secret treasure evermore the three-and thirty Gods protect? Who knoweth now the treasure which, O Deities ye watch and guard?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ त्रय॑स्त्रिंशद्दे॒वा नि॒धिं रक्ष॑न्ति सर्व॒दा।  
-नि॒धिं तम॒द्य को वे॑द॒ यं दे॑वा अभि॒रक्ष॑थ ॥
+य᳓स्य त्र᳓यस्त्रिंशद् देवा᳓ निधिं᳓ र᳓क्षन्ति सर्वदा᳓ ।  
+निधिं᳓ त᳓म् अद्य᳓ को᳓ वेद यं᳓ देवा अभिर᳓क्षथ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

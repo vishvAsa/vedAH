@@ -27,10 +27,10 @@ of two *pada*-mss.
 First, before all, the strong-winged Bird was born;; thou wast the gall thereof. Conquered in fight, the Asuri took then the shape and form of plants.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑प॒र्णो जा॒तः प्र॑थ॒मस्तस्य॒ त्वं पि॒त्तमा॑सिथ।  
-तदा॑सु॒री यु॒धा जि॒ता रू॒पं च॑क्रे॒ वन॒स्पती॑न् ॥
+सुपर्णो᳓ जातः᳓ प्रथम᳓स् त᳓स्य त्वं᳓ पित्त᳓म् आसिथ ।  
+त᳓द् आसुरी᳓ युधा᳓ जिता᳓ रूपं᳓ चक्रे व᳓नस्प᳓तीन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

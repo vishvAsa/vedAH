@@ -22,10 +22,10 @@ and ⌊reads and⌋ combines at the end ⌊*suryaṁ*⌋ *devā ’janayan*.
 Fire they endow with vital breath, Wind is compact, with vital breath: With vital breath the Gods produced the Sun whose face turn every way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णेना॒ग्निं सं सृ॑जति॒ वातः॑ प्रा॒णेन॒ संहि॑तः।  
-प्रा॒णेन॑ वि॒श्वतो॑मुखं॒ सूर्यं॑ दे॒वा अ॑जनयन् ॥
+प्राने᳓नाग्निं᳓ सं᳓ सृजति वा᳓तः प्राणे᳓न सं᳓हितः ।  
+प्राणे᳓न विश्व᳓तोमुखं सु᳓र्यं देवा᳓ अजनयन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

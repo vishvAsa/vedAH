@@ -23,10 +23,10 @@ under the *śa* of *śatám*.⌋
 Move both together; do not leave the body. Let both the breathings stay for thee united. Waxing in strength live thou a hundred autumns. Thy noblest guardian and thy lord is Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं क्रा॑मतं॒ मा ज॑हीतं॒ शरी॑रं प्राणापा॒नौ ते॑ स॒युजा॑वि॒ह स्ता॑म्।  
-श॒तं जी॑व श॒रदो॒ वर्ध॑मानो॒ऽग्निष्टे॑ गो॒पा अ॑धि॒पा वसि॑ष्ठः ॥
+सं᳓ क्रामतं मा᳓ जहीतं श᳓रीरं प्राणापानौ᳓ ते सयु᳓जाव् इह᳓ स्ताम् ।  
+शतं᳓ जीव शर᳓दो व᳓र्धमानो ऽग्नि᳓ष् टे गोपा᳓ अधिपा᳓ व᳓सिष्ठः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

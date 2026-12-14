@@ -25,10 +25,10 @@ Weber's note.⌋
 The Parna-Charm hath come to me for great security from ill. That I may be exalted, yea, above the wealth of Aryaman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ मा॑रुक्षत्पर्णम॒णिर्म॒ह्या अ॑रिष्ट॒तात॑ये।  
-यथा॒हमु॑त्त॒रोऽसा॑न्यर्य॒म्ण उ॒त सं॒विदः॑ ॥
+आ᳓ मारुक्षत् पर्णमणि᳓र् मह्या᳓ अरिष्टता᳓तये ।  
+य᳓थाह᳓म् उत्तरो᳓ ऽसान्य् अर्यम्ण᳓ उत᳓ संवि᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

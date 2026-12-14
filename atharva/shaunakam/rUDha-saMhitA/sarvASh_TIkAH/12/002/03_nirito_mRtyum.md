@@ -31,10 +31,10 @@ reading is *adhy agne kravyād aṁ yakṣmas taṁ te pra suvāmaḥ*.⌋
 Death and Misfortune we expel, Malignity we drive away. O Agni, thou who eatest not the corpse, eat him who hateth us: him whom we hate we send to thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निरि॒तो मृ॒त्युं निरृ॑तिं॒ निररा॑तिमजामसि।  
-यो नो॒ द्वेष्टि॒ तम॑द्ध्यग्ने अक्रव्या॒द्यमु॑ द्वि॒ष्मस्तमु॑ ते॒ प्र सु॑वामसि ॥
+नि᳓र् इतो᳓ मृत्युं᳓ नि᳓रृतिं नि᳓र् अ᳓रातिम् अजामसि ।  
+यो᳓ नो द्वे᳓ष्टि त᳓म् अद्ध्य् अग्ने अक्रव्याद् य᳓म् उ द्विष्म᳓स् त᳓म् उ ते प्र᳓ सुवामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

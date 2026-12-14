@@ -19,10 +19,10 @@ note, p. 1 53.⌋
 O Jatavedas, southward sacrificers as foes assail us from the southern quarter. May they, turned back, be pained for harming Yama. I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये द॑क्षिण॒तो जुह्व॑ति जातवेदो॒ दक्षि॑णाया दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-य॒ममृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान् प्रतिस॒रेण॑ हन्मि ॥
+ये᳓ दक्षिणतो᳓ जु᳓ह्वति जातवेदो द᳓क्षिणाया दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+यमं᳓ ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एना प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

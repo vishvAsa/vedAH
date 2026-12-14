@@ -23,10 +23,10 @@ compare xii. i. 6 **b**. The verse as a *prastārapan̄kti* (11 + 12: 8 +
 Grass-covered, clad with straw, the house, like Night, gives rest to man and beast. Thou standest, built upon the earth, like a she-elephant, borne on feet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृणै॒रावृ॑ता पल॒दान्वसा॑ना॒ रात्री॑व॒ शाला॒ जग॑तो नि॒वेश॑नी।  
-मि॒ता पृ॑थि॒व्यां ति॑ष्ठसि ह॒स्तिनी॑व प॒द्वती॑ ॥
+तृ᳓णैर् आ᳓वृता पलदा᳓न् व᳓साना रा᳓त्रीव शा᳓ला ज᳓गतो निवे᳓शनी ।  
+मिता᳓ पृथिव्यां᳓ तिष्ठसि हस्ति᳓नीव पद्व᳓ती ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

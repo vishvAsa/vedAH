@@ -21,10 +21,10 @@ connoting one's fellows (*sahajāta*)."
 All curses of a rival, each curse of a female relative, Curse uttered by an augry priest, all these we tread beneath our feet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॑ साप॒त्नः श॒पथो॑ जा॒म्याः श॒पथ॑श्च॒ यः।  
-ब्र॒ह्मा यन्म॑न्यु॒तः शपा॒त्सर्वं॒ तन्नो॑ अधस्प॒दम् ॥
+य᳓श् च सापत्नः᳓ शप᳓थो जाम्याः᳓ शप᳓थश् च यः᳓ ।  
+ब्रह्मा᳓ य᳓न् मन्युतः᳓ श᳓पात् स᳓र्वं त᳓न् नो अधस्पद᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

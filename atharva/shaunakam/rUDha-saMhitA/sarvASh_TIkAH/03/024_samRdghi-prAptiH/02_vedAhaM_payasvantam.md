@@ -24,10 +24,10 @@ that is *nicṛt* ⌊read *táṁ-taṁ?⌋.*
 Him who is rich in milk I know. Abundant hath he made our corn. The God whose name is Gatherer, him we invoke who dwelleth in his house who sacrifices not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेदा॒हं पय॑स्वन्तं च॒कार॑ धा॒न्यं॑ ब॒हु।  
-सं॒भृत्वा॒ नाम॒ यो दे॒वस्तं व॒यं ह॑वामहे॒ योयो॒ अय॑ज्वनो गृ॒हे ॥
+वे᳓दाहं᳓ प᳓यस्वन्तं चका᳓र धान्य᳙म् बहु᳓ ।  
+संभृ᳓त्वा ना᳓म यो᳓ देव᳓स् तं᳓ वयं᳓ हवामहे यो᳓यो अ᳓यज्वनो गृहे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

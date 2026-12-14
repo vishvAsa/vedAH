@@ -17,9 +17,9 @@ quarter
 He who hath this knowledge becomes the beloved home of Yajnayajniya,Vamadevya, Sacrifice, Sacrificer, and sacrificial victims.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॑ज्ञाय॒ज्ञिय॑स्य च॒ वै स वा॑मदे॒व्यस्य॑ च य॒ज्ञस्य॑ च॒ यज॑मानस्य च पशू॒नांच॑ प्रि॒यं धाम॑ भवति॒ तस्य॒ दक्षि॑णायां दिशि ॥
+यज्ञायज्ञि᳓यस्य च वै᳓ स᳓ वामदेव्य᳓स्य च यज्ञ᳓स्य च य᳓जमानस्य च पशूनां᳓ च प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द । त᳓स्य द᳓क्षिणायां दिशि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

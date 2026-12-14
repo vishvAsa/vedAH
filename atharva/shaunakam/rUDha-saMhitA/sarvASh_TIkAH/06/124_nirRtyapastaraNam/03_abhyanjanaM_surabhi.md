@@ -24,10 +24,10 @@ Anukr. says *aṣṭariṅśo dvādaśaḥ*.
 It is a fragrant ointment, happy fortune, sheen all of gold, yea, purified from blemish. Spread over us are all purifications. Death and Malignity shall not subdue us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भ्यञ्ज॑नं सुर॒भि सा समृ॑द्धि॒र्हिर॑ण्यं॒ वर्च॒स्तदु॑ पू॒त्रिम॑मे॒व।  
-सर्वा॑ प॒वित्रा॒ वित॒ताध्य॒स्मत्तन्मा ता॑री॒न्निरृ॑ति॒र्मो अरा॑तिः ॥
+अभ्य᳓ञ्जनं सुरभि᳓ सा᳓ स᳓मृद्धिर् हि᳓रण्यं व᳓र्चस् त᳓द् उ पूत्रि᳓मम् एव᳓ ।  
+स᳓र्वा पवि᳓त्रा वि᳓तता᳓ध्य् अस्म᳓त् त᳓न् मा᳓ तारीन् नि᳓रृतिर् मो᳓ अ᳓रातिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

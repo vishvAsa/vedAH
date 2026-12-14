@@ -34,10 +34,10 @@ the two masculine nouns in the double comparison.
 Thou art the chief of all the plants, even as a bull among the beasts. A tiger of the beasts of prey. Him whom we sought for have we found, him lying near in wait for us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त॒मो अ॒स्योष॑धीनामन॒ड्वाञ्जग॑तामिव व्या॒घ्रः श्वप॑दामिव।  
-यमैच्छा॒मावि॑दाम॒ तं प्र॑ति॒स्पाश॑न॒मन्ति॑तम् ॥
+उत्तमो᳓ अस्य् ओ᳓षधीनाम् अनड्वा᳓न् ज᳓गताम् इव व्याघ्रः᳓ श्व᳓पदाम् इव ।  
+य᳓म् ऐ᳓छामा᳓विदाम तं᳓ प्रतिस्पा᳓शनम् अ᳓न्तितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ einführend'; Weber, 'train' and 'hand-maid.'
 Raibhi was her dear bridal friend, and Narasatisi led her home. Lovely to see was Surya's robe: by Gatha beautified she moves
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रैभ्या॑सीदनु॒देयी॑ नाराशं॒सी न्योच॑नी।  
-सू॒र्याया॑ भ॒द्रमिद्वासो॒ गाथ॑यति॒परि॑ष्कृता ॥
+रै᳓भ्य् आसीद् अनुदे᳓यी नाराशंसी᳓ न्यो᳓चनी ।  
+सुर्या᳓या भद्र᳓म् इ᳓द् वा᳓सो गा᳓थयति प᳓रिष्कृता ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

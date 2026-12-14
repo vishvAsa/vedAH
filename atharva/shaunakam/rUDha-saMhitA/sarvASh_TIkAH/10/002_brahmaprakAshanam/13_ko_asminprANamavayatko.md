@@ -18,10 +18,10 @@ Ppp. reads *adadhāt* for *avayat* in **a**, and again *pāuruṣe*.
 Who wove the vital air in him, who filled him with the down- ward breath? What God bestowed on Purusha the general pervading air?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मिन्प्रा॒णम॑वय॒त्को अ॑पा॒नं व्या॒नमु॑।  
-स॑मा॒नम॑स्मि॒न्को दे॒वोऽधि॑ शिश्राय॒ पूरु॑षे ॥
+को᳓ अस्मिन् प्राणं᳓ अवयत् को᳓ अपानं᳓ व्यान᳓म् उ ।  
+समान᳓म् अस्मिन् को᳓ देवो᳓ ऽधि शिश्राय पु᳓रुषे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

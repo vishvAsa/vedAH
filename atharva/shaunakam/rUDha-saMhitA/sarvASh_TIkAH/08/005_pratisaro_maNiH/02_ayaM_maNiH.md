@@ -19,10 +19,10 @@ Ppp. reads *etu* in **c**.
 This Charm, foe-slayer, served by many heroes, strong, power- ful, victorious, and mighty, goes bravely forth to meet and ruin witchcraft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं म॒णिः स॑पत्न॒हा सु॒वीरः॒ सह॑स्वान्वा॒जी सह॑मान उ॒ग्रः।  
-प्र॒त्यक्कृ॒त्या दू॒षय॑न्नेति वी॒रः ॥
+अयं᳓ मणिः᳓ सपत्नहा᳓ सुवी᳓रः स᳓हस्वान् वाजी᳓ स᳓हमान उग्रः᳓ ।  
+प्रत्य᳓क् कृत्या᳓ दूष᳓यन्न् एति वीरः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

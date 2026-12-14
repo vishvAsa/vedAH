@@ -20,10 +20,10 @@ identical with 7. 26 **a, b** above.
 Enjoyments, pleasures, and delights, gladness, and rapturous ecstasies. Laughter and merriment and dance entered the body as a home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑न॒न्दा मोदाः॑ प्र॒मुदो॑ऽभिमोद॒मुद॑श्च॒ ये।  
-ह॒सो न॑रिष्टा नृ॒त्तानि॒ शरी॑र॒मनु॒ प्रावि॑शन् ॥
+आनन्दा᳓ मो᳓दाः प्रमु᳓दो ऽभिमोदमु᳓दश् च ये᳓ ।  
+हसो᳓ नरिष्टा नृत्ता᳓नि श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

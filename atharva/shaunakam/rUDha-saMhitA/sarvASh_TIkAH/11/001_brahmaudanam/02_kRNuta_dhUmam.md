@@ -35,10 +35,10 @@ reduced by Ppp. to one.⌋
 Raise, as I bid, the smoke, my strong companions, lovers of free- dom from deceit and malice! Victor in fight heroic, here is Agni by whom the Gods subdued the hostile demons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॑णु॒त धू॒मं वृ॑षणः सखा॒योऽद्रो॑घाविता॒ वाच॒मच्छ॑।  
-अ॒यम॒ग्निः पृ॑तना॒षाट् सु॒वीरो॒ येन॑ दे॒वा अस॑हन्त॒ दस्यू॑न् ॥
+कृणुत᳓ धूमं᳓ वृषणः सखायो᳓ ऽद्रोघाविता वा᳓चम् अ᳓छ ।  
+अय᳓म् अग्निः᳓ पृतनाषा᳓त् सुवी᳓रो ये᳓न देवा᳓ अ᳓सहन्त द᳓स्यून् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -30,10 +30,10 @@ of *yājñā* verses in the ceremony. \*⌊In fact Ludwig does render
 Let the warm drink approach you with its Hotar-priest: let the Adhvaryu come to you with store of milk. Come, O ye Asvins, taste the meath that hath been drained, drink of the milk provided by this radiant cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒प्तो वां॑ घ॒र्मो न॑क्षतु॒ स्वहो॑ता॒ प्र वा॑मध्व॒र्युश्च॑रतु॒ पय॑स्वान्।  
-मधो॑र्दु॒ग्धस्या॑श्विना त॒नाया॑ वी॒तं पा॒तं पय॑स उस्रियायाः ॥
+तप्तो᳓ वां घर्मो᳓ नक्षतु स्व᳓होता प्र᳓ वाम् अध्वर्यु᳓श् चरतु प᳓यस्वान् ।  
+म᳓धोर् दुग्ध᳓स्याश्विना तना᳓या वीतं᳓ पातं᳓ प᳓यस उस्रियायाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

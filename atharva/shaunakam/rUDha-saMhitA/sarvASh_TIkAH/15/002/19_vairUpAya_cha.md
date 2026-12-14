@@ -15,9 +15,9 @@ revileth a thus-knowing Vrātya;
 He who reviles the Vratya possessing this knowledge is alienated from Vairupa and Vairaja, the Waters and Varuna the King.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑रू॒पाय॑ च॒ वैस वै॑रा॒जाय॑ चा॒द्भ्यश्च॒ वरु॑णाय च॒ राज्ञ॒ आ वृ॑श्चते॒ य ए॒वं वि॒द्वांसं॒व्रात्य॑मुप॒वद॑ति ॥
+वैरूपा᳓य च वै᳓ स᳓ वैराजा᳓य चाद्भ्य᳓श् च व᳓रुणाय च रा᳓ज्ञ आ᳓ वृश्चते य᳓ एवं᳓ विद्वां᳓सं व्रा᳓त्यम् उपव᳓दति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

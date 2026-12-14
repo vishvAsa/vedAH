@@ -18,9 +18,9 @@ Parts of this verse are quoted as examples under Prāt. ii. 21, 24; iii.
 Agni is he, and Siirya, he is verily Mahayama.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो अ॒ग्निः स उ॒ सूर्यः॒ स उ॑ ए॒व म॑हाय॒मः ॥
+सो᳓ अग्निः᳓ स᳓ उ सू᳓र्यः स᳓ उ एव᳓ महायमः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -13,9 +13,9 @@ title = "३४ तां द्विमूर्धार्त्व्यो
 तां द्विमू॑र्धा॒र्त्व्योऽधो॒क् तां मा॒यामे॒वाधो॑क्॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां द्विमू॑र्धा॒र्त्व्यो᳡धो॒क्तां मा॒यामे॒वाधो॑क्।
+तां᳓ द्वि᳓मूर्धार्त्व्यो᳙ ऽधोक् तां᳓ माया᳓म् एवा᳓धोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -31,10 +31,10 @@ yasya.*
 Our friend be that Celestial Grace, Indra and Bhaga be our friends, and Savitar with splendid Wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सखा॒साव॒स्मभ्य॑मस्तु रा॒तिः सखेन्द्रो॒ भगः॑।  
-स॑वि॒ता चि॒त्ररा॑धाः ॥
+स᳓खासा᳓व् अस्म᳓भ्यम् अस्तु रातिः᳓ स᳓खे᳓न्द्रो भ᳓गः ।  
+सविता᳓ चित्र᳓राधाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

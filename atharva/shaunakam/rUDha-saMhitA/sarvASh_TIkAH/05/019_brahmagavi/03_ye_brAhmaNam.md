@@ -19,10 +19,10 @@ our text *īṣiré* at the end (an accent-sign, lost under *ṣi*).
 If men have spat upon, or shot their rheum upon a Brahman, they. Sit in the middle of a stream running with blood, devouring hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ब्रा॑ह्म॒णं प्र॒त्यष्ठी॑व॒न्ये वा॑स्मिञ्छु॒ल्कमी॑षि॒रे।  
-अ॒स्नस्ते॒ मध्ये॑ कु॒ल्यायाः॒ केशा॒न्खाद॑न्त आसते ॥
+ये᳓ ब्राह्मणं᳓ प्रत्य᳓ष्ठीवन् ये᳓ वास्मिञ् छुल्क᳓म् ईषिरे᳓ ।  
+अस्न᳓स् ते म᳓ध्ये कुल्या᳓याः के᳓शान् खा᳓दन्त आसते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -28,10 +28,10 @@ Here ends also the seventh *prapāṭhaka*.
 Make that Pisacha visible, the fiend who flies in middle air, The fiend who glides across the sky, and him who deems the earth his help.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒न्तरि॑क्षेण॒ पत॑ति॒ दिवं॒ यश्चा॑ति॒सर्प॑ति।  
-भूमिं॒ यो मन्य॑ते ना॒थं तं पि॑शा॒चं प्र द॑र्शय ॥
+यो᳓ अन्त᳓रिक्षेण प᳓तति दि᳓वम् य᳓श् च अतिस᳓र्पति ।  
+भू᳓मिं यो᳓ म᳓न्यते नाथं᳓ तं᳓ पिशाच᳓म् प्र᳓ दर्शय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

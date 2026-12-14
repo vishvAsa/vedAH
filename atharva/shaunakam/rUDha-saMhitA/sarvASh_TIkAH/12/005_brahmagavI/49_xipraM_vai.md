@@ -17,9 +17,9 @@ Ppp. reads, after *vāstuṣu*, *gan̄gānaṁ kurvate ‘pa vṛṣāt*.
 Quickly the wolves are howling in the habitation where he lived:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षि॒प्रं वै तस्य॒ वास्तु॑षु॒ वृकाः॑ कुर्वत ऐल॒बम् ॥
+क्षिप्रं᳓ वै᳓ त᳓स्य वा᳓स्तुषु वृ᳓काः कुर्वत ऐलब᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

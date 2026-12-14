@@ -24,10 +24,10 @@ and especially the note to XV. 5. 7.⌋
 Bhaga hath formed the four legs of the litter, wrought the four pieces that compose the frame-work. Tvashtar hath decked the straps that go across it, May it be blest, and bring us happy fortune.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॑स्ततक्षच॒तुरः॒ पादा॒न्भग॑स्ततक्ष च॒त्वार्युष्प॑लानि।  
-त्वष्टा॑ पिपेश मध्य॒तोऽनु॒वर्ध्रा॒न्त्सा नो॑ अस्तु सुमङ्ग॒ली ॥
+भ᳓गस् ततक्ष चतु᳓रः पा᳓दान् भ᳓गस् ततक्ष चत्वा᳓र्य् उ᳓ष्पलानि ।  
+त्व᳓ष्टा पिपेश मध्यतो᳓ ऽनु व᳓र्ध्रान्त् सा᳓ नो अस्तु सुमङ्गली᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

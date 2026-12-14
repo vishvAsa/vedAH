@@ -23,10 +23,10 @@ defined by the Anukr. ⌊which seems to scan as 11 + 9: 9 + 11⌋.
 She who with voice upraised in constant clamour, mighty, life- giving, goes unto her function, Bellowing to the heated three libations, suckles with streams of milk, and still is lowing.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॒ङ्करि॑क्रती बृह॒ती व॑यो॒धा उ॒च्चैर्घो॑षा॒भ्येति॒ या व्र॒तम्।  
-त्रीन्घ॒र्मान॒भि वा॑वशा॒ना मिमा॑ति मा॒युं पय॑ते॒ पयो॑भिः ॥
+हिङ्क᳓रिक्रती बृहती᳓ वयोधा᳓ उच्चै᳓र्घोषाभ्ये᳓ति या᳓ व्रत᳓म् ।  
+त्री᳓न् घर्मा᳓न् अभि᳓ वावशाना᳓ मि᳓माति मायुं᳓ प᳓यते प᳓योभिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

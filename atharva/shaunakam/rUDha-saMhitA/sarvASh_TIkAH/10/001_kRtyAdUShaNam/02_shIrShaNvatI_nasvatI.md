@@ -22,10 +22,10 @@ hiṇmasi yaś cakāra tum ṛcchatu:* cf. vs. 5 **c** and v. 14. 11 **c**.
 Complete, with head and nose and ears, all-beauteous, wrought with magic skill Afar let her depart: away we drive her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शी॑र्ष॒ण्वती॑ न॒स्वती॑ क॒र्णिनी॑ कृत्या॒कृता॒ संभृ॑ता वि॒श्वरू॑पा।  
-सारादे॒त्वप॑ नुदाम एनाम् ॥
+शीर्षण्व᳓ती नस्व᳓ती कर्णि᳓णी कृत्याकृ᳓ता सं᳓भृता विश्व᳓रूपा ।  
+सा᳓रा᳓द् एत्व् अ᳓प नुदाम एनाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

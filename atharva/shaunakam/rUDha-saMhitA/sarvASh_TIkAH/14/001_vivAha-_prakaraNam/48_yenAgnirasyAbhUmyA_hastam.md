@@ -25,10 +25,10 @@ Wint., p. 48 f. For the *pāṇigrahaṇa*, he cites Rāmāyaṇa, i. 75
 As Agni in the olden time took the right hand of this our Earth. Even so I take and hold thy hand: be not disquieted, with me, with children and with store of wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॒ग्निर॒स्याभूम्या॑ हस्तं ज॒ग्राह॒ दक्षि॑णम्।  
-तेन॑ गृह्णामि ते॒ हस्तं॒ मा व्य॑थिष्ठा॒मया॑ स॒ह प्र॒जया॑ च॒ धने॑न च ॥
+ये᳓नाग्नि᳓र् अस्या᳓ भू᳓म्या हस्तं जग्रा᳓ह द᳓क्षिणम् ।  
+ते᳓न गृह्णामि ते ह᳓स्तं मा᳓ व्यथिष्ठा म᳓या सह᳓ प्रज᳓या च ध᳓नेन च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

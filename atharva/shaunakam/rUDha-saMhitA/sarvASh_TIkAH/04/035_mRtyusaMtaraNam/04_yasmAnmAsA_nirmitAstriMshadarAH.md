@@ -24,10 +24,10 @@ regular.
 From which the months with thirty spokes were moulded, from which the twelve-spoked year was formed and fashioned. Which circling day and night have ne'er o'ertaken,--I with this Odana will conquer Mrityu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॒न्मासा॒ निर्मि॑तास्त्रिं॒शद॑राः संवत्स॒रो यस्मा॒न्निर्मि॑तो॒ द्वाद॑शारः।  
-अ॑होरा॒त्रा यं प॑रि॒यन्तो॒ नापुस्तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ॥
+य᳓स्मान् मा᳓सा नि᳓र्मितास् त्रिंश᳓दराः संवत्सरो᳓ य᳓स्मान् नि᳓र्मितो द्वा᳓दशारः ।  
+अहोरात्रा᳓ यं᳓ परिय᳓न्तो ना᳓पु᳓स् ते᳓नौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ Prāt. rules ii. 59 and iv. 100.
 Make manifest the forms of things; hide not their essences from sight. And, thou who hast a thousand eyes, look the Kimidins in the face.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒विष्कृ॑णुष्व रू॒पाणि॒ मात्मान॒मप॑ गूहथाः।  
-अथो॑ सहस्रचक्षो॒ त्वं प्रति॑ पश्याः किमी॒दिनः॑ ॥
+आवि᳓ष् कृणुष्व रूपा᳓नि मा᳓त्मा᳓नम् अ᳓प गूहथाः ।  
+अ᳓थो सहस्रचक्षो त्वं᳓ प्र᳓ति पश्याः किमीदि᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

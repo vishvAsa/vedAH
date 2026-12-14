@@ -18,10 +18,10 @@ stinger.
 Hither the young uuconquered leech who slays the speckled snake hath come. He verily demolishes adder and scorpion; both of them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयम॑ग॒न्युवा॑ भि॒षक्पृ॑श्नि॒हाप॑राजितः।  
-स वै स्व॒जस्य॒ जम्भ॑न उ॒भयो॒र्वृश्चि॑कस्य च ॥
+आ᳓य᳓म् अगन् यु᳓वा भिष᳓क् पृश्निहा᳓पराजितः ।  
+स᳓ वै᳓ स्वज᳓स्य ज᳓म्भन उभ᳓योर् वृ᳓श्चिकस्य च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

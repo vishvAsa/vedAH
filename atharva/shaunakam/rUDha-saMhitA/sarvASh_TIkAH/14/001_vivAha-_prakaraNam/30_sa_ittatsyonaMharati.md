@@ -20,10 +20,10 @@ b**: *sa vāi taṁ syono harati brahma vāsas suman̄galan*.
 The Brahman takes away the robe as a fair thing that brings good luck. He knows the expiating rite whereby the wife is kept unharmed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स इत्तत्स्यो॒नंह॑रति ब्र॒ह्मा वासः॑ सुम॒ङ्गल॑म्।  
-प्राय॑श्चित्तिं॒ यो अ॒ध्येति॒ येन॑ जा॒या नरिष्य॑ति ॥
+स᳓ इ᳓त् त᳓त् स्योनं᳓ हरति ब्रह्मा᳓ वा᳓सः सुमङ्ग᳓लम् ।  
+प्रा᳓यश्चित्तिं यो᳓ अध्ये᳓ति ये᳓न जाया᳓ न᳓ रि᳓ष्यति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

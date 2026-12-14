@@ -25,10 +25,10 @@ authorities have *asthuḥ* in *saṁhitā*.⌋
 Firm stands the heaven, firm stands the earth, firm stands this universal world, Firm stand the rooted mountains. I have put the horses in the stall.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्था॒द् द्यौरस्था॑त्पृथि॒व्यस्था॒द्विश्व॑मि॒दं जग॑त्।  
-आ॒स्थाने॒ पर्व॑ता अस्थु॒ स्थाम्न्यश्वाँ॑ अतिष्ठिपम् ॥
+अ᳓स्थाद् द्यौ᳓र् अ᳓स्थात् पृथिव्य् अ᳓स्थाद् वि᳓श्वम् इदं᳓ ज᳓गत् ।  
+आस्था᳓ने प᳓र्वता अस्थु स्था᳓म्न्य् अ᳓श्वाँ अतिष्ठिपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

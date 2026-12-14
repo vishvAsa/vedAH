@@ -20,10 +20,10 @@ samāhitaḥ*.
 Therefore whoever knoweth man regardeth him as Brahman's self: For all the Deities abide in him as cattle in their pen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒द्वै वि॒द्वान्पुरु॑षमि॒दं ब्रह्मेति॑ मन्यते।  
-सर्वा॒ ह्य᳡स्मिन्दे॒वता॒ गावो॑ गो॒ष्ठ इ॒वास॑ते ॥
+त᳓स्माद् वै᳓ विद्वा᳓न् पु᳓रुषम् इदं᳓ ब्र᳓ह्मे᳓ति मन्यते ।  
+स᳓र्वा ह्य् अ᳙स्मिन् देव᳓ता गा᳓वो गोष्ठ᳓ इवा᳓सते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

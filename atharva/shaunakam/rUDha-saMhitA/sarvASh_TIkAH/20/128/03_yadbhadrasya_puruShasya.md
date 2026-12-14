@@ -8,10 +8,10 @@ title = "०३ यद्भद्रस्य पुरुषस्य"
 Whenever any good man's son becometh bold and spirited, Then hath the wise Gandharva said this pleasant upward-point- ing word.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्भ॒द्रस्य॒ पुरु॑षस्य पु॒त्रो भ॑वति दाधृ॒षिः।  
-तद्वि॒प्रो अब्र॑वीदु॒ तद्ग॑न्ध॒र्वः काम्यं॒ वचः॑ ॥
+य᳓द् भद्र᳓स्य पु᳓रुषस्य पुत्रो᳓ भवति दाधृषिः᳓ ।  
+त᳓द् विप्रो᳓ अ᳓ब्रवीद् उ त᳓द् गन्धर्वः᳓ का᳓म्यं व᳓चः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,9 +25,9 @@ paragraphs find correspondences in MS. iv. (p. 21, l. 14 ff.; p. 36, l.
 She rose, approached the Asuras: they called her: their cry was, Come, O Maya, come thou hither. Her dear calf was Virochana Prahradi: her milking vessel was a. pan of iron. Dvimurdha Artvya milked her, yea, this Maya, The Asuras depend for life on Maya. He who knows this becomes a fit supporter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑धीरे॒वास्मै॑ रथन्त॒रं दु॑हे॒ व्यचो॑ बृ॒हत् ॥
+ओ᳓षधीर् एवा᳓स्मै रथंतरं᳓ दुहे व्य᳓चो बृह᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

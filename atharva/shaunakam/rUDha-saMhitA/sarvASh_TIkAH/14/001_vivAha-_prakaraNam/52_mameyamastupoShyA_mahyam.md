@@ -27,10 +27,10 @@ i. 8. 9: that also has *prajā́vatī*.⌋
 Be it my care to cherish her: Brihaspati hath made thee mine. A hundred autumns live with me thy husband, mother of my sons!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ममे॒यम॑स्तु॒पोष्या॒ मह्यं॑ त्वादा॒द्बृह॒स्पतिः॑।  
-मया॒ पत्या॑ प्रजावति॒ सं जी॑व श॒रदः॑श॒तम् ॥
+म᳓मेय᳓म् अस्तु पो᳓ष्या म᳓ह्यं त्वादाद् बृ᳓हस्प᳓तिः ।  
+म᳓या प᳓त्या प्रजावति सं᳓ जीव शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

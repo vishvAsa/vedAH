@@ -27,10 +27,10 @@ nikṛṣṭabalaḥ śatruḥ.*
 Whoever treateth us as foes, be he our own or strange to us, a kinsman or a foreigner, May Rudra with his arrows pierce and slay these enemies of mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॒ स्वो यो अर॑णः सजा॒त उ॒त निष्ट्यो॒ यो अ॒स्माँ अ॑भि॒दास॑ति।  
-रु॒द्रः श॑र॒व्य॑यै॒तान्ममा॒मित्रा॒न्वि वि॑ध्यतु ॥
+यो᳓ नः स्वो᳓ यो᳓ अ᳓रणः सजात᳓ उत᳓ नि᳓ष्ट्यो यो᳓ अस्माँ᳓ अभिदा᳓सति ।  
+रुद्रः᳓ शरव्य᳙यैता᳓न् म᳓मामि᳓त्रान् वि᳓ विध्यतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

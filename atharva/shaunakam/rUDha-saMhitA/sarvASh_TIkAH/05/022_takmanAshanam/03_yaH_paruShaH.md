@@ -26,10 +26,10 @@ has our vs. 3.⌋
 Endowed with universal power! send Fever down-ward, far away, The spotty, like red-coloured dust, sprung from a spotty ancestor.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः प॑रु॒षः पा॑रुषे॒योऽव॑ध्वं॒स इ॑वारु॒णः।  
-त॒क्मानं॑ विश्वधावीर्याध॒राञ्चं॒ परा॑ सुवा ॥
+यः᳓ परुषः᳓ पारुषेयो᳓ ऽवध्वंस᳓ इवारुणः᳓ ।  
+तक्मा᳓नं विश्वधावीर्याधरा᳓ञ्चं प᳓रा सुवा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

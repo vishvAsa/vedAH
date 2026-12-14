@@ -22,10 +22,10 @@ and with the comm. ⌊cf. note to x. 4. 7 and Henry's note⌋; Ppp. gives
 A yellow bow of gold thou wieldest, slaying its hundred, tufted God! smiting its thousand. Weapon of Gods, far flies the shaft of Rudra: wherever it may be, we pay it homage.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धनु॑र्बिभर्षि॒ हरि॑तं हिर॒ण्ययं॑ सहस्र॒घ्नि श॒तव॑धं शिखण्डिन्।  
-रु॒द्रस्येषु॑श्चरति देवहे॒तिस्तस्यै॒ नमो॑ यत॒मस्यां॑ दि॒शी॒३॒॑तः ॥
+ध᳓नुर् बिभर्षि ह᳓रितं हिरण्य᳓यं सहस्रघ्नि᳓ शत᳓वधं शिखण्डिन् ।  
+रुद्र᳓स्ये᳓षुश् चरति देवहेति᳓स् त᳓स्यै न᳓मो यतम᳓स्यां दिशी᳓तः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

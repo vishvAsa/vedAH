@@ -21,10 +21,10 @@ With **a** compare xviii. 4. 36. Some of our mss. (P.M.W.I.O.) read in
 Those who surround the never-failing fountain for ever, and bedew the plants with moisture, The Maruts, Prini's sons, I chiefly honour. May they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्स॒मक्षि॑तं॒ व्यच॑न्ति॒ ये सदा॒ य आ॑सि॒ञ्चन्ति॒ रस॒मोष॑धीषु।  
-पु॒रो द॑धे म॒रुतः॒ पृश्नि॑मातॄं॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+उ᳓त्सम् अ᳓क्षितं व्य᳓चन्ति ये᳓ स᳓दा य᳓ आसिञ्च᳓न्ति र᳓सम् ओ᳓षधीषु ।  
+पुरो᳓ दधे मरु᳓तः पृ᳓श्निमातॄंस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -8,10 +8,10 @@ title = "१३ त्वं वृषाक्षुम्"
 Easily conquering Maghavan, thou, Hero, bentest Raji down, Rentest asunder Rauhina, calvest in pieces Vritra's head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं वृ॑षा॒क्षुं म॑घव॒न्नम्रं॑ म॒र्याकरो॒ रविः॑।  
-त्वं रौ॑हि॒णं व्या᳡स्यो॒ वि वृ॒त्रस्याभि॑न॒च्छिरः॑ ॥
+त्वं᳓ वृषाक्षुं᳓ मघवन्न् अ᳓म्रं मर्या᳓क᳓रो र᳓विः ।  
+त्वं᳓ रौहिणं᳓ व्या᳙स्यो वि᳓ वृत्र᳓स्या᳓भिनच् छि᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

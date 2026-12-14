@@ -24,10 +24,10 @@ irregular.
 Do not thou make our words or wishes fruitless. Let the twain Indra Agni, bring us treasures. All, fain to-day to give us gifts, welcome Arati with your love.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा व॒निं मा वाचं॑ नो॒ वीर्त्सी॑रु॒भावि॑न्द्रा॒ग्नी आ भ॑रतां नो॒ वसू॑नि।  
-सर्वे॑ नो अ॒द्य दित्स॒न्तोऽरा॑तिं॒ प्रति॑ हर्यत ॥
+मा᳓ वनिं᳓ मा᳓ वा᳓चं नो वी᳓र्त्सीर् उभा᳓व् इन्द्राग्नी᳓ आ᳓ भरतां नो व᳓सूनि ।  
+स᳓र्वे नो अद्य᳓ दि᳓त्सन्तो᳓ ऽरातिं प्र᳓ति हर्यत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

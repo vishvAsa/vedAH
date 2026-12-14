@@ -32,10 +32,10 @@ Truth, great cosmic order, severe consecration, ascetic heat, prayer, and sacrif
 May she, the mistress of what has been and what is to be, the earth, make wide room for us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒त्यं बृ॒हदृ॒तमु॒ग्रं दी॒क्षा तपो॒ ब्रह्म॑ य॒ज्ञः पृ॑थि॒वीं धा॑रयन्ति।  
-सा नो॑ भू॒तस्य॒ भव्य॑स्य॒ पत्न्यु॒रुं लो॒कं पृ॑थि॒वी नः॑ कृणोतु ॥
+सत्यं᳓ बृह᳓द् ऋत᳓म् उग्रं᳓ दीक्षा᳓ त᳓पो ब्र᳓ह्म यज्ञः᳓ पृथिवीं᳓ धारयन्ति ।  
+सा᳓ नो भूत᳓स्य भ᳓व्यस्य प᳓त्न्य् उरुं᳓ लोकं᳓ पृथिवी᳓ नः कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

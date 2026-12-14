@@ -27,10 +27,10 @@ with the singular *arbude*. The comm. reads *saṁdṛṣṭās* and *guptās* i
 Arise ye and prepare yourselves: ye, the celestial hosts, are friends. Let your mysterious natures be seen by our friends O Arbudi.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठत॒ सं न॑ह्यध्वं॒ मित्रा॒ देव॑जना यू॒यम्।  
-संदृ॑ष्टा गु॒प्ता वः॑ सन्तु॒ या नो॑ मि॒त्राण्य॑र्बुदे ॥
+उ᳓त् तिष्ठत सं᳓ नह्यध्वं मि᳓त्रा दे᳓वजना यूय᳓म् ।  
+सं᳓दृष्टा गुप्ता᳓ वः सन्तु या᳓ नो मित्रा᳓ण्य् अर्बुदे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

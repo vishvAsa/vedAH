@@ -35,11 +35,11 @@ may be made to count (8 + 10: 13: 13?) as 44 syllables.⌋
 Child of Gods' Consorts, minister of Yama is the good Dream: that which is my trouble we drive away to the enemy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देवा॑नां पत्नीनां गर्भ॒ यम॑स्य कर॒ यो भ॒द्रः स्व॑प्न।  
-स मम॒ यः पा॒पस्तद्द्वि॑ष॒ते प्र हि॑ण्मः।  
-मा तृ॒ष्टाना॑मसि कृष्णशकु॒नेर्मुख॑म् ॥
+दे᳓वानां पत्नीनां गर्भ य᳓मस्य कर यो᳓ भद्रः᳓ स्वप्न ।  
+स᳓ म᳓म यः᳓ पाप᳓स् त᳓द् द्विषते᳓ प्र᳓ हिण्मः ।  
+मा᳓ तृष्टा᳓नाम् असि कृष्णशकुने᳓र् मु᳓खम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

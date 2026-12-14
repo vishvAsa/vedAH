@@ -20,10 +20,10 @@ described by the Anukr. in accordance with that of vs. 11.
 Wide as the space which heaven and earth encompass, far as the flow of waters, far as Agni, Stronger than these art thou, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑ती॒ द्यावा॑पृथि॒वी व॑रि॒म्णा याव॒दापः॑ सिष्य॒दुर्याव॑द॒ग्निः।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+या᳓वती द्या᳓वापृथिवी᳓ वरिम्णा᳓ या᳓वद् आ᳓पः सिष्यदु᳓र् या᳓वद् अग्निः᳓ ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृणोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

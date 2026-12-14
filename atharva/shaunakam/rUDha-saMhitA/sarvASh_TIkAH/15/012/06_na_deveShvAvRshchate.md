@@ -16,9 +16,9 @@ title = "०६ न देवेष्वावृश्चते"
 He does not act in opposition to the Gods. It becomes his sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न दे॒वेष्वावृ॑श्चते हु॒तम॑स्य भवति ॥
+न᳓ देवे᳓ष्व् आ᳓ वृश्चते हुत᳓म् अस्य भवति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

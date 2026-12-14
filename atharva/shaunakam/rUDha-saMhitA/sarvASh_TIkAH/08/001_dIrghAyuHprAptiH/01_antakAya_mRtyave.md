@@ -19,10 +19,10 @@ Ppp. puts our second pāda last.
 Homage to Death the Ender! May thy breathings, inward and outward, still remain within thee. Here stay this man united with his spirit in the Sun's realm, the world of life eternal!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्त॑काय मृ॒त्यवे॒ नमः॑ प्रा॒णा अ॑पा॒ना इ॒ह ते॑ रमन्ताम्।  
-इ॒हायम॑स्तु॒ पुरु॑षः स॒हासु॑ना॒ सूर्य॑स्य भा॒गे अ॒मृत॑स्य लो॒के ॥
+अ᳓न्तकाय मृत्य᳓वे न᳓मः प्राना᳓ अपाना᳓ इह᳓ ते रमन्ताम् ।  
+इहा᳓य᳓म् अस्तु पु᳓रुषः सहा᳓सुना सू᳓र्यस्य भागे᳓ अमृ᳓तस्य लोके᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

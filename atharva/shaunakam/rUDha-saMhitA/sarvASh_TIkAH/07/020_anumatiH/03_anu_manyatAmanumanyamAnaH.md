@@ -26,10 +26,10 @@ corruption. Our **d** is nearly RV. viii. 48. 12 **d**.
 May he approving in return accord us wealth inexhaustible with store of children. Never may we be subject to his anger, but rest in his benevo- lence and mercy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑ मन्यतामनु॒मन्य॑मानः प्र॒जाव॑न्तं र॒यिमक्षी॑यमाणम्।  
-तस्य॑ व॒यं हेड॑सि॒ मापि॑ भूम सुमृडी॒के अ॑स्य सुम॒तौ स्या॑म ॥
+अ᳓नु मन्यताम् अनुम᳓न्यमानः प्रजा᳓वन्तं रयि᳓म् अ᳓क्षीयमाणम् ।  
+त᳓स्य वयं᳓ हे᳓डसि मा᳓पि भूम सुमृडीके᳓ अस्य सुमतौ᳓ स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

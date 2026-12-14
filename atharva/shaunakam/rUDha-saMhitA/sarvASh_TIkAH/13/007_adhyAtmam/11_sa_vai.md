@@ -17,9 +17,9 @@ The Anukr., as above, forces the elision *yajñò ‘j-*.
 स वै य॒ज्ञाद॑जायत॒ तस्मा॑द् य॒ज्ञोऽजायत ॥३९॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै य॒ज्ञाद॑जायत॒ तस्मा॑द्य॒ज्ञो᳡जा॑यत ॥
+स᳓ वै᳓ यज्ञा᳓द् अजायत त᳓स्माद् यज्ञो᳓ ऽजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

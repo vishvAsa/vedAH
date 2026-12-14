@@ -27,12 +27,12 @@ ceremony of the "water-thunderbolts": cf. introd. to x. 5.⌋
 On whom rest six expenses and five regions, four waters, and three syllables of worship, He who hath looked between both spheres in anger, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॒न्षडु॒र्वीः पञ्च॒ दिशो॒ अधि॑श्रि॒ताश्चत॑स्र॒ आपो॑ य॒ज्ञस्य॒ त्रयो॒ऽक्षराः॑।  
-यो अ॑न्त॒रा रोद॑सी क्रु॒द्धश्चक्षु॒षैक्ष॑त।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓स्मिन् ष᳓ड् उर्वीः᳓ प᳓ञ्च दि᳓शो अ᳓धिश्रिता᳓श् च᳓तस्र आ᳓पो यज्ञ᳓स्य त्र᳓यो ऽक्ष᳓राः ।  
+यो᳓ अन्तरा᳓ रो᳓दसी क्रुद्ध᳓श् च᳓क्षुषै᳓क्षत ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मण᳓म् जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ also elsewhere ⌊see ii. 12. 7, note⌋, have *manyā́* for *majjñā́* in
 With marrow be the marrow joined, thy limb united with the limb. Let what hath fallen of thy flesh, and the bone also grow again.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं ते॑ म॒ज्जा म॒ज्ज्ञा भ॑वतु॒ समु॑ ते॒ परु॑षा॒ परुः॑।  
-सं ते॑ मां॒सस्य॒ विस्र॑स्तं॒ समस्थ्यपि॑ रोहतु ॥
+सं᳓ ते मज्जा᳓ मज्ञा᳓ भवतु स᳓म् उ ते प᳓रुषा प᳓रुः ।  
+सं᳓ ते मांस᳓स्य वि᳓स्रस्तं स᳓म् अ᳓स्थ्य् अ᳓पि रोहतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

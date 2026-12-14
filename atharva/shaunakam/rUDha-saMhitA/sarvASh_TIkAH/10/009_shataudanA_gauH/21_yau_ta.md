@@ -17,10 +17,10 @@ them yield etc. etc.
 So let thy thighs and thy knee-bones, thy hinder quarters, and thy hips, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ त॑ उ॒रू अ॑ष्ठी॒वन्तौ॒ ये श्रोणी॒ या च॑ ते भ॒सत्।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+यौ᳓ त उरू᳓ अष्ठीव᳓न्तौ ये᳓ श्रो᳓णी या᳓ च ते भस᳓त् ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

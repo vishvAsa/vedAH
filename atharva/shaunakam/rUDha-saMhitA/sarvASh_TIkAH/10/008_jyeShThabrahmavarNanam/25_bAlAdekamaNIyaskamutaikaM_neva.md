@@ -21,10 +21,10 @@ obscure verse.
 One is yet finer than a hair, one is not even visible. And hence the Deity who grasps with firmer hold is dear to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बाला॒देक॑मणीय॒स्कमु॒तैकं॒ नेव॑ दृश्यते।  
-ततः॒ परि॑ष्वजीयसी दे॒वता॒ सा मम॑ प्रि॒या ॥
+बा᳓लाद् ए᳓कम् अणीयस्क᳓म् उतै᳓कं ने᳓व दृश्यते ।  
+त᳓तः प᳓रिष्वजीयसी देव᳓ता सा᳓ म᳓म प्रिया᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

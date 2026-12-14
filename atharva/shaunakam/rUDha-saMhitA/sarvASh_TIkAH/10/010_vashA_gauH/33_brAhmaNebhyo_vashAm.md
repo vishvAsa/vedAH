@@ -19,11 +19,10 @@ of *ārpitam*.
 He who hath given a Cow unto the Brahmans winneth all the worlds. For Right is firmly set in her devotion, and religious zeal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒णेभ्यो॑ व॒शां द॒त्त्वा सर्वां॑ल्लो॒कान्त्सम॑श्नुते।  
-ऋ॒तं ह्य।  
-᳡स्या॒मार्पि॑त॒मपि॒ ब्रह्मा॑थो॒ तपः॑ ॥
+ब्राह्मणे᳓भ्यो वशां᳓ दत्त्वा᳓ स᳓र्वांल् लोका᳓न्त् स᳓म् अश्नुते ।  
+ऋतं᳓ ह्य् अ᳙स्याम् आ᳓र्पितम् अ᳓पि ब्र᳓ह्माथो त᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

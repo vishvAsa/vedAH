@@ -24,10 +24,10 @@ the pāda and make the definition of the Anukr. exact.
 Homage we pay to the Gandharva's favour, obeisance to his eye and fiery anger. Visvavasu, with prayer we pay thee homage. Go hence to those Apsarases thy consorts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑गन्ध॒र्वस्य॒ नम॑से॒ नमो॒ भामा॑य॒ चक्षु॑षे च कृण्मः।  
-विश्वा॑वसो॒ ब्रह्म॑णाते॒ नमो॒ऽभि जा॒या अ॑प्स॒रसः॒ परे॑हि ॥
+न᳓मो गन्धर्व᳓स्य न᳓मसे न᳓मो भा᳓माय च᳓क्षुषे च कृण्मः ।  
+वि᳓श्वावसो ब्र᳓ह्मणा ते न᳓मो ऽभि᳓ जाया᳓ अप्सर᳓सः प᳓रेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

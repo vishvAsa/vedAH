@@ -24,10 +24,10 @@ read *ní* just after it.⌋
 At his first death he goeth hence, asunder, in three separate parts. He goeth yonder with one part, with one he goeth yonder: here he sinketh downward with a third.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑थ॒मेन॑ प्रमा॒रेण॑ त्रे॒धा विष्व॒ङ्वि ग॑च्छति।  
-अ॒द एके॑न॒ गच्छ॑त्य॒द एके॑न गच्छती॒हैके॑न॒ नि षे॑वते ॥
+प्रथमे᳓न प्रमारे᳓ण त्रेधा᳓ वि᳓ष्वङ् वि᳓ गछति ।  
+अद᳓ ए᳓केन ग᳓छत्य् अद᳓ ए᳓केन गछत्य् इहै᳓केन नि᳓ षेवते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

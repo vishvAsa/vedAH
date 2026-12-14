@@ -16,9 +16,9 @@ title = "०८ प्रथमेभ्यः शङ्खेभ्यः"
 To the first shells, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑थ॒मेभ्यः॑ श॒ङ्खेभ्यः॒ स्वाहा॑ ॥
+प्रथमे᳓भ्यः शङ्खे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

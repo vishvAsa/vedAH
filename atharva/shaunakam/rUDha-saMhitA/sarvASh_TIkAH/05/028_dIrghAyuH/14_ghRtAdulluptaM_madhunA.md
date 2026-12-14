@@ -24,10 +24,10 @@ sāubhagāya*. ⌊Given also by von Schroeder, *Tübinger Kaṭha-hss.*, p.
 Drawn forth from butter and with meath besprinkled, firm as the earth, unshakable, triumphant. Breaking down foes and casting them beneath me, be fastened on me for exalted fortune!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तादुल्लु॑प्तं॒ मधु॑ना॒ सम॑क्तं भूमिदृं॒हमच्यु॑तं पारयि॒ष्णु।  
-भि॒न्दन्त्स॒पत्ना॒नध॑रांश्च कृ॒ण्वदा मा॑ रोह मह॒ते सौभ॑गाय ॥
+घृता᳓द् उ᳓ल्लुप्तम् म᳓धुना स᳓मक्तं भूमिदृंह᳓म् अ᳓च्युतम् पारयिष्णु᳓ ।  
+भिन्द᳓त् सप᳓त्नान् अ᳓धरांश् च कृण्व᳓द् आ᳓ मा रोह महते᳓ सौ᳓भगाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

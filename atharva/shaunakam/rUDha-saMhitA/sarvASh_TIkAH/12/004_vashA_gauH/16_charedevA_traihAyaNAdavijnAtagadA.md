@@ -22,10 +22,10 @@ recognized as such, she must be delivered over to the Brahmans. The
 Thus after three years may she go, speaking what is not under- stood. He, Narads! would know the Cow, then Brahmans must be sought unto.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चरे॑दे॒वा त्रै॑हाय॒णादवि॑ज्ञातगदा स॒ती।  
-व॒शां च॑ वि॒द्यान्ना॑रद ब्राह्म॒णास्तर्ह्ये॒ष्याः᳡ ॥
+च᳓रेद् एवा᳓ त्रैहायणा᳓द् अ᳓विज्ञातगदा सती᳓ ।  
+वशां᳓ च विद्या᳓न् नारद ब्राह्मणा᳓स् त᳓र्ह्य् एष्याः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -8,10 +8,10 @@ title = "०७ तां ह"
 Singer, they went not near to that; but, singer, they accepted this: That days may not be indistinct, nor sacrifices leaderless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां ह॑ जरितर्नः॒ प्रत्य॑गृभ्णं॒स्तामु ह॑ जरितर्नः॒ प्रत्य॑गृभ्णः।  
-अहा॑नेतरसं न॒ वि चे॒तना॑नि य॒ज्ञानेत॑रसं न॒ पुरो॒गवा॑मः ॥
+तां᳓ ह जरितर् नः प्र᳓त्यगृभ्णंस् ता᳓म् उ᳓ ह जरितर् नः प्र᳓त्यगृभ्णः ।  
+अ᳓हानेतरसं न वि᳓ चेत᳓नानि यज्ञा᳓न् ए᳓तरसं न पु᳓रोग᳓वामः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ naḥ*.
 The man who shows us enmity, whether a stranger or akin, Thou wilt give up entire to me who sacrifice and press the juice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सब॑न्धु॒श्चास॑बन्धुश्च॒ यो अ॒स्माँ अ॑भि॒दास॑ति।  
-सर्वं॒ तं र॑न्धयासि मे॒ यज॑मानाय सुन्व॒ते ॥
+स᳓बन्धुश् चा᳓सबन्धुश् च यो᳓ अस्माँ᳓ अभिदा᳓सति ।  
+स᳓र्वं तं᳓ रन्धयासि मे य᳓जमानाय सुन्वते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

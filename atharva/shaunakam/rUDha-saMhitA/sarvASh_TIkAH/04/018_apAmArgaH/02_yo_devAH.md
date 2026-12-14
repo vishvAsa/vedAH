@@ -21,10 +21,10 @@ redundant syllable in **c** unless we abbreviate *iva* to *’va*.
 Gods! if one make and bring a spell on some man's house who knows it not, Close as the calf that sucks the cow may it revert and cling to him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो दे॑वाः कृ॒त्यां कृ॒त्वा हरा॒दवि॑दुषो गृ॒हम्।  
-व॒त्सो धा॒रुरि॑व मा॒तरं॒ तं प्र॒त्यगुप॑ पद्यताम् ॥
+यो᳓ देवाः कृत्यां᳓ कृत्वा᳓ ह᳓राद् अ᳓विदुषो गृह᳓म् ।  
+वत्सो᳓ धारु᳓र् इव मात᳓रं तं᳓ प्रत्य᳓ग् उ᳓प पद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

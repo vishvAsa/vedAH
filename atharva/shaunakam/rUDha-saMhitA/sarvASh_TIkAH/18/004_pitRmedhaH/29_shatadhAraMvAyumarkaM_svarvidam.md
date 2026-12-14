@@ -30,10 +30,10 @@ regards as referred to by the first word of the verse.
 Those who observe men look on wealth as Vayu with countless. streams, and as light-finding Arka; Those drain out Guerdon sprung from seven mothers, who satis- fy and evermore give presents.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तधा॑रंवा॒युम॒र्कं स्व॒र्विदं॑ नृ॒चक्ष॑स॒स्ते अ॒भि च॑क्षते र॒यिम्।  
-ये पृ॒णन्ति॒ प्रच॒ यच्छ॑न्ति सर्व॒दा ते दु॑ह्रते॒ दक्षि॑णां स॒प्तमा॑तरम् ॥
+शत᳓धारं वायु᳓म् अर्कं᳓ स्वर्वि᳓दं नृच᳓क्षसस् ते᳓ अभि᳓ चक्षते रयि᳓म् ।  
+ये᳓ पृन᳓न्ति प्र᳓ च य᳓छन्ति सर्वदा᳓ ते᳓ दुह्रते द᳓क्षिणां सप्त᳓मातरम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

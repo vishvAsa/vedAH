@@ -28,9 +28,9 @@ praviśátu:* see his note, p. 334.⌋ The metrical definition of the Anukr.
 Let Priesthood enter into Brihaspati, and Royalty into Indra, was the answer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अतो॒ वैबृह॒स्पति॑मे॒व ब्रह्म॒ प्र वि॑श॒त्विन्द्रं॑ क्ष॒त्रं तथा॒ वा इति॑ ॥
+अ᳓तो वै᳓ बृ᳓हस्प᳓तिम् एव᳓ ब्र᳓ह्म प्र᳓ विशत्व् इ᳓न्द्रं क्षत्रं᳓ त᳓था वा᳓ इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

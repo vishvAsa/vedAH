@@ -20,10 +20,10 @@ thing as the English slang, 'that'll be great for us!'⌋
 When Prana hath poured down his flood of rain upon the mighty land. Cattle and beasts rejoice thereat: Now great will he our strength, they cry.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒दा प्रा॒णो अ॒भ्यव॑र्षीद्व॒र्षेण॑ पृथि॒वीं म॒हीम्।  
-प॒शव॒स्तत्प्र मो॑दन्ते॒ महो॒ वै नो॑ भविष्यति ॥
+यदा᳓ प्राणो᳓ अभ्य᳓वर्षीद् वर्षे᳓ण पृथिवीं᳓ मही᳓म् ।  
+पश᳓वस् त᳓त् प्र᳓ मोदन्ते म᳓हो वै᳓ नो भविष्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

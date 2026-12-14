@@ -17,9 +17,9 @@ This verse also forms a part of x. 5. 25 etc.
 Let him not live. Let the breath of life forsake him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स मा जी॑वी॒त्तंप्रा॒णो ज॑हातु ॥
+स᳓ मा᳓ जीवीत् तं᳓ प्राणो᳓ जहातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

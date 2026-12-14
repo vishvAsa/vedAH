@@ -20,10 +20,10 @@ Ppp. reads in **b** *yat strīyām mriyate*. 'United' (in **a**), i.e.
 When a dame's husband dies the house is tangled in Grahi's net. A learned Brahman must be sought to drive Carnivorous Agni, forth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्राह्या॑ गृ॒हाः सं सृ॑ज्यन्ते स्त्रि॒या यन्म्रि॒यते॒ पतिः॑।  
-ब्र॒ह्मैव वि॒द्वाने॒ष्यो॒३॒॑ यः क्र॒व्यादं॑ निरा॒दध॑त् ॥
+ग्रा᳓ह्या गृहाः᳓ सं᳓ सृज्यन्ते स्त्रिया᳓ य᳓न् म्रिय᳓ते प᳓तिः ।  
+ब्रह्मै᳓व᳓ विद्वा᳓न् एष्यो᳙३ यः᳓ क्रव्या᳓दं निराद᳓धत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

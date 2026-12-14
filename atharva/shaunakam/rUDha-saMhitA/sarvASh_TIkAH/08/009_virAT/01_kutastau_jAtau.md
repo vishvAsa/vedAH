@@ -21,10 +21,10 @@ two; but Ppp. has instead *katarasyāḥ pṛihivyāḥ.*
 Whence were these two produced? which was that region?' From what world, from which earth had they their being? Calves of Viraj, these two arose from water. I ask thee of these twain, who was their milker.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कुत॒स्तौ जा॒तौ क॑त॒मः सो अर्धः॒ कस्मा॑ल्लो॒कात्क॑त॒मस्याः॑ पृथि॒व्याः।  
-व॒त्सौ वि॒राजः॑ सलि॒लादुदै॑तां॒ तौ त्वा॑ पृच्छामि कत॒रेण॑ दु॒ग्धा ॥
+कु᳓तस् तौ᳓ जातौ᳓ कतमः᳓ सो᳓ अ᳓र्धः क᳓स्माल् लोका᳓त् कतम᳓स्याः पृथिव्याः᳓ ।  
+वत्सौ᳓ विरा᳓जः सलिला᳓द् उ᳓द् ऐतां तौ᳓ त्वा पृछामि कतरे᳓ण दुग्धा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

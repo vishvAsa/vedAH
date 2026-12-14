@@ -27,11 +27,11 @@ A passage corresponding to this hymn is found in K. xxxvii. 15.
 Exalt my life, my strength, my deed and action; increase my understanding and my vigour. Be ye my powerful keepers, watch and guard me, ye mistresses of life and life's creators! Dwell ye within me, and forbear to harm me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदायु॒रुद्बल॒मुत्कृ॒तमुत्कृ॒त्यामुन्म॑नी॒षामुदि॑न्द्रि॒यम्।  
-आयु॑ष्कृ॒दायु॑ष्पत्नी॒ स्वधा॑वन्तौ गो॒पा मे॑ स्तं गोपा॒यतं॑ मा।  
-आ॒त्म॒सदौ॑ मे स्तं॒ मा मा॑ हिंसिष्टम् ॥
+उ᳓द् आ᳓युर् उ᳓द् ब᳓लम् उ᳓त् कृत᳓म् उ᳓त् कृत्या᳓म् उ᳓न् मनीषा᳓म् उ᳓द् इन्द्रिय᳓म् ।  
+आ᳓युष्कृद् आ᳓युष्पत्नी स्व᳓धावन्तौ गोपा᳓ मे स्तं गोपाय᳓तं मा ।  
+आत्मस᳓दौ मे स्तं मा᳓ मा हिंसिष्टम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

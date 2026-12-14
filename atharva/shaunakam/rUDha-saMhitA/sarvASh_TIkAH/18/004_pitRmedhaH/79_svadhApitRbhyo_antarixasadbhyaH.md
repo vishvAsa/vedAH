@@ -16,9 +16,9 @@ title = "७९ स्वधापितृभ्यो अन्तरिक्
 Hail to the Fathers who inhabit the firmament!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॑धापि॒तृभ्यो॑ अन्तरिक्ष॒सद्भ्यः॑ ॥
+स्वधा पितृ᳓भ्यो अन्तरिक्षस᳓द्भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

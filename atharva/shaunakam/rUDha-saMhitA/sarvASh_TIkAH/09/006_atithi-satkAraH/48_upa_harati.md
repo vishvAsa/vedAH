@@ -34,10 +34,11 @@ uṣṇih.*\]
 He looks at the guests, he utters a gentle sound; he speaks, he signs the prelude; he calls for water, he chants the psalm; he offers the residue of the sacrifice, he takes up the conclusion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ हरति॒ प्रति॑ हर॒त्युच्छि॑ष्टं नि॒धन॑म्।  
-नि॒धनं॒ भूत्याः॑ प्र॒जायाः॑ पशू॒नां भ॑वति॒ य ए॒वं वेद॑ ।
+अ᳓तिथीन् प्र᳓ति पश्यति हिङ् कृणोत्य् अभि᳓ वदति प्र᳓ स्तौ᳓त्य् उदक᳓म् याचत्य् उ᳓द् गायति ।  
+उ᳓प हरति प्र᳓ति हरत्य् उ᳓च्छिष्टं निध᳓नम् ।  
+निध᳓नं भू᳓त्याः प्रजा᳓याः पशूनां᳓ भवति य᳓ एव᳓म् वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

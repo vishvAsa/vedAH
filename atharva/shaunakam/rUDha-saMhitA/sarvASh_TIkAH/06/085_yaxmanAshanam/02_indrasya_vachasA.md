@@ -17,10 +17,10 @@ voice (*vā́c*) of all the gods, do we ward off thy *yákṣma*.
 We with the speech of Indra and of Mitra and of Varuna. We with the speech of all the Gods will drive Decline away from thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ वच॑सा व॒यं मि॒त्रस्य॒ वरु॑णस्य च।  
-दे॒वानां॒ सर्वे॑षां वा॒चा यक्ष्मं॑ ते वारयामहे ॥
+इ᳓न्द्रस्य व᳓चसा वयं᳓ मित्र᳓स्य व᳓रुणस्य च ।  
+देवा᳓नां स᳓र्वेषां वाचा᳓ य᳓क्ष्मं ते वारयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

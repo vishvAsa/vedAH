@@ -22,9 +22,9 @@ same curtailed way until vs. 54, which is filled out to the end.
 अम्भो॒ अमो॒ महः॒ सह॒ इति॒ त्वोपा॑स्महे व॒यम्। नम॑स्ते॰ । अ॒न्नाद्ये॑न॒॰ ॥५०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अम्भो॒ अमो॒ महः॒ सह॒ इति॒ त्वोपा॑स्महे व॒यम् ॥
+अ᳓म्भो अ᳓मो म᳓हः स᳓ह इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ rather, 'that of them smite thou out from \[them\].'⌋
 Vanish, ye hopes and plans of theirs, be ye confounded, all their thoughts! Whatever wish is in their heart, do thou expel it utterly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्या॑कूतय एषामि॒ताथो॑ चि॒त्तानि॑ मुह्यत।  
-अथो॒ यद॒द्यैषां॑ हृ॒दि तदे॑षां॒ परि॒ निर्ज॑हि ॥
+व्य् आ᳙कूतय एषाम् इता᳓थो चित्ता᳓नि मुह्यत ।  
+अ᳓थो य᳓द् अद्यै᳓षां हृदि᳓ त᳓द् एषां प᳓रि नि᳓र् जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

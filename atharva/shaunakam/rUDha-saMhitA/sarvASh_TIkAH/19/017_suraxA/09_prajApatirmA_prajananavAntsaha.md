@@ -28,10 +28,10 @@ is to be made of it.⌋
 Prajapati, of generative power, with the Pratishlha save me from the nadir! To him, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिर्मा प्र॒जन॑नवान्त्स॒ह प्र॑ति॒ष्ठाया॑ ध्रु॒वाया॑ दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॒ प्रैमि॑।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+प्रजा᳓पतिर् मा प्रज᳓ननवान्त् सह᳓ प्रतिष्ठ᳓या ध्रुवा᳓या दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

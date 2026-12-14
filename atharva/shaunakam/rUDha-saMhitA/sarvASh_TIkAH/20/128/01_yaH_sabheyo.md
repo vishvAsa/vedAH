@@ -8,10 +8,10 @@ title = "०१ यः सभेयो"
 The worshipper who pours the juice, for gathering and assembly fit, And yonder foe-destroying Sun,--these have the Gods designed of old.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः स॒भेयो॑ विद॒थ्यः᳡ सु॒त्वा य॒ज्वाथ॒ पूरु॑षः।  
-सूर्यं॒ चामू॑ रि॒शादस॒स्तद्दे॒वाः प्राग॑कल्पयन् ॥
+यः᳓ सभे᳓यो विदथ्यः᳙ सुत्वा᳓ यज्वा᳓थ पू᳓रुषः ।  
+सू᳓र्यं चा᳓मू रिशा᳓द᳓सस् त᳓द् देवाः᳓ प्रा᳓ग् अकल्पयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

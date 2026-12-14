@@ -21,9 +21,9 @@ verse as it stands is redundant.
 Calves, joined, stand close beside him, ten in number, with one single head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं व॒त्सा उप॑ तिष्ठ॒न्त्येक॒शीर्षा॑णो यु॒ता दश॑ ॥
+तं᳓ वत्सा᳓ उ᳓प तिष्ठन्त्य् ए᳓कशी᳓र्षाणो युता᳓ द᳓श ॥
 </details>
 
 <details><summary>पदपाठः</summary>

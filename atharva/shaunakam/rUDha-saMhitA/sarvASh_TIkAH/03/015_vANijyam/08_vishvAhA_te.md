@@ -31,10 +31,10 @@ The fifth *prapāṭhaka* also ends with this hymn.
 Still to thee ever will we bring oblation, as to a stabled horse, O Jatavedas. Joying in food and in the growth of riches may we thy servants, Agni, never suffer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वाहा॑ ते॒ सद॒मिद्भ॑रे॒माश्वा॑येव॒ तिष्ठ॑ते जातवेदः।  
-रा॒यस्पोषे॑ण॒ समि॒षा मद॑न्तो॒ मा ते॑ अग्ने॒ प्रति॑वेशा रिषाम ॥
+विश्वा᳓हा ते स᳓दम् इ᳓द् भरेमा᳓श्वायेव ति᳓ष्ठते जातवेदः ।  
+राय᳓स् पो᳓षेण स᳓म् इषा᳓ म᳓दन्तो मा᳓ ते अग्ने प्र᳓तिवेशा रिषाम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ interlines "encompasses" as an alternative to "exceeds."⌋
 Blazing with light his majesty hath compassed ocean and earth and heaven and air's mid-region. May he, all-seeing, well-disposed and holy, give ear and listen to the word I utter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पर्य॑स्य महि॒मा पृ॑थि॒वीं स॑मु॒द्रं ज्योति॑षा वि॒भ्राज॒न्परि॒ द्याम॒न्तरि॑क्षम्।  
-सर्वं॑ सं॒पश्य॑न्त्सुवि॒दत्रो॒ यज॑त्र इ॒दं शृ॑णोतु॒ यद॒हं ब्रवी॑मि ॥
+प᳓र्य् अस्य महिमा᳓ पृथिवीं᳓ समुद्रं᳓ ज्यो᳓तिषा विभ्रा᳓जन् प᳓रि द्या᳓म् अन्त᳓रिक्षम् ।  
+स᳓र्वं संप᳓श्यन्त् सुविद᳓त्रो य᳓जत्र इदं᳓ शृणोतु य᳓द् अहं᳓ ब्र᳓वीमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

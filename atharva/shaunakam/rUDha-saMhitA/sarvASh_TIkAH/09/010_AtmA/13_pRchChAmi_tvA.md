@@ -30,10 +30,10 @@ both verses precisely as RV., and LśS. differs from it only by having
 I bid thee tell me earth's extremest limit, about the Stallion's genial flow I ask thee; I ask about the universe's centre, and touching highest heaven where Speech abideth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॒च्छामि॑ त्वा॒ पर॒मन्तं॑ पृथि॒व्याः पृ॒च्छामि॒ वृष्णो॒ अश्व॑स्य॒ रेतः॑।  
-पृ॒च्छामि॒ विश्व॑स्य॒ भुव॑नस्य॒ नाभिं॑ पृ॒च्छामि॑ वा॒चः प॑र॒मं व्यो᳡म ॥
+पृछा᳓मि त्वा प᳓रम् अ᳓न्तं पृथिव्याः᳓ पृछा᳓मि वृ᳓ष्णो अ᳓श्वस्य रे᳓तः ।  
+पृछा᳓मि वि᳓श्वस्य भु᳓वनस्य ना᳓भिं पृछा᳓मि वाचः᳓ परमं᳓ व्यो᳙म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

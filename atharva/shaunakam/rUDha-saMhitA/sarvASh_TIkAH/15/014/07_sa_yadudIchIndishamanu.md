@@ -15,9 +15,9 @@ title = "०७ स यदुदीचीन्दिशमनु"
 He, when he went away to the northern region, went away having become King Soma and having made the Seven Rishis' oblation an eater of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स यदुदी॑चीं॒दिश॒मनु॒ व्यच॑ल॒त् सोमो॒ राजा॑ भू॒त्वानु॒व्य᳡चलत्सप्त॒र्षिभि॑र्हु॒तआहु॑तिमन्ना॒दीं कृ॒त्वा ॥
+स᳓ य᳓द् उ᳓दीचीं दि᳓शम् अ᳓नु व्य᳓चलद् व᳓रुणो रा᳓जा भूत्वा᳓नुव्य᳙चलद् सप्तर्षि᳓भिर् हुत᳓ आ᳓हुतिम् अन्नादीं᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

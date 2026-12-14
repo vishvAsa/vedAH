@@ -38,10 +38,10 @@ amulet.⌋
 Long life and splendour let it bring energy and strength to thee. That thou mayst shine among the folk with all the brightness of the Gold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑षे त्वा॒ वर्च॑से॒ त्वौज॑से च॒ बला॑य च।  
-यथा॑ हिरण्य॒तेज॑सा वि॒भासा॑सि॒ जनाँ॒ अनु॑ ॥
+आ᳓युषे त्वा व᳓र्चसे त्वौ᳓जसे च ब᳓लाय च ।  
+य᳓था हिरण्यते᳓जसा विभा᳓सासि ज᳓नाँ अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,9 +17,9 @@ let him hate \[his\] self.}}
 Him who hates us may his soul hate, and may he whom we hate hate himself.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो३॒॑स्मान्द्वेष्टि॒ तमा॒त्मा द्वे॑ष्टु॒ यं व॒यं द्वि॒ष्मः स आ॒त्मानं॑ द्वेष्टु॥
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि त᳓म् आत्मा᳓ द्वेष्टु यं᳓ वयं᳓ द्विष्मः᳓ स᳓ आत्मा᳓नं द्वेष्टु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

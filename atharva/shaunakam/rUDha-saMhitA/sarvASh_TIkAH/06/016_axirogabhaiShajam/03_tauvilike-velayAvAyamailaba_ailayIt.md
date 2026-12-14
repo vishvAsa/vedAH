@@ -27,10 +27,10 @@ Anukr. scans as 8 + 9: 8 + 6.⌋, \*⌊Comm. reads *nirāla;* R. has *nír
 Go thou to rest, Tauvilika! This noisy cry hath sunk to rest. Go hence, depart, Nirala, thou! the tawny and the tawny- eared.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तौवि॑लि॒केऽवे॑ल॒यावा॒यमै॑ल॒ब ऐ॑लयीत्।  
-ब॒भ्रुश्च॑ ब॒भ्रुक॑र्ण॒श्चापे॑हि॒ निरा॑ल ॥
+तौ᳓विलिके᳓ ऽवेलया᳓वाय᳓म् ऐलब᳓ ऐलयीत् ।  
+बभ्रु᳓श् च बभ्रु᳓कर्णश् चा᳓पेहि नि᳓र् आल ॥
 </details>
 
 <details><summary>पदपाठः</summary>

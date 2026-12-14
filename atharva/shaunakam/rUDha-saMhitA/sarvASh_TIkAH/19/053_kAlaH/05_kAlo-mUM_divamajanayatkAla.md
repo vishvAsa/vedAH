@@ -26,10 +26,10 @@ ti-*. The metrical definition of the Anukr. is not to be approved.
 Kala created yonder heaven, and Kala made these realms of earth. By Kala, stirred to motion, both what is and what shall be expand.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लोऽमूं दिव॑मजनयत्का॒ल इ॒माः पृ॑थि॒वीरु॒त।  
-का॒ले ह॑ भू॒तं भव्यं॑ चेषि॒तं ह॒ वि ति॑ष्ठते ॥
+कालो᳓ ऽमूं᳓ दि᳓वम् अजनयत् काल᳓ इमाः᳓ पृथिवी᳓र् उत᳓ ।  
+काले᳓ ह भूतं᳓ भ᳓व्यं चेषितं᳓ ह वि᳓ तिष्ठते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ of earth and stuff from an ant-hill etc.
 With straw of barley tawny-brown in colour with its silvery ears, with stalk and stem of Sesamum- So let the plague-destroying Plant remove inherited disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॒भ्रोरर्जु॑नकाण्डस्य॒ यव॑स्य ते पला॒ल्या तिल॑स्य तिलपि॒ञ्ज्या।  
-वी॒रुत्क्षे॑त्रिय॒नाश॒न्यप॑ क्षेत्रि॒यमु॑च्छतु ॥
+बभ्रो᳓र् अ᳓र्जुनकाण्डस्य य᳓वस्य ते पलाल्या᳓ ति᳓लस्य तिलपिञ्ज्या᳓ ।  
+वीरु᳓त् क्षेत्रियना᳓शन्य् अ᳓प क्षेत्रिय᳓म् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

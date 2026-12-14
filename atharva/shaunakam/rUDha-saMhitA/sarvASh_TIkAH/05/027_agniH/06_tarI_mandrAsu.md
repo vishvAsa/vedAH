@@ -13,9 +13,9 @@ title = "०६ तरी मन्द्रासु"
 He is the furtherer at glad oblations: there stood the Vasus and the treasure-givers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒री म॒न्द्रासु॑ प्र॒यक्षु॒ वस॑व॒श्चाति॑ष्ठन्वसु॒धात॑रश्च ॥
+तरी᳓ मन्द्रा᳓सु प्रय᳓क्षु व᳓सवश् चा᳓तिष्ठन् वसुधा᳓तरश् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

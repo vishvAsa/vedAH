@@ -20,9 +20,9 @@ Some of our mss. (O.D.T.R.) accent *-dīyámānā*, although part of them
 The Brahman's cow, not restored by a Kshatriya, ruins the marriages and all the kinsmen of the Brahman's oppressor.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑वा॒हां ज्ञा॒तीन्त्सर्वा॒नपि॑ क्षापयति ब्रह्मग॒वी ब्र॑ह्म॒ज्यस्य॑ क्ष॒त्रिये॒णापु॑नर्दीयमाना ॥
+विवाहां᳓ ज्ञाती᳓न्त् स᳓र्वान् अ᳓पि क्षापयति ब्रह्मगवी᳓ ब्रह्मज्य᳓स्य क्षत्रि᳓येणा᳓पुनर्दीयमाना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ takes it as equivalent to simple *tapya.*
 Agni, we practise acts austere, we undergo austerity. So listening to Holy Lore may we grow wise and full of days.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ तप॑स्तप्यामह॒ उप॑ तप्यामहे॒ तपः॑।  
-श्रु॒तानि॑ शृ॒ण्वन्तो॑ व॒यमायु॑ष्मन्तः सुमे॒धसः॑ ॥
+अ᳓ग्ने त᳓पस् तप्यामह उ᳓प तप्यामहे त᳓पः ।  
+श्रुता᳓नि शृण्व᳓न्तः वय᳓म् आ᳓युष्मन्तः सुमेध᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

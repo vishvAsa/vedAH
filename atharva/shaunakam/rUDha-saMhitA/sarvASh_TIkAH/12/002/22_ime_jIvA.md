@@ -26,10 +26,10 @@ counsel," and then interlined suggestion of "council."⌋ \*⌊TA. has also
 Divided from the dead are these, the living: now is our calling on the Gods successful. We have gone forth for dancing and for laughter: may we with brave sons speak to the assembly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मे जी॒वा वि मृ॒तैराव॑वृत्र॒न्नभू॑द्भ॒द्रा दे॒वहू॑तिर्नो अ॒द्य।  
-प्राञ्चो॑ अगाम नृ॒तये॒ हसा॑य सु॒वीरा॑सो वि॒दथ॒मा व॑देम ॥
+इमे᳓ जीवा᳓ वि᳓ मृतै᳓र् आ᳓ववृत्रन्न् अ᳓भूद् भद्रा᳓ देव᳓हुतिर् नो अद्य᳓ ।  
+प्रा᳓ञ्चो अगाम नृत᳓ये ह᳓साय सुवी᳓रासो विद᳓थम् आ᳓ वदेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

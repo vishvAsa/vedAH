@@ -33,10 +33,10 @@ like AśS.; in **d** it reads *dhāmā vi no suce*.
 Stablished amid the waters is, King Varuna, thy golden home. Thence let the Sovran who maintains the statutes loose all bind- ing cords.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒प्सु ते॑ राजन्वरुण गृ॒हो हि॑र॒ण्ययो॑ मि॒थः।  
-ततो॑ धृ॒तव्र॑तो॒ राजा॒ सर्वा॒ धामा॑नि मुञ्चतु ॥
+अप्सु᳓ ते राजन् वरुण गृहो᳓ हिरण्य᳓यो मिथः᳓ ।  
+त᳓तो धृत᳓व्रतो रा᳓जा स᳓र्वा धा᳓मानि मुञ्चतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

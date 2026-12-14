@@ -25,10 +25,10 @@ is a corruption), and in **d** inserts *ca* after *svastí*. TA. (in vi.
 And those two dogs of thine, Yama, the watchers, four-eyed who look on men and guard the pathway Entrust this man, O King, to their protection, and with prosperity and health endow him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ ते॒ श्वानौ॑यम रक्षि॒तारौ॑ चतुर॒क्षौ प॑थि॒षदी॑ नृ॒चक्ष॑सा।  
-ताभ्यां॑ राज॒न्परि॑ धेह्येनंस्व॒स्त्य᳡स्मा अनमी॒वं च॑ धेहि ॥
+यौ᳓ ते श्वा᳓नौ यम रक्षिता᳓रौ चतुरक्षौ᳓ पथिष᳓दी नृच᳓क्षसा ।  
+ता᳓भ्यां राजन् प᳓रि धेह्य् एनं स्वस्त्य् अ᳙स्मा अनमीवं᳓ च धेहि ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>

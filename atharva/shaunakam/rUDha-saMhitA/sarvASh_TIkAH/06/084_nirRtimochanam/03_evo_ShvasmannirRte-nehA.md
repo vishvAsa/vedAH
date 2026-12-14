@@ -21,10 +21,10 @@ the only *jagatī* pāda.
 Do thou, Destruction, thus, without a rival, release us from the iron bonds that hind us. To me doth Yama verily restore thee. To him, to Yama, yea, to Death be worship!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वो ष्व१॒॑स्मन्नि॑रृतेऽने॒हा त्वम॑य॒स्मया॒न्वि चृ॑ता बन्धपा॒शान्।  
-य॒मो मह्यं॒ पुन॒रित्त्वां द॑दाति॒ तस्मै॑ य॒माय॒ नमो॑ अस्तु मृ॒त्यवे॑ ॥
+एवो᳓ ष्व् अ᳙स्म᳓न् निरृते ऽनेहा᳓ त्व᳓म् अयस्म᳓यान् वि᳓ चृता बन्धपाशा᳓न् ।  
+यमो᳓ म᳓ह्यं पु᳓नर् इ᳓त् त्वां᳓ ददाति त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

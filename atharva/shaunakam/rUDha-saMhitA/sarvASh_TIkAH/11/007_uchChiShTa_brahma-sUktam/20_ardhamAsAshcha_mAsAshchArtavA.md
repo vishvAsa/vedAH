@@ -20,10 +20,10 @@ meaning of *śruti*.
 Months, half-months, sections of the year, seasons are in the Residue, The waters resonant afar, the thunder, and the mighty noise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र्धमा॒साश्च॒ मासा॑श्चार्त॒वा ऋ॒तुभिः॑ स॒ह।  
-उच्छि॑ष्टे घो॒षिणी॒रापः॑ स्तनयि॒त्नुः श्रुति॑र्म॒ही ॥
+अर्धमासा᳓श् च मा᳓साश् चार्तवा᳓ ऋतु᳓भिः सह᳓ ।  
+उ᳓च्छिष्टे घोषि᳓णीर् आ᳓पः स्तनयित्नुः᳓ श्रु᳓तिर् मही᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

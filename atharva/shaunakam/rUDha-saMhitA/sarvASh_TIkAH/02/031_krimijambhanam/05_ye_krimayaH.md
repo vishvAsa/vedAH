@@ -28,10 +28,10 @@ old Anukr. says *tato ‘parātāi* or *‘parānte.*
 Worms that are found on mountains, in the forests, that live in plants, in cattle, in the waters, Those that have made their way within our bodies,--these I destroy, the worms' whole generation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये क्रिम॑यः॒ पर्व॑तेषु॒ वने॒ष्वोष॑धीषु प॒शुष्व॒प्स्व॑१न्तः।  
-ये अ॒स्माकं॑ त॒न्व॑माविवि॒शुः सर्वं॒ तद्ध॑न्मि॒ जनि॑म॒ क्रिमी॑णाम् ॥
+ये᳓ क्रि᳓मयः प᳓र्वतेशु व᳓नेष्व् ओ᳓षधीषु पशु᳓ष्व् अप्स्व् अ᳙१न्तः᳓ ।  
+ये᳓ अस्मा᳓कं तन्व᳙म् आविविशुः᳓ स᳓र्वं त᳓द् धन्मि ज᳓निम क्रि᳓मीणाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -32,10 +32,10 @@ where W. corrects the text to *vyadvará:* accent of masc. and fem.,
 उ॒तैनां॑ ब्र॒ह्मणे॑ दद्या॒त् तथा॑ स्यो॒ना शि॒वा स्या॑त्॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षा प॒शून्त्सं क्षि॑णाति क्र॒व्याद्भू॒त्वा व्यद्व॑री।  
-उ॒तैनां॑ ब्र॒ह्मणे॑ दद्या॒त्तथा॑ स्यो॒ना शि॒वा स्या॑त् ॥
+एषा᳓ पशू᳓न्त् सं᳓ क्षिणाति क्रव्या᳓द् भूत्वा᳓ व्य᳓द्वरी ।  
+उतै᳓नां ब्रह्म᳓णे दद्यात् त᳓था स्योना᳓ शिवा᳓ स्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -28,10 +28,10 @@ the redundant syllable in **c**.
 Gold that was born from Fire is immortal hath been deposited with mortal creatures. He who knows this deserves to own this jewel, and in extreme old age dies he who wears it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेः प्रजा॑तं॒ परि॒ यद्धिर॑ण्यम॒मृतं॑ द॒ध्रे अधि॒ मर्त्ये॑षु।  
-य ए॑न॒द्वेद॒ स इदे॑नमर्हति ज॒रामृ॑त्युर्भवति॒ यो बि॒भर्ति॑ ॥
+अग्नेः᳓ प्र᳓जातं प᳓रि य᳓द् धि᳓रण्यम् अमृ᳓तं दध्रे᳓ अ᳓धि म᳓र्त्येषु ।  
+य᳓ एनद् वे᳓द स᳓ इ᳓द् एनम् अर्हति जरा᳓मृत्युर् भवति यो᳓ बिभ᳓र्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

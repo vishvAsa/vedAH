@@ -26,10 +26,10 @@ repeated as xviii. i. 27, 28.
 Agni hath looked upon the spring of Morning, looked on the days, the earliest Jatavedas. So, following the gleams of Morning, Surya hath entered heaven and earth as his possession.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्व॒ग्निरु॒षसा॒मग्र॑मख्य॒दन्वहा॑नि प्रथ॒मो जा॒तवे॑दाः।  
-अनु॒ सूर्य॑ उ॒षसो॒ अनु॑ र॒श्मीननु॒ द्यावा॑पृथि॒वी आ वि॑वेश ॥
+अ᳓न्व् अग्नि᳓र् उष᳓साम् अ᳓ग्रम् अख्यद् अ᳓न्व् अ᳓हानि प्रथमो᳓ जात᳓वेदाः ।  
+अ᳓नु सू᳓र्य उष᳓सो अ᳓नु रश्मी᳓न् अ᳓नु द्या᳓वापृथिवी᳓ आ᳓ विवेश ॥
 </details>
 
 <details><summary>पदपाठः</summary>

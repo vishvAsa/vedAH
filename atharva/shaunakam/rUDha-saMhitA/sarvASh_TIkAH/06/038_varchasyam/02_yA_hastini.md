@@ -18,10 +18,10 @@ Ppp. and TB. agree in reading *áśveṣu púruṣeṣu góṣu* in **b**.
 All energy of elephant and panther, all energy of gold, men, kine, and waters, And the blest Goddess who gave birth to Indra come unto us conjoined with strength and vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ह॒स्तिनि॑ द्वी॒पिनि॒ या हिर॑ण्ये॒ त्विषि॑र॒प्सु गोषु॒ या पुरु॑षेषु।  
-इन्द्रं॒ या दे॒वी सु॒भगा॑ ज॒जान॒ सा न॒ ऐतु॒ वर्च॑सा संविदा॒ना ॥
+या᳓ हस्ति᳓नि द्वीपि᳓नि या᳓ हि᳓रण्ये त्वि᳓षिर् अप्सु᳓ गो᳓षु या᳓ पु᳓रुषेषु ।  
+इ᳓न्द्रं या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

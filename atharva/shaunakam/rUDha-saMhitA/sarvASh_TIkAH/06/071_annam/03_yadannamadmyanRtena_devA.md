@@ -25,10 +25,10 @@ substitutes for 3 **c, d** our 53. 2 **c, d**, *vāiśvānaro no ad-*, etc.
 What food I eat unjustly, Gods! or, doubtful between bestow- ing and refusing, swallow, Through greatness of Vaisvanara the mighty may that same food be sweet to me and blessed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदन्न॒मद्म्यनृ॑तेन देवा दा॒स्यन्नदा॑स्यन्नु॒त सं॑गृ॒णामि॑।  
-वै॑श्वान॒रस्य॑ मह॒तो म॑हि॒म्ना शि॒वं मह्यं॒ मधु॑मद॒स्त्वन्न॑म् ॥
+य᳓द् अ᳓न्नम् अ᳓द्म्य् अ᳓नृतेन देवा दास्य᳓न्न् अ᳓दास्यन्न् उत᳓ संगृणा᳓मि ।  
+वैश्वानर᳓स्य महतो᳓ महिम्ना᳓ शिवं᳓ म᳓ह्यं म᳓धुमद् अस्त्व् अ᳓न्नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

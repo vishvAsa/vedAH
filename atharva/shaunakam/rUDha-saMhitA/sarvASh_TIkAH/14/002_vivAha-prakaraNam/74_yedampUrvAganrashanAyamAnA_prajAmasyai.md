@@ -28,10 +28,10 @@ should have dattvā́.⌋
 Her who first guided by a rein came hither, giving the bride, here offspring and possessions, Let them convey along the future's pathway. Splendid, with noble children, she hath conquered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येदंपूर्वाग॑न्रशना॒यमा॑ना प्र॒जाम॒स्यै द्रवि॑णं चे॒ह द॒त्त्वा।  
-तांव॑ह॒न्त्वग॑त॒स्यानु॒ पन्थां॑ वि॒राडि॒यं सु॑प्र॒जा अत्य॑जैषीत् ॥
+ये᳓दं᳓ पू᳓र्वा᳓गन् रशनाय᳓माना प्रजा᳓म् अस्यै᳓ द्र᳓विणं चेह᳓ दत्त्वा᳓ ।  
+तां᳓ वहन्त्व् अ᳓गतस्या᳓नु प᳓न्थां विरा᳓ड् इयं᳓ सुप्रजा᳓ अ᳓त्य् अजैषीत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

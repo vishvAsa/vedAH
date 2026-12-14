@@ -35,10 +35,10 @@ vary between *bhavaṁ* and *bhava* and the TA. comm. understands
 I bring this clipped grass hither for the Fathers: grass living,. higher, for the Gods I scatter. Mount this, O man, as victim: let the Fathers recognize thee: when thou hast travelled yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं पि॒तृभ्यः॒प्र भ॑रामि ब॒र्हिर्जी॒वं दे॒वेभ्य॒ उत्त॑रं स्तृणामि।  
-तदा रो॑ह पुरुष॒ मेध्यो॒भव॒न्प्रति॑ त्वा जानन्तु पि॒तरः॒ परे॑तम् ॥
+इदं᳓ पितृ᳓भ्यः प्र᳓ भरामि बर्हि᳓र् जीवं᳓ देवे᳓भ्य उ᳓त्तरं स्तृणामि ।  
+त᳓द् आ᳓ रोह पुरुष मे᳓ध्यो भ᳓वन् प्र᳓ति त्वा जानन्तु पित᳓रः प᳓रेतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

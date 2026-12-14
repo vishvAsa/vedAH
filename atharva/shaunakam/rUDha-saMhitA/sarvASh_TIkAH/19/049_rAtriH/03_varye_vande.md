@@ -42,10 +42,10 @@ explanation⌋.
 Excellent, high-born, blissful, meet for worship, Night, thou hast come: stay here with friendly spirit. Guard us, the food for men that we have gotten, and all pro- sperity that comes of cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्ये॒ वन्दे॒ सुभ॑गे॒ सुजा॑त॒ आज॑ग॒न्रात्रि॑ सु॒मना॑ इ॒ह स्या॑म्।  
-अ॒स्मांस्त्रा॑यस्व॒ नर्या॑णि जा॒ता अथो॒ यानि॒ गव्या॑नि पु॒ष्ठ्या ॥
+व᳓र्ये व᳓न्दे सु᳓भगे सु᳓जात आ᳓जगन् रा᳓त्रि सुम᳓ना इह᳓ स्याम् ।  
+अस्मां᳓स् त्रायस्व न᳓र्याणि जता᳓ अ᳓थो या᳓नि ग᳓व्यानि पुष्ठ्या᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

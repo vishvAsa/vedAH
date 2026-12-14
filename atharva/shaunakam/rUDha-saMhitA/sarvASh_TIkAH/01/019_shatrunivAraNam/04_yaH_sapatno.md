@@ -25,10 +25,10 @@ i. 33. 2, ii. 4. 6, and see Prāt. ii. 10, 17, and especially 11.—The
 The rival and non-rival, he who in his hatred curses us May all the deities injure him! My nearest, closest mail is prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः स॒पत्नो॒ यो ऽस॑पत्नो॒ यश्च॑ द्वि॒षन्छपा॑ति नः।  
-दे॒वास्तं सर्वे॑ धूर्वन्तु॒ ब्रह्म॒ वर्म॒ ममान्त॑रम् ॥
+यः᳓ सप᳓त्नो यो᳓ ऽसपत्नो य᳓श् च द्विष᳓न् छ᳓पाति नः ।  
+देवा᳓स् तं᳓ स᳓र्वे धूर्वन्तु ब्र᳓ह्म व᳓र्म म᳓मा᳓न्तरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

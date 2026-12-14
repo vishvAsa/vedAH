@@ -23,10 +23,10 @@ Griflith's note, and mine to xix. 45. 2.⌋
 Upon the curser fall his curse! Dwell we with him whose heart is true! We split the cruel villain's ribs whose evil eye bewitches us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒प्तार॑मेतु श॒पथो॒ यः सु॒हार्त्तेन॑ नः स॒ह।  
-चक्षु॑र्मन्त्रस्य दु॒र्हार्दः॑ पृ॒ष्टीरपि॑ शृणीमसि ॥
+शप्ता᳓रम् एतु शप᳓थो यः᳓ सुहा᳓र्त् ते᳓न नः सह᳓ ।  
+च᳓क्षुर्मन्त्रस्य दुर्हा᳓र्दः पृष्टी᳓र् अ᳓पि शृणीमसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

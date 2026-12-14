@@ -26,10 +26,10 @@ namantu*.
 Desiring bliss, at first, light-finding Rishis began religious rite and holy fervour. Thence energy was born, and might, and kingship: so to this man let gathered Gods incline them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒द्रमि॒च्छन्त॒ ऋष॑यः स्व॒र्विद॒स्तपो॑ दी॒क्षामु॑प॒निषे॑दु॒रग्रे॑।  
-ततो॑ रा॒ष्ट्रं बल॒मोज॑श्च जा॒तं तद॑स्मै दे॒वा उ॑प॒संन॑मन्तु ॥
+भद्र᳓म् इछ᳓न्त ऋ᳓षयः स्वर्वि᳓दस् त᳓पो दीक्षा᳓म् उपनि᳓षेदुर् अ᳓ग्रे ।  
+त᳓तो राष्ट्रं᳓ ब᳓लम् ओ᳓जश् च जातं᳓ त᳓द् अस्मै देवा᳓ उपसं᳓नमन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

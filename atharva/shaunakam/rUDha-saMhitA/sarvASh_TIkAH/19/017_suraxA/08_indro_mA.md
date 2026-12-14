@@ -21,10 +21,10 @@ iii. 20. 1 (part) to show that Indra and the Maruts go together.
 May Indra, Marut-girt, protect me from this region. To him, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ मा म॒रुत्वा॑ने॒तस्या॑ दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॑ प्रैमि।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+इ᳓न्द्रो मा मरु᳓त्वान् एत᳓स्या दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रैमि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

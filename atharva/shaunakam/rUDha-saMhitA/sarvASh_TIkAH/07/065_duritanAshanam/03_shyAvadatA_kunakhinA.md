@@ -19,10 +19,10 @@ which is not a bad emendation.
 If with the cripple we have lived, whose teeth are black and nails deformed, With thee, O Apamarga, we wipe all that ill away from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्या॒वद॑ता कुन॒खिना॑ ब॒ण्डेन॒ यत्स॒हासि॒म।  
-अपा॑मार्ग॒ त्वया॑ व॒यं सर्वं॒ तदप॑ मृज्महे ॥
+श्याव᳓दता कुनखि᳓ना बण्डे᳓न य᳓त् सहा᳓सिम᳓ ।  
+अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द् अ᳓प मृज्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ collation-book.⌋
 Down, down beneath the conquerors, let him not rise, concealed in earth, but lie down-smitten with the bolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अध॑रोऽधर॒ उत्त॑रेभ्यो गू॒ढः पृ॑थि॒व्या मोत्सृ॑पत्।  
-वज्रे॒णाव॑हतः शयाम् ॥
+अ᳓धरोऽधर उ᳓त्तरेभ्यो गूढः᳓ पृथिव्या᳓ मो᳓त् सृपत् ।  
+व᳓ज्रेणा᳓वहतः शयाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -16,9 +16,9 @@ title = "२९ ध्रुवाया दिशः"
 So from the mansion's every side to the Great Power be homage paid! Hail to the Gods whose due is Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वाया॑ दि॒शः शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्ये᳡भ्यः ॥
+ध्रुवा᳓या दिशः᳓ शा᳓लाया न᳓मो महिम्ने᳓ स्वा᳓हा देवे᳓भ्यः स्वाह्ये᳙भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

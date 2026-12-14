@@ -43,10 +43,10 @@ note.⌋
 Our Father's Fathers and their sires before them who came, most noble, to the Soma banquet, With these let Yama, yearning with the yearning, rejoicing eat our offerings at his pleasure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये नः॑ पि॒तुःपि॒तरो॒ ये पि॑ताम॒हा अ॑नूजहि॒रे सो॑मपी॒थं वसि॑ष्ठाः।  
-तेभि॑र्य॒मः सं॑ररा॒णोह॒वींष्यु॒शन्नु॒शद्भिः॑ प्रतिका॒मम॑त्तु ॥
+ये᳓ नः पितुः᳓ पित᳓रो ये᳓ पितामहा᳓ अनूजहिरे᳓ सोमपीथं᳓ व᳓सिष्ठाः ।  
+ते᳓भिर् यमः᳓ सम्रराणो᳓ हवीं᳓ष्य् उश᳓न्न् उश᳓द्भिः प्रतिकाम᳓म् अत्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ Weber; Grill, 'took thee into his arm.'
 Yea, Indra laid thee on his arm, to cast the Asuras to the ground. Refute mine adversary's speech. Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ ह चक्रे त्वा बा॒हावसु॑रेभ्य॒ स्तरी॑तवे।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+इ᳓न्द्रो ह चक्रे त्वा बाहा᳓व् अ᳓सुरेभ्य स्त᳓रीतवे ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृण्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

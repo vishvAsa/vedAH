@@ -38,10 +38,10 @@ M.T.R.s.m., *yāúvane*).
 From a good quarter have we gained this guerdon, gift of this man, strength giving, plenteous milker. Bringing in youth old age unto the living, may she bear these together to the Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एयम॑ग॒न्दक्षि॑णाभद्र॒तो नो॑ अ॒नेन॑ द॒त्ता सु॒दुघा॑ वयो॒धाः।  
-यौव॑ने जी॒वानु॑पपृञ्च॒ती ज॒रापि॒तृभ्य॑ उपसं॒परा॑णयादि॒मान् ॥
+ए᳓य᳓म् अगन् द᳓क्षिणा भद्रतो᳓ ना अने᳓न दत्ता᳓ सुदु᳓घा वयोधाः᳓ ।  
+यौ᳓वने जीवा᳓न् उपपृञ्चती᳓ जरा᳓ पितृ᳓भ्य उपसंप᳓राणयाद् इमा᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

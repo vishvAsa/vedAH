@@ -22,10 +22,10 @@ unless we pronounce *pṛthvī́s*. ⌊For the triplicity, comm. cites RV. ii.
 Through thee, O godlike Plant, may I behold all creatures that exist, Three several heavens, three several earths, and these six regions one by one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो दिव॑स्ति॒स्रः पृ॑थि॒वीः षट्चे॒माः प्र॒दिशः॒ पृथ॑क्।  
-त्वया॒हं सर्वा॑ भू॒तानि॒ पश्या॑नि देव्योषधे ॥
+तिस्रो᳓ दि᳓वस् तिस्रः᳓ पृथिवीः᳓ ष᳓ट् चेमाः᳓ प्रदि᳓शाः पृ᳓थक् ।  
+त्व᳓याहं᳓ स᳓र्वा भूता᳓नि प᳓श्यानि देव्य् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ with 46. i **c, d**.
 Sarasvati, in thy decrees, Goddess, in thy celestial laws, Accept the offered sacrifice, and, Goddess, grant us progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर॑स्वति व्र॒तेषु॑ ते दि॒व्येषु॑ देवि॒ धाम॑सु।  
-जु॒षस्व॑ ह॒व्यमाहु॑तं प्र॒जां दे॑वि ररास्व नः ॥
+स᳓रस्वति व्रते᳓षु ते दिव्ये᳓षु देवि धा᳓मसु ।  
+जुष᳓स्व हव्य᳓म् आ᳓हुतं प्रजा᳓म् देवि ररास्व नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

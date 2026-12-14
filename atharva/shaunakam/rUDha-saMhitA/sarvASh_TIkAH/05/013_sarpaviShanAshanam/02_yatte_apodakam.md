@@ -23,10 +23,10 @@ Kāuś. (29. 2) calls the verse *grahaṇī*. ⌊For *neśat*, see *Skt. Gram.*
 All the non-fluid portion of thy venom, I receive in these. I take thy middlemost, thy highest, lowest juice: may it be spent and lest by reason of thy fear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ अपो॑दकं वि॒षं तत्त॑ ए॒तास्व॑ग्रभम्।  
-गृ॒ह्णामि॑ ते मध्य॒ममु॑त्त॒मं रस॑मु॒ताव॒मं भि॒यसा॑ नेश॒दादु॑ ते ॥
+य᳓त् ते अ᳓पोदकं विषं᳓ त᳓त् त एता᳓स्व् अग्रभम् ।  
+गृह्णा᳓मि ते मध्यम᳓म् उत्तमं᳓ र᳓सम् उता᳓वम᳓म् भिय᳓सा नेशद् आ᳓द् उ ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

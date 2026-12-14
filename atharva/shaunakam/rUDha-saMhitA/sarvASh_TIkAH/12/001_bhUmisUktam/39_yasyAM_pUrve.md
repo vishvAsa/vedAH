@@ -22,10 +22,10 @@ iii. 14. 2, in driving out the kine from the place of sacrifice.
 On whom the ancient Rishis, they who made the world, sang forth the cows, Seven worshippers, by session, with their fervent zeal and sacrifice;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॒ पूर्वे॑ भूत॒कृत॒ ऋष॑यो॒ गा उदा॑नृ॒चुः।  
-स॒प्त स॒त्रेण॑ वे॒धसो॑ य॒ज्ञेन॒ तप॑सा स॒ह ॥
+य᳓स्यां पू᳓र्वे भूतकृ᳓त ऋ᳓षयो गा᳓ उ᳓दानृचुः᳓ ।  
+सप्त᳓ सत्रे᳓ण वेध᳓सो यज्ञे᳓न त᳓पसा सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

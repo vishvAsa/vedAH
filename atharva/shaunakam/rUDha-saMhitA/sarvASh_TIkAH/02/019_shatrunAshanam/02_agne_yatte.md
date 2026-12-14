@@ -20,9 +20,9 @@ thine, force back him' etc.?⌋
 Flame thou, O Agni, with that flame of thine against the man who hates us, whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ यत्ते॒ हर॒स्तेन॒ तं प्रति॑ हर॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+अ᳓ग्ने य᳓त् ते ह᳓रस् ते᳓न तं᳓ प्र᳓ति हर यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

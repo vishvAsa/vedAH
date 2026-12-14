@@ -28,10 +28,10 @@ her.
 Thou who as Queen of men art Indra's equal, a Goddess coming with a thousand tresses, To thee our sacrifices are performed, O Consort of Vishnu Goddess, urge thy Lord to bounty!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या वि॒श्पत्नीन्द्र॒मसि॑ प्र॒तीची॑ स॒हस्र॑स्तुकाभि॒यन्ती॑ दे॒वी।  
-विष्णोः॑ पत्नि॒ तुभ्यं॑ रा॒ता ह॒वींषि॒ पतिं॑ देवि॒ राध॑से चोदयस्व ॥
+या᳓ विश्प᳓त्नी᳓न्द्रम् अ᳓सि प्रती᳓ची सह᳓स्रस्तुकाभिय᳓न्ती देवी᳓ ।  
+वि᳓ष्णोः पत्नि तु᳓भ्यं राता᳓ हवीं᳓षि प᳓तिं देवि रा᳓धसे चोदयस्व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

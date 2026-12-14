@@ -23,10 +23,10 @@ syllables.
 This our nutritious genial flow, God Tvashtar! and growth of wealth, pour down on this man's kindred.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वन॑स्प॒तेऽव॑ सृजा॒ ररा॑णः।  
-त्मना॑ दे॒वेभ्यो॑ अ॒ग्निर्ह॒व्यं श॑मि॒ता स्व॑दयतु ॥
+व᳓नस्पते᳓ ऽव सृजा र᳓राणः ।  
+त्म᳓ना देवे᳓भ्यो अग्नि᳓र् हव्यं᳓ शमिता᳓ स्वदयतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

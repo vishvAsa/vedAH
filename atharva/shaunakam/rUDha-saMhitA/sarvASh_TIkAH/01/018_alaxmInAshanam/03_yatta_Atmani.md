@@ -23,10 +23,10 @@ questionable.
 Each fearful sign upon thy body, in thyself, each inauspicious mark seen in thy hair, thy face, All this we drive away and banish with our speech. May Savitar the God graciously further thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्त॑ आ॒त्मनि॑ त॒न्वां॑ घो॒रमस्ति॒ यद्वा॒ केशे॑षु प्रति॒चक्ष॑णे वा।  
-सर्वं॒ तद्वा॒चाप॑ हन्मो व॒यं दे॒वस्त्वा॑ सवि॒ता सू॑दयतु ॥
+य᳓त् त आत्म᳓नि तन्वां᳙ घोर᳓म् अ᳓स्ति य᳓द् वा के᳓शेषु प्रतिच᳓क्षणे वा ।  
+स᳓र्वं त᳓द् वाचा᳓प हन्मो वयं᳓ देव᳓स् त्वा सविता᳓ सूदयतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

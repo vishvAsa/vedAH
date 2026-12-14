@@ -23,10 +23,10 @@ abhyavanejayati*).
 On Agni here, the Breaker-up, we wipe impurities away. Cleansed, fit for sacrifice have we become: may he prolong our lives.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मिन्व॒यं संक॑सुके अ॒ग्नौ रि॒प्राणि॑ मृज्महे।  
-अभू॑म य॒ज्ञियाः॑ शु॒द्धाः प्र ण॒ आयूं॑षि तारिषत् ॥
+अस्मि᳓न् वयं᳓ सं᳓कसुके अग्नौ᳓ रिप्रा᳓णि मृज्महे ।  
+अ᳓भूम यज्ञि᳓याः शुद्धाः᳓ प्र᳓ ण आ᳓यूंषि तारिषत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

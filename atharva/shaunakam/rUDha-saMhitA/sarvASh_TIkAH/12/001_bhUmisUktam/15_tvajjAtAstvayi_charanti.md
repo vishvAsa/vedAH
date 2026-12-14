@@ -19,10 +19,10 @@ Ppp. reads in **b** *ca* instead of the second *tvam*.
 Produced from thee, on thee move mortal creatures: thou bearest them, both quadruped and biped. Thine, Prithivi, are these Five human Races, for whom, though mortal, Surya as he rises spreads with his rays the light that is immortal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वज्जा॒तास्त्वयि॑ चरन्ति॒ मर्त्या॒स्त्वं बि॑भर्षि द्वि॒पद॒स्त्वं चतु॑ष्पदः।  
-तवे॒मे पृ॑थिवि॒ पञ्च॑ मान॒वा येभ्यो॒ ज्योति॑र॒मृतं॒ मर्त्ये॑भ्य उ॒द्यन्त्सूर्यो॑ र॒श्मिभि॑रात॒नोति॑ ॥
+त्व᳓ज् जाता᳓स् त्व᳓यि चरन्ति म᳓र्त्यास् त्वं᳓ बिभर्षि द्विप᳓दस् त्वं᳓ च᳓तुष्पदः ।  
+त᳓वेमे᳓ पृथिवि प᳓ञ्च मानवा᳓ ये᳓भ्यो ज्यो᳓तिर् अमृ᳓तं म᳓र्त्येभ्य उद्य᳓न्त् सू᳓र्यो रश्मि᳓भिर् आतनो᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

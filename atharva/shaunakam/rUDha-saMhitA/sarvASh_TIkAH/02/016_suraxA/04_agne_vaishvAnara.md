@@ -20,9 +20,9 @@ explanations of *vāiśvānara* 'belonging to all men,' one of them as
 Agni Vaisvānara, with all Gods preserve me! All hail to thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ वैश्वानर॒ विश्वै॑र्मा दे॒वैः पा॑हि॒ स्वाहा॑ ॥
+अ᳓ग्ने वैश्वानर वि᳓श्वैर् मा देवैः᳓ पाहि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

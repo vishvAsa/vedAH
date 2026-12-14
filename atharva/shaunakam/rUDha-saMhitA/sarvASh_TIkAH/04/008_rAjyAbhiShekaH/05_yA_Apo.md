@@ -40,10 +40,10 @@ vigor of the waters of all three worlds.⌋
 Heaven's waters joyous in their milk, the waters of middle air, and those that earth containeth- I with the gathered power and might of all these waters sprinkle thee,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या आपो॑ दि॒व्याः पय॑सा॒ मद॑न्त्य॒न्तरि॑क्ष उ॒त वा॑ पृथि॒व्याम्।  
-तासां॑ त्वा॒ सर्वा॑साम॒पाम॒भि षि॑ञ्चामि॒ वर्च॑सा ॥
+या᳓ आ᳓पो दिव्याः᳓ प᳓यसा म᳓दन्त्य् अन्त᳓रिक्ष उत᳓ वा पृथिव्या᳓म् ।  
+ता᳓सां त्वा स᳓र्वासाम् अपा᳓म् अभि᳓ षिञ्चामि व᳓र्चसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

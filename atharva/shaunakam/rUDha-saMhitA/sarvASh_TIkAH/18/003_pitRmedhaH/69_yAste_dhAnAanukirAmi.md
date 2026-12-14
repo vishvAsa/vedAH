@@ -48,10 +48,10 @@ for sesame: so śrāddhakalpa, iv. 5, as cited by Caland,
 Grains which for thee I scatter, mixt with Sesamum, as holy food, May they for thee be excellent and potent: King Yama look on them as thine with favour!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॑ धा॒नाअ॑नुकि॒रामि॑ ति॒लमि॑श्राः स्व॒धाव॑तीः।  
-तास्ते॑ सन्तु वि॒भ्वीःप्र॒भ्वीस्तास्ते॑ य॒मो राजानु॑ मन्यताम् ॥
+या᳓स् ते धाना᳓ अनुकिरा᳓मि तिल᳓मिश्रा स्वधा᳓वतीः ।  
+ता᳓स् ते सन्तु विभ्वीः᳓ प्रभ्वी᳓स् ता᳓स् ते यमो᳓ रा᳓जा᳓नु मन्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

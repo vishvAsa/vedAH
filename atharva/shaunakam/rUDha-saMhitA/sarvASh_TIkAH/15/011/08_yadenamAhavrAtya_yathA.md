@@ -21,9 +21,9 @@ SPP's have *vaśám*.⌋
 When he says to him, Vratya, as thy will is so let it be, he secures to himself thereby the fulfilment of his will.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदे॑न॒माह॒व्रात्य॒ यथा॑ ते॒ वश॒स्तथा॒स्त्विति॒ वश॑मे॒व तेनाव॑ रुन्द्धे ॥
+य᳓द् एनम् आ᳓ह व्रा᳓त्य य᳓था ते व᳓शस् त᳓थास्त्व् इ᳓ति व᳓शम् एव᳓ ते᳓ना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

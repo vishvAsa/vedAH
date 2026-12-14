@@ -23,10 +23,10 @@ means rather 'on whose way \[is\] even whatever is afar.'
 Lords of all near and even of what is distant, famed as the best and skilfullest of archers, Lords of this world both quadruped and biped, Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ययो॑रभ्य॒ध्व उ॒त यद्दू॒रे चि॒द्यौ वि॑दि॒तावि॑षु॒भृता॒मसि॑ष्ठौ।  
-याव॒स्येशा॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+य᳓योर् अभ्यभ्व᳓ उत᳓ य᳓द् दूरे᳓ चिद् यौ᳓ विदिता᳓व् इषुभृ᳓ताम् अ᳓सिष्ठौ ।  
+या᳓व् अस्ये᳓शथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

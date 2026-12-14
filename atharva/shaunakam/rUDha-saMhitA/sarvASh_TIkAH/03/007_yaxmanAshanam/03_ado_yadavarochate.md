@@ -29,10 +29,10 @@ Scorpionis⌋.
 That which shines younder, like a roof resting on four walls, down on us,-- Therewith from out thy body we drive all the chronic malady,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒दो यद॑व॒रोच॑ते॒ चतु॑ष्पक्षमिव छ॒दिः।  
-तेना॑ ते॒ सर्वं॑ क्षेत्रि॒यमङ्गे॑भ्यो नाशयामसि ॥
+अदो᳓ य᳓द् अवरो᳓चते च᳓तुष्पक्षम् इव छदिः᳓ ।  
+ते᳓ना ते स᳓र्वं क्षेत्रिय᳓म् अ᳓ङ्गेभ्यो नाशयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

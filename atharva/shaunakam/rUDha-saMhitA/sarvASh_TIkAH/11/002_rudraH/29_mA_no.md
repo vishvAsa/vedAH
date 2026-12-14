@@ -24,10 +24,10 @@ rudra rīriṣaḥ*. The comm. has *vakṣatas* in **b**. ⌊Ppp. has, for **b**
 Harm thou among us neither great nor little, not one who bears us, not our future bearers. Injure no sire among us, harm no mother. Forbear to injure our own bodies, Rudra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ म॒हान्त॑मु॒त मा नो॑ अर्भ॒कं मा नो॒ वह॑न्तमु॒त मा नो॑ वक्ष्य॒तः।  
-मा नो॑ हिंसीः पि॒तरं॑ मा॒तरं॑ च॒ स्वां त॒न्वं᳡ रुद्र॒ मा री॑रिषो नः ॥
+मा᳓ नो महा᳓न्तम् उत᳓ मा᳓ नो अर्भकं᳓ मा᳓ नो व᳓हन्तम् उत᳓ मा᳓ नो वक्ष्यतः᳓ ।  
+मा᳓ नो हिंसीः पित᳓रं मात᳓रं च स्वां᳓ तन्वं᳙ रुद्र मा᳓ रीरिसो नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -24,10 +24,10 @@ far correct that the verses can be read as 28 syllables.
 Thou art the Hawk, Gayatri's lord: I hold thee fast. Happily bear me to the goal of this my sacrifice. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्ये॒नो᳡ऽसि॑ गाय॒त्रच्छ॑न्दा॒ अनु॒ त्वा र॑भे।  
-स्व॒स्ति मा॒ सं व॑हा॒स्य य॒ज्ञस्यो॒दृचि॒ स्वाहा॑ ॥
+श्येनो᳓ ऽसि गायत्र᳓छन्दा अ᳓नु त्वा᳓ रभे ।  
+स्वस्ति᳓ मा सं᳓ वहास्य᳓ यज्ञ᳓स्योदृ᳓चि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

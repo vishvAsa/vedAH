@@ -24,10 +24,10 @@ equivalent of *iḍás*.
 Sarasvati, who comest with the Fathers, joying in hymns, O Goddess, and oblations, Give plenteous wealth to this the sacrificer, a portion, worth a thousand, of refreshment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर॑स्वति॒ यास॒रथं॑ य॒याथो॒क्थैः स्व॒धाभि॑र्देवि पि॒तृभि॒र्मद॑न्ती।  
-स॑हस्रा॒र्घमि॒डोअत्र॑ भा॒गं रा॒यस्पोषं॒ यज॑मानाय धेहि ॥
+स᳓रस्वति या᳓ सर᳓थं यया᳓थोक्थैः᳓ स्वधा᳓भिर् देवि पितृ᳓भिर् म᳓दन्ती ।  
+सहस्रार्घ᳓म् इडो᳓ अ᳓त्र भागं᳓ राय᳓स् पो᳓षं य᳓जमानाय धेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

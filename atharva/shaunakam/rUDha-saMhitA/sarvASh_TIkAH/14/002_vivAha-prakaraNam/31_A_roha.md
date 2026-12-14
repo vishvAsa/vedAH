@@ -25,10 +25,10 @@ nuptial bed (vs. 23 immediately follows: see above).
 Rise, mount the bridal bed with cheerful spirit. Here bring forth children to this man thy husband. Watchful and understanding like Indrani wake thou before the earliest light of Morning.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ रो॑ह॒ तल्पं॑सुमन॒स्यमा॑ने॒ह प्र॒जां ज॑नय॒ पत्ये॑ अ॒स्मै।  
-इ॑न्द्रा॒णीव॑ सु॒बुधा॒बुध्य॑माना॒ ज्योति॑रग्रा उ॒षसः॒ प्रति॑ जागरासि ॥
+आ᳓ रोह त᳓ल्पं सुमनस्य᳓मानेह᳓ प्रजां᳓ जनय प᳓त्ये अस्मै᳓ ।  
+इन्द्राणी᳓व सुबु᳓धा बु᳓ध्यमाना ज्यो᳓तिरग्रा उष᳓सः प्र᳓ति जागरासि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

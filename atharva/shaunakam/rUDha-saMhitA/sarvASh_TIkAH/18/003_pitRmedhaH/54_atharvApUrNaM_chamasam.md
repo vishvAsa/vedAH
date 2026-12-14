@@ -21,10 +21,10 @@ note on Part VII., above, p. 848.⌋
 The chalice brimming o'er which erst Atharvan offered to Indra, Lord of wealth and treasure, Indu therein sets draught of virtuous action, and ever purifies himself within it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथ॑र्वापू॒र्णं च॑म॒सं यमि॑न्द्रा॒याबि॑भर्वा॒जिनी॑वते।  
-तस्मि॑न्कृणोति सुकृ॒तस्य॑भ॒क्षं तस्मि॒न्निन्दुः॑ पवते विश्व॒दानीम् ॥
+अ᳓थर्वा पूर्ण᳓म् चमस᳓म् य᳓म् इन्द्राया᳓बिभर् वाजि᳓नीवते ।  
+त᳓स्मिन् कृणोति सुकृत᳓स्य भक्षं᳓ त᳓स्मिन् इ᳓न्दुः पवते विश्वदा᳓नि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

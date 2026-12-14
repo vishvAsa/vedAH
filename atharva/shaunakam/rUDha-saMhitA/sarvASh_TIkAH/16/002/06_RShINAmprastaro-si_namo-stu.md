@@ -25,9 +25,9 @@ connection of those ceremonies with the one implied here.
 Thou art the couch of the Rishis. Let worship be paid to the divine couch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋषी॑णांप्रस्त॒रो᳡ऽसि॒ नमो॑ऽस्तु॒ दैवा॑य प्रस्त॒राय॑ ॥
+ऋ᳓षीणां प्रस्तरो᳓ ऽसि न᳓मो ऽस्तु दै᳓वाय प्रस्तरा᳓य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

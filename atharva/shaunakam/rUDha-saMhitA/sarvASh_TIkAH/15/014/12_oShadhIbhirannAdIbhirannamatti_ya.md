@@ -14,9 +14,9 @@ herbs as food-eaters doth he eat food who knoweth thus.
 He who hath this knowledge eats food with herbs as food-eaters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑धीभिरन्ना॒दीभि॒रन्न॑मत्ति॒ य ए॒वं वेद॑ ॥
+ओ᳓षधीभिर् अन्नादी᳓भिर् अ᳓न्नम् अत्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

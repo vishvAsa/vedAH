@@ -16,9 +16,9 @@ title = "०९ यः पृथिवीम्बृहस्पतिमग्
 Who knows that Earth is Brihaspati and Agni Priesthood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः पृ॑थि॒वींबृह॒स्पति॑म॒ग्निं ब्र॑ह्म॒ वेद॑ ॥
+यः᳓ पृथिवीं᳓ बृ᳓हस्प᳓तिम् अग्निं᳓ ब्रह्म वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

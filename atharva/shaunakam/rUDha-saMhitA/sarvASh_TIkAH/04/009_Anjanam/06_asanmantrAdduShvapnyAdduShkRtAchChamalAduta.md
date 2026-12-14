@@ -22,10 +22,10 @@ understand *asanmantrá* as simply "untrue speech" (so Grill,
 From lying speech, from evil dream, from wicked act and sinfulness, From hostile and malignant eye,--from these, O Salve, protect us well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑सन्म॒न्त्राद्दु॒ष्वप्न्या॑द्दुष्कृ॒ताच्छम॑लादु॒त।  
-दु॒र्हार्द॒श्चक्षु॑षो घो॒रात्तस्मा॑न्नः पाह्याञ्जन ॥
+असन्मन्त्रा᳓द् दुष्व᳓प्न्याद् दुष्कृता᳓च् छ᳓मलाद् उत᳓ ।  
+दुर्हा᳓र्दश् च᳓क्षुषो घोरा᳓त् त᳓स्मान् नः पाह्य् आञ्जन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

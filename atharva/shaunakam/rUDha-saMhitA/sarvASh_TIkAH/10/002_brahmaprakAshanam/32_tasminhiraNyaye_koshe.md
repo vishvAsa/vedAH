@@ -20,10 +20,10 @@ Ppp. reads in **b** *tridive* for *tryare*, and, in **c**, *antar* for
 Men deep in lore of Brahma know that Animated Being which Dwells in the golden treasure-chest that hath three spokes and three supports.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मि॑न्हिर॒ण्यये॒ कोशे॒ त्र्य॑रे॒ त्रिप्र॑तिष्ठिते।  
-तस्मि॒न्यद्य॒क्षमा॑त्म॒न्वत्तद्वै ब्र॑ह्म॒विदो॑ विदुः ॥
+त᳓स्मिन् हिरण्य᳓ये को᳓शे त्र्य᳙रे त्रि᳓प्रतिष्ठिते ।  
+त᳓स्मिन् य᳓द् यक्ष᳓म् आत्मन्व᳓त् त᳓द् वै᳓ ब्रह्मवि᳓दो विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

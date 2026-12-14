@@ -25,10 +25,10 @@ cow that is to be exchanged for the soma-plant.
 Rise up to earth, rise up to heaven above it; rise up to opulence, rise up to kingship. Rise up to offspring, rise to life immortal; rise, and with Rohita unite thy body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिवं॑ च॒ रोह॑ पृथि॒वीं च॑ रोह रा॒ष्ट्रं च॒ रोह॒ द्रवि॑णं च रोह।  
-प्र॒जां च॒ रोहा॒मृतं॑ च रोह॒ रोहि॑तेन त॒न्वं१॒॑ सं स्पृ॑शस्व ॥
+दि᳓वं च रो᳓ह पृथिवीं᳓ च रोह राष्ट्रं᳓ च रो᳓ह द्र᳓विणं च रोह ।  
+प्रजां᳓ च रो᳓हामृ᳓तं च रोह रो᳓हितेन तन्व᳙१ं सं᳓ स्पृशस्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

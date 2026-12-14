@@ -16,9 +16,9 @@ title = "०४ अन्तरिक्षाय स्वाहा"
 All hail to Air!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षाय॒ स्वाहा॑ ॥
+अन्त᳓रिक्षाय स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

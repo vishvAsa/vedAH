@@ -21,10 +21,10 @@ TB. (also ĀpśS. xiv. 27. 7, which agrees with it throughout ⌊except
 This man hath Indra stablished, made secure by constant sacri- fice. Soma, and Brahmanaspati here present bless and comfort him!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ ए॒तम॑दीधरद् ध्रु॒वं ध्रु॒वेण॑ ह॒विषा॑।  
-तस्मै॒ सोमो॒ अधि॑ ब्रवद॒यं च॒ ब्रह्म॑ण॒स्पतिः॑ ॥
+इ᳓न्द्र एत᳓म् अदीधरत् ध्रुवं᳓ ध्रुवे᳓ण हवि᳓षा ।  
+त᳓स्मै सो᳓मो अ᳓धि ब्रवद् अयं᳓ च ब्र᳓ह्मणस् प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -13,9 +13,9 @@ title = "०७ स उत्तमान्दिशमनु"
 He went away to the last region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उ॑त्त॒मांदिश॒मनु॒ व्य᳡चलत् ॥
+स᳓ उत्तमां᳓ दि᳓शम् अ᳓नु व्य् अ᳙चलत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -32,10 +32,10 @@ solution of the difficulty is yet found.
 Indeed he hath not named her name: thou with this husband dalliest not, Far into distance most remote we drive the rival wife away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒हि ते॒ नाम॑ ज॒ग्राह॒ नो अ॒स्मिन्र॑मसे॒ पतौ॑।  
-परा॑मे॒व प॑रा॒वतं॑ स॒पत्नीं॑ गमयामसि ॥
+नहि᳓ ते ना᳓म जग्रा᳓ह नो᳓ अस्मि᳓न् रमसे प᳓तौ ।  
+प᳓राम् एव᳓ पराव᳓तं सप᳓त्नीं गमयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

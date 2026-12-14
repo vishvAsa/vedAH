@@ -19,10 +19,10 @@ The comm., without explaining why, glosses *sūrí* with *abhijña*
 A prince art thou, giver of speech, thou art our bodies' strong defence. Reach thy superior, thou; surpass thine equal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॒रिर॑सि वर्चो॒धा अ॑सि तनू॒पानो॑ ऽसि।  
-आ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं क्रा॑म ॥
+सूरि᳓र् असि वर्चोधा᳓ असि तनूपा᳓नो ऽसि ।  
+आप्नुहि᳓ श्रे᳓यांसम् अ᳓ति समं᳓ क्राम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

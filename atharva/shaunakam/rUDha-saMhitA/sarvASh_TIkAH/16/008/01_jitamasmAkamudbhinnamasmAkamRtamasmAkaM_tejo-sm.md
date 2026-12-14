@@ -29,9 +29,9 @@ note to xv. 5. 7⌋.
 Whatever we have gained, whatever hath accrued to us, our Right, our energy, our Devotion, our heavenly light, our sacrifice, our domestic animals, our offspring, our men,--from all share herein we exclude Such-an-one, descendant of Such- an-one, son of Such-a-woman. Let him not be freed from the noose of Grahi. Here I bind up his splendour, his energy, his vital breath, his life, and cast him down beneath me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जि॒तम॒स्माक॒मुद्भि॑न्नम॒स्माक॑मृ॒तम॒स्माकं॒ तेजो॒ऽस्माकं॒ ब्रह्मा॒स्माकं॒स्व᳡र॒स्माकं॑ य॒ज्ञो॒३॒॑ऽस्माकं॑ प॒शवो॒ऽस्माकं॑ प्र॒जा अ॒स्माकं॑ वी॒राअ॒स्माक॑म् ॥
+जित᳓म् अस्मा᳓कम् उ᳓द्भिन्नम् अस्मा᳓कम् ऋत᳓म् अस्मा᳓कं ते᳓जस् अस्मा᳓कं ब्र᳓ह्मास्मा᳓कं स्व᳙र् अस्मा᳓कं यज्ञो᳙३ ऽस्मा᳓कं पश᳓वो ऽस्मा᳓कं प्रजा᳓ अस्मा᳓कं वीरा᳓ अस्मा᳓कम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

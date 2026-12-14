@@ -29,10 +29,10 @@ passed without notice by the Anukr.
 As Indra, having seized him, set his foot upon Udvachana, Even so for all the coming years I cast those men beneath my feet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथेन्द्र॑ उ॒द्वाच॑नं ल॒ब्ध्वा च॒क्रे अ॑धस्प॒दम्।  
-कृ॒ण्वे॒३॒॑हमध॑रा॒न्तथा॒मूञ्छ॑श्व॒तीभ्यः॒ समा॑भ्यः ॥
+य᳓थे᳓न्द्र उद्वा᳓चनं लब्ध्वा᳓ चक्रे᳓ अधस्पद᳓म् ।  
+कृण्वे᳓ ऽह᳓म् अ᳓धरान् त᳓था अमू᳓ञ् छश्वती᳓भ्यः स᳓माभ्यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

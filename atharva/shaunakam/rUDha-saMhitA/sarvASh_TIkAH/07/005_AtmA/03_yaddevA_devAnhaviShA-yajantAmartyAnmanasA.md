@@ -19,10 +19,10 @@ The verse is no *pan̄kti*, but a good *triṣṭubh*.
 Where the Gods worshipped Gods with their oblation, worship- ped immortals with immortal spirit, There in the loftiest heaven may we be happy, and look upon that light when Surya rises.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दे॒वा दे॒वान्ह॒विषा॑ऽयज॒न्ताम॑र्त्या॒न्मन॒सा म॑र्त्येन।  
-मदे॑म॒ तत्र॑ पर॒मे व्यो᳡म॒न्पश्ये॑म॒ तदुदि॑तौ॒ सूर्य॑स्य ॥
+य᳓द् देवा᳓ देवा᳓न् हवि᳓षा ऽयजन्ता᳓मर्त्यान् म᳓नसा᳓ मर्त्येन ।  
+म᳓देम त᳓त्र परमे᳓ व्यो᳙मन् प᳓श्येम त᳓द् उ᳓दितौ सू᳓र्यस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

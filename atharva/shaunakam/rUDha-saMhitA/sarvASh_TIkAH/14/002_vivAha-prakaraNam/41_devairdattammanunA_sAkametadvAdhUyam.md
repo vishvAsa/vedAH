@@ -26,10 +26,10 @@ with 1. 25. The verse is a good *triṣṭubh*, if emended as proposed in
 Sent by the Gods associate with Manu, the vesture of the bride, the nuptial garment, He who bestows this on a thoughtful Brahman, drives from the marriage-bed all evil demons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वैर्द॒त्तंमनु॑ना सा॒कमे॒तद्वाधू॑यं॒ वासो॑ व॒ध्व᳡श्च॒ वस्त्र॑म्।  
-यो ब्र॒ह्मणे॑चिकि॒तुषे॒ ददा॑ति॒ स इद्रक्षां॑सि॒ तल्पा॑नि हन्ति ॥
+देवै᳓र् दत्तं᳓ म᳓नुना साक᳓म् एत᳓द् वा᳓धूयं वा᳓सो वध्व᳙श् च व᳓स्त्रम् ।  
+यो᳓ ब्रह्म᳓णे चिकितु᳓षे द᳓दाति स᳓ इ᳓द् र᳓क्षांसि त᳓ल्पानि हन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

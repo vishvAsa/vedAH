@@ -34,10 +34,10 @@ both editions (see p. 923).⌋
 My shield is Heaven and Earth, my shield is the bright Day, my shield the Sun. The Visva Devas made my shield. Let not misfortune fall on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्म॑ मे॒ द्यावा॑पृथि॒वी वर्माह॒र्वर्म॒ सूर्यः॑।  
-वर्म॑ मे॒ विश्वे॑ दे॒वाः क्र॒न्मा मा॒ प्राप॑त्प्रतीचि॒का ॥
+व᳓र्म मे द्या᳓वापृथिवी᳓ व᳓र्मा᳓हर् व᳓र्म सू᳓र्यः ।  
+व᳓र्म मे वि᳓श्वे देवाः᳓ क्रन् मा᳓ मा प्रा᳓पत् प्रतीचिका᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

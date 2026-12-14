@@ -18,9 +18,9 @@ gorūpam*.⌋
 This verily is omniform, wearing all forms, bovine-formed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्वै वि॒श्वरू॑पं॒ सर्व॑रूपं गोरू॒पम् ॥
+एत᳓द् वै᳓ विश्व᳓रूपं स᳓र्वरूपं गोरूप᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

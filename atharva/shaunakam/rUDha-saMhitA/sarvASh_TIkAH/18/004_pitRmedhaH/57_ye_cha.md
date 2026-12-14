@@ -33,10 +33,10 @@ loose the cow that was led with the corpse to the funeral pile.
 To all, the living and the dead, all that are born, the worshipful. Let the full brook of fatness run, o'erflowing, with stream of mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये च॑ जी॒वा येच॑ मृ॒ता ये जा॒ता ये च॑ य॒ज्ञियाः॑।  
-तेभ्यो॑ घृ॒तस्य॑ कु॒ल्यै᳡तु॒ मधु॑धाराव्युन्द॒ती ॥
+ये᳓ च जीवा᳓ ये᳓ च मृता᳓ ये᳓ जाता᳓ ये᳓ च यज्ञि᳓याः ।  
+ते᳓भ्यो घृत᳓स्य कुल्यै᳓तु म᳓धुधारा व्युन्दती᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

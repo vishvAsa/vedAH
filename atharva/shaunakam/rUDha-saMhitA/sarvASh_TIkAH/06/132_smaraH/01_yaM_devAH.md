@@ -18,10 +18,10 @@ together with longing—that I heat for thee by Varuṇa's ordinance
 The Philter, burning with the pangs of yearning love, which Gods have poured within the bosom of the floods, That spell for thee I heat by Varuna's decree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं दे॒वाः स्म॒रमसि॑ञ्चन्न॒प्स्व१॒॑न्तः शोशु॑चानं स॒हाध्या।  
-तं ते॑ तपामि॒ वरु॑णस्य॒ धर्म॑णा ॥
+यं᳓ देवाः᳓ स्मर᳓म् अ᳓सिञ्चन्न् अप्स्व् अ᳙न्तः᳓ शो᳓शुचानं सहा᳓ध्या᳓ ।  
+तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

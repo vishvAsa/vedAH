@@ -23,10 +23,10 @@ ends with *vasema* and has for **b** *śivā varṣā abhayā śaran naḥ*.⌋
 Maintain us in well-being Summer, Winter Dew-time and Spring, Autumn, and Rainy Season Give us our share of cattle and of Children. May we enjoy your unassailed protection.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्री॒ष्मो हे॑म॒न्तः शिशि॑रो वस॒न्तः श॒रद्व॒र्षाः स्वि॒ते नो॑ दधात।  
-आ नो॒ गोषु॒ भज॒ता प्र॒जायां॑ निवा॒त इद्वः॑ शर॒णे स्या॑म ॥
+ग्रीष्मो᳓ हेमन्तः᳓ शि᳓शिरो वसन्तः᳓ शर᳓द् वर्षाः᳓ स्विते᳓ नो दधात ।  
+आ᳓ नो गो᳓षु भ᳓जता᳓ प्रजा᳓यां निवात᳓ इ᳓द् वः शरणे᳓ स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

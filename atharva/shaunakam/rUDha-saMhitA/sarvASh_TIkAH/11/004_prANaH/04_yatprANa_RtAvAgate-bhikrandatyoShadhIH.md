@@ -19,10 +19,10 @@ be compared the similar half-verse RV. v. 83. 9 **c, d**.
 When the due season hath arrived and Prana shouteth to herbs, Then all is joyful, yea, each thing upon the surface of the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प्रा॒ण ऋ॒तावाग॑तेऽभि॒क्रन्द॒त्योष॑धीः।  
-सर्वं॑ त॒दा प्र मो॑दते॒ यत्किं च॒ भूम्या॒मधि॑ ॥
+य᳓त् प्राण᳓ ऋता᳓व् आ᳓गते ऽभिक्र᳓न्दत्य् ओ᳓षधीः ।  
+स᳓र्वं तदा᳓ प्र᳓ मोदते य᳓त् किं᳓ च भू᳓म्याम् अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

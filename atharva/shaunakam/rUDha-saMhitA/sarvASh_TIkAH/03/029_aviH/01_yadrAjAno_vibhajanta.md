@@ -30,10 +30,10 @@ reads in **b** *-pūrttásya;* ⌊for consistency, delete one *t*⌋.
 When yonder kings who sit beside Yama divide among them- selves the sixteenth part of hopes fulfilled, A ram bestowed as sacrifice, white-footed, frees us from the tax.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्राजा॑नो वि॒भज॑न्त इष्टापू॒र्तस्य॑ षोड॒शं य॒मस्या॒मी स॑भा॒सदः॑।  
-अवि॒स्तस्मा॒त्प्र मु॑ञ्चति द॒त्तः शि॑ति॒पात्स्व॒धा ॥
+य᳓द् रा᳓जानो विभ᳓जन्त इष्टापूर्त᳓स्य षोडश᳓म् यम᳓स्यामी᳓ सभास᳓दः ।  
+अ᳓विस् त᳓स्मात् प्र᳓ मुञ्चति दत्तः᳓ शितिपा᳓त् स्वधा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

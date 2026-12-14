@@ -23,10 +23,10 @@ our 57.⌋
 Whate'er I say I speak with honey-sweetness, whatever I behold for that they love me. Dazzling, impetuous am I: others who fiercely stir I slay.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वदा॑मि॒ मधु॑म॒त्तद्व॑दामि॒ यदीक्षे॒ तद्व॑नन्ति मा।  
-त्विषी॑मानस्मि जूति॒मानवा॒न्यान्ह॑न्मि॒ दोध॑तः ॥
+य᳓द् व᳓दामि म᳓धुमत् त᳓द् वदामि य᳓द् ई᳓क्षे त᳓द् वनन्ति मा ।  
+त्वि᳓षीमान् अस्मि जूतिमा᳓न् अ᳓वान्या᳓न् हन्मि दो᳓धतः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

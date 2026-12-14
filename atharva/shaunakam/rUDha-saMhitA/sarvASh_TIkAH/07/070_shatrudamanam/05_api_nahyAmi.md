@@ -24,10 +24,10 @@ for *ghorásya manyúnā* in **c**, and *sárvam* for *téna* and *kṛtám* for
 Behind thy back I tie thine arms, I bind a bandage on thy mouth: With the terrific Agni's wrath have I destroyed thy sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपि॑ नह्यामि ते बा॒हू अपि॑ नह्याम्या॒स्य᳡म्।  
-अ॒ग्नेर्घो॒रस्य॑ म॒न्युना॒ तेन॑ तेऽवधिषं ह॒विः ॥
+अ᳓पि नह्यामि ते बाहू᳓ अ᳓पि नह्याम्य् आस्य᳙म् ।  
+अग्ने᳓र् घोर᳓स्य मन्यु᳓ना ते᳓न ऽवधिषं हविः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

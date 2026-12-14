@@ -29,10 +29,10 @@ sahasvatā* (cf. our vs. 6 **c, d**).
 As thou hast rent and torn apart, Asvattha! in the mighty sea, So rend asundar all those men who hate me and whom I detest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑श्वत्थ नि॒रभ॑नो॒ऽन्तर्म॑ह॒त्य॑र्ण॒वे।  
-ए॒वा तान्त्सर्वा॒न्निर्भ॑ङ्ग्धि॒ यान॒हं द्वेष्मि॒ ये च॒ माम् ॥
+य᳓थाश्वत्थ निर᳓भनो ऽन्त᳓र् महत्य् अ᳙र्णवे᳓ ।  
+एवा᳓ ता᳓न्त् स᳓र्वान् नि᳓र् भङ्ग्धि या᳓न् अहं᳓ द्वे᳓ष्मि ये᳓ च मा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

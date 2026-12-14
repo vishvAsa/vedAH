@@ -18,10 +18,10 @@ Ppp. omits this variation on vs. 6.
 Death caused by thirst, death caused by stress of hunger, loss at play with dice, All this, O Apamarga with thine aid we cleanse and wipe away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृ॑ष्णामा॒रं क्षु॑धामा॒रं अथो॑ अक्षपराज॒यम्।  
-अपा॑मार्ग॒ त्वया॑ व॒यं सर्वं॒ तदप॑ मृज्महे ॥
+तृष्णामारं᳓ क्षुधामारं᳓ अ᳓थो अक्षपराजय᳓म् ।  
+अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द् अ᳓प मृज्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

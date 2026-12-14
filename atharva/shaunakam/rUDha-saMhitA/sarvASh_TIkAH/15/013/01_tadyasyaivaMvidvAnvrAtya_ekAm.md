@@ -22,9 +22,9 @@ are restored in our text.
 He in whose house the Vratya who possesses this knowledge abides one night secures for himself thereby the holy realms that are on earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्यस्यै॒वंवि॒द्वान्व्रात्य॒ एकां॒ रात्रि॒मति॑थिर्गृ॒हे वस॑ति ॥
+त᳓द् य᳓स्यैवं᳓ विद्वा᳓न् व्रा᳓त्य ए᳓कां रा᳓त्रिम् अ᳓तिथिर् गृहे᳓ व᳓सति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

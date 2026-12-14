@@ -22,11 +22,11 @@ vs. 7 and p. 806, ¶ 6, note 3, above⌋.
 What is based on what is not: the present lies on that which is.. Present on future is imposed and future on the present based. Manifold are thy great deeds, thine, O Vishnu. Sate us with cattle of all varied colour. Set me in happiness, in loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस॑ति॒सत्प्रति॑ष्ठितं स॒ति भू॒तं प्रति॑ष्ठितम्।  
-भू॒तं ह॒ भव्य॒ आहि॑तं॒ भव्यं॑भू॒ते प्रति॑ष्ठितं॒ तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहिप॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+अ᳓सति स᳓त् प्र᳓तिष्ठितं सति᳓ भूतं᳓ प्र᳓तिष्ठितम् ।  
+भूत᳓म् ह भ᳓व्य आ᳓हितं भ᳓व्यं भूते᳓ प्र᳓तिष्ठितं त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

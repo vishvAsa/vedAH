@@ -21,10 +21,10 @@ resolve *pa-ān-* in order to make a full pāda.
 Ever victorious is the northern region: may the east quarter set us first and foremost. The Man became the five-divisioned metre. May we abide wit . all our members perfect.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त॑रं रा॒ष्ट्रं प्र॒जयो॑त्त॒राव॑द्दि॒शामुदी॑ची कृणवन्नो॒ अग्र॑म्।  
-पाङ्क्तं॒ छन्दः॒ पुरु॑षो बभूव॒ विश्वै॑र्विश्वा॒ङ्गैः स॒ह सं भ॑वेम ॥
+उ᳓त्तरं राष्ट्रं᳓ प्रज᳓योत्तरा᳓वद् दिशा᳓म् उ᳓दीची कृणवन् नो अ᳓ग्रम् ।  
+पा᳓ङ्क्तं छ᳓न्दः पु᳓रुषो बभूव वि᳓श्वैर् विश्वाङ्गैः᳓ सह᳓ सं᳓ भवेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

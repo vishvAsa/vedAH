@@ -26,10 +26,10 @@ misprinted *kāṇḍa*-number 6 to 7.⌋
 The Bright One hath sent forth the Dawns, a closely gathered band, Immaculate, unanimous, brightly refulgent in their homes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॒ध्नः स॒मीची॑रु॒षसः॒ समै॑रयन्।  
-अ॑रे॒पसः॒ सचे॑तसः॒ स्वस॑रे मन्यु॒मत्त॑माश्चि॒ते गोः ॥
+ब्रध्नः᳓ समी᳓चीर् उष᳓सः स᳓म् ऐरयन् ।  
+अरेप᳓सः स᳓चेतसः स्व᳓सरे मन्युम᳓त्तमाश् चिते᳓ गोः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

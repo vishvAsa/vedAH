@@ -22,10 +22,10 @@ recur below, vs. 43.⌋
 Cleansed by prayer, sacrifices bear thee upward: bay coursers, ever travelling, convey thee. Thy light shines over sea and billowy ocean.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त्वा॑ य॒ज्ञा ब्रह्म॑पूता वहन्त्यध्व॒गतो॒ हर॑यस्त्वा वहन्ति।  
-ति॒रः स॑मु॒द्रमति॑ रोचसेऽर्ण॒वम् ॥
+उ᳓त् त्वा यज्ञा᳓ ब्र᳓ह्मपूता वहन्त्य् अध्वग᳓तो ह᳓रयस् त्वा वहन्ति ।  
+तिरः᳓ समुद्र᳓म् अ᳓ति रोचसे ऽर्णव᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

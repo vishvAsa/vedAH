@@ -17,9 +17,9 @@ title = "०६ असन्तापं मेहृदयमुर्वी"
 My heart is free from sorrow; spacious is my dwelling-place. I am the sea in capacity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑संता॒पं मे॒हृद॑यमु॒र्वी गव्यू॑तिः समु॒द्रो अ॑स्मि॒ विध॑र्मणा ॥
+असंतापं᳓ मे हृ᳓दयम् उर्वी᳓ ग᳓व्यूतिः समुद्रो᳓ अस्मि वि᳓धर्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

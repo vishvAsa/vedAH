@@ -36,10 +36,10 @@ which seems more probable. The division of the verse by the Anukr., 8 +
 All Fires that are in water and in Vritra, all those that man and stones contain within them, That which hath entered herbs and trees and bushes--to all these Fires be this oblation offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अ॒ग्नयो॑ अ॒प्स्व१॒॑न्तर्ये वृ॒त्रे ये पुरु॑षे॒ ये अश्म॑सु।  
-य आ॑वि॒वेशौष॑धी॒र्यो वन॒स्पतीं॒स्तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+ये᳓ अग्न᳓यो अप्स्व् अ᳙१न्त᳓र् ये᳓ वृत्रे᳓ ये᳓ पु᳓रुषे ये᳓ अ᳓श्मसु ।  
+य᳓ आविवे᳓शो᳓षधीर् यो᳓ व᳓नस्प᳓तींस् ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

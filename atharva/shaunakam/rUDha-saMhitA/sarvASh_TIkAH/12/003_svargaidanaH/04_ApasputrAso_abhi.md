@@ -25,10 +25,10 @@ the hide.
 Do ye, O sons, unite you with the waters, meeting this living man, ye life-sustainers, Allot to them the Odana your mother is making ready, which they call immortal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आप॑स्पुत्रासो अ॒भि सं वि॑शध्वमि॒मं जी॒वं जी॑वधन्याः स॒मेत्य॑।  
-तासां॑ भजध्वम॒मृतं॒ यमा॒हुर्यमो॑द॒नं पच॑ति वां॒ जनि॑त्री ॥
+आ᳓पस् पुत्रासो अभि᳓ सं᳓ विशध्वम् इमं᳓ जीवं᳓ जीवधन्याः समे᳓त्य ।  
+ता᳓सां भजध्वम् अमृ᳓तं य᳓म् आहु᳓र् ओदनं᳓ प᳓चति वां ज᳓नित्री ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

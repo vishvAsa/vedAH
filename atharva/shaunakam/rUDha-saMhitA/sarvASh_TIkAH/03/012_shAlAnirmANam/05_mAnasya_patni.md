@@ -30,10 +30,10 @@ Clad in thy robe of grass be friendly-minded, and give us wealth
 with goodly men about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मान॑स्य पत्नि शर॒णा स्यो॒ना दे॒वी दे॒वेभि॒र्निमि॑ता॒स्यग्रे॑।  
-तृणं॒ वसा॑ना सु॒मना॑ अस॒स्त्वमथा॒स्मभ्यं॑ स॒हवी॑रं र॒यिं दाः॑ ॥
+मा᳓नस्य पत्नि शरणा᳓ स्योना᳓ देवी᳓ देवे᳓भिर् नि᳓मितास्य् अ᳓ग्रे ।  
+तृ᳓णं व᳓साना सुम᳓ना असस् त्व᳓म् अ᳓थास्म᳓भ्यं सह᳓वीरं रयिं᳓ दाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

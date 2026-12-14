@@ -20,10 +20,10 @@ The *pada*-mss. read at end of **b** *dhána॰iva;* ⌊SPP. emends to
 So may this Jangida guard us, even as a treasurer guards wealth,. Even this which Gods and Brahmans made a malice-quelling sure defence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स नो॑ रक्षतु जङ्गि॒डो ध॑नपा॒लो धने॑व।  
-दे॒वा यं च॒क्रुर्ब्रा॑ह्म॒णाः प॑रि॒पाण॑मराति॒हम् ॥
+स᳓ नो रक्षतु जङ्गिडो᳓ धनपालो᳓ ध᳓नेव ।  
+देवा᳓ यं᳓ चक्रु᳓र् ब्राह्मणाः᳓ परिपा᳓णम् अरातिह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

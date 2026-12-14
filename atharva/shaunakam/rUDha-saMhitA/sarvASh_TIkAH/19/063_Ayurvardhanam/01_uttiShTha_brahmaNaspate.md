@@ -23,10 +23,10 @@ The mss. vary between *paśúm* and *paśū́n* in the second half-verse.
 Rise up, O Brahmanaspati; awake the Gods with sacrifice. Strengthen the Sacrificer: aid life, breath, and off-spring, cattle, fame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठ ब्रह्मणस्पते दे॒वान्य॒ज्ञेन॑ बोधय।  
-आयुः॑ प्रा॒णं प्र॒जां प॒शून्की॒र्तिं यज॑मानं च वर्धय ॥
+उ᳓त् तिष्ठ ब्रह्मणस् पते देवा᳓न् यज्ञे᳓न बोधय ।  
+आ᳓युः प्राणं᳓ प्रजां᳓ पशू᳓न् कीर्तिं᳓ य᳓जमानं च वर्धय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

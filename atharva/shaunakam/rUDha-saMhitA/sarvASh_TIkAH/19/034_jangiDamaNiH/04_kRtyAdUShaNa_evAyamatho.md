@@ -22,10 +22,10 @@ compare ii. 4. 6, which is nearly the same.
 This counteracts the sorceress, this banishes malignity: Then may victorious Jangida's prolong the days we have to live.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॑त्या॒दूष॑ण ए॒वायमथो॑ अराति॒दूष॑णः।  
-अथो॒ सह॑स्वाञ्जङ्गि॒डः प्र ण॒ आयूं॑षि तारिषत् ॥
+कृत्यादू᳓षण एवा᳓य᳓म् अ᳓थो अरातिदू᳓षणः ।  
+अ᳓थो स᳓हस्वाञ् जङ्गिडः᳓ प्र᳓ न आ᳓युम्षि तारिषत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

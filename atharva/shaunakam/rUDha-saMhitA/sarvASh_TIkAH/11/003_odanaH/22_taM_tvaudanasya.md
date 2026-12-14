@@ -16,9 +16,9 @@ title = "२२ तं त्वौदनस्य"
 I ask thee, of this Odana what is the mighty magnitude.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं त्वौ॑द॒नस्य॑ पृच्छामि॒ यो अ॑स्य महि॒मा म॒हान् ॥
+तं᳓ त्वौदन᳓स्य पृछामि यो᳓ अस्य महिमा᳓ महा᳓न् ।
 </details>
 
 <details><summary>पदपाठः</summary>

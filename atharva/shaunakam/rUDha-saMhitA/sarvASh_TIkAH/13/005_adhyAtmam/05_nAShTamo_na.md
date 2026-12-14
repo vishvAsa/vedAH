@@ -16,9 +16,9 @@ title = "०५ नाष्टमो न"
 नाष्ट॒मो न न॑व॒मो द॑श॒मो नाप्यु॑च्यते । य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥१८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाष्ट॒मो न न॑व॒मो द॑श॒मो नाप्यु॑च्यते ॥
+ना᳓ष्टमो᳓ न᳓ नवमो᳓ दशमो᳓ ना᳓प्य् उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

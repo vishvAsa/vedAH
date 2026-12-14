@@ -24,10 +24,10 @@ like *ni-panna-ka*, Jātaka, ii. p. 7²⁰. Ppp. has, for **a, b**,
 Slain the Yevasha of the worms, slain too is the Nadaniman. I have reduced them all to dust like vetches with the pounding- stone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येवा॑षासः॒ कष्क॑षास एज॒त्काः शि॑पवित्नु॒काः।  
-दृ॒ष्टश्च॑ ह॒न्यतां॒ क्रिमि॑रु॒तादृष्ट॑श्च हन्यताम् ॥
+ये᳓वाषासः क᳓ष्कषास एजत्काः᳓ शिपवित्नुकाः᳓ ।  
+दृष्टां᳓श् च हन्य᳓तां क्रि᳓मिर् उता᳓दृ᳓ष्टश् च हन्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

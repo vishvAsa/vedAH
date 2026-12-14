@@ -27,10 +27,10 @@ according to their wont, read in **a** *mṛḍhvam* (but Bs. *mṛḍhḍham*).
 Wipe all away on lead and reed, on Agni, him who breaketh up, Then on a black-hued sheep, and on a cushion pain that racks. the head,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीसे॑ मृड्ढ्वं न॒डे मृ॑ड्ढ्वम॒ग्नौ संक॑सुके च॒ यत्।  
-अथो॒ अव्यां॑ रा॒मायां॑ शीर्ष॒क्तिमु॑प॒बर्ह॑णे ॥
+सी᳓से मृड्ढ्वं नदे᳓ मृड्ढ्वम् अग्नौ᳓ सं᳓कसुके च य᳓त् ।  
+अ᳓थो अ᳓व्यां रामा᳓यां शीर्षक्ति᳓म् उपब᳓र्हणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -28,10 +28,10 @@ interpretations, from *vid* 'acquire' and from *vid* 'know.'
 This All hath compassed round the one, and on the other lies at rest. To Earth and all-possessing Heaven mine adoration have I paid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्व॑म॒न्याम॑भी॒वार॒ तद॒न्यस्या॒मधि॑ श्रि॒तम्।  
-दि॒वे च॑ वि॒श्ववे॑दसे पृथि॒व्यै चा॑करं॒ नमः॑ ॥
+वि᳓श्वम् अन्या᳓म् अभीवा᳓र त᳓द् अन्य᳓स्याम् अ᳓धि श्रित᳓म् ।  
+दिवे᳓ च विश्व᳓वेदसे पृथिव्यै᳓ चाकरं न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

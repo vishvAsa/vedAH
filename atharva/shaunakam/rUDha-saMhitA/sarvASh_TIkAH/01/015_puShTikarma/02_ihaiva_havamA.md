@@ -22,10 +22,10 @@ omission of *evá* in **a** would make the verse regular.
 Come to my call, Blent Offerings, come ye very nigh. And, singers, do ye strengthen and increase this man. Hither come every animal: with this man let all wealth abide.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव हव॒मा या॑त म इ॒ह सं॑स्रावणा उ॒तेमं व॑र्धयता गिरः।  
-इ॒हैतु॒ सर्वो॒ यः प॒शुर॒स्मिन्ति॑ष्ठतु॒ या र॒यिः ॥
+इहै᳓व᳓ ह᳓वम् आ᳓ यात म इह᳓ संस्रावणा उते᳓मं᳓ वर्धयता गिरः ।  
+इहै᳓तु स᳓र्वो यः᳓ पशु᳓र् अस्मि᳓न् तिष्ठतु या᳓ रयिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

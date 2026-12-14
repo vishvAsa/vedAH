@@ -52,9 +52,9 @@ gāyatrī; **c** of 29. sāmny anuṣṭubh.*\]
 She mounted up, she came to men: they killed her Presently she regained her life and being. Hence on both days to men they bring and offer--who knows this--near-seated in the dwelling.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो वा॑मदे॒व्येन॑ य॒ज्ञं य॑ज्ञाय॒ज्ञिये॑न ॥
+अपो᳓ वामदेव्ये᳓न यज्ञं᳓ यज्ञायज्ञि᳓येन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

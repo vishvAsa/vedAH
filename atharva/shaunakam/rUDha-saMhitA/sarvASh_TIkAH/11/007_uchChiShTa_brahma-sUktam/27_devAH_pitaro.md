@@ -18,10 +18,10 @@ Gandharvas-and-Apsarases: from the remnant etc. etc.
 The Deities, the Fathers, men, Gandharvas, and Apsarases. All the celestial Gods whose home is heaven sprang from the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वाः पि॒तरो॑ मनु॒ष्या᳡ गन्धर्वाप्स॒रस॑श्च॒ ये।  
-उच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ॥
+देवाः᳓ पित᳓रो मनुष्या᳙ गन्धर्वाप्सर᳓सश् च ये᳓ ।  
+उ᳓च्छिष्टाज् जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

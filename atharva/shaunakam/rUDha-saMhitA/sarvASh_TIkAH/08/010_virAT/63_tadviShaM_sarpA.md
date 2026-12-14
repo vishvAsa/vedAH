@@ -13,9 +13,9 @@ title = "६३ तद्विषं सर्पा"
 तद् वि॒षं स॒र्पा उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥१६ (२९)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्वि॒षं स॒र्पा उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+त᳓द् विषं᳓ सर्पा᳓ उ᳓प जीवन्त्य् उपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

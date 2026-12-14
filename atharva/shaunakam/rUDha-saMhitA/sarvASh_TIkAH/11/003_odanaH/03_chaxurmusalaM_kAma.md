@@ -16,9 +16,9 @@ title = "०३ चक्षुर्मुसलं काम"
 Vision is the pestle, Desire the mortar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चक्षु॒र्मुस॑लं॒ काम॑ उ॒लूख॑लम् ॥
+च᳓क्षुर् मु᳓सलं का᳓म उलू᳓खलम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

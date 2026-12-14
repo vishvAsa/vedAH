@@ -30,10 +30,10 @@ in 137. 23, with a sprinkling with water.
 Earth, upon whom are settled, joined together, the night and day, the dusky and the ruddy, Prithivi compassed by the rain about her, Happily may she stablish us in each delightful dwelling place.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॑ कृ॒ष्णम॑रु॒णं च॒ संहि॑ते अहोरा॒त्रे विहि॑ते॒ भूम्या॒मधि॑।  
-व॒र्षेण॒ भूमिः॑ पृथि॒वी वृ॒तावृ॑ता॒ सा नो॑ दधातु भ॒द्रया॑ प्रि॒ये धाम॑निधामनि ॥
+य᳓स्यां कृष्ण᳓म् अरुणं᳓ च सं᳓हिते अहोरात्रे᳓ वि᳓हिते भू᳓म्याम् अ᳓धि ।  
+वर्षे᳓ण भू᳓मिः पृथिवी᳓ वृता᳓वृता सा᳓ नो दधातु भद्र᳓या प्रिये᳓ धा᳓मनिधामनि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

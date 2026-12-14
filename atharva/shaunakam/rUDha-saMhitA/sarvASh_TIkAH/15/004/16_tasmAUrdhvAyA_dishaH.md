@@ -13,9 +13,9 @@ title = "१६ तस्माऊर्ध्वाया दिशः"
 तस्मा॑ ऊ॒र्ध्वाया॑ दि॒शः ॥१६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑ऊ॒र्ध्वाया॑ दि॒शः ॥
+त᳓स्मा ऊर्ध्वा᳓या दिशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

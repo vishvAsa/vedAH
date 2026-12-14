@@ -36,11 +36,11 @@ of the "unclassified residuum" of AV. material.⌋
 Dancing around us with the dice, winning the wager by her play. May she obtain the stake for us and gain the victory with skill. May she approach us full of strength: let them not win this wealth of ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यायैः॑ परि॒नृत्य॑त्या॒ददा॑ना कृ॒तं ग्लहा॑त्।  
-सा नः॑ कृ॒तानि॑ सीष॒ती प्र॒हामा॑प्नोतु मा॒यया॑।  
-सा नः॒ पय॑स्व॒त्यैतु॒ मा नो॑ जैषुरि॒दं धन॑म् ॥
+या᳓यैः परिनृ᳓त्यत्य् आद᳓दाना कृतं᳓ ग्ल᳓हात् ।  
+सा᳓ नः कृता᳓नि सीषती᳓ प्रहा᳓म् आप्नोतु माय᳓या ।  
+सा᳓ नः प᳓यस्वत्य् ऐ᳓तु मा᳓ नो जैषुर् इदं᳓ ध᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

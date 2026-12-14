@@ -25,10 +25,10 @@ compares śB. xi. 8. 1².⌋
 The Master is Death, Varuna, Soma, the plants of earth, and milk. The thunder-clouds were men of war. By these this heavenly light was brought.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑चा॒र्यो᳡ मृ॒त्युर्वरु॑णः॒ सोम॒ ओष॑धयः॒ पयः॑।  
-जी॒मूता॑ आस॒न्त्सत्वा॑न॒स्तैरि॒दं स्व१॒॑राभृ॑तम् ॥
+आचार्यो᳙ मृत्यु᳓र् व᳓रुणः सो᳓मो ओ᳓षधयः प᳓यः ।  
+जीभू᳓ता आसन्त् स᳓त्वानस् तै᳓र् इदं᳓ स्व᳙र् आ᳓भृतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

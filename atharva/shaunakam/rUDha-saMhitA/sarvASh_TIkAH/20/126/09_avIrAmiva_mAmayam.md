@@ -8,10 +8,10 @@ title = "०९ अवीरामिव मामयम्"
 This noxious creature looks on me as one bereft of hero's love. Yet heroes for my sons have I, the Maruts' friend and Indra's Queen Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒वीरा॑मिव॒ माम॒यं श॒रारु॑र॒भि म॑न्यते।  
-उ॒ताहम॑स्मि वी॒रिणीन्द्र॑पत्नी म॒रुत्स॑खा॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+अवी᳓राम् इव मा᳓म् अयं᳓ शरा᳓रुर् अभि᳓ मन्यते ।  
+उता᳓ह᳓म् अस्मि वीरि᳓णी᳓न्द्रपत्नी मरु᳓त्सखा वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

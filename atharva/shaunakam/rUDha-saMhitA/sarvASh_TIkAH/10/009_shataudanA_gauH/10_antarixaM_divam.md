@@ -18,10 +18,10 @@ rice-dishes.
 The man who pays the Hundredfold Oblation winneth all the worlds, Air, heaven, and earth, Adityas, and Maruts, and regions of the sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षं॒ दिवं॒ भूमि॑मादि॒त्यान्म॒रुतो॒ दिशः॑।  
-लो॒कान्त्स सर्वा॑नाप्नोति॒ यो ददा॑ति श॒तौद॑नाम् ॥
+अन्त᳓रिक्षं दि᳓वं भू᳓मिम् आदित्या᳓न् मरु᳓तो दि᳓शः ।  
+लोका᳓न्त् स᳓ स᳓र्वान् आप्नोति यो᳓ द᳓दाति शतौ᳓दनाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

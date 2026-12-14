@@ -26,10 +26,10 @@ gaṇa*.
 Rohita, Bull whose horns are sharply pointed, superior of Agni and of Surya, He who supports the sundered earth and heaven,--from him the Gods effect their own creations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो रोहि॑तो वृष॒भस्ति॒ग्मशृ॑ङ्गः॒ पर्य॒ग्निं परि॒ सूर्यं॑ ब॒भूव॑।  
-यो वि॑ष्ट॒भ्नाति॑ पृथि॒वीं दिवं॑ च॒ तस्मा॑द्दे॒वा अधि॒ सृष्टीः॑ सृजन्ते ॥
+यो᳓ रो᳓हितो वृषभ᳓स् तिग्म᳓शृङ्गः प᳓र्य् अग्निं᳓ प᳓रि सू᳓र्यं बभू᳓व ।  
+यो᳓ विष्टभ्ना᳓ति पृथिवीं᳓ दि᳓वं च त᳓स्माद् देवा᳓ अ᳓धि सृ᳓ष्टीः सृजन्ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

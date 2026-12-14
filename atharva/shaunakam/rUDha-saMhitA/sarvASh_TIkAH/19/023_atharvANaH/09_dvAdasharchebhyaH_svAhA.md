@@ -16,9 +16,9 @@ title = "०९ द्वादशर्चेभ्यः स्वाहा"
 Hail to the twelve-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वा॑दश॒र्चेभ्यः॒ स्वाहा॑ ॥
+द्वादशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

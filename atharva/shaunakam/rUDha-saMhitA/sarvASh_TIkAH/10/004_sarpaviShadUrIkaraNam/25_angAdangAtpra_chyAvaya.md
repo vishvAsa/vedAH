@@ -20,10 +20,10 @@ verse is quoted in Kāuś. 32. 23.
 From every member drive away the venom, and avoid the heart. Then let the poison's burning heat pass downward and away- from thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गा॑दङ्गा॒त्प्र च्या॑वय॒ हृद॑यं॒ परि॑ वर्जय।  
-अधा॑ वि॒षस्य॒ यत्तेजो॑ऽवा॒चीनं॒ तदे॑तु ते ॥
+अ᳓ङ्गादङ्गात् प्र᳓ च्यावय हृ᳓दयम् प᳓रि वर्जय ।  
+अ᳓धा विष᳓स्य य᳓त् ते᳓जो ऽवाची᳓नं त᳓द् एतु ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

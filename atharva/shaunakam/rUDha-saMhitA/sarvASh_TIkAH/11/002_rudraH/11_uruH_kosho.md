@@ -25,10 +25,10 @@ víśvā*.⌋
 Thine is this ample wealth-containing storehouse that holds with- in it all these living creatures. Favour us, Lord of Beasts, to thee be homage! Far from us go ill-omens, dogs, and jackals, and wild-haired women with their horrid shrieking!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒रुः कोशो॑ वसु॒धान॒स्तवा॒यं यस्मि॑न्नि॒मा विश्वा॒ भुव॑नान्य॒न्तः।  
-स नो॑ मृड पशुपते॒ नम॑स्ते प॒रः क्रो॒ष्टारो॑ अभि॒भाः श्वानः॑ प॒रो य॑न्त्वघ॒रुदो॑ विके॒श्यः᳡ ॥
+उरुः᳓ को᳓शो वसुधा᳓नस् त᳓वायं᳓ य᳓स्मिन्न् इमा᳓ वि᳓श्वा भु᳓वनान्य् अन्तः᳓ ।  
+स᳓ नो मृड पशुपते न᳓मस् ते परः᳓ क्रोष्टा᳓रो अभिभाः᳓ श्वा᳓नः परो᳓ यन्त्व् अघरु᳓दो विकेश्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

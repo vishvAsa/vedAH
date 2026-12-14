@@ -21,10 +21,10 @@ ends **d** with *anucitāṁ jigāya.*
 He who, the first, approached the holy statutes makes, after, many beauteous forms and figures. Eager to drink, his birth-place first he entered who understands the word when yet unspoken.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ यो धर्मा॑णि प्रथ॒मः स॒साद॒ ततो॒ वपूं॑षि कृणुषे पु॒रूणि॑।  
-धा॒स्युर्योनिं॑ प्रथ॒म आ वि॑वे॒शा यो वाच॒मनु॑दितां चि॒केत॑ ॥
+आ᳓ यो᳓ ध᳓र्माणि प्रथमः᳓ ससा᳓द त᳓तो व᳓पूंषि कृणुषे पुरू᳓णि ।  
+धास्यु᳓र् यो᳓निं प्रथम᳓ आ᳓ विवेशा᳓ यो᳓ वा᳓चम् अ᳓नुदितां चिके᳓त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

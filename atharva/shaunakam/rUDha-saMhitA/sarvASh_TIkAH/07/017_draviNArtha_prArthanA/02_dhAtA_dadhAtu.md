@@ -26,10 +26,10 @@ note, as in AśS.⌋ †⌊Save MS.⌋
 May Dhatar grant the worshipper henceforth imperishable life. May we obtain the favour of the God who giveth every boon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता द॑धातु दा॒शुषे॒ प्राचीं॑ जी॒वातु॒मक्षि॑ताम्।  
-व॒यं दे॒वस्य॑ धीमहि सुम॒तिं वि॒श्वरा॑धसः ॥
+धाता᳓ दधातु दाशु᳓षे प्रा᳓चीं जीवा᳓तुम् अ᳓क्षिताम् ।  
+वय᳓म् देव᳓स्य धीमहि सुमतिं᳓ विश्व᳓राधसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

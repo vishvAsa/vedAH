@@ -20,10 +20,10 @@ of vss. 1 and 2.
 From thee we banish and expel the cause of thy sterility. This in another place we lay apart from thee and far removed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ वे॒हद्ब॒भूवि॑थ ना॒शया॑मसि॒ तत्त्वत्।  
-इ॒दं तद॒न्यत्र॒ त्वदप॑ दू॒रे नि द॑ध्मसि ॥
+ये᳓न वेह᳓द् बभू᳓विथ नाश᳓यामसि त᳓त् त्व᳓त् ।  
+इदं᳓ त᳓द् अन्य᳓त्र त्व᳓द् अ᳓प दूरे᳓ नि᳓ दध्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

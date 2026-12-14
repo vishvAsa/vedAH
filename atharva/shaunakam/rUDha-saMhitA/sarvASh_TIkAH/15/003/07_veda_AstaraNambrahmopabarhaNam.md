@@ -17,9 +17,9 @@ title = "०७ वेद आस्तरणम्ब्रह्मोपबर
 Sacred lore was the blanket, Devotion the coverlet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेद॑ आ॒स्तर॑णं॒ब्रह्मो॑प॒बर्ह॑णम् ॥
+वे᳓द आस्त᳓रणं ब्र᳓ह्मोपब᳓र्हणम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

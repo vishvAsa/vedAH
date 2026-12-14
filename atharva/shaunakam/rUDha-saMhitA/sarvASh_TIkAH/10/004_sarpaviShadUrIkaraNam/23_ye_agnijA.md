@@ -21,10 +21,10 @@ bahudhā bahūni tebhyaḥ sarvebhyo* etc.
 Serpents which fire or plants have generated, those which have sprung from waters or the lightning, Whose mighty broods are found in many places, these serpents we will reverently worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अ॑ग्नि॒जा ओ॑षधि॒जा अही॑नां॒ ये अ॑प्सु॒जा वि॒द्युत॑ आबभू॒वुः।  
-येषां॑ जा॒तानि॑ बहु॒धा म॒हान्ति॒ तेभ्यः॑ स॒र्पेभ्यो॒ नम॑सा विधेम ॥
+ये᳓ अग्निजा᳓ ओषधिजा᳓ अ᳓हीनां ये᳓ अप्सुजा᳓ विद्यु᳓त आबभूवुः᳓ ।  
+ये᳓षां जाता᳓नि बहुधा᳓ महा᳓न्ति ते᳓भ्यः सर्पे᳓भ्यो न᳓मसा विधेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

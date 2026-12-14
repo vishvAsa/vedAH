@@ -17,10 +17,10 @@ harnessed to his \[chariot-\] pole, in whose etc. etc.
 No black-eared courser, white of hue, moves proudly, harnessed to his car, In whose dominion is detained, through want of sense, a Brahman's dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॑ श्वे॒तः कृ॑ष्ण॒कर्णो॑ धु॒रि यु॒क्तो म॑हीयते।  
-यस्मि॑न्रा॒ष्ट्रे नि॑रु॒ध्यते॑ ब्रह्मजा॒याचि॑त्त्या ॥
+ना᳓स्य श्वेतः᳓ कृष्णक᳓र्णो धुरि᳓ युक्तो᳓ महीयते ।  
+य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

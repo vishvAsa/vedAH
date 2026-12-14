@@ -38,10 +38,10 @@ May Anumati today approve our sacrifice among the gods;
 And may Agni, carrier of oblations, be a joy to the worshipper.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्व॒द्य नोऽनु॑मतिर्य॒ज्ञं दे॒वेषु॑ मन्यताम्।  
-अ॒ग्निश्च॑ हव्य॒वाह॑नो॒ भव॑तां दा॒शुषे॒ मम॑ ॥
+अ᳓न्व् अद्य᳓ नो᳓ ऽनुमतिर् यज्ञं᳓ देवे᳓षु मन्यताम् ।  
+अग्नि᳓श् च हव्यवा᳓हनो भ᳓वतां दाशु᳓षे म᳓म ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

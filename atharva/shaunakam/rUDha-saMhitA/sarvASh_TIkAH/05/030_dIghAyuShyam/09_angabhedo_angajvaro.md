@@ -22,10 +22,10 @@ abbreviation of *iva* to *’va* in **c**.
 Gone is the pain that racked thee, gone thy fever, gone thy heart's disease. Consumption, conquered by my voice, hath, like a hawk, fled far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ङ्गभे॒दो अ॑ङ्गज्व॒रो यश्च॑ ते हृदयाम॒यः।  
-यक्ष्मः॑ श्ये॒न इ॑व॒ प्राप॑प्तद्व॒चा सा॒ढः प॑रस्त॒राम् ॥
+अङ्गभेदो᳓ अङ्गज्वरो᳓ य᳓श् च ते हृदयामयः᳓ ।  
+य᳓क्ष्मः श्येन᳓ इव प्रा᳓पप्तद् वचा᳓ साढः᳓ परस्तरा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

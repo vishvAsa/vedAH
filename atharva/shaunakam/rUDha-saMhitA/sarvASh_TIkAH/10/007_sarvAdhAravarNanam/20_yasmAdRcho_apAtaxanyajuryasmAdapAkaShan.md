@@ -20,10 +20,10 @@ the Atharvans-and-An̄girases the mouth—that Skambha etc. etc.
 Who out of many, tell me, is that Skambha From whom they hewed the lichas off, from whom they chipped the Yajus, he Whose hairs are Sama-verses and his mouth the Atharvangi- rases?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॒दृचो॑ अ॒पात॑क्ष॒न्यजु॒र्यस्मा॑द॒पाक॑षन्।  
-सामा॑नि॒ यस्य॒ लोमा॑न्यथर्वाङ्गि॒रसो॒ मुखं॑ स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्माद् ऋ᳓चो अपा᳓तक्षन् य᳓जुर् य᳓स्माद् अपा᳓कषन् ।  
+सा᳓मानि य᳓स्य लो᳓मान्य् अथर्वाङ्गिर᳓सो मु᳓खं स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

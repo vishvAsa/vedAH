@@ -20,10 +20,10 @@ Ppp. reads for **b** *yeṣa devās samāsate*, and has *apūanābhim* here in
 That man completely wins those worlds, both of the heavens and of the earth, Whoever pays the Hundredfold. Oblation with its golden light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स तांल्लो॒कान्त्समा॑प्नोति॒ ये दि॒व्या ये च॒ पार्थि॑वाः।  
-हिर॑ण्यज्योतिषं कृ॒त्वा यो ददा॑ति श॒तौद॑नाम् ॥
+स᳓ तां᳓ल् लोका᳓न्त् स᳓म् आप्नोति ये᳓ दिव्या᳓ ये᳓ च पा᳓र्थिवाः ।  
+हि᳓रण्यज्योतिषं कृत्वा᳓ यो᳓ द᳓दाति शतौ᳓दनाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

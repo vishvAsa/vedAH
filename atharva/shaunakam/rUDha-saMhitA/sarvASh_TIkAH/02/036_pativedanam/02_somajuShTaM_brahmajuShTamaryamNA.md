@@ -30,10 +30,9 @@ notes that *saṁbhṛta* contains a conscious allusion to *sambhala*, vs.
 As bliss beloved by Soma, dear to Prayer, and stored by Arya- man, With the God Dhatar's truthfulness I work the bridal oracle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑जुष्टं॒ ब्रह्म॑जुष्टमर्य॒म्णा संभृ॑तं॒ भग॑म्।  
-धा॒तुर्दे॒वस्य॑ स॒त्येन॑ कृ॒णोमि॑ पति॒वेद॑नम् ॥
+सो᳓मजुष्टं ब्र᳓ह्मजुष्टम् अर्यम्ना᳓ सं᳓भृतं भ᳓गम् । धातु᳓र् देव᳓स्य सत्ये᳓न कृणो᳓मि पतिवे᳓दनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

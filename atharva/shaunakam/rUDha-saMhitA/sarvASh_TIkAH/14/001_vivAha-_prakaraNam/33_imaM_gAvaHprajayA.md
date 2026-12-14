@@ -22,10 +22,10 @@ kine.
 Come, O ye Cows, with offspring dwell around him: he doth not stint the Gods' alloted portion. To him, your friend, may Pushan, all the Maruts, to him may Dhatar, Savitar send vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं गा॑वःप्र॒जया॒ सं वि॑शाथा॒यं दे॒वानां॒ न मि॑नाति भा॒गम्।  
-अ॒स्मै वः॑ पू॒षाम॒रुत॑श्च॒ सर्वे॑ अ॒स्मै वो॑ धा॒ता स॑वि॒ता सु॑वाति ॥
+इमं᳓ गावः प्रज᳓या सं᳓ विशाथायं᳓ देवा᳓नां न᳓ मिनाति भाग᳓म् ।  
+अस्मै᳓ वः पूषा᳓ मरु᳓तश् च स᳓र्वे अस्मै᳓ वो धाता᳓ सविता᳓ सुवाति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

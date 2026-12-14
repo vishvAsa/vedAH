@@ -22,10 +22,10 @@ RV. x. 14. 3 has the first three pādas, but, instead of repeating our 44
 Matali prospers there with Kavyas, Yama with Angiras' sons, Brihaspati with singers. Exalters of the Gods, by Gods exalted, aid us those Fathers in our invocations?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मात॑लीक॒व्यैर्य॒मो अङ्गि॑रोभि॒र्बृह॒स्पति॒रृक्व॑भिर्वावृधा॒नः।  
-यांश्च॑ दे॒वावा॑वृ॒धुर्ये च॑ दे॒वांस्ते नो॑ऽवन्तु पि॒तरो॒ हवे॑षु ॥
+मा᳓तली कव्यै᳓र् यमो᳓ अ᳓ङ्गिरोभिर् बृ᳓हस्प᳓तिर् ऋ᳓क्वभिर् वावृधानः᳓ ।  
+यां᳓श् च देवा᳓ वावृधु᳓र् ये᳓ च देवां᳓स् ते᳓ नो ऽवन्तु पित᳓रो ह᳓वेषु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

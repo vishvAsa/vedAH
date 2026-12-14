@@ -23,10 +23,10 @@ anomalous form for *apiṅṣan*, with which the comm. glosses it.
 The men who brayed it, smeared it on, they who discharged it, sent it forth, All these are made emasculate, emasculate the poison-hill.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अपी॑ष॒न्ये अदि॑ह॒न्य आस्य॒न्ये अ॒वासृ॑जन्।  
-सर्वे॑ ते॒ वध्र॑यः कृ॒ता वध्रि॑र्विषगि॒रिः कृ॒तः ॥
+ये᳓ अ᳓पीषन् ये᳓ अ᳓दिहन् य᳓ आ᳓स्यन् ये᳓ अवा᳓सृजन् ।  
+स᳓र्वे ते व᳓ध्रयः कृता᳓ व᳓ध्रिर् विषगिरिः᳓ कृतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

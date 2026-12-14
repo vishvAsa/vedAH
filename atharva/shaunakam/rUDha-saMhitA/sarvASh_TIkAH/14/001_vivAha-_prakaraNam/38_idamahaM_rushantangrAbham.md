@@ -24,10 +24,10 @@ is described by the Anukr. with mechanical correctness.
 I cast away a handful here, hurtful, injurious to health. I lift another handful up, sparkling and bringing happiness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दम॒हं रुश॑न्तंग्रा॒भं त॑नू॒दूषि॒मपो॑हामि।  
-यो भ॒द्रो रो॑च॒नस्तमुद॑चामि ॥
+इद᳓म् अहं᳓ रु᳓शन्तं ग्राभं᳓ तनूदू᳓षिम् अ᳓पोहामि ।  
+यो᳓ भद्रो᳓ रोचन᳓स् त᳓म् उ᳓द् अचामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

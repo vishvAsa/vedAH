@@ -21,10 +21,10 @@ flesh by the bite, or unburied but clinging.
 Varuna, Sage of heaven, hath given me the gift: with spells of mighty power I draw thy poison out. Dug up, not dug, adherent, I have seized it fast: low hath thy venom sunk like water in the sands.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒दिर्हि मह्यं॒ वरु॑णो दि॒वः क॒विर्वचो॑भिरु॒ग्रैर्नि रि॑णामि ते वि॒षम्।  
-खा॒तमखा॑तमु॒त स॒क्तम॑ग्रभ॒मिरे॑व॒ धन्व॒न्नि ज॑जास ते वि॒षम् ॥
+ददि᳓र् हि᳓ म᳓ह्यं व᳓रुणो दिवः᳓ कवि᳓र् व᳓चोभिर् उग्रै᳓र् नि᳓ रिणामि ते विष᳓म् ।  
+खात᳓म् अ᳓खातम् उत᳓ सक्त᳓म् अग्रभम् इ᳓रेव ध᳓न्वन् नि᳓ जजास ते विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

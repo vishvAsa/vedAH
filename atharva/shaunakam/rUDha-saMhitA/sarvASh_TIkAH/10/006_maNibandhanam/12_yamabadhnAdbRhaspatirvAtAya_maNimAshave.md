@@ -18,11 +18,11 @@ physicians greatness, more and more etc. etc.
 The Asvins with this Amulet protect this culture of our fields. This yields the two Physicians might, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तेने॒मां म॒णिना॑ कृ॒षिम॒श्विना॑व॒भि र॑क्षतः।  
-स भि॒षग्भ्यां॒ महो॑ दुहे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+ते᳓नेमां᳓ मणि᳓ना कृषि᳓म् अश्वि᳓नाव् अभि᳓ रक्षतः ।  
+स᳓ भिष᳓ग्भ्यां म᳓हो दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

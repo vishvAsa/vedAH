@@ -23,10 +23,10 @@ The verse is quoted (with vss. 1, 11, 55: see note to vs. 1) in Kāuś.
 I sought the rustling sugar-cane, white Seasamum, and cane and reed. I made this Indra's fuel, and the Fire of Yama I removed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒षीकां॒ जर॑तीमि॒ष्ट्वा ति॒ल्पिञ्जं॒ दण्ड॑नं न॒डम्।  
-तमिन्द्र॑ इ॒ध्मं कृ॒त्वा य॒मस्या॒ग्निं नि॒राद॑धौ ॥
+इषी᳓कां ज᳓रतीम् इष्ट्वा᳓ तिल्पि᳓ञ्जं द᳓ण्डनं नड᳓म् ।  
+त᳓म् इ᳓न्द्र इध्म᳓म् कृत्वा᳓ यम᳓स्याग्निं᳓ निरा᳓दधौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

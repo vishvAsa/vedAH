@@ -21,9 +21,9 @@ tenā ’va rundhe. ⌊Then follows 20.⌋
 When he says, Bring out more, he lengthens his life thereby.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदाह॒ भूय॒ उद्ध॒रेति॑ प्रा॒णमे॒व तेन॒ वर्षी॑यांसं कुरुते ॥
+य᳓द् आ᳓ह भू᳓य उ᳓द् धरे᳓ति प्राण᳓म् एव᳓ ते᳓न व᳓र्षीयांसं कुरुते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,10 +18,10 @@ who has not given her is fearful.
 This Brahmans! is your sacrifice: thus should one think when he is asked, What time they beg from him the Cow fearful in the with- holder's house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्वो॑ ब्राह्मणा ह॒विरिति॑ मन्वीत याचि॒तः।  
-व॒शां चेदे॑नं॒ याचे॑यु॒र्या भी॒माद॑दुषो गृ॒हे ॥
+एत᳓द् वो ब्राह्मणा हवि᳓र् इ᳓ति मन्वीत याचितः᳓ ।  
+वशां᳓ चे᳓द् एनं या᳓चेयुर् या᳓ भीमा᳓ददुषो गृहे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

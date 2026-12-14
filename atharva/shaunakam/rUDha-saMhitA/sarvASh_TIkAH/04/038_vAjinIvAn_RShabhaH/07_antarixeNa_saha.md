@@ -32,11 +32,11 @@ fem., ought to be oxytone (JAOS. x. 385); but *karkyàs*, pronounced
 Together with the Air, O rich in treasure, keep the white calf in safety here, O mighty! Here is the grass, here is the stall, here do we bind the calf. We are your masters, name by name. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षेण स॒ह वा॑जिनीवन्क॒र्कीं व॒त्सामि॒ह र॑क्ष वाजिन्।  
-अ॒यं घा॒सो अ॒यं व्र॒ज इ॒ह व॒त्सां नि ब॑ध्नीमः।  
-य॑थाना॒म व॑ ईश्महे॒ स्वाहा॑ ॥
+अन्त᳓रिक्षेण सह᳓ वाजिनीवन् कर्कीं᳓ वत्सा᳓म् इह᳓ रक्ष वाजिन् ।  
+अयं᳓ घासो᳓ अयं᳓ व्रज᳓ इह᳓ वत्सां᳓ नि᳓ बध्नीमः ।  
+यथानाम᳓ व ईश्महे स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

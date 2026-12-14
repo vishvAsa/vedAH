@@ -33,10 +33,10 @@ Her in whose lap the spacious air is lying: may she afford us
 triply-guarding shelter!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाज॑स्य॒ नु प्र॑स॒वे मा॒तरं॑ म॒हीमदि॑तिं॒ नाम॒ वच॑सा करामहे।  
-यस्या॑ उ॒पस्थ॑ उ॒र्व१॒॑न्तरि॑क्षं॒ सा नः॒ शर्म॑ त्रि॒वरू॑थं॒ नि य॑च्छात् ॥
+वा᳓जस्य नु᳓ प्रसवे᳓ मात᳓रं मही᳓म् अ᳓दितिं ना᳓म व᳓चसा करामहे ।  
+य᳓स्या उप᳓स्थ उर्व् अ᳙न्त᳓रिक्षं सा᳓ नः श᳓र्म त्रिव᳓रूथं नि᳓ यछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ whole verse). Ppp. has also in **d** *āyuṣ* for *cakṣuḥ*, and at the end
 Yea, knows that fort of Brahma girt about with immortality, Brahma and Brahmas have bestowed sight, progeny, and life on him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वै तां ब्रह्म॑णो॒ वेदा॒मृते॒नावृ॑तां॒ पुर॑म्।  
-तस्मै॒ ब्रह्म॑ च ब्रा॒ह्माश्च॒ चक्षुः॑ प्रा॒णं प्र॒जां द॑दुः ॥
+यो᳓ वै᳓ तां᳓ ब्र᳓ह्मणो वे᳓दामृ᳓तेना᳓वृतां पु᳓रम् ।  
+त᳓स्मै ब्र᳓ह्म च ब्राह्मा᳓श् च च᳓क्षुः प्राणं᳓ प्रजां᳓ ददुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

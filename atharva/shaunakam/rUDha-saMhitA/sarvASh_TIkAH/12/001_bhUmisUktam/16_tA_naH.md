@@ -20,9 +20,9 @@ accus., would be a welcome emendation.
 In concert may these creatures yield us blessings. With honey of discourse, O Earth, endow me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ता नः॑ प्र॒जाः सं दु॑ह्रतां सम॒ग्रा वा॒चो मधु॑ पृथिवि धेहि॒ मह्य॑म् ॥
+ता᳓ नः प्रजाः᳓ सं᳓ दुह्रतां समग्रा᳓ वाचो᳓ म᳓धु पृथिवि धेहि म᳓ह्यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

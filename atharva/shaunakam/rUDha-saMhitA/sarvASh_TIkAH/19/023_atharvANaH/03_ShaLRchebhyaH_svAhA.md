@@ -19,9 +19,9 @@ The Gop.Br. has *ṣaḍarc-* in i. 1. 5.
 Hail to the six-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ष॑डृ॒चेभ्यः॒ स्वाहा॑ ॥
+षळृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - शौनकम् (VH)</summary>

@@ -21,10 +21,10 @@ Lanman, *Noun-Inflection,* p. 560.⌋ The comm. further has *yacchāta* in
 Thou, Offspring of the waterflood, ye Maruts, with your sun- bright skins, give us protection reaching far.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यू॒यं नः॑ प्रवतो नपा॒न्मरु॑तः॒ सूर्य॑त्वचसः।  
-शर्म॑ यच्छाथ स॒प्रथः॑ ॥
+यूय᳓म् नः प्रवतो नपान् म᳓रुतः सू᳓र्यत्वचसः ।  
+श᳓र्म यछथ सप्र᳓थाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

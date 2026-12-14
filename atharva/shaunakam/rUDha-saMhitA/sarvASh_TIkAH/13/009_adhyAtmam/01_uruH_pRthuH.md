@@ -22,9 +22,9 @@ noun-forms and adjective-forms in vss. 52-53.⌋
 उ॒रुः पृ॒थुः सु॒भूर्भुव॒ इति॒ त्वोपा॑स्महे व॒यम् । नम॑स्ते॰ । अ॒न्नाद्ये॑न॒॰ ॥५२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒रुः पृ॒थुः सु॒भूर्भुव॒ इति॒ त्वोपा॑स्महे व॒यम् ॥
+उरुः᳓ पृथुः᳓ सुभू᳓र् भु᳓व इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -37,10 +37,10 @@ thus dissimilated.
 Scrofula flies borne on by wings: it penerates and holds the man. Here is the cure of either kind, the chronic and the transient.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒क्षी जा॒यान्यः॑ पतति॒ स आ वि॑शति॒ पूरु॑षम्।  
-तदक्षि॑तस्य भेष॒जमु॒भयोः॒ सुक्ष॑तस्य च ॥
+पक्षी᳓ जाया᳓न्यः पतति स᳓ आ᳓ विशति पू᳓रुषम् ।  
+त᳓द् अ᳓क्षितस्य भेषज᳓म् उभ᳓योः सु᳓क्षतस्य च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

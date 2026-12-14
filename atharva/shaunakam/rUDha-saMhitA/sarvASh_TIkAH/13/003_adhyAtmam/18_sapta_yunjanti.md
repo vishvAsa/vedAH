@@ -20,12 +20,12 @@ all give it in full here (as in the case of vs. 14 above).
 This seven make the one-wheeled chariot ready: bearing seven names the single courser draws it. The wheel, three-naved, is sound and undecaying: thereon these worlds of life are all dependent. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त यु॑ञ्जन्ति॒ रथ॒मेक॑चक्र॒मेको॒ अश्वो॑ वहति स॒प्तना॑मा।  
-त्रि॒नाभि॑ च॒क्रम॒जर॑मन॒र्वं यत्रे॒मा विश्वा॒ भुव॒नाधि॑ त॒स्थुः।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+सप्त᳓ युञ्जन्ति र᳓थम् ए᳓कचक्रम् ए᳓को अ᳓श्वो वहति सप्त᳓नामा ।  
+त्रिना᳓भि चक्र᳓म् अज᳓रम् अनर्वं᳓ य᳓त्रेमा᳓ वि᳓श्वा भु᳓वना᳓धि तस्थुः᳓ ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

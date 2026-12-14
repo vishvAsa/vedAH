@@ -20,10 +20,10 @@ Ppp. has, for **c**, *indra piśācaṁ naṣ paścāt*.
 Brave Indra, set before us light, peace and security from below, Peace and security from above, peace and security from behind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑सप॒त्नं नो॑ अध॒राद॑सप॒त्नं न॑ उत्त॒रात्।  
-इन्द्रा॑सप॒त्नं नः॑ प॒श्चाज्ज्योतिः॑ शूर पु॒रस्कृ॑धि ॥
+असपत्नं᳓ नो अधरा᳓द् असपत्नं᳓ न उत्तरा᳓त् ।  
+इ᳓न्द्रासपत्नं᳓ नः पश्चा᳓ज् ज्यो᳓तिः शूर पुर᳓स् कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

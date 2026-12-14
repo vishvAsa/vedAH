@@ -24,11 +24,11 @@ Kāuś. 19. 25. The Anukr. takes no notice of the redundant syllable in
 May this Chaim, offspring of the Gods, make me superior to my foe. So may this charm whose milk expressed these three worlds longingly await, Be fastened on me here, that it may crown me with surpassing power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त॑रं द्विष॒तो माम॒यं म॒णिः कृ॑णोतु देव॒जाः।  
-यस्य॑ लो॒का इ॒मे त्रयः॒ पयो॑ दु॒ग्धमु॒पास॑ते।  
-स मा॒यमधि॑ रोहतु म॒णिः श्रैष्ठ्या॑य मूर्ध॒तः ॥
+उ᳓त्तरं द्विषतो᳓ मा᳓म् अयं᳓ मणिः᳓ कृणोतु देवजाः᳓ ।  
+य᳓स्य लोका᳓ इमे᳓ त्र᳓यः प᳓यो दुग्ध᳓म् उपा᳓सते ।  
+स᳓ माय᳓म् अ᳓धि रोहतु मणिः᳓ श्रै᳓ष्ठ्याय मूर्धतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

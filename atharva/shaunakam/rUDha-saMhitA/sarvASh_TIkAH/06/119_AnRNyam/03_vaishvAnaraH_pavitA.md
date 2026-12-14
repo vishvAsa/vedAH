@@ -29,10 +29,10 @@ counter-example; the comm. explains it by *devādīnām abhilāṣam*.
 Vaisvanara the Purifier purge me when I oppose their hope and break my promise, Unknowing in my heart. With supplication, whatever guilt there is in that, I banish.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रः प॑वि॒ता मा॑ पुनातु॒ यत्सं॑ग॒रम॑भि॒धावा॑म्या॒शाम्।  
-अना॑जान॒न्मन॑सा॒ याच॑मानो॒ यत्तत्रैनो॒ अप॒ तत्सु॑वामि ॥
+वैश्वानरः᳓ पविता᳓ मा पुनातु य᳓त् संगर᳓म् अभिधा᳓वाम्य् आशा᳓म् ।  
+अ᳓नाजानन् म᳓नसा या᳓चमानो य᳓त् त᳓त्रै᳓नो अ᳓प त᳓त् सुवामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ without accent.
 The man who hath no knowledge of her udder and the teats thereof, She yields him milk with these, if he hath purposed to bestow the Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑स्या॒ ऊधो॒ न वे॒दाथो॑ अस्या॒ स्तना॑नु॒त।  
-उ॒भये॑नै॒वास्मै॑ दुहे॒ दातुं॒ चेदश॑कद्व॒शाम् ॥
+यो᳓ अस्या ऊ᳓धो न᳓ वेदा᳓थो अस्या स्त᳓नान् उत᳓ ।  
+उभ᳓येनैवा᳓स्मै दुहे दा᳓तुं चे᳓द् अ᳓शकद् वशा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

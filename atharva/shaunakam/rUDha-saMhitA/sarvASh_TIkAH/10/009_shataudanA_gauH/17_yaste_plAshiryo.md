@@ -17,10 +17,10 @@ paunches, and what thy skin—let them yield etc. etc.
 Let rectum and omentum, let thy belly's hollows, and thy skin, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ प्ला॒शिर्यो व॑नि॒ष्ठुर्यौ कु॒क्षी यच्च॒ चर्म॑ ते।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓स् ते प्लाशि᳓र् यो᳓ वनिष्ठु᳓र् यौ᳓ कुक्षी᳓ य᳓च् च च᳓र्म ते ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

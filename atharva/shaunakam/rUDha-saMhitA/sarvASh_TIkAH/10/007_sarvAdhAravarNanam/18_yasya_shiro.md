@@ -18,10 +18,10 @@ which forsooth is he?
 Who out of many, tell me, is that Skambha Of whom Vaisvanara became the head, the Angirases his eye, and Yatus his corporeal parts?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ शिरो॑ वैश्वान॒रश्चक्षु॒रङ्गि॑र॒सोऽभ॑वन्।  
-अङ्गा॑नि॒ यस्य॑ या॒तवः॑ स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्य शि᳓रो वैश्वानर᳓श् च᳓क्षुर् अ᳓ङ्गिरसो᳓ ऽभवन् ।  
+अ᳓ङ्गानि य᳓स्य यात᳓वः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

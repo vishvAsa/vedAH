@@ -26,10 +26,10 @@ In the chariot, in the dice, in the vigor of the bull, in the wind, in Parjanya,
 the fortunate goddess who brought forth Indra, she has come here, harmonizing with luster.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रथे॑ अ॒क्षेष्वृ॑ष॒भस्य॒ वाजे॒ वाते॑ प॒र्जन्ये॒ वरु॑णस्य॒ शुष्मे॑।  
-इन्द्रं॒ या दे॒वी सु॒भगा॑ ज॒जान॒ सा न॒ ऐतु॒ वर्च॑सा संविदा॒ना ॥
+र᳓थे अक्षे᳓ष्व् ऋषभ᳓स्य वा᳓जे वा᳓ते पर्ज᳓न्ये व᳓रुणस्य शु᳓ष्मे ।  
+इ᳓न्द्रम् या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

@@ -27,10 +27,10 @@ suspect *-veṣ-*, from root *viṣ*, and so 'attendants, servants.'
 Slain are his ministers, and slain his followers and retinue: Yes, those that seemed the tiniest things, the Worms have all been put to death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒तासो॑ अस्य वे॒शसो॑ ह॒तासः॒ परि॑वेशसः।  
-अथो॒ ये क्षु॑ल्ल॒का इ॑व॒ सर्वे॒ ते क्रिम॑यो ह॒ताः ॥
+हता᳓सो अस्य वेश᳓सो हता᳓सः प᳓रिवेशसः ।  
+अ᳓थो ये᳓ क्षुल्लका᳓ इव स᳓र्वे ते᳓ क्रि᳓मयो हताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

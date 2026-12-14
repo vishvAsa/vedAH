@@ -24,10 +24,10 @@ elision *-dho ‘gníḥ* in **a**.
 Both kindling and inflamed, adored with butter and enhanced thereby. May conquering Agni, conqueror of all, destroy mine enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑द्धो अ॒ग्निः स॑मिधा॒नो घृ॒तवृ॑द्धो घृ॒ताहु॑तः।  
-अ॑भी॒षाड् वि॑श्वा॒षाड॒ग्निः स॒पत्ना॑न्हन्तु॒ ये मम॑ ॥
+स᳓मिद्धो अग्निः᳓ समिधानो᳓ घृत᳓वृद्धो घृता᳓हुतः ।  
+अभीषा᳓ट् विश्वाषा᳓ड् अग्निः᳓ सप᳓त्नान् हन्तु ये᳓ म᳓म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

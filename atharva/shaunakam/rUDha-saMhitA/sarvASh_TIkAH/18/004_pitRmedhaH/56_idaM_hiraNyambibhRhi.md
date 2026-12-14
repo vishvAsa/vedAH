@@ -29,10 +29,10 @@ deceased's hand."
 Take thou and wear this piece of gold, the gold thy father used to wear. Wipe tenderly the right hand of thy sire who goes away to heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं हिर॑ण्यंबिभृहि॒ यत्ते॑ पि॒ताबि॑भः पु॒रा।  
-स्व॒र्गं य॒तः पि॒तुर्हस्तं॒ निर्मृ॑ड्ढि॒दक्षि॑णम् ॥
+इदं᳓ हि᳓रण्यं बिभृहि य᳓त् ते पिता᳓बिभः पुरा᳓ ।  
+स्वर्गं᳓ यतः᳓ पितु᳓र् ह᳓स्तं नि᳓र् मृड्ढि द᳓क्षिणम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

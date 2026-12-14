@@ -23,9 +23,9 @@ known.
 Hail to the Fathers who dwell in heaven!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒धापि॒तृभ्यो॑ दिवि॒षद्भ्यः॑ ॥
+स्वधा᳓ पितृ᳓भ्यो दिविष᳓द्भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ him.
 Breath, Respiration, stay ye here. Go ye not hence away from him, Bring, so that he may reach old age, body and members back again.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव स्तं॑ प्राणापानौ॒ माप॑ गातमि॒तो यु॒वम्।  
-शरी॑रम॒स्याङ्गा॑नि ज॒रसे॑ वहतं॒ पुनः॑ ॥
+इहै᳓व᳓ स्तं प्राणापानौ मा᳓प गातम् इतो᳓ युव᳓म् ।  
+श᳓रीरम् अस्या᳓ङ्गानि जर᳓से वहतं पु᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

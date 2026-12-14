@@ -20,10 +20,10 @@ The Anukr. should have qualified the name of this *bṛhatī* by adding
 He only joineth battle, yea, he who alone controlleth her. Now sacrifices have become victories, and the Cow their eye.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-युध॒ एकः॒ सं सृ॑जति॒ यो अ॑स्या॒ एक॒ इद्व॒शी।  
-तरां॑सि य॒ज्ञा अ॑भव॒न्तर॑सां॒ चक्षु॑रभवद्व॒शा ॥
+यु᳓ध ए᳓कः सं᳓ सृजति यो᳓ अस्या ए᳓क इ᳓द् वशी᳓ ।  
+त᳓रांसि यज्ञा᳓ अभवन् त᳓रसां च᳓क्षुर् अभवद् वशा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

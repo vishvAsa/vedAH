@@ -26,10 +26,10 @@ see Zimmer, p. 400.⌋
 All Gods who dwell on earth or in the heavens, in air, within. the plants, the beasts, the waters, Grant this man life to full old age, and let him escape the hundred other ways of dying.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॑वा दि॒वि ष्ठ ये पृ॑थि॒व्यां ये अ॒न्तरि॑क्ष॒ ओष॑धीषु प॒शुष्व॒प्स्व१॒॑न्तः।  
-ते कृ॑णुत ज॒रस॒मायु॑र॒स्मै श॒तम॒न्यान्परि॑ वृणक्तु मृ॒त्यून् ॥
+ये᳓ देवा दिवि᳓ ष्ठ᳓ ये᳓ पृथिव्यां᳓ ये᳓ अन्त᳓रिक्ष ओ᳓षधीषु पशु᳓ष्व् अप्स्व् अ᳙१न्तः᳓ ।  
+ते᳓ कृणुत जर᳓सम् आ᳓युर् अस्मै᳓ शत᳓म् अन्या᳓न् प᳓रि वृणक्तु मृत्यू᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

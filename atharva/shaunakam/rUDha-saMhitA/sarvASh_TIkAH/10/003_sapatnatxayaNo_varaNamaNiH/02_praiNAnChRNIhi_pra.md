@@ -21,10 +21,10 @@ verse as redundant. Ppp. combines *te ‘stu* in **b**.
 Break them in pieces; grasp them and destroy them. This Amu- let shall go before and lead thee. With Varana the Gods, from morn to morning, have warded off the Asuras' enchantment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रैणा॑ञ्छृणीहि॒ प्र मृ॒णा र॑भस्व म॒णिस्ते॑ अस्तु पुरए॒ता पु॒रस्ता॑त्।  
-अवा॑रयन्त वर॒णेन॑ दे॒वा अ॑भ्याचा॒रमसु॑राणां॒ श्वः श्वः॑ ॥
+प्रै᳓णान् छृणीहि प्र᳓ मृणा᳓ रभस्व मणि᳓स् ते अस्तु पुरएता᳓ पुर᳓स्तात् ।  
+अ᳓वारयन्त वरणे᳓न देवा᳓ अभ्याचार᳓म् अ᳓सुराणां श्वः᳓श्वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

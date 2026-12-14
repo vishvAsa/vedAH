@@ -13,9 +13,9 @@ title = "६६ यत्प्रत्याहन्ति विषमेव
 यत् प्र॑त्या॒हन्ति॑ वि॒षमे॒व तत् प्र॒त्याह॑न्ति ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प्र॑त्या॒हन्ति॑ वि॒षमे॒व तत्प्र॒त्याह॑न्ति ॥
+य᳓त् प्रत्याह᳓न्ति विष᳓म् एव᳓ त᳓त् प्रत्या᳓हन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

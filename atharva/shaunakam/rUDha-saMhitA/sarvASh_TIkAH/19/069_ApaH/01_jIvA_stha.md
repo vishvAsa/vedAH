@@ -16,9 +16,9 @@ title = "०१ जीवा स्थ"
 Ye are alive. I fain would live. I fain would live my complete term of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जी॒वा स्थ॑ जी॒व्यासं॒ सर्व॒मायु॑र्जीव्यासम् ॥
+जीवा᳓ स्थ जीव्या᳓सं स᳓र्वम् आ᳓युर् जीव्यासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

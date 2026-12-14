@@ -15,9 +15,9 @@ and plants.
 Earth and Agni and herbs and trees and shrubs and plants followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तंभूमि॑श्चा॒ग्निश्चौष॑धयश्च॒ वन॒स्पत॑यश्च वानस्प॒त्याश्च॑वी॒रुध॑श्चानु॒व्य᳡चलन् ॥
+तं᳓ भू᳓मिश् चाग्नि᳓श् चौ᳓षधयश् च व᳓नस्प᳓तयश् च वानस्पत्या᳓श् च वीरु᳓धश् चानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

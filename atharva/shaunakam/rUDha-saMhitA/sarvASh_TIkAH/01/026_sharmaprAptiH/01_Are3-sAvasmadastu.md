@@ -24,10 +24,10 @@ foolishly supplies an "O our enemies" in **c**; *aśmā* he explains as
 Let that Destructive Weapon be far distant from us, O ye Gods; far be the Stone ye wont to hurl.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒रे॑३ ऽसा॑व॒स्मद॑स्तु हे॒तिर्दे॑वासो असत्।  
-आ॒रे अश्मा॒ यमस्य॑थ ॥
+आरे᳙३ ऽसा᳙व् अस्म᳓द् अस्तु हेति᳓र् देवासो असत् ।  
+आरे᳓ अ᳓श्मा य᳓म् अ᳓स्यथ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

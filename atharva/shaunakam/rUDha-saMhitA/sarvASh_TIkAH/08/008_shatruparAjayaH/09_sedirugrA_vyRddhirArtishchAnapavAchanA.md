@@ -18,10 +18,10 @@ these do I encircle all yon men.
 Great weakness and misfortune, pain which words can never charm away, Languor, fatigue, bewilderment, with these I compass all the foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-से॒दिरु॒ग्रा व्यृ᳡द्धि॒रार्ति॑श्चानपवाच॒ना।  
-श्रम॑स्त॒न्द्रीश्च॒ मोह॑श्च॒ तैर॒मून॒भि द॑धामि॒ सर्वा॑न् ॥
+सेदि᳓र् उग्रा᳓ व्यृ᳙द्धिर् आ᳓र्तिश् चानपवाचना᳓ ।  
+श्र᳓मस् तन्द्री᳓श् च मो᳓हश् च तै᳓र् अमू᳓न् अभि᳓ दधामि स᳓र्वान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,10 +20,10 @@ Ppp. reads *hirās* for *śatam* in **a**, and *sākam* for *vayam* in
 From all the hundred vessels spread throughout the members of thy frame. From all those vessels and canals we call the poisonous matter forth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॑ श॒तं ध॒मन॒योऽङ्गा॒न्यनु॒ विष्ठि॑ताः।  
-तासां॑ ते॒ सर्वा॑सां व॒यं निर्वि॒षाणि॑ ह्वयामसि ॥
+या᳓स् ते शतं᳓ धम᳓नयो᳓ ऽङ्गान्य् अ᳓नु वि᳓ष्ठिताः ।  
+ता᳓सां ते स᳓र्वासाम् वयं᳓ नि᳓र् विषा᳓णि ह्वयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

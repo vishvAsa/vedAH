@@ -26,10 +26,10 @@ as causative to *-pā*.
 Mount and ascend to highest heaven, O Rishis: be ye not afraid. Soma-drinkers to you is paid this Soma-lover's sacrifice. We have attained the loftiest light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ रो॑हत॒दिव॑मुत्त॒मामृष॑यो॒ मा बि॑भीतन।  
-सोम॑पाः॒ सोम॑पायिन इ॒दं वः॑ क्रियतेह॒विरग॑न्म॒ ज्योति॑रुत्त॒मम् ॥
+आ᳓ रोहत दि᳓वम् उत्तमा᳓म् ऋ᳓षयो मा᳓ बिभीतन ।  
+सो᳓मपाः सो᳓मपायिन इदं᳓ वः क्रियते हवि᳓र् अ᳓गन्म ज्वो᳓तिर् उत्तम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

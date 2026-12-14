@@ -8,9 +8,9 @@ title = "०८ परि त्रयः"
 There where around those distant trees, three Sisus that are standing there, (with previous verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ त्रयः ॥
+प᳓रि त्रयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

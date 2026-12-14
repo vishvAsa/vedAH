@@ -16,9 +16,9 @@ title = "०२ जीवेम शरदः"
 A hundred autumns may we live.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जीवे॑म श॒रदः॑ श॒तम् ॥
+जी᳓वेम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -32,10 +32,10 @@ above, and the ms. reads for **a**: *yan mā nagnā jaghnam*.
 With all the sheen that balmeth wine, or thigh of female para- mour, With all the sheen that balmeth dice, even with this adorn the dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ महान॒घ्न्याज॒घन॒मश्वि॑ना॒ येन॑ वा॒ सुरा॑।  
-येना॒क्षा अ॒भ्यषि॑च्यन्त॒ तेने॒मांवर्च॑सावतम् ॥
+ये᳓न महानघ्न्या᳓ जघ᳓नम् अ᳓श्विना ये᳓न वा सु᳓रा ।  
+ये᳓नाक्षा᳓ अभ्य᳓षिच्यन्त ते᳓नेमां᳓ व᳓र्चसावतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

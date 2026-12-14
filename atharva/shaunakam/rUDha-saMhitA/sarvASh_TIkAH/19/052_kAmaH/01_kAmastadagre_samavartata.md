@@ -26,10 +26,10 @@ is xviii. 1. 43 **d**. \*⌊And so accents *kā́ma*.⌋
 Thereafter rose Desire in the beginning, Desire the primal seed and germ of Spirit. O Kama dwelling with the lofty Kama, give growth of riches to the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-काम॒स्तदग्रे॒ सम॑वर्तत॒ मन॑सो॒ रेतः॑ प्रथ॒मं यदासी॑त्।  
-स का॑म॒ कामे॑न बृह॒ता सयो॑नी रा॒यस्पोषं॒ यज॑मानाय धेहि ॥
+का᳓मस् त᳓द् अ᳓ग्रे स᳓म् अवर्तत म᳓नसो रे᳓तः प्रथमं᳓ य᳓द् आ᳓सीत् ।  
+स᳓ काम का᳓मेन बृहता᳓ स᳓योनी राय᳓स् पो᳓षं य᳓जमानाय धेहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

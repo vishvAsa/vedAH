@@ -23,9 +23,9 @@ of *asmān,* and in vss. 1-4 scans 6 + 7 + 10 = 23, and, in vs. 5, 6 + 9
 O Agni, with the splendour that is thine darken the man who hates us, whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ यत्ते॒ तेज॒स्तेन॒ तम॑ते॒जसं॑ कृणु॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+अ᳓ग्ने य᳓त् ते ते᳓जस् ते᳓न त᳓म् अतेज᳓सं कृणु यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

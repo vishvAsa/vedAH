@@ -19,10 +19,10 @@ Ppp. substitutes *gaviṣṭhiram* for *vadhryaśvam* in **a**.
 Mitra and Varuna, who help Syavasva, Atri, and Purumilha, and Vadhryasva, Ye who help Vimada and Saptavadhri, deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ श्या॒वाश्व॒मव॑थो वध्र्य॒श्वं मित्रा॑वरुणा पुरुमी॒ढमत्त्रि॑म्।  
-यौ वि॑म॒दमव॑थः स॒प्तव॑ध्रिं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+यौ᳓ श्यावा᳓श्वम् अ᳓वथो वाध्र्यश्वं᳓ मि᳓त्रावरुणा पुरुमीढ᳓म् अ᳓त्त्रिम् ।  
+यौ᳓ विमद᳓म् अ᳓वथो सप्त᳓वध्रिं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ the possession of.'
 For Gods and Brahmans is the Cow produced when first she springs to life, Hence to the priests must she be given: this they call guarding private wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जाय॑माना॒भि जा॑यते दे॒वान्त्सब्रा॑ह्मणान्व॒शा।  
-तस्मा॑द्ब्र॒ह्मभ्यो॒ देयै॒षा तदा॑हुः॒ स्वस्य॒ गोप॑नम् ॥
+जा᳓यमानाभि᳓ जायते देवा᳓न्त् स᳓ब्राह्मणान् वशा᳓ ।  
+त᳓स्माद् ब्रह्म᳓भ्यो दे᳓यैषा᳓ त᳓द् आहुः स्व᳓स्य गो᳓पनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

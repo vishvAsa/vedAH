@@ -36,9 +36,10 @@ Ppp. again has *mā indriy-*.
 May Agni protect me with fire for inspiration and expiration, for strength, for energy, for vigour, for weal and prosperity. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्मा॒ग्निना॑वतु प्रा॒णाया॑पा॒नायायु॑षे॒ वर्च॑स॒ ओज॑से तेज॑से स्व॒स्तये॑ सुभू॒तये॒ स्वाहा॑ ॥
+अग्नि᳓र् माग्नि᳓नावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ।  
+ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

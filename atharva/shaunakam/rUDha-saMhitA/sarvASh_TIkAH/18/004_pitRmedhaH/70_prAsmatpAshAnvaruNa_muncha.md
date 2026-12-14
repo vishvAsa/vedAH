@@ -36,10 +36,10 @@ recited for good fortune evening and morning at the end of the
 From all those bonds, O Varuna, release us, wherewith a man is bound at length and cross-wise. Then may we live a hundred autumn seasons guarded by thee, O King, by thee protected.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रास्मत्पाशा॑न्वरुण मुञ्च॒ सर्वा॒न्यैः स॑मा॒मे ब॒ध्यते॒ यैर्व्या॒मे।  
-अधा॑जीवेम श॒रदं॑ शतानि॒ त्वया॑ राजन्गुपि॒ता रक्ष॑माणाः ॥
+प्रा᳓स्म᳓त् पा᳓शान् वरुण मुञ्च स᳓र्वान् यैः᳓ समामे᳓ बध्य᳓ते यै᳓र् व्यामे᳓ ।  
+अ᳓धा जीवेम शर᳓दं शतानि त्व᳓या राजन् गुपिता᳓ र᳓क्षमाणाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ scholar⌋ for it to govern.
 May Gods release from failing strength, thou Agni, from malignity! I free from every evil, from decline: I compass round with life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि दे॒वा ज॒रसा॑वृत॒न्वि त्वम॑ग्ने॒ अरा॑त्या।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+वि᳓ देवा᳓ जर᳓सावृतन् वि᳓ त्व᳓म् अग्ने अ᳓रात्या ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

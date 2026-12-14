@@ -41,11 +41,11 @@ and resolves *stuto* into *stutā u*.⌋
 Let my libations, giving boons, adoring, further the Twice-born's song that honours Soma. Go ye to Brahma's world having enriched me with life and breath, with children and with cattle, with fame and wealth, and with a Brahman's lustre.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तु॒ता मया॑ वर॒दा वे॑दमा॒ता प्र चो॑दयन्तां पावमा॒नी द्वि॒जाना॑म्।  
-आयुः॑ प्रा॒णं प्र॒जां प॒शुं की॒र्तिं द्रवि॑णं ब्रह्मवर्च॒सम्।  
-मह्यं॑ द॒त्त्वा व्र॑जत ब्रह्मलो॒कम् ॥
+स्तुता᳓ म᳓या वरदा᳓ वेदमाता᳓ प्र᳓ चोदयन्तां पावमानी᳓ द्विजा᳓नाम् ।  
+आ᳓युः प्राणं᳓ प्रजां᳓ पशुं᳓ कीर्तिं᳓ द्र᳓विणं ब्रह्मवर्चस᳓म् ।  
+म᳓ह्यं दत्त्वा᳓ व्रजत ब्रह्मलोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

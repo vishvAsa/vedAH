@@ -19,10 +19,10 @@ Part of SPP's mss. read *paryāíti* in **b**. The comm. gives *śīghram*
 As in his rapid course the Sun encompasses the heaven and: earth, So do I compass round thy mind that thou mayst be in love with. me, my darling, never to depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒मे द्यावा॑पृथि॒वी स॒द्यः प॒र्येति॒ सूर्यः॑।  
-ए॒वा पर्ये॑मि ते॒ मनो॒ यथा॒ मां का॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ॥
+य᳓थेमे᳓ द्या᳓वापृथिवी᳓ सद्यः᳓ पर्ये᳓ति सू᳓र्यः ।  
+एवा᳓ प᳓र्य् एमि ते म᳓नो य᳓था मा᳓म् कामि᳓न्य् अ᳓सो य᳓था म᳓न् ना᳓पगा अ᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

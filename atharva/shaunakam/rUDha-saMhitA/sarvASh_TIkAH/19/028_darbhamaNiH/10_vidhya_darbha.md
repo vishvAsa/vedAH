@@ -17,10 +17,10 @@ The mss. vary here between *vídhya* and *vidhyá*. ⌊Ppp. reads *viddhi*.⌋
 Pierce thou my rivals, Darbha, pierce the men who fain would fight with me. Pierce those who wish me evil, pierce the men who hate me, Amulet!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विध्य॑ दर्भ स॒पत्ना॑न्मे॒ विध्य॑ मे पृतनाय॒तः।  
-विध्य॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ विध्य॑ मे द्विष॒तो म॑णे ॥
+वि᳓ध्य दर्भ सप᳓त्नान् मे वि᳓ध्य मे पृतनायतः᳓ ।  
+वि᳓ध्य मे स᳓र्वान् दुर्हा᳓र्दो वि᳓ध्य मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

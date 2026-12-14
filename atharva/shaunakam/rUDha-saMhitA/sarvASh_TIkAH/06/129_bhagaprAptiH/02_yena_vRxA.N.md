@@ -19,10 +19,10 @@ medinā: evā mā* etc.
 That splendour and felicity wherewith thou hast excelled the trees Give me therewith a happy fate. Fly and begone, Malignities
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ वृ॒क्षाँ अ॒भ्यभ॑वो॒ भगे॑न॒ वर्च॑सा स॒ह।  
-तेन॑ मा भ॒गिनं॑ कृ॒ण्वप॑ द्रा॒न्त्वरा॑तयः ॥
+ये᳓न वृक्षाँ᳓ अभ्य᳓भवो भ᳓गेन व᳓र्चसा सह᳓ ।  
+ते᳓न मा भगि᳓नं कृण्व् अ᳓प द्रान्त्व् अ᳓रातयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

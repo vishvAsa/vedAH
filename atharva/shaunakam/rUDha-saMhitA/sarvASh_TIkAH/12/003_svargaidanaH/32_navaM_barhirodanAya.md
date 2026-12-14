@@ -25,10 +25,10 @@ the strewing of the *barhis*.
 Strew ye fresh grass for the boiled rice to rest on: fair let it be, sweet to the eye and spirit. Hither come Goddesses with Gods, and sitting here taste in proper season this oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नवं॑ ब॒र्हिरो॑द॒नाय॑ स्तृणीत प्रि॒यं हृ॒दश्चक्षु॑षो व॒ल्ग्व᳡स्तु।  
-तस्मि॑न्दे॒वाः स॒ह दै॒वीर्वि॑शन्त्वि॒मं प्राश्न॑न्त्वृ॒तुभि॑र्नि॒षद्य॑ ॥
+न᳓वं बर्हि᳓र् ओदना᳓य स्तृणीत प्रियं᳓ हृद᳓श् च᳓क्षुषो वल्ग्व् अ᳙स्तु ।  
+त᳓स्मिन् देवाः᳓ सह᳓ दैवी᳓र् विशन्त्व् इमं᳓ प्रा᳓श्नन्त्व् ऋतु᳓भिर् निष᳓द्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

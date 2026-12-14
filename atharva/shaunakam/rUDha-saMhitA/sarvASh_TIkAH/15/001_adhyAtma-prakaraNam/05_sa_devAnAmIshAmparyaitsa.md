@@ -18,9 +18,9 @@ this verse, Ppp. has only the last three words.⌋
 He gained the lordship of the Gods. He became Lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स दे॒वाना॑मी॒शांपर्यै॒त्स ईशा॑नोऽभवत् ॥
+स᳓ देवा᳓नाम् ईशां᳓ प᳓र्य् ऐत् स᳓ ई᳓शानो ऽभवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

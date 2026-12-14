@@ -23,10 +23,10 @@ fastening. ⌊The vs. recurs at ix. 2. 12, with *sā́yaka-* for
 Let them drift downward like a boat torn from the rope that fastened it. There is no turning back for those whom He who Cleaves hath driven away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेऽध॒राञ्चः॒ प्र प्ल॑वन्तां छि॒न्ना नौरि॑व॒ बन्ध॑नात्।  
-न वै॑बा॒धप्र॑णुत्तानां॒ पुन॑रस्ति नि॒वर्त॑नम् ॥
+ते᳓ ऽधरा᳓ञ्चः प्र᳓ प्लवन्तां छिन्ना᳓ नौ᳓र् इव ब᳓न्धनात् ।  
+न᳓ वैबाध᳓प्रणुत्तानां पु᳓नर् अस्ति निव᳓र्तनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

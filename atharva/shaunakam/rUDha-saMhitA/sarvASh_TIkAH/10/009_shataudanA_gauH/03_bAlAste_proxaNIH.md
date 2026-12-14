@@ -22,10 +22,10 @@ mārṣṭu* = 'serve as *sammārjana*.'
 The holy water be thy hair: let thy tongue make thee clean, O Cow. Go, Hundredfold Oblation, made bright and adorable, to hea- ven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बाला॑स्ते॒ प्रोक्ष॑णीः सन्तु जि॒ह्वा सं मा॑र्ष्ट्वघ्न्ये।  
-शु॒द्धा त्वं य॒ज्ञिया॑ भू॒त्वा दिवं॒ प्रेहि॑ शतौदने ॥
+बा᳓लास् ते प्रो᳓क्षणीः सन्तु जीह्वा᳓ सं᳓ मार्ष्टु अघ्न्ये ।  
+शुद्धा᳓ त्वं᳓ यज्ञि᳓या भूत्वा᳓ दि᳓वं प्रे᳓हि शतौदने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,9 +19,9 @@ and scans as 10 + 6 + 8 = 24.
 For a whole year he stood erect. The Gods said unto him, Why standest thou, O Vratya? He answered and said, Let them bring my couch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ससं॑वत्स॒रमू॒र्ध्वो᳡ऽति॑ष्ठ॒त्तं दे॒वा अ॑ब्रुव॒न्व्रात्य॒ किं नु ति॑ष्ठ॒सीति॑॥
+स᳓ संवत्सर᳓म् ऊर्ध्वो᳓ ऽतिष्ठत् तं᳓ देवा᳓ अब्रुवन् व्रा᳓त्य किं᳓ नु᳓ तिष्ठसी᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

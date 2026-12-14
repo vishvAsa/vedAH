@@ -22,12 +22,12 @@ indicating the attachment here of the refrain. It is properly an *ākṛti*
 This gold-hued Harisa's wings, soaring to heaven spread o'er a thousand days' continued journey. Supporting all the Gods upon his bosom, he goes his way behol- ding every creature. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑हस्रा॒ह्ण्यं विय॑तावस्य प॒क्षौ हरे॑र्हं॒सस्य॒ पत॑तः स्व॒र्गम्।  
-स दे॒वान्त्सर्वा॒नुर॑स्युप॒दद्य॑ सं॒पश्य॑न्याति॒ भुव॑नानि॒ विश्वा॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+सहस्राह्ण्यं᳓ वि᳓यताव् अस्य पक्षौ᳓ ह᳓रेर् हंस᳓स्य प᳓ततः स्वर्ग᳓म् ।  
+स᳓ देवा᳓न्त् स᳓र्वान् उ᳓रस्य् उपद᳓द्य संप᳓श्यन् याति भु᳓वनानि वि᳓श्वा ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ follows them in 28. 6, 8.
 How thou my rivals, Darbha, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒न्त द॑र्भ स॒पत्ना॑न्मे कृ॒न्त मे॑ पृतनाय॒तः।  
-कृ॒न्त मे॒ सर्वा॑न्दु॒र्हार्दो॑ कृ॒न्त मे॑ द्विष॒तो म॑णे ॥
+कृन्त᳓ दर्भ सप᳓त्नान् मे कृन्त᳓ मे पृतनायतः᳓ ।  
+कृन्त᳓ मे स᳓र्वान् दुर्हा᳓र्दो कृन्त᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

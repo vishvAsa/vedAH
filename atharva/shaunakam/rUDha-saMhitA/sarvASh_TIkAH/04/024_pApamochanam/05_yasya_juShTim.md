@@ -21,10 +21,10 @@ stutaśastrādilakṣaṇaḥ*.
 Whose favour those desire who offer Soma, whom, arrow-bearer, men invoke in battle, On whom the hymn depends, in whom is power, May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ जुष्टिं॑ सो॒मिनः॑ का॒मय॑न्ते॒ यं हव॑न्त॒ इषु॑मन्तं॒ गवि॑ष्टौ।  
-यस्मि॑न्न॒र्कः शि॑श्रि॒ये यस्मि॒न्नोजः॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓स्य जु᳓ष्टिं सोमि᳓नः काम᳓यन्ते यं᳓ ह᳓वन्त इ᳓षुमन्तं ग᳓विष्टौ ।  
+य᳓स्मिन्न् अर्कः᳓ शिश्रिये᳓ य᳓स्मिन्न् ओ᳓जः स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

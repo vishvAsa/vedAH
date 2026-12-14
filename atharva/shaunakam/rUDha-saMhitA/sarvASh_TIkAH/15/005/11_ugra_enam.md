@@ -10,9 +10,9 @@ archer, the formidable god, attends him as attendant from the
 intermediate direction of the northern quarter; not śarva etc. etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒ग्र ए॑नं दे॒व इ॑ष्वा॒स उदी॑च्या दि॒शो अ॑न्तर्दे॒शाद॑नुष्ठा॒तानु॑ तिष्ठति॒ नैनं॑ श॒र्वो न भ॒वो नेशा॑न॥११॥
+उग्र᳓ एनं देव᳓ इष्वास᳓ उ᳓दीच्या दिशो᳓ अन्तर्देशा᳓द् अनुष्ठाता᳓नु तिष्ठति नै᳓नं शर्वो᳓ न भवो᳓ ने᳓शानो ॥
 </details>
 
 <details><summary>पदपाठः</summary>

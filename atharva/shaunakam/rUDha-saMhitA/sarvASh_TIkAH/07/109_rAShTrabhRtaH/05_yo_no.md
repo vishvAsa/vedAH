@@ -23,10 +23,10 @@ respectively by *grahaṇa¿m svakīyāir akṣāir jitvā svīkaraṇam*, and
 The God who found for us this wealth for gambling, to cast the dice and count the winning number, May he accept the sacrifice we offer, and with Gandharvas revel in the banquet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॑ द्यु॒वे धन॑मि॒दं च॒कार॒ यो अ॒क्षाणां॒ ग्लह॑नं॒ शेष॑णं च।  
-स नो॑ दे॒वो ह॒विरि॒दं जु॑षा॒णो ग॑न्ध॒र्वेभिः॑ सध॒मादं॑ मदेम ॥
+यो᳓ नो द्युवे᳓ ध᳓नम् इदं᳓ चका᳓र यो᳓ अक्षा᳓णां ग्ल᳓हनं शे᳓षणं च ।  
+स᳓ नो देवो᳓ हवि᳓र् इदं᳓ जुषाणो᳓ गन्धर्वे᳓भिः सधमा᳓दं मदेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ identical with RV. x. 97. 3 **b**.
 Let Plants with flower and Plants with bud, the fruitful and the fruitless, all, Like children of one mother, yield their stores for this man's perfeet health.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुष्प॑वतीः प्र॒सूम॑तीः फ॒लिनी॑रफ॒ला उ॒त।  
-सं॑मा॒तर॑ इव दुह्राम॒स्मा अ॑रि॒ष्टता॑तये ॥
+पु᳓ष्पवतीः प्रसू᳓मतीः फलि᳓नीर् अफला᳓ उत᳓ ।  
+संमात᳓र इव दुह्राम् अस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

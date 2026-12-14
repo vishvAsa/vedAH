@@ -20,10 +20,10 @@ very unnecessarily forbids us to resolve *-bhi-aḥ* in **b**.
 By Svadha to the Fathers, by sacrifice to the Deities, By giving them the Cow, the Prince doth not incur the mother's. wrath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॑धाका॒रेण॑ पि॒तृभ्यो॑ य॒ज्ञेन॑ दे॒वता॑भ्यः।  
-दाने॑न राज॒न्यो᳡ व॒शाया॑ मा॒तुर्हेडं॒ न ग॑च्छति ॥
+स्वधाकारे᳓ण पितृ᳓भ्यो यज्ञे᳓न देव᳓ताभ्यः ।  
+दा᳓नेन राजन्यो᳙ वशा᳓या मातु᳓र् हे᳓डम् न᳓ गछति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

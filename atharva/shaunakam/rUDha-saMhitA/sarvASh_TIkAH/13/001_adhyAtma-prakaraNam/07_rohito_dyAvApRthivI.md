@@ -22,10 +22,10 @@ Ppp. combines and reads in **d** *devā ’mṛtatvam*.
 Rohita firmly stablished Earth and Heaven: by him was ether fixt by him the welkin. He measured out mid air and all the regions: by him the Gods found life that lasts for ever.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहि॑तो॒ द्यावा॑पृथि॒वी अ॑दृंह॒त्तेन॒ स्व᳡ स्तभि॒तं तेन॒ नाकः॑।  
-तेना॒न्तरि॑क्षं॒ विमि॑ता॒ रजां॑सि॒ तेन॑ दे॒वा अ॒मृत॒मन्व॑विन्दन् ॥
+रो᳓हितो द्या᳓वापृथिवी᳓ अदृंहत् ते᳓न स्व᳙ स्तभितं᳓ ते᳓न ना᳓कः ।  
+ते᳓नान्त᳓रिक्षं वि᳓मिता र᳓जांसि ते᳓न देवा᳓ अमृ᳓तम् अ᳓न्व् अविन्दन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

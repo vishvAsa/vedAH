@@ -20,10 +20,10 @@ nouns in **d** might be nom. instead of accus.
 That is indeed Atharvan's head, the well-closed casket of the Gods. Spirit and Food and Vital Air protect that head from injury.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्वा अथ॑र्वणः॒ शिरो॑ देवको॒शः समु॑ब्जितः।  
-तत्प्रा॒णो अ॒भि र॑क्षति॒ शिरो॒ अन्न॒मथो॒ मनः॑ ॥
+त᳓द् वा᳓ अ᳓थर्वणः शि᳓रो देवकोशः᳓ स᳓मुब्जितः ।  
+त᳓त् प्राणो᳓ अभि᳓ रक्षति शि᳓रो अ᳓न्नम् अ᳓थो म᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

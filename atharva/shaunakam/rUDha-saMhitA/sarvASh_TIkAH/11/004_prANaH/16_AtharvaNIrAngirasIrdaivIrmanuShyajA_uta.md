@@ -21,10 +21,10 @@ herbs.
 All herbs and plants spring forth and grow when thou, O Prana quickenest, Plants of Atharvan, Angiras, plants of the deities and men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑थर्व॒णीरा॑ङ्गिर॒सीर्दै॒वीर्म॑नुष्य॒जा उ॒त।  
-ओष॑धयः॒ प्र जा॑यन्ते य॒दा त्वं प्रा॑ण॒ जिन्व॑सि ॥
+आथर्वणी᳓र् आङ्गिरसी᳓र् दैवी᳓र् मनुष्यजा᳓ उत᳓ ।  
+ओ᳓षधयः प्र᳓ जायन्ते यदा᳓ त्वं᳓ प्राण जि᳓न्वसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

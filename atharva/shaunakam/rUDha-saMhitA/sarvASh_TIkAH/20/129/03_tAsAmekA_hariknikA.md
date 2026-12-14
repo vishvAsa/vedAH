@@ -8,9 +8,9 @@ title = "०३ तासामेका हरिक्निका"
 One of them is Hariknika. Hariknika, what seekest thou? (with next verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तासा॒मेका॒ हरि॑क्निका ॥
+ता᳓साम् ए᳓का ह᳓रिक्निका ॥
 </details>
 
 <details><summary>पदपाठः</summary>

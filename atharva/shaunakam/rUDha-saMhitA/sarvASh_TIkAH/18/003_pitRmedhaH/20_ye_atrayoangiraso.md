@@ -20,10 +20,10 @@ made of the verse in the *sūtras*.
 Atris, Angirases, Navagvas, givers of liberal gifts, continual sacrificers, Devout and pious, granting guerdon freely, sit on this holy grass and be ye joyful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अत्र॑यो॒अङ्गि॑रसो॒ नव॑ग्वा इ॒ष्टाव॑न्तो राति॒षाचो॒ दधा॑नाः।  
-दक्षि॑णावन्तः सु॒कृतो॒ यउ॒ स्थासद्या॒स्मिन्ब॒र्हिषि॑ मादयध्वम् ॥
+ये᳓ अ᳓त्रयो अ᳓ङ्गिरसो न᳓वग्वा इष्टा᳓वन्तो रातिषा᳓चो द᳓धानाः ।  
+द᳓क्षिणावन्तः सुकृ᳓तो य᳓ उ स्था᳓स᳓द्यास्मि᳓न् बर्हि᳓षि मादयध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

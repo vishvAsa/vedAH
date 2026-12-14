@@ -31,10 +31,10 @@ given under vi. 76. 4.⌋
 I, knowing this, O Salve, will speak the very truth and not a lie: May I obtain both horse and ox, may I obtain thy life, O man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं वि॒द्वाना॑ञ्जन स॒त्यं व॑क्ष्यामि॒ नानृ॑तम्।  
-स॒नेय॒मश्वं॒ गाम॒हमा॒त्मानं॒ तव॑ पूरुष ॥
+इदं᳓ विद्वा᳓न् आञ्जन सत्यं᳓ वक्ष्यामि ना᳓नृतम् ।  
+सने᳓यम् अ᳓श्वं गा᳓म् अह᳓म् आत्मा᳓नं त᳓व पूरुष ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

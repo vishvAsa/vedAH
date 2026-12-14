@@ -13,9 +13,9 @@ title = "४९ तस्या इन्द्रो"
 तस्या॒ इन्द्रो॑ व॒त्स आसी॑च्चम॒सः पात्र॑म् ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॒ इन्द्रो॑ व॒त्स आसी॑च्चम॒सः पात्र॑म्।
+त᳓स्या इ᳓न्द्रो वत्स᳓ आ᳓सीच् चमसः᳓ पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

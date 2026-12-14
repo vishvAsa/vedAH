@@ -19,10 +19,10 @@ text of a lengthened final *a*.
 We know the father of the shaft, Parjanya, liberal nourisher, Know well his mother: Prithivi, Earth with her manifold designs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्मा श॒रस्य॑ पि॒तरं॑ प॒र्जन्यं॒ भूरि॑धायसम्।  
-वि॒द्मो ष्व॑स्य मा॒तरं॑ पृथि॒वीं भूरि॑वर्पसम् ॥
+विद्मा᳓ शर᳓स्य पित᳓रं पर्ज᳓न्यं भू᳓रिधायसम् ।  
+विद्मो᳓ ष्व् अ᳙स्य मात᳓रं पृथिवीं᳓ भू᳓रिवर्पसम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

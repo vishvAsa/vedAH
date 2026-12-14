@@ -20,10 +20,10 @@ RV. (i. 174. 5) has instead of **a** our 5 **d** (found also as x. 6. 30
 Destroyer of my rivals, strong, victorious, with royal sway, May I be ruler of these men, and King and sovran of the folk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑पत्न॒क्षय॑णो॒ वृषा॒भिरा॑ष्ट्रो विषास॒हिः।  
-यथा॒हमे॒षां वी॒राणां॑ वि॒राजा॑नि॒ जन॑स्य च ॥
+सपत्नक्ष᳓यणो वृ᳓षाभि᳓रष्ट्रो विषासहिः᳓ ।  
+य᳓थाह᳓म् एषां᳓ वीरा᳓णां विरा᳓जानि ज᳓नस्य च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

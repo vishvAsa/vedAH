@@ -8,9 +8,9 @@ title = "०२ अलाबुकं निखातकम्"
 the bottle-gourd dug from the earth,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अला॑बुकं॒ निखा॑तकम् ॥
+अ᳓लाबुकम् नि᳓खातकम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

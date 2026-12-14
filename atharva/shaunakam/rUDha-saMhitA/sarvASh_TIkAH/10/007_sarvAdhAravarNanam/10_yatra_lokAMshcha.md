@@ -20,10 +20,10 @@ and *antáḥ*.\]
 Who out of many, tell me, is that Skambha in whom men recognize the Waters, Brahma, In whom they know the worlds and their enclosures, in whom are non-existence and existence?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ लो॒कांश्च॒ कोशां॒श्चापो॒ ब्रह्म॒ जना॑ वि॒दुः।  
-अस॑च्च॒ यत्र॒ सच्चा॒न्त स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓त्र लोका᳓म्श् च को᳓शांश् चा᳓पो ब्र᳓ह्म ज᳓ना विदुः᳓ ।  
+अ᳓सच् च य᳓त्र स᳓च् चान्त᳓ स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

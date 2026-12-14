@@ -20,9 +20,9 @@ some of SPP's⌋).
 Kabru is the husked grain, the rain cloud is the reed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कब्रु॑ फली॒कर॑णाः॒ शरो॒ऽभ्रम् ॥
+क᳓ब्रु फलीक᳓रणाः श᳓रो ऽभ्र᳓म् ।
 </details>
 
 <details><summary>पदपाठः</summary>

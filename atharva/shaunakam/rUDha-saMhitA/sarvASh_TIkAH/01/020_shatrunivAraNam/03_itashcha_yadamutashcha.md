@@ -24,10 +24,10 @@ Anukr. ignores the metrical irregularity of the verse (9 + 8: 7 + 8 =
 Ward off from this side and from that, O Varuna, the deadly dart: Give us thy great protection, turn the lethal weapon far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒तश्च॒ यद॒मुत॑श्च॒ यद्व॒धं व॑रुण यावय।  
-वि म॒हच्छर्म॑ यच्छ॒ वरी॑यो यावया व॒धम् ॥
+इत᳓श् च य᳓द् अमु᳓तश् च य᳓द् वधं᳓ वरुण यावय ।  
+वि᳓ मह᳓च् छ᳓र्म यछ व᳓रीयो यावया वध᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

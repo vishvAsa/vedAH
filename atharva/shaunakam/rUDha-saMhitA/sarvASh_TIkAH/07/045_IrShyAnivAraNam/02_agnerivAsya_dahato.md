@@ -14,10 +14,10 @@ title = "०२ अग्नेरिवास्य दहतो"
 As one with water quencheth fire, so calm this lover's jealousy, Like heat of fire that burneth here, or flame that rageth through the wood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेरि॑वास्य॒ दह॑तो दा॒वस्य॒ दह॑तः॒ पृथ॑क्।  
-ए॒तामे॒तस्ये॒र्ष्यामु॒द्नाग्निमि॑व शमय ॥
+अग्ने᳓र् इवास्य द᳓हतो दाव᳓स्य द᳓हतः पृ᳓थक् ।  
+एता᳓म् एत᳓स्येर्ष्या᳓म् उद्रा᳓ग्नि᳓म् इव शमय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

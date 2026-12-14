@@ -14,9 +14,9 @@ title = "१० विराजान्नाद्यान्नमत्त�
 He who hath this knowledge eats food with Viraj as food-eater.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒राजा॑न्ना॒द्यान्न॑मत्ति॒ य ए॒वं वेद॑ ॥
+विरा᳓जान्नाद्या᳓न्नम् अत्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

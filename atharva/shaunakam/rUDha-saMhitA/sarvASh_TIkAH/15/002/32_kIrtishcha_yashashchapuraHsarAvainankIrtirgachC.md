@@ -10,9 +10,9 @@ the two forerunners: to him cometh fame, cometh glory, who knoweth
 thus.⌋
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-की॒र्तिश्च॒ यश॑श्चपुरःस॒रावैनं॑की॒र्तिर्ग॑च्छ॒त्या यशो॑ गच्छति॒ य ए॒वं वेद॑ ॥
+कीर्ति᳓श् च य᳓शश् च पुरःसरौ᳓ । ऐ᳓नं कीर्ति᳓र् गछत्य् आ᳓ य᳓शो गछति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

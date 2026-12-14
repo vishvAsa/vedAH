@@ -30,10 +30,10 @@ SPP. chooses the former ⌊cf. Prāt. íí. 11⌋. Ppp. has *vaśim* in **b.**
 O Jatavedas, Lord Supreme, controller of our bodies, taste The butter, Agni, taste the oil: make thou the Yatudhanas mourn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आज्य॑स्य परमेष्ठि॒ञ्जात॑वेद॒स्तनू॑वशिन्।  
-अग्ने॑ तौ॒लस्य॒ प्राशा॑न यातु॒धाना॒न्वि ला॑पय ॥
+आ᳓ज्यस्य परमेष्ठिन् जा᳓तवेदस् त᳓नूवशिन् ।  
+अ᳓ग्ने तौल᳓स्य प्रा᳓शान यातुधा᳓नान् वि᳓ लापय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,10 +20,10 @@ kind of snake; Henry renders it "scorpion" ⌊after Grill⌋.
 This scorpion here that creeps along, low on the ground and powerless-- I have removed his poison and then utterly demolished him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र॒सस्य॑ श॒र्कोट॑स्य नी॒चीन॑स्योप॒सर्प॑तः।  
-वि॒षं ह्य१॒॑स्यादि॒ष्यथो॑ एनमजीजभम् ॥
+अरस᳓स्य शर्को᳓टस्य नीची᳓नस्योपस᳓र्पतः ।  
+विषं᳓ ह्य् अ᳙स्या᳓दिष्य् अ᳓थो एनम् अजीजभम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

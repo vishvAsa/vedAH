@@ -17,10 +17,10 @@ all regions we address: let them free us from distress.
 Vata, Parjanya we address, the Quarters, and the Firmament, And all the Regions of the sky: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वातं॑ ब्रूमः प॒र्जन्य॑म॒न्तरि॑क्ष॒मथो॒ दिशः॑।  
-आशा॑श्च॒ सर्वा॑ ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+वा᳓तं ब्रूमः पर्ज᳓न्यम् अन्त᳓रिक्षम् अ᳓थो दि᳓शः ।  
+आ᳓शाश् च स᳓र्वा ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

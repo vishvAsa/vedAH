@@ -25,10 +25,10 @@ at 5, below; see note.⌋
 Let all the misty regions fly together, let all the rain-clouds sped by wind, assemble. Let waters satisfy the earth, the voices of the great mist-enve- loped Bull who roareth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒मुत्प॑तन्तु प्र॒दिशो॒ नभ॑स्वतीः॒ सम॒भ्राणि॒ वात॑जूतानि यन्तु।  
-म॑हऋष॒भस्य॒ नद॑तो॒ नभ॑स्वतो वा॒श्रा आपः॑ पृथि॒वीं त॑र्पयन्तु ॥
+समु᳓त्पतन्तु प्रदि᳓शो न᳓भस्वतीः स᳓म् अभ्रा᳓णि वा᳓तजूतानि यन्तु ।  
+महऋषभ᳓स्य न᳓दतो न᳓भस्वतो वाश्रा᳓ आ᳓पः पृथिवीं᳓ तर्पयन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ forward into the house. ⌊Cf. Wint., p. 72, top.⌋
 Hurt not the girl, ye Pillars twain upon the path which Gods have made. The portal of the heavenly home we make the bride's auspicious road.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा हिं॑सिष्टंकुमा॒र्यं१॒॑ स्थूणे॑ दे॒वकृ॑ते प॒थि।  
-शाला॑या दे॒व्या द्वारं॑ स्यो॒नं कृ॑ण्मोवधूप॒थम् ॥
+मा᳓ हिंसिष्टं कुमार्य᳙१ं स्थू᳓णे देव᳓कृते पथि᳓ ।  
+शा᳓लाया देव्या᳓ द्वा᳓रं स्योनं᳓ कृण्मो वधूपथ᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

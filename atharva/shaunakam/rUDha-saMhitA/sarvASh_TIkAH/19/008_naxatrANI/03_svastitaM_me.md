@@ -35,10 +35,10 @@ daring, considering how unsatisfactory a result it yields after all.
 Fair be my sunset, fair my morn and evening and day with. lucky chase and happy omens; With blessing and success, immortal Agni, go to the mortal and. return rejoicing.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वस्ति॑तं मे सुप्रा॒तः सु॑सा॒यं सु॑दि॒वं सु॑मृ॒गं सु॑शकु॒नं मे॑ अस्तु।  
-सु॒हव॑मग्ने स्व॒स्त्य१॒॑म॒र्त्यं ग॒त्वा पुन॒राया॑भि॒नन्द॑न् ॥
+स्व᳓स्तितं मे सुप्रातः᳓ सुसायं᳓ सुदिवं᳓ सुमृगं᳓ सुशकुनं᳓ मे अस्तु ।  
+सुह᳓वम् अग्ने स्वस्त्य् अ᳙१मर्त्यं᳓ गत्वा᳓ पु᳓नर् आ᳓याभिन᳓न्दन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

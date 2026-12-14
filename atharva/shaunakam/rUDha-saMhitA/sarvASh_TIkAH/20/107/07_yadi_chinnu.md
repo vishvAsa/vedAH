@@ -8,10 +8,10 @@ title = "०७ यदि चिन्नु"
 Therefore in thee too, thou who winnest riches, at every banquet are the sages joyful With mighter power, bold God, extend thy firmness: let not malignant Yatudhanas harm thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ चि॒न्नु त्वा॒ धना॒ जय॑न्तं॒ रणे॑रणे अनु॒मद॑न्ति॒ विप्राः॑।  
-ओजी॑यः शुष्मिन्त्स्थि॒रमा त॑नुष्व॒ मा त्वा॑ दभन्दु॒रेवा॑सः क॒शोकाः॑ ॥
+य᳓दि चिन् नु᳓ त्वा ध᳓ना ज᳓यन्तं र᳓णेरणे अनुम᳓दन्ति वि᳓प्राः ।  
+ओ᳓जीयः शुष्मिन्त् स्थिर᳓म् आ᳓ तनुष्व मा᳓ त्वा दभन् दुरे᳓वासः कशो᳓काः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

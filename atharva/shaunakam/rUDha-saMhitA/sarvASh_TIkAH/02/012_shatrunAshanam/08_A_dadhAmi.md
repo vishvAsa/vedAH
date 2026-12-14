@@ -32,10 +32,10 @@ norm of this book.
 In Jatavedas kindled flame I set the place assigned to thee. Let fire consume thy body, and thy voice go to the general breath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ द॑धामि ते प॒दं समि॑द्धे जा॒तवे॑दसि।  
-अ॒ग्निः शरी॑रं वेवे॒ष्ट्वसुं॒ वागपि॑ गच्छतु ॥
+आ᳓ दधामि ते पदं᳓ स᳓मिद्धे जात᳓वेदसि ।  
+अग्निः᳓ श᳓रीरं वेवेष्ट्व् अ᳓सुं वा᳓ग् अ᳓पि गछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

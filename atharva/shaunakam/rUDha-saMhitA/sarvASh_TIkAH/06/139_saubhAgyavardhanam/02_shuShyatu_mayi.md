@@ -19,10 +19,10 @@ each.
 Let thy heart wither for my love and let thy month be dry for me. Parch and dry up with longing, go with lips that love of me hath dried.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शुष्य॑तु॒ मयि॑ ते॒ हृद॑य॒मथो॑ शुष्यत्वा॒स्य᳡म्।  
-अथो॒ नि शु॑ष्य॒ मां कामे॒नाथो॒ शुष्का॑स्या चर ॥
+शु᳓ष्यतु म᳓यि ते हृ᳓दयम् अ᳓थो शुष्यत्व् आस्य᳙म् ।  
+अ᳓थो नि᳓ शुष्य मां᳓ का᳓मेना᳓थो शु᳓ष्कास्या चर ॥
 </details>
 
 <details><summary>पदपाठः</summary>

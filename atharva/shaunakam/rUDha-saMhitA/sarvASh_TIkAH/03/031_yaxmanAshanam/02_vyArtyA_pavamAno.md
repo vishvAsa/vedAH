@@ -19,10 +19,10 @@ understands here the latter.
 May Pavamana free from harm, and Sakra from unrighteous deed. I free from every evil, from decline: I compass round with life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्यार्त्या॒ पव॑मानो॒ वि श॒क्रः पा॑पकृ॒त्यया॑।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+व्य् आ᳓र्त्या प᳓वमानो वि᳓ शक्रः᳓ पापकृत्य᳓या ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,10 +18,10 @@ The Anukr. intends *pārśvé* to be read unresolved.
 The stabs that penetrate the sides and pierce their way along the ribs, Let them depart and pass away, free from disease and harming not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याः पा॒र्श्वे उ॑प॒र्षन्त्य॑नु॒निक्ष॑न्ति पृ॒ष्टीः।  
-अहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ॥
+याः᳓ पार्श्वे᳓ उपर्ष᳓न्त्य् अनुनि᳓क्षन्ति पृष्टीः᳓ ।  
+अ᳓हिंसन्तीर् अनामया᳓ नि᳓र् द्रवन्तु बहि᳓र् बि᳓लम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

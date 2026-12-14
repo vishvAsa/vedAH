@@ -30,10 +30,10 @@ change of number ⌊in the verb⌋ from **a, b** to **c**; emendation to
 तेना॑ नो॒ अधि॑ वोचत ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ सोम साह॒न्त्यासु॑रान्र॒न्धया॑सि नः।  
-तेना॑ नो॒ अधि॑ वोचत ॥
+ये᳓न सोम साहन्त्या᳓सुरान् रन्ध᳓यासि नः ।  
+ते᳓ना नो अ᳓धि वोचत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

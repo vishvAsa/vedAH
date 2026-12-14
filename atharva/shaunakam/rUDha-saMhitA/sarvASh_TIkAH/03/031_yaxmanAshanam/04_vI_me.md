@@ -24,10 +24,10 @@ not sanction this.
 Parted are heaven and earth, and paths turned to each quarter of the sky. I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वी॑३॒॑ मे द्यावा॑पृथि॒वी इ॒तो वि पन्था॑नो॒ दिशं॑दिशम्।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+वी᳙३ मे᳓ द्या᳓वापृथिवी᳓ इतो᳓ वि᳓ प᳓न्थानो दि᳓शंदिशम् ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

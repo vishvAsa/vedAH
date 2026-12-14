@@ -37,10 +37,10 @@ Flowing against your will, he indeed held you back;
 Indra, with his powers, [held back] you, the divine [waters]; therefore the name "water" (vā́r) was assigned to you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पका॒मं स्यन्द॑माना॒ अवी॑वरत वो॒ हि क॑म्।  
-इन्द्रो॑ वः॒ शक्ति॑भिर्देवी॒स्तस्मा॒द्वार्नाम॑ वो हि॒तम् ॥
+अपकामं᳓ स्य᳓न्दमाना अ᳓वीवरत वो हि᳓ कम् ।  
+इ᳓न्द्रो वः श᳓क्तिभिर् देवीस् त᳓स्माद् वा᳓र् ना᳓म वो हित᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

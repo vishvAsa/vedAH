@@ -21,9 +21,9 @@ as last of the four epithets; it also sets the whole paragraph after our
 The man who supplies food hath always pressing stones adjusted, a wet Soma filter, well prepared religious rites, and mental power to complete the arranged sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑र्व॒दा वा ए॒ष यु॒क्तग्रा॑वा॒र्द्रप॑वित्रो॒ वित॑ताध्वर॒ आहृ॑तयज्ञक्रतु॒र्य उ॑प॒हर॑ति ॥
+सर्वदा᳓ वा᳓ एष᳓ युक्त᳓ग्रावार्द्र᳓पवित्रो वि᳓तताध्वर आ᳓हृतयज्ञक्रतुर् य᳓ उपह᳓रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

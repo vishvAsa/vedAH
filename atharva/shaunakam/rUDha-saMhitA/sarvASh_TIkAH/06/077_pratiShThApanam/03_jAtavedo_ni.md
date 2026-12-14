@@ -23,10 +23,10 @@ kṛdhi*. *Santi* would be a better reading in **b**.
 O Jatavedas turn them back: a hundred homeward ways be thine! Thou hast a thousand avenues: by these restore our kine to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जात॑वेदो॒ नि व॑र्तय श॒तं ते॑ सन्त्वा॒वृतः॑।  
-स॒हस्रं॑ त उपा॒वृत॒स्ताभि॑र्नः॒ पुन॒रा कृ॑धि ॥
+जा᳓तवेदो नि᳓ वर्तय शतं᳓ ते सन्त्व् आवृ᳓तः ।  
+सह᳓स्रं त उपावृ᳓तस् त᳓भिर् नः पु᳓नर् आ᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

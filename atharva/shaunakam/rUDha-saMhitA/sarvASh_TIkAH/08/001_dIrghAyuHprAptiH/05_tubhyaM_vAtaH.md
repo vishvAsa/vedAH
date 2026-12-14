@@ -20,10 +20,10 @@ death compassionate thee; do not thou perish.
 Purely for thee breathe Wind and Matarisvan, and let the Waters rain on thee their nectar. The Sun shall shine with healing on thy body; Death shall have mercy on thee: do not leave us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तुभ्यं॒ वातः॑ पवतां मात॒रिश्वा॒ तुभ्यं॑ वर्षन्त्व॒मृता॒न्यापः॑।  
-सूर्य॑स्ते त॒न्वे॒३॒॑ शं त॑पाति॒ त्वां मृ॒त्युर्द॑यतां॒ मा प्र मे॑ष्ठाः ॥
+तु᳓भ्यं वा᳓तः पवतां मातरि᳓श्वा तु᳓भ्यं वर्षन्त्व् अमृ᳓तान्य् आ᳓पः ।  
+सू᳓र्यस् ते तन्वे᳙३ शं᳓ तपाति त्वा᳓म् मृत्यु᳓र् दयतां मा᳓ प्र᳓ मेष्ठाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

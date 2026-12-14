@@ -21,10 +21,10 @@ error of the press. Ppp. reads *mā pra dahāt.*
 Thy guardians be the Fires within the Waters, thy guardian be the Fire which men enkindle. Thy guardian be Vaisvanara Jatavedas; let not celestial Fire with lightning burn thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रक्ष॑न्तु त्वा॒ग्नयो॒ ये अ॒प्स्व१॒॑न्ता रक्ष॑तु त्वा मनु॒ष्या॒३॒॑ यमि॒न्धते॑।  
-वै॑श्वान॒रो र॑क्षतु जा॒तवे॑दा दि॒व्यस्त्वा॒ मा प्र धा॑ग्वि॒द्युता॑ स॒ह ॥
+र᳓क्षन्तु त्वाग्न᳓यो ये᳓ अप्स्व् अ᳙१न्ता᳓ र᳓क्षतु त्वा मनुष्या᳙३ य᳓म् इन्ध᳓ते ।  
+वैश्वानरो᳓ रक्षतु जात᳓वेदा दिव्य᳓स् त्वा मा᳓ प्र᳓ धाग् विद्यु᳓ता सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

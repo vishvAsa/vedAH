@@ -26,10 +26,10 @@ santu makyam: gomad...svāhe ’ty avasite juhoti:* cf. also Āp. xiii. 25.
 I have attained this goodliest place to rest in. Both Heaven and, Earth have shown me grace and favour. Without a foe for me be all the regions! We hate thee not. May we have peace and safety.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमु॒च्छ्रेयो॑ऽव॒सान॒मागां॑ शि॒वे मे॒ द्यावा॑पृथि॒वी अ॑भूताम्।  
-अ॑सप॒त्नाः प्र॒दिशो॑ मे भवन्तु॒ न वै त्वा॑ द्विष्मो॒ अभ॑यं नो अस्तु ॥
+इद᳓म् उच्छ्रे᳓यो ऽवसा᳓नम् आ᳓गां शिवे᳓ मे द्या᳓वापृथिवी᳓ अभूताम् ।  
+असपत्नाः᳓ प्रदि᳓शो मे भवन्तु न᳓ वै᳓ त्वा द्विष्मो अ᳓भयं नो अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ under the preceding verse.
 Rohita rose to heaven from mighty ocean, Rohita rose and clomb all steeps and rises.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहि॑तो॒ दिव॒मारु॑हन्मह॒तः पर्य॑र्ण॒वात्।  
-सर्वो॑ रुरोह॒ रोहि॑तो॒ रुहः॑ ॥
+रो᳓हितो दि᳓वम् आ᳓रुहन् महतः᳓ प᳓र्य् अर्णवा᳓त् ।  
+स᳓र्वो रुरोह रो᳓हितो रु᳓हः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

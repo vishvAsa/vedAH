@@ -18,10 +18,10 @@ The comm. explains *enī* as *īṣadraktamiśraśveta*.
 One bright with variegated tints, one white, one black, a couple red:-- The'names of all have I declared. Begone, and injure not our men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एन्येका॒ श्येन्येका॑ कृ॒ष्णैका॒ रोहि॑णी॒ द्वे।  
-सर्वा॑सा॒मग्र॑भं॒ नामावी॑रघ्नी॒रपे॑तन ॥
+ए᳓न्य् ए᳓का श्ये᳓न्य् ए᳓का कृष्णै᳓का रो᳓हिणी द्वे᳓ ।  
+स᳓र्वासाम् अ᳓ग्रभं ना᳓मा᳓वीरघ्नीर् अ᳓पेतन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

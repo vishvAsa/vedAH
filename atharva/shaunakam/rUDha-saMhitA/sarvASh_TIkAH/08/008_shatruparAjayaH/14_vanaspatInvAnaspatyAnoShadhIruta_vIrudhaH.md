@@ -23,10 +23,10 @@ see introd.⌋
 Trees of the forest, trees that bear flower and fruit, and herbs and plants, Quadruped, biped send I forth that they may strike this army dead,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वन॒स्पती॑न्वानस्प॒त्यानोष॑धीरु॒त वी॒रुधः॑।  
-द्वि॒पाच्चतु॑ष्पादिष्णामि॒ यथा॒ सेना॑म॒मूं हन॑न् ॥
+व᳓नस्प᳓तीन् वानस्पत्या᳓न् ओ᳓षधीर् उत᳓ वीरु᳓धः ।  
+द्विपा᳓च् च᳓तुष्पाद् इष्णामि य᳓था से᳓नाम् अमूं᳓ ह᳓नन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

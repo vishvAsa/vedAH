@@ -18,9 +18,9 @@ syllables.
 He grew, he became great, he became Mahadeva.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो᳡ऽव॑र्धत॒ सम॒हान॑भव॒त्स म॑हादे॒वो᳡ऽभ॑वत् ॥
+सो᳓ ऽवर्धत स᳓ महा᳓न् अभवत् स᳓ महादेवो᳓ ऽभवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

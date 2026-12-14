@@ -19,10 +19,10 @@ The omission of the second *yás tvā* would rectify the meter of **a**.
 Whoever would destroy thee with Diksha-rites, sacrifices, spells, Meet him and smite him, Indra! with thy hundred-knotted thunderbolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॑ कृ॒त्याभि॒र्यस्त्वा॑ दी॒क्षाभि॑र्य॒ज्ञैर्यस्त्वा॒ जिघां॑सति।  
-प्र॒त्यक्त्वमि॑न्द्र॒ तं ज॑हि॒ वज्रे॑ण श॒तप॑र्वणा ॥
+य᳓स् त्वा कृत्या᳓भिर् य᳓स् त्वा दीक्षा᳓भिर् यज्ञै᳓र् य᳓स् त्वा जि᳓घांसति ।  
+प्रत्य᳓क् त्व᳓म् इन्द्र तं᳓ जहि व᳓ज्रेण शत᳓पर्वणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

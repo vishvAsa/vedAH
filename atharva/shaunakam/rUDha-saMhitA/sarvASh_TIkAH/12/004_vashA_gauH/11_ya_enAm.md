@@ -23,10 +23,10 @@ different explanations, under *nipriyāy* and *priyāy* respectively.
 The God-created Cow belongs to those who come to ask for her. They call it outrage on the priests when one retains her as his own.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॑नां व॒निमा॒यन्ति॒ तेषां॑ दे॒वकृ॑ता व॒शा।  
-ब्र॑ह्म॒ज्येयं॒ तद॑ब्रुव॒न्य ए॑नां निप्रिया॒यते॑ ॥
+य᳓ एनां वनि᳓म् आय᳓न्ति ते᳓षां देव᳓कृता वशा᳓ ।  
+ब्रह्मज्ये᳓यं त᳓द् अब्रुवन् य᳓ एनां निप्रियाय᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

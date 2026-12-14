@@ -23,10 +23,10 @@ and Ppp. offers no variants. The comm. reads *bhūtam* instead of
 Filled with a babe, mid deities he wanders: grown; near at hand, he springs again to being. That Father, grown the present and the future, hath past into the son with mighty powers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तर्गर्भ॑श्चरति दे॒वता॒स्वाभू॑तो भू॒तः स उ॑ जायते॒ पुनः॑।  
-स भू॒तो भव्यं॑ भवि॒ष्यत्पि॒ता पु॒त्रं प्र वि॑वेशा॒ शची॑भिः ॥
+अन्त᳓र् ग᳓र्भश् चरति देव᳓तास्व् आ᳓भूतो भूतः᳓ स᳓ उ जायते पु᳓नः ।  
+स᳓ भूतो᳓ भ᳓व्यं भविष्य᳓त् पिता᳓ पुत्रं᳓ प्र᳓ विवेशा श᳓चीभिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -27,10 +27,10 @@ signifies the *pravargya*. ⌊The meter requires the prefix.⌋
 Like milch-kine yielding milk for warm libations, pour, Heaven and Earth! on him full many a blessing. May he as King be Indra's well-beloved, the darling of the kine, the plants, the cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै द्या॑वापृथिवी॒ भूरि॑ वा॒मं दु॑हाथां घर्म॒दुघे॑ इ॒व धे॒नू।  
-अ॒यं राजा॑ प्रि॒य इन्द्र॑स्य भूयात्प्रि॒यो गवा॒मोष॑धीनां पशू॒नाम् ॥
+अस्मै᳓ द्यावापृथिवी भू᳓रि वामं᳓ दुहाथां घर्मदु᳓घे इव᳓ धेनू᳓ ।  
+अयं᳓ रा᳓जा प्रिय᳓ इ᳓न्द्रस्य भूयात् प्रियो᳓ ग᳓वाम् ओ᳓षधीनां पशूना᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

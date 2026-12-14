@@ -23,10 +23,10 @@ Prāt. iv. 4, and the passage is quoted in the commentary to that rule.
 While yet the Brahman's cow which men are dressing quivers in her throe: She mars the kingdom's splendour: there no vigorous hero springs to life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मग॒वी प॒च्यमा॑ना॒ याव॒त्साभि वि॒जङ्ग॑हे।  
-तेजो॑ रा॒ष्ट्रस्य॒ निर्ह॑न्ति॒ न वी॒रो जा॑यते॒ वृषा॑ ॥
+ब्रह्मगवी᳓ पच्य᳓माना या᳓वत् सा᳓भि᳓ विज᳓ङ्गहे ।  
+ते᳓जो राष्ट्र᳓स्य नि᳓र् हन्ति न᳓ वीरो᳓ जायते वृ᳓षा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

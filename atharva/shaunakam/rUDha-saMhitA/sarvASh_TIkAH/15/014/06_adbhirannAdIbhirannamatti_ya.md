@@ -14,9 +14,9 @@ with the waters as food-eaters doth he eat food who knoweth thus.
 He who hath this knowledge eats food with the Waters as food-eaters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒द्भिर॑न्ना॒दीभि॒रन्न॑मत्ति॒ य ए॒वं वेद॑ ॥
+अद्भि᳓र् अन्नादी᳓भिर् अ᳓न्नम् अत्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

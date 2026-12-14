@@ -21,10 +21,10 @@ sa* for *sám idhyasva*. ⌊For **d**, cf. i. 9. 2, 4; vi. 63. 3.⌋
 Burn up, O Agni, kindled with the fuel. Knowing the Gods who merit worship, bring them. Cooking, for these, oblation, Jatavedas! lift up this man to heaven's most lofty summit.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑द्धो अग्ने स॒मिधा॒ समि॑ध्यस्व वि॒द्वान्दे॒वान्य॒ज्ञियाँ॒ एह व॑क्षः।  
-तेभ्यो॑ ह॒विः श्र॒पयं॑ जातवेद उत्त॒मं नाक॒मधि॑ रोहये॒मम् ॥
+स᳓मिद्धो अग्ने समि᳓धा स᳓म् इध्यस्व विद्वा᳓न् देवा᳓न् यज्ञि᳓याँ ए᳓ह᳓ वक्षः ।  
+ते᳓भ्यो हविः᳓ श्रप᳓यं जातवेद उत्तमं᳓ ना᳓कम् अ᳓धि रोहयेम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

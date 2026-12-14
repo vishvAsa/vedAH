@@ -21,10 +21,10 @@ syllable in **c**.
 The spell that they have cast for thee on unbaked dish or ming- led meal, The witchcraft wrought on undressed meat, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुरा॒मे पात्रे॒ यां च॒क्रुर्मि॒श्रधा॑न्ये।  
-आ॒मे मां॒से कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रु᳓र् आमे᳓ पा᳓त्रे यां᳓ चक्रु᳓र् मिश्र᳓धान्ये ।  
+आमे᳓ मांसे᳓ कृत्यां᳓ यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

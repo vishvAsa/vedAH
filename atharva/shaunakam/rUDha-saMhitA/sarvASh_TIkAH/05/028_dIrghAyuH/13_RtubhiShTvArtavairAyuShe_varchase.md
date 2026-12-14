@@ -34,10 +34,10 @@ foolishly calls the verse a *purauṣṇih*.
 With Seasons and with Lengths of Time, for vigour and exten- ded life, With all the splendour of the Sun we fasten thee about the neck.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तुभि॑ष्ट्वार्त॒वैरायु॑षे॒ वर्च॑से त्वा।  
-सं॑वत्स॒रस्य॒ तेज॑सा॒ तेन॒ संह॑नु कृण्मसि ॥
+ऋतु᳓भिष् ट्वार्तवै᳓र् आ᳓युषे व᳓र्चसे त्वा ।  
+संवत्सर᳓स्य ते᳓जसा ते᳓न सँ᳓हनु कृण्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

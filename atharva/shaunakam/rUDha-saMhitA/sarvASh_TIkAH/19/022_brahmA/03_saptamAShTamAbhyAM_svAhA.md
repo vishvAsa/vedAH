@@ -16,9 +16,9 @@ title = "०३ सप्तमाष्टमाभ्यां स्वाह
 To the seventh and eight, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑प्तमाष्ट॒माभ्यां॒ स्वाहा॑ ॥
+सप्तमाष्टमा᳓भ्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

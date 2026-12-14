@@ -20,10 +20,10 @@ interprets it as an imperative this time.
 Over,to us let all Gods come: dear is Trishandhi's offering. Keen the great pledge through which, of old, the Asuras were overthrown.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वे॑ देवा अ॒त्याय॑न्तु॒ त्रिष॑न्धे॒राहु॑तिः प्रि॒या।  
-सं॒धां म॑ह॒तीं र॑क्षत॒ ययाग्रे॒ असु॑रा जि॒ताः ॥
+स᳓र्वे देवा अत्या᳓यन्तु त्रि᳓षन्धेर् आ᳓हुतिः प्रिया᳓ ।  
+संधां᳓ महतीं᳓ रक्षत य᳓या᳓ग्रे अ᳓सुरा जिताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

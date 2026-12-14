@@ -8,9 +8,9 @@ title = "११ ते वृक्षाः"
 Thy trees are standing in a clump.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ते वृ॒क्षाः स॒ह ति॑ष्ठति ॥
+ते᳓ वृक्षाः᳓ सह᳓ तिष्ठति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

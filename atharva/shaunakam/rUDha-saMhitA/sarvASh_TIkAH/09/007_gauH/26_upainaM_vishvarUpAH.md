@@ -21,9 +21,9 @@ summed up as 26.⌋
 Upon him wait omniform beasts, wearing every shape, each one who hath this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उपै॑नं वि॒श्वरू॑पाः॒ सर्व॑रूपाः प॒शव॑स्तिष्ठन्ति॒ य ए॒वं वेद॑ ॥
+उ᳓पैनं विश्व᳓रूपाः स᳓र्वरूपाः पश᳓वस् तिष्ठन्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,9 +17,9 @@ etc.
 And the progeny and the cattle:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जां च॒ वा ए॒ष प॒शूंश्च॑ गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+प्रजां᳓ वा᳓ एष᳓ पशूं᳓श् च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

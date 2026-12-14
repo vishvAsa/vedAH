@@ -8,10 +8,10 @@ title = "०८ उत श्वेत"
 And quickly Both he fly away, the White Horse swiftest on his feet, And swiftly fills his measure up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त श्वेत॒ आशु॑पत्वा उ॒तो पद्या॑भि॒र्यवि॑ष्ठः।  
-उ॒तेमाशु॒ मानं॑ पिपर्ति ॥
+उत᳓ श्वे᳓त आ᳓शुपत्वा उतो᳓ प᳓द्याभिर् य᳓विष्ठः ।  
+उते᳓म् आ᳓शु मा᳓नं पिपर्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

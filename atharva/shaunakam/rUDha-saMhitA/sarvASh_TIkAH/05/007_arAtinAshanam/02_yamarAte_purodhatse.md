@@ -19,10 +19,10 @@ The third pāda can be read as full only by violence. ⌊See *Gram.*
 The man whom thou preferrest, O Arati, he who prates to us-- This man of thine, we reverence. Baffle not thou my heart's desire,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यम॑राते पुरोध॒त्से पुरु॑षं परिरा॒पिण॑म्।  
-नम॑स्ते॒ तस्मै॑ कृण्मो॒ मा व॒निं व्य॑थयी॒र्मम॑ ॥
+य᳓म् अराते पुरोधत्से᳓ पु᳓रुषं परिरापि᳓णम् ।  
+न᳓मस् ते त᳓स्मै कृण्मो मा᳓ वनिं᳓ व्यथयीर् म᳓म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

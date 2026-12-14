@@ -23,10 +23,10 @@ inserting *nas* before *śami* in **d**; it also reads *ūrdhvasvapne*
 Auspicious, bearing mighty leaves, holy one, nurtured by the rain, Even as a mother to her sons, be gracious, Sami to our hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॑त्पलाशे॒ सुभ॑गे॒ वर्ष॑वृद्ध॒ ऋता॑वरि।  
-मा॒तेव॑ पु॒त्रेभ्यो॑ मृड॒ केशे॑भ्यः शमि ॥
+बृ᳓हत्पलाशे सु᳓भगे व᳓र्षवृद्ध ऋ᳓तावरि ।  
+माते᳓व पुत्रे᳓भ्यो मृड के᳓शेभ्यः शमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,12 +18,12 @@ unremittingly—against that god etc. etc.
 In front the Brihat-Saman is his mantle, and from behind Rathantara enfolds him, Ever with care robing themselves in splendour. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हदे॑न॒मनु॑ वस्ते पु॒रस्ता॑द्रथन्त॒रं प्रति॑ गृह्णाति प॒श्चात्।  
-ज्योति॒र्वसा॑ने॒ सद॒मप्र॑मादम्।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+बृह᳓द् एनम् अ᳓नु वस्ते पुर᳓स्ताद् रथंतरं᳓ प्र᳓ति गृह्णाति पश्चा᳓त् ।  
+ज्यो᳓तिर् व᳓साने स᳓दम् अ᳓प्रमादम् ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

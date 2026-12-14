@@ -21,10 +21,10 @@ but the others as imperatives.
 The Gods and Surya gave the gift, the Earth and Heaven best- owed the boon. The three Sarasvatis in full accord bestowed the antidote.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा अ॑दुः॒ सूर्यो॒ द्यौर॑दात्पृथि॒व्य᳡दात्।  
-ति॒स्रः सर॑स्वतिरदुः॒ सचि॑त्ता विष॒दूष॑णम् ॥
+देवा᳓ अदुः सू᳓र्यो द्यौ᳓र् अदात् पृथिव्य् अ᳙दात् ।  
+तिस्रः᳓ स᳓रस्वतिर् अदुः स᳓चित्ता विषदू᳓षणम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

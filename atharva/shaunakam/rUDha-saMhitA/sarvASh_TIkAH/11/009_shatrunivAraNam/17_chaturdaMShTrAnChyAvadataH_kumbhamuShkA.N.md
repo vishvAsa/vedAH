@@ -21,10 +21,10 @@ rākṣaṣāḥ* and *udgatabhītayaḥ*.
 Armed with four fangs and yellow teeth, deformed, with faces smeared with blood, the terrible and fearless ones,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चतु॑र्दंष्ट्राञ्छ्या॒वद॑तः कु॒म्भमु॑ष्काँ॒ असृ॑ङ्मुखान्।  
-स्व॑भ्य॒सा ये चो॑द्भ्य॒साः ॥
+च᳓तुर्दम्ष्ट्रां छ्याव᳓दतः कुम्भ᳓मुष्काँ अ᳓सृङ्मुखान् ।  
+स्वभ्यसा᳓ ये᳓ चोद्भ्यसाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

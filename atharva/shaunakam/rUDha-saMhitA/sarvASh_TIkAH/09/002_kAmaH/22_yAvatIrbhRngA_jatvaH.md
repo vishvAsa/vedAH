@@ -20,10 +20,10 @@ Bp. accents *jatváḥ* in **a**.
 Many as are the bees, and bats, and reptiles, and female serpents of the trees, and beetles, Stronger art thou than these, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑ती॒र्भृङ्गा॑ ज॒त्वः᳡ कु॒रूर॑वो॒ याव॑ती॒र्वघा॑ वृक्षस॒र्प्यो᳡ बभू॒वुः।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+या᳓वतीर् भृ᳓ङ्गा जत्वः᳙ कुरू᳓रवो या᳓वतीर् व᳓घा वृक्षसर्प्यो᳙ बभूवुः᳓ ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृणोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

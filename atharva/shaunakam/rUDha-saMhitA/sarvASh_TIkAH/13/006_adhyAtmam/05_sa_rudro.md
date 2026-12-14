@@ -26,9 +26,9 @@ we restore *-kāró ánu*.
 स रु॒द्रो व॑सु॒वनि॑र्वसु॒देये॑ नमोवा॒के व॑षट्का॒रोऽनु॒ संहि॑तः ॥२६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स रु॒द्रो व॑सु॒वनि॑र्वसु॒देये॑ नमोवा॒के व॑षट्का॒रोऽनु॒ संहि॑तः ॥
+स᳓ रुद्रो᳓ वसुव᳓निर् वसुदे᳓ये नमोवाके᳓ वषट्कारो᳓ ऽनु सं᳓हितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

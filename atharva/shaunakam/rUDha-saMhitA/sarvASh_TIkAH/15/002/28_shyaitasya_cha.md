@@ -16,9 +16,9 @@ quarter
 He who hath this knowledge be- comes the dear home of Syaita, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्यै॒तस्य॑ च॒ वैस नौ॑ध॒सस्य॑ च सप्तर्षी॒णां च॒ सोम॑स्य च॒ राज्ञः॑ प्रि॒यं धाम॑ भवति॒ तस्योदी॑च्यां दि॒शि ॥
+श्यैत᳓स्य च वै᳓ स᳓ नौधस᳓स्य च सप्तर्षीणां᳓ च सो᳓मस्य च रा᳓ज्ञः प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द । त᳓स्यो᳓दीच्यां दिशि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

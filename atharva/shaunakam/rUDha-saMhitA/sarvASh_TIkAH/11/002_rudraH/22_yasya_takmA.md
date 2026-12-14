@@ -22,10 +22,10 @@ the quiver.' ⌊As for *vṛ́ṣaṇas*, cf. JAOS. x. 534, 524.⌋
 Homage to him whose weapon, Cough or Fever, assails one like the neighing of a stallion; to him who draws one forth and then another!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ त॒क्मा कासि॑का हे॒तिरेक॒मश्व॑स्येव॒ वृष॑णः॒ क्रन्द॒ एति॑।  
-अ॑भिपू॒र्वं नि॒र्णय॑ते॒ नमो॑ अस्त्वस्मै ॥
+य᳓स्य तक्मा᳓ का᳓सिका हेति᳓र् ए᳓कम् अ᳓श्वस्येव वृ᳓षणः क्र᳓न्द ए᳓ति ।  
+अभिपूर्वं᳓ निर्ण᳓यते न᳓मो अस्त्व् अस्मै ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

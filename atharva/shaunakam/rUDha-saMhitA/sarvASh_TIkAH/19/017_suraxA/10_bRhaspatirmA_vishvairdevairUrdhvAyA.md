@@ -21,10 +21,10 @@ numbers of syllables required by that treatise.
 Brihaspati, joined by the Visvedevas, protect me from the region of the zenith! To him, I go, in him I rest; this fort I seek for refuge. May he protect me, may he be my guardian. I give my soul-- All hail!--into his keeping.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॑र्मा॒ विश्वै॑र्दे॒वैरू॒र्ध्वाया॑ दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॒ प्रैमि॑।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+बृ᳓हस्प᳓तिर् मा वि᳓श्वैर् देवै᳓र् ऊर्ध्वा᳓या दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,9 +19,9 @@ Ppp. combines *svadhe ’hi* and *sūnṛte ’hi*, and omits *iti* at the end
 Come, Strength! come, Food! come, Charmer! come, Free- giver!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्त्य॑स्य॒ समि॑तिं सामि॒त्यो भ॑वति॒ य ए॒वं वेद॑ ॥
+य᳓न्त्य् अस्य स᳓मितिं सामित्यो᳓ भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

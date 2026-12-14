@@ -26,10 +26,10 @@ which should be corrected by p. 411 of Lanman's *Noun-Inflection.*⌋
 Far let her go, cutting her way, brandishing, as it were, a club: Diverted be the new-born's mind: ne'er are the wicked prosperous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विषू॑च्येतु कृन्त॒ती पिना॑कमिव॒ बिभ्र॑ती।  
-विष्व॑क्पुन॒र्भुवा॒ मनो ऽस॑मृद्धा अघा॒यवः॑ ॥
+वि᳓षूच्य् एतु कृन्तती᳓ पि᳓नाकम् इव बि᳓भ्रती ।  
+वि᳓ष्वक् पुनर्भु᳓वा म᳓नो᳓ ऽसमृद्धा अघाय᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

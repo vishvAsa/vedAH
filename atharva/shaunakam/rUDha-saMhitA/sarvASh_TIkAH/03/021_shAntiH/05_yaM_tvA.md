@@ -27,10 +27,10 @@ last pāda is *triṣṭubh*.
 To thee, strength-giver, glorious, rich in pleasant strains, whom. in their minds the thirteen creatures of the world, And the five sons of man regard as Hotar-priest--to all these- Fires be this oblation offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं त्वा॒ होता॑रं॒ मन॑सा॒भि सं॑वि॒दुस्त्रयो॑दश भौव॒नाः पञ्च॑ मान॒वाः।  
-व॑र्चो॒धसे॑ य॒शसे॑ सू॒नृता॑वते॒ तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+यं᳓ त्वा हो᳓तारं म᳓नसाभि᳓ संविदु᳓स् त्र᳓योदश भौवनाः᳓ प᳓ञ्च मानवाः᳓ ।  
+वर्चोध᳓से यश᳓से सूनृ᳓तावते ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

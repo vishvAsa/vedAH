@@ -24,9 +24,9 @@ significance of these extracts, see p. 792 (¶5)-793.⌋
 Hail to the two Prajapati hymns!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑जाप॒त्याभ्यां॒ स्वाहा॑ ॥
+प्राजापत्या᳓भ्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

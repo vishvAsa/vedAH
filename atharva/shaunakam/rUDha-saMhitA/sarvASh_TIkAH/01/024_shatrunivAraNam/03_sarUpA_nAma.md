@@ -28,10 +28,10 @@ conforming in color is the name of thy father;
 conforming in color art thou, O herb:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सरू॑पा॒ नाम॑ ते मा॒ता सरू॑पो॒ नाम॑ ते पि॒ता।  
-स॑रूप॒कृत्त्वमो॑षधे॒ सा सरू॑पमि॒दं कृ॑धि ॥
+स᳓रूपा ना᳓म ते माता᳓ स᳓रूपो ना᳓म ते पिता᳓ ।  
+सरूपकृ᳓त् त्व᳓म् ओषधे सा᳓ स᳓रूपम् इदं᳓ कृधि ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

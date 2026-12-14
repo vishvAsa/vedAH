@@ -24,10 +24,10 @@ Bergaigne, *Rel. véd.* iii. 7-8.⌋
 Run, ye Fxertions, farther on By Indra's order smite and slay. As a wolf worrieth a sheep, so let not him escape from you while life remains. Stop fast his breath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॑ धावतातिसरा॒ इन्द्र॑स्य॒ वच॑सा हत।  
-अविं॒ वृक॑ इव मथ्नीत॒ स वो॒ जीव॒न्मा मो॑चि प्रा॒णम॒स्यापि॑ नह्यत ॥
+अ᳓ति धावतातिसरा इ᳓न्द्रस्य व᳓चसा हत ।  
+अ᳓विं वृ᳓क इव मथ्नीत स᳓ वो जी᳓वन् मा᳓ मोचि प्रान᳓म् अस्या᳓पि नह्यत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ gods, formidable, giving life to men.
 I speak to Healing Herbs spreading, and bushy, to creepers, and to those whose sheath is single, I call for thee the fibrous and the reed-like, and branching. Plants, dear to the Visve Devas, powerful, giving life to men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑स्तृण॒ती स्त॒म्बिनी॒रेक॑शुङ्गाः प्रतन्व॒तीरोष॑धी॒रा व॑दामि।  
-अं॑शु॒मतीः॑ का॒ण्डिनी॒र्या विशा॑खा॒ ह्वया॑मि ते वी॒रुधो॑ वैश्वदे॒वीरु॒ग्राः पु॑रुष॒जीव॑नीः ॥
+प्रस्तृणती᳓ स्तम्बि᳓नीर् ए᳓कशुङ्गाः प्रतन्वती᳓र् ओ᳓षधीर् आ᳓ वदामि ।  
+अंशुम᳓तीः कण्डि᳓नीर् या᳓ वि᳓शाखा ह्व᳓यामि ते वीरु᳓धो वैश्वदेवी᳓र् उग्राः᳓ पुरुषजी᳓वनीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

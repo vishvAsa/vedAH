@@ -18,10 +18,10 @@ go away, pushed by the spell (*bráhman*).
 As the wind stirs the dust from earth and drives the rain cloud from the sky, So, chased and banished by the spell, all misery departs from me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वात॑श्च्या॒वय॑ति॒ भूम्या॑ रे॒णुम॒न्तरि॑क्षाच्चा॒भ्रम्।  
-ए॒वा मत्सर्वं॑ दुर्भू॒तं ब्रह्म॑नुत्त॒मपा॑यति ॥
+य᳓था वा᳓तश् च्याव᳓यति भू᳓म्या रेणु᳓म् अन्त᳓रिक्षाच् चाभ्र᳓म् ।  
+एवा᳓ म᳓त् स᳓र्वं दुर्भूतं᳓ ब्र᳓ह्मनुत्तम् अ᳓पायति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

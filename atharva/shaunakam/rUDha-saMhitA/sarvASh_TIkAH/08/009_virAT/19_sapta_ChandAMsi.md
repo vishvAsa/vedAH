@@ -23,10 +23,10 @@ The verse is wanting in Ppp.
 Seven metres, by four syllables increasing, each of the seven founded upon another How are the hymns of praise on these supported, and how are these imposed upon the praise-songs?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त छन्दां॑सि चतुरुत्त॒राण्य॒न्यो अ॒न्यस्मि॒न्नध्यार्पि॑तानि।  
-क॒थं स्तोमाः॒ प्रति॑ तिष्ठन्ति॒ तेषु॒ तानि॒ स्तोमे॑षु क॒थमार्पि॑तानि ॥
+सप्त᳓ छ᳓न्दांसि चतुरुत्तरा᳓ण्य् अन्यो᳓ अन्य᳓स्मिन्न् अ᳓ध्य् आ᳓र्पितानि ।  
+कथं᳓ स्तो᳓माः प्र᳓ति तिष्ठन्ति ते᳓षु ता᳓नि स्तो᳓मेषु कथ᳓म् आ᳓र्पितानि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

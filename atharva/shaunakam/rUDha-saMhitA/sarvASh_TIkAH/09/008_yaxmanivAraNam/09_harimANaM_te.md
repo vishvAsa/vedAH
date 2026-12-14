@@ -22,10 +22,10 @@ third we have nearly our 7 **c**: *yakṣmaṁ te sarvam an̄gebhyo*.
 The yellow Jaundice from thy limbs, and Colic from the parts within, And Phthisis from thine inward soul we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॑रि॒माणं॑ ते॒ अङ्गे॑भ्यो॒ऽप्वाम॑न्त॒रोदरा॑त्।  
-य॑क्ष्मो॒धाम॒न्तरा॒त्मनो॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+हरिमा᳓णं ते अ᳓ङ्गेभ्यो ऽप्वा᳓म् अन्तरो᳓द᳓रात् ।  
+यक्ष्मोधा᳓म् अन्त᳓र् आत्म᳓नो बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

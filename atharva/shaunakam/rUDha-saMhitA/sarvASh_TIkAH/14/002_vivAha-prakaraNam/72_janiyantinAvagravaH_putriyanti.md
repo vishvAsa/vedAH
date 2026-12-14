@@ -28,10 +28,10 @@ reads with our text throughout.
 Unmarried men desire to wed; bountiful givers wish for sons. Together may we dwell with strength unscathed for high pros- perity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॑नि॒यन्ति॑ना॒वग्र॑वः पुत्रि॒यन्ति॑ सु॒दान॑वः।  
-अरि॑ष्टासू सचेवहि बृह॒ते वाज॑सातये॥
+जनिय᳓न्ति नाव् अ᳓ग्रवः पुत्रिय᳓न्ति सुदा᳓नवः ।  
+अ᳓रिष्टासू सचेवहि बृहते᳓ वा᳓जसातये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ for *-pūrṇās* (HGS. also *bhūrisakhās* in **a**).
 Thus greeted, ye of ample wealth, friends who enjoy delightful sweets. Be ever free from hunger, free from thirst! Ye Houses, fear us not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑हूता॒ भूरि॑धनाः॒ सखा॑यः स्वा॒दुसं॑मुदः।  
-अ॑क्षु॒ध्या अ॑तृ॒ष्या स्त॒ गृहा॒ मास्मद्बि॑भीतन ॥
+उ᳓पहूता भू᳓रिधनाः स᳓खायः स्वादु᳓संमुदः ।  
+अक्षुध्या᳓ अतृष्या᳓ स्त गृ᳓हा मा᳓स्म᳓द् बिभीतन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

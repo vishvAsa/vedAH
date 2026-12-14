@@ -19,10 +19,10 @@ Ppp. begins **c** with *yataṣ paś-*.
 Thou, yonder, knowest all things here, when here thou knowest what is there. From here men see the sphere of light, Surya profoundly wise in heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मुत्र॒ सन्नि॒ह वे॑त्थे॒तः संस्तानि॑ पश्यसि।  
-इ॒तः प॑श्यन्ति रोच॒नं दि॒वि सूर्यं॑ विप॒श्चित॑म् ॥
+अमु᳓त्र स᳓न्न् इह᳓ वेत्थेतः᳓ सं᳓स् ता᳓नि पश्यसि ।  
+इतः᳓ पश्यन्ति रोचनं᳓ दिवि᳓ सू᳓र्यं विपश्चि᳓तम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

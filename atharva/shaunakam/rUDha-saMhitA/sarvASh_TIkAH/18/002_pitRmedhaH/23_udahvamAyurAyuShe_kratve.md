@@ -25,10 +25,10 @@ this, I have failed to note it.
 I have recalled thy life to life, to being, power, and energy. Let thy soul go unto its own: so to the Fathers hasten thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑ह्व॒मायु॒रायु॑षे॒ क्रत्वे॒ दक्षा॑य जी॒वसे॑।  
-स्वान्ग॑च्छतु ते॒ मनो॒ अधा॑पि॒तॄँरुप॑ द्रव ॥
+उ᳓द् अह्वम् आ᳓युर् आ᳓युषे क्र᳓त्वे द᳓क्षाय जीव᳓से ।  
+स्वा᳓न् गछतु ते म᳓नो अ᳓धा पितॄ᳓ँर् उ᳓प द्रव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

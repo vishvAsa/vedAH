@@ -22,10 +22,10 @@ to have *śatrūn* instead of *vidvān* at end of **a**.
 May Agni, he who knows, our envoy, meet them, burning against ill-will and imprecation. May he bewilder our opponent's senses. May Jatavedas smite and make them handless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्नो॑ दू॒तः प्र॒त्येतु॑ वि॒द्वान्प्र॑ति॒दह॑न्न॒भिश॑स्ति॒मरा॑तिम्।  
-स चि॒त्तानि॑ मोहयतु॒ परे॑षां॒ निर्ह॑स्तांश्च कृणवज्जा॒तवे॑दाः ॥
+अग्नि᳓र् नो दूतः᳓ प्र᳓त्येतु विद्वा᳓न् प्रतिद᳓हन्न् अभि᳓शस्तिम् अ᳓रातिम् ।  
+स᳓ चित्ता᳓नि मोहयतु प᳓रेषां नि᳓र्हस्तांश् च कृणवज् जात᳓वेदाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

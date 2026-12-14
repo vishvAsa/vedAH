@@ -26,10 +26,10 @@ read, but declared equivalent to *brūte!*).
 That which not sacrifice nor sacrificer, not giver nor receiver rules and governs, All-winning, all-supporting, all-effecting,--which of all quadru- peds, tell us! is the Caldron?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ नेशे य॒ज्ञप॑ति॒र्न य॒ज्ञो नास्य॑ दातेशे॒ न प्र॑तिग्रही॒ता।  
-यो वि॑श्व॒जिद्वि॑श्व॒भृद्वि॒श्वक॑र्मा घ॒र्मं नो॑ ब्रूत यत॒मश्चतु॑ष्पात् ॥
+य᳓स्य नेशे यज्ञ᳓पतिर् न᳓ यज्ञो᳓ ना᳓स्य दातेशे न᳓ प्रतिग्रहीता᳓ ।  
+यो᳓ विश्वजि᳓द् विश्वभृ᳓द् विश्व᳓कर्मा घर्मं᳓ नो ब्रूत यतम᳓श् च᳓तुष्पात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

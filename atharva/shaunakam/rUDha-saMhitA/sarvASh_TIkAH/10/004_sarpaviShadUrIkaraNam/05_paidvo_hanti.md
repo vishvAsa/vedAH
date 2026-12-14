@@ -24,10 +24,10 @@ to Prāt. iii. 60. The *pada*-text divides neither *kasarṇī́la* nor
 Paidva kills Kasarnila, kills both the white Serpent and the black, Paidva hath struck and cleft in twain Ratharvi's and the Viper's head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पै॒द्वो ह॑न्ति कस॒र्णीलं॑ पै॒द्वः श्वि॒त्रमु॒तासि॒तम्।  
-पै॒द्वो र॑थ॒र्व्याः शिरः॒ सं बि॑भेद पृदा॒क्वाः ॥
+पैद्वो᳓ हन्ति कसर्णी᳓लं पैद्वः᳓ श्वित्र᳓म् उता᳓सित᳓म् ।  
+पैद्वो᳓ रथर्व्याः᳓ शि᳓रः सं᳓ बिभेद पृदाक्वाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

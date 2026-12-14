@@ -17,11 +17,11 @@ defender, to food having arrows, we commit thee here; guard ye etc. etc.
 To the western region, to Varuna the Regent, to Pridaku the Protector, to Food the Archer, we present, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒तीच्यै॑ त्वा दि॒शे वरु॑णा॒याधि॑पतये॒ पृदा॑कवे रक्षि॒त्रेऽन्ना॒येषु॑मते।  
-ए॒तं परि॑ दद्म॒स्तं नो॑ गोपाय॒तास्माक॒मैतोः॑।  
-दि॒ष्टं नो॒ अत्र॑ ज॒रसे॒ नि ने॑षज्ज॒रा मृ॒त्यवे॒ परि॑ णो ददा॒त्वथ॑ प॒क्वेन॑ स॒ह सं भ॑वेम ॥
+प्रती᳓च्यै त्वा दिशे᳓ व᳓रुणाया᳓धिपतये पृ᳓दाकवे रक्षित्रे᳓ ऽन्नाये᳓षुमते ।  
+एतं᳓ प᳓रि दद्मस् तं᳓ नो गोपायता᳓स्मा᳓कम् ऐ᳓तोः ।  
+दिष्टं᳓ नो अ᳓त्र जर᳓से नि᳓ नेषज् जरा᳓ मृत्य᳓वे प᳓रि णो ददात्व् अ᳓थ पक्वे᳓न सह᳓ सं᳓ भवेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

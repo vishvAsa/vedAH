@@ -25,10 +25,10 @@ nīlāgalasā́lā*. The verse is capable of being read as 8 + 7: 6.
 नी॒ला॒ग॒ल॒साला॑ ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ल॒साला॑सि॒ पूर्वा॑ सि॒लाञ्जा॑ला॒स्युत्त॑रा।  
-नी॑लागल॒साला॑ ॥
+अलसा᳓लासि पू᳓र्व सिला᳓ञ्जालास्य् उ᳓त्तरा ।  
+नीलागलसा᳓ल ॥
 </details>
 
 <details><summary>पदपाठः</summary>

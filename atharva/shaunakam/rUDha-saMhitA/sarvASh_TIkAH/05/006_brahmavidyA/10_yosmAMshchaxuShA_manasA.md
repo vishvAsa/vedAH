@@ -27,10 +27,10 @@ prose "verse" is unaccountably wrong.
 Make with thy weapon weaponless, O Agni, all wicked men who deal with us as foemen with eye, with thought, with spirit, or intention.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॒३॒॑स्मांश्चक्षु॑षा॒ मन॑सा॒ चित्त्याकू॑त्या च॒ यो अ॑घा॒युर॑भि॒दासा॑त्।  
-त्वं तान॑ग्ने मे॒न्यामे॒नीन्कृ॑णु॒ स्वाहा॑ ॥
+यो᳙३ ऽस्मां᳓श् च᳓क्षुषा म᳓नसा चि᳓त्त्या᳓कूत्या च यो᳓ अघायु᳓र् अभिदा᳓सात् ।  
+त्वं᳓ ता᳓न् अग्ने मेन्या᳓मेनी᳓न् कृणु स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

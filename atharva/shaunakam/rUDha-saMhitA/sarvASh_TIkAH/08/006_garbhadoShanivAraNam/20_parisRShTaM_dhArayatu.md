@@ -30,10 +30,10 @@ delivery (cf. i. 11. 4-6).⌋
 Let it maintain the genial seed: let the laid embryo rest secure. Let both strong Healers, to be worn within the girdle, guard the babe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑सृष्टं धारयतु॒ यद्धि॒तं माव॑ पादि॒ तत्।  
-गर्भं॑ त उ॒ग्रौ र॑क्षतां भेष॒जौ नी॑विभा॒र्यौ᳡ ॥
+प᳓रिसृष्टं धरयतु य᳓द् धितं᳓ मा᳓व पादि त᳓त् ।  
+ग᳓र्भं त उग्रौ᳓ रक्षताम् भेषजौ᳓ नीविभार्यौ᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

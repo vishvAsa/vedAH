@@ -41,10 +41,10 @@ may hatred and treacherous plots not overtake us.
 We sacrifice to the vigorous bull,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदा॑रसृद्भवतु देव सोमा॒स्मिन्य॒ज्ञे म॑रुतो मृ॒डता॑ नः।  
-मा नो॑ विददभि॒भा मो अश॑स्ति॒र्मा नो॑ विदद्वृजि॒ना द्वेष्या॒ या ॥
+अ᳓दारसृद् भवतु देव सोमास्मि᳓न् यज्ञे᳓ मरुतो मृड᳓ता नः ।  
+मा᳓ नो विदद् अभिभा᳓ मो᳓ अ᳓शस्तिर् मा᳓ नो विदद् वृजिना᳓ द्वे᳓ष्या या᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

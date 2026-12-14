@@ -28,10 +28,10 @@ corrupt text.
 With Gods who flee with him, and match their rapid motion with the Sun, I with those animals who dwell in rivers and on hills am found.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॒वास्तेन॒ हास॑न्ते॒ सूर्ये॑ण मिमते ज॒वम्।  
-न॒दीषु॒ पर्व॑तेषु॒ ये सं तैः प॒शुभि॑र्विदे ॥
+ये᳓ देवा᳓स् ते᳓न हा᳓सन्ते सू᳓र्येण मिमते जव᳓म् ।  
+नदी᳓षु प᳓र्वतेषु ये᳓ सं᳓ तैः᳓ पशु᳓भिर् विदे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

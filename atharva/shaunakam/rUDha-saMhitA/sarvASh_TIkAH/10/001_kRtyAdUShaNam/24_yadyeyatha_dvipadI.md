@@ -20,10 +20,10 @@ The verse has the same structure as 20. The *pada*-text here and in vs.
 If thou hast come two-footed or four-footed, made by the sorcerer, wrought in perfect beauty, Become eight-footed and go hence. Speed back again, thou evil one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्ये॒यथ॑ द्वि॒पदी॒ चतु॑ष्पदी कृत्या॒कृता॒ संभृ॑ता वि॒श्वरू॑पा।  
-सेतो॒३॒॑ष्टाप॑दी भू॒त्वा पुनः॒ परे॑हि दुच्छुने ॥
+य᳓द्य् एय᳓थ द्विप᳓दी च᳓तुष्पदी कृत्याकृ᳓ता सं᳓भृता विश्व᳓रूपा ।  
+से᳓तो᳓ ऽष्टा᳓पदी भूत्वा᳓ पु᳓नः प᳓रेहि दुछुने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

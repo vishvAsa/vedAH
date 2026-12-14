@@ -17,10 +17,10 @@ excellent one, is Parjanya; the lightnings are thy teats, O cow.
 Agni hath entered into thee; Soma, O Cow, hath entered thee. Thine udder is Parjanya, O blest Cow; the lightnings are thy teats.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑ त्वा॒ग्निः प्रावि॑श॒दनु॒ सोमो॑ वशे त्वा।  
-ऊध॑स्ते भद्रे प॒र्जन्यो॑ वि॒द्युत॑स्ते॒ स्तना॑ वशे ॥
+अ᳓नु त्वाग्निः᳓ प्रा᳓विशद् अ᳓नु सो᳓मो वशे त्वा ।  
+ऊ᳓धस् ते भद्रे पर्ज᳓न्यो विद्यु᳓तस् ते स्त᳓ना वशे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

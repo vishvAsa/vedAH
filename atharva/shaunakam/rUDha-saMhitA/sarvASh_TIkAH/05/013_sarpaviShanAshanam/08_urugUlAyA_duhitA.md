@@ -29,10 +29,10 @@ have run gliding': i.e., I suppose, 'that dart along on their bellies'?⌋
 Daughter of Urugula, she-fiend whom the black, skinned mother bare-- All female serpents poison who crept swiftly near is impotent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑रु॒गूला॑या दुहि॒ता जा॒ता दा॒स्यसि॑क्न्या।  
-प्र॒तङ्कं॑ द॒द्रुषी॑णां॒ सर्वा॑सामर॒सं वि॒षम् ॥
+उरुगू᳓लाया दुहिता᳓ जाता᳓ दास्य् अ᳓सिक्न्या ।  
+प्रत᳓ङ्कं दद्रु᳓षीणां स᳓र्वासाम् अरस᳓म् विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ rejects all resolution in **b**.
 Forth from thy heart and from thy lungs, from thy gall-bladder and thy sides, From kidneys, spleen and liver thy Consumption we eradicate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हृद॑यात्ते॒ परि॑ क्लो॒म्नो हली॑क्ष्णात्पा॒र्श्वाभ्या॑म्।  
-यक्ष्मं॒ मत॑स्नाभ्यां प्ली॒ह्नो य॒क्नस्ते॒ वि वृ॑हामसि ॥
+हृ᳓दयात् ते प᳓रि क्लोम्नो᳓ ह᳓लीक्ष्णात् पार्श्वा᳓भ्याम् ।  
+य᳓क्ष्मं म᳓तस्नाभ्यां प्लीह्नो᳓ यक्न᳓स् ते वि᳓ वृहामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

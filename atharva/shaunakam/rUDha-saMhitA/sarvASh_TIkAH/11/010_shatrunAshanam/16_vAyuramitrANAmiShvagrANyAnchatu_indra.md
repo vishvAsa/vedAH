@@ -25,11 +25,11 @@ arthaḥ*. He divides the verse into two, making the second begin with
 Let Vayu bend the arrow-points of those who are our enemies. Let Indra break their arms away: no power to lay the shaft be theirs! Aditya utterly destroy their missile! Chandramas bar the path of him who lingers!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒युर॒मित्रा॑णामिष्व॒ग्राण्याञ्च॑तु।  
-इन्द्र॑ एषां बा॒हून्प्रति॑ भनक्तु॒ मा श॑कन्प्रति॒धामिषु॑म्।  
-आ॑दि॒त्य ए॑षाम॒स्त्रं वि ना॑शयतु च॒न्द्रमा॑ युता॒मग॑तस्य॒ पन्था॑म् ॥
+वायु᳓र् अमि᳓त्राणाम् इष्वग्रा᳓ण्य् आ᳓ञ्चतु ।  
+इ᳓न्द्र एषां बहू᳓न् प्र᳓ति भनक्तु मा᳓ शकन् प्रतिधा᳓म् इ᳓षुम् ।  
+आदित्य᳓ एषाम् अस्त्रं᳓ वि᳓ नाशयतु चन्द्र᳓मा युताम् अ᳓गतस्य प᳓न्थाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

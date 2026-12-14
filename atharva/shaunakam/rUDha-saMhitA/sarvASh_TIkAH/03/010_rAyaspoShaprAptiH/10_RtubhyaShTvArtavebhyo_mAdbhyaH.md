@@ -29,10 +29,10 @@ explains as *samardhayitre etannāmne devāya.*
 I offer to the Seasons, to their several groups, to Months, to Years. Dhatar, Vidhatar, Fortune, to the lord of all existing things.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तुभ्य॑ष्ट्वार्त॒वेभ्यो॑ मा॒द्भ्यः सं॑वत्स॒रेभ्यः॑।  
-धा॒त्रे वि॑धा॒त्रे स॒मृधे॑ भू॒तस्य॒ पत॑ये यजे ॥
+ऋतु᳓भ्यष् ट्वार्तवे᳓भ्यो माद्भ्यः᳓ संवत्सरे᳓भ्यः ।  
+धात्रे᳓ विधात्रे᳓ समृ᳓धे भूत᳓स्य प᳓तये यजे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

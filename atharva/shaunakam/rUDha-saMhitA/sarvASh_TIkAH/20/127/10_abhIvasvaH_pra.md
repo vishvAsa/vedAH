@@ -8,10 +8,10 @@ title = "१० अभीवस्वः प्र"
 Up as it were to heavenly light springs the ripe corn above the cleft. Happily thrive the people in the land where King Parikshit reigns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भीवस्वः॒ प्र जि॑हीते॒ यवः॑ प॒क्वः प॒थो बिल॑म्।  
-जनः॒ स भ॒द्रमेध॑ति रा॒ष्ट्रे राज्ञः॑ परि॒क्षितः॑ ॥
+अभी᳓व᳓स्वः प्र᳓ जिहीते य᳓वः पक्वः᳓ पथो᳓ बि᳓लम् ।  
+ज᳓नः स᳓ भद्र᳓म् ए᳓धति राष्ट्रे᳓ रा᳓ज्ञः परिक्षि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

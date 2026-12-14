@@ -20,10 +20,10 @@ In **b**, lit'ly 'not make the man a woman.' Ppp. puts the *mā* after
 Pinga, preserve the babe at birth, make not the boy a female child. Let not Egg-eaters mar the germs: drive the Kimidins far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पिङ्ग॒ रक्ष॒ जाय॑मानं॒ मा पुमां॑सं॒ स्त्रियं॑ क्रन्।  
-आ॒ण्डादो॒ गर्भा॒न्मा द॑भ॒न्बाध॑स्वे॒तः कि॑मी॒दिनः॑ ॥
+पि᳓ङ्ग र᳓क्ष जा᳓यमानं मा᳓ पु᳓मांसं स्त्रि᳓यं क्रन् ।  
+आण्डा᳓दो ग᳓र्भान् मा᳓ दभन् बा᳓धस्वेतः᳓ किमीदि᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

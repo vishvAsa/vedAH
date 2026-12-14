@@ -21,10 +21,10 @@ kiṁkarāḥ*. The verse is quoted in Kāuś. 15. 11 ⌊see introd.⌋.
 The mules of the Gods' car are heaven's four quarters; their hooves are sacred cakes, the air its body. Its sides are Heaven and Earth, its reins the Seasons, Voice is its hood, its grooms are sky's mid-regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिश॒श्चत॑स्रोऽश्वत॒र्यो᳡ देवर॒थस्य॑ पुरो॒डाशाः॑ श॒फा अ॒न्तरि॑क्षमु॒द्धिः।  
-द्यावा॑पृथि॒वी पक्ष॑सी ऋ॒तवो॒ऽभीश॑वोऽन्तर्दे॒शाः किं॑करा वाक्परि॑रथ्यम् ॥
+दि᳓शश् च᳓तस्रो ऽश्वतर्यो᳙ देवरथ᳓स्य पुरोदा᳓शाः शफा᳓ अन्त᳓रिक्षम् उद्धिः᳓ ।  
+द्या᳓वापृथिवी᳓ प᳓क्षसी ऋत᳓वो ऽभी᳓शवो ऽन्तर्देशाः᳓ किम्करा᳓ वा᳓क् प᳓रिरथ्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

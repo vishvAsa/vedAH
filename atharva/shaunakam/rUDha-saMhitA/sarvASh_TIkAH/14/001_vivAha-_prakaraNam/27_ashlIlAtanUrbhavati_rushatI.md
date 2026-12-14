@@ -24,10 +24,10 @@ the RV.⌋ *An̄ga* might mean 'body' (so the translators). ⌊For vss. 27,
 Unlovely is his body when it glistens with that wicked fiend, What time the husband wraps about his limbs the garment of his wife.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्ली॒लात॒नूर्भ॑वति॒ रुश॑ती पा॒पया॑मु॒या।  
-पति॒र्यद्व॒ध्वो॒३॒॑ वास॑सः॒स्वमङ्ग॑मभ्यूर्णु॒ते ॥
+अश्लीला᳓ तनू᳓र् भवति रु᳓शती पाप᳓यामुया᳓ ।  
+प᳓तिर् य᳓द् वध्वो᳙३ वा᳓ससः स्व᳓म् अ᳓ङ्गम् अभ्यूर्णुते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

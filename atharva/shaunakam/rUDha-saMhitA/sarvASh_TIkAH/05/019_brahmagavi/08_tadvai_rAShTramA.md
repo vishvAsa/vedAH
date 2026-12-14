@@ -23,10 +23,10 @@ commerce. But cf. Hopkins, AJP. xix. 139.⌋
 As water swamps a leaky ship so ruin overflows that realm. Misfortune smites the realm wherein a Brahman suffers scath and harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्वै रा॒ष्ट्रमा स्र॑वति॒ नावं॑ भि॒न्नामि॑वोद॒कम्।  
-ब्र॒ह्माणं॒ यत्र॒ हिंस॑न्ति॒ तद्रा॒ष्ट्रं ह॑न्ति दु॒च्छुना॑ ॥
+त᳓द् वै᳓ राष्ट्र᳓म् आ᳓ स्रवति ना᳓वं भिन्ना᳓म् इवोदक᳓म् ।  
+ब्रह्मा᳓णं य᳓त्र हिं᳓सन्ति त᳓द् राष्ट्रं᳓ हन्ति दुछु᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

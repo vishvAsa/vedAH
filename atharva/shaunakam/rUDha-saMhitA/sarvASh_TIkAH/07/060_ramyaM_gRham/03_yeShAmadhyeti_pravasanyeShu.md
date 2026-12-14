@@ -30,10 +30,10 @@ These Houses we invoke, whereon the distant exile sets his thought, Wherein dwel
 The home on which the wanderer thinks, where cheerfulness and joy abound We call the Home to welcome us. May it know us who know it well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येषा॑म॒ध्येति॑ प्र॒वस॒न्येषु॑ सौमन॒सो ब॒हुः।  
-गृ॒हानुप॑ ह्वयामहे॒ ते नो॑ जानन्त्वाय॒तः ॥
+ये᳓षाम् अध्ये᳓ति प्रव᳓सन् ये᳓षु सौमनसो᳓ बहुः᳓ ।  
+गृहा᳓न् उ᳓प ह्वयामहे ते᳓ नो जानन्त्व् आयतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

@@ -26,10 +26,10 @@ this. ⌊For the ceremony, cf. Caland, *Todtengebräuche*, p. 137.⌋
 The mingled draught, the mess of rice, the flesh which I present to thee, May these be full of food for thee, distilling fatness, rich in sweets.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं ते॑ म॒न्थंयमो॑द॒नं यन्मां॒सं नि॑पृ॒णामि॑ ते।  
-ते ते॑ सन्तु स्व॒धाव॑न्तो॒ मधु॑मन्तोघृत॒श्चुतः॑ ॥
+यं᳓ ते मन्थं᳓ य᳓म् ओदननं᳓ य᳓न् मांसं᳓ निपृणा᳓मि ते ।  
+ते᳓ ते सन्तु स्वधा᳓वन्तो म᳓धुमन्तो घृतश्चु᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

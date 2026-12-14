@@ -23,10 +23,10 @@ the deficiency of a syllable in **d**.
 The Waters send me what is sweet and pleasant, Sura bring all I need for light and vision! The deities, and all of pious nature, and Savitar the God afford me freedom!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मह्य॒मापो॒ मधु॑म॒देर॑यन्तां॒ मह्यं॒ सूरो॑ अभर॒ज्ज्योति॑षे॒ कम्।  
-मह्यं॑ दे॒वा उ॒त विश्वे॑ तपो॒जा मह्यं॑ दे॒वः स॑वि॒ता व्यचो॑ धात् ॥
+म᳓ह्यम् आ᳓पो म᳓धुमद् ए᳓रयन्तां म᳓ह्यं सू᳓रो अभरज् ज्यो᳓तिषे क᳓म् ।  
+म᳓ह्यं देवा᳓ उत᳓ वि᳓श्वे तपोजा᳓ म᳓ह्यं देवः᳓ सविता᳓ व्य᳓चो धात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

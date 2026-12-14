@@ -15,9 +15,9 @@ title = "१० तंयज्ञायज्ञियं च"
 Yajnayajniya and Vamadevya and Sacrifice and Sacrificer and sacrificial victims followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तंय॑ज्ञाय॒ज्ञियं॑ च॒ वा॑मदे॒व्यं च॑ य॒ज्ञश्च॒ यज॑मानश्चप॒शव॑श्चानु॒व्य᳡चलन्॥
+तं᳓ यज्ञायज्ञि᳓यं च वै᳓ स᳓ वामदेव्यं᳓ च यज्ञ᳓श् च य᳓जमानश् च पश᳓वश् चानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -28,10 +28,10 @@ agrees in a with RV., and has *aganmahi* in **b**. The comm. glosses
 The heavenly Waters have I ranged: we have been sated with their dew. Here, Agni, bearing milk, am I. Endow me with the gift of strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो दि॒व्या अ॑चायिषं॒ रसे॑न॒ सम॑पृक्ष्महि।  
-पय॑स्वानग्न॒ आग॑मं॒ तं मा॒ सं सृ॑ज॒ वर्च॑सा ॥
+अपो᳓ दिव्या᳓ अचायिषम् र᳓सेन स᳓म् अपृक्ष्महि ।  
+प᳓यस्वान् अग्न आ᳓गमं त᳓म् मा सं᳓ सृज व᳓र्चसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

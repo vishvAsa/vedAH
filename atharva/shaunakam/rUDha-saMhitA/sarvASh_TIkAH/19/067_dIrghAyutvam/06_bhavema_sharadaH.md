@@ -16,9 +16,9 @@ title = "०६ भवेम शरदः"
 A hundred autumns may we be.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भवे॑म श॒रदः॑ श॒तम् ॥
+भ᳓वेम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

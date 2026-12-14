@@ -22,10 +22,10 @@ either edition, reads *ṣaṭtsahasrāḥ*, as required by Prāt. ii. 8.
 After the Brahmachari go the Fathers, the heavenly hosts, all Gods in separate order. After him too have the Gandharvas followed, thirty and three, three hundred, and six thousand. He satisfies all Gods with his devotion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मचा॒रिणं॑ पि॒तरो॑ देवज॒नाः पृथ॑ग्दे॒वा अ॑नु॒संय॑न्ति॒ सर्वे॑।  
-ग॑न्ध॒र्वा ए॑न॒मन्वा॑य॒न्त्रय॑स्त्रिंशत्त्रिश॒ताः ष॑ट्सह॒स्राः सर्वा॒न्त्स दे॒वांस्तप॑सा पिपर्ति ॥
+ब्रह्मचारि᳓णं पित᳓रो देवजनाः᳓ पृ᳓थग् देवा᳓ अनुसं᳓यन्ति स᳓र्वे ।  
+गन्धर्वा᳓ एनम् अ᳓न्व् आयन् त्र᳓यस्त्रिंशत् त्रिशताः᳓ षट्सहस्राः᳓ स᳓र्वान्त् स᳓ देवां᳓स् त᳓पसा पिपर्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

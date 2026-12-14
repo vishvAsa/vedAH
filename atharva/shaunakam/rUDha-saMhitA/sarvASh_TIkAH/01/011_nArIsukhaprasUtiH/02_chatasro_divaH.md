@@ -26,10 +26,10 @@ but does not appear to intend any variants from our reading.
 Four are the regions of the sky, and four the regions of the earth: The Gods have brought the babe; let them prepare the woman for the birth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चत॑स्रो दि॒वः प्र॒दिश॒श्चत॑स्रो॒ भूम्या॑ उ॒त।  
-दे॒वा गर्भं॒ समै॑रय॒न्तं व्यू॑र्णुवन्तु॒ सूत॑वे ॥
+च᳓तस्रो दिवः᳓ प्रदि᳓शश् च᳓तस्रो भू᳓म्या उत᳓ ।  
+देवा᳓ ग᳓र्भं स᳓म् ऐरयन् तं᳓ व्य् ऊ᳙र्णुवन्तु सू᳓तवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

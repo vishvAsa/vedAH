@@ -22,10 +22,10 @@ parallel to our **a**.
 Let Aditi shave the beard, and let the Waters bathe it with their strength: Prajapati restore his health for sight and days of lengthened life!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदि॑तिः॒ श्मश्रु॑ वप॒त्वाप॑ उन्दन्तु॒ वर्च॑सा।  
-चिकि॑त्सतु प्र॒जाप॑तिर्दीर्घायु॒त्वाय॒ चक्ष॑से ॥
+अ᳓दितिः श्म᳓श्रु वपत्व् आ᳓प उन्दन्तु व᳓र्चसा ।  
+चि᳓कित्सतु प्रजा᳓पतिर् दीर्घायुत्वा᳓य च᳓क्षसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

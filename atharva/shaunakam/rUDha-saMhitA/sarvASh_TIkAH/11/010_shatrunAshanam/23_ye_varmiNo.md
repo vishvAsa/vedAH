@@ -19,10 +19,10 @@ wholly inadmissible, and should be emended to *yè ‘v-*.
 The armour-clad, the armourless, enemies clothed with coats of mail, All these struck down, O Arbudi, let dogs devour upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये व॒र्मिणो॒ येऽव॒र्माणो॑ अ॒मित्रा॒ ये च॑ व॒र्मिणः॑।  
-सर्वां॒स्ताँ अ॑र्बुदे ह॒ताञ्छ्वानो॑ऽदन्तु॒ भूम्या॑म् ॥
+ये᳓ वर्मि᳓णो ये᳓ ऽवर्मा᳓णो अमि᳓त्रा ये᳓ च वर्मि᳓णः ।  
+स᳓र्वांस् ताँ᳓ अर्बुदे हतां᳓ छ्वा᳓नो ऽदन्तु भू᳓म्याम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

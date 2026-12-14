@@ -21,10 +21,10 @@ the *n̄* of *nyàn̄*, and several (P.M.W.H.) read *nyàn̄g;* P.M.W. have
 And thou thyself who makest all men yellow, consuming them with burning heat like Agni, Thou, Fever! then be weak and ineffective. Pass hence into the realms below or vanish.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं यो विश्वा॒न्हरि॑तान्कृ॒णोष्यु॑च्छो॒चय॑न्न॒ग्निरि॑वाभिदु॒न्वन्।  
-अधा॒ हि त॑क्मन्नर॒सो हि भू॒या अधा॒ न्य॑ङ्ङध॒राङ् वा॒ परे॑हि ॥
+अयं᳓ यो᳓ वि᳓श्वान् ह᳓रितान् कृणो᳓ष्य् उच्छोच᳓यन्न् अग्नि᳓र् इवाभिदुन्व᳓न् ।  
+अ᳓धा हि᳓ तक्मन्न् अरसो᳓ हि᳓ भूया᳓ अ᳓धा न्य᳙ङ्ङ् अधरा᳓न् वा प᳓रेहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

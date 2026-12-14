@@ -25,10 +25,10 @@ give 'beständig' for *nija.*⌋
 O Parna-Amulet, in me set firmly might and opulence. Within the compass of my rule may I be rooted and supreme.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मयि॑ क्ष॒त्रं प॑र्णमणे॒ मयि॑ धारयताद्र॒यिम्।  
-अ॒हं रा॒ष्ट्रस्या॑भीव॒र्गे नि॒जो भू॑यासमुत्त॒मः ॥
+म᳓यि क्षत्रं᳓ पर्णमणे म᳓यि धारयताद् रयि᳓म् ।  
+अहं᳓ राष्ट्र᳓स्याभीवर्गे᳓ निजो᳓ भूयासम् उत्तमः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

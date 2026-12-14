@@ -28,10 +28,10 @@ causative stem *rajaya* (the meter calls for *rāj-*) is found only here.
 O Plant, thou sprangest up at night, dusky, dark-coloured, black in hue! So, Rajani, re-colour thou these ashy spots, this leprosy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॑क्तंजा॒तासि॑ ओषधे॒ रामे॒ कृष्णे॒ असि॑क्नि च।  
-इ॒दं र॑जनि रजय कि॒लासं॑ पलि॒तं च॒ यत् ॥
+नक्तंजाता᳓सि ओषधे रा᳓मे कृ᳓ष्णे अ᳓सिक्नि च ।  
+इदं᳓ रजनि रजय किला᳓सं पलितं᳓ च य᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

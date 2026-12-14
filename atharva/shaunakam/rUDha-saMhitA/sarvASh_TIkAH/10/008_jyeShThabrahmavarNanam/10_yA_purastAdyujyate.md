@@ -23,10 +23,10 @@ that **b** is a *jagatī* pāda. Ppp. reads twice *yo ’ta* for *yā ca*.
 The Verse employed at opening and conclusion, the Verse employed in each and every portion; That by which sacrifice proceedeth onward. I ask thee which is that of all the Verses.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या पु॒रस्ता॑द्यु॒ज्यते॒ या च॑ प॒श्चाद्या वि॒श्वतो॑ यु॒ज्यते॒ या च॑ स॒र्वतः॑।  
-यया॑ य॒ज्ञः प्राङ्ता॒यते॒ तां त्वा॑ पृच्छामि कत॒मा सा ऋ॒चाम् ॥
+या᳓ पुर᳓स्ताद् युज्य᳓ते या᳓ च पश्चा᳓द् या᳓ विश्व᳓तो युज्य᳓ते या᳓ च सर्व᳓तः ।  
+य᳓या यज्ञः᳓ प्रा᳓ङ् ताय᳓ते तां᳓ त्वा पृछामि कतमा᳓ सा᳓ ऋचा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

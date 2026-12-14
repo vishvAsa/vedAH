@@ -26,10 +26,10 @@ the verse as it stands. We should expect either *yā́vān* or *tā́vat*.
 His mansions are the Mujavans, and the Mahavrishas his home, Thou, Fever, ever since thy birth hast lived among the Bahlikas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओको॑ अस्य॒ मूज॑वन्त॒ ओको॑ अस्य महावृ॒षाः।  
-याव॑ज्जा॒तस्त॑क्मं॒स्तावा॑नसि॒ बल्हि॑केषु न्योच॒रः ॥
+ओ᳓को अस्य मू᳓जवन्त ओ᳓को अस्य महावृषाः᳓ ।  
+या᳓वज् जात᳓स् तक्मंस् ता᳓वान् असि ब᳓ल्हिकेषु न्योचरः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

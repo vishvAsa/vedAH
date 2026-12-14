@@ -25,10 +25,10 @@ in **c**, with us, *asas*. Ppp. further combines *‘so ‘sapatnaḥ* in
 That thou mayst be pre-eminent, slayer of rivals, rivalless, May Savitar cause thee to be chief and controller of thy kin. Invincible, let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ त्वमु॑त्त॒रोऽसो॑ असप॒त्नः स॑पत्न॒हा।  
-स॑जा॒ताना॑मसद्व॒शी तथा॑ त्वा सवि॒ता क॑र॒दस्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+य᳓था त्व᳓म् उत्तरो᳓ ऽसो असपत्नः᳓ सपत्नहा᳓ ।  
+सजाता᳓नाम् असद् वशी᳓ त᳓था त्वा सविता᳓ करद् अ᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

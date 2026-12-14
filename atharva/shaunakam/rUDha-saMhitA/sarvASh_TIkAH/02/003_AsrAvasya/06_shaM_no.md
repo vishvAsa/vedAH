@@ -26,10 +26,10 @@ similar treatise.
 Bless us the Waters! be the Plants auspicious! May Indra's thunderbolt drive off the demons. Far from us fall the shafts they shoot against us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ भवन्त्वा॒प ओष॑धयः शि॒वाः।  
-इन्द्र॑स्य॒ वज्रो॒ अप॑ हन्तु र॒क्षस॑ आ॒राद्विसृ॑ष्टा॒ इष॑वः पतन्तु र॒क्षसा॑म् ॥
+शं᳓ नो भवन्त्व् अप᳓ ओ᳓षधयः शिवाः᳓ ।  
+इ᳓न्द्रस्य व᳓ज्रो अ᳓प हन्तु रक्ष᳓स आरा᳓द् वि᳓सृष्टा इ᳓षवः पतन्तु रक्ष᳓साम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

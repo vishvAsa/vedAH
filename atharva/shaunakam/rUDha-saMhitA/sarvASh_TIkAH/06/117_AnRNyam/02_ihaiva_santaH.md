@@ -26,10 +26,10 @@ repayment. *Jaghā́sa* in our text is a misprint for *-ghás-*.
 Still dwelling here we give again this present; we send it forth, the living from the living. Throwing away the grain whence I have eaten, thereby shall I be free from debt, O Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव सन्तः॒ प्रति॑ दद्म एनज्जी॒वा जी॒वेभ्यो॒ नि ह॑राम एनत्।  
-अ॑प॒मित्य॑ धा॒न्य१॒॑ यज्ज॒घसा॒हमि॒दं तद॑ग्ने अनृ॒णो भ॑वामि ॥
+इहै᳓व᳓ स᳓न्तः प्र᳓ति दद्म एनज् जीवा᳓ जीवे᳓भ्यो नि᳓ हराम एनत् ।  
+अपमि᳓त्य धान्य᳙१ं य᳓ज् जघ᳓साह᳓म् इदं᳓ त᳓द् अग्ने अनृणो᳓ भवामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

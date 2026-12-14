@@ -22,10 +22,10 @@ payasvatāṁ paya ā harāmi sahasraśaḥ*.
 The plants of earth are rich in milk, and rich in milk is this my word, So from the rich in milk I bring thousandfold profit hitherward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पय॑स्वती॒रोष॑धयः॒ पय॑स्वन्माम॒कं वचः॑।  
-अथो॒ पय॑स्वतीना॒मा भ॑रे॒ऽहं स॑हस्र॒शः ॥
+प᳓यस्वतीर् ओ᳓षधयः प᳓यस्वन् मामकं᳓ व᳓चः ।  
+अ᳓थो प᳓यस्वतीनाम् आ᳓ भरे ऽहं᳓ सहस्रशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

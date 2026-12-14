@@ -16,10 +16,10 @@ title = "१७ अपूपवान्दधिवांश्चरुरे�
 Enriched with cake and curds, etc. (as in stanza 16).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पू॒पवा॒न्दधि॑वांश्च॒रुरेह सी॑दतु।  
-लो॑क॒कृतः॑ पथि॒कृतो॑ यजामहे॒ येदे॒वानां॑ हु॒तभा॑गा इ॒ह स्थ ॥
+अपूप᳓वान् द᳓धिवांश् चरु᳓र् ए᳓ह᳓ सीदतु ।  
+लोककृ᳓तः पथिकृ᳓तो यजामहे ये᳓ देवा᳓नां हुत᳓भागा इह᳓ स्थ᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ text that the Anukr. does not define the verse as an *anuṣṭubh*.
 O King, take thou thy stand in heaven, there also let that gift be placed. Recognize, King, the gift which we have given, and be gracious, God!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाके॑ राज॒न्प्रति॑ तिष्ठ॒ तत्रै॒तत्प्रति॑ तिष्ठतु।  
-वि॒द्धि पू॒र्तस्य॑ नो राज॒न्त्स दे॑व सु॒मना॑ भव ॥
+ना᳓के राजन् प्र᳓ति तिष्ठ त᳓त्रैत᳓त् प्र᳓ति तिष्ठतु ।  
+विद्धि᳓ पूर्त᳓स्य नो राजन्त् स᳓ देव सुम᳓ना भव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

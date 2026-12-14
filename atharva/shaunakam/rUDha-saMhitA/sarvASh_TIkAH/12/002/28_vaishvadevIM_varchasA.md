@@ -24,10 +24,10 @@ by *vācam* (Roth). According to Kāuś. 72. 6, it is a young heifer
 Becoming pure and bright and purifying begin the Vaisvadevi strain for splendour.. May we rejoice, o'erpassing troublous places, with all our heroes through a hundred winters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वदे॒वीं वर्च॑सा॒ आ र॑भध्वं शु॒द्धा भव॑न्तः॒ शुच॑यः पाव॒काः।  
-अ॑ति॒क्राम॑न्तो दुरि॒ता प॒दानि॑ श॒तं हिमाः॒ सर्व॑वीरा मदेम ॥
+वैश्वदेवीं᳓ व᳓र्चसा आ᳓ रभध्वं शुद्धा᳓ भ᳓वन्तः शु᳓चयः पावकाः᳓ ।  
+अतिक्रा᳓मन्तो दुरिता᳓ पदा᳓नि शतं᳓ हि᳓माः स᳓र्ववीरा मदेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

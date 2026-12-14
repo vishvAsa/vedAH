@@ -8,9 +8,9 @@ title = "१६ शयो हत"
 lies on the ground as he were slain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शयो॑ ह॒त इ॑व ॥
+श᳓यो हत᳓ इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

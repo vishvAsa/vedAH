@@ -8,9 +8,9 @@ title = "१५ अरदुपरम"
 leaf taken from the Aratu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अर॑दुपरम ॥
+अ᳓रदुपरम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

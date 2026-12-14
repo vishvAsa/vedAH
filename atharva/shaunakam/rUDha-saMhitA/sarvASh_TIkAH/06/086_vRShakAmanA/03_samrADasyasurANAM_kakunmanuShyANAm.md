@@ -19,10 +19,10 @@ that of all the other gods together," and applies it to Indra.
 Thou art the King of Asuras, the crown and summit of man- kind: Thou art the partner of the Gods: the one and only Lord be thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒म्राड॒स्यसु॑राणां क॒कुन्म॑नु॒ष्या᳡णाम्।  
-दे॒वाना॑मर्ध॒भाग॑सि॒ त्वमे॑कवृ॒षो भ॑व ॥
+सम्रा᳓ड् अस्य् अ᳓सुराणां ककु᳓न् मनुष्या᳙नाम् ।  
+देवा᳓नाम् अर्धभा᳓ग् असि त्व᳓म् एकवृषो᳓ भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

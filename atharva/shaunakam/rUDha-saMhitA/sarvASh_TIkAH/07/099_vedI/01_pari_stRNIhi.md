@@ -26,10 +26,10 @@ for *loké*.
 Strew thou the Grass, and spread it on the Altar: rob not the sister who is lying yonder. The Hotar's seat is green and golden: these are gold necklets. in the plaee of him who worships.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ स्तृणीहि॒ परि॑ धेहि॒ वेदिं॒ मा जा॒मिं मो॑षीरमु॒या शया॑नाम्।  
-हो॑तृ॒षद॑नं॒ हरि॑तं हिर॒ण्ययं॑ नि॒ष्का ए॒ते यज॑मानस्य लो॒के ॥
+प᳓रि स्तृणीहि प᳓रि धेहि वे᳓दिं मा᳓ जामिं᳓ मोषीर् अमुया᳓ श᳓यानाम् ।  
+होतृष᳓दनम् ह᳓रितं हिरण्य᳓यं निष्का᳓ एते᳓ य᳓जमानस्य लोके᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

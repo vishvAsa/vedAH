@@ -22,10 +22,10 @@ Up. iv. 3. It is so far correctly described by the Anukr. that it counts
 Thou art a woman, and a man; thou art a damsel and a boy. Grown old thou totterest with a staff, new-born thou lookest every way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं स्त्री त्वं पुमा॑नसि॒ त्वं कु॑मा॒र उ॒त वा॑ कुमा॒री।  
-त्वं जी॒र्णो द॒ण्डेन॑ वञ्चसि॒ त्वं जा॒तो भ॑वसि वि॒श्वतो॑मुखः ॥
+त्वं᳓ स्त्री᳓ त्वं᳓ पु᳓मान् असि त्वं᳓ कुमार᳓ उत᳓ वा कुमारी᳓॥  
+त्वं᳓ जीर्णो᳓ दण्डे᳓न वञ्चसि त्वं᳓ जातो᳓ भवसि विश्व᳓तोमुखः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

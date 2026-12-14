@@ -16,9 +16,9 @@ title = "२० उप हरति"
 He brings oblations: he makes the men sit down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ हरति ह॒वींष्या सा॑दयति ॥
+उ᳓प हरति हवीं᳓ष्य् आ᳓ सादयति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

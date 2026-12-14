@@ -8,10 +8,10 @@ title = "०५ प्र रेभासो"
 Quickly and willingly like kine forth come the singers and their hymns: Their little maidens are at home, at home they wait upon the cows.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र रे॒भासो॑ मनी॒षा वृषा॒ गाव॑ इवेरते।  
-अ॑मोत॒पुत्र॑का ए॒षाम॒मोत॑ गा॒ इवा॑सते ॥
+प्र᳓ रेभा᳓सो मनीषा᳓ वृ᳓षा गा᳓व इवेरते ।  
+अमोतपु᳓त्रका एषा᳓ममो᳓त गा इ᳓वासते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

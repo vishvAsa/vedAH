@@ -20,10 +20,10 @@ The *pada*-text reads *ā́paḥ* (as in 11 **a**) in **a**. Ppp. elides
 Through whom did he spread waters out, through whom did he make Day to shine? Through whom did he enkindle Dawn and give the gift of even- tide?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केनापो॒ अन्व॑तनुत॒ केना॑हरकरोद्रु॒चे।  
-उ॒षसं॒ केनान्वै॑न्द्ध॒ केन॑ सायंभ॒वं द॑दे ॥
+के᳓ना᳓पो अ᳓न्व् अतनुत के᳓नाहर् अकरोद् रुचे᳓ ।  
+उष᳓सं के᳓ना᳓न्व् ऐन्द्ध के᳓न सायंभवं᳓ ददे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

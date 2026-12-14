@@ -20,10 +20,10 @@ regular *anuṣṭubh*.
 May these three castles of the Gods keep thee secure on every side. Endowed with strength, possessing these, be thou the master of thy foes,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मास्ति॒स्रो दे॑वपु॒रास्तास्त्वा॑ रक्षन्तु स॒र्वतः॑।  
-तास्त्वं बिभ्र॑द्वर्च॒स्व्युत्त॑रो द्विष॒तां भ॑व ॥
+इमा᳓स् तिस्रो᳓ देवपुरा᳓स् ता᳓स् त्वा रक्षन्तु सर्व᳓तः ।  
+ता᳓स् त्वं᳓ बि᳓भ्रद् वर्चस्व्य् उ᳓त्तरो द्विषतां᳓ भव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

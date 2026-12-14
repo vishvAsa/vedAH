@@ -22,10 +22,10 @@ SPP's mss.
 Expel the leprosy, remove from him the spots and ashy hue: Let thine own colour come to thee; drive far away the specks of white.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कि॒लासं॑ च पलि॒तं च॒ निरि॒तो ना॑शया॒ पृष॑त्।  
-आ त्वा॒ स्वो वि॑शतां॒ वर्णः॒ परा॑ शु॒क्लानि॑ पातय ॥
+किला᳓सं च पलितं᳓ च नि᳓र् इतो᳓ नाशया पृ᳓षत् ।  
+आ᳓ त्वा स्वो᳓ विशतां व᳓र्णः प᳓रा शुक्ला᳓नि पातय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

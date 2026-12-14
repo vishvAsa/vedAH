@@ -36,10 +36,10 @@ gave *āspand-*. The blunder is easy for the eye, not for the ear.⌋
 A spacious store, O House, art thou, full of clean corn and lofty-roofed. Let the young calf and little boy approach thee, and milch-kine streaming homeward in the evening.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध॑रु॒ण्य॑सि शाले बृ॒हछ॑न्दाः॒ पूति॑धान्या।  
-आ त्वा॑ व॒त्सो ग॑मे॒दा कु॑मा॒र आ धे॒नवः॑ सा॒यमा॒स्पन्द॑मानाः ॥
+धरुण्य् अ᳙सि शाले बृह᳓छन्दाः पू᳓तिधान्या ।  
+आ᳓ त्वा वत्सो᳓ गमेद् आ᳓ कुमार᳓ आ᳓ धेन᳓वः साय᳓म् आस्प᳓न्दमानाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

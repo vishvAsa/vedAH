@@ -23,10 +23,10 @@ turns it into a defective *bṛhatī*.
 Go as a son goes to his sire: bite as a trampled viper bites. As one who flies from bonds, go back, O Witchcraft, to the sorcerer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒त्र इ॑व पि॒तरं॑ गच्छ स्व॒ज इ॑वा॒भिष्ठि॑तो दश।  
-ब॒न्धमि॑वावक्रा॒मी ग॑च्छ॒ कृत्ये॑ कृत्या॒कृतं॒ पुनः॑ ॥
+पुत्र᳓ इव पित᳓रं गछ स्वज᳓ इवाभि᳓ष्ठितो दश ।  
+बन्ध᳓म् इवावक्रामी᳓ गछ कृ᳓त्ये कृत्याकृ᳓तं पु᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,9 +19,9 @@ connection with the strewing of *barhis*.
 Thou art the grass whereon our Fathers seat them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्माकं॑पि॒तर॒स्तेषां॑ ब॒र्हिर॑सि ॥
+ये᳓ अस्मा᳓कं पित᳓रस् ते᳓षां बर्हि᳓र् असि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

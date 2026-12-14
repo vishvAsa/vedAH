@@ -38,10 +38,10 @@ consummation of the union.
 I am this man, that dame art thou I am the psalm and thou the verse. I am the heaven and thou the earth. So will we dwell together here, parents of children yet to be.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अमो॒ऽहम॑स्मि॒सा त्वं॒ सामा॒हम॒स्म्यृक्त्वं द्यौर॒हं पृ॑थि॒वी त्व॑म्।  
-तावि॒ह सं भ॑वावप्र॒जामा ज॑नयावहै ॥
+अ᳓मो ऽह᳓म् अस्मि सा᳓ त्वं सा᳓माह᳓म् अस्म्य् ऋ᳓क् त्वं᳓ द्यौ᳓र् अहं᳓ पृथिवी᳓ त्वम् ।  
+ता᳓व् इह᳓ सं᳓ भवाव प्रजा᳓म् आ᳓ जनयावहै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

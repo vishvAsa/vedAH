@@ -23,10 +23,10 @@ we may render 'do I harness you.' The Anukr. seems to scan 12 + 11: 9 +
 Let what you drink, your share of food be common together, with one common bond I bid you. Serve Agni, gathered round him like the spokes about the chariot nave.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मा॒नी प्र॒पा स॒ह वो॑ऽन्नभा॒गः स॑मा॒ने योक्त्रे॑ स॒ह वो॑ युनज्मि।  
-स॒म्यञ्चो॒ऽग्निं स॑पर्यता॒रा नाभि॑मिवा॒भितः॑ ॥
+समानी᳓ प्रपा᳓ सह᳓ वो ऽन्नभागः᳓ समाने᳓ यो᳓क्त्रे सह᳓ वो युनज्मि ।  
+सम्य᳓ञ्चो ऽग्निं᳓ सपर्यतारा᳓ ना᳓भिम् इवाभि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

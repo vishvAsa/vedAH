@@ -8,10 +8,10 @@ title = "०२ शक्रो वाचमधृष्टायोरुवा
 Praise with the voice the Mighty, praise the awful with the voice: in heaven He, the most bounteous, hath been glad.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒क्रो वाच॒मधृ॑ष्टा॒योरु॑वाचो॒ अधृ॑ष्णुहि।  
-मंहि॑ष्ठ॒ आ म॑द॒र्दिवि॑ ॥
+शक्रो᳓ वा᳓चम् अ᳓धृष्टायो᳓र् उवाचो अ᳓धृष्णुहि ।  
+मं᳓हिष्ठ आ᳓ मदर्दि᳓वि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

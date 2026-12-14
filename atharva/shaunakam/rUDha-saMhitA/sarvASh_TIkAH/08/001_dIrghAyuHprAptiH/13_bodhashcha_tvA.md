@@ -25,10 +25,10 @@ ca might be dropped, without hurting the meter.⌋
 May Vigilance and Watchfulness protect thee, Sleepless and Slumberless keep guard above thee! Let Guardian and let Wakeful be thy warders.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बो॒धश्च॑ त्वा प्रतीबो॒धश्च॑ रक्षतामस्व॒प्नश्च॑ त्वानवद्रा॒णश्च॑ रक्षताम्।  
-गो॑पा॒यंश्च॑ त्वा॒ जागृ॑विश्च रक्षताम् ॥
+बोध᳓श् च त्वा प्रतिबोध᳓श् च रक्षताम् अस्वप्न᳓श् च त्वानवद्राण᳓श् च रक्षताम् ।  
+गोपायं᳓श् च त्वा जा᳓गृविश् च रक्षताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

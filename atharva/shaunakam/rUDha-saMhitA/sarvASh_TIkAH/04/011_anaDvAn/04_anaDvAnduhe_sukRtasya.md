@@ -26,10 +26,10 @@ verse is rhythmically a *triṣṭubh* with redundant syllables (11 + 13: 12
 The Ox pours milk out in the world of virtue: in earliest time, he, Pavam5na, swells it. Parjanya is the stream, Maruts his udder, sacrifice is the milk, the meed his milking.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒ड्वान्दु॑हे सुकृ॒तस्य॑ लो॒क एनं॑ प्याययति॒ पव॑मानः पु॒रस्ता॑त्।  
-प॒र्जन्यो॒ धारा॑ म॒रुत॒ ऊधो॑ अस्य य॒ज्ञः पयो॒ दक्षि॑णा॒ दोहो॑ अस्य ॥
+अनड्वा᳓न् दुहे सुकृत᳓स्य लोक᳓ ऐ᳓नं प्याययति प᳓वमानः पुर᳓स्तात् ।  
+पर्ज᳓न्यो धा᳓रा मरु᳓त ऊ᳓धो अस्य यज्ञः᳓ प᳓यो द᳓क्षिणा दो᳓हो अस्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

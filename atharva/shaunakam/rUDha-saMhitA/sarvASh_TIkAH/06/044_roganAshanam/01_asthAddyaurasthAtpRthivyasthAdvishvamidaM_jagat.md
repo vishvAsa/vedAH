@@ -20,10 +20,10 @@ in its version of 30. 3, above. ⌊"Stand," i.e. 'come to a standstill.'⌋
 Firm stood the heaven, firm stood the earth, firm stood this universal world. Firm stood the trees that sleep erect: let this thy malady be still.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्था॒द्द्यौरस्था॑त्पृथि॒व्यस्था॒द्विश्व॑मि॒दं जग॑त्।  
-अस्थु॑र्वृ॒क्षा ऊ॒र्ध्वस्व॑प्ना॒स्तिष्ठा॒द्रोगो॑ अ॒यं तव॑ ॥
+अ᳓स्थाद् द्यौ᳓र् अ᳓स्थात् पृथिव्य् अ᳓स्थाद् वि᳓श्वम् इदं᳓ ज᳓गत् ।  
+अ᳓स्थुर् वृक्षा᳓ ऊर्ध्व᳓स्वप्नास् ति᳓ष्ठाद् रो᳓गो अयं᳓ त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

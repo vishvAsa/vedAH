@@ -26,10 +26,10 @@ syllable in **c**.
 With fortune of the Sisu tree--with Indra as my friend to aid I give myself a happy fate. Fly and begone, Malignities!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भगे॑न मा शांश॒पेन॑ सा॒कमिन्द्रे॑ण मे॒दिना॑।  
-कृ॒णोमि॑ भ॒गिनं॒ माप॑ द्रा॒न्त्वरा॑तयः ॥
+भ᳓गेन मा शांशपे᳓न साक᳓म् इ᳓न्द्रेण मेदि᳓ना ।  
+कृणो᳓मि भगि᳓नं मा᳓प द्रान्त्व् अ᳓रातयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

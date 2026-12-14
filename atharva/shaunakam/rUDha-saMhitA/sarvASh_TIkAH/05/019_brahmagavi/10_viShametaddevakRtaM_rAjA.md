@@ -21,10 +21,10 @@ Pet. Lex. Ppp. has *jāgara*, and *dugdhvā* in **c**.
 That wealth, King Varuna hath said, is poison by the Gods prepared. None hath kept watch to guard his realm who hath devoured a Brahman's cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒षमे॒तद्दे॒वकृ॑तं॒ राजा॒ वरु॑णोऽब्रवीत्।  
-न ब्रा॑ह्म॒णस्य॒ गां ज॒ग्ध्वा रा॒ष्ट्रे जा॑गार॒ कश्च॒न ॥
+विष᳓म् एत᳓द् देव᳓कृतं रा᳓जा व᳓रुणो ऽब्रवीत् ।  
+न᳓ ब्राह्मण᳓स्य गां᳓ जग्ध्वा᳓ रास्त्रे᳓ जागार क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

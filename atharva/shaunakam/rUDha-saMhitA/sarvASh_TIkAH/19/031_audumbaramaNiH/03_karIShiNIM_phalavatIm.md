@@ -21,10 +21,10 @@ phalāvatīṁ*. The comm. explains *irā* first as = *bhūmi*, and then as =
 By power of the Udumbara Charm may Dhatar give me plenty, rich. In the kine's droppings and in fruit, and, in our dwelling, food, and drink.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॑री॒षिणीं॒ फल॑वतीं स्व॒धामिरां॑ च नो गृ॒हे।  
-औदु॑म्बरस्य॒ तेज॑सा धा॒ता पु॒ष्टिं द॑धातु मे ॥
+करीषि᳓णीं फ᳓लवतीं स्वधा᳓म् इ᳓रां च नो गृहे᳓ ।  
+औ᳓दुम्बरस्य ते᳓जसा धाता᳓ पुष्टिं᳓ दधातु मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

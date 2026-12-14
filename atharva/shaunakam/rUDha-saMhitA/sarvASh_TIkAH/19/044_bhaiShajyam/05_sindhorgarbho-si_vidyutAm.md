@@ -26,10 +26,10 @@ vs., AJP. xvii. 405.⌋
 Thou art the babe of Sindhu, thou art lightnings' flower, wind, breath, and Sun: thou art the eye and milk of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिन्धो॒र्गर्भो॑ऽसि वि॒द्युतां॑ पुष्प॑म्।  
-वा॑तः प्रा॒णः सूर्य॒श्चक्षु॑र्दि॒वस्पयः॑ ॥
+सि᳓न्धोर् ग᳓र्भो ऽसि विद्यु᳓तं पु᳓ष्पम् ।  
+वातः प्राणः᳓ सू᳓र्यश् च᳓क्षुर् दिव᳓स् प᳓यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

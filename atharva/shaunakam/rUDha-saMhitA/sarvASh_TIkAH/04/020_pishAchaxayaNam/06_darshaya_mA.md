@@ -19,10 +19,10 @@ kimīdinam*.
 Make me see Yatudhanas, make thou Yatudhanis visible. Make me see all Pisachas With this prayer, O Plant, I hold thee fast.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒र्शय॑ मा यातु॒धाना॑न्द॒र्शय॑ यातुधा॒न्यः॑।  
-पि॑शा॒चान्त्सर्वा॑न्दर्श॒येति॒ त्वा र॑भ ओषधे ॥
+दर्श᳓य मा यातुधा᳓नान् दर्श᳓य यातुधान्यः᳙ ।  
+पिशाचा᳓न्त् स᳓र्वान् दर्शये᳓ति त्वा᳓ रभ ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

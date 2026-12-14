@@ -17,10 +17,10 @@ arm-moved etc. etc.
 Dhatar with Nirriti save me from southward, etc. (as in stanza 25).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता मा॒निरृ॑त्या॒ दक्षि॑णाया दि॒शः पा॑तु बाहु॒च्युता॑ पृथि॒वी द्यामि॑इवो॒परि॑।  
-लो॑क॒कृतः॑ पथि॒कृतो॑ यजामहे॒ ये दे॒वानां॑ हु॒तभा॑गा इ॒ह स्थ ॥
+धाता᳓ मा नि᳓रृत्या द᳓क्षिणाया दिशः᳓ पातु बाहुच्यु᳓ता पृथिवी᳓ द्यां इवोप᳓रि ।  
+लोककृ᳓तः पथिकृ᳓तो यजामहे ये᳓ देवा᳓नां हुत᳓भागा इह᳓ स्थ᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

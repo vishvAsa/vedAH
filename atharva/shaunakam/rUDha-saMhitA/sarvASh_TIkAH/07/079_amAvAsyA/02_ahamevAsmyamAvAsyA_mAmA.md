@@ -22,10 +22,10 @@ Anukr. overlooks the irregularity of **a**. \*⌊vi. 832.⌋
 I am the New Moon's Night, the good and pious are my in- habitants, these dwell within me. In me have Gods of both the spheres, and Sadhyas, with Indra as their chief, all met together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हमे॒वास्म्य॑मावा॒स्या॒३॒॑ मामा व॑सन्ति सु॒कृतो॒ मयी॒मे।  
-मयि॑ दे॒वा उ॒भये॑ सा॒ध्याश्चेन्द्र॑ज्येष्ठाः॒ सम॑गच्छन्त॒ सर्वे॑ ॥
+अह᳓म् एवा᳓स्म्य् अमावास्या᳙३ मा᳓म् आ᳓ वसन्ति सुकृ᳓तो म᳓यीमे᳓ ।  
+म᳓यि देवा᳓ उभ᳓ये साध्या᳓श् चे᳓न्द्रज्येष्ठाः स᳓म् अगछन्त स᳓र्वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

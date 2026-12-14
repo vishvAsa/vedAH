@@ -25,10 +25,10 @@ anything of a *jagatī* character.
 Dwelling with zeal I mount in spirit after the lofty sacrifice as it departeth. Agni, may we, beyond decay, invited, in the third heaven, feast and enjoy the banquet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञं यन्तं॒ मन॑सा बृ॒हन्त॑म॒न्वारो॑हामि॒ तप॑सा॒ सयो॑निः।  
-उप॑हूता अग्ने ज॒रसः॑ प॒रस्ता॑त्तृ॒तीये॒ नाके॑ सध॒मादं॑ मदेम ॥
+यज्ञ᳓म् य᳓न्तं म᳓नसा बृह᳓न्तम् अन्वा᳓रोहामि त᳓पसा स᳓योनिः ।  
+उ᳓पहूता अग्ने जर᳓सः पर᳓स्तात् तृती᳓ये ना᳓के सधमा᳓दं मदेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

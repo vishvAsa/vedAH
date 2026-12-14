@@ -17,9 +17,9 @@ That is, doubtless, iron and copper respectively.
 Grey iron is its flesh, copper its blood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्या॒ममयो॑ऽस्य मां॒सानि॒ लोहि॑तमस्य॒ लोहि॑तम् ॥
+श्याम᳓म् अ᳓यो ऽस्य मांसा᳓नि लो᳓हितम् अस्य लो᳓हितम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

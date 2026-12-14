@@ -94,10 +94,10 @@ of MS. appears to require correction to *etā́* p. *etā́ḥ*.⌋
 All living fathers who are here are we here: let them follow us. May we be the most excellent of these.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य इ॒ह पि॒तरो॑जी॒वा इ॒ह व॒यं स्मः॑।  
-अ॒स्माँस्तेऽनु॑ व॒यं तेषां॒ श्रेष्ठा॑ भूयास्म ॥
+य᳓ इह᳓ पित᳓रो जीवा᳓ इह᳓ वयं᳓ स्मः ।  
+अस्माँ᳓स् ते᳓ ऽनु वयं᳓ ते᳓षां श्रे᳓ष्ठा भूयास्म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

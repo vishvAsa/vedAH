@@ -19,10 +19,10 @@ ha* in **c**.
 Both breaths are rice and barley, and Prana is called the toiling ox: In barley is the inbreath laid, and rice is named the outward breath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑णापा॒नौ व्री॑हिय॒वाव॑न॒ड्वान्प्रा॒ण उ॑च्यते।  
-यवे॑ ह प्रा॒ण आहि॑तोऽपा॒नो व्री॒हिरु॑च्यते ॥
+प्राणापानौ᳓ व्रीहियवा᳓व् अनड्वा᳓न् प्राण᳓ उच्यते ।  
+य᳓वे ह प्राण᳓ आ᳓हितो ऽपानो᳓ व्रीहि᳓र् उच्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

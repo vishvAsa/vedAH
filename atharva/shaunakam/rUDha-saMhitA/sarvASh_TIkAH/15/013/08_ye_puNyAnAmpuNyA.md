@@ -28,9 +28,9 @@ sense.
 He should serve him with food saying to himself, To this Deity I offer water: I lodge this Deity; I wait upon this, this Deity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पुण्या॑नां॒पुण्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे॥
+ये᳓ पु᳓ण्यानां पु᳓न्या लोका᳓स् ता᳓न् एव᳓ ते᳓ना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

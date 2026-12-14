@@ -19,10 +19,10 @@ Ppp. reads, for **c**, *anena dyāvāpṛthivī ubhe ajayat*.
 With this same Amulet wise Indra routed the Asuras, with this he slaughtered Vritra, With this he won this pair, both Earth and Heaven, and made the sky's four regions his possession.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒नेनेन्द्रो॑ म॒णिना॑ वृ॒त्रम॑हन्न॒नेनासु॑रा॒न्परा॑भावयन्मनी॒षी।  
-अ॒नेना॑जय॒द्द्यावा॑पृथि॒वी उ॒भे इ॒मे अ॒नेना॑जयत्प्र॒दिश॒श्चत॑स्रः ॥
+अने᳓ने᳓न्द्रो मणि᳓ना वृत्र᳓म् अहन्न् अने᳓ना᳓सुरान् प᳓राभावयन् मनीषी᳓ ।  
+अने᳓नाजयद् द्या᳓वापृथिवी᳓ उभे᳓ इमे᳓ अने᳓नाजयत् प्रदि᳓शश् च᳓तस्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ He also has *śucas* for *sicas* in **b**. Read *amitrāṅ* at end of
 Make thou, O Arbudi, those wings of hostile armies quake with dread. Let Conqueror and Victor, friends of Indra, overcome our foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद्वे॑पय॒ त्वम॑र्बुदे॒ऽमित्रा॑णाम॒मूः सिचः॑।  
-जयां॑श्च जि॒ष्णुश्चा॒मित्राँ॒ जय॑ता॒मिन्द्र॑मेदिनौ ॥
+उ᳓द् वेपय त्व᳓म् अर्बुदे ऽमि᳓त्राणाम् अमूः᳓ सि᳓चः ।  
+ज᳓यांश् च जिष्णु᳓श् चामि᳓त्राँ ज᳓यताम् इ᳓न्द्रमेदिनौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

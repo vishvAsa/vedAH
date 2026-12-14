@@ -24,9 +24,9 @@ and notes the names of the ten Agnis here rehearsed in vss. 2, 3.⌋
 Mroka, mind-destroying, rooting up, consuming, ruiner of the soul, ruiner of the body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म्रो॒को म॑नो॒हाख॒नो नि॑र्दा॒ह आ॑त्म॒दूषि॑स्तनू॒दूषिः॑ ॥
+म्रोको᳓ मनोहा᳓ खनो᳓ निर्दाह᳓ आत्मदू᳓षिस् तनूदू᳓षिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

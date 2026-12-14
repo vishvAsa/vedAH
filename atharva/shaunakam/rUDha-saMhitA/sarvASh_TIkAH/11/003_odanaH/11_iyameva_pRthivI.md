@@ -13,9 +13,9 @@ title = "११ इयमेव पृथिवी"
 This earth, verily becomes the jar, and heaven the cover of the Odana as it is cooking.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यमे॒व पृ॑थि॒वी कु॒म्भी भ॑वति॒ राध्य॑मानस्यौद॒नस्य॒ द्यौर॑पि॒धान॑म् ॥
+इय᳓म् एव᳓ पृथिवी᳓ कुम्भी᳓ भवति रा᳓ध्यमानस्यौदन᳓स्य द्यौ᳓र् अपिधा᳓नम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

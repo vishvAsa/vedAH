@@ -23,10 +23,10 @@ omitted over the *āu*). ⌊Delbrück, *Vergleichende Syntax*, i.386, joins
 Desire my body, love my feet, love thou mine eyes, and love my legs. Let both thine eyes and hair, fond girl! be dried and parched. through love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाञ्छ॑ मे त॒न्वं१॒॑ पादौ॒ वाञ्छा॒क्ष्यौ॒३॒॑ वाञ्छ॑ स॒क्थ्यौ॑।  
-अ॒क्ष्यौ॑ वृष॒ण्यन्त्याः॒ केशा॒ मां ते॒ कामे॑न शुष्यन्तु ॥
+वा᳓ञ्छ मे तन्व᳙१ं पा᳓दौ वा᳓ञ्छाक्ष्यौ᳙३ वा᳓ञ्छ सक्थ्यौ᳙ ।  
+अक्ष्यौ᳙ वृषण्य᳓न्त्याः के᳓शा मां᳓ ते का᳓मेन शुष्यन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

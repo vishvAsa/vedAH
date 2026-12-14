@@ -20,9 +20,9 @@ Ppp. combines *gandharvā ’ps-*. The so-called *purauṣṇih* divides 10 +
 Dhatar and Savitar are the two knee-bones, the Gandharvas are the legs the Apsarases are bits of the feet, Aditi is the hooves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता च॑ सवि॒ता चा॑ष्ठी॒वन्तौ॒ जङ्घा॑ गन्ध॒र्वा अ॑प्स॒रसः॒ कुष्ठि॑का॒ अदि॑तिः श॒फा ॥
+धाता᳓ च सविता᳓ चाष्ठीव᳓न्तौ ज᳓ङ्घा गन्धर्वा᳓ अप्सर᳓सः कु᳓ष्ठिका अ᳓दितिः शफाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

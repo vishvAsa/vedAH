@@ -23,10 +23,10 @@ syllable.
 Unbind and loose for me this man, O Agni, who bound and well restrained is chattering folly. Afterward he will offer thee thy portion when he hath been delivered from his madness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं मे॑ अग्ने॒ पुरु॑षं मुमुग्ध्य॒यं यो ब॒द्धः सुय॑तो॒ लाल॑पीति।  
-अतोऽधि॑ ते कृणवद्भाग॒धेयं॑ य॒दानु॑न्मदि॒तोऽस॑ति ॥
+इम᳓म् मे अग्ने पु᳓रुषम् मुमुग्ध्य् अयं᳓ यो᳓ बद्धः᳓ सु᳓यतो ला᳓लपीति ।  
+अ᳓तो᳓ ऽधि ते कृणवद् भागधे᳓यं यदा᳓नुन्मदितो᳓ ऽसति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

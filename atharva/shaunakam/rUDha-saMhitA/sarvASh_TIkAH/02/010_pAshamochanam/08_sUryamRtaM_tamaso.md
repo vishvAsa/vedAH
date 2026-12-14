@@ -33,11 +33,11 @@ The *anuvāka* ⌊2.⌋ has again 5 hymns, with 28 verses; the quotation is
 The Gods have freed from, sinfulness, redeeming the Sun, the Law from darkness and from Grahi. From family sickness, kinsmen's curse, Destruction, from Druh, from Varuna's noose I thus release thee. With spell and prayer I make thee pure and sinless: to thee be both, the Earth and Heaven, auspicious!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॑मृ॒तं तम॑सो॒ ग्राह्या॒ अधि॑ दे॒वा मु॒ञ्चन्तो॑ असृज॒न्निरेण॑सः।  
-ए॒वाहं त्वां क्षे॑त्रि॒यान्निरृ॑त्या जामिशं॒साद्द्रु॒हो मु॑ञ्चामि॒ वरु॑णस्य॒ पाशा॑त्।  
-अ॑ना॒गसं॒ ब्रह्म॑णा त्वा कृणोमि शि॒वे ते॒ द्यावा॑पृथि॒वी उ॒भे स्ता॑म् ॥
+सू᳓र्यम् ऋतं᳓ त᳓मसो ग्रा᳓ह्या अ᳓धि देवा᳓ मुञ्च᳓न्तो असृजन् नि᳓र् ए᳓नसः ।  
+एवा᳓ह᳓म् त्वां᳓ क्षेत्रिया᳓न् नि᳓रृत्या जामिशंसा᳓द् द्रुहो᳓ मुञ्चामि व᳓रुणस्य पा᳓शात् ।  
+अनाग᳓सम् ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

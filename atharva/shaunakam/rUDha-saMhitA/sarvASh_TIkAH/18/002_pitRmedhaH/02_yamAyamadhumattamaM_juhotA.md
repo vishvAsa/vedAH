@@ -61,10 +61,10 @@ xviii. 2. 35; 3. 47.⌋
 Offer to Yama sacrifice most sweet in savour and draw near. Bow down before the Rishis of the olden time, the ancient ones who made the path.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒माय॒मधु॑मत्तमं जु॒होता॒ प्र च॑ तिष्ठत।  
-इ॒दं नम॒ ऋषि॑भ्यः पूर्व॒जेभ्यः॒पूर्वे॑भ्यः पथि॒कृद्भ्यः॑ ॥
+यमा᳓य म᳓धुमत्तमं जुहो᳓ता प्र᳓ च तिष्ठत ।  
+इदं᳓ न᳓म ऋ᳓षिभ्यः पूर्वजे᳓भ्यः पू᳓र्वेभ्यः पथिकृ᳓द्भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,9 +19,9 @@ Ppp. begins *tasyā ’gnir vat-*. Accent in our text, with all the mss.,
 Her calf, her well-beloved calf, was Indra: Gayatri was her rope, the cloud her udder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सामन्त्र॑णे॒ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓म᳓न्त्रणे न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

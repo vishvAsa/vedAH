@@ -29,10 +29,10 @@ pātu tebhyaḥ.*
 May potent Agni who destroys the demons bless and shelter us. From greedy fiends who rise in troops at night-time when the moon is dark.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ऽमा॑वा॒स्यां॑३॒ रात्रि॑मु॒दस्थु॑र्व्रा॒जम॒त्त्रिणः॑।  
-अ॒ग्निस्तु॒रीयो॑ यातु॒हा सो अ॒स्मभ्य॒मधि॑ ब्रवत् ॥
+ये᳓ ऽमावास्या᳙३ं रा᳓त्रिम् उद᳓स्थुर् व्राज᳓म् अत्त्रि᳓णः ।  
+अग्नि᳓स् तुरी᳓यो यातुहा᳓ सो᳓ अस्म᳓भ्यम् अ᳓धि ब्रवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

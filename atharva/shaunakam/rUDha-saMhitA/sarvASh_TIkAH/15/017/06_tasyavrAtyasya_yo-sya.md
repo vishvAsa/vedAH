@@ -16,10 +16,10 @@ title = "०६ तस्यव्रात्यस्य योऽस्य"
 His sixth diffused breath are the Season-groups.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ ष॒ष्ठो व्या॒नस्त आ॑र्त॒वाः ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य षष्ठो᳓ व्यान᳓स् त᳓ आर्तवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

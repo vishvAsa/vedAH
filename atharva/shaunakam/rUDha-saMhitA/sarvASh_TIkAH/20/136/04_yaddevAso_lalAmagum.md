@@ -8,10 +8,10 @@ title = "०४ यद्देवासो ललामगुम्"
 Si Dii mentulae intumescenti faverunt, cum femoribus suis se: ostentat femina tanquam vero testi.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दे॒वासो॑ ललामगुं॒ प्रवि॑ष्टी॒मिन॑माविषुः।  
-स॑कु॒ला दे॑दिश्यते॒ नारी॑ स॒त्यस्या॑क्षि॒भुवो॒ यथा॑ ॥
+य᳓द् देवा᳓सो ललामगुं प्र᳓विष्टीमि᳓नम् आविषुः ।  
+सकुला᳓ देदिश्यते ना᳓री सत्य᳓स्याक्षिभु᳓वो य᳓था ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

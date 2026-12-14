@@ -46,10 +46,10 @@ among the cases of exchange between sonants and surds at ZDMG. xlviii.
 They who have spun, and woven, and extended Goddesses who have drawn the ends together, May they invest thee for full long existence. Heiress of lengthen- ed life, endue this garment,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याअकृ॑न्त॒न्नव॑य॒न्याश्च॑ तत्नि॒रे या दे॒वीरन्ताँ॑ अ॒भितोऽद॑दन्त।  
-तास्त्वा॑ज॒रसे॒ सं व्य॑य॒न्त्वायु॑ष्मती॒दं परि॑ धत्स्व॒ वासः॑ ॥
+या᳓ अ᳓कृन्तन्न् अ᳓वयन् या᳓श् च तत्निरे᳓ या᳓ देवी᳓र् अ᳓न्ताँ अभि᳓तो᳓ ऽददन्त ।  
+ता᳓स् त्वा जर᳓से सं᳓ व्ययन्त्व् आ᳓युष्मतीदं᳓ प᳓रि धत्स्व वा᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,10 +8,10 @@ title = "२२ अस्थिभ्यस्ते मज्जभ्यः"
 From every member, every hair, disease that comes in every joint, From all thyself, from top to toe, I drive thy malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्थिभ्य॑स्ते म॒ज्जभ्यः॒ स्नाव॑भ्यो ध॒मनि॑भ्यः।  
-यक्ष्मं॑ पा॒णिभ्या॑म॒ङ्गुलि॑भ्यो न॒खेभ्यो॒ वि वृ॑हामि ते ॥
+अस्थि᳓भ्यस् ते मज्ज᳓भ्यः स्ना᳓वभ्यो धम᳓निभ्यः  
+य᳓क्ष्मं पाणि᳓भ्याम् अङ्गु᳓लिभ्यो नखे᳓भ्यो वि᳓ वृहामि ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

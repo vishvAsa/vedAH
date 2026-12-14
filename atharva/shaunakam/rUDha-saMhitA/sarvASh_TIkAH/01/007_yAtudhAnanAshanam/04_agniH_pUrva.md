@@ -21,10 +21,10 @@ everyone that has a demon, coming, say "here am I."
 May Agni seize upon them first, may strong-armed Indra drive them forth: Let every wicked sorcerer come hither and say, Here am I.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः पूर्व॒ आ र॑भतां॒ प्रेन्द्रो॑ नुदतु बाहु॒मान्।  
-ब्रवी॑तु॒ सर्वो॑ यातु॒मान॒यम॒स्मीत्येत्य॑ ॥
+अग्निः᳓ पू᳓र्व आ᳓ रभतां प्रे᳓न्द्रो नुदतु बाहुमा᳓न् ।  
+ब्र᳓वीतु स᳓र्वो यातुमा᳓न् अय᳓म् अस्मी᳓त्य् ए᳓त्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ latter verse, instead of the figurative appellation "maidens," we have
 These women here, cleansed, purified, and holy, I place at rest singly, in hands of Brahmans. May Indra, Marut-girt, grant me the blessing I long for as I pour you this libation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒द्धाः पू॒ता यो॒षितो॑ य॒ज्ञिया॑ इ॒मा ब्र॒ह्मणां॒ हस्ते॑षु प्रपृ॒थक्सा॑दयामि।  
-यत्का॑म इ॒दं अ॑भिषि॒ञ्चामि॑ वो॒ऽहमिन्द्रो॑ म॒रुत्वा॒न्त्स द॑दातु॒ तन्मे॑ ॥
+शुद्धाः᳓ पूता᳓ योषि᳓तो यज्ञि᳓या इमा᳓ ब्रह्म᳓णां ह᳓स्तेषु प्रपृथ᳓क् सादयामि ।  
+य᳓त्काम इदं᳓ अभिषिञ्चा᳓मि वो ऽहं᳓ इ᳓न्द्रो मरु᳓त्वान्त् स᳓ ददातु त᳓न् मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,10 +18,10 @@ myself for heaven and earth to guard (*gopīthá*).
 Mine eye is Siirya and my breath is Vata, Air is my soul and Prithivi my body. I verily who never have been conquered give up my life toe Heaven and Earth for keeping.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्यो॑ मे॒ चक्षु॒र्वातः॑ प्रा॒णो॒३॒॑न्तरि॑क्षमा॒त्मा पृ॑थि॒वी शरी॑रम्।  
-अ॒स्तृ॒तो नामा॒हम॒यम॑स्मि॒ स आ॒त्मानं॒ नि द॑धे॒ द्यावा॑पृथि॒वीभ्यां॑ गोपी॒थाय॑ ॥
+सू᳓र्यो मे च᳓क्षुर् वा᳓तः प्राणो᳓ ऽन्त᳓रिक्षम् आत्मा᳓ पृथिवी᳓ श᳓रीरम् ।  
+अस्तृतो᳓ ना᳓माह᳓म् अय᳓म् अस्मि स᳓ आत्मा᳓नं नि᳓ दधे द्या᳓वापृथिवी᳓भ्यां गोपीथा᳓य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

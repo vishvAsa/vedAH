@@ -33,10 +33,10 @@ resolution *ví-śu-e-* in **c** or leave the pāda defective.
 Approach! thou art the mountain's eye, the living thing that saveth us; A gift bestowed by all the Gods, yea, the defence that guardeth life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एहि॑ जी॒वं त्राय॑माणं॒ पर्व॑तस्या॒स्यक्ष्य॑म्।  
-विश्वे॑भिर्दे॒वैर्द॒त्तं प॑रि॒धिर्जीव॑नाय॒ कम् ॥
+ए᳓हि जीवं᳓ त्रा᳓यमाणं प᳓र्वतस्यास्य् अ᳓क्ष्यम् ।  
+वि᳓श्वेभिर् देवै᳓र् दत्तं᳓ परिधि᳓र् जी᳓वनाय क᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

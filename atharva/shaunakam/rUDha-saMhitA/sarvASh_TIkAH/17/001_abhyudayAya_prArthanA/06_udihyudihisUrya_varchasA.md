@@ -39,11 +39,11 @@ looseness of their connection, is not to be called harsh.⌋
 Rise up, O Surya, rise thou up; with strength and splendour rise on me. Let him who hates me be my thrall; let me not be a thrall to him. Manifold are thy great deeds, thine, O Vishnu. Sate us with cattle of all forms and colours: set me in happiness, in loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदि॒ह्युदि॑हिसूर्य॒ वर्च॑सा मा॒भ्युदि॑हि।  
-द्वि॒षंश्च॒ मह्यं॒ रध्य॑तु॒ मा चा॒हं द्वि॑ष॒तेर॑धं॒ तवेद्वि॑ष्णो बहु॒धा वी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैःसु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+उ᳓द् इह्य् उ᳓द् इहि सूर्य व᳓र्चसा माभ्यु᳓दिहि ।  
+द्विषं᳓श् च म᳓ह्यं र᳓ध्यतु मा᳓ चाहं᳓ द्विषते᳓ रधं त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙नि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

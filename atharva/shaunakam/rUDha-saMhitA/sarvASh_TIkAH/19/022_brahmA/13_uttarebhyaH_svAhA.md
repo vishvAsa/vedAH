@@ -18,9 +18,9 @@ blundering assimilation to the accent of *uttamébhyas*, vs. 12⌋.
 To the latter ones, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑त्त॒रेभ्यः॒ स्वाहा॑ ॥
+उत्तरे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

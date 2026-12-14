@@ -19,10 +19,10 @@ Ppp. reads in **b** *kṛṇmasi*.
 Homage to him! We worship too the giver and the Mansion's lord: Homage to Agni! to the man who serves at holy rites for thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॒स्तस्मै॒ नमो॑ दा॒त्रे शाला॑पतये च कृण्मः।  
-नमो॒ऽग्नये॑ प्र॒चर॑ते॒ पुरु॑षाय च ते॒ नमः॑ ॥
+न᳓मस् त᳓स्मै न᳓मो दात्रे᳓ शा᳓लापतये च कृण्मः ।  
+न᳓मो ऽग्न᳓ये प्रच᳓रते पु᳓रुषाय च ते न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

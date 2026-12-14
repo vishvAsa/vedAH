@@ -23,9 +23,10 @@ restoration of all the elided *a*'s.⌋
 Undisturbed am I, undisturbed is my soul, undisturbed mine eye, undisturbed mine ear, undisturbed is mine in-breathing, undisturbed mine out-breathing, undisturbed my diffusive- breath, undisturbed the whole of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अयु॑तो॒ऽहमयु॑तो म आ॒त्मायु॑तं मे॒ चक्षु॒रयु॑तं मे॒ श्रोत्र॑मयु॑तो मे प्रा॒णोऽयु॑तो मेऽपा॒नोऽयु॑तो मे व्या॒नोऽयु॑तो॒ऽहं सर्वः॑ ॥
+अ᳓युतो ऽह᳓म् अ᳓युतो म आत्मा᳓युतं मे च᳓क्षुर् अ᳓युतं मे श्रो᳓त्रम् ।  
+अ᳓युतो मे प्राणो᳓ ऽयुतो मे ऽपानो᳓ ऽयुतो मे व्यानो᳓ ऽयुतो ऽहं᳓ स᳓र्वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

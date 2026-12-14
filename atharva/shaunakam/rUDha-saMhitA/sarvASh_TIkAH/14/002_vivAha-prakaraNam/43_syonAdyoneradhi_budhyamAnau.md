@@ -23,10 +23,10 @@ to Kāuś. 79. 12, it accompanies the rising from the nuptial bed.
 On your soft couch awaking both together, revelling heartily with joy and laughter, Rich with brave sons, good cattle, goodly homestead, live long to look on many radiant mornings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्यो॒नाद्योने॒रधि॒ बुध्य॑मानौ हसामु॒दौ मह॑सा॒ मोद॑मानौ।  
-सु॒गू सु॑पु॒त्रौसु॑गृ॒हौ त॑राथो जी॒वावु॒षसो॑ विभा॒तीः ॥
+स्योना᳓द् यो᳓नेर् अ᳓धि ब᳓ध्यमानौ हसामुदौ᳓ म᳓हसा मो᳓दमानौ ।  
+सुगू᳓ सुपुत्रौ᳓ सुगृहौ᳓ तराथो जीवा᳓व् उष᳓सो विभातीः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

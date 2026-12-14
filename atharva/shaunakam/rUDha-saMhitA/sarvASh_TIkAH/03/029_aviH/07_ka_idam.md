@@ -40,11 +40,11 @@ introduction to this hymn.⌋
 Whose gift was this, and given to whom? Kama to Kama gave the gift. Kama is giver, Kama is receiver. Kama has passed into the sea. Through Kama do I take thee to myself. O Kama, this is thine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क इ॒दं कस्मा॑ अदा॒त्कामः॒ कामा॑यादात्।  
-कामो॑ दा॒ता कामः॑ प्रतिग्रही॒ता कामः॑ समु॒द्रमा वि॑वेश।  
-कामे॑न त्वा॒ प्रति॑ गृह्णामि॒ कामै॒तत्ते॑ ॥
+क᳓ इदं᳓ क᳓स्मा अदात् का᳓मः का᳓मायादात् ।  
+का᳓मो दाता᳓ का᳓मः प्रतिग्रहीता᳓ का᳓मः समुद्र᳓म् आ᳓ विवेश ।  
+का᳓मेन त्वा प्र᳓ति गृह्णामि का᳓मैत᳓त् ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

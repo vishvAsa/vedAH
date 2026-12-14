@@ -26,10 +26,10 @@ Anukr. an *urobṛhatī*.
 May Agni Garhapatya save and set me free from all this guilt. Which the black Raven with thy mouth, O Nirriti, hath wiped away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं यत्कृ॒ष्णः श॒कुनि॑र॒वामृ॑क्षन्निरृते ते॒ मुखे॑न।  
-अ॒ग्निर्मा॒ तस्मा॒देन॑सो॒ गार्ह॑पत्यः॒ प्र मु॑ञ्चतु ॥
+इदं᳓ य᳓त् कृष्णः᳓ शकु᳓निर् अवा᳓मृक्षन् निरृते ते मु᳓खेन ।  
+अग्नि᳓र् मा त᳓स्माद् ए᳓नसो गा᳓र्हपत्यः प्र᳓ मुञ्चतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

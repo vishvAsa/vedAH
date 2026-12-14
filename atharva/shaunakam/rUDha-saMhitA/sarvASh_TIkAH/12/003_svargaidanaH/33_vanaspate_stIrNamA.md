@@ -32,10 +32,10 @@ verse there intended must be rather vi. 125. 1).
 On the strewn grass. Vanaspati, be seated; commensurate with Gods and Agnishtomas. Let thy fair form, wrought as by Tvashtar's hatchet, mark these that yearn for thee within the vessel.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वन॑स्पते स्ती॒र्णमा सी॑द ब॒र्हिर॑ग्निष्टो॒मैः संमि॑तो दे॒वता॑भिः।  
-त्वष्ट्रे॑व रू॒पं सुकृ॑तं॒ स्वधि॑त्यै॒ना ए॒हाः परि॒ पात्रे॑ ददृश्राम् ॥
+व᳓नस्पते स्तीर्ण᳓म् आ᳓ सीद बर्हि᳓र् अग्निष्टोभैः᳓ सं᳓मितो देव᳓ताभिः ।  
+त्व᳓ष्ट्रेव रूपं᳓ सु᳓कृतं स्व᳓धित्यैना᳓ एहाः᳓ प᳓रि पा᳓त्रे ददृश्राम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

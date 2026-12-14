@@ -34,10 +34,10 @@ under vs. 24.
 Each parted member, severed from thy body, thy vital breaths that in the wind have vanished, With all of these, piece after piece, shall Fathers who dwell to- gether meet and reunite thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒अङ्ग॒मति॑हितं परा॒चैर॑पा॒नः प्रा॒णो य उ॑ वा ते॒ परे॑तः।  
-तत्ते॑ सं॒गत्य॑पि॒तरः॒ सनी॑डा घा॒साद्घा॒सं पुन॒रा वे॑शयन्तु ॥
+य᳓त् ते अ᳓ङ्गम् अ᳓तिहितं पराचै᳓र् अपानः᳓ प्राणो᳓ य᳓ उ वा ते प᳓रेतः ।  
+त᳓त् ते संग᳓त्य पित᳓रः स᳓नीडा घासा᳓द् घासं᳓ पु᳓नर् आ᳓ वेशयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

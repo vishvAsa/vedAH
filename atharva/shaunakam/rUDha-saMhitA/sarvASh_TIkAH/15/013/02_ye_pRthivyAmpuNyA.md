@@ -20,9 +20,9 @@ ant-* at beginning of **b**.
 A second night . . . . the holy realms that are in the firma- ment (the rest as in verse 1).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पृ॑थि॒व्यांपुण्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे॥
+ये᳓ पृथिव्यां᳓ पु᳓न्या लोका᳓स् ता᳓न् एव᳓ ते᳓ना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -30,10 +30,10 @@ demons get hold of it.'
 Let those who know receive before all others the vital breath proceeding from the body. Go to the sky. Stay there with all thy members. By paths which Gods have travelled go to Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑जा॒नन्तः॒ प्रति॑ गृह्णन्तु॒ पूर्वे॑ प्रा॒णमङ्गे॑भ्यः॒ पर्या॒चर॑न्तम्।  
-दिवं॑ गछ॒ प्रति॑ तिष्ठा॒ शरी॑रैः स्व॒र्गं या॑हि प॒थिभि॑र्देव॒यानैः॑ ॥
+प्रजान᳓न्तः प्र᳓ति गृह्णन्तु पू᳓र्वे प्राण᳓म् अ᳓ङ्गेभ्यः प᳓र्य् आच᳓रन्तम् ।  
+दि᳓वं गछ प्र᳓ति तिष्ठा श᳓रीरैः स्वर्गं᳓ याहि पथि᳓भिर् देवया᳓नैः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

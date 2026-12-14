@@ -17,9 +17,9 @@ title = "१४ सोदक्रामत्सान्तरिक्षे 
 With the Rathantara the Gods milked from her the Plants, and all the wide expanse with Brihat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सान्तरि॑क्षे चतु॒र्धा विक्रा॑न्तातिष्ठत् ॥
+सो᳓द् अक्रामत् सा᳓न्त᳓रिक्षे चतुर्धा᳓ वि᳓क्रान्तातिष्ठत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

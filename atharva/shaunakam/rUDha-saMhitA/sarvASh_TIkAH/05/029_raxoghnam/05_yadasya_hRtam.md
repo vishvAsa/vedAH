@@ -21,10 +21,10 @@ defines the meter correctly, according to its methods.
 Whatever of his body hath been taken, plundered, borne off, or eaten by Pisachas, This, Agni, knowing it, again bring hither! We give back flesh and spirit to his body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑स्य हृ॒तं विहृ॑तं॒ यत्परा॑भृतमा॒त्मनो॑ ज॒ग्धं य॑त॒मत्पि॑शा॒चैः।  
-तद॑ग्ने वि॒द्वान्पुन॒रा भ॑र॒ त्वं शरी॑रे मां॒समसु॒मेर॑यामः ॥
+य᳓द् अस्य हृतं᳓ वि᳓हृतं य᳓त् प᳓राभृतम् आत्म᳓नो जग्धं᳓ यतम᳓त् पिशाचैः᳓ ।  
+त᳓द् अग्ने विद्वा᳓न् पु᳓नर् आ᳓ भर त्वं᳓ श᳓रीरे मांस᳓म् अ᳓सुम् ए᳓रयामः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

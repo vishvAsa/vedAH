@@ -19,10 +19,10 @@ duṣvapnyaṁ sarvaṁ*.
 Whoe'er he be who, Surya, God! comes between thee and me to-day, On him we wipe away ill-dream, and troubles, and impurity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒द्य दे॑व सूर्य॒ त्वां च॒ मां चा॑न्त॒राय॑ति।  
-दुः॒ष्वप्न्यं॒ तस्मि॒ञ्छम॑लं दुरि॒तानि॑ च मृज्महे ॥
+यो᳓ अद्य᳓ देव सूर्य त्वां᳓ च मां᳓ चान्तरा᳓यति ।  
+दुष्व᳓प्न्यं त᳓स्मिं छ᳓मलं दुरिता᳓नि च मृज्महे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

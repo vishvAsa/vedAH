@@ -38,12 +38,12 @@ paribhraśanaṁ*.
 Where is the Sinking of the Ship, the summit of the Hill of Snow, There is embodiment of life that dies not: thence was Kustha born. Healer of every malady, that Kushtha stands by Soma's side. Banish thou all Consumption, drive all sorceresses far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॒ नाव॑प्र॒भ्रंश॑नं॒ यत्र॑ हि॒मव॑तः॒ शिरः॑।  
-तत्रा॒मृत॑स्य॒ चक्ष॑णं॒ ततः॒ कुष्ठो॑ अजायत।  
-स कु॑ष्ठो वि॒श्वभे॑षजः सा॒कं सोमे॑न तिष्ठति।  
-त॒क्मानं॒ सर्वं॑ नाशय॒ सर्वा॑श्च यातुधा॒न्यः᳡ ॥
+य᳓त्र ना᳓वप्रभ्रं᳓शनं य᳓त्र हिम᳓वतः शि᳓रः ।  
+त᳓त्रामृ᳓तस्य च᳓क्षणं त᳓तः कु᳓ष्ठो अजायत ।  
+स᳓ कुष्ठो विश्व᳓भेषजः साकं᳓ सो᳓मेन तिष्ठति ।  
+तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

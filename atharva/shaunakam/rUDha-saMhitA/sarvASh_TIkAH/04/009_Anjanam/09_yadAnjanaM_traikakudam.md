@@ -34,10 +34,10 @@ customary defiance of grammar upon this point, reads *sárvān* instead of
 Sprung from the Snowy Mountain's side, this Ointment of the Three-peaked hill. Crushes and rends all sorcerers and every witch and sorceress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदाञ्ज॑नं त्रैककु॒दं जा॒तं हि॒मव॑त॒स्परि॑।  
-या॒तूंश्च॒ सर्वा॑ञ्ज॒म्भय॒त्सर्वा॑श्च यातुधा॒न्यः॑ ॥
+य᳓द् आ᳓ञ्जनं त्रैककुद᳓म् जातं᳓ हिम᳓वतस् प᳓रि ।  
+यातूं᳓श् च स᳓र्वाञ् जम्भ᳓यत् स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

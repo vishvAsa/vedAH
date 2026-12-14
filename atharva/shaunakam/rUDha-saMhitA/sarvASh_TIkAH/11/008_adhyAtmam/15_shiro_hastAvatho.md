@@ -19,10 +19,10 @@ The comm. paraphrases *saṁdhā* in **d** with *saṁdhānakartrī devatā*.
 Head, both the hands, and face, and tongue, and neck, and inter- coastal parts, All this, investing it with skins, Mahi conjoined with bond and tie.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शिरो॒ हस्ता॒वथो॒ मुखं॑ जि॒ह्वां ग्री॒वाश्च॒ कीक॑साः।  
-त्व॒चा प्रा॒वृत्य॒ सर्वं॒ तत्सं॒धा सम॑दधान्म॒ही ॥
+शि᳓रो ह᳓स्ताव् अ᳓थो मु᳓खं जिह्वां᳓ ग्रीवा᳓श् च की᳓कसाः ।  
+त्वचा᳓ प्रावृ᳓त्य स᳓र्वं त᳓त् संधा᳓ स᳓म् अदधान् मही᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -30,10 +30,10 @@ the Pet. Lexx. The Anukr. takes no notice of the lacking syllable in
 Who and how many were those Gods who fastened the chest of Purusha and neck together? How many fixed his breasts? Who formed his elbows? How many joined together ribs and shoulders?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कति॑ दे॒वाः क॑त॒मे त आ॑स॒न्य उरो॑ ग्री॒वाश्चि॒क्युः पूरु॑षस्य।  
-कति॒ स्तनौ॒ व्य᳡दधुः॒ कः क॑फो॒डौ कति॑ स्क॒न्धान्कति॑ पृ॒ष्टीर॑चिन्वन् ॥
+क᳓ति देवाः᳓ कतमे᳓ त᳓ आसन् य᳓ उ᳓रो ग्रीवा᳓श् चिक्युः᳓ पु᳓रुषस्य ।  
+क᳓ति स्त᳓नौ व्य् अ᳙दधुः कः᳓ कफोदौ᳓ क᳓ति स्कन्धा᳓न् क᳓ति पृष्टी᳓र् अचिन्वन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

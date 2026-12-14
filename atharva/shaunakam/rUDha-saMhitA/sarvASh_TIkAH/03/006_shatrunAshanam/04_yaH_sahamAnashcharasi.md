@@ -21,10 +21,10 @@ and ends **d** with *saṁviṣīvahi.* ⌊The *saṁhitā*-mss. all combine *iv
 Thou who like some victorious bull displayest thy surpassing might, With thee, with thee, Asvattha! we would overcome our enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः सह॑मान॒श्चर॑सि सासहा॒न इ॑व ऋष॒भः।  
-तेना॑श्वत्थ॒ त्वया॑ व॒यं स॒पत्ना॑न्त्सहिषीमहि ॥
+यः᳓ स᳓हमानश् च᳓रसि सासहान᳓ इव ऋषभः᳓ ।  
+ते᳓नाश्वत्थ त्व᳓या वयं᳓ सप᳓त्नान्त् सहिषीमहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

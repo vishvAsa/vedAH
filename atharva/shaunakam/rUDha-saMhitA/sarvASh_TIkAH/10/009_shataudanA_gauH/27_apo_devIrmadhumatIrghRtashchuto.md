@@ -27,10 +27,10 @@ definition of the Anukr. suits well enough.
 In the priest's hands I lay, in separate order, the sweet celestial Waters, dropping fatness. As here I sprinkle them may all my wishes be granted unto me in perfect fulness. May we have ample wealth in our posses- sion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो दे॒वीर्मधु॑मतीर्घृत॒श्चुतो॑ ब्र॒ह्मणां॒ हस्ते॑षु प्रपृ॒थक्सा॑दयामि।  
-यत्का॑म इ॒दम॑भिषि॒ञ्चामि॑ वो॒ऽहं तन्मे॒ सर्वं॒ सं प॑द्यतां व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+अपो᳓ देवी᳓र् म᳓धुमतीर् घृतश्चु᳓तो ब्रह्म᳓णां ह᳓स्तेषु प्रपृथ᳓क् सादयामि ।  
+य᳓त्काम इद᳓म् अभिषिञ्चा᳓मि वो ऽहं᳓ त᳓न् मे स᳓र्वं सं᳓ पद्यतां वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

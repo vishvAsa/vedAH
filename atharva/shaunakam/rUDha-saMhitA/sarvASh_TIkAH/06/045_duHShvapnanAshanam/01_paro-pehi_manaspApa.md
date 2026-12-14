@@ -24,10 +24,10 @@ and *pāpa* as two independent words in **a**, and reads *śaṅsati* in
 Sin of the Mind, avaunt! begone! Why sayest thou what none should say? Go hence away, I love thee not. Go to the forests and the trees. My heart is in our homes and cows.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒रोऽपे॑हि मनस्पाप॒ किमश॑स्तानि शंससि।  
-परे॑हि॒ न त्वा॑ कामये वृ॒क्षां वना॑नि॒ सं च॑र गृ॒हेषु॒ गोषु॑ मे॒ मनः॑ ॥
+परो᳓ ऽपेहि मनस्पाप कि᳓म् अ᳓शस्तानि शंससि ।  
+प᳓रेहि न᳓ त्वा कामये वृक्षां᳓ व᳓नानि सं᳓ चर गृहे᳓षु गो᳓षु मे म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

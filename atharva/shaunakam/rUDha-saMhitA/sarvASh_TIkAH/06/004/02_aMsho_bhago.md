@@ -30,10 +30,10 @@ of *antikam*. The verse (12 + 8: 12 + 8 = 40) is not properly a
 May Ansa, Bhaga, Varuna, and Mitra, Aryaman, Aditi, and Maruts guard us. May we be freed from that oppressor's hatred. May he keep off that foeman who is near us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अंशो॒ भगो॒ वरु॑णो मि॒त्रो अ॑र्य॒मादि॑तिः॒ पान्तु॑ म॒रुतः॑।  
-अप॒ तस्य॒ द्वेषो॑ गमेदभि॒ह्रुतो॑ यावय॒च्छत्रु॒मन्ति॑तम् ॥
+अं᳓शो भ᳓गो व᳓रुणो मित्रो᳓ अर्यमा᳓दितिः पा᳓न्तु मरु᳓तः ।  
+अ᳓प त᳓स्य द्वे᳓षो गमेद् अभिह्रु᳓तो यावयच् छ᳓त्रुम् अ᳓न्तितम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

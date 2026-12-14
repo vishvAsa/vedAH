@@ -22,10 +22,10 @@ SPP's⌋.
 To this we give apportioned food, clarified butter, wine, and meath. May it provide each boon for us as doth a father for his sons. Again, again, from morn to morn, having approached the deities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॑ घृ॒तं सुरां॒ मध्वन्न॑मन्नं क्षदामहे।  
-स नः॑ पि॒तेव॑ पु॒त्रेभ्यः॒ श्रेयः॑ श्रेयश्चिकित्सतु॒ भूयो॑भूयः॒ श्वःश्वो॑ दे॒वेभ्यो॑ म॒णिरेत्य॑ ॥
+त᳓स्मै घृतं᳓ सु᳓रं म᳓ध्व् अ᳓न्नमन्नम् क्षदामहे ।  
+स᳓ नः पिते᳓व पुत्रे᳓भ्यः श्रे᳓यःश्रेयश् चिकित्सतु भू᳓योभूयः श्वः᳓श्वो देवे᳓भ्यो मणि᳓र् ए᳓त्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

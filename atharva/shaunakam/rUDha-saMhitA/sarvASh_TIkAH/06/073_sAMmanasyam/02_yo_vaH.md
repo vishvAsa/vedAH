@@ -29,10 +29,10 @@ before the Lalita-Vistara) adopts *sīvayāmi* from the comm. (=
 The inclination which your hearts have harboured, the purpose which hath occupied your spirits, This I annul with sacrifice and butter. In me be your sweet resting-place, O kinsmen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वः॒ शुष्मो॒ हृद॑येष्व॒न्तराकू॑ति॒र्या वो॒ मन॑सि॒ प्रवि॑ष्टा।  
-तान्त्सी॑वयामि ह॒विषा॑ घृ॒तेन॒ मयि॑ सजाता र॒मति॑र्वो अस्तु ॥
+यो᳓ वः शु᳓ष्मो हृ᳓दयेष्व् अन्त᳓र् आ᳓कूतिर् या᳓ वो म᳓नसि प्र᳓विष्टा ।  
+ता᳓न्त् सीवयामि हवि᳓षा घृते᳓न म᳓यि सजाता रम᳓तिर् वो अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

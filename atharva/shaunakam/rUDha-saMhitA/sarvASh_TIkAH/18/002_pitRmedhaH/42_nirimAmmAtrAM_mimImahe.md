@@ -16,10 +16,10 @@ title = "४२ निरिमाम्मात्रां मिमीमह
 This date we mete out, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निरि॒मांमात्रां॑ मिमीमहे॒ यथाप॑रं॒ न मासा॑तै।  
-श॒ते श॒रत्सु॑ नो पु॒रा ॥
+नि᳓र् इमां᳓ मा᳓त्रां मिमीमहे य᳓था᳓परं न᳓ मा᳓सातै ।  
+शते᳓ शर᳓त्सु नो पुरा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

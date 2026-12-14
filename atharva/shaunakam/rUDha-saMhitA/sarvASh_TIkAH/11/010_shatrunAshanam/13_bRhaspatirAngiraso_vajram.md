@@ -20,10 +20,10 @@ strange reading *amūs* for *amūm* before *sénām*.
 That fiend-destroying weapon which Brihaspati Angirasa poured out and made a thunderbolt. Even therewith, Brihaspati, I brush that hostile armament, and strike the foemen down with might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॑राङ्गिर॒सो वज्रं॒ यमसि॑ञ्चतासुर॒क्षय॑णं व॒धम्।  
-तेना॒हम॒मूं सेनां॒ नि लि॑म्पामि बृहस्पते॒ऽमित्रा॑न्ह॒न्म्योज॑सा ॥
+बृ᳓हस्प᳓तिर् आङ्गिरसो᳓ व᳓ज्रं य᳓म् अ᳓सिञ्चतासुरक्ष᳓यणं वध᳓म् ।  
+ते᳓नाह᳓म् अमूं᳓ से᳓नां नि᳓ लिम्पामि बृहस्पते ऽमि᳓त्रान् हन्म्य् ओ᳓जसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

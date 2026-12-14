@@ -16,9 +16,9 @@ title = "३६ शर्वः क्रुद्धः"
 Wrathful Sarva while being carved. Simida when cut up:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒र्वः क्रु॒द्धः पि॒श्यमा॑ना॒ शिमि॑दा पिशि॒ता ॥
+शर्वः᳓ क्रुद्धः᳓ पिश्य᳓माना शि᳓मिदा पिशिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

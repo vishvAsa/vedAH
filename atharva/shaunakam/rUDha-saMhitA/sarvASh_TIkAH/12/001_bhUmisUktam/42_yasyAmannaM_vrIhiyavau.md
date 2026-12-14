@@ -24,10 +24,10 @@ the Anukr. there is no ⌊sufficient⌋ reason. Ppp. reads for **b** *yatre
 On whom is food, barley and rice, to whom these Races Five belong, Homage to her, P arjanya's wife, to her whose marrow is the rain!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्या॒मन्नं॑ व्रीहिय॒वौ यस्या॑ इ॒माः पञ्च॑ कृ॒ष्टयः॑।  
-भूम्यै॑ प॒र्जन्य॑पत्न्यै॒ नमो॑ऽस्तु व॒र्षमे॑दसे ॥
+य᳓स्याम् अ᳓न्नं व्रीहियवौ᳓ य᳓स्या इमाः᳓ प᳓ञ्च कृष्ट᳓यः ।  
+भू᳓म्यै पर्ज᳓न्यपत्न्यै न᳓मो ऽस्तु वर्ष᳓मेदसे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

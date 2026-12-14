@@ -22,10 +22,9 @@ girl step forward to the right."
 Call out to him, O Lord of Wealth! Make thou the lover well- inclined. Set each on thy right hand who is a lover worthy of her choice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ क्र॑न्दय धनपते व॒रमाम॑नसं कृणु।  
-सर्वं॑ प्रदक्षि॒णं कृ॑णु॒ यो व॒रः प्र॑तिका॒म्यः॑ ॥
+आ᳓ क्रन्दय धनपते वर᳓म् आ᳓मनसं कृणु । स᳓र्वं प्रदक्षिणं᳓ कृणु यो᳓ वरः᳓ प्रतिकाम्यः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

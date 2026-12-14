@@ -31,10 +31,10 @@ astronomical language, *ayana*, by abbreviation for *ayanānta* 'end of a
 Krittikas, Rohini be swift to hear me! Let Mrigasiras bless me, help me Ardra! Punarvasu and Sunrita, fair Pushya, the Sun, Asleshas, Magha lead me onward!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॒हव॑मग्ने॒ कृत्ति॑का॒ रोहि॑णी॒ चास्तु॑ भ॒द्रं मृ॒गशि॑रः॒ शमा॒र्द्रा।  
-पुन॑र्वसू सू॒नृता॒ चारु॒ पुष्यो॑ भा॒नुरा॑श्ले॒षा अय॑नं म॒घा मे॑ ॥
+सुह᳓वम् अग्ने कृ᳓त्तिका रो᳓हिणी चा᳓स्तु भद्रं᳓ मृग᳓शिरः श᳓म् आर्द्रा᳓ ।  
+पु᳓नर्वसू सूनृ᳓ता चा᳓रु पु᳓ष्यो भानु᳓र् आश्लेषा᳓ अ᳓यनं मघा᳓ मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

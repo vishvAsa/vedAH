@@ -19,9 +19,9 @@ Ppp. prefixes a *tasyās* at the beginning. Accent again in our text
 Two teats she had, Rathantara and Brihat, two, Yajnayajniya and Vamadevya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्त्य॑स्या॒मन्त्र॑णमामन्त्र॒णीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+य᳓न्त्य् अस्याम᳓न्त्रणम् आमन्त्रणी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

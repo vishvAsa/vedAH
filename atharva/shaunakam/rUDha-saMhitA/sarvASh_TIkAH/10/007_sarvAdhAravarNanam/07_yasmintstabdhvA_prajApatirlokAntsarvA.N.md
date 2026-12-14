@@ -20,10 +20,10 @@ below where the refrain is written out, part of the mss. accent *svít*.
 Who out of many, tell me, is that Skambha, On whom Prajapati set up and firmly stablished all the worlds?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॑न्त्स्त॒ब्ध्वा प्र॒जाप॑तिर्लो॒कान्त्सर्वाँ॒ अधा॑रयत्।  
-स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्मिन्त् स्तब्ध्वा᳓ प्रजा᳓पतिर् लोका᳓न्त् स᳓र्वाँ अ᳓धारयत् ।  
+स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

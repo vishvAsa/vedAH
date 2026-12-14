@@ -21,10 +21,10 @@ SPP.⌋, and the passage is quoted as an example under Prāt. ii. 91; iv.
 Surya is eager to obtain all wealth that lies along the sea, Great is the course spread out for him, his eastward and his westward path.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्स॑मु॒द्रमनु॑ श्रि॒तं तत्सि॑षासति॒ सूर्यः॑।  
-अध्वा॑स्य॒ वित॑तो म॒हान्पूर्व॒श्चाप॑रश्च॒ यः ॥
+य᳓त् समुद्र᳓म् अ᳓नु श्रितं᳓ त᳓त् सिषासति सू᳓र्यः ।  
+अ᳓ध्वास्य वि᳓ततो महा᳓न् पू᳓र्वश् चा᳓परश् च यः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

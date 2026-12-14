@@ -23,12 +23,12 @@ properly 91 syllables, one short of a full *vikṛti*.
 Thou, Agni, kind with lights and mental powers, hast up in heaven shone as the Sun, enkindled. The Maruts, sons of Prisni, sang his praises what time the Gods gave Rohita his being. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वम॑ग्ने॒ क्रतु॑भिः के॒तुभि॑र्हि॒तो॒३॒॑र्कः समि॑द्ध॒ उद॑रोचथा दि॒वि।  
-किम॒भ्या᳡र्चन्म॒रुतः॒ पृश्नि॑मातरो॒ यद्रोहि॑त॒मज॑नयन्त दे॒वाः।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+त्व᳓म् अग्ने क्र᳓तुभिः केतु᳓भिर् हितो᳙३ ऽर्कः᳓ स᳓मिद्ध उ᳓द् अरोचथा दिवि᳓ ।  
+कि᳓म् अभ्य् आ᳙र्चन् मरु᳓तः पृ᳓श्निमातरो य᳓द् रो᳓हितम् अ᳓जनयन्त देवाः᳓ ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -38,10 +38,10 @@ from *āśír* 'milk'⌋. He regards the *āu* of *sāupra-* in **a** as simply
 May this our prayer bring strength and goodly offspring. Give, both of you one-minded, strength and riches. Let him with might win fields and victory, Indra! setting beneath his feet the rest, his rivals.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒शीर्ण॒ ऊर्ज॑मु॒त सौ॑प्रजा॒स्त्वं दक्षं॑ धत्तं॒ द्रवि॑णं॒ सचे॑तसौ।  
-जयं॒ क्षेत्रा॑णि॒ सह॑सा॒यमि॑न्द्र कृण्वा॒नो अ॒न्यानध॑रान्त्स॒पत्ना॑न् ॥
+आशी᳓र् ण ऊ᳓र्जम् उत᳓ सौप्रजास्त्वं᳓ द᳓क्षं धत्तं द्र᳓विणं स᳓चेतसौ ।  
+ज᳓यम् क्षे᳓त्राणि स᳓हसाय᳓म् इन्द्र कृण्वानो᳓ अन्या᳓न् अ᳓धरान्त् सप᳓त्नान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

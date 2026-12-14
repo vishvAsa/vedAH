@@ -17,10 +17,10 @@ beings, so let thine etc. etc.
 Even as this mighty Earth supports the moving world that dwells thereon, So may the germ of life be borne in thee that thou mayst bear a son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒यं पृ॑थि॒वी म॒ही दा॒धार॒ विष्ठि॑तं॒ जग॑त्।  
-ए॒वा ते॑ ध्रियतां॒ गर्भो॒ अनु॒ सूतुं॒ सवि॑तवे ॥
+य᳓थेयं᳓ पृथिवी᳓ मही᳓ दाधा᳓र वि᳓ष्ठितं ज᳓गत् ।  
+एवा᳓ ते ध्रियतां ग᳓र्भो अ᳓नु सू᳓तुं स᳓वितवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

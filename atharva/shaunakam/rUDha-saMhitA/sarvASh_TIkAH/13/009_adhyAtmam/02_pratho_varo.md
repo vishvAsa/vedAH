@@ -16,9 +16,9 @@ title = "०२ प्रथो वरो"
 प्रथो॒ वरो॒ व्यचो॑ लो॒क इति॒ त्वोपा॑स्महे व॒यम्। नम॑स्ते॰ । अ॒न्नाद्ये॑न॒॰ ॥५३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रथो॒ वरो॒ व्यचो॑ लो॒क इति॒ त्वोपा॑स्महे व॒यम् ॥
+प्र᳓थो व᳓रो व्य᳓चो लोक᳓ इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

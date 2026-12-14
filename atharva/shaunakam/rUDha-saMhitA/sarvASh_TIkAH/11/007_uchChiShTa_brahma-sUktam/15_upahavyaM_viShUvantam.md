@@ -21,10 +21,10 @@ latter is read by our B.W.O.s.m.D.R.T.; and K. has *-havyàm*.
 The Residue the Father's sire, who bears this universe, supports Vishuvan, Upahavya, and all worship offered secretly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑प॒हव्यं॑ विषू॒वन्तं॒ ये च॑ य॒ज्ञा गुहा॑ हि॒ताः।  
-बिभ॑र्ति भ॒र्ता विश्व॒स्योच्छि॑ष्टो जनि॒तुः पि॒ता ॥
+उपह᳓व्यं विषूव᳓न्तं ये᳓ च यज्ञा᳓ गु᳓हा हिताः᳓ ।  
+बि᳓भर्ति भर्ता᳓ वि᳓श्वस्यो᳓च्छिष्टो जनितुः᳓ पिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

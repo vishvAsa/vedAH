@@ -25,10 +25,10 @@ MB. (i. 8. 7) has the first half-verse, with *kṛtam* for *kṛdhi*.
 Take thou the iron axe and make a pair by marks upon their ears. This sign the Asvins have impressed: let these increase and multiply.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-लोहि॑तेन॒ स्वधि॑तिना मिथु॒नं कर्ण॑योः कृधि।  
-अक॑र्तामश्विना॒ लक्ष्म॒ तद॑स्तु प्र॒जया॑ ब॒हु ॥
+लो᳓हितेन स्व᳓धितिना मिथुनं᳓ क᳓र्णयोः कृधि ।  
+अ᳓कर्ताम् अश्विना ल᳓क्ष्म त᳓द् अस्तु प्रज᳓या बहु᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

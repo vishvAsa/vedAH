@@ -17,10 +17,10 @@ the etc. etc.
 Use spells against the man we hate, against the man who hateth us. Reach thy superior, thou; surpass thine equal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रति॒ तम॒भि च॑र॒ यो ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः।  
-आ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं क्रा॑म ॥
+प्र᳓ति त᳓म् अभि᳓ चर यो᳓ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ।  
+आप्नुहि᳓ श्रे᳓यांसम् अ᳓ति समं᳓ क्राम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

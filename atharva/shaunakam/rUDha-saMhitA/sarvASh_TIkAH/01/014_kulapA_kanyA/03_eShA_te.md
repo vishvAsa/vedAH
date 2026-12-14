@@ -31,10 +31,10 @@ second half.
 Queen of thy race is she, O King: to thee do we deliver her. Long with her kinsfolk may she sit, until her hair be white with age.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षा ते॑ कुल॒पा रा॑ज॒न्तामु॑ ते॒ परि॑ दद्मसि।  
-ज्योक्पि॒तृष्वा॑साता॒ आ शी॒र्ष्णः स॒मोप्या॑त् ॥
+एषा᳓ ते कुलपा᳓ राजन् ता᳓म् उ ते प᳓रि दद्मसि ।  
+ज्यो᳓क् पितृ᳓ष्व् आसाता आ᳓ शीर्ष्णः᳓ शमो᳓प्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -16,9 +16,9 @@ title = "०४ नीलनखेभ्यः स्वाहा"
 The black-clawed ones, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नी॑लन॒खेभ्यः॒ स्वाहा॑ ॥
+नीलनखे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

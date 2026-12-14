@@ -30,10 +30,10 @@ in detail are too inaccurate to be worthy of attention throughout.
 I fix my heart on wise and ancient Agni, the Five Tribes' Lord, in many a place enkindled. We seek him who hath entered all our houses. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेर्म॑न्वे प्रथ॒मस्य॒ प्रचे॑तसः॒ पाञ्च॑जन्यस्य बहु॒धा यमि॒न्धते॑।  
-विशो॑विशः प्रविशि॒वांस॑मीमहे॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+अग्ने᳓र् मन्वे प्रथम᳓स्य प्र᳓चेतसः पा᳓ञ्चजन्यस्य बहुधा᳓ य᳓म् इन्ध᳓ते ।  
+वि᳓शोविशः प्रविशिवां᳓सम् ईमहे स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

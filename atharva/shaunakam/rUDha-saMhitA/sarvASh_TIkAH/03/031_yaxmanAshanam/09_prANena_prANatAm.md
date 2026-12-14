@@ -20,10 +20,10 @@ alternatively to breath.
 Die not. Stay here. Breathe with the breath of those who draw the vital air. I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णेन॑ प्राण॒तां प्राणे॒हैव भ॑व॒ मा मृ॑थाः।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+प्राणे᳓न प्राणतां᳓ प्रा᳓णेहै᳓व᳓ भव मा᳓ मृथाः ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

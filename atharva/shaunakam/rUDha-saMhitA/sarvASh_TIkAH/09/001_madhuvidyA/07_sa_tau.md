@@ -20,10 +20,10 @@ and it puts this verse before our vs. 6.
 He understandeth them, he hath perceived them, her breasts that pour a thousand streams, uninjured. They unreluctantly yield strength and vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स तौ प्र वे॑द॒ स उ॒ तौ चि॑केत॒ याव॑स्याः॒ स्तनौ॑ स॒हस्र॑धारा॒वक्षि॑तौ।  
-ऊर्जं॑ दुहाते॒ अन॑पस्पुरन्तौ ॥
+स᳓ तौ᳓ प्र᳓ वेद स᳓ उ तौ᳓ चिकेत या᳓व् अस्याः स्त᳓नौ सह᳓स्रधाराव् अ᳓क्षितौ ।  
+ऊ᳓र्जं दुहाते अ᳓नपस्फुरन्तौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

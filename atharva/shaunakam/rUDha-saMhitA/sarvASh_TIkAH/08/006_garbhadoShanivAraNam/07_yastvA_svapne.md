@@ -23,10 +23,10 @@ kirīṭinam*. ⌊Cf. RV. x. 162. 5-6 with our vss. 7-8.⌋
 Whoever, in thy brother's shape or father's comes to thee in sleep, Let Baja rout and chase them like eunuchs with woman's head- dress on.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॒ स्वप्ने॑ नि॒पद्य॑ते॒ भ्राता॑ भू॒त्वा पि॒तेव॑ च।  
-ब॒जस्तान्त्स॑हतामि॒तः क्ली॒बरू॑पांस्तिरी॒टिनः॑ ॥
+य᳓स् त्वा स्व᳓प्ने निप᳓द्यते भ्रा᳓ता भूत्वा᳓ पिते᳓व च ।  
+बज᳓स् ता᳓न्त् सहताम् इतः᳓ क्लीब᳓रूपांस् तिरीति᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

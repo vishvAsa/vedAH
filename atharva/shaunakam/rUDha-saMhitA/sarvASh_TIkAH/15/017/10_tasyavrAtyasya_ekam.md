@@ -18,10 +18,10 @@ Except two (D.R.), all the mss. accent *éṣām*.
 That one immortality of theirs is just an oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-एकं॒ तदे॑षाममृत॒त्वमित्याहु॑तिरे॒व ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+ए᳓कं त᳓द् एषाम् अमृतत्व᳓म् इ᳓त्य् आ᳓हुतिर् एव᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

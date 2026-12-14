@@ -21,10 +21,10 @@ in **a**.
 This Plant that hath abundant roots spreads to the place where waters meet. Soother of anger is the name Darbha-grass that springs from earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं यो भूरि॑मूलः समु॒द्रम॑व॒तिष्ठ॑ति।  
-द॒र्भः पृ॑थि॒व्या उत्थि॑तो मन्यु॒शम॑न उच्यते ॥
+अयं᳓ यो᳓ भू᳓रिमूलः समुद्र᳓म् अवति᳓ष्ठति ।  
+दर्भः᳓ पृथिव्या᳓ उ᳓त्थितो मन्युश᳓मन उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ sindhavaḥ*.
 Let the streams flow together, let the winds and birds assembled come. Strengthen this sacrifice of mine, ye singers. I offer up a duly mixt oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संसं॑ स्रवन्तु न॒द्यः१॒॑ सं वाताः॒ सं प॑त॒त्रिणः॑।  
-य॒ज्ञमि॒मं व॑र्धयता गिरः संस्रा॒व्ये᳡ण ह॒विषा॑ जुहोमि ॥
+सं᳓सं स्रवन्तु नद्य᳙१ः सं᳓ वा᳓ताः सं᳓ पतत्रि᳓णः ।  
+यज्ञ᳓म् इमं᳓ वर्धयता गिरः संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

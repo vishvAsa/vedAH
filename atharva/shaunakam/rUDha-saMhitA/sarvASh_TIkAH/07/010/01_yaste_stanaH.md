@@ -28,10 +28,10 @@ renders it by *kuru*.⌋
 That breast of thine, exhaustless and delightful, good to invoke, beneficent, free giver. Wherewith thou feedest all things that are choicest, bring that, Sarasvati, that we may drain it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ स्तनः॑ शश॒युर्यो म॑यो॒भूर्यः सु॑म्न॒युः सु॒हवो॒ यः सु॒दत्रः॑।  
-येन॒ विश्वा॒ पुष्य॑सि॒ वार्या॑णि॒ सर॑स्वति॒ तमि॒ह धात॑वे कः ॥
+य᳓स् ते स्त᳓नः शशयु᳓र् यो᳓ मयोभू᳓र् यः᳓ सुम्नयुः᳓ सुह᳓वो यः᳓ सुद᳓त्रः ।  
+ये᳓न वि᳓श्वा पु᳓ष्यसि वा᳓र्याणि स᳓रस्वति त᳓म् इह᳓ धा᳓तवे कः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

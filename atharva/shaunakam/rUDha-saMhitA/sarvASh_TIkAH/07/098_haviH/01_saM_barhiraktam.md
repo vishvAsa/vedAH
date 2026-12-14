@@ -26,10 +26,10 @@ lacks three syllables in its second half.
 Balmed is the Grass with butter and libation, with Indra. gracious Lord, and with the Maruts. Hail! let the sacrifice go forth anointed to Indra with the Gods and Visve Devas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं ब॒र्हिर॒क्तं ह॒विषा॑ घृ॒तेन॒ समिन्द्रे॑ण॒ वसु॑ना॒ सं म॒रुद्भिः॑।  
-सं दे॒वैर्वि॒श्वदे॑वेभिर॒क्तमिन्द्रं॑ गछतु ह॒विः स्वाहा॑ ॥
+सं᳓ बर्हि᳓र् अक्तं᳓ हवि᳓षा घृते᳓न स᳓म् इ᳓न्द्रेण व᳓सुना सं᳓ मरु᳓द्भिः ।  
+सं᳓ देवै᳓र् विश्व᳓देवेभिर् अक्त᳓म् इ᳓न्द्रं गछतु हविः᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

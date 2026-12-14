@@ -23,9 +23,9 @@ Ppp. omits the second clause of vs. 7, and reads *pari-* for *upa-* in
 What they spread upon the floor is just Sacrificial Grass.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदु॑पस्तृ॒णन्ति॑ ब॒र्हिरे॒व तत् ॥
+य᳓द् उपस्तृण᳓न्ति बर्हि᳓र् एव᳓ त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

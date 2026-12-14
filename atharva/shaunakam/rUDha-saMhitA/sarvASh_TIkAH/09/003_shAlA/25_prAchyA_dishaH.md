@@ -19,9 +19,9 @@ similar order in the following vss.⌋
 Now from the east side of the house to the Great Power be homage paid! Hail to the Gods whose due is Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राच्या॑ दि॒शः शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्ये᳡भ्यः ॥
+प्रा᳓च्या दिशः᳓ शा᳓लाया न᳓मो महिम्ने᳓ स्वा᳓हा देवे᳓भ्यः स्वाह्ये᳙भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

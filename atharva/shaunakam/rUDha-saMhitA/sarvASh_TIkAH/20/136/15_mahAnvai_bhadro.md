@@ -8,10 +8,10 @@ title = "१५ महान्वै भद्रो"
 Magna certe et bona est Aegle Marmelos. Bona est magna Ficus Glomerata. Magnus vir ubique opprimit. Bona est magni viri fututio.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हान्वै॑ भ॒द्रो बि॒ल्वो म॒हान्भ॑द्र उदु॒म्बरः॑।  
-म॒हाँ अ॑भि॒क्त बा॑धते मह॒तः सा॑धु खो॒दन॑म् ॥
+महा᳓न् वै भद्रो᳓ बिल्वो᳓ महा᳓न् भद्र उदुम्ब᳓रः ।  
+महाँ᳓ अभिक्त᳓ बाधते महतः᳓ साधु खोद᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

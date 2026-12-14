@@ -21,10 +21,10 @@ explains by *vākyam*, and that in his **d** by *praṣṭāram.*
 Indra, defeat the speech of him who meets us with hostility. Comfort us with thy power and might. Make me superior in debate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒ प्राशं॒ त्वं ज॑हि॒ यो न॑ इन्द्राभि॒दास॑ति।  
-अधि॑ नो ब्रूहि॒ शक्ति॑भिः प्रा॒शि मामुत्त॑रं कृधि ॥
+त᳓स्य प्रा᳓शं त्वं᳓ जहि यो᳓ न इन्द्राभिदा᳓सति ।  
+अ᳓धि नो ब्रूहि श᳓क्तिभिः प्राशि᳓ मा᳓म् उ᳓त्तरं कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

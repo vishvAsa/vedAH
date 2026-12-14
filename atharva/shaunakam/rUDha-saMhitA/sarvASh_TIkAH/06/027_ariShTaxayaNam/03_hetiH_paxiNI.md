@@ -24,10 +24,10 @@ spoils the meter of **c**, but the Anukr. does not heed this.
 Let not the arrow that hath wings distract us. Beside the fire- place, on the hearth it settles. May it bring welfare to our men and cattle: here let the Dove, ye Gods, forbear to harm us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हे॒तिः प॒क्षिणी॒ न द॑भात्य॒स्माना॒ष्ट्री प॒दं कृ॑णुते अग्नि॒धाने॑।  
-शि॒वो गोभ्य॑ उ॒त पुरु॑षेभ्यो नो अस्तु॒ मा नो॑ देवा इ॒ह हिं॑सीत्क॒पोतः॑ ॥
+हेतिः᳓ पक्षि᳓णी न᳓ दभात्य् अस्मा᳓न् आष्ट्री᳓ पदं᳓ कृणुते अग्निधा᳓ने ।  
+शिवो᳓ गो᳓भ्य उत᳓ पु᳓रुषेभ्यो नो अस्तु मा᳓ नो देवा इह᳓ हिंसीत् कपो᳓त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ gṛhādinirmāṇārthaṁ loke*.
 Cleave through. O Darbha, Amulet, my foes', mine adversaries'. heart. Rise thou and batter down their heads like growth that coverethl the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भि॒न्द्धि द॑र्भ स॒पत्ना॑नां॒ हृद॑यं द्विष॒तां म॑णे।  
-उ॒द्यन्त्वच॑मिव॒ भूम्याः॒ शिर॑ ए॒षां वि पा॑तय ॥
+भिन्द्धि᳓ दर्भ सप᳓त्नानां हृ᳓दयः द्विषतां᳓ मणे ।  
+उद्य᳓न् त्व᳓चम् इव भू᳓म्याः शि᳓र एषां᳓ वि᳓ पातय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

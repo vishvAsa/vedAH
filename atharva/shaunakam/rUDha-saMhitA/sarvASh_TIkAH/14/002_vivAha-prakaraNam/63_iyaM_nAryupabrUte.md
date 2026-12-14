@@ -35,10 +35,10 @@ notes.⌋
 This woman utters wish and prayer, as down she casts the husks of corn: Long live my lord and master! yea, a hundred autumns let him live!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं नार्युप॑ब्रूते॒ पूल्या॑न्यावपन्ति॒का।  
-दी॒र्घायु॑रस्तु मे॒ पति॒र्जीवा॑ति श॒रदः॑ श॒तम्॥
+इयं᳓ ना᳓र्य् उ᳓प ब्रूते पू᳓ल्यान्य् आवपन्तिका᳓ ।  
+दीर्घा᳓युर् अस्तु मे प᳓तिर् जी᳓वाति शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

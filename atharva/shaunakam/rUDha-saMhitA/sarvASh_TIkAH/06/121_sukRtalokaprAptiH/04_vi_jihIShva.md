@@ -24,10 +24,10 @@ the contraction *yonye ’va* in **c**. \*⌊In **c**, *yónes* for
 Open thyself, make room: from bonds thou shalt release the prisoner. Freed, like an infant newly born, dwell in all pathways where thou wilt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि जि॑हीष्व लो॒कं कृ॑णु ब॒न्धान्मु॑ञ्चासि॒ बद्ध॑कम्।  
-योन्या॑ इव॒ प्रच्यु॑तो॒ गर्भः॑ प॒थः सर्वाँ॒ अनु॑ क्षिय ॥
+वि᳓ जिहीष्व लोक᳓म् कृणु बन्धा᳓न् मुञ्चासि ब᳓द्धकम् ।  
+यो᳓न्या इव प्र᳓च्युतो ग᳓र्भः पथः᳓ स᳓र्वाँ अ᳓नु क्षिय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

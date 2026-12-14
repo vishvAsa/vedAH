@@ -28,10 +28,10 @@ that case (? 79. 32) the ceremony is called *brāhmya* instead of
 Let prayer he offered up before and after, prayer in the middle, lastly, all around her. Reaching the Gods' inviolable castle shine in thy lord's world gentle and auspicious.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्माप॑रंयु॒ज्यतां॒ ब्रह्म॒ पूर्वं॒ ब्रह्मा॑न्त॒तो म॑ध्य॒तो ब्रह्म॑ स॒र्वतः॑।  
-अ॑नाव्या॒धां दे॑वपु॒रां प्र॒पद्य॑ शि॒वा स्यो॒ना प॑तिलो॒के वि रा॑ज ॥
+ब्र᳓ह्मा᳓परं युज्य᳓तां ब्र᳓ह्म पू᳓र्वं ब्र᳓ह्मान्ततो᳓ मध्यतो᳓ ब्र᳓ह्म सर्व᳓तः ।  
+अनाव्याधां᳓ देवपुरां᳓ प्रप᳓द्य शिवा᳓ स्योना᳓ पतिलोके᳓ वि᳓ राज ॥
 </details>
 
 <details><summary>पदपाठः</summary>

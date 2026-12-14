@@ -31,10 +31,10 @@ alone; and both follow it with *yuñjānā́ḥ svàr* (TS., of course, *súvar*
 She who was fourth was made by Agni, Soma, and Rishis as. they formed both halves of worship, Gayatri, Trishtup, Jagati, Anushtup, Brihadarki lightening the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नीषोमा॑वदधु॒र्या तु॒रीयासी॑द्य॒ज्ञस्य॑ प॒क्षावृष॑यः क॒ल्पय॑न्तः।  
-गा॑य॒त्रीं त्रि॒ष्टुभं॒ जग॑तीमनु॒ष्टुभं॑ बृहद॒र्कीं यज॑मानाय॒ स्व᳡रा॒भर॑न्तीम् ॥
+अग्नी᳓षो᳓माव् अदधुर् या᳓ तुरी᳓या᳓सीद् यज्ञ᳓स्य पक्षा᳓व् ऋ᳓षयः कल्प᳓यन्तः ।  
+गायत्रीं᳓ त्रिष्टु᳓भं ज᳓गतीम् अनुष्टु᳓भं बृहदर्कीं᳓ य᳓जमानाय स्व᳙र् आभ᳓रन्तीम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

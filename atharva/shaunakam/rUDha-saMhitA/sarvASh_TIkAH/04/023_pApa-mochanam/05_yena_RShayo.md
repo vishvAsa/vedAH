@@ -22,10 +22,10 @@ gives *uddyotayan;* a few of the mss. (including our Bp.K.) have
 With whom as friend the Rishis gave their power new splendour, with whom they kept aloof the Asuras' devices, Agni, with whom Indra subdued the Panis. May he deliver us. from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॒ ऋष॑यो ब॒लमद्यो॑तयन्यु॒जा येनासु॑राणा॒मयु॑वन्त मा॒याः।  
-येना॒ग्निना॑ प॒णीनिन्द्रो॑ जि॒गाय॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+ये᳓न ऋ᳓षयो बल᳓म् अ᳓द्योतयन् युजा᳓ ये᳓ना᳓सुराणाम् अ᳓युवन्त मायाः᳓ ।  
+ये᳓नाग्नि᳓ना पणी᳓न् इ᳓न्द्रो जिगा᳓य स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

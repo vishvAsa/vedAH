@@ -16,9 +16,9 @@ cattle doth he become the dear abode who knoweth thus.
 He who, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑हव॒नीय॑स्य च॒वै स गार्ह॑पत्यस्य च दक्षिणा॒ग्नेश्च॑ य॒ज्ञस्य॑ च॒ यज॑मानस्य च पशू॒नां च॑प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ॥
+आहवनी᳓यस्य च वै᳓ स᳓ गा᳓र्हपत्यस्य च दक्षिणाग्ने᳓श् च यज्ञ᳓स्य च य᳓जमानस्य च पशूनां᳓ च प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

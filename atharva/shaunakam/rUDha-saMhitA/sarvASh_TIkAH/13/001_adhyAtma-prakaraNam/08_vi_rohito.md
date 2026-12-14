@@ -23,10 +23,10 @@ Ppp. combines in **a** *-to ‘mṛśat*, and reads in **b** *samākṛṇvāna�
 Arranging shoots, springs, Rohita considered this Universe in all its forms and phases. May he, gone up to heaven with mighty glory, anoint thy sov- ranty with milk and fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि रोहि॑तो अमृशद्वि॒श्वरू॑पं समाकुर्वा॒णः प्र॒रुहो॒ रुह॑श्च।  
-दिवं॑ रू॒ढ्वा म॑ह॒ता म॑हि॒म्ना सं ते॑ रा॒ष्ट्रम॑नक्तु॒ पय॑सा घृ॒तेन॑ ॥
+वि᳓ रो᳓हितो अमृशद् विश्व᳓रूपं समाकुर्वाणः᳓ प्ररु᳓हो रु᳓हश् च ।  
+दि᳓वं रूढ्वा᳓ महता᳓ महिम्ना᳓ सं᳓ ते राष्ट्र᳓म् अनक्तु प᳓यसा घृते᳓न ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

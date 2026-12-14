@@ -35,10 +35,10 @@ above.⌋
 Rise and go hence, Visvavasu: with reverence we worship thee. Steal to her sister dwelling with her father: this is the share-- mark this--of old assigned thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठे॒तोवि॑श्वावसो॒ नम॑सेडामहे त्वा।  
-जा॒मिमि॑च्छ पितृ॒षदं॒ न्य᳡क्तां॒ स ते॑ भा॒गोज॒नुषा॒ तस्य॑ विद्धि ॥
+उ᳓त् तिष्ठेतो᳓ विश्वावसो न᳓मसेडामहे त्वा ।  
+जामि᳓म् इछ पितृष᳓दं न्य᳙क्तां स᳓ ते भागो᳓ जनु᳓षा त᳓स्य विद्धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

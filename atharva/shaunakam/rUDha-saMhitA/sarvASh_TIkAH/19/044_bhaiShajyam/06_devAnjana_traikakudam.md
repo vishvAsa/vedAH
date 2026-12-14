@@ -30,10 +30,10 @@ Ppp. reads corruptly *bāhyaṁ parvatyā*.
 Gods' Ointment from the Three Peaked Hill, preserve thou me on every side. No plants of earth surpass thee, none from mountain or from cultured ground.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देवा॑ञ्जन॒ त्रैक॑कुदं॒ परि॑ मा पाहि वि॒श्वतः॑।  
-न त्वा॑ तर॒न्त्योष॑धयो॒ बाह्याः॑ पर्व॒तीया॑ उ॒त ॥
+दे᳓वाञ्जन त्रै᳓ककुद प᳓रि मा पाहि विश्व᳓तः ।  
+न᳓ त्वा तरन्त्य् ओ᳓षधयो बा᳓ह्याः पर्वती᳓या उत᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

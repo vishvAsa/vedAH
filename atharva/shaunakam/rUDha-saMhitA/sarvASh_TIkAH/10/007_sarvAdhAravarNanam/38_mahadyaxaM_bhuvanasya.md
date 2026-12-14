@@ -29,10 +29,10 @@ see introduction.⌋
 Absorbed in Fervour, is the mighty Being, in the world's centre, on the waters' surface. To him the Deities, one and all betake them. So stand the tree- trunk with the branches round it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हद्य॒क्षं भुव॑नस्य॒ मध्ये॒ तप॑सि क्रा॒न्तं स॑लि॒लस्य॑ पृ॒ष्ठे।  
-तस्मि॑न्छ्रयन्ते॒ य उ॒ के च॑ दे॒वा वृ॒क्षस्य॒ स्कन्धः॑ प॒रित॑ इव॒ शाखाः॑ ॥
+मह᳓द् यक्षं᳓ भु᳓वनस्य म᳓ध्ये त᳓पसि क्रान्तं᳓ सलिल᳓स्य पृष्ठे᳓ ।  
+त᳓स्मिन् छ्रयन्ते य᳓ उ के᳓ च देवा᳓ वृक्ष᳓स्य स्क᳓न्धः परि᳓त इव शा᳓खाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

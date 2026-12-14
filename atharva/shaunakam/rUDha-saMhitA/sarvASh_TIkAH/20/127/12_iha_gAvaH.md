@@ -8,10 +8,10 @@ title = "१२ इह गावः"
 Here, cows! increase and multiply, here ye, O horses, here, O men. Here, with a thousand rich rewards, doth Pushan also seat him- self.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ह गावः॒ प्र जा॑यध्वमि॒हाश्वा इ॒ह पूरु॑षाः।  
-इ॒हो स॒हस्र॑दक्षि॒णोपि॑ पू॒षा नि षी॑दति ॥
+इह᳓ गा᳓वः प्र᳓ जायध्वम् इहा᳓श्वा᳓ इह᳓ पू᳓रुषाः ।  
+इहो᳓ सह᳓स्रदक्षिणो᳓पि पूषा᳓ नि᳓ षीदति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

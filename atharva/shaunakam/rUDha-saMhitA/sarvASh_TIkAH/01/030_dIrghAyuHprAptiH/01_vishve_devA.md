@@ -21,10 +21,10 @@ xxxiv. 456.⌋
 Guard and protect this man, all Gods and Vasus. Over him keep- ye watch and ward, Adityas. Let not death reach him from the hands of brothers from hands of aliens, or of human beings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्वे॑ देवा॒ वस॑वो॒ रक्ष॑ते॒ममु॒तादि॒त्या जा॑गृ॒त यू॒यम॒स्मिन्।  
-मेमं सना॑भिरु॒त वान्यना॑भि॒र्मेमं प्राप॒त्पौरु॑षेयो व॒धो यः ॥
+वि᳓श्वे देवा व᳓सवो र᳓क्षतेम᳓म् उता᳓दित्या᳓ जागृत᳓ यूय᳓म् अस्मि᳓न् ।  
+मे᳓मं᳓ स᳓नाभिर् उत᳓ वा᳓न्य᳓नाभिर् मे᳓मं᳓ प्रा᳓पत् पौ᳓रुषेयो वधो᳓ यः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

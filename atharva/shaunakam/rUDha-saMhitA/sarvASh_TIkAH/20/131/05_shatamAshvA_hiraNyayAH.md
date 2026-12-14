@@ -9,12 +9,12 @@ A hundred golden steeds hath he, a hundred chariots wrought of gold.
 A hundred bits of golden bronze, a hundred golden necklaces.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तमा॒श्वा हि॑र॒ण्ययाः॑।  
-श॒तं र॒थ्या हि॑र॒ण्ययाः॑।  
-श॒तं कु॒था हि॑र॒ण्ययाः॑।  
-श॒तं नि॒ष्का हि॑र॒ण्ययाः॑ ॥
+शत᳓माश्वा᳓ हिरण्य᳓याः ।  
+शतं᳓ रथ्या᳓ हिरण्य᳓याः ।  
+शतं᳓ कुथा᳓ हिरण्य᳓याः ।  
+शतं᳓ निष्का᳓ हिरण्य᳓याः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

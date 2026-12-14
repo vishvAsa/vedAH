@@ -17,9 +17,9 @@ thus.
 To that Deity the sacrifice of him who has this knowledge is acceptable.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्यस्यै॒वंवि॒द्वान्व्रात्योऽप॑रिमिता॒ रात्री॒रति॑थिर्गृ॒हे वस॑ति॥
+त᳓द् य᳓स्यैवं᳓ विद्वा᳓न् व्रा᳓त्यो᳓ ऽपरिमिता रा᳓त्रीर् अ᳓तिथिर् गृहे᳓ व᳓सति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

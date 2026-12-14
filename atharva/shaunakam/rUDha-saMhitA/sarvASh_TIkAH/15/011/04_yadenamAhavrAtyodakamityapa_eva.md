@@ -28,9 +28,9 @@ bearing some similarity to this.⌋
 When he says to him, Here is water, he secures thereby water for himself.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदे॑न॒माह॑व्रात्योद॒कमित्य॒प ए॒व तेनाव॑ रुन्द्धे ॥
+य᳓द् एनम् आ᳓ह व्रात्योदक᳓म् इ᳓त्य् अप᳓ एव᳓ ते᳓ना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

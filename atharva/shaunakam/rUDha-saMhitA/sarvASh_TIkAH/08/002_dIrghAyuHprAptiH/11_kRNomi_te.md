@@ -20,10 +20,10 @@ Ppp. reads in **b** *jarāmṛtyum*, and, in **d**, *caratā ”rān* (i.e.
 I give thee both the acts of breath, health, lengthened life, and death by age. All Yama's messengers who roam around, sent by Vaivasvata, I chase away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒णोमि॑ ते प्राणापा॒नौ ज॒रां मृ॒त्युं दी॒र्घमायुः॑ स्व॒स्ति।  
-वै॑वस्व॒तेन॒ प्रहि॑तान्यमदू॒तांश्च॑र॒तोऽप॑ सेधामि॒ सर्वा॑न् ॥
+कृणो᳓मि ते प्राणापानौ᳓ जरां᳓ मृत्युं᳓ दीर्घ᳓म् आ᳓युः स्वस्ति᳓ ।  
+वैवस्वते᳓न प्र᳓हितान् यमदूतां᳓श् चरतो᳓ ऽप सेधामि स᳓र्वान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

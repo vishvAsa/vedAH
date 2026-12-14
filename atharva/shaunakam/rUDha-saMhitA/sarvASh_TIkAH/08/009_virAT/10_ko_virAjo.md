@@ -23,10 +23,10 @@ opposite sexes.
 Who hath perceived Viraj's duplication, perceived her seasons and her rule and practice? Who knows her steps, how oft, how far extended, who knows her home and number of her dawnings?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को वि॒राजो॑ मिथुन॒त्वं प्र वे॑द॒ क ऋ॒तून्क उ॒ कल्प॑मस्याः।  
-क्रमा॒न्को अ॑स्याः कति॒धा विदु॑ग्धा॒न्को अ॑स्या॒ धाम॑ कति॒धा व्यु᳡ष्टीः ॥
+को᳓ विरा᳓जो मिथुनत्वं᳓ प्र᳓ वेद क᳓ ऋतू᳓न् क᳓ उ क᳓ल्पम् अस्याः ।  
+क्र᳓मान् को᳓ अस्याः कतिधा᳓ वि᳓दुग्धान् को᳓ अस्या धा᳓म कतिधा᳓ व्यु᳙ष्टीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

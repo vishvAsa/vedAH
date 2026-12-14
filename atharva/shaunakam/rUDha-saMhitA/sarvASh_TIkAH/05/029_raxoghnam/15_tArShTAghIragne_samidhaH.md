@@ -20,10 +20,10 @@ anywhere; the *pada*-text reads *tārṣṭa॰aghī́h*.
 Accept, O Agni, with thy flame the billets of Tarshtagha wood. Let the flesh-eater who would take the flesh of this man lose his form.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ता॑र्ष्टा॒घीर॑ग्ने स॒मिधः॒ प्रति॑ गृह्णाह्य॒र्चिषा॑।  
-जहा॑तु क्र॒व्याद्रू॒पं यो अ॑स्य मां॒सं जिही॑र्षति ॥
+तार्ष्टाघी᳓र् अग्ने समि᳓धः प्र᳓ति गृह्णाह्य् अर्चि᳓षा ।  
+ज᳓हातु क्रव्या᳓द् रूपं᳓ यो᳓ अस्य मांसं᳓ जि᳓हीर्षति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

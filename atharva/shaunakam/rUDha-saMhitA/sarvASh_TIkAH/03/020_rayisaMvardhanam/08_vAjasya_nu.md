@@ -38,10 +38,10 @@ this verse and the next; it reads at the end of **c** *prajānāṁ*. Pāda
 Now have we reached the ordering of power, and all these worlds of life are held within it. Let him who knows urge e'en the churl to bounty Give wealth. to us with all good men about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाज॑स्य॒ नु प्र॑स॒वे सं ब॑भूविमे॒मा च॒ विश्वा॒ भुव॑नानि अ॒न्तः।  
-उ॒तादि॑त्सन्तं दापयतु प्रजा॒नन्र॒यिं च॑ नः॒ सर्व॑वीरं॒ नि य॑च्छ ॥
+वा᳓जस्य नु᳓ प्रसवे᳓ सं᳓ बभूविमेमा᳓ च वि᳓श्वा भु᳓वनानि अन्तः᳓ ।  
+उता᳓दित्सन्तं दापयतु प्रजान᳓न् रयिं᳓ च नः स᳓र्ववीरं नि᳓ यछ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

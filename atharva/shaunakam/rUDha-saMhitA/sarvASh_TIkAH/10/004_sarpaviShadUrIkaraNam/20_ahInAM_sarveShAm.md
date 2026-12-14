@@ -17,10 +17,10 @@ the cross-lined ones, crushed down the *pṛ́dākus*.
 Let the floods hurry on and bear the poison of all snakes afar. Tiraschirajis have been slain and vipers crushed and brayed to bits.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अही॑नां॒ सर्वे॑षां वि॒षं परा॑ वहन्तु सिन्धवः।  
-ह॒तास्तिर॑श्चिराजयो॒ निपि॑ष्टासः॒ पृदा॑कवः ॥
+अ᳓हीनां स᳓र्वेषां विषं᳓ प᳓रा वहन्तु सिन्धवः ।  
+हता᳓स् ति᳓रश्चिराजयो नि᳓पिष्टासः पृ᳓दाकवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

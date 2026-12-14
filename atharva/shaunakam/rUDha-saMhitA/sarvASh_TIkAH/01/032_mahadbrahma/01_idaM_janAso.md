@@ -26,10 +26,10 @@ prandnti, see Prāt. iv. 57.⌋
 Ye people, hear and mark this well: he will pronounce a mighty prayer: That which gives breathing to the Plants is not on earth nor in, the heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं ज॒नासो॑ वि॒दथ॑ म॒हद्ब्रह्म॑ वदिष्यति।  
-न तत्पृ॑थि॒व्यां नो॑ दि॒वि येन॑ प्रा॒णन्ति॑ वी॒रुधः॑ ॥
+इदं᳓ जना᳓सो विद᳓थ मह᳓द् ब्र᳓ह्म वदिष्यति ।  
+न᳓ त᳓त् पृथिव्यां᳓ नो दिवि᳓ ये᳓न प्राण᳓न्ति वीरु᳓धः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

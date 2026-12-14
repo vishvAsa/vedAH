@@ -23,11 +23,11 @@ muṭmuṭāḥ;* he explains *ayāśavas* by *ayo vāyur vāyuvad āśugāmina�
 Those who have retroverted toes, and heels and faces in the front, Khalajas, Sakadhumajas, Urundas, all the Matmatas, impotent Kumbhamushkas, these, Drive thou, O Brahmanaspati, far from this girl with vigilance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येषां॑ प॒श्चात्प्रप॑दानि पु॒रः पार्ष्णीः॑ पु॒रो मुखा॑।  
-ख॑ल॒जाः श॑कधूम॒जा उरु॑ण्डा॒ ये च॑ मट्म॒टाः कु॒म्भमु॑ष्का अया॒शवः॑।  
-तान॒स्या ब्र॑ह्मणस्पते प्रतीबो॒धेन॑ नाशय ॥
+ये᳓षाम् पश्चा᳓त् प्र᳓पदानि पुरः᳓ पा᳓र्ष्णीः पुरो᳓ मु᳓खा ।  
+खलजाः᳓ शकधूमजा᳓ उ᳓रुण्डा ये᳓ च मट्मटाः᳓ कुम्भ᳓मुष्का अयाश᳓वः ।  
+ता᳓न् अस्या᳓ ब्रह्मणस् पते प्रतीबोधे᳓न नाशय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

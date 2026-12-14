@@ -8,10 +8,10 @@ title = "०३ अलाबूनि पृषातकान्यश्वत
 Crunch! it is trodden on. A cow's hoof.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अला॑बूनि पृ॒षात॑का॒न्यश्व॑त्थ॒पला॑शम्।  
-पिपी॑लिका॒वट॒श्वसो॑ वि॒द्युत्स्वाप॑र्णश॒फो गोश॒फो जरित॒रोथामो॑ दै॒व ॥
+अ᳓लाबूनि पृषा᳓तकान्य᳓श्वत्थप᳓लाशम् ।  
+पि᳓पीलिकाव᳓तश्व᳓सो विद्यु᳓त्स्वा᳓पर्णशफो᳓ गो᳓शफो᳓ ज᳓रि᳓तरो᳓था᳓मो दैव᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

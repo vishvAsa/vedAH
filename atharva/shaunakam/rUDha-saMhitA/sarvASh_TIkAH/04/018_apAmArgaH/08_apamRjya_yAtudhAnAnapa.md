@@ -20,10 +20,10 @@ allows it its own proper sense.
 Sweep thou away the sorcerers, all stingy fiendish hags away. All this, O Apamarga, with thine aid we wipe away from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प॒मृज्य॑ यातु॒धाना॒नप॒ सर्वा॑ अरा॒य्यः॑।  
-अपा॑मार्ग॒ त्वया॑ व॒यं सर्वं॒ तदप॑ मृज्महे ॥
+अपमृ᳓ज्य यातुधा᳓नान् अ᳓प स᳓र्वा अराय्यः᳙ ।  
+अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द् अ᳓प मृज्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

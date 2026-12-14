@@ -22,10 +22,10 @@ svā́nām átho rājann utt-*. The comm. explains *uttarā́vantam* by
 I join in league with thee victorious Indra, with whom men conquer and are ne'er defeated. He shall make thee the folk's sole lord and leader, shall make thee highest of all human rulers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒नज्मि॑ त उत्त॒राव॑न्त॒मिन्द्रं॒ येन॒ जय॑न्ति॒ न प॑रा॒जय॑न्ते।  
-यस्त्वा॒ कर॑देकवृ॒षं जना॑नामु॒त राज्ञा॑मुत्त॒मं मा॑न॒वाना॑म् ॥
+युन᳓ज्मि त उत्तरा᳓वन्तम् इ᳓न्द्रं ये᳓न ज᳓यन्ति न᳓ पराज᳓यन्ते ।  
+य᳓स् त्वा क᳓रद् एकवृषं᳓ ज᳓नानाम् उत᳓ रा᳓ज्ञाम् उत्तमं᳓ मानवा᳓नाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

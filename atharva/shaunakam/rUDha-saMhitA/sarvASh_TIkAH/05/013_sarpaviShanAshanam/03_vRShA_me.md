@@ -25,10 +25,10 @@ verse *prasarjanī*.
 Strong is my cry like thunder with the rainy cloud: with power- ful incantation let thy strength be stayed. I, with the men to aid, have seized that juice of his; as light from out the gloom, let Surya rise on high
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषा॑ मे॒ रवो॒ नभ॑सा॒ न त॑न्य॒तुरु॒ग्रेण॑ ते॒ वच॑सा बाध॒ आदु॑ ते।  
-अ॒हं तम॑स्य॒ नृभि॑रग्रभं॒ रसं॒ तम॑स इव॒ ज्योति॒रुदे॑तु॒ सूर्यः॑ ॥
+वृ᳓षा मे र᳓वो न᳓भसा न᳓ तन्यतु᳓र् उग्रे᳓ण ते व᳓चसा बाध आ᳓द् उ ते ।  
+अहं᳓ त᳓म् अस्य नृ᳓भिर् अग्रभम् र᳓सं त᳓मस इव ज्यो᳓तिर् उ᳓द् एतु सू᳓र्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

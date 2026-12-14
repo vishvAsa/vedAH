@@ -16,11 +16,11 @@ title = "०४ विषासहिंसहमानं सासहानम
 Vanquishing, etc. Indra by name, adorable, I call: may cattle hold me dear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑षास॒हिंसह॑मानं सासहा॒नं सही॑यांसम्।  
-सह॑मानं सहो॒जितं॑ स्व॒र्जितं॑ गो॒जितं॑संधना॒जित॑म्।  
-ईड्यं॒ नाम॑ ह्व॒ इन्द्रं॑ प्रि॒यः प॑शू॒नां भू॑यासम् ॥
+विषासहिं᳓ स᳓हमानं सासहानं᳓ स᳓हीयांसम् ।  
+स᳓हमानं सहोजि᳓तं स्वर्जि᳓तं गोजि᳓तं संधनाजि᳓तम् ।  
+ई᳓ड्यं ना᳓म ह्व इ᳓न्द्रम् प्रियः᳓ पशूनां᳓ भूयासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

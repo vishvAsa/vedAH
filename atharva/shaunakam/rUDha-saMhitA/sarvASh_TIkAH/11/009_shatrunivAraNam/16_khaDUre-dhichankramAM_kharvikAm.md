@@ -24,10 +24,10 @@ the following verse. ⌊Pada **e** = 10. 1 **c**.⌋
 The fiend who creeps upon the sword, maimed, dwelling where Lthe wounded lie, The misty shapes that lurk concealed, Gandharvas and Apsara- ses, demons, and snakes and Other Folk;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ख॒डूरे॑ऽधिचङ्क्र॒मां खर्वि॑कां खर्ववा॒सिनी॑म्।  
-य उ॑दा॒रा अ॒न्तर्हि॑ता गन्धर्वाप्स॒रस॑श्च॒ ये स॒र्पा इ॑तरज॒ना रक्षां॑सि ॥
+खदू᳓रे ऽधिचङ्क्रमां᳓ ख᳓र्विकां खर्ववासि᳓नीम् ।  
+य᳓ उदारा᳓ अन्त᳓र्हिता गन्धर्वाप्सर᳓सश् च ये᳓ सर्पा᳓ इतरजना᳓ र᳓क्षांसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

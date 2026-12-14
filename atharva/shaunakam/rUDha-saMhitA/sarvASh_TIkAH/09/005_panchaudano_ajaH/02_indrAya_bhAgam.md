@@ -21,10 +21,10 @@ sūriḥ;* and, for **d**, *ariṣṭā vīrā yajamānāś ca sarve*.
 I bring thee hither as a share for Indra; prince, at this sacrifice,. for him who worships. Grasp firmly from behind all those who hate us: so let the sacri- ficer's men be sinless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑य भा॒गं परि॑ त्वा नयाम्य॒स्मिन्य॒ज्ञे यज॑मानाय सू॒रिम्।  
-ये नो॑ द्वि॒षन्त्यनु॒ तान्र॑भ॒स्वाना॑गसो॒ यज॑मानस्य वी॒राः ॥
+इ᳓न्द्राय भागं᳓ प᳓रि त्वा नयाम्य् अस्मि᳓न् यज्ञे᳓ य᳓जमानाय सूरि᳓म् ।  
+ये᳓ नो द्विष᳓न्त्य् अ᳓नु ता᳓न् रभस्वा᳓नागसो य᳓जमानस्य वीराः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,10 +8,10 @@ title = "१० देवा ददत्वासुरम्"
 The Gods shall give the precious boon: let it be pleasant to your hearts. Let it be with you every day: accept our offerings in return.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देवा॑ दद॒त्वासु॑रं॒ तद्वो॑ अस्तु॒ सुचे॑तनम्।  
-युष्माँ॑ अस्तु॒ दिवे॑दिवे प्र॒त्येव॑ गृभायत ॥
+दे᳓वा ददत्वा᳓सुरं त᳓द् वो अस्तु सु᳓चेतनम् ।  
+यु᳓ष्माँ अस्तु दि᳓वेदिवे प्रत्ये᳓व गृभायत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

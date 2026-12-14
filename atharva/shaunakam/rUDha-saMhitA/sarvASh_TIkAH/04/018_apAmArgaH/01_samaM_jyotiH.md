@@ -30,10 +30,10 @@ the *ṛ*-sign has dropped out from under the *k*-sign in this word.
 The moonlight equalleth the sun, night is the rival of the day. I make effectual power my help: let magic arts be impotent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒मं ज्योतिः॒ सूर्ये॒णाह्ना॒ रात्री॑ स॒माव॑ती।  
-कृ॑णोमि स॒त्यमू॒तये॑ऽर॒साः स॑न्तु॒ कृत्व॑रीः ॥
+समं᳓ ज्यो᳓तिः सू᳓र्येणा᳓ह्ना रा᳓त्री समा᳓वती ।  
+कृणोमि सत्य᳓म् ऊत᳓ये ऽरसाः᳓ सन्तु कृ᳓त्वरीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

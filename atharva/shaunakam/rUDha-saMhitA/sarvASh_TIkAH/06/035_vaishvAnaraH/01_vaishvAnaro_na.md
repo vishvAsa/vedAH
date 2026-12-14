@@ -29,10 +29,10 @@ Forth from the distance far away Vaisvanara come to succour us! Agni approach ou
 To aid us let Vaisvânara come from the distance far away: Come Agni, to our eulogies!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रो न॑ ऊ॒तय॒ आ प्र या॑तु परा॒वतः॑।  
-अ॒ग्निर्नः॑ सुष्टु॒तीरुप॑ ॥
+वैश्वानरो᳓ न ऊत᳓य आ᳓ प्र᳓ यातु पराव᳓तः ।  
+अग्नि᳓र् नः सुष्टुती᳓र् उ᳓प ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

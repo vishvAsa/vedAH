@@ -26,10 +26,10 @@ Anukr.
 Inflate thee with his vital breath who hathes us and whom we detest. May we grow rich in steeds and kine, in children, cattle, houses, wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॑३ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तस्य॒ त्वं प्रा॒णेना प्या॑यस्व।  
-आ व॒यं प्या॑सिषीमहि॒ गोभि॒रश्वैः॑ प्र॒जया॑ प॒शुभि॑र्गृ॒हैर्धने॑न ॥
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स् त᳓स्य त्वं᳓ प्राणे᳓ना᳓ प्यायस्व ।  
+आ᳓ वयं᳓ प्यासिषीमहि गो᳓भिर् अ᳓श्वैः प्रज᳓या पशु᳓भिर् गृहै᳓र् ध᳓नेन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

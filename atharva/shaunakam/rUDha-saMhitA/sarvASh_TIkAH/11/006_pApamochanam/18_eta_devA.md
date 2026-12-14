@@ -19,10 +19,10 @@ Ppp. rectifies the meter of **b** by adding *nas* at the end.
 Come hither from the south, ye Gods, rise and come forward from the west. Gathered together, all ye Gods, ye mighty Ones, from east and and north: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एत॑ देवा दक्षिण॒तः प॒श्चात्प्राञ्च॑ उ॒देत॑।  
-पु॒रस्ता॑दुत्त॒राच्छ॒क्रा विश्वे॑ दे॒वाः स॒मेत्य॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ए᳓त देवा दक्षिणतः᳓ पश्चा᳓त् प्रा᳓ञ्च उदे᳓त ।  
+पुर᳓स्ताद् उत्तरा᳓च् छक्रा᳓ वि᳓श्वे देवाः᳓ समे᳓त्य ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

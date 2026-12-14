@@ -29,10 +29,10 @@ us."
 Then to a tawny-coloured string the wise and skilful bind a brush. Let bandages make impotent the strong and active Kabava.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒शङ्गे॒ सूत्रे॒ खृग॑लं॒ तदा ब॑ध्नन्ति वे॒धसः॑।  
-श्र॑व॒स्युं शुष्मं॑ काब॒वं वध्रिं॑ कृण्वन्तु ब॒न्धुरः॑ ॥
+पिश᳓ङ्गे सू᳓त्रे खृ᳓गलं त᳓द् आ᳓ बध्नन्ति वेध᳓सः ।  
+श्रवस्युं᳓ शु᳓ष्मं काबवं᳓ व᳓ध्रिं कृण्वन्तु बन्धु᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

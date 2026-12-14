@@ -24,10 +24,10 @@ refuses to sanction the contraction *-tare 'va* in **c**.
 Those maidens there, the veins, who run their course in robes of ruddy hue, Must now stand quiet, reft of power, like sisters who are brotherless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मूर्या यन्ति॑ यो॒षितो॑ हि॒रा लोहि॑तवाससः।  
-अ॒भ्रात॑र इव जा॒मय॒स्तिष्ठ॑न्तु ह॒तव॑र्चसः ॥
+अमू᳓र् या᳓ य᳓न्ति योषि᳓तो हिरा᳓ लो᳓हितवाससः ।  
+अभ्रा᳓तर इव जाम᳓यस् ति᳓ष्ठन्तु हत᳓वर्चसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ grasses by the wooers who have gone out to arrange for the bridal.
 The Gods at first lay down beside their consorts; body with body met in close embracement. O Dame, like Surya perfect in her grandeur, here rich in future children, meet thy husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा अ॑ग्रे॒न्य᳡पद्यन्त॒ पत्नीः॒ सम॑स्पृशन्त त॒न्व᳡स्त॒नूभिः॑।  
-सू॒र्येव॑ नारिवि॒श्वरू॑पा महि॒त्वा प्र॒जाव॑ती॒ पत्या॒ सं भ॑वे॒ह ॥
+देवा᳓ अग्रे न्य् अ᳙पद्यन्त प᳓त्नीः स᳓म् अस्पृशन्त तन्व᳙स् तनू᳓भिः ।  
+सूर्ये᳓व नारि विश्व᳓रूपा महित्वा᳓ प्रजा᳓वती प᳓त्या सं᳓ भवेह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

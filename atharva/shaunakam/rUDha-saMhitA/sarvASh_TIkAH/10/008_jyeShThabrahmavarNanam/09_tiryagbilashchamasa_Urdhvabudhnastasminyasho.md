@@ -24,10 +24,10 @@ extremely implausible. Ppp. reads at beginning of **c** *atrā ”sata*.
 The bowl with mouth inclined and bottom upward holds stored within it every form of glory. Thereon together sit the Seven Rishis who have become this mighty One's protectors
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒र्यग्बि॑लश्चम॒स ऊ॒र्ध्वबु॑ध्न॒स्तस्मि॒न्यशो॒ निहि॑तं वि॒श्वरू॑पम्।  
-तदा॑सत॒ ऋष॑यः स॒प्त सा॒कं ये अ॒स्य गो॒पा म॑ह॒तो ब॑भू॒वुः ॥
+तिर्य᳓ग्बिलश् चमस᳓ ऊर्ध्व᳓बुध्नस् त᳓स्मिन् य᳓शो नि᳓हितं विश्व᳓रूपम् ।  
+त᳓द् आसत ऋ᳓षयः सप्त᳓ साकं᳓ ये᳓ अस्य᳓ गोपा᳓ महतो᳓ बभूवुः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

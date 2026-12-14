@@ -21,10 +21,10 @@ one in which the lingualization of *n* does not take place.
 She, Kama! she is called the Cow, thy daughter, she who is named Vak and Viraj by sages. By her drive thou my foemen to a distance. May cattle, vital breath, and life forsake them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा ते॑ काम दुहि॒ता धे॒नुरु॑च्यते॒ यामा॒हुर्वाचं॑ क॒वयो॑ वि॒राज॑म्।  
-तया॑ स॒पत्ना॒न्परि॑ वृङ्ग्धि॒ ये मम॒ पर्ये॑नान्प्रा॒णः प॒शवो॒ जीव॑नं वृणक्तु ॥
+सा᳓ ते काम दुहिता᳓ धेनु᳓र् उच्यते या᳓म् आहु᳓र् वा᳓चं कव᳓यो विरा᳓जम् ।  
+त᳓या सप᳓त्नान् प᳓रि वृङ्ग्धि ये᳓ म᳓म प᳓र्य् एनान् प्राणः᳓ पश᳓वो जी᳓वनं वृणक्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

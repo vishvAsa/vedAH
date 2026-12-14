@@ -31,10 +31,10 @@ belonging to *mūlabarhaṇāt*. By a misprint, our text begins with *jyāi-*
 Neath Jyaishthaghni and Yama's Two Releasers this child was born: preserve him from uprooting. He shall conduct him safe past all misfortunes to lengthened life that lasts a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्ये॑ष्ठ॒घ्न्यां जा॒तो वि॒चृतो॑र्य॒मस्य॑ मूल॒बर्ह॑णा॒त्परि॑ पाह्येनम्।  
-अत्ये॑नं नेषद्दुरि॒तानि॒ विश्वा॑ दीर्घायु॒त्वाय॑ श॒तशा॑रदाय ॥
+ज्येष्ठघ्न्यां᳓ जातो᳓ विचृ᳓तोर् यम᳓स्य मूलब᳓र्हणात् प᳓रि पाह्य् एनम् ।  
+अ᳓त्य् एनम् नेषद् दुरिता᳓नि वि᳓श्वा दीर्घायुत्वा᳓य शत᳓शारदाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

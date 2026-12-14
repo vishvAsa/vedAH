@@ -25,10 +25,10 @@ redundant by two syllables. ⌊Ppp. reads *satvānas* for *sakhāyas* in
 Troop-vanquisher, kine-winner, armed with thunder, who quells an army and with might destroys it, Follow him, comrades! quit yourselves like heroes, and like this Indra show your zeal and courage.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं वी॒रमनु॑ हर्षध्वमु॒ग्रमिन्द्रं॑ सखायो॒ अनु॒ सं र॑भध्वम्।  
-ग्रा॑म॒जितं॑ गो॒जितं॒ वज्र॑बाहुं॒ जय॑न्त॒मज्म॑ प्रमृ॒णन्त॒मोज॑सा ॥
+इमं᳓ वीर᳓म् अ᳓नु हर्षध्वम् उग्र᳓म् इ᳓न्द्रं सखायो अ᳓नु सं᳓ रभध्वम् ।  
+ग्रामजि᳓तं गोजि᳓तं व᳓ज्रबाहुं ज᳓यन्तम् अ᳓ज्म प्रमृण᳓न्तम् ओ᳓जसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

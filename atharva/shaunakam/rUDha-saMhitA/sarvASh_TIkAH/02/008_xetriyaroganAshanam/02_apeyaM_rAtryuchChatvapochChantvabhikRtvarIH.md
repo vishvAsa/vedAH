@@ -24,10 +24,10 @@ verse it is to be done at the end of the night.
 Vanish this Night, extinct in Dawn! Let those who weave their spells depart. So let the plague-destroying Plant remove inherited disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॒यं रात्र्यु॑च्छ॒त्वपो॑च्छन्त्वभि॒कृत्व॑रीः।  
-वी॒रुत्क्षे॑त्रिय॒नाश॒न्यप॑ क्षेत्रि॒यमु॑च्छतु ॥
+अ᳓पेयं᳓ रा᳓त्र्य् उछत्व् अ᳓पोछन्त्व् अभिकृ᳓त्वरीः ।  
+वीरु᳓त् क्षेत्रियना᳓शन्य् अ᳓प क्षेत्रिय᳓म् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

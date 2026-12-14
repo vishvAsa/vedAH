@@ -37,10 +37,10 @@ Who wins the battle, who is in control through combat, who unites the three pros
 distressed, I praise Indra, I call upon him repeatedly: may he release us from distress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः सं॑ग्रा॒मान्न॑यति॒ सं यु॒धे व॒शी यः पु॒ष्टानि॑ संसृ॒जति॑ द्व॒यानि॑।  
-स्तौमीन्द्रं॑ नाथि॒तो जो॑हवीमि॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+यः᳓ संग्रामा᳓न् नयति सं᳓ युधे᳓ वशी᳓ यः᳓ पुष्टा᳓नि संसृज᳓ति द्वया᳓नि ।  
+स्तौ᳓मी᳓न्द्रं नाथितो᳓ जोहवीमि स᳓ नो मुञ्चत्व् अंहसः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

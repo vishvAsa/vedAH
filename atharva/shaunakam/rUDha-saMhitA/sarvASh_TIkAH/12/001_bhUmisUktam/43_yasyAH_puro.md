@@ -25,10 +25,10 @@ The Lord of Life make Prithivī, who beareth all things in her
 womb, pleasant to us on every side!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्याः॒ पुरो॑ दे॒वकृ॑ताः॒ क्षेत्रे॒ यस्या॑ विकु॒र्वते॑।  
-प्र॒जाप॑तिः पृथि॒वीं वि॒श्वग॑र्भा॒माशा॑माशां॒ रण्यां॑ नः कृणोतु ॥
+य᳓स्याः पु᳓रो देव᳓कृताः क्षे᳓त्रे य᳓स्या विकुर्व᳓ते ।  
+प्रजा᳓पतिः पृथिवीं᳓ विश्व᳓गर्भाम् आ᳓शामाशां र᳓ण्यां नः कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

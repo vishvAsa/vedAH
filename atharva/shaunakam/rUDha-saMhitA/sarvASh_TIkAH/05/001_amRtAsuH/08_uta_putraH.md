@@ -28,10 +28,10 @@ apparently founded on the occurrence in them of "son" and "father" and
 Yea, the son asks dominion of his father: this they declared the noblest path to welfare. Varuna, let them see thy revelations: display the wondrous shapes of times to follow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त पु॒त्रः पि॒तरं॑ क्ष॒त्रमी॑डे ज्ये॒ष्ठं म॒र्याद॑मह्वयन्त्स्व॒स्तये॑।  
-दर्श॒न्नु ता व॑रुण॒ यास्ते॑ वि॒ष्ठा आ॒वर्व्र॑ततः कृणवो॒ वपूं॑षि ॥
+उत᳓ पुत्रः᳓ पित᳓रं क्षत्र᳓म् ईडे ज्येष्ठं᳓ मर्या᳓दम् अह्वयन्त् स्वस्त᳓ये ।  
+द᳓र्शन् नु᳓ ता᳓ वरुण या᳓स् ते विष्ठा᳓ आव᳓र्व्रततः कृणवो व᳓पूंषि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

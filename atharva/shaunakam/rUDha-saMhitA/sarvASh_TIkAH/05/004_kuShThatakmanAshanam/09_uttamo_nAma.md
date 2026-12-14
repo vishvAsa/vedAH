@@ -19,10 +19,10 @@ ariṣṭatātaye*.
 Most excellent, indeed, art thou, Kushtha! most noble is thy sire. Make all Consumption pass away and render Fever powerless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑त्त॒मो नाम॑ कुष्ठास्युत्त॒मो नाम॑ ते पि॒ता।  
-यक्ष्मं॑ च॒ सर्वं॑ ना॒शय॑ त॒क्मानं॑ चार॒सं कृ॑धि ॥
+उत्तमो᳓ ना᳓म कुष्ठस्य् उत्तमो᳓ ना᳓म ते पिता᳓ ।  
+य᳓क्ष्मं च स᳓र्वं नाश᳓य तक्मा᳓नं चारसं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

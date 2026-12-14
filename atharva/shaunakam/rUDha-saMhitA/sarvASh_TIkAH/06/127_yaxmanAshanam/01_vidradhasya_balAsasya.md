@@ -31,10 +31,10 @@ his authorities.⌋
 Of abscess, of decline, of inflammation of the eyes. O Plant, Of penetrating pain, thou Herb, let not a particle remain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑द्र॒धस्य॑ ब॒लास॑स्य॒ लोहि॑तस्य वनस्पते।  
-वि॒सल्प॑कस्योषधे॒ मोच्छि॑षः पिशि॒तं च॒न ॥
+विद्रध᳓स्य बला᳓सस्य लो᳓हितस्य वनस्पते ।  
+विस᳓ल्पकस्योषधे मो᳓च् छिषः पिशितं᳓ चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

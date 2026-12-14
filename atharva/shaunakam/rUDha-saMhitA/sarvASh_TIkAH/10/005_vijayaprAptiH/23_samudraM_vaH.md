@@ -29,10 +29,10 @@ ii. 11. 18 and the Index, p. 157.⌋ Kāuś. quotes the verse at 6. 17, in a
 Onward I urge your gathered floods: enter your own abiding- place, Uninjured and with all your strength. Let nothing bend or bow us down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मु॒द्रं वः॒ प्र हि॑णोमि॒ स्वां योनि॒मपी॑तन।  
-अरि॑ष्टाः॒ सर्व॑हायसो॒ मा च॑ नः॒ किं च॒नाम॑मत् ॥
+समुद्रं᳓ वः प्र᳓ हिणोमि स्वां᳓ यो᳓निम् अ᳓पीतन ।  
+अ᳓रिष्टाः स᳓र्वहायसो मा᳓ च नः किं᳓ चना᳓ममत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

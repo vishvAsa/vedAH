@@ -21,10 +21,10 @@ rectifying the meter⌋.
 Anumati became this All, whatever standeth or walketh, every- thing that moveth. May we enjoy thy gracious love, O Goddess. Regard us, O Anu- mati, with favour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑मतिः॒ सर्व॑मि॒दं ब॑भूव॒ यत्तिष्ठ॑ति॒ चर॑ति॒ यदु॑ च॒ विश्व॒मेज॑ति।  
-तस्या॑स्ते देवि सुम॒तौ स्या॒मानु॑मते॒ अनु॒ हि मंस॑से नः ॥
+अ᳓नुमतिः स᳓र्वम् इदं᳓ बभूव य᳓त् ति᳓ष्ठति च᳓रति य᳓द् उ च वि᳓श्वम् ए᳓जति ।  
+त᳓स्यास् ते देवि सुमतौ᳓ स्यामा᳓नुमते अ᳓नु हि᳓ मं᳓ससे नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

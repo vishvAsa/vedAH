@@ -22,10 +22,10 @@ also, it inverts the order of **c** and **d**⌋.
 She here who first of all sent forth her lustre moves onward resting on these lower creatures. Exalted power and might are stored within her: the woman hath prevailed, the new-come mother.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यमे॒व सा या प्र॑थ॒मा व्यौच्छ॑दा॒स्वित॑रासु चरति॒ प्रवि॑ष्टा।  
-म॒हान्तो॑ अस्यां महि॒मानो॑ अ॒न्तर्व॒धूर्जि॑गाय नव॒गज्जनि॑त्री ॥
+इय᳓म् एव᳓ सा᳓ या᳓ प्रथमा᳓ व्यौ᳓छद् आस्व् इ᳓तरासु चरति प्र᳓विष्टा ।  
+महा᳓न्तो अस्यां महिमा᳓नो अन्त᳓र् वधू᳓र् जिगाय नवग᳓ज् ज᳓नित्री ॥
 </details>
 
 <details><summary>पदपाठः</summary>

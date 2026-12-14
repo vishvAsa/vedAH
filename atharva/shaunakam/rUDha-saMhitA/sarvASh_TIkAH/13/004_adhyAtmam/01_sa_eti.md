@@ -17,9 +17,9 @@ down upon the back of the sky.
 Down looking, on the ridge of sky Savitar goes to highest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ए॑ति सवि॒ता स्व᳡र्दि॒वस्पृ॒ष्ठे᳡व॒चाक॑शत् ॥
+स᳓ एति सविता᳓ स्व᳙र् दिव᳓स् पृष्ठे᳓ ऽवचा᳓कशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ bṛhaspatyā sakhyā.*
 Who will prepare the dappled Cow, good milker, ne'er without calf, whom Varuna gave Atharvan, And, joying in Brihaspati's alliance, arrange according to his will her body?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कः पृश्निं॑ धे॒नुं वरु॑णेन द॒त्तामथ॑र्वणे सु॒दुघां॒ नित्य॑वत्साम्।  
-बृह॒स्पति॑ना स॒ख्यं᳡ जुषा॒णो य॑थाव॒शं त॒न्वः᳡ कल्पयाति ॥
+कः᳓ पृ᳓श्निं धेनुं᳓ व᳓रुणेन दत्ता᳓म् अ᳓थर्वने सुदु᳓घां नि᳓त्यवत्साम् ।  
+बृ᳓हस्प᳓तिना सख्यं᳙ जुषणो᳓ यथावशं᳓ तन्वः᳙ कल्पयाति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

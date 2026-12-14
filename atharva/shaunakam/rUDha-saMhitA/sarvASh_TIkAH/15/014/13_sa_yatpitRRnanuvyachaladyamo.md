@@ -14,9 +14,9 @@ title = "१३ स यत्पितॄननुव्यचलद्यमो
 He, when he went away to the Fathers, went away having be- come King Yama and having made the exclamation Svadha an eater of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स यत्पि॒तॄननु॒व्यच॑लद्य॒मो राजा॑ भू॒त्वानु॒व्य᳡चलत्स्वधाका॒रम॑न्ना॒दं कृ॒त्वा ॥
+स᳓ य᳓त् पितॄ᳓न् अ᳓नु व्य᳓चलद् यमो᳓ रा᳓जा भूत्वा᳓नुव्य᳙चलत् स्वधाकार᳓म् अन्नादं᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

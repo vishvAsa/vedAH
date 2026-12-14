@@ -35,10 +35,10 @@ meter at the beginning of **b**.⌋
 Come hither, Fathers, who deserve the Soma, by the deep path- ways which the Fathers travel. Bestow upon us life and store of children, and favour us with increase of our riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ या॑त पितरःसो॒म्यासो॑ गम्भी॒रैः प॒थिभिः॑ पितृ॒याणैः॑।  
-आयु॑र॒स्मभ्यं॒ दध॑तः प्र॒जां च॑रा॒यश्च॒ पोषै॑र॒भि नः॑ सचध्वम् ॥
+आ᳓ यात पितरः सोम्या᳓सो गम्भीरैः᳓ पथि᳓भिः पितृया᳓णैः ।  
+आ᳓युर् अस्म᳓भ्यं द᳓धतः प्रजां᳓ च राय᳓श् च पो᳓षैर् अभि᳓ नः सचध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

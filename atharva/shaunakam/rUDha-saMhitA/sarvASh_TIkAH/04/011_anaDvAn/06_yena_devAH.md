@@ -30,10 +30,10 @@ the stock-phrase in **c**, cf. Bloomfield, AJP. xvii. 419.⌋ The verse
 May we, fame-seekers, reach the world of virtue by service of the Gharma and through fervour, Whereby the Gods went up to heaven, the centre of life eternal, having left the body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ दे॒वाः स्व॑रारुरु॒हुर्हि॒त्वा शरी॑रम॒मृत॑स्य॒ नाभि॑म्।  
-तेन॑ गेष्म सुकृ॒तस्य॑ लो॒कं घ॒र्मस्य॑ व्र॒तेन॒ तप॑सा यश॒स्यवः॑ ॥
+ये᳓न देवाः᳓ स्व᳙र् आरुरुहु᳓र् हित्वा᳓ श᳓रीरम् अमृ᳓तस्य ना᳓भिम् ।  
+ते᳓न गेष्म सुकृत᳓स्य लोकं᳓ घर्म᳓स्य व्रते᳓न त᳓पसा यशस्य᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

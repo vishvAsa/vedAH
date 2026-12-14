@@ -20,10 +20,10 @@ times (*bhū-* in **d**). We need in **a** to resolve *tṛ-ayaḥ*.
 In three-threaded Charm rest triple fulness! Let Pushan cover it with milk and butter. Here rest abundant store of food and people, may ample store of cattle rest within it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रयः॒ पोष॑स्त्रि॒वृति॑ श्रयन्ताम॒नक्तु॑ पू॒षा पय॑सा घृ॒तेन॑।  
-अन्न॑स्य भू॒मा पुरु॑षस्य भू॒मा भू॒मा प॑शू॒नां त॑ इ॒ह श्र॑यन्ताम् ॥
+त्र᳓यः पो᳓षस् त्रिवृ᳓ति श्रयन्ताम् अन᳓क्तु पूषा᳓ प᳓यसा घृते᳓न ।  
+अ᳓न्नस्य भूमा᳓ पु᳓रुषस्य भूमा᳓ भूमा᳓ पशूनां᳓ त इह᳓ श्रयन्ताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

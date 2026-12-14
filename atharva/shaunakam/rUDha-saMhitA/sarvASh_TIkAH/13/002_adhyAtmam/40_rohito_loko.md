@@ -20,10 +20,10 @@ Or (**b**) 'went heating across the sky' (so Henry). Ppp. reads in **a**
 He, Rohita, became the world: Rohita gave the heaven its heat. Rohita with his beams of light travelled along the earth and sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहि॑तो लो॒को अ॑भव॒द्रोहि॒तोऽत्य॑तप॒द्दिव॑म्।  
-रोहि॑तो र॒श्मिभि॒र्भूमिं॑ समु॒द्रमनु॒ सं च॑रत् ॥
+रो᳓हितो लोको᳓ अभवद् रो᳓हितो᳓ ऽत्य् अतपद् दि᳓वम् ।  
+रो᳓हितो रश्मि᳓भिर् भू᳓मिं समुद्र᳓म् अ᳓नु सं᳓ चरत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

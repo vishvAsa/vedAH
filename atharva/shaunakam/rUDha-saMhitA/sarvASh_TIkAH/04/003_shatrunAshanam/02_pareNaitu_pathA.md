@@ -25,10 +25,10 @@ On a far road speed forth the rope with teeth, and the malicious
 man!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परे॑णैतु प॒था वृकः॑ पर॒मेणो॒त तस्क॑रः।  
-परे॑ण द॒त्वती॒ रज्जुः॒ परे॑णाघा॒युर॑र्षतु ॥
+प᳓रेणैतु पथा᳓ वृ᳓कः परमे᳓णोत᳓ त᳓स्करः ।  
+प᳓रेण दत्व᳓ती र᳓ज्जुः प᳓रेणाघायु᳓र् अर्षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

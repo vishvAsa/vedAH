@@ -31,10 +31,10 @@ May the seasons, the years increase you, O Agni, the ṛṣis, whatever things a
 shine forth with divine radiance; illuminate all the four quarters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समा॑स्त्वाग्न ऋ॒तवो॑ वर्धयन्तु संवत्स॒रा ऋष॑यो॒ यानि॑ स॒त्या।  
-सं दि॒व्येन॑ दीदिहि रोच॒नेन॒ विश्वा॒ आ भा॑हि प्र॒दिश॒श्चत॑स्रः ॥
+स᳓मास् त्वाग्न ऋत᳓वो वर्धयन्तु संवत्सरा᳓ ऋ᳓षयो या᳓नि सत्या᳓ ।  
+सं᳓ दिव्ये᳓न दीदिहि रोचने᳓न वि᳓श्वा आ᳓ माहि प्रदि᳓शश् च᳓तस्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

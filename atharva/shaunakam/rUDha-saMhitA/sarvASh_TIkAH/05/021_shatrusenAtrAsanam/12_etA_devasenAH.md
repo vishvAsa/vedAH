@@ -25,10 +25,10 @@ first part is obscure.
 May these embattled Gods, brilliant as Surya--All hail!--one- minded conquer those who hate us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ता दे॑वसे॒नाः सूर्य॑केतवः॒ सचे॑तसः।  
-अ॒मित्रा॑न्नो जयन्तु॒ स्वाहा॑ ॥
+एता᳓ देवसेनाः᳓ सू᳓र्यकेतवः स᳓चेतसः ।  
+अमि᳓त्रान् नो जयन्तु स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

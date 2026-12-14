@@ -19,9 +19,9 @@ uṣṇih; 41. sāmnī bṛhatī; 43. ārṣī gāyatrī; 44. sāmny anuṣṭub
 तस्या॒मू सर्वा॒ नक्ष॑त्रा॒ वशे॑ च॒न्द्रम॑सा स॒ह॥२८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॒मू सर्वा॒ नक्ष॑त्रा॒ वशे॑ च॒न्द्रम॑सा स॒ह ॥
+त᳓स्यामू᳓ स᳓र्वा न᳓क्षत्रा व᳓शे चन्द्र᳓मसा सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

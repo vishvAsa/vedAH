@@ -24,10 +24,10 @@ comm. understands Sarasvatī to be intended.
 Let Aryaman vouchsafe us, wealth, and Bhaga, and Brihaspati, The Goddesses grant wealth to us, Sunrita, Goddess, give me wealth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र णो॑ यच्छत्वर्य॒मा प्र भगः॒ प्र बृह॒स्पतिः॑।  
-प्र दे॒वीः प्रोत सू॒नृता॑ र॒यिं दे॒वी द॑धातु मे ॥
+प्र᳓ णो यछत्व् अर्यमा᳓ प्र᳓ भ᳓गः प्र᳓ बृ᳓हस्प᳓तिः ।  
+प्र᳓ देवीः᳓ प्रो᳓त᳓ सूनृ᳓ता रयिं᳓ देवी᳓ दधातु मे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

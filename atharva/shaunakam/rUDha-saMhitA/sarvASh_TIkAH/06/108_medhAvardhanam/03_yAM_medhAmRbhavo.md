@@ -19,10 +19,10 @@ but does not make a regular *bṛhatī*.
 That excellent Intelligence which Ribhus know, and Asuras, Intelligence which sages know, we cause to enter into me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां मे॒धामृ॒भवो॑ वि॒दुर्यां मे॒धामसु॑रा वि॒दुः।  
-ऋष॑यो भ॒द्रां मे॒धां यां वि॒दुस्तां मय्या वे॑शयामसि ॥
+यां᳓ मेधा᳓म् ऋभ᳓वो विदु᳓र् यां᳓ मेधा᳓म् अ᳓सुरा विदुः᳓ ।  
+ऋ᳓षयो भद्रां᳓ मेधां᳓ यां᳓ विदु᳓स् तां᳓ म᳓य्य् आ᳓ वेशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

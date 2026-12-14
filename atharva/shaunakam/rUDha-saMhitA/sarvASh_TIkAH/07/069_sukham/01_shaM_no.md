@@ -27,10 +27,11 @@ dhīyatām*. The Anukr. ignores the deficiency of two syllables in **a**.
 May the wind kindly breathe on us, may the Sun warm us. pleasantly. May days pass happily for us, may night draw near delightfully, may dawn break joyfully for us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॒ वातो॑ वातु॒ शं न॑स्तपतु॒ सूर्यः॑।  
-अहा॑नि॒ शं भ॑वन्तु नः॒ शं रात्री॒ प्रति॑ धीयतां शमु॒षा नो॒ व्यु॑च्छतु ॥
+शं᳓ नो वा᳓तो वातु शं᳓ नस् तपतु सू᳓र्यः ।  
+अ᳓हानि शं᳓ भवन्तु नः शं᳓ रा᳓त्री प्र᳓ति धीयतां ।  
+शं᳓ उषा᳓ नो व्य् उ᳙छतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

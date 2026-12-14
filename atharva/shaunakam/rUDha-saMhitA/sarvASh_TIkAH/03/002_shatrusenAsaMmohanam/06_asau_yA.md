@@ -26,10 +26,10 @@ into a *triṣṭubh* pāda.
 That army of our enemies, O Maruts, that comes against us with' its might, contending-- Meet ye and strike it with unwelcome darkness so that not one. of them may know another.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒सौ या सेना॑ मरुतः॒ परे॑षाम॒स्मानैत्य॒भ्योज॑सा॒ स्पर्ध॑माना।  
-तां वि॑ध्यत॒ तम॒साप॑व्रतेन॒ यथै॑षाम॒न्यो अ॒न्यं न जा॒नात् ॥
+असौ᳓ या᳓ से᳓ना मरुतः प᳓रेषाम् अस्मा᳓न् ऐ᳓त्य् अभ्य् ओ᳓जसा स्प᳓र्धमाना ।  
+ता᳓म् विध्यत त᳓मसा᳓पव्रतेन य᳓थैषाम् अन्यो᳓ अन्यं᳓ न᳓ जाना᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

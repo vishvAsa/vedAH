@@ -21,10 +21,10 @@ mss.) reads *tvayā* in **c**; he regards the "god" in **a** as Indra.
 The God who hath a thousand eyes give me this Plant in my right hand! I look on every one therewith, each Sudra and each Aryan man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां मे॑ सहस्रा॒क्षो दे॒वो दक्षि॑णे॒ हस्त॒ आ द॑धत्।  
-तया॒हं सर्वं॑ पश्यामि॒ यश्च॑ शू॒द्र उ॒तार्यः॑ ॥
+तां᳓ मे सहस्राक्षो᳓ देवो᳓ द᳓क्षिणे ह᳓स्त आ᳓ दधत् ।  
+त᳓याहं᳓ स᳓र्वं पश्यामि य᳓श् च शूद्र᳓ उता᳓र्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

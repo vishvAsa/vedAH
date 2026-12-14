@@ -27,10 +27,10 @@ comm. makes the "Atharvanic spell" the subject in **d**.⌋
 If he be torn and shattered, having fallen into a pit, or a cast stone have struck him, Let the skilled leech join limb with limb, as 'twere the portions of a car.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ क॒र्तं प॑ति॒त्वा सं॑श॒श्रे यदि॒ वाश्मा॒ प्रहृ॑तो ज॒घान॑।  
-ऋ॒भू रथ॑स्ये॒वाङ्गा॑नि॒ सं द॑ध॒त्परु॑षा॒ परुः॑ ॥
+य᳓दि कर्तं᳓ पतित्वा᳓ संशश्रे᳓ य᳓दि वा᳓स्मा प्र᳓हृतो जघा᳓न ।  
+ऋभू᳓ र᳓थस्येवा᳓ङ्गानि सं᳓ दधत् प᳓रुषा प᳓रुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

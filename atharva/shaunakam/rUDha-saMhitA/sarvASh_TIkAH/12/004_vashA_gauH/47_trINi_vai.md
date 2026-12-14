@@ -24,10 +24,10 @@ in the Anukr.; ⌊or rather, it lets them balance each the other⌋.
 Threefold are kine, Vilipti, cow, the mother of no seeond calf: These one should give to priests, and he will not offend Praja- pati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीणि॒ वै व॑शाजा॒तानि॑ विलि॒प्ती सू॒तव॑शा व॒शा।  
-ताः प्र य॑च्छेद्ब्र॒ह्मभ्यः॒ सो᳡ना॑व्र॒स्कः प्र॒जाप॑तौ ॥
+त्री᳓णि वै᳓ वशाजाता᳓नि विलिप्ती᳓ सूत᳓वशा वशा᳓ ।  
+ताः᳓ प्र᳓ यछेद् ब्रह्म᳓भ्यः सो᳓ ऽनाव्रस्कः᳓ प्रजा᳓पतौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

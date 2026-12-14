@@ -19,9 +19,9 @@ adjective as referring to the 'troop '—which is not impossible.
 His are these banded Maruts: they move gathered close like porters' thongs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्यै॒ष मारु॑तो ग॒णः स ए॑ति शि॒क्याकृ॑तः ॥
+त᳓स्यैष᳓ मा᳓रुतो गणः᳓ स᳓ एति शिक्या᳓कृतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

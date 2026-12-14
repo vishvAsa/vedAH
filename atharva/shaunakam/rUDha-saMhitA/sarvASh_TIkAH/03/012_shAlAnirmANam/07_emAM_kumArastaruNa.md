@@ -40,10 +40,10 @@ To this crock of foaming drink, hither with jars of curdled
 milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एमां कु॑मा॒रस्तरु॑ण॒ आ व॒त्सो जग॑ता स॒ह।  
-एमां प॑रि॒स्रुतः॑ कु॒म्भ आ द॒ध्नः क॒लशै॑रगुः ॥
+ए᳓मा᳓म् कुमार᳓स् त᳓रुण आ᳓ वत्सो᳓ ज᳓गता सह᳓ ।  
+ए᳓मा᳓म् परिस्रु᳓तः कुम्भ᳓ आ᳓ दध्नः᳓ कल᳓शैर् अगुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ fragments of bone.'
 The spell that they have wrought for thee in flickering fire of human bones,-- Mroka, consuming, cannibal, this I throw back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुः पु॑रुषा॒स्थे अ॒ग्नौ संक॑सुके च॒ याम्।  
-म्रो॒कं नि॑र्दा॒हं क्र॒व्यादं॒ पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रुः᳓ पुरुषास्थे᳓ अग्नौ᳓ सं᳓कसुके च या᳓म् ।  
+म्रोकं᳓ निर्दाहं᳓ क्रव्या᳓दं पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

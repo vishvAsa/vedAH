@@ -26,10 +26,10 @@ frequent collocation *pāpmán bhrā́tṛvya*, AB. etc.⌋
 Go, Fever, with Consumption, thy brother, and with thy sister, Cough. And with thy nephew Herpes, go away unto that alien folk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तक्म॒न्भ्रात्रा॑ ब॒लासे॑न॒ स्वस्रा॒ कासि॑कया स॒ह।  
-पा॒प्मा भ्रातृ॑व्येण स॒ह गच्छा॒मुमर॑णं॒ जन॑म् ॥
+त᳓क्मन् भ्रा᳓त्रा बला᳓सेन स्व᳓स्रा का᳓सिकया सह᳓ ।  
+पाप्मा᳓ भ्रा᳓तृव्येण सह᳓ ग᳓छामु᳓म् अ᳓रणं ज᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

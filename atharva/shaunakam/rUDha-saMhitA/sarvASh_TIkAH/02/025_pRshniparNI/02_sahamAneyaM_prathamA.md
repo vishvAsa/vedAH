@@ -27,10 +27,10 @@ as *dadruvisarpakaśvitrādikuṣṭharogaviśeṣās*, or varieties of leprosy.
 Victorious in the olden time this Prisniparni was brought forth: With her I cleave, as 'twere a bird's, the head of the Detestables.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सह॑माने॒यं प्र॑थ॒मा पृ॑श्निप॒र्ण्य॑जायत।  
-तया॒हं दु॒र्णाम्नां॒ शिरो॑ वृ॒श्चामि॑ श॒कुने॑रिव ॥
+स᳓हमानेयं᳓ प्रथमा᳓ पृश्निपर्ण्य् अ᳙जायत ।  
+त᳓याहं᳓ दुर्णा᳓म्नां शि᳓रो वृश्चा᳓मि शकु᳓नेर् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

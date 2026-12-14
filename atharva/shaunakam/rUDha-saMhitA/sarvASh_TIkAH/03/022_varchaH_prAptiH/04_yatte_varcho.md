@@ -27,11 +27,11 @@ b** + 3 **d, e**⌋ before our vs. 3; and then it gives the remainder
 The lofty strength which sacrifice brings, Jatavedas! unto thee, What strength the Sun possesses, all strength of the royal Ele- phant--such strength vouchsafe to me the pair of Asvins lotus-garlanded!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ वर्चो॑ जातवेदो बृ॒हद्भव॒त्याहु॑तेः।  
-याव॒त्सूर्य॑स्य॒ वर्च॑ आसु॒रस्य॑ च ह॒स्तिनः॑।  
-ताव॑न्मे अ॒श्विना॒ वर्च॒ आ ध॑त्तां॒ पुष्क॑रस्रजा ॥
+य᳓त् ते व᳓र्चो जातवेदो बृह᳓द् भ᳓वत्य् आ᳓हुतेः ।  
+या᳓वत् सू᳓र्यस्य व᳓र्च आसुर᳓स्य च हस्ति᳓नः ।  
+ता᳓वन् मे अश्वि᳓ना व᳓र्च आ᳓ धत्तां पु᳓ष्करस्रजा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

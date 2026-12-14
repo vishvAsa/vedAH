@@ -19,10 +19,10 @@ The last pāda is the same with 9 **d**. Ppp. has *sarve* instead of
 With hundred sacrifices he worships: the fires consume him not: All Gods promote the Braman who offers the Bull in sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॑त॒याजं॒ स य॑जते॒ नैनं॑ दुन्वन्त्य॒ग्नयः॑।  
-जिन्व॑न्ति॒ विश्वे॒ तं दे॒वा यो ब्रा॑ह्म॒ण ऋ॑ष॒भमा॑जु॒होति॑ ॥
+शतया᳓जं स᳓ यजते नै᳓नं दुन्वन्त्य् अग्न᳓यः ।  
+जि᳓न्वन्ति वि᳓श्वे तं᳓ देवा᳓ यो᳓ ब्राह्मण᳓ ऋषभ᳓म् आजुहो᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

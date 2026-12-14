@@ -28,10 +28,10 @@ second half. ⌊Pāda **c** is identical with 33. 1 **c**.⌋
 First of all plants it sprang into existence, victorious, hundred- stemmed, the foe-subduer, So may this Darbha from all sides protect us: with this may I subdue our foes in battle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑पत्न॒हा श॒तका॑ण्डः॒ सह॑स्वा॒नोष॑धीनां प्रथ॒मः सं ब॑भूव।  
-स नो॒ऽयं द॒र्भः परि॑ पातु वि॒श्वत॒स्तेन॑ साक्षीय॒ पृत॑नाः पृतन्य॒तः ॥
+सपत्नहा᳓ शत᳓काण्डः स᳓हस्वान् ओ᳓षधीनां प्रथमः᳓ सं᳓ बभूव ।  
+स᳓ नो ऽयं᳓ दर्भः᳓ प᳓रि पातु विश्व᳓तस् ते᳓न साक्षीय पृ᳓तनाः पृतन्यतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

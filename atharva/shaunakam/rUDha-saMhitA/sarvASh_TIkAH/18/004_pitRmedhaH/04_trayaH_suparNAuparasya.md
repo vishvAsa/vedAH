@@ -36,10 +36,10 @@ quoted by Kāuś., nor has either a *viniyoga* indicated in the comm.
 Three eagles in the region's roar are standing high on heaven's ridge in their appointed station. The worlds of Svarga shall, filled full of Amrit, yield food and power to him who sacrificeth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रयः॑ सुप॒र्णाउप॑रस्य मा॒यू नाक॑स्य पृ॒ष्ठे अधि॑ वि॒ष्टपि॑ श्रि॒ताः।  
-स्व॑र्गा लो॒काअ॒मृते॑न वि॒ष्ठा इष॒मूर्जं॒ यज॑मानाय दुह्राम् ॥
+त्र᳓यः सुपर्णा᳓ उ᳓परस्य मायू᳓ ना᳓कस्य पृष्ठे᳓ अ᳓धि विष्ट᳓पि श्रिताः᳓ ।  
+स्वर्गा लोका᳓ अमृ᳓तेन विष्ठा᳓ इ᳓षम् ऊ᳓र्जं य᳓जमानाय दुह्राम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -13,9 +13,9 @@ title = "१० स बृहतीन्दिशमनु"
 He went away to the great region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स बृ॑ह॒तींदिश॒मनु॒ व्य᳡चलत् ॥
+स᳓ बृहतीं᳓ दि᳓शम् अ᳓नु व्य् अ᳙चलत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,10 +8,10 @@ title = "०४ वीमे देवा"
 These Gods have gone astray. Do thou, Adhvaryu, quickly do thy work.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वी᳡मे दे॒वा अ॑क्रंस॒ताध्व॒र्यो क्षि॒प्रं प्र॒चर॑।  
-सु॑स॒त्यमिद्गवा॑म॒स्यसि॑ प्रखु॒दसि॑ ॥
+वी᳙मे देवा᳓ अक्रंसता᳓ध्वर्यो᳓ क्षिप्रं᳓ प्रच᳓र ।  
+सुसत्य᳓म् इ᳓द् ग᳓वाम् अस्य᳓सि प्रखुद᳓सि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

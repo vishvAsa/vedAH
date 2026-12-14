@@ -8,10 +8,10 @@ title = "०२ इच्छनश्वस्य यच्छिरः"
 He, searching for the horse's head, removed among the moun- tains, found At Saryanavan what he sought.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒च्छनश्व॑स्य॒ यच्छिरः॒ पर्व॑ते॒ष्वप॑श्रितम्।  
-तद्वि॑दच्छर्य॒णाव॑ति ॥
+इछ᳓न् अ᳓श्वस्य य᳓च् छि᳓रः प᳓र्वतेष्व् अ᳓पश्रितम् ।  
+त᳓द् विदच् छर्यणा᳓वति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

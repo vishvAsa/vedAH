@@ -25,10 +25,10 @@ after *carur*, not before it.⌋
 Ye, Sacrificial Rice and Soma Fibres, cleansed and made pure by prayer and molten butter. Enter the water: let the caldron take you. May he who dresses this ascend to heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णा शु॒द्धा उ॒त पू॒ता घृ॒तेन॒ सोम॑स्यां॒शव॑स्तण्डु॒ला य॒ज्ञिया॑ इ॒मे।  
-अ॒पः प्र वि॑शत॒ प्रति॑ गृह्णातु वश्च॒रुरि॒मं प॒क्त्वा सु॒कृता॑मेत लो॒कम् ॥
+ब्र᳓ह्मणा शुद्धा᳓ उत᳓ पूता᳓ घृते᳓न सो᳓मस्यांश᳓वस् तण्डुला᳓ यज्ञि᳓या इमे᳓ ।  
+अपः᳓ प्र᳓ विशत प्र᳓ति गृह्णातु वश् चरु᳓र् इमं᳓ पक्त्वा᳓ सुकृ᳓ताम् एत लोक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

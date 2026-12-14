@@ -24,9 +24,9 @@ aprārthayat.* ⌊Instead of "destroying" W. has interlined "destruction."⌋
 Destruction of the foe art thou, give me the scaring of my foes. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ्रा॑तृव्य॒क्षय॑णमसि भ्रातृव्य॒चात॑नं मे दाः॒ स्वाहा॑ ॥
+भ्रातृव्यक्ष᳓यणम् असि भ्रातृव्यचा᳓तनं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,9 +19,9 @@ although, in the apparently parallel case, it divides *pári॰vṛtā*.
 Invested with truth, surrounded with honour, compassed about with glory;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒त्येनावृ॑ता श्रि॒या प्रावृ॑ता॒ यश॑सा॒ परी॑वृता ॥
+सत्ये᳓ना᳓वृता श्रिया᳓ प्रा᳓वृता य᳓शसा प᳓रीवृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

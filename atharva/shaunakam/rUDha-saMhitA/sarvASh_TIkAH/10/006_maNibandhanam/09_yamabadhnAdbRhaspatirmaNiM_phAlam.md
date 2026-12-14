@@ -21,11 +21,11 @@ kam;* and, for *varcas*, *mahit* (?).
 The Charm Brihaspati, etc. This Surya put on him, with this conquered the regions of the sky. This yieldeth him ability, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्म॒णिं फालं॑ घृत॒श्चुत॑मु॒ग्रं ख॑दि॒रमोज॑से।  
-तं सूर्यः॒ प्रत्य॑मुञ्चत॒ तेने॒मा अ॑जय॒द्दिशः॑।  
-सो अ॑स्मै॒ भूति॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् मणिं᳓ फा᳓लं घृतश्चु᳓तम् उग्रं᳓ खदिर᳓म् ओ᳓जसे ।  
+तं᳓ सू᳓र्यः प्र᳓त्य् अमुञ्चत ते᳓नेमा᳓ अजयद् दि᳓शः ।  
+सो᳓ अस्मै भू᳓तिम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ their surroundings here.
 He goes into the womb of earth, he robes himself in heaven and air. He on the Bright One's station hath reached heavenly light and all the worlds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं व॑स्ते॒ गर्भं॑ पृथि॒व्या दिवं॑ वस्ते॒ऽयम॒न्तरि॑क्षम्।  
-अ॒यं ब्र॒ध्नस्य॑ वि॒ष्टपि॒ स्व᳡र्लो॒कान्व्या᳡नशे ॥
+अयं᳓ वस्ते ग᳓र्भं पृथिव्या᳓ दि᳓वं वस्ते ऽय᳓म् अन्त᳓रिक्षम् ।  
+अयं᳓ ब्रध्न᳓स्य विष्ट᳓पि स्व᳙र् लोका᳓न् व्य् आ᳙नशे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

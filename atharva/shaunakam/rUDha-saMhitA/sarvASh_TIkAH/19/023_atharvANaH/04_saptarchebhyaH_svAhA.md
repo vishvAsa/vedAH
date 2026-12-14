@@ -16,9 +16,9 @@ title = "०४ सप्तर्चेभ्यः स्वाहा"
 Hail to the seven-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑प्त॒र्चेभ्यः॒ स्वाहा॑ ॥
+सप्तर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

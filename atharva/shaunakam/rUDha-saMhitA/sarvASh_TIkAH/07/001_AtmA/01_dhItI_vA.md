@@ -30,10 +30,10 @@ treat it as *pragṛhya*.
 They who by thought have guided all that Speech hath best, or they who with their heart have uttered words of truth, Made stronger by the strength which the third prayer bestows, have by the fourth prayer learned the nature of the Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धी॒ती वा॒ ये अन॑यन्वा॒चो अग्रं॒ मन॑सा वा॒ येऽव॑दन्नृ॒तानि॑।  
-तृ॒तीये॑न॒ ब्रह्म॑णा वावृधा॒नास्तु॒रीये॑णामन्वत॒ नाम॑ धे॒नोः ॥
+धीती᳓ वा ये᳓ अ᳓नयन् वाचो᳓ अ᳓ग्रं म᳓नसा वा ये᳓ ऽवदन्न् ऋता᳓नि ।  
+तृती᳓येन ब्र᳓ह्मणा वावृधाना᳓स् तुरी᳓येणामन्वत ना᳓म धेनोः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

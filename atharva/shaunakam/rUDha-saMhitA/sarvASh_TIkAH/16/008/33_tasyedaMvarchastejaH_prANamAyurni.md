@@ -14,9 +14,9 @@ brilliancy, breath, life-time; now I make him fall downward.
 Here I bind up his splendour, his energy, his vital breath, his life, and cast him down beneath me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्ये॒दंवर्च॒स्तेजः॑ प्रा॒णमायु॒र्नि वे॑ष्टयामी॒दमे॑नमध॒राञ्चं॑ पादयामि ॥
+त᳓स्येदं᳓ व᳓र्चस् ते᳓जः प्राण᳓म् आ᳓युर् नि᳓ वेष्टयामीद᳓म् एनम् अधरा᳓ञ्चं पादयामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

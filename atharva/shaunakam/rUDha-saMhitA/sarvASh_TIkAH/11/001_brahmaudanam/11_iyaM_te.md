@@ -23,10 +23,10 @@ yachāt*.
 Here thy devotion is, here is thy birthplace. Aditi, Mother of brave sons, accept thee! Wipe away those who fight against this woman with wealth and store of goodly sons endow her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं ते॑ धी॒तिरि॒दमु॑ ते ज॒नित्रं॑ गृ॒ह्णातु॒ त्वामदि॑तिः॒ शूर॑पुत्रा।  
-परा॑ पुनीहि॒ य इ॒मां पृ॑त॒न्यवो॒ऽस्यै र॒यिं सर्व॑वीरं॒ नि य॑च्छ ॥
+इयं᳓ ते धीति᳓र् इद᳓म् उ ते जनि᳓त्रं गृह्णा᳓तु त्वा᳓म् अ᳓दितिः शू᳓रपुत्रा ।  
+प᳓रा पुनीहि य᳓ इमां᳓ पृतन्य᳓वो ऽस्यै᳓ रयिं᳓ स᳓र्ववीरं नि᳓ यछ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -34,9 +34,9 @@ number 231\] and 7 *paryāya-sūktas* \[73 "verses"\], or as of "11
 From heaven let Surya drive him and consume him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॑ एनं दि॒वः प्र णु॑दतां॒ न्यो᳡षतु ॥
+सू᳓र्य एनं दिवः᳓ प्र᳓ णुदतां न्य् ओ᳙षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

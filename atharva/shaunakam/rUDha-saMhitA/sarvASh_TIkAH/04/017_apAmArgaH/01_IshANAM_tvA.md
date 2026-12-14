@@ -25,10 +25,10 @@ cordifolia* and *rhombifolia*, OB.) as addressed. He takes *ujjeṣe* in
 We seize and hold thee, Conquering One! the queen of medi- cines that heal. O Plant, I have endowed thee with a hundred powers for every man,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ईशा॑णां त्वा भेष॒जाना॒मुज्जे॑ष॒ आ र॑भामहे।  
-च॒क्रे स॒हस्र॑वीर्यं॒ सर्व॑स्मा ओषधे त्वा ॥
+ई᳓शाणां त्वा भेषजा᳓नाम् उ᳓ज्जेष आ᳓ रभामहे ।  
+चक्रे᳓ सह᳓स्रवीर्यम् स᳓र्वस्मा ओषधे त्वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

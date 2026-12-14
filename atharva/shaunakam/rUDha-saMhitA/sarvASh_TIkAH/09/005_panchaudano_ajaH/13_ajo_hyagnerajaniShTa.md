@@ -26,10 +26,10 @@ Henry) *tád íd*.⌋
 Truly the Goat sprang from the glow of Agni, inspired as sage with all a sage's power. Sacrifice, filled, filled full, offered with Vashat--this let the Gods arrange.at proper seasons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒जो ह्य१॒॑ग्नेरज॑निष्ट॒ शोका॒द्विप्रो॒ विप्र॑स्य॒ सह॑सो विप॒श्चित्।  
-इ॒ष्टं पू॒र्तम॒भिपू॑र्तं॒ वष॑ट्कृतं॒ तद्दे॒वा ऋ॑तु॒शः क॑ल्पयन्तु ॥
+अजो᳓ ह्य् अ᳙१ग्ने᳓र् अ᳓जनिष्ट शो᳓काद् वि᳓प्रो वि᳓प्रस्य स᳓हसो विपश्चि᳓त् ।  
+इष्टं᳓ पूर्त᳓म् अभि᳓पूर्तं व᳓षट्कृतं त᳓द् देवा᳓ ऋतुशः᳓ कल्पयन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

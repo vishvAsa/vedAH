@@ -25,10 +25,10 @@ called simply a triṣṭubh. ⌊With **c**, cf. 27. 10 **a**, above.⌋
 To me hath come this word given by Agni, fame, force and might, and strength, and life, and lustre. May Agni too bestow on me three-times a hundred manly powers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं वर्चो॑ अ॒ग्निना॑ द॒त्तमाग॒न्भर्गो॒ यशः॒ सह॒ ओजो॒ वयो॒ बल॑म्।  
-त्रय॑स्त्रिंश॒द्यानि॑ च वी॒र्या᳡णि॒ तान्य॒ग्निः प्र द॑दातु मे ॥
+इदं᳓ व᳓र्चो अग्नि᳓ना दत्त᳓म् आ᳓गन् भ᳓र्गो य᳓शः स᳓ह ओ᳓जो व᳓यो ब᳓लम् ।  
+त्र᳓यस्त्रिंशद् या᳓नि च वीर्या᳙णि ता᳓न्य् अग्निः᳓ प्र᳓ ददातु मे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

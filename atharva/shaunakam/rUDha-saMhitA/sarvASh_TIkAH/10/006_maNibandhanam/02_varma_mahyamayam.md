@@ -20,10 +20,10 @@ with vss. 1, 4 **c**, 6 **b** in the schol. to Kāuś. 19. 23.⌋
 This Amulet of citron-wood shall make for me a trusty shield Filled with the mingled beverage, with sap and vigour hath it come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्म॒ मह्य॑म॒यं म॒णिः फाला॑ज्जा॒तः क॑रिष्यति।  
-पू॒र्णो म॒न्थेन॒ माग॑म॒द्रसे॑न स॒ह वर्च॑सा ॥
+व᳓र्म म᳓ह्यम् अयं᳓ मणिः᳓ फा᳓लाज् जातः᳓ करिष्यति ।  
+पूर्णो᳓ मन्थे᳓न मा᳓गमद् र᳓सेन सह᳓ व᳓र्चसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,10 +20,10 @@ the verse before our 5.
 Whitherward yearning speed the two young Damsels, accordant, Day and Night, of different colour? Who out of many, tell me, is that Skambha to whom the Waters take their way with longing?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्व१॒॑ प्रेप्स॑न्ती युव॒ती विरू॑पे अहोरा॒त्रे द्र॑वतः संविदा॒ने।  
-यत्र॒ प्रेप्स॑न्तीरभि॒यन्त्यापः॑ स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+क्व᳙१ प्रे᳓प्सन्ती युवती᳓ वि᳓रूपे अहोरात्रे᳓ द्रवतः संविदाने᳓ ।  
+य᳓त्र प्रे᳓प्सन्तीर् अभिय᳓न्त्य् आ᳓पः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

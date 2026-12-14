@@ -23,10 +23,10 @@ sing.). The verse (11 + 11: 13 + 11) is in no proper sense *jagatī*.
 For him may sorcerers, Destruction, demons strike and prevent fulfilment through their falsehood. Let Gods, by Indra sent, destroy his butter, and let his sacrifice be ineffective.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या॑तु॒धाना॒ निरृ॑ति॒रादु॒ रक्ष॒स्ते अ॑स्य घ्न॒न्त्वनृ॑तेन स॒त्यम्।  
-इन्द्रे॑षिता दे॒वा आज॑मस्य मथ्नन्तु॒ मा तत्सं पा॑दि॒ यद॒सौ जु॒होति॑ ॥
+यातुधा᳓ना नि᳓रृतिर् आ᳓द् उ र᳓क्षस् ते᳓ अस्य घ्नन्त्व् अ᳓नृतेन सत्य᳓म् ।  
+इ᳓न्द्रेषिता देवा᳓ आ᳓जम् अस्य मथ्नन्तु मा᳓ त᳓त् सं᳓ पादि य᳓द् असौ᳓ जुहो᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

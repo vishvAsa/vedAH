@@ -19,9 +19,9 @@ d**.
 Let Morning with her light dispel that evil dream that frightened us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒षोयस्मा॑द्दुः॒ष्वप्न्या॒दभै॒ष्माप॒ तदु॑च्छतु ॥
+उषो᳓ य᳓स्माद् दुष्व᳓प्न्याद् अ᳓भैष्मा᳓प त᳓द् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

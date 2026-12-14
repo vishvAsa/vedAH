@@ -23,10 +23,10 @@ explaining as *jarārahita devā iva.*
 There on the bank those Vipers lie, thrice-seven, having cast their skins: Now we with their discarded sloughs bind close and cover up the eyes of the malicious highway thief.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मूः पा॒रे पृ॑दा॒क्व॑स्त्रिष॒प्ता निर्ज॑रायवः।  
-तासा॑म्ज॒रायु॑भिर्व॒यम॒क्ष्या॒३॒॑वपि॑ व्ययामस्यघा॒योः प॑रिप॒न्थिनः॑ ॥
+अमूः᳓ पारे᳓ पृदाक्व᳙स् त्रिषप्ता᳓ नि᳓र्जरायवः ।  
+ता᳓साम् जरा᳓युभिर् वय᳓म् अक्ष्या᳙व् अ᳓पि व्ययामस्य् अघायोः᳓ परिपन्थि᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

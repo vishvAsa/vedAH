@@ -25,10 +25,10 @@ latter "shall put it to rights."
 Let him who made it also heal: he, truly, is the deftest leech. Pure, with a leech he verily shall give thee medicines that heal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॒कार॒ स निष्क॑र॒त्स ए॒व सुभि॑षक्तमः।  
-स ए॒व तुभ्यं॑ भेष॒जानि॑ कृ॒णव॑द्भि॒षजा॒ शुचिः॑ ॥
+य᳓श् चका᳓र स᳓ नि᳓ष् करत् स᳓ एव᳓ सु᳓भिषक्तमः ।  
+स᳓ एव᳓ तु᳓भ्यं भेषजा᳓नि कृण᳓वद् भिष᳓जा शु᳓चिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

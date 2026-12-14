@@ -24,10 +24,10 @@ no light on the verse.
 Mark him who toils and cooks and pours oblation: make this man climb the path that leads to heaven, That he may mount and reach life that is highest, ascending to the loftiest vault above us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्राम्य॑तः॒ पच॑तो विद्धि सुन्व॒तः पन्थां॑ स्व॒र्गमधि॑ रोहयैनम्।  
-येन॒ रोहा॒त्पर॑मा॒पद्य॒ यद्वय॑ उत्त॒मं नाकं॑ पर॒मं व्यो᳡म ॥
+श्रा᳓म्यतः प᳓चतो विद्धि सुन्वतः᳓ प᳓न्थां स्वर्ग᳓म् अ᳓धि रोहयैनम् ।  
+ये᳓न रो᳓हात् प᳓रम् आप᳓द्य य᳓द् व᳓य उत्तमं᳓ ना᳓कं परमं᳓ व्यो᳙म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

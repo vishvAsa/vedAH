@@ -17,9 +17,9 @@ title = "१० अरिप्रा आपोअप"
 May stainless waters cleanse us from defilement.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑रि॒प्रा आपो॒अप॑ रि॒प्रम॒स्मत् ॥
+अरिप्रा᳓ आ᳓पो अ᳓प रिप्र᳓म् अस्म᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

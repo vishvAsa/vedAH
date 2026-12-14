@@ -20,10 +20,10 @@ reads *chindhi*, anticipating the next verse.
 Cleave thou my rivals, Darbha, cleave the men who fain would, fight with me. Cleave all who wish me evil, cleave the men who hate me,. Amulet!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भि॒न्द्धि द॑र्भ स॒पत्ना॑न्मे भि॒न्द्धि मे॑ पृतनाय॒तः।  
-भि॒न्द्धि मे॒ सर्वा॑न्दु॒र्हार्दो॑ भि॒न्द्धि मे॑ द्विष॒तो म॑णे ॥
+भिन्द्धि᳓ दर्भ सप᳓त्नान् मे भिन्द्धि᳓ मे पृतनायतः᳓ ।  
+भिन्द्धि᳓ मे स᳓र्वान् दुर्हा᳓र्दो भिन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ him, reads *kṛṣṇavartmane* (treating it as a vocative).
 Consume the Yatudhanas, God! meet the Kimidins with thy flame: Burn up the Yatudhanis as they face thee, thou whose path is black!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रति॑ दह यातु॒धाना॒न्प्रति॑ देव किमी॒दिनः॑।  
-प्र॒तीचीः॑ कृष्णवर्तने॒ सं द॑ह यातुधा॒न्यः॑ ॥
+प्र᳓ति दह यातुधा᳓नान् प्र᳓ति देव किमीदि᳓नः ।  
+प्रती᳓चीः कृष्णवर्तने सं᳓ दह यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

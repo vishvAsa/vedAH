@@ -30,10 +30,10 @@ purely mechanical (10 + 11: 8 + 8 = 37).
 Stationed on high, Purusha hath pervaded all regions spread aloft and stretched transversely. He who knows Brahma's cattle, yea, the fort whence Purusha is named,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वो नु सृ॒ष्टा३॒॑स्ति॒र्यङ्नु सृ॒ष्टा३स्सर्वा॒ दिशः॒ पुरु॑ष॒ आ ब॑भू॒वाँ३।  
-पुरं॒ यो ब्रह्म॑णो॒ वेद॒ यस्याः॒ पुरु॑ष उ॒च्यते॑ ॥
+ऊर्ध्वो᳓ नु᳓ सृष्टा᳓३स् तिर्य᳓ङ् नु᳓ सृष्टा᳓३स् स᳓र्वा दि᳓शः पु᳓रुष आ᳓ बभूवा᳓३ँ ।  
+पु᳓रं यो᳓ ब्र᳓ह्मणो वे᳓द य᳓स्याः पु᳓रुष उच्य᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

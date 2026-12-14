@@ -23,10 +23,10 @@ also has *gatān* for *pitṝn* in **d**.
 From thy vicinity I call, from near, from far, from night at hand. Stay here: depart not: follow not the Fathers of the olden time. I bind thy vital spirit fast.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒वत॑स्त आ॒वतः॑ परा॒वत॑स्त आ॒वतः॑।  
-इ॒हैव भ॑व॒ मा नु गा॒ मा पूर्वा॒ननु॑ गाः पि॒तॄनसुं॑ बध्नामि ते दृ॒ढम् ॥
+आव᳓तस् त आव᳓तः पराव᳓तस् त आव᳓तः ।  
+इहै᳓व᳓ भव मा᳓ नु᳓ गा मा᳓ पू᳓र्वान् अ᳓नु गाः पितॄ᳓न् अ᳓सुं बध्नामि ते दृढ᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

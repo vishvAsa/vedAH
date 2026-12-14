@@ -22,10 +22,10 @@ sutáḥ* for *ā́ gatam*.
 Asvins, the fire is all aglow: your caldron hath been heated;. come! Here, even now, O Heroes, are the milch-kine milked. The priests, ye mighty ones! rejoice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑द्धो अ॒ग्निर॑श्विना त॒प्तो वां॑ घ॒र्म आ ग॑तम्।  
-दु॒ह्यन्ते॑ नू॒नं वृ॑षणे॒ह धे॒नवो॒ दस्रा॒ मद॑न्ति वे॒धसः॑ ॥
+स᳓मिद्धो अग्नि᳓र् अश्विना तप्तो᳓ वां घर्म᳓ आ᳓ गतम् ।  
+दुह्य᳓न्ते नूनं᳓ वृषणेह᳓ धेन᳓वो द᳓स्रा म᳓दन्ति वेध᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

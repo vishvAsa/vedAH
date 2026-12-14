@@ -19,10 +19,10 @@ The comm. reads in **d** *viśvān̄gāis* and *ālapan*.
 Thy breath have I recovered from the Wind, thy vision from the Sun. Thy mind I stablish and secure within thee: feel in thy members,. use thy tongue, conversing.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाता॑त्ते प्रा॒णम॑विदं॒ सूर्या॒च्चक्षु॑र॒हं तव॑।  
-यत्ते॒ मन॒स्त्वयि॒ तद्धा॑रयामि॒ सं वि॒त्स्वाङ्गै॒र्वद॑ जि॒ह्वयाल॑पन् ॥
+वा᳓तात् ते प्रान᳓म् अविदं सू᳓र्याच् च᳓क्षुर् अहं᳓ त᳓व ।  
+य᳓त् ते म᳓नस् त्व᳓यि त᳓द् धारयामि सं᳓ वित्स्वा᳓ङ्गैर् व᳓द जिह्व᳓या᳓लपन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

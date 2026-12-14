@@ -19,10 +19,10 @@ Nor does the Anukr. heed the deficient syllables in **b** of this verse.
 Himself, the father and the son, the grandson, and the father's sire, Mother, wife, her who bore his babes, all the beloved ones I call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒त्मानं॑ पि॒तरं॑ पु॒त्रं पौत्रं॑ पिताम॒हम्।  
-जा॒यां जनि॑त्रीं मा॒तरं॒ ये प्रि॒यास्तानुप॑ ह्वये ॥
+आत्मा᳓नं पित᳓रं पुत्रं᳓ पौ᳓त्रं पितामह᳓म् ।  
+जायां᳓ ज᳓नित्रीं मात᳓रं ये᳓ प्रिया᳓स् ता᳓न् उ᳓प ह्वये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

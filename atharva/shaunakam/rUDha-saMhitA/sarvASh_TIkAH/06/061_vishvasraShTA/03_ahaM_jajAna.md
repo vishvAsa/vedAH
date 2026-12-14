@@ -27,10 +27,10 @@ ugras smatahavyo babhūva*. \*⌊Perhaps this is an error of Roth for 2
 I gave existence to the earth and heaven, I made the seasons and the seven rivers. My word is truth; what I deny is falsehood, I who rejoice in Agni's, Soma's friendship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं ज॑जान पृथि॒वीमु॒त द्याम॒हमृ॒तूंर॑जनयं स॒प्त सिन्धू॑न्।  
-अ॒हं स॒त्यमनृ॑तं॒ यद्वदा॑मि॒ यो अ॑ग्नीषो॒मावजु॑षे॒ सखा॑या ॥
+अहं᳓ जजान पृथिवी᳓म् उत᳓ द्या᳓म् अह᳓म् ऋतूं᳓र् अजनयं सप्त᳓ सि᳓न्धून् ।  
+अहं᳓ सत्व᳓म् अ᳓नृतं य᳓द् व᳓दामि यो᳓ अग्नीषोमा᳓व् अ᳓जुषे स᳓खाया ॥
 </details>
 
 <details><summary>पदपाठः</summary>

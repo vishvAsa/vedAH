@@ -25,10 +25,10 @@ as "swift stream." The Anukr. ignores the extra syllable in **d**
 Cause us who sing to see the gathering vapours: out burst in many a place the rush of waters! Let floods of rain refresh the ground with gladness; and herbs spring various with each form and colour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समी॑क्षयस्व॒ गाय॑तो॒ नभां॑स्य॒पां वेगा॑सः॒ पृथ॒गुद्वि॑जन्ताम्।  
-व॒र्षस्य॒ सर्गा॑ महयन्तु॒ भूमिं॒ पृथ॑ग्जायन्तां वी॒रुधो॑ वि॒श्वरू॑पाः ॥
+स᳓म् ईक्षयस्व गा᳓यतो न᳓भांस्य् अपा᳓म् वे᳓गासः पृ᳓थग् उ᳓द् विजन्ताम् ।  
+वर्ष᳓स्य स᳓र्गा महयन्तु भू᳓मिं पृ᳓थग् जायन्ताम् वीरु᳓धो विश्व᳓रूपाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

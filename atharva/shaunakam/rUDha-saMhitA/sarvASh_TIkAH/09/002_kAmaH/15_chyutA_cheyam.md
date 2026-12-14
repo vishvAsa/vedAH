@@ -22,10 +22,10 @@ has a *triṣṭubh*-pāda (**a**), of which the Anukr. makes no account.
 This potent lightning nourishes things shaken, and things un- shaken yet, and all the thunders. May the Sun, rising with his wealth and splendour, drive in victorious might my foemen downward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च्यु॒ता चे॒यं बृ॑ह॒त्यच्यु॑ता च वि॒द्युद्बि॑भर्ति स्तनयि॒त्नूंश्च॒ सर्वा॑न्।  
-उ॒द्यन्ना॑दि॒त्यो द्रवि॑णेन॒ तेज॑सा नी॒चैः स॒पत्ना॑न्नुदतां मे॒ सह॑स्वान् ॥
+च्युता᳓ चेयं᳓ बृहत्य् अ᳓च्युता च विद्यु᳓द् बिभर्ति स्तनयित्नूं᳓श् च स᳓र्वान् ।  
+उद्य᳓न्न् आदित्यो᳓ द्र᳓विणेन ते᳓जसा नीचैः᳓ सप᳓त्नान् नुदतां मे स᳓हस्वान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

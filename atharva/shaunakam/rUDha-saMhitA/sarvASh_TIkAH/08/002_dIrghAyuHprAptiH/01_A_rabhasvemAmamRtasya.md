@@ -26,10 +26,10 @@ is, indeed, a little startling to find the two names here side by side.
 Seize to thyself this trust of life for ever: thine be longevity which nothing shortens. Thy spirit and thy life again I bring thee: die not, nor vanish into mist and darkness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ र॑भस्वे॒माम॒मृत॑स्य॒ श्नुष्टि॒मच्छि॑द्यमाना ज॒रद॑ष्टिरस्तु ते।  
-असुं॑ त॒ आयुः॒ पुन॒रा भ॑रामि॒ रज॒स्तमो॒ मोप॑ गा॒ मा प्र मे॑ष्ठाः ॥
+आ᳓ रभस्वेमा᳓म् अमृ᳓तस्य श्नु᳓ष्टिम् अ᳓छिद्यमाना जर᳓दष्टिर् अस्तु ते ।  
+अ᳓सुं त आ᳓युः पु᳓नर् आ᳓ भरामि र᳓जस् त᳓मो मो᳓प गा मा᳓ प्र᳓ मेष्ठाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

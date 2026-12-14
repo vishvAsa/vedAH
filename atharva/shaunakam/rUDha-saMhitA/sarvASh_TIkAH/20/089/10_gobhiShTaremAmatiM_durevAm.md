@@ -8,10 +8,10 @@ title = "१० गोभिष्टरेमामतिं दुरेवा
 O much-invoked, may we subdue all famine and evil want with store of grain and cattle. May we allied, as first in rank, with princes,:obtain possessions by our own exertion
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गोभि॑ष्टरे॒माम॑तिं दु॒रेवां॒ यवे॑न वा॒ क्षुधं॑ पुरुहूत॒ विश्वे॑।  
-व॒यं राज॑सु प्रथ॒मा धना॒न्यरि॑ष्टासो वृज॒नीभि॑र्जयेम ॥
+गो᳓भिष् टरेमा᳓मतिं दुरे᳓वां य᳓वेन वा क्षु᳓धं पुरुहूत वि᳓श्वे ।  
+वयं᳓ रा᳓जसु प्रथमा᳓ ध᳓नान्य् अ᳓रिष्टासो वृजनी᳓भिर् जयेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

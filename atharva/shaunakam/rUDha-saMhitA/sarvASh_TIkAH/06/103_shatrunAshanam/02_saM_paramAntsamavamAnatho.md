@@ -21,10 +21,10 @@ Prāt. ii. 46.J⌋
 I bind together all of them, the first, the last, the middlemost. Indra hath girded these with cord: bind them together, Agni, thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं प॑र॒मान्त्सम॑व॒मानथो॒ सं द्या॑मि मध्य॒मान्।  
-इन्द्र॒स्तान्पर्य॑हा॒र्दाम्ना॒ तान॑ग्ने॒ सं द्या॒ त्वम् ॥
+स᳓म् परमा᳓न्त् स᳓म् अवमा᳓न् अ᳓थो सं᳓ द्यामि मध्यमा᳓न् ।  
+इ᳓न्द्रस् ता᳓न् प᳓र्य् अहार् दा᳓म्ना ता᳓न् अग्ने सं᳓ द्या त्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

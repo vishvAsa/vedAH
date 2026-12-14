@@ -18,9 +18,9 @@ seven or eight of SPP's authorities⌋.
 Well knows the path that leads to the Fathers and the way that. leads to the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र पि॑तृ॒याणं॒पन्थां॑ जानाति॒ प्र दे॑व॒यान॑म् ॥
+प्र᳓ पितृया᳓णं प᳓न्थां जानाति प्र᳓ देवया᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

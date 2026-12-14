@@ -19,10 +19,10 @@ This time, Ppp. puts *vadhryaśvam* in place of *gaviṣṭhiram* in **a**.
 Ye, Varuna, Mitra, who give aid to Kutsa, Gavishthira, Bharadvaja, Visvamitra, Who help Kakshivan and give aid to Kanva, deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ भ॒रद्वा॑ज॒मव॑थो॒ यौ गवि॑ष्ठिरं वि॒श्वामि॑त्रं वरुण मित्र॒ कुत्स॑म्।  
-यौ क॒क्षीव॑न्त॒मव॑थः॒ प्रोत कण्वं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+यौ᳓ भर᳓द्वाजम् अ᳓वथो यौ᳓ ग᳓विष्ठिरं विश्वा᳓मित्रं वरुण मित्र कु᳓त्सम् ।  
+यौ᳓ कक्षी᳓वन्तम् अ᳓वथो प्रो᳓त᳓ क᳓ण्वं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

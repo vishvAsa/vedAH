@@ -19,10 +19,10 @@ The comm. questions whether to render *brūmas* by *stumas* or by
 We call on Agni, on the trees lords of the forest, herbs and. plants, Indra, Surya, Brihaspati: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निं ब्रू॑मो॒ वन॒स्पती॒नोष॑धीरु॒त वी॒रुधः॑।  
-इन्द्रं॒ बृह॒स्पतिं॒ सूर्यं॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+अग्नि᳓म् ब्रूमो व᳓नस्प᳓तीन् ओ᳓षधीर् उत᳓ वीरु᳓धः ।  
+इ᳓न्द्रं बृ᳓हस्प᳓तिं सू᳓र्यं ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

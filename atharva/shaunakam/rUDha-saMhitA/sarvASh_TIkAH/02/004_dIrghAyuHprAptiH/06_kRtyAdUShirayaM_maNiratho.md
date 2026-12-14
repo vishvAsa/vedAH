@@ -23,10 +23,10 @@ read *tārṣat.* ⌊For his *sáhasvān*, see note to i. 19. 4.⌋
 This Amulet destroys the might of magic and malignity: So may victorious Jangida prolong the years we have to live.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॑त्या॒दूषि॑र॒यं म॒णिरथो॑ अराति॒दूषिः॑।  
-अथो॒ सह॑स्वान् जङ्गि॒डः प्र ण॒ आयुं॑षि तारिषत् ॥
+कृत्यादू᳓षिर् अयं᳓ मणि᳓र् अ᳓थो अरातिदू᳓षिः ।  
+अ᳓थो स᳓हस्वान् जङ्गिडः᳓ प्र᳓ ण आ᳓युंषि तारिषत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

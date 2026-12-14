@@ -21,10 +21,10 @@ P.M.W. read at the end *amítrāṇy arbude:* compare 6 **a**, above.
 Shake them, and let them sink with fear: e'erwhelm our enemies with dread. With widely-grasping bends of arm, O Arbudi, crush down our foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद्वे॑पय॒ सं वि॑जन्तां भिया॒मित्रा॒न्त्सं सृ॑ज।  
-उ॑रुग्रा॒हैर्बा॑ह्व॒ङ्कैर्विध्या॑मित्रान्न्यर्बुदे ॥
+उ᳓द् वेपय सं᳓ विजन्तां भियामि᳓त्रान्त् सं᳓ सृज ।  
+उरुग्राहै᳓र् बाह्वङ्कै᳓र् वि᳓ध्यामित्रान् न्यर्बुदे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

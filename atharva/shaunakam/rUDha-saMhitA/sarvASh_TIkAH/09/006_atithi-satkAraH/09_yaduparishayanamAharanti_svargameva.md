@@ -20,9 +20,9 @@ elevated couch.' The verse lacks a syllable.
 With the couch that the men bring, he wins for himself the world of Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदु॑परिशय॒नमा॒हर॑न्ति स्व॒र्गमे॒व तेन॑ लो॒कमव॑ रुन्द्धे ॥
+य᳓द् उपरिशयन᳓म् आह᳓रन्ति स्वर्ग᳓म् एव᳓ ते᳓न लोक᳓म् अ᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

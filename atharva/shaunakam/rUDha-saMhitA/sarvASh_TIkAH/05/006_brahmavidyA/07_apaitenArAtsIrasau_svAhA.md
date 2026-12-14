@@ -19,10 +19,10 @@ may be intimated in its beginning of 5.
 Through this hast thou committed faults. All hail! With sharpened arms and missiles, kind and friendly, be gracious unto us, Soma and Rudra!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपै॑तेनारात्सीरसौ॒ स्वाहा॑।  
-ति॒ग्मायु॑धौ ति॒ग्महे॑ती सु॒षेवौ॒ सोमा॑रुद्रावि॒ह सु मृ॑डतं नः ॥
+अ᳓पैते᳓नारात्सीर् असौ स्वा᳓हा ।  
+तिग्मा᳓युधौ तिग्म᳓हेती सुशे᳓वौ सो᳓मारुद्राव् इह᳓ सु᳓ मृडतं नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

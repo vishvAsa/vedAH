@@ -25,10 +25,10 @@ addition *śakvarīgarbhā*.
 I think of Indra, only him for ever, fiend-slayer, May these lauds of mine come near him. He cometh to the pious offerer's calling. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य मन्महे॒ शश्व॒दिद॑स्य मन्महे वृत्र॒घ्न स्तोमा॒ उप॑ मे॒म आगुः॑।  
-यो दा॒शुषः॑ सु॒कृतो॒ हव॒मेति॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+इ᳓न्द्रस्य मन्महे श᳓श्वद् इ᳓द् अस्य मन्महे वृत्रघ्न᳓ स्तो᳓मा उ᳓प मेम᳓ आ᳓गुः ।  
+यो᳓ दाशु᳓षः सुकृ᳓तो ह᳓वम् ए᳓ति स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

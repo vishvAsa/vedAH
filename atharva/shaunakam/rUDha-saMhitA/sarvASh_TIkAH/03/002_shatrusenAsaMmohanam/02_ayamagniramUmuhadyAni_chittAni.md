@@ -21,10 +21,10 @@ equivalent to another.
 This Agni hath bewildered all the senses that were in your hearts: Now let him blast you from your home, blast you away from every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यम॒ग्निर॑मूमुह॒द्यानि॑ चि॒त्तानि॑ वो हृ॒दि।  
-वि वो॑ धम॒त्वोक॑सः॒ प्र वो॑ धमतु स॒र्वतः॑ ॥
+अय᳓म् अग्नि᳓र् अमूमुहद् या᳓नि चित्ता᳓नि वो हृदि᳓ ।  
+वि᳓ वो धमत्व् ओ᳓कसः प्र᳓ वो धमतु सर्व᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

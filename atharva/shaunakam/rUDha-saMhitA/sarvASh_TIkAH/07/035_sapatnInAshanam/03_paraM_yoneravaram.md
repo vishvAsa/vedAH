@@ -31,10 +31,10 @@ is no disagreement among the authorities with regard to the division.
 Uteri tui summam partem inferam facio: ne tibi soboles neque filius eveniat. Sterilem et infecundam te facio: lapidem tuum, operimentum facio.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परं॒ योने॒रव॑रं ते कृणोमि॒ मा त्वा॑ प्र॒जाभि भू॒न्मोत सूनुः॑।  
-अ॒स्वं१॒॑ त्वाप्र॑जसं कृणो॒म्यश्मा॑नं ते अपि॒धानं॑ कृणोमि ॥
+प᳓रं यो᳓नेर् अ᳓वरं ते कृणोमि मा᳓ त्वा प्रजा᳓भि᳓ भून् मो᳓त᳓ सू᳓तुः ।  
+अस्व᳙१ं त्वा᳓प्रजसं कृणोम्य् अ᳓श्मानं ते अपिधा᳓नम् कृणोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

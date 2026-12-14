@@ -23,10 +23,10 @@ admits this by emendation into his *pada*-text. Ppp. has for **c**
 Your wives are the Apsarases, and ye, Gandharvas, are their lords. Run ye, immortal ones, away: forbear to interfere with men!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जा॒या इद्वो॑ अप्स॒रसो॒ गन्ध॑र्वाः॒ पत॑यो यू॒यम्।  
-अप॑ धावतामर्त्या॒ मर्त्या॒न्मा स॑चध्वम् ॥
+जाया᳓ इ᳓द् वो अप्सर᳓सो ग᳓न्धर्वाः प᳓तयो युय᳓म् ।  
+अ᳓प धावतामर्त्या म᳓र्त्यान् मा᳓ सचध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -30,10 +30,10 @@ refers it to *pibati* by *sevitām* and to *pī* or *pyā* by
 The first, devout Intelligence, lauded by sages, sped by prayer, Drunk by Brahmacharis, for the favour of the Gods I call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒धाम॒हं प्र॑थ॒मां ब्रह्म॑ण्वतीं॒ ब्रह्म॑जूता॒मृषि॑ष्टुताम्।  
-प्रपी॑तां ब्रह्मचा॒रिभि॑र्दे॒वाना॒मव॑से हुवे ॥
+मेधा᳓म् अहं᳓ प्रथमां᳓ ब्र᳓ह्मण्वतीं ब्र᳓ह्मजूताम् ऋ᳓षिष्टुताम् ।  
+प्र᳓पीतां ब्रह्मचारि᳓भिर् देवा᳓नाम् अ᳓वसे हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

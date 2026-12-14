@@ -27,10 +27,10 @@ it thus: *na vibhajamānaṁ vibhaktaṁ nā ”sīt kiṁ tu viśvam ekākāram
 Each moving thing finds rest in her whose yonder boundary is not seen, nor that which keeps her separate. O spacious, darksome Night, may we uninjured reach the end of thee, reach, O thou blessed One, thine end.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न यस्याः॑ पा॒रं ददृ॑शे॒ न योयु॑व॒द्विश्व॑म॒स्यां नि वि॑शते॒ यदेज॑ति।  
-अरि॑ष्टासस्त उर्वि तमस्वति॒ रात्रि॑ पा॒रम॑शीमहि॒ भद्रे॑ पा॒रम॑शीमहि ॥
+न᳓ य᳓स्याः पारं᳓ द᳓दृशे न᳓ यो᳓युवद् वि᳓श्वम् अस्यां᳓ नि᳓ विशते य᳓द् ए᳓जाति ।  
+अ᳓रिष्टासस् त उर्वि तमस्वति रा᳓त्रि पार᳓म् अशीमहि भ᳓द्रे पार᳓म् अशीमहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

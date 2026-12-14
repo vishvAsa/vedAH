@@ -41,10 +41,10 @@ has *avirāja eṣaḥ*, misprint for *adhi-*.⌋
 Agni moves having entered into Agni, the Rishis' son, who guards from imprecations, I offer unto thee with reverent worship. Let me not mar the Gods' appointed service.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नाव॒ग्निश्च॑रति॒ प्रवि॑ष्ट॒ ऋषी॑णां पु॒त्रो अ॑भिशस्ति॒पा उ॑।  
-न॑मस्का॒रेण॒ नम॑सा ते जुहोमि॒ मा दे॒वानां॑ मिथु॒या क॑र्म भा॒गम् ॥
+अग्ना᳓व् अग्नि᳓श् चरति प्र᳓विष्ट ऋ᳓षीणाम् पुत्रो᳓ अभिशस्तिपा᳓ उ ।  
+नमस्कारे᳓ण न᳓मसा ते जुहोमि मा᳓ देवा᳓नां मिथुया᳓ कर्म भाग᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

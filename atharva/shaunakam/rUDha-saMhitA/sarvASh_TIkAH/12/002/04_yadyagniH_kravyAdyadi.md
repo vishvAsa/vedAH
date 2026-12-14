@@ -27,10 +27,10 @@ fire which is to be banished. ⌊The verse contains reminiscences of 7 and
 If the corpse-eating Agni, or a tiger leaving his lair, hath entered this our homestead, With beans prepared in butter I expel him: far let him go to fires that lie in waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्य॒ग्निः क्र॒व्याद्यदि॒ वा व्या॒घ्र इ॒मं गो॒ष्ठं प्र॑वि॒वेशान्यो॑काः।  
-तं माषा॑ज्यं कृ॒त्वा प्र हि॑णोमि दू॒रं स ग॑च्छत्वप्सु॒षदोऽप्य॒ग्नीन् ॥
+य᳓द्य् अग्निः᳓ क्रव्या᳓द् य᳓दि वा᳓ व्याघ्र᳓ इमं᳓ गोष्ठं᳓ प्रविवे᳓शा᳓न्योकाः ।  
+तं᳓ मा᳓षाज्यं कृत्वा᳓ प्र᳓ हिणोमि दूरं᳓ स᳓ गछत्व् अप्सुष᳓दो᳓ ऽप्य् अग्नी᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

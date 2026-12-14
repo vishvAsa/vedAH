@@ -24,10 +24,10 @@ tvā ’karam arasā ’raso ’si*.
 I have unmanned thee, eunuch! yea, impotent! made thee- impotent, and robbed thee, weakling! of thy strength. Upon his head we set the horn, we set the branching ornament.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्लीब॑ क्ली॒बं त्वा॑करं॒ वध्रे॒ वध्रिं॑ त्वाकर॒मर॑सार॒सं त्वा॑करम्।  
-कु॒रीर॑मस्य शी॒र्षणि॒ कुम्बं॑ चाधि॒निद॑ध्मसि ॥
+क्ली᳓ब क्लीबं᳓ त्वाकरं व᳓ध्रे व᳓ध्रिं त्वाकरम् अ᳓रसारसं᳓ त्वाकरम् ।  
+कुरी᳓रम् अस्य शीर्ष᳓णि कु᳓म्बं चाधिनि᳓दध्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

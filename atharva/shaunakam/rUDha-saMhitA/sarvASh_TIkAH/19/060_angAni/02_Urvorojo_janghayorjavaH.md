@@ -38,10 +38,10 @@ iii. 50. 2 and iv. 27. 1 we have the adjective stem *javás:* cf. *Gram.*
 May I have power in my thighs, swiftness in my legs, stedfast- ness in my feet. May all my members be uninjured and my soul unimpaired.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्वोरोजो॒ जङ्घ॑योर्ज॒वः पाद॑योः।  
-प्र॑ति॒ष्ठा अरि॑ष्टानि मे॒ सर्वा॒त्मानि॑भृष्टः ॥
+ऊर्वो᳓र् ओ᳓जो ज᳓ङ्घयोर् जवः᳓ पा᳓दयोः ।  
+प्रतिष्ठा᳓ अ᳓रिष्टानि मे स᳓र्वात्मा᳓निभृष्टः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

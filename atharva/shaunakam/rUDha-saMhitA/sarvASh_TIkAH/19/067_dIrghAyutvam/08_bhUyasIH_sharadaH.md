@@ -41,9 +41,9 @@ as we had done before. \*⌊At p. 543⁹.⌋
 A hundred, yea, and even more.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूय॑सीः श॒रदः॑ श॒तात् ॥
+भू᳓यसीः शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

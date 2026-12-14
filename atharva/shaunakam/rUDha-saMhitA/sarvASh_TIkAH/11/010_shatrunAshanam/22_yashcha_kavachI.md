@@ -23,10 +23,10 @@ is no real variant. The comm. explains *ájman* as *ajati gacchaty anene
 Low lie the warrior, mailed, unmailed, each foeman in the rush of war. Down-smitten with the strings of bows, the fastenings of mail, the charge!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॑ कव॒ची यश्चा॑कव॒चो॒३॒॑मित्रो॒ यश्चाज्म॑नि।  
-ज्या॑पा॒शैः क॑वचपा॒शैरज्म॑ना॒भिह॑तः शयाम् ॥
+य᳓श् च कवची᳓ य᳓श् चाकवचो᳓ ऽमि᳓त्रो य᳓श् चा᳓ज्मनि ।  
+ज्यापाशैः᳓ कवचपाशै᳓र् अ᳓ज्मनाभि᳓हतः शयाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

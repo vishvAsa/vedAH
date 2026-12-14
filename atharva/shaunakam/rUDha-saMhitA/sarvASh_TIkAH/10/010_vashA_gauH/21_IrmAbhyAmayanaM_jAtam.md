@@ -20,10 +20,10 @@ Ppp. reads at the beginning *ayurmābhyām*, and in **c** *yatrā jajñire*.
 From thy fore-quarters and thy thighs motion was generated, Cow! Food from thine entrails was produced, and from thy belly came the plants.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॒र्माभ्या॒मय॑नं जा॒तं सक्थि॑भ्यां च वशे॒ तव॑।  
-आ॒न्त्रेभ्यो॑ जज्ञिरे अ॒त्रा उ॒दरा॒दधि॑ वी॒रुधः॑ ॥
+ईर्मा᳓भ्याम् अ᳓यनं जातं᳓ स᳓क्थिभ्यां च वशे त᳓व ।  
+आन्त्रे᳓भ्यो जज्ञिरे अत्रा᳓ उद᳓राद् अ᳓धि वीरु᳓धः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -42,10 +42,10 @@ from *te* to *nīcāir*.⌋
 One thing there is beyond this air, and something beyond that one, most hard to reach, remotest. I, Varuna, who know, to thee declare it. Let churls be mighty in the lower regions. Let Dasas sink into the earth beneath them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एकं॒ रज॑स ए॒ना प॒रो अ॒न्यदस्त्ये॒ना प॒र एके॑न दु॒र्णशं॑ चिद॒र्वाक्।  
-तत्ते॑ वि॒द्वान्व॑रुण॒ प्र ब्र॑वीम्य॒धोव॑चसः प॒णयो॑ भवन्तु नी॒चैर्दा॒सा उप॑ सर्पन्तु॒ भूमि॑म् ॥
+ए᳓कं र᳓जस एना᳓ परो᳓ अन्य᳓द् अ᳓स्त्य् एना᳓ पर᳓ ए᳓केन दुर्ण᳓शं चिद् अर्वा᳓क् ।  
+त᳓त् ते विद्वा᳓न् वरुण प्र᳓ ब्रवीम्य् अधो᳓वचसः पण᳓यो भवन्तु नीचै᳓र् दासा᳓ उ᳓प सर्पन्तु भू᳓मिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

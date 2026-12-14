@@ -20,10 +20,10 @@ Ppp. reads *mā ’va* for *mā vi* in **c**. The comm. omits *préṣitāu* in
 Let not the black dog and the brindled seize thee, two warders of the way sent forth by Yama. Come hither; do not hesitate: with mind averted stay not there.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्या॒मश्च॑ त्वा॒ मा श॒बल॑श्च॒ प्रेषि॑तौ य॒मस्य॒ यौ प॑थि॒रक्षी॒ श्वानौ॑।  
-अ॒र्वाङेहि॒ मा वि दी॑ध्यो॒ मात्र॑ तिष्ठः॒ परा॑ङ्मनाः ॥
+श्याम᳓श् च त्वा मा᳓ शब᳓लश् च प्रे᳓षितौ यम᳓स्य यौ᳓ पथिर᳓क्षी श्वा᳓नौ ।  
+अर्वा᳓ङ् ए᳓हि मा᳓ वि᳓ दीध्यो मा᳓त्र तिष्ठः प᳓राङ्मनाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

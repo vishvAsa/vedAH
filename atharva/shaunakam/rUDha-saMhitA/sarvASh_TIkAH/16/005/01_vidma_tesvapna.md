@@ -23,9 +23,9 @@ impossible, and wholly unimportant, to determine ⌊cf. introd. to vi.
 We know thine origin, O Sleep. Thou art the son of Grahi, the minister of Yama. Thou art the Ender, thou art Death. As such, O Sleep, we know thee well. As such preserve us from the evil dream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्म ते॑स्वप्न ज॒नित्रं॒ ग्राह्याः॑ पु॒त्रो᳡ऽसि॑ य॒मस्य॒ कर॑णः ॥
+विद्म᳓ ते स्वप्न जनि᳓त्रं ग्रा᳓ह्याः पुत्रो᳓ ऽसि यम᳓स्य क᳓रणः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

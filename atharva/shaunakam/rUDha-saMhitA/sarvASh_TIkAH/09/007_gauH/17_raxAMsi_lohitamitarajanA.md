@@ -17,9 +17,9 @@ Ppp. inverts the order of the two clauses, and reads *ūvadhyam*.
 Rakshasas are the blood, the Other Folk are the contents of the Stomach.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रक्षां॑सि॒ लोहि॑तमितरज॒ना ऊब॑ध्यम् ॥
+र᳓क्षांसि लो᳓हितम् इतरजना᳓ ऊ᳓बध्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

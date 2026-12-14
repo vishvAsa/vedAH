@@ -28,10 +28,10 @@ he paraphrases by *tvattoṣakarakarmavarjita.*
 I have departed still without a portion, wise God! according to thy will, the mighty. I, feeble man, was wroth with thee, O Manyu. Come in thy proper form and give us vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भा॒गः सन्नप॒ परे॑तो अस्मि॒ तव॒ क्रत्वा॑ तवि॒षस्य॑ प्रचेतः।  
-तं त्वा॑ मन्यो अक्र॒तुर्जि॑हीडा॒हं स्वा त॒नूर्ब॑ल॒दावा॑ न॒ एहि॑ ॥
+अभागः᳓ स᳓न्न् अ᳓प प᳓रेतो अस्मि त᳓व क्र᳓त्वा तविष᳓स्य प्रचेतः ।  
+तं᳓ त्वा मन्यो अक्रतु᳓र् जिहीडाहं᳓ स्वा᳓ तनू᳓र् बलदा᳓वा न ए᳓हि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

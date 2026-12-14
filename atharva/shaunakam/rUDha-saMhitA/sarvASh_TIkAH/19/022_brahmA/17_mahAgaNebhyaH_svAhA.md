@@ -16,9 +16,9 @@ title = "१७ महागणेभ्यः स्वाहा"
 To the great Ganas, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑हाग॒णेभ्यः॒ स्वाहा॑ ॥
+महागणे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

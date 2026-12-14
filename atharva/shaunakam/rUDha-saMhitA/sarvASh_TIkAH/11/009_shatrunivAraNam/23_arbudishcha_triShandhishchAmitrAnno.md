@@ -21,10 +21,10 @@ saṁdhitrayopetavajrāyudhābhimānī vā*.
 Arbudi and Trishandhi fall upon our foes and scatter them, So that, O Indra, Lord of Might, Slayer of Vritra, we may kill thousands of these our enemies!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अर्बु॑दिश्च॒ त्रिष॑न्धिश्चा॒मित्रा॑न्नो॒ वि वि॑ध्यताम्।  
-यथै॑षामिन्द्र वृत्रह॒न्हना॑म शचीपते॒ऽमित्रा॑णां सहस्र॒शः ॥
+अ᳓र्बुदिश् च त्रि᳓षन्धिश् चामि᳓त्रान् नो वि᳓ विध्यताम् ।  
+य᳓थैषाम् इन्द्र वृत्रहन् ह᳓नाम शचीपते ऽमि᳓त्राणां सहस्रशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

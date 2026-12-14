@@ -8,9 +8,9 @@ title = "०६ क्वाहतं परास्यः"
 The excellent, the golden son: where now hast thou aban- doned him? (with previous verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्वाह॑तं॒ परा॑स्यः ॥
+क्वा᳓हतं प᳓रास्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

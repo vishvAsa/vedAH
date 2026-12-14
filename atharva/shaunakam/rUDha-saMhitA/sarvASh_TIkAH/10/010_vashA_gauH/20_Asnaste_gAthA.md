@@ -19,10 +19,10 @@ Ppp. reads in **a** *bhavanti* for *abhavan*.
 Forth from thy mouth the Gathas came, from thy neck's nape sprang strength, O Cow. Sacrifice from thy flanks was born, and rays of sunlight from. thy teats,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒स्नस्ते॒ गाथा॑ अभवन्नु॒ष्णिहा॑भ्यो॒ बलं॑ वशे।  
-पा॑ज॒स्या᳡ज्जज्ञे य॒ज्ञ स्तने॑भ्यो र॒श्मय॒स्तव॑ ॥
+आस्न᳓स् ते गा᳓था अभवन्न् उष्णि᳓हाभ्यो ब᳓लं वशे ।  
+पाजस्या᳙ज् जज्ञे यज्ञ᳓ स्त᳓नेभ्यो रश्म᳓यस् त᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

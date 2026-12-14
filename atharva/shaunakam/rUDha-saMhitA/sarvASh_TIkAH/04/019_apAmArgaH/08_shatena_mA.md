@@ -22,10 +22,10 @@ but the comm. gives for the former his standing and always repeated
 Preserve me with a hundred, yea, protect me with a thousand aids. May mighty Indra, Lord of Plants! give store of strength and. power to thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तेन॑ मा॒ परि॑ पाहि स॒हस्रे॑णा॒भि र॑क्ष मा।  
-इन्द्र॑स्ते वीरुधां पत उ॒ग्र ओ॒ज्मान॒मा द॑धत् ॥
+शते᳓न मा प᳓रि पाहि सह᳓स्रेणाभि᳓ रक्षा मा ।  
+इ᳓न्द्रस् ते वीरुधां पत उग्र᳓ ओज्मा᳓नम् आ᳓ दधत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

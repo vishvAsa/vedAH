@@ -25,10 +25,10 @@ cited in the commentary to other rules.
 Sama who gives one general hue was formed and fashioned from the earth: Further this work efficiently. Restore the colours that were his.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्या॒मा स॑रूपं॒कर॑णी पृथि॒व्या अध्युद्भृ॑ता।  
-इ॒दमू॑ षु॒ प्र सा॑धय॒ पुना॑ रू॒पाणि॑ कल्पय ॥
+श्यामा᳓ सरूपंक᳓रणी पृथिव्या᳓ अ᳓ध्य् उ᳓द्भृता ।  
+इद᳓म् ऊ षु प्र᳓ साधय पु᳓ना रूपा᳓णि कल्पय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

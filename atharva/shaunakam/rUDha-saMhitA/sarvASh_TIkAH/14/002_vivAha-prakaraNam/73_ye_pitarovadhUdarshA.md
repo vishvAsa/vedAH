@@ -22,10 +22,10 @@ to be used when the bridal train passes by a burial-place.
 May they, the Fathers who, to view the bride, have joined this nuptial train, Grant to this lady and her lord children and peaceful happiness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पि॒तरो॑वधूद॒र्शा इ॒मं व॑ह॒तुमाग॑मन्।  
-ते अ॒स्यै व॒ध्वै॒ संप॑त्न्यै प्र॒जाव॒च्छर्म॑यच्छन्तु ॥
+ये᳓ पित᳓रो वधूदर्शा᳓ इमं᳓ वहतु᳓म् आ᳓गमन् ।  
+ते᳓ अस्यै᳓ वध्वै᳙ सं᳓पत्न्यै प्रजा᳓वच् छ᳓र्म यछन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

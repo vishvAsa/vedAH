@@ -22,10 +22,10 @@ with the sanction of the Anukr., which calls the pāda *bṛhatī*. ⌊Cf. iv.
 This sacrifice, the first of all, the past, the present, had its birth. From that arose this universe, yea, all this world of brightness, brought by Rohita the heavenly Sage.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य॒ज्ञः प्र॑थ॒मो भू॒तो भव्यो॑ अजायत।  
-तस्मा॑द्ध जज्ञ इ॒दं सर्वं॒ यत्किं चे॒दं वि॒रोच॑ते॒ रोहि॑तेन॒ ऋषि॒णाभृ॑तम् ॥
+स᳓ यज्ञः᳓ प्रथमो᳓ भूतो᳓ भ᳓व्यो अजायत ।  
+त᳓स्माद् ध जज्ञ इदं᳓ स᳓र्वं य᳓त् किं᳓ चेदं᳓ विरो᳓चते रो᳓हितेन ऋ᳓षिणा᳓भृतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

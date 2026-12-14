@@ -26,10 +26,10 @@ of **c**.
 We drive you forth from cattle-shed, from axle, from within the wain, Ye daughters of Magundi, we frighten and chase you from out homes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्वो॑ गो॒ष्ठाद॑जामसि॒ निरक्षा॒न्निरु॑पान॒शात्।  
-निर्वो॑ मगुन्द्या दुहितरो गृ॒हेभ्य॑श्चातयामहे ॥
+नि᳓र् वो गोष्ठा᳓द् अजामसि नि᳓र् अ᳓क्षान् नि᳓र् उपानशा᳓त् ।  
+नि᳓र् वो मगुन्द्या दुहितरो गृहे᳓भ्यश् चातयामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

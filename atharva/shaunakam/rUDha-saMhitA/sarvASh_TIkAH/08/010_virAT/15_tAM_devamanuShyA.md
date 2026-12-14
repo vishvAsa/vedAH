@@ -16,9 +16,9 @@ title = "१५ तां देवमनुष्या"
 They drew the Waters forth with Vamadevya, with Yajnayaj- niya they milked out worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां दे॑वमनु॒ष्या᳡ अब्रुवन्नि॒यमे॒व तद्वे॑द॒ यदु॒भय॑ उप॒जीवे॑मे॒मामुप॑ ह्वयामहा॒ इति॑ ॥
+तां᳓ देवमनुष्या᳙ अब्रुवन्न् इय᳓म् एव᳓ त᳓द् वेद य᳓द् उभ᳓य उपजी᳓वेमेमा᳓म् उ᳓प ह्वयामहा इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

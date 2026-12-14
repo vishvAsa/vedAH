@@ -28,10 +28,10 @@ appeal to Agni. Ppp. reads at end *jambhaya*.
 Tear thou asunder, as of old, like tangles of a creeping plant. Demolish thou the Dasa's might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपि॑ वृश्च पुराण॒वद्व्र॒तते॑रिव गुष्पि॒तम्।  
-ओजो॑ दा॒स्यस्य॑ दम्भय ॥
+अ᳓पि वृश्च पुराणव᳓द् व्रत᳓तेर् इव गुष्पित᳓म् ।  
+ओ᳓जो दास᳓स्य दम्भय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

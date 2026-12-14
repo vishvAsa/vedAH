@@ -19,10 +19,10 @@ The comm. reads *sam etu* in **c**.
 Far as the heaven's four regions spread, far as the eye's most distant ken. So wide, so vast let power be mine, this vigour of the Elephant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॒च्चत॑स्रः प्र॒दिश॒श्चक्षु॒र्याव॑त्समश्नु॒ते।  
-ताव॑त्स॒मैत्वि॑न्द्रि॒यं मयि॒ तद्ध॑स्तिवर्च॒सम् ॥
+या᳓वच् च᳓तस्रः प्रदि᳓शश् च᳓क्षुर् या᳓वत् समश्नुते᳓ ।  
+ता᳓वत् समै᳓त्व् इन्द्रियं᳓ म᳓यि त᳓द् धस्तिवर्चस᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

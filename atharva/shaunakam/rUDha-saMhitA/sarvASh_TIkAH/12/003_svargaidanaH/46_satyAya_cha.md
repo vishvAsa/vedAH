@@ -25,10 +25,10 @@ ceremony. ⌊With **c**, cf. 52 **a**.⌋
 To Deities, to Truth, to holy Fervour this treasure we consign,. this rich deposit, At play, in meeting led it not desert us, never give out to anyone besides me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒त्याय॑ च॒ तप॑से दे॒वता॑भ्यो नि॒धिं शे॑व॒धिं परि॑ दद्म ए॒तम्।  
-मा नो॑ द्यू॒तेऽव॑ गा॒न्मा समि॑त्यां॒ मा स्मा॒न्यस्मा॒ उत्सृ॑जता पु॒रा मत् ॥
+सत्या᳓य च त᳓पसे देव᳓ताभ्यो निधिं᳓ शेवधिं᳓ प᳓रि दद्म एत᳓म् ।  
+मा᳓ नो द्यूते᳓ ऽव गान् मा᳓ स᳓मित्यां मा᳓ स्मान्य᳓स्मा उ᳓त् सृजता पुरा᳓ म᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

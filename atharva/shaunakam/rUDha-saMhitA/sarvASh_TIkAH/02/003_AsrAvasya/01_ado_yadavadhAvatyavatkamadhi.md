@@ -25,10 +25,10 @@ meant for *avatkam: avatakaṁ mama bheṣajam avatakaṁ parivācanam*). In
 That little spring of water which is running downward from the hill I turn to healing balm for thee that thou mayst be good medicine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒दो यद॑व॒धाव॑त्यव॒त्कमधि॒ पर्व॑तात्।  
-तत्ते॑ कृणोमि भेष॒जं सुभे॑षजं॒ यथास॑सि ॥
+अदो᳓ य᳓द् अवधा᳓वत्य् अवत्क᳓म् अ᳓धि प᳓र्वतात् ।  
+त᳓त् ते कृणोमि भेषजं᳓ सु᳓भेषजं य᳓था᳓ससि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

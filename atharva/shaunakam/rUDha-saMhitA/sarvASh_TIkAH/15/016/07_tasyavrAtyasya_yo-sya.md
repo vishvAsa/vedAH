@@ -18,10 +18,10 @@ title = "०७ तस्यव्रात्यस्य योऽस्य"
 His seventh downward breath are these sacrificial fees.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ सप्त॒मो᳡ऽपा॒नस्ता इ॒मा दक्षि॑णाः ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य सप्तमो᳓ ऽपान᳓स् ता᳓ इमा᳓ द᳓क्षिणाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

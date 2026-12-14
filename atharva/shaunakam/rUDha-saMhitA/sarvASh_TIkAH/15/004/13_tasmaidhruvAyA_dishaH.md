@@ -13,9 +13,9 @@ title = "१३ तस्मैध्रुवाया दिशः"
 तस्मै॑ ध्रु॒वाया॑ दि॒शः ॥१३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॑ध्रु॒वाया॑ दि॒शः ॥
+त᳓स्मै ध्रुवा᳓या दिशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

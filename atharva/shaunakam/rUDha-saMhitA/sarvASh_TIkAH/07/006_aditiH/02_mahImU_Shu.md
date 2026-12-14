@@ -54,10 +54,10 @@ The great mother of those of good vows, the wife of truth, we would invoke for a
 of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हीमू॒ षु मा॒तरं॑ सुव्र॒ताना॑मृ॒तस्य॒ पत्नी॒मव॑से हवामहे।  
-तु॑विक्ष॒त्राम॒जर॑न्तीमुरू॒चीं सु॒शर्मा॑ण॒मदि॑तिं सु॒प्रणी॑तिम् ॥
+मही᳓म् ऊ षु᳓ मात᳓रं सुव्रता᳓नाम् ऋत᳓स्य प᳓त्नीम् अ᳓वसे हवामहे ।  
+तुविक्षत्रा᳓म् अज᳓रन्तीम् उरूचीं᳓ सुश᳓र्माणम् अ᳓दितिं सुप्र᳓णीतिम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -187,8 +187,6 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 
 टिप्पणी:   २−(महीम्) महतीम् (उ) अवधारणे (सु) सुष्ठु। सत्कारेण (मातरम्) मातृसमानहिताम् (सुव्रतानाम्) शोभनकर्मवताम् (ऋतस्य) सत्यधर्मस्य (पत्नीम्) पालयित्रीम् (अवसे) रक्षणाय (हवामहे) आह्वयामः (तुविक्षत्राम्) बहुबलां बहुधनाम् (अजरन्तीम्) अजराम् (उरूचीम्) अ० ३।३।१। बहुविस्तारगताम् (सुशर्म्माणम्) उत्तमगृहयुक्ताम्। बहुसुखवतीम् (अदितिम्) अ० २।२८।४। अदीनां पृथिवीम्-निघ० १।१। (सुप्रणीतिम्) सुष्ठु प्रकृष्टनीतियुक्ताम् ॥
 </details>
-
-<div class="js_include" includetitle="false" newlevelforh1="2" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md"> </div>
 
 <details><summary>उवट-टीका</summary>
 

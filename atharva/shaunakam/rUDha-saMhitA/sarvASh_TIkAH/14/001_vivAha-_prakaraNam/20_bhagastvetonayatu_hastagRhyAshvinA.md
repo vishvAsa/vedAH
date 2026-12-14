@@ -20,10 +20,10 @@ RV. (x. 85. 26) begins with *pūṣā́* instead of *bhágas*. In Kāuś. (76.
 Let Bhaga take thy hand and hence conduct thee: let the two Asvins on their car transport thee. Go to the house to be the household's mistress, and speak as lady to thy gathered people.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॑स्त्वे॒तोन॑यतु हस्त॒गृह्या॒श्विना॑ त्वा॒ प्र व॑हतां॒ रथे॑न।  
-गृ॒हान्ग॑च्छ गृ॒हप॑त्नी॒यथासो॑ व॒शिनी॒ त्वं वि॒दथ॒मा व॑दासि ॥
+भ᳓गस् त्वेतो᳓ नयतु हस्तगृ᳓ह्याश्वि᳓ना त्वा प्र᳓ वहतां र᳓थेन ।  
+गृहा᳓न् गछ गृह᳓पत्नी य᳓था᳓सो वशि᳓नी त्वं᳓ विद᳓थम् आ᳓ वदासि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ The Anukr. appears to allow the contraction *śivā ’sm-* in **d**. ⌊As to
 One and a hundred Fortunes all together are at his birth born with a mortal's body. Of these we send away the most unlucky: keep lucky ones for us, O Jatavedas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑शतं ल॒क्ष्म्यो॒३॒॑ मर्त्य॑स्य सा॒कं त॒न्वा᳡ ज॒नुषोऽधि॑ जा॒ताः।  
-तासां॒ पापि॑ष्ठा॒ निरि॒तः प्र हि॑ण्मः शि॒वा अ॒स्मभ्यं॑ जातवेदो॒ नि य॑च्छ ॥
+ए᳓कशतं लक्ष्म्यो᳙३ म᳓र्त्यस्य साकं᳓ तन्वा᳙ जनु᳓षो᳓ ऽधि जाताः᳓ ।  
+ता᳓सां पा᳓पिष्ठा नि᳓र् इतः᳓ प्र᳓ हिण्मः शिवा᳓ अस्म᳓भ्यं जातवेदो नि᳓यछ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

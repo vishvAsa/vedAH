@@ -22,10 +22,10 @@ all this mischief is the consequence of her ill-treatment. Ppp. combines
 When infants die, untimely born, when herds of cattle waste away, When heroes strike each other dead, the Brahman's wife destroyeth them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये गर्भा॑ अव॒पद्य॑न्ते॒ जग॒द्यच्चा॑पलु॒प्यते॑।  
-वी॒रा ये तृ॒ह्यन्ते॑ मि॒थो ब्र॑ह्मजा॒या हि॑नस्ति॒ तान् ॥
+ये᳓ ग᳓र्भा अवप᳓द्यन्ते ज᳓गद् य᳓च् चापलुप्य᳓ते ।  
+वीरा᳓ ये᳓ तृह्य᳓न्ते मिथो᳓ ब्रह्मजाया᳓ हिनस्ति ता᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

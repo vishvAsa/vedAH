@@ -18,10 +18,10 @@ Ppp. reads *vas* instead of *u* in **c**.
 O Serpent, Indra hath destroyed the sire who first engendered thee: And when these snakes are pierced and bored what sap and vigour will be theirs?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ जघान प्रथ॒मं ज॑नि॒तार॑महे॒ तव॑।  
-तेषा॑मु तृ॒ह्यमा॑णानां॒ कः स्वि॒त्तेषा॑मस॒द्रसः॑ ॥
+इ᳓न्द्रो जघान प्रथमं᳓ जनिता᳓रम् अहे त᳓व ।  
+ते᳓षाम् उ तृह्य᳓माणानां कः᳓ स्वित् ते᳓षाम् असद् र᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -41,10 +41,10 @@ None of the mss. have the second half-verse; it was added because it seemed call
 Protect my company, protect its courteous members, courteous. God! Only through thee, O much-invoked, may I be ever rich in kine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्रा पुरुहूत॒ विश्व॒मायु॒र्व्य᳡श्नवत्।  
-अह॑रहर्ब॒लिमित्ते॒ हर॒न्तोऽश्वा॑येव॒ तिष्ठ॑ते घा॒सम॑ग्ने ॥
+त्वाम् इन्द्रा पुरुहूत वि᳓श्वम् आ᳓युर् व्य् अ᳙श्नवन् ।  
+अ᳓हरहर् बलि᳓म् इ᳓त् ते ह᳓रन्तो᳓ ऽश्वायेव ति᳓ष्ठते घास᳓म् अग्ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

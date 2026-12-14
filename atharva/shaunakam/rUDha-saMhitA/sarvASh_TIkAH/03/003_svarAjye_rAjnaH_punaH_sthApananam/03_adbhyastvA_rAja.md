@@ -24,10 +24,10 @@ numbered from this one on.
 King Varuna call thee hither from the waters! From hills and mountains Soma call thee hither! Let Indra call thee hither to these people. Fly hither to these people as a falcon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒द्भ्यस्त्वा॒ राज॒ वरु॑णो ह्वयतु॒ सोम॑स्त्वा ह्वयतु॒ पर्व॑तेभ्यः।  
-इन्द्र॑स्त्वा ह्वयतु वि॒ड्भ्य आ॒भ्यः श्ये॒नो भू॒त्वा विश॒ आ प॑ते॒माः ॥
+अद्भ्य᳓स् त्वा रा᳓ज व᳓रुणो ह्वयतु सो᳓मस् त्वा ह्वयतु प᳓र्वतेभ्यः ।  
+इ᳓न्द्रस् त्वा ह्वयतु विड्भ्य᳓ आभ्यः᳓ श्येनो᳓ भूत्वा᳓ वि᳓श आ᳓ पतेमाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

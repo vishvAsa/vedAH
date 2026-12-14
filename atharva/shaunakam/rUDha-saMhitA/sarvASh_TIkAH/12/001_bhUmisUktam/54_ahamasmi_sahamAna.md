@@ -50,10 +50,10 @@ vāmabhūtam av-*. The Anukr. does not heed the redundant syllable in
 I am victorious, I am called the lord superior on earth, Triumphant, all-o'erpowering the conqueror on every side
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हम॑स्मि॒ सह॑मान॒ उत्त॑रो॒ नाम॒ भूम्या॑म्।  
-अ॑भी॒षाड॑स्मि विश्वा॒षाडाशा॑माशां विषास॒हिः ॥
+अह᳓म् अस्मि स᳓हमान उ᳓त्तरो ना᳓म भू᳓म्याम् ।  
+अभीषा᳓ड् अस्मि विश्वाषा᳓ड् आ᳓शामाशां विषासहिः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

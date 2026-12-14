@@ -23,10 +23,10 @@ Their lustre is the Darbha-grass, its young shoots are their
 horse's tail: the reed's plume is their chariot seat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒र्भः शो॒चिस्त॒रूण॑क॒मश्व॑स्य॒ वारः॑ परु॒षस्य॒ वारः॑।  
-रथ॑स्य॒ बन्धु॑रम् ॥
+दर्भः᳓ शोचि᳓स् तरू᳓णकम् अ᳓श्वस्य वा᳓रः परुष᳓स्य वा᳓रः ।  
+र᳓थस्य ब᳓न्धुरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ Ppp. reads in **a** *śīrṣaktyaṁ*, and in **b** *tṛtīyakam* for
 Each pain and ache that racks the head, earache, and erysipelas,. All malady that wrings thy brow we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शीर्ष॒क्तिं शी॑र्षाम॒यं क॑र्णशू॒लं वि॑लोहि॒तम्।  
-सर्वं॑ शीर्ष॒ण्यं᳡ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+शीर्षक्तिं᳓ शीर्षामयं᳓ कर्णशूलं᳓ विलोहित᳓म् ।  
+स᳓र्वं शीर्षन्यं᳙ ते रो᳓गं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

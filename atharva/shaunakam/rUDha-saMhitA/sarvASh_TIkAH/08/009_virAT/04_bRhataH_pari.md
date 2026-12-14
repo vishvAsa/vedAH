@@ -18,10 +18,10 @@ Ppp. reads *ṣaṣṭhaḥ* instead of -*ṭhāt*.
 Out of the Brihat as the sixth five Salmons have been fashioned forth: From Brihati was Brihat formed: whence was the Brihati com- posed?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॑ह॒तः परि॒ सामा॑नि ष॒ष्ठात्पञ्चाधि॒ निर्मि॑ता।  
-बृ॒हद्बृ॑ह॒त्या निर्मि॑तं॒ कुतोऽधि॑ बृह॒ती मि॒ता ॥
+बृहतः᳓ प᳓रि सा᳓मानि षष्ठा᳓त् प᳓ञ्चा᳓धि नि᳓र्मिता ।  
+बृह᳓द् बृहत्या᳓ नि᳓र्मितं कु᳓तो᳓ ऽधि बृहती᳓ मिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

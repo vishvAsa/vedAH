@@ -21,10 +21,10 @@ bibhratī śālām* (cf. our 16 **c**) *amṛto sāumyaṁ sadaḥ* for **c, d**
 May Indra, Agni, deathless Gods, protect the house where Soma dwells, House that was founded with the prayer, built and erected by the wise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णा॒ शालां॒ निमि॑तां क॒विभि॒र्निमि॑तां मि॒ताम्।  
-इ॑न्द्रा॒ग्नी र॑क्षतां॒ शाला॑म॒मृतौ॑ सो॒म्यं सदः॑ ॥
+ब्र᳓ह्मणा शा᳓लां नि᳓मितां कवि᳓भिर् नि᳓मितां मिता᳓म् ।  
+इन्द्राग्नी᳓ रक्षतां शा᳓लाम् अमृ᳓तौ सोम्यं᳓ स᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

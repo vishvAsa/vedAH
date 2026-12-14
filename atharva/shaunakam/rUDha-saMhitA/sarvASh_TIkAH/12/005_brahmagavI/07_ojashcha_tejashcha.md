@@ -17,9 +17,9 @@ sense (*indriyá*), and fortune, and virtue (*dhárma*),—
 The energy and vigour, the power and might the speech and mental strength, the glory and duty;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओज॑श्च॒ तेज॑श्च॒ सह॑श्च॒ बलं॑ च॒ वाक्चे॑न्द्रि॒यं च॒ श्रीश्च॒ धर्म॑श्च ॥
+ओ᳓जश् च ते᳓जश् च स᳓हश् च ब᳓लं च वा᳓क् चेन्द्रियं᳓ च श्री᳓श् च ध᳓र्मश् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

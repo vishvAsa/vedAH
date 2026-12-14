@@ -23,10 +23,10 @@ read in **a** *-já rtásya* (p. *prathama॰jā́: ṛtásya* ⌊cf. JAGS. x. 4
 Six Elements arose, first-born of Order: the six-day time is carried by six Samans. Six-yoked the plough is, as each trace is numbered: they call both broad ones six; six, Earth and Heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-षड्जाता भू॒ता प्र॑थम॒जर्तस्य॒ षडु॒ सामा॑नि षड॒हं व॑हन्ति।  
-ष॑ड्यो॒गं सीर॒मनु॒ साम॑साम॒ षडा॑हु॒र्द्यावा॑पृथि॒वीः षडु॒र्वीः ॥
+ष᳓ट् जाता᳓ भूता᳓ प्रथमजा᳓ ऋत᳓स्य ष᳓ट् उ सा᳓मानि षटहं᳓ वहन्ति ।  
+षट्योगं᳓ सी᳓रम् अ᳓नु सा᳓मसाम ष᳓ट् आहुर् द्या᳓वापृथिवीः᳓ ष᳓ट् उर्वीः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

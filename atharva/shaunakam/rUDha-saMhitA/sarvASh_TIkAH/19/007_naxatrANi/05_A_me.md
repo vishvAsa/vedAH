@@ -20,10 +20,10 @@ There are no difficulties or variants in this verse.
 Satabhishak afford me ample freedom, and both the Proshtha- padas guard me safely. Revati and the Asvayujas bring me luck, and the Bharanis abundant riches!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ मे॑ म॒हच्छ॒तभि॑ष॒ग्वरी॑य॒ आ मे॑ द्व॒या प्रोष्ठ॑पदा सु॒शर्म॑।  
-आ रे॒वती॑ चाश्व॒युजौ॒ भगं॑ म॒ आ मे॑ र॒यिं भर॑ण्य॒ आ व॑हन्तु ॥
+आ᳓ मे मह᳓च् छत᳓भिषग् व᳓रीय आ᳓ मे द्वया᳓ प्रो᳓ष्ठपदा सुश᳓र्म ।  
+आ᳓ रेव᳓ती चाश्वयु᳓जौ भ᳓गं म आ᳓ मे रयिं᳓ भ᳓रण्य आ᳓ वहन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

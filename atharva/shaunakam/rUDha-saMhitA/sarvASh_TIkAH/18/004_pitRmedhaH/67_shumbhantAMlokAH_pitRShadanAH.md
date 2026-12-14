@@ -21,9 +21,9 @@ xviii. 3. 56.⌋
 Bright be to thee those worlds where dwell the Fathers! I seat thee in that sphere which they inhabit.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शुम्भ॑न्तांलो॒काः पि॑तृ॒षद॑नाः पितृ॒षद॑ने त्वा लो॒क आ सा॑दयामि ॥
+शु᳓म्भन्तां लोकाः᳓ पितृष᳓दनाः पितृष᳓दने त्वा लोक᳓ आ᳓ सादयामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ parts of 11-13, not metrical as it stands.
 As honey-bees collect and add fresh honey to their honey store, Even so may both the Asvins lay splendour and strength within my soul.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ मधु॑ मधु॒कृतः॑ सं॒भर॑न्ति॒ मधा॒वधि॑।  
-ए॒वा मे॑ अश्विना॒ वर्च॑ आ॒त्मनि॑ ध्रियताम् ॥
+य᳓था म᳓धु मधुकृ᳓तः संभ᳓रन्ति म᳓धाव् अ᳓धि ।  
+एवा᳓ मे अश्विना व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

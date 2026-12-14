@@ -27,10 +27,10 @@ authorities; of our mss., only O.Op.R.K. have *śṛtám*. The comm. has
 Let all thy rapid flames, O Jatavedas, wherewith thou fillest heaven and earth's mid-region, Follow the goat as he goes on, united: then with the others, most auspicious, aid us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॑ शो॒चयो॒रंह॑यो जातवेदो॒ याभि॑रापृ॒णासि॒ दिव॑म॒न्तरि॑क्षम्।  
-अ॒जं यन्त॒मनु॒ ताःसमृ॑ण्वता॒मथेत॑राभिः शि॒वत॑माभिः शृ॒तं कृ॑धि ॥
+या᳓स् ते शोच᳓यो रं᳓हयो जातवेदो या᳓भिर् आपृणा᳓सि दि᳓वम् अन्त᳓रिक्षम् ।  
+अजं᳓ य᳓न्तम् अ᳓नु ताः᳓ स᳓म् ऋण्वताम् अ᳓थे᳓तराभिः शिव᳓तमाभिः शृतं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

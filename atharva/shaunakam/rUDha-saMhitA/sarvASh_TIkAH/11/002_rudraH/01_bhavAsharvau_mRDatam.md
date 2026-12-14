@@ -21,10 +21,10 @@ The comm. first explains *mā́* in **a** as if it were *mā*, object of
 Bhava and Sarva, spare us, be not hostile. Homage to you, twin Lords of beasts and spirits! Shoot not the arrow aimed and drawn against us: forbear to harm our quadrupeds and bipeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भवा॑शर्वौ मृ॒डतं॒ माभि या॑तं॒ भूत॑पती॒ पशु॑पती॒ नमो॑ वाम्।  
-प्रति॑हिता॒माय॑तां॒ मा वि स्रा॑ष्टं॒ मा नो॑ हिंसिष्टं द्वि॒पदो॒ मा चतु॑ष्पदः ॥
+भ᳓वाशर्वौ मृड᳓तं मा᳓भि᳓ यातं भू᳓तपती प᳓शुपती न᳓मो वाम् ।  
+प्र᳓तिहिताम् आ᳓यतां मा᳓ वि᳓ स्राष्टम् मा᳓ नो हिंसिष्टं द्विप᳓दो मा᳓ च᳓तुष्पदः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

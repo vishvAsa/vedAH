@@ -20,10 +20,10 @@ meter is plainly *anuṣṭubh*.
 Heaven, Earth, and Mitra here have caused mine eyes to be- anointed well, Savitar, Brahmanaspati take care that they be duly balmed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वाक्तं॑ मे॒ द्यावा॑पृथि॒वी स्वाक्तं॑ मि॒त्रो अ॑कर॒यम्।  
-स्वाक्तं॑ मे॒ ब्रह्म॑ण॒स्पतिः॒ स्वाक्तं॑ सवि॒ता क॑रत् ॥
+स्वा᳓क्तं मे द्या᳓वापृथिवी᳓ स्वा᳓क्तं मित्रो᳓ अकर् अय᳓म् ।  
+स्वा᳓क्तं मे ब्र᳓ह्मणस् प᳓तिः स्वा᳓क्तं सविता᳓ करत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

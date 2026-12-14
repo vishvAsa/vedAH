@@ -31,10 +31,10 @@ emendation.⌋ Ppp. reads in **b** *tisro dyāṁ pṛth-*.
 Through all three skies the plant hath pierced, and the three regions of the earth; With thee I split in twain the tongue and words of the bad- hearted man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो दि॒वो अत्य॑तृणत्ति॒स्र इ॑माः पृथि॒वीरु॒त।  
-त्वया॒हं दु॒र्हार्दो॑ जि॒ह्वां नि तृ॑णद्मि॒ वचां॑सि ॥
+तिस्रो᳓ दिवो᳓ अ᳓त्य् अतृणत् तिस्र᳓ इमाः पृथिवी᳓र् उत᳓ ।  
+त्व᳓याहं᳓ दुर्हा᳓र्दो जिह्वां᳓ नि᳓ तृणद्मि व᳓चांसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

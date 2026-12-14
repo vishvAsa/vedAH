@@ -21,10 +21,10 @@ Anukr. refuses all resolution, and counts the pāda as of 6 syllables.
 Thou art the safeguard of the men, thou art the safeguard of the kine, Thou standest ready to protect the horses that are fleet of foot.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑रि॒पाणं॒ पुरु॑षाणां परि॒पाणं॒ गवा॑मसि।  
-अश्वा॑ना॒मर्व॑तां परि॒पाणा॑य तस्थिषे ॥
+परिपा᳓णं पु᳓रुषाणां परिपा᳓णं ग᳓वां असि ।  
+अ᳓श्वानाम् अ᳓र्वताम् परिपा᳓णाय तस्थिषे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

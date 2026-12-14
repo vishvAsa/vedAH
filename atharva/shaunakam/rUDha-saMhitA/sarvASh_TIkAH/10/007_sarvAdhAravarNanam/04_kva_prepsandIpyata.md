@@ -20,10 +20,10 @@ the mss. accent *svít* in **d**.
 Whitherward yearning blazeth Agni upward? Whitherward yearning bloweth Matarisvan? Who out of many, tell me, is that Skambha to whom with long- ing go the turning pathways?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्व१॒॑ प्रेप्स॑न्दीप्यत ऊ॒र्ध्वो अ॒ग्निः क्व१॒॑ प्रेप्स॑न्पवते मात॒रिश्वा॑।  
-यत्र॒ प्रेप्स॑न्तीरभि॒यन्त्या॒वृतः॑ स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+क्व᳙१ प्रे᳓प्सन् दीप्यत ऊर्ध्वो᳓ अग्निः᳓ क्व᳙१ प्रे᳓प्सन् पवते मातरि᳓श्वा ।  
+य᳓त्र प्रे᳓प्सन्तीर् अभिय᳓न्त्य् आवृ᳓तः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -41,10 +41,10 @@ steno* etc.⌋.
 Yes, Ramya is the name thou hast assumed. The men who fain. would spoil. My wealth do thou annoy, O Night, that not one robber may appear, none may a second time appear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शम्या॑ ह॒ नाम॑ दधि॒षे मम॒ दिप्स॑न्ति॒ ये धना॑।  
-रात्री॒हि तान॑सुत॒पा य स्ते॒नो न वि॒द्यते॒ यत्पुन॒र्न वि॒द्यते॑ ॥
+श᳓म्या ह ना᳓म दधिषे᳓ म᳓म दि᳓प्सन्ति ये᳓ ध᳓ना ।  
+रा᳓त्रीहि᳓ ता᳓न् असुतपा᳓ य᳓ स्तेनो᳓ न᳓ विद्य᳓ते य᳓त् पु᳓नर् न᳓ विद्य᳓ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

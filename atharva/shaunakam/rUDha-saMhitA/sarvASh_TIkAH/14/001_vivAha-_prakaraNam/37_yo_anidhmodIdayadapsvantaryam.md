@@ -23,10 +23,10 @@ in the water.
 He who in water shines unfed with fuel, whom sages worship in their sacrifices. May he, the Waters' Child, send us sweet waters those that en- hanced the power of mighty Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑नि॒ध्मोदी॒दय॑द॒प्स्व१॒॑न्तर्यं विप्रा॑स॒ ईड॑ते अध्व॒रेषु॑।  
-अपां॑ नपा॒न्मधु॑मतीर॒पोदा॒ याभि॒रिन्द्रो॑ वावृ॒धे वी॒र्या᳡वान् ॥
+यो᳓ अनिध्मो᳓ दीद᳓यद् अप्स्व् अ᳙१न्त᳓र् यं᳓ वि᳓प्रास ई᳓डते अध्वरे᳓षु ।  
+अ᳓पां नपान् म᳓धुमतीर् अपो᳓ दा या᳓भिर् इ᳓न्द्रो वावृधे᳓ वीर्या᳙वान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

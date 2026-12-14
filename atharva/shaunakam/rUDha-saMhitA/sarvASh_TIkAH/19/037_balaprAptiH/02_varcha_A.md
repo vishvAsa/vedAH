@@ -30,10 +30,10 @@ unusual restraint on his part.
 For mighty strength, for action, I receive thee, for manly power, to last a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्च॒ आ धे॑हि मे त॒न्वां॒३॒॑ सह॒ ओजो॒ वयो॒ बल॑म्।  
-इ॑न्द्रि॒याय॑ त्वा॒ कर्म॑णे वी॒र्या᳡य॒ प्रति॑ गृह्णामि श॒तशा॑रदाय ॥
+व᳓र्च आ᳓ धेहि मे तन्वा᳙३ं स᳓ह ओ᳓जो व᳓यो ब᳓लम् ।  
+इन्द्रिया᳓य त्वा क᳓र्मणे वीर्या᳙य प्र᳓ति गृह्णामि शत᳓शारदाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,9 +25,9 @@ in our text the lost accent-mark under the *ti* of *jīvanti* in **d**.
 She rose approached the Apsarases and Gandharvas. They called her, Come to us, O Fragrant-scented! The son of Suryavarchas, Chitraratha, was her dear calf, her pail. a lotus-petal. The son of Suryavarchas, Vasuruchi, milked and drew from her most delightful fragrance. That scent supports Apsarases and Gandharvas. He who knows this becomes a meet supporter, and round him ever breathes delicious odour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑त्पि॒तृभ्यो॑ मा॒स्युप॑मास्यं ददति॒ प्र पि॑तृ॒याणं॒ पन्थां॑ जानाति॒ य ए॒वं वेद॑ ॥
+त᳓स्मात् पितृ᳓भ्यो मास्य् उ᳓पमास्यं ददति प्र᳓ पितृया᳓णं प᳓न्थां जानाति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

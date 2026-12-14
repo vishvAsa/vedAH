@@ -20,10 +20,10 @@ of **c**. The verse is rather *svarāj* than *bhurij*.
 This charm, this Varana healeth all diseases, bright with a thou- sand eyes and golden glister. This charm shall conquer and cast down thy foemen. Be thou the first to slay the men who hate thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं म॒णिर्व॑र॒णो वि॒श्वभे॑षजः सहस्रा॒क्षो हरि॑तो हिर॒ण्ययः॑।  
-स ते॒ शत्रू॒नध॑रान्पादयाति॒ पूर्व॒स्तान्द॑भ्नुहि॒ ये त्वा॑ द्वि॒षन्ति॑ ॥
+अयं᳓ मणि᳓र् वरणो᳓ विश्व᳓भेषजः सहस्राक्षो᳓ ह᳓रितो हिरण्य᳓यः ।  
+स᳓ ते श᳓त्रून् अ᳓धरान् पादयाति पू᳓र्वस् ता᳓न् दभ्नुहि ये᳓ त्वा द्विष᳓न्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

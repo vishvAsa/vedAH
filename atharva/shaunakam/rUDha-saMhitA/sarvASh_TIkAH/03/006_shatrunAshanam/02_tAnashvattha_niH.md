@@ -27,10 +27,10 @@ Ppp. adds a verse of its own: *yathā ’śvattha niṣṇāmi pūrvāṅ jātā
 Crush down my foes, Asvattha! Rend, O Burster, those who storm and rage, With Indra, slayer of the fiends, with Mitra and with Varuna.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तान॑श्वत्थ॒ निः शृ॑णीहि॒ शत्रू॑न्वैबाध॒दोध॑तः।  
-इन्द्रे॑ण वृत्र॒घ्ना मे॒दी मि॒त्रेण॒ वरु॑णेन च ॥
+ता᳓न् अश्वत्थ निः᳓ शृणीहि श᳓त्रून् वैबाधदो᳓धतः ।  
+इ᳓न्द्रेण वृत्रघ्ना᳓ मेदी᳓ मित्रे᳓ण व᳓रुणेन च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

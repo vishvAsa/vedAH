@@ -8,10 +8,10 @@ title = "०५ पत्नी यदृश्यते"
 There is good resting for the cows. Take thy delight.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒त्नी यदृ॑श्यते प॒त्नी यक्ष्य॑माणा जरित॒रोथामो॑ दै॒व।  
-हो॒ता वि॑ष्टीमे॒न ज॑रित॒रोथामो॑ दै॒व ॥
+पत्नी᳓ य᳓दृश्यते पत्नी᳓ य᳓क्ष्यमाणा जरितरो᳓था᳓मो दैव᳓ ।  
+होता᳓ विष्टीमेन᳓ जरितर् ओ᳓था᳓मो दैव᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

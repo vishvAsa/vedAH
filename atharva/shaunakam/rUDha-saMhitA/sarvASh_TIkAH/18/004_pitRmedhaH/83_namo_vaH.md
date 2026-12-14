@@ -17,9 +17,9 @@ Fathers, to that of yours which is cruel.
 Hail, Fathers, to what is awful! Hail to what is terrible in you!'
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ वः पितरो॒यद्घो॒रं तस्मै॒ नमो॑ वः पितरो॒ यत्क्रू॒रं तस्मै॑ ॥
+न᳓मो वः पितरो य᳓द् घोरं᳓ त᳓स्मै न᳓मो वः पितरो य᳓त् क्रूरं᳓ त᳓स्मै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

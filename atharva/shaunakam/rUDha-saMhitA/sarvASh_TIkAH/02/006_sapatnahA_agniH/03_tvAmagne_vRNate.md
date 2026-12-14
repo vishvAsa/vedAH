@@ -48,10 +48,10 @@ These Brahmins choose you, O Agni; be kind to us in our dwelling, O Agni;
 slaying rivals, O Agni, conquering plotters, watch heedfully in your own home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वाम॑ग्ने वृणते ब्राह्म॒णा इ॒मे शि॒वो अ॑ग्ने सं॒वर॑णे भवा नः।  
-स॑पत्न॒हाग्ने॑ अभिमाति॒जिद्भ॑व॒ स्वे गये॑ जागृ॒ह्यप्र॑युछन् ॥
+त्वा᳓म् अग्ने वृणते ब्राह्मणा᳓ इमे᳓ शिवो᳓ अग्ने संव᳓रणे भवा नः ।  
+सपत्नहा᳓ग्ने अभिमातिजि᳓द् भव स्वे᳓ ग᳓ये जागृह्य् अ᳓प्रयुछन् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

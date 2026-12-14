@@ -13,9 +13,9 @@ title = "१२ सीताः पर्शवः"
 Furrows are its ribs, sandy soils the undigested contents of its stomach.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीताः॒ पर्श॑वः॒ सिक॑ता॒ ऊब॑ध्यम् ॥
+सी᳓ताः प᳓र्शवः सि᳓कता ऊ᳓बध्यम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

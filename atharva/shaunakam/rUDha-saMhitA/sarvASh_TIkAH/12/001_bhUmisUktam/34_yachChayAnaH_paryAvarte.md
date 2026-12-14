@@ -31,11 +31,10 @@ both times for *bhūme*.
 When, as I lie, O Earth, I turn upon my right side and my left, When stretched at all our length we lay our ribs on thee who meetest us. Do us no injury there, O Earth who furnishest a bed for all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यच्छया॑नः प॒र्याव॑र्ते॒ दक्षि॑णं स॒ख्यम॒भि भू॑मे पा॒र्श्वम्।  
-उ॒त्ता॒नास्त्वा॑ प्र॒तीचीं॒ यत्पृ॒ष्टीभि॑रधि॒शेम॑हे।  
-मा हिं॑सी॒स्तत्र॑ नो भूमे॒ सर्व॑स्य प्रतिशीवरि ॥
+य᳓च् छ᳓यानः पर्या᳓वर्ते द᳓क्षिणं सव्य᳓म् अभि᳓ भूमे पार्श्व᳓म् उत्ताना᳓स् त्वा प्रती᳓चीं य᳓त् पृष्टी᳓भिर् अधिशे᳓महे ।  
+मा᳓ हिंसीस् त᳓त्र नो भूमे स᳓र्वस्य प्रतिशीवरि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

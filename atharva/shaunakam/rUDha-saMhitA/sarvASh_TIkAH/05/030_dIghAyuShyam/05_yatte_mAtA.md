@@ -23,10 +23,10 @@ root-aorist subj. from *sṛj*.
 Accept the healing medicine, the balm thy mother and thy sire, Thy sister and thy brother bring. I make thee live through lengthened years.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ मा॒ता यत्ते॑ पि॒ता जा॒मिर्भ्राता॑ च॒ सर्ज॑तः।  
-प्र॒त्यक्से॑वस्व भेष॒जं ज॒रद॑ष्टिं कृणोमि त्वा ॥
+य᳓त् ते माता᳓ य᳓त् ते पिता᳓ जमि᳓र् भ्रा᳓ता च स᳓र्जतः ।  
+प्रत्य᳓क् सेवस्व भेषजं᳓ जर᳓दष्टिं कृणोमि त्वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

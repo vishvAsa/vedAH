@@ -23,10 +23,10 @@ English of it is not so harsh.⌋
 I cook, I give, I offer up oblation. From what I gave let me not be disparted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स प॑चामि॒ स द॑दामि।  
-स य॑जे॒ स द॒त्तान्मा यू॑षम् ॥
+स᳓ पचामि स᳓ ददामि ।  
+स᳓ यजे स᳓ दत्ता᳓न् मा᳓ यूषम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

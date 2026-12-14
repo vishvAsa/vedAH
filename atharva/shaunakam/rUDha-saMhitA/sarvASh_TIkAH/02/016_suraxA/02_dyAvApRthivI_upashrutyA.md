@@ -25,9 +25,9 @@ Guard me from overhearing, Earth and Heaven! All hail to
 you!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यावा॑पृथिवी॒ उप॑श्रुत्या मा पातं॒ स्वाहा॑ ॥
+द्या᳓वापृथिवी उ᳓पश्रुत्या मा पातं स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

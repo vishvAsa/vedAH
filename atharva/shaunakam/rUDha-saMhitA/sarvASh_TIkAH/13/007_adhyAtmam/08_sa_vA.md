@@ -16,9 +16,9 @@ title = "०८ स वा"
 स वा अ॒ग्नेर॑जायत॒ तस्मा॑द॒ग्निर॑जायत ॥३६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वा अ॒ग्नेर॑जायत॒ तस्मा॑द॒ग्निर॑जायत ॥
+स᳓ वा᳓ अग्ने᳓र् अजायत त᳓स्माद् अग्नि᳓र् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

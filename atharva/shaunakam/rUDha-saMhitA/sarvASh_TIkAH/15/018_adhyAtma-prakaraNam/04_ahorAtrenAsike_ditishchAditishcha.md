@@ -17,9 +17,9 @@ skull-halves; the year \[his\] head.
 Day and Night are his nostrils. Diti and Aditi are his head and skull.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑होरा॒त्रेनासि॑के॒ दिति॒श्चादि॑तिश्च शीर्षकपा॒ले सं॑वत्स॒रः शिरः॑ ॥
+अहोरात्रे᳓ ना᳓सिके दि᳓तिश् चा᳓दितिश् च शीर्षकपाले᳓ संवत्सरः᳓ शि᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

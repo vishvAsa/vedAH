@@ -28,10 +28,10 @@ as it were the reverse of our iv. 6. 8 **a, b**, which see.
 Let Ushas and let Surya rise, let this the speech I utter rise. Let the strong male Prajapati arise with manly energy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदु॒षा उदु॒ सूर्य॒ उदि॒दं मा॑म॒कं वचः॑।  
-उदे॑जतु प्र॒जाप॑ति॒र्वृषा॒ शुष्मे॑ण वा॒जिना॑ ॥
+उ᳓द् उषा᳓ उ᳓द् उ सू᳓र्य उ᳓द् इदं᳓ मामकं᳓ व᳓चः ।  
+उ᳓द् एजतु प्रजा᳓पतिर् वृ᳓षा शु᳓ष्मेण वाजि᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

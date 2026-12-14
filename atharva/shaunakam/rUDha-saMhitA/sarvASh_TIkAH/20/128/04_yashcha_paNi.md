@@ -8,10 +8,10 @@ title = "०४ यश्च पणि"
 The most unprofitable churl, the wealthy men who brings no. gift, These, verily, as we have heard, are cast away by all the wise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॑ प॒णि रघु॑जि॒ष्ठ्यो यश्च॑ दे॒वाँ अदा॑शुरिः।  
-धीरा॑णां॒ शश्व॑ताम॒हं तद॑पा॒गिति॑ शुश्रुम ॥
+य᳓श्च पणि᳓ र᳓घुजिष्ठ्यो᳓ य᳓श्च देवाँ᳓ अ᳓दाशुरिः ।  
+धी᳓राणां श᳓श्वताम् अहं᳓ त᳓द् अपाग् इ᳓ति शुश्रुम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

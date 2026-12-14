@@ -47,10 +47,10 @@ fill your hands with many treasures, bestow from the right and from the left!
 fill your hands with many treasures, bestow [them] from the right and from the left!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वो वि॑ष्ण उ॒त वा॑ पृ॑थि॒व्या म॒हो वि॑ष्ण उ॒रोर॒न्तरि॑क्षात्।  
-हस्तौ॑ पृणस्व ब॒हुभि॑र्वस॒व्यैरा॒प्रय॑च्छ॒ दक्षि॑णा॒दोत स॒व्यात् ॥
+दिवो᳓ विष्ण उत᳓ पृथिव्या᳓ महो᳓ विष्ण उरो᳓र् अन्त᳓रिक्षात् ।  
+ह᳓स्तौ पृणस्व बहु᳓भिर् वसव्यै᳓र् आप्र᳓यछ द᳓क्षिणाद् ओ᳓त᳓ सव्या᳓त् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

@@ -18,12 +18,12 @@ season "gathering" by name, namely the goat etc. etc.
 The man who knows the season called the Meeting takes to him- self the gathering fame, his hated rival's gathering fame. The Goat Panchaudana is this Meeting season.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वै सं॒यन्तं॒ नाम॒र्तुं वेद॑।  
-सं॑य॒तींसं॑यतीमे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रिय॒मा द॑त्ते।  
-ए॒ष वै सं॒यन्नाम॒र्तुर्यद॒जः पञ्चौ॑दनः।  
-निरे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रियं॑ दहति॒ भव॑त्या॒त्मना॒ यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+यो᳓ वै᳓ संय᳓न्तं ना᳓म र्तुं᳓ वे᳓द ।  
+संयतीं᳓संयतीम् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं आ᳓ दत्ते ।  
+एष᳓ वै᳓ संय᳓न् ना᳓म र्तु᳓र् य᳓द् अजः᳓ प᳓ञ्चौदनः ।  
+नि᳓र् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं दहति भ᳓वत्य् आत्म᳓ना यो᳙३ ऽजं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

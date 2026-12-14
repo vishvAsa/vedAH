@@ -25,10 +25,10 @@ female demon supposed to belong to the defiled article.
 Let him flash gloom away from us, the blue, the yellow and the red. I fasten to this pillar here the burning pest Prishataki.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपा॒स्मत्तम॑उच्छतु॒ नीलं॑ पि॒शङ्ग॑मु॒त लोहि॑तं॒ यत्।  
-नि॑र्दह॒नी या पृ॑षात॒क्य१॒॑स्मिन्तांस्था॒णावध्या स॑जामि ॥
+अ᳓पास्म᳓त् त᳓म उछतु नी᳓लं पिश᳓ङ्गम् उत᳓ लो᳓हितं य᳓त् ।  
+निर्दहनी᳓ या᳓ पृषातक्य् अ᳙स्मि᳓न् तां᳓ स्थाणा᳓व् अ᳓ध्य् आ᳓ सजामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

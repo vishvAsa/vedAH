@@ -22,10 +22,10 @@ character of this verse and of vs. 14.
 Let lightning flash on every side: from all the regions blow the winds! Urged by the Maruts let the clouds pour down their rain upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आशा॑माशां॒ वि द्यो॑ततां॒ वाता॑ वान्तु दि॒शोदि॑शः।  
-म॒रुद्भिः॒ प्रच्यु॑ता मे॒घाः सं य॑न्तु पृथि॒वीमनु॑ ॥
+आ᳓शामाशां वि᳓ द्योततां वा᳓ता वान्तु दिशो᳓दिशः ।  
+मरु᳓द्भिः प्र᳓च्युता मेघाः᳓ सं᳓ यन्तु पृथिवी᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

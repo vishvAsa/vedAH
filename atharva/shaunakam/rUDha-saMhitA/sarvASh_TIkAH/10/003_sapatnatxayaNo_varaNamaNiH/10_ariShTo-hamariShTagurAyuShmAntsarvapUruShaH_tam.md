@@ -20,10 +20,10 @@ is meant).
 Safe are my cattle, safe am I, long-lived with all my men around. This Varana, mine Amulet, shall guard me well on every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अरि॑ष्टो॒ऽहमरि॑ष्टगु॒रायु॑ष्मा॒न्त्सर्व॑पूरुषः।  
-तं मायं व॑र॒णो म॒णिः परि॑ पातु दि॒शोदि॑शः ॥
+अ᳓रिष्टो ऽह᳓म् अ᳓रिष्टगुर् आ᳓युष्मान्त् स᳓र्वपूरुषः ।  
+त᳓म् मायं᳓ वरणो᳓ मणिः᳓ प᳓रि पातु दिशो᳓दिशः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

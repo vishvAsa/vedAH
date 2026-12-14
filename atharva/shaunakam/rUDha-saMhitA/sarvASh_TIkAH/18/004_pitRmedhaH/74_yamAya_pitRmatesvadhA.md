@@ -25,9 +25,9 @@ cf. the *pratīkas* in Knauer's Index, and also under *pitṛbhyas*, p.
 To Yama connected with the Fathers Hail! and homage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒माय॑ पितृ॒मते॑स्व॒धा नमः॑ ॥
+यमा᳓य पितृम᳓ते स्वधा᳓ न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

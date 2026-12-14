@@ -34,10 +34,10 @@ the verse, and **d** becomes regularly *triṣṭubh* by combining *kóśe
 Varuna, snare him with a hundred nooses! Man's watcher! let not him who lies escape thee. There let the villain sit with hanging belly and bandaged like a cask whose hoops are broken.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तेन॒ पाशै॑र॒भि धे॑हि वरुणैनं॒ मा ते॑ मोच्यनृत॒वाङ्नृ॑चक्षः।  
-आस्तां॑ जा॒ल्म उ॒दरं॑ श्रंसयि॒त्वा कोश॑ इवाब॒न्धः प॑रिकृ॒त्यमा॑नः ॥
+शते᳓न पा᳓शैर् अभि᳓ धेहि वरुणैनं मा᳓ ते मोच्य् अनृतवा᳓ङ् नृचक्षः ।  
+आ᳓स्तां जाल्म᳓ उद᳓रं श्रंशयित्वा᳓ को᳓श इवाबन्धः᳓ परिकृत्य᳓मानः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

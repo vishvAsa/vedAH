@@ -23,10 +23,10 @@ comm. paraphrases *ā́ suvatām* with *prerayatām prayacchatām*.
 Of their own selves let Savitar and Vayu send favourable strength and wealth and plenty. Here give us perfect freedom from consumption. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-र॒यिं मे॒ पोषं॑ सवि॒तोत वा॒युस्त॒नू दक्ष॒मा सु॑वतां सु॒शेव॑म्।  
-अ॑य॒क्ष्मता॑तिं॒ मह॑ इ॒ह ध॑त्तं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+रयिं᳓ मे पो᳓षं सवितो᳓त᳓ वायु᳓स् तनू᳓ द᳓क्षम् आ᳓ सुवतां सुशे᳓वम् ।  
+अयक्ष्म᳓तातिं म᳓ह इह᳓ धत्तं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -8,9 +8,9 @@ title = "१७ अजागार केविका"
 As the big serpent feeds on sheep. Cow's hoof and horse's tail hast thou, (with next verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अजा॑गार॒ केवि॒का ॥
+अ᳓जागार के᳓विका᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

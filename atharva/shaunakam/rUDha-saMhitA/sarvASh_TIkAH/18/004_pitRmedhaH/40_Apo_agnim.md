@@ -29,10 +29,10 @@ see under the preceding verse. ⌊With **a**, cf. 2. 4 **d**, above.⌋
 Waters, send Agni forward to the Fathers: let them accept the sacrifice I offer. May they who follow Vigour that abideth there send us down wealth with full store of heroes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॑ अ॒ग्निं प्रहि॑णुत पि॒तॄँरुपे॒मं य॒ज्ञं पि॒तरो॑ मे जुषन्ताम्।  
-आसी॑ना॒मूर्ज॒मुप॒ येसच॑न्ते॒ ते नो॑ र॒यिं सर्व॑वीरं॒ नि य॑च्छान् ॥
+आ᳓पो अग्निं᳓ प्र᳓ हिणुत पितॄ᳓ँर् उ᳓पेमं᳓ यज्ञं᳓ पित᳓रो मे जुषन्ताम् ।  
+आ᳓सीनाम् ऊ᳓र्जम् उ᳓प ये᳓ स᳓चन्ते ते᳓ नो रयिं᳓ स᳓र्ववीरं नि᳓ यछान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

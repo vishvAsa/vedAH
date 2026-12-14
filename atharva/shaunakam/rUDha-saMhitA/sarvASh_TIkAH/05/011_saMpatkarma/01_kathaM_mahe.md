@@ -31,10 +31,10 @@ acceptable. Ppp. begins *kathā diva asurāya bravāmaḥ kathā*, and reads
 How, terrible in might, hast thou here spoken to the great God, how to the gold-hued Father! Thy mind watched, greedy Varuna! to recover the brindled cow thou hadst bestowed as guerdon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒थं म॒हे असु॑रायाब्रवीरि॒ह क॒थं पि॒त्रे हर॑ये त्वे॒षनृ॑म्णः।  
-पृश्निं॑ वरुण॒ दक्षि॑णां ददा॒वान्पुन॑र्मघ॒ त्वं मन॑साचिकित्सीः ॥
+कथं᳓ महे᳓ अ᳓सुरायाब्रवीर् इह᳓ कथं᳓ पित्रे᳓ ह᳓रये त्वेष᳓नृम्णः ।  
+पृ᳓श्निं वरुण द᳓क्षिणां ददावा᳓न् पु᳓नर्मघ त्वं᳓ म᳓नसाचिकित्सीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,9 +23,9 @@ latter he also emends to *áv-*.⌋
 यद् वा॑ कृ॒णोष्योष॑धी॒र्यद् वा॒ वर्ष॑सि भ॒द्रया॒ यद् वा॑ ज॒न्यमवी॑वृधः ॥४३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वा॑ कृ॒णोष्योष॑धी॒र्यद्वा॑ वर्षसि भ॒द्रया॒ यद्वा॑ ज॒न्यमवी॑वृधः ॥
+य᳓द् वा कृणो᳓ष्य् ओ᳓षधीर् य᳓द् वा वर्षसि भद्र᳓या य᳓द् वा जन्य᳓म् अ᳓वीवृधः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

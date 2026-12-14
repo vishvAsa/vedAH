@@ -21,10 +21,10 @@ to adopt.
 They who raised water from the sea to heaven and send it from the sky to earth in showers, The Maruts who move mighty with their waters, may they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पः स॑मु॒द्राद्दिव॒मुद्व॑हन्ति दि॒वस्पृ॑थि॒वीम॒भि ये सृ॒जन्ति॑।  
-ये अ॒द्भिरीशा॑ना म॒रुत॑श्चरन्ति॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+अपः᳓ समुद्रा᳓द् दि᳓वम् उ᳓द् वहन्ति दिव᳓स् पृथिवी᳓म् अभि᳓ ये᳓ सृज᳓न्ति ।  
+ये᳓ अद्भि᳓र् ई᳓शाना मरु᳓तश् चरन्ति ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -14,9 +14,9 @@ title = "२१ स यत्प्रजा"
 He, when he went away to creatures, went away having become Prajapati and having made vital breath an eater of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स यत्प्र॒जा अनु॒व्यच॑लत्प्र॒जाप॑तिर्भू॒त्वानु॒व्य᳡चलत्प्रा॒णम॑न्ना॒दं कृ॒त्वा ॥
+स᳓ य᳓त् प्रजा᳓ अ᳓नु व्य᳓चलत् प्रजा᳓पतिर् भूत्वा᳓नुव्य᳙चलत् प्राण᳓म् अन्नादं᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

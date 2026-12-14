@@ -32,10 +32,10 @@ sense "turn their plans against themselves." Ppp. has further *nūaḥ* for
 Shot down the slope, with thy two tawny coursers, forth go thy bolt, destroying foes, O Indra! Slay those who fly, slay those who stand and follow. On every side fulfil these men's intention.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रसू॑त इन्द्र प्र॒वता॒ हरि॑भ्यां॒ प्र ते॒ वज्रः॑ प्रमृ॒णन्ने॑तु॒ शत्रू॑न्।  
-ज॒हि प्र॒तीचो॑ अ॒नूचः॒ परा॑चो॒ विष्व॑क्स॒त्यं कृ॑णुहि चि॒त्तमे॑षाम् ॥
+प्र᳓सूत इन्द्र प्रव᳓ता ह᳓रिभ्यां प्र᳓ ते व᳓ज्रः प्रमृण᳓न्न् एतु श᳓त्रून् ।  
+जहि᳓ प्रती᳓चो अनू᳓चः प᳓राचो वि᳓ष्वक् सत्यं᳓ कृणुहि चित्त᳓म् एषाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -27,10 +27,10 @@ the verse, *Ved. Stud.* ii. 73: cf. 66.⌋ ⌊Ppp. has *pravatāsasāda*.⌋
 Be reverence paid to him who, while exploring the path for many, first approached the river, Lord of this world of quadrupeds and bipeds; to him be rever- ence paid, to Death, to Yama!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः प्र॑थ॒मः प्र॒वत॑मास॒साद॑ ब॒हुभ्यः॒ पन्था॑मनुपस्पशा॒नः।  
-यो॒३॒॑स्येशे॑ द्वि॒पदो॒ यश्चतु॑ष्पद॒स्तस्मै॑ य॒माय॒ नमो॑ अस्तु मृ॒त्यवे॑ ॥
+यः᳓ प्रथमः᳓ प्रव᳓तम् आससा᳓द बहु᳓भ्यः प᳓न्थाम् अनुपस्पशानः᳓ ।  
+यो᳓ ऽस्ये᳓शे द्विप᳓दो य᳓श् च᳓तुष्पदस् त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

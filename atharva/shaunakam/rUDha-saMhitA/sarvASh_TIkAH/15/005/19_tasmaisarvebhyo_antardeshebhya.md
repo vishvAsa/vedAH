@@ -45,9 +45,9 @@ superfluous) to the familiarity of the ancient Hindus with
 They made Isana the Archer his deliverer from all the inter- mediate regions. ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॒सर्वे॑भ्यो अन्तर्दे॒शेभ्य॒ ईशा॑नमिष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ॥
+त᳓स्मै स᳓र्वेभ्यो अन्तर्देशे᳓भ्य ई᳓शानम् इष्वास᳓म् अनुष्ठाता᳓रम् अकुर्वन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

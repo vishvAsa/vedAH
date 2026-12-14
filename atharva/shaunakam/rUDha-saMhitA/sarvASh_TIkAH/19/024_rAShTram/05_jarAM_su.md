@@ -34,10 +34,10 @@ elsewhere.⌋
 Advance to good old age: endue the mantle. Be thou our heifers' guard from imprecation. Live thou a hundred full and plenteous autumns, and wrap thee in prosperity of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॒रां सु ग॑च्छ॒ परि॑ धत्स्व॒ वासो॒ भवा॑ गृष्टी॒नाम॑भिशस्ति॒पा उ॑।  
-श॒तं च॒ जीव॑ श॒रदः॑ पुरू॒ची रा॒यश्च॒ पोष॑मुप॒संव्य॑यस्व ॥
+जरां᳓ सु᳓ गछ प᳓रि धत्स्व वा᳓सो भ᳓वा गृष्टीना᳓म् अभिशस्तिपा᳓ उ ।  
+शतं᳓ च जी᳓व शर᳓दः पुरूची᳓ राय᳓श् च पो᳓षम् उपसं᳓व्ययस्व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

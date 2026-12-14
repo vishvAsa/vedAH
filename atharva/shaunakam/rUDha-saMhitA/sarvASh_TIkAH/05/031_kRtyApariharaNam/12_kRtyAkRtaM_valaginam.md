@@ -26,10 +26,10 @@ With the Book ends also the twelfth *prapāṭhaka*.
 May Indra slay with mighty bolt, may Agni with his missible pierce. The sorcerer who brings the curse, who deals with roots and secret spells.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॑त्या॒कृतं वल॒गिनं॑ मू॒लिनं॑ शपथे॒य्य॑म्।  
-इन्द्र॒स्तं ह॑न्तु मह॒ता व॒धेना॒ग्निर्वि॑ध्यत्व॒स्तया॑ ॥
+कृत्याकृ᳓तम् वलगि᳓नं मूलि᳓नं शपथेय्य᳙म् ।  
+इ᳓न्द्रस् तं᳓ हन्तु महता᳓ वधे᳓नाग्नि᳓र् विध्यत्व् अस्त᳓या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -32,10 +32,10 @@ says *navamo dvādaśa* and *ekaviṅśa*.
 When I have worshipped Heaven and Earth, reverenced Firma- ment and Death, I will make water standing up. Let not the Sovrans injure me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॑म॒स्कृत्य॒ द्यावा॑पृथि॒वीभ्या॑म॒न्तरि॑क्षाय मृ॒त्यवे॑।  
-मे॒क्षाम्यू॒र्ध्वस्तिष्ठ॒न्मा मा॑ हिंसिषुरीश्व॒राः ॥
+नमस्कृ᳓त्य द्या᳓वापृथिवी᳓भ्याम् अन्त᳓रिक्षाय मृत्य᳓वे ।  
+मेक्षा᳓म्य् ऊर्ध्व᳓स् ति᳓ष्ठन् मा᳓ मा हिंसिषुर् ईश्वराः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

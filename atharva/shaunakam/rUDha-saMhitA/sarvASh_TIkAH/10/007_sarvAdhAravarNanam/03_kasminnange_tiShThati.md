@@ -22,10 +22,10 @@ as vs. 2, which was so described. Ppp. puts the verse before our 2.
 Which of his members is the earth's upholder? Which gives the middle air a base to rest on? Where, in which member is the sky established? Where hath the space above the sky its dwelling?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कस्मि॒न्नङ्गे॑ तिष्ठति॒ भूमि॑रस्य॒ कस्मि॒न्नङ्गे॑ तिष्ठत्य॒न्तरि॑क्षम्।  
-कस्मि॒न्नङ्गे॑ तिष्ठ॒त्याहि॑ता॒ द्यौः कस्मि॒न्नङ्गे॑ तिष्ठ॒त्युत्त॑रं दि॒वः ॥
+क᳓स्मिन्न् अ᳓ङ्गे तिष्ठति भू᳓मिर् अस्य क᳓स्मिन्न् अ᳓ङ्गे तिष्ठत्य् अन्त᳓रिक्षम् ।  
+क᳓स्मिन्न् अ᳓ङ्गे तिष्ठत्य् आ᳓हिता द्यौः᳓ क᳓स्मिन्न् अ᳓ङ्गे तिष्ठत्य् उ᳓त्तरं दिवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

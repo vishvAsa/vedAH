@@ -13,9 +13,9 @@ title = "२२ प्राणेनान्नादेनान्नमत�
 He who hath this knowledge eats food with vital breath as foodeater.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णेना॑न्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ॥
+प्राणे᳓नान्नादे᳓ना᳓न्नम् अत्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

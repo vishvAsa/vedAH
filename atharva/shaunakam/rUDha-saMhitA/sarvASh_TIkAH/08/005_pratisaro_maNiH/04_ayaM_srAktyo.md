@@ -19,10 +19,10 @@ end.
 May this encircling magic cord, this Amulet of Sraktya wood, Mighty, subduing enemies, keep us secure on every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं स्रा॒क्त्यो म॒णिः प्र॑तीव॒र्तः प्र॑तिस॒रः।  
-ओज॑स्वान्विमृ॒धो व॒शी सो अ॒स्मान्पा॑तु स॒र्वतः॑ ॥
+अयं᳓ स्राक्त्यो᳓ मणिः᳓ प्रतीवर्तः᳓ प्रतिसरः᳓ ।  
+ओ᳓जस्वान् विमृधो᳓ वशी᳓ सो᳓ अस्मा᳓न् पातु सर्व᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

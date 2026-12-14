@@ -26,10 +26,10 @@ chikh-*. ⌊If the definition of the Anukr. (8 + 8: 12) is right, pāda
 From the Gandharva, dancing near, the lord of the Apsarases, Wearing the tuft of hair, I take all manhood and virility.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒नृत्य॑तः शिख॒ण्डिनो॑ गन्ध॒र्वस्या॑प्सराप॒तेः।  
-भि॒नद्मि॑ मु॒ष्कावपि॑ यामि॒ शेपः॑ ॥
+आनृ᳓त्यतः शिखण्डि᳓नो गन्धर्व᳓स्याप्सरापतेः᳓ ।  
+भिन᳓द्मि मुष्का᳓व् अ᳓पि यामि शे᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

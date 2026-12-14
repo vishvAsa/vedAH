@@ -23,9 +23,9 @@ where it finds more than thirteen.
 In him these Deities become simple and One
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ते अ॑स्मिन्दे॒वा ए॑क॒वृतो॑ भवन्ति ॥
+एते᳓ अस्मिन् देवा᳓ एकवृ᳓तो भवन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,10 +17,10 @@ ocean art thou, O Kāma, fury—to them art thou etc. etc.
 Stronger art thou than aught that stands or twinkles, stronger art thou than ocean, Kama! Manyu! Stronger than these art thou, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्याया॑न्निमि॒षतो᳡सि॒ तिष्ठ॑तो॒ ज्याया॑न्त्समु॒द्राद॑सि काम मन्यो।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+ज्या᳓यान् निमिषतो᳓ ऽसि ति᳓ष्ठतो ज्या᳓यान्त् समुद्रा᳓द् असि काम मन्यो ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृनोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

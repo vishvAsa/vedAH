@@ -19,9 +19,9 @@ part, with vs. 2, is found in MS. i. 5. 3 (reading *abhy àsthām*).
 Ours is superior place and ours is conquest: may I in all fights tread down spite and malice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जि॒तम॒स्माक॒मुद्भि॑न्नम॒स्माक॑म॒भ्य᳡ष्ठां॒ विश्वाः॒ पृत॑ना॒ अरा॑तीः ॥
+जित᳓म् अस्मा᳓कम् उ᳓द्भिन्नम् अस्मा᳓कम् अभ्य् अ᳙ष्ठां वि᳓श्वाः पृ᳓तना अ᳓रातीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ the vs. in the *paśubandha* on draping the sacrificial post.⌋
 Whatever robe to cover thee or zone thou makest for thyself, We make it pleasant to thy frame: may it be soft and smooth to touch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ वासः॑ परि॒धानं॒ यां नी॒विं कृ॑णु॒षे त्वम्।  
-शि॒वं ते॑ त॒न्वि॒३॒॑ तत्कृ॑ण्मः संस्प॒र्शेऽद्रू॑क्ष्णमस्तु ते ॥
+य᳓त् ते वा᳓सः परिधा᳓नं यां᳓ नीविं᳓ कृणुषे᳓ त्व᳓म् ।  
+शिवं᳓ ते तन्वे᳙३ त᳓त् कृण्मः संस्पर्शे᳓ ऽद्रूक्ष्णम् अस्तु ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

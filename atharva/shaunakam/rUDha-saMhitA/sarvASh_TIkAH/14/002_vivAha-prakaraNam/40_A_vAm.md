@@ -27,10 +27,10 @@ perfect *jagatī*, if (with RV. MB. MP.) we omit *imam*⌋.
 So may the Lord of Life vouchsafe you children, Aryaman bind you, day and night, together. Enter thy husband's house with happy omens, bring blessing to our quadrupeds and bipeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ वां॑ प्र॒जांज॑नयतु प्र॒जाप॑तिरहोरा॒त्राभ्यां॒ सम॑नक्त्वर्य॒मा।  
-अदु॑र्मङ्गली पतिलो॒कमावि॑शे॒मं शं नो॑ भव द्वि॒पदे॒ शं चतु॑ष्पदे ॥
+आ᳓ वां प्रजां᳓ जनयतु प्रजा᳓पतिर् अहोरात्रा᳓भ्यां स᳓म् अनक्त्व् अर्यमा᳓ ।  
+अ᳓दुर्मङ्गली पतिलोक᳓म् आ᳓ विशेमं᳓ शं᳓ नो भव द्विप᳓दे शं᳓ च᳓तुष्पदे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -29,11 +29,11 @@ heedlessly introduced in going through the press; and the accent of
 To the three distances, beyond mankind's Five Races, let him go, Beyond the three skies let him go, whence he shall never come- again In all the years that are to be, long as the Sun is in the heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एतु॑ ति॒स्रः प॑रा॒वत॒ एतु॒ पञ्च॒ जनाँ॒ अति॑।  
-एतु॑ ति॒स्रोऽति॑ रोच॒ना यतो॒ न पुन॒राय॑ति।  
-श॑श्व॒तीभ्यः॒ समा॑भ्यो॒ याव॒त्सूर्यो॒ अस॑द्दि॒वि ॥
+ए᳓तु तिस्रः᳓ पराव᳓त ए᳓तु प᳓ञ्च ज᳓नाँ अ᳓ति ।  
+ए᳓तु तिस्रो᳓ ऽति रोचना᳓ य᳓तो न᳓ पु᳓नर् आ᳓यति ।  
+शश्वती᳓भ्यः स᳓माभ्यो या᳓वत् सू᳓र्यो अ᳓सद् दिवि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

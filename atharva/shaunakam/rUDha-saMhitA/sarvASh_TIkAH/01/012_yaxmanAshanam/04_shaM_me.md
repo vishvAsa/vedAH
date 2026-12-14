@@ -25,10 +25,10 @@ u te tanúve bhuvat.*
 Well be it with my upper frame, well be it with my lower parts. With my four limbs let it be well. Let all my body be in health.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं मे॒ पर॑स्मै॒ गात्रा॑य॒ शम॒स्त्वव॑राय मे।  
-शं मे॑ च॒तुर्भ्यो॒ अङ्गे॑भ्यः॒ शम॑स्तु त॒न्वे॑३ मम॑ ॥
+शं᳓ मे प᳓रस्मै गा᳓त्राय श᳓म् अस्त्व् अ᳓वराय मे ।  
+शं᳓ मे चतु᳓र्भ्यो अ᳓ङ्गेभ्यः श᳓म् अस्तु तन्वे᳙३ म᳓म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

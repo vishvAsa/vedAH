@@ -35,10 +35,10 @@ regular *triṣṭubh.*
 He is our kinsman, father, and begetter: he knows all beings and all Ordinances. He only gave the Gods their appellations: all creatures go to him to ask direction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स नः॑ पि॒ता ज॑नि॒ता स उ॒त बन्धु॒र्धामा॑नि वेद॒ भुव॑नानि॒ विश्वा॑।  
-यो दे॒वानां॑ नाम॒ध एक॑ ए॒व तं सं॑प्र॒श्नं भुव॑ना यन्ति॒ सर्वा॑ ॥
+स᳓ नः पिता᳓ जनिता᳓ स᳓ उत᳓ ब᳓न्धुर् धा᳓मानि वेद भु᳓वनानि वि᳓श्वा ।  
+यो᳓ देवा᳓नां नामध᳓ ए᳓क एव᳓ तं᳓ संप्रश्नं᳓ भु᳓वना यन्ति स᳓र्वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

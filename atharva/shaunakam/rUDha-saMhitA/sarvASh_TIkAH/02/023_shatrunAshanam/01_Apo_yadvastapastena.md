@@ -28,9 +28,9 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 आपो॒ यद् व॒स्तप॒स्तेन॒ तं प्रति॑ तपत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ यद्व॒स्तप॒स्तेन॒ तं प्र॑ति तपत॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+आ᳓पो य᳓द् वस् त᳓पस् ते᳓न तं᳓ प्रति तपत यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

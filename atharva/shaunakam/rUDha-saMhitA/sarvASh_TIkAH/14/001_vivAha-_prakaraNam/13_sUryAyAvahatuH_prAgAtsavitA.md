@@ -42,10 +42,10 @@ better TS. iv. 4. 10.⌋
 The bridal pomp of Surya, which Savitar started, moved along. In Magha days are oxen slain, in Phalgunis they wed the bride.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॒र्याया॑वह॒तुः प्रागा॑त्सवि॒ता यम॒वासृ॑जत्।  
-म॒घासु॑ ह॒न्यन्ते॒ गावः॒ फल्गु॑नीषु॒व्यु᳡ह्यते ॥
+सूर्या᳓या वहतुः᳓ प्रा᳓गात् सविता᳓ य᳓म् अवा᳓सृजत् ।  
+मघा᳓सु हन्य᳓न्ते गा᳓वः फ᳓ल्गुनीषु व्य् उ᳙ह्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

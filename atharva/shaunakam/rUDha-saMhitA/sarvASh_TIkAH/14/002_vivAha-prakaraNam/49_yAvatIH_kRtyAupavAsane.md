@@ -22,10 +22,10 @@ preceding. The lack of a syllable in **a** is disregarded by the Anukr.
 All witcheries that hang about this garment, all royal Varuna's entangling nooses. All failure of success and all misfortunes here I deposit fastened to the pillar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑तीः कृ॒त्याउ॑प॒वास॑ने॒ याव॑न्तो॒ राज्ञो॒ वरु॑णस्य॒ पाशाः॑।  
-व्यृ᳡द्धयो॒ या अस॑मृद्धयो॒या अ॒स्मिन्ता स्था॒णावधि॑ सादयामि ॥
+या᳓वतीः कृत्या᳓ उपवा᳓सने या᳓वन्तो रा᳓ज्ञो व᳓रुणस्य पा᳓शाः ।  
+व्यृ᳙द्धयो या᳓ अ᳓समृद्धयो या᳓ अस्मि᳓न् ता᳓ स्थाणा᳓व् अ᳓धि सादयामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

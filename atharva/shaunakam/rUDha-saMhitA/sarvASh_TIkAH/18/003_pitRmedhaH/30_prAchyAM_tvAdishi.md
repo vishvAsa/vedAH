@@ -28,10 +28,10 @@ such application.
 Toward the eastward region I supply thee before thou goest homeward, with oblation, as in her arms, etc. (as in stanza 25).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राच्यां॑ त्वादि॒शि पु॒रा सं॒वृतः॑ स्व॒धाया॒मा द॑धामि बाहु॒च्युता॑ पृथि॒वी द्यामि॑वो॒परि॑।  
-लो॑क॒कृतः॑ पथि॒कृतो॑ यजामहे॒ ये दे॒वानां॑ हु॒तभा॑गा इ॒ह स्थ ॥
+प्रा᳓च्यां त्वा दिशि᳓ पुरा᳓ सम्वृ᳓तः स्वधा᳓याम् आ᳓ दधामि बाहुच्यु᳓ता पृथिवी᳓ द्या᳓म् इवोप᳓रि ।  
+लोककृ᳓तः पथिकृ᳓तो यजामहे ये᳓ देवा᳓नां हुत᳓भागा इह᳓ स्थ᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

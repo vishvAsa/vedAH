@@ -20,10 +20,10 @@ TB. has the easier reading *niláyanam* in **a**. The comm. again gives
 Dark is the place of thy repose, dark is the place thou dwellest in: Dusky and dark, O Plant, art thou: remove from him each speck and spot.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असि॑तं ते प्र॒लय॑नमा॒स्थान॒मसि॑तं॒ तव॑।  
-असि॑क्न्यस्योषधे॒ निरि॒तो ना॑शया॒ पृष॑त् ॥
+अ᳓सितं ते प्रल᳓यनम् आस्था᳓नम् अ᳓सितं त᳓व ।  
+अ᳓सिक्नी अस्य् ओषधे नि᳓र् इतो᳓ नाशया पृ᳓षत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

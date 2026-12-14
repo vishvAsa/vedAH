@@ -23,11 +23,9 @@ varied repetitions of this one.
 We know thine origin, O Sleep. Thou art the son of the sisters of the Gods, the minister of Yama. Thou art the Ender, thou are Death. As such, O Sleep, we know thee well. As such, preserve us from the evil dream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्म ते॑स्वप्न ज॒नित्रं॒ निर्भू॑त्याः पु॒त्रो᳡ऽसि॑ य॒मस्य॒ कर॑णः ।  
-अन्त॑कोऽसिमृ॒त्युर॑सि ।  
-तं त्वा॑ स्वप्न॒ तथा॒ सं वि॑द्म॒ स नः॑ स्वप्नदुः॒ष्वप्न्या॑त्पाहि ॥
+विद्म᳓ ते स्वप्न जनि᳓त्रं नि᳓र्भूत्याः पुत्रो᳓ ऽसि यम᳓स्य क᳓रणः । अ᳓न्तको ऽसि मृत्यु᳓र् असि । तं᳓ त्वा स्वप्न त᳓था सं᳓ विद्म स᳓ नः स्वप्न दुष्व᳓प्न्यात् पाहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

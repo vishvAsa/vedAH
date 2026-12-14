@@ -20,9 +20,9 @@ next. ⌊Conversely, note the use of the abl.-dat. form *mādbhyás*, below,
 With the first five chapters of the Angirases, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑ङ्गिर॒साना॑मा॒द्यैः पञ्चा॑नुवा॒कैः स्वाहा॑ ॥
+आङ्गिरसा᳓नाम् आद्यैः᳓ प᳓ञ्चानुवाकैः᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

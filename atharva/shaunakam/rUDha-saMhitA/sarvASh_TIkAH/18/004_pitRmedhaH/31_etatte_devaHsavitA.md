@@ -24,10 +24,10 @@ addressed to the garment when the dead man is wrapped up.
 On thee doth Savitar the God bestow this vesture for thy wear. Clothe thee herein, and find meet robe in Yama's realm to cover thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तत्ते॑ दे॒वःस॑वि॒ता वासो॑ ददाति॒ भर्त॑वे।  
-तत्त्वं॑ य॒मस्य॒ राज्ये॒ वसा॑नस्ता॒र्प्यं᳡ चर॥
+एत᳓त् ते देवः᳓ सविता᳓ वा᳓सो ददाति भ᳓र्तवे ।  
+त᳓त् त्वं यम᳓स्य रा᳓ज्ये व᳓सानस् तार्प्यं᳙ चर ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

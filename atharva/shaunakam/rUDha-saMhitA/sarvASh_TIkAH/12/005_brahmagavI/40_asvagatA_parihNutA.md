@@ -18,9 +18,9 @@ The Pet. Lexx. conjecture *pari-hnu* (not found elsewhere) to mean
 Homelessness is she when denied her rights.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑स्व॒गता॒ परि॑ह्णुता ॥
+अस्वग᳓ता प᳓रिह्णुता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

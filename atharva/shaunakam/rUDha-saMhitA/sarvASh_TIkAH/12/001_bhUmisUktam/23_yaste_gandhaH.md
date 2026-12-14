@@ -25,10 +25,10 @@ Kāuś. 13. 12 and 54. 5 *gandhapravādās* (likewise in the comm. to 24.
 Scent that hath risen from thee, O Earth, the fragrance which. growing herbs and plants and waters carry, Shared by Apsarases, shared by Gandharvas therewith make thou me sweet: let no man hate me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ ग॒न्धः पृ॑थिवि संब॒भूव॒ यं बिभ्र॒त्योष॑धयो॒ यमापः॑।  
-यं ग॑न्ध॒र्वा अ॑प्स॒रस॑श्च भेजि॒रे तेन॑ मा सुर॒भिं कृ॑णु॒ मा नो॑ द्विक्षत॒ कश्च॒न ॥
+य᳓स् ते गन्धः᳓ पृथिवि संबभू᳓व यं᳓ बि᳓भ्रत्य् ओ᳓षधयो य᳓म् आ᳓पः ।  
+यं᳓ गन्धर्वा᳓ अप्सर᳓सश् च भेजिरे᳓ ते᳓न मा सुरभिं᳓ कृणु मा᳓ नो द्विक्षत क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

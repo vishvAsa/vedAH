@@ -28,10 +28,10 @@ scattering them, apparently, again on the sieve.
 Three worlds hath Power Divine marked out and measured, Fheaven yonder, and the earth, and airs mid-region. Grasp ye the stalks and in your hands retain them: let them be watered and again be winnowed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रयो॑ लो॒काः संमि॑ता॒ ब्राह्म॑णेन॒ द्यौरे॒वासौ पृ॑थि॒व्य१॒॑न्तरि॑क्षम्।  
-अं॒शून्गृ॑भी॒त्वान्वार॑भेथा॒मा प्या॑यन्तां॒ पुन॒रा य॑न्तु॒ शूर्प॑म् ॥
+त्र᳓यो लोकाः᳓ सं᳓मिता ब्रा᳓ह्मणेन द्यौ᳓र् एवा᳓सौ᳓ पृथिव्य् अ᳙१न्त᳓रिक्षम् ।  
+अंशू᳓न् गृभीत्वा᳓न्वा᳓रभेथाम् आ᳓ प्यायन्तां पु᳓नर् आ᳓ यन्तु शू᳓र्पम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

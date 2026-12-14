@@ -28,10 +28,10 @@ meter is not full *jagatī*. \*⌊TS. *pitṛṇā́ṁ tásyās*.⌋
 Oft in this sacrifice with favoured cry I call Kuhu, beneficent Goddess, skilled in all her works. May she vouchsafe us wealth with every boon, and give a, hero meet for praise who gives a hundred gifts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कु॒हूं दे॒वीं सु॒कृतं॑ विद्म॒नाप॑सम॒स्मिन्य॒ज्ञे सु॒हवा॑ जोहवीमि।  
-सा नो॑ र॒यिं वि॒श्ववा॑रं॒ नि य॑च्छा॒द्ददा॑तु वी॒रं श॒तदा॑यमु॒क्थ्य᳡म् ॥
+कुहूं᳓ देवीं᳓ सुकृ᳓तं विद्मना᳓पसम् अस्मि᳓न् यज्ञे᳓ सुह᳓वा जोहवीमि ।  
+सा᳓ नो रयिं᳓ विश्व᳓वारं नि᳓ यछाद् द᳓दातु वीर᳓म् शत᳓दायम् उक्थ्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

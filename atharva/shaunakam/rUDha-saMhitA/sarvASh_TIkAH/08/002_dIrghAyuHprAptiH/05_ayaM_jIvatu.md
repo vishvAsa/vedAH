@@ -19,10 +19,10 @@ in **d** accentless. ⌊Both editions read *mṛ́tyo*.⌋
 Let this man live, let him not die: we raise him, we recover him. I make for him a healing balm. O Death, forbear to slay this man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं जी॑वतु॒ मा मृ॑ते॒मं समी॑रयामसि।  
-कृ॒णोम्य॑स्मै भेष॒जं मृत्यो॒ मा पुरु॑षं वधीः ॥
+अयं᳓ जीवतु मा᳓ मृतेमं᳓ स᳓म् ईरयामसि ।  
+कृणो᳓म्य् अस्मै भेषजं᳓ मृ᳓त्यो मा᳓ पु᳓रुषं वधीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

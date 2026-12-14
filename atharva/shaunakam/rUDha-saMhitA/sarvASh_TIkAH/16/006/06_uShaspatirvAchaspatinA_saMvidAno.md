@@ -19,9 +19,9 @@ meter of this verse.
 The Lord of Dawn in accord with the Lord of Speech and the Lord of Speech in accord with the Lord of Dawn,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒षस्पति॑र्वा॒चस्पति॑ना संविदा॒नो वा॒चस्पति॑रु॒षस्पति॑ना संविदा॒नः ॥
+उष᳓स् प᳓तिर् वाच᳓स् प᳓तिना संविदानो᳓ वाच᳓स् प᳓तिना संविदानः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

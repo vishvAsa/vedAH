@@ -40,10 +40,10 @@ This is the third pressing of the poets, who stirred the goblet with truth;
 may the sons of Sudhanvan, having attained immortality, well-sacrificed, lead us to greater welfare!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं तृ॒तीयं॒ सव॑नं कवी॒नामृ॒तेन॒ ये च॑म॒समैर॑यन्त।  
-ते सौ॑धन्व॒नाः स्व᳡रानशा॒नाः स्वि᳡ष्टिं नो अ॒भि वस्यो॑ नयन्तु ॥
+इदं᳓ तृती᳓यं स᳓वनं कवीना᳓म् ऋते᳓न ये᳓ चमस᳓म् ऐ᳓रयन्त ।  
+ते᳓ सौधन्वनाः᳓ स्व᳙र् आनशानाः᳓ स्वि᳙ष्टिं नो अभि᳓ व᳓स्यो नयन्तु ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

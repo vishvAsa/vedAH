@@ -25,10 +25,10 @@ ca kṛṇomī ’ti sambandhanīyam.*⌋
 Darbha, destroyer of the foe, vexing the hearts of enemies, An Amulet that strengthens rule I make thee, and the body's. guard.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑पत्न॒क्षय॑णं दर्भ द्विष॒तस्तप॑नं हृ॒दः।  
-म॒णिं क्ष॒त्रस्य॒ वर्ध॑नं तनू॒पानं॑ कृणोमि ते ॥
+सपत्नक्ष᳓यणं दर्भ द्विषत᳓स् त᳓पनं हृदः᳓ ।  
+मणिं᳓ क्षत्र᳓स्य व᳓र्धनं तनूपा᳓नं कृणोमि ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

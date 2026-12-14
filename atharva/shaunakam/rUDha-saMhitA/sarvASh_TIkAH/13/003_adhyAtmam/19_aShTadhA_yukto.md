@@ -27,12 +27,12 @@ only by D. The Anukr. notices this time the redundant syllable in **a**.
 Eight times attached the potent Courser draws it, Sire of the Gods, father of hymns and praises. So Matarisvan, measuring in spirit the thread of Order, purifies all regions. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ष्ट॒धा यु॒क्तो वह॑ति॒ वह्नि॑रु॒ग्रः पि॒ता दे॒वानां॑ जनि॒ता म॑ती॒नाम्।  
-ऋ॒तस्य॒ तन्तुं॒ मन॑सा मि॒मानः॒ सर्वा॒ दिशः॑ पवते मात॒रिश्वा॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+अष्टधा᳓ युक्तो᳓ व᳓हति व᳓ह्निर् उग्रः᳓ पिता᳓ देवा᳓नां जनिता᳓ मतीना᳓म् ।  
+ऋत᳓स्य त᳓न्तुं म᳓नसा मिमा᳓नः स᳓र्वा दि᳓शः पवते मातरि᳓श्वा ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

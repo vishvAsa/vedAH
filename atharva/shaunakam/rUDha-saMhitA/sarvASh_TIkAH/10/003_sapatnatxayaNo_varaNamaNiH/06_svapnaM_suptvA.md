@@ -24,10 +24,10 @@ gaṇa:* see note to Kāuś. 46. 9.
 If in thy sleep thou see an evil vision, oft as the beast repeats his loathed approaches, This Amulet, this Varana will guard thee from sneeze, and from the bird's ill-omened message.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वप्नं॑ सु॒प्त्वा यदि॒ पश्या॑सि पा॒पं मृ॒गः सृ॒तिं यति॒ धावा॒दजु॑ष्टाम्।  
-प॑रिक्ष॒वाच्छ॒कुनेः॑ पापवा॒दाद॒यं म॒णिर्व॑र॒णो वा॑रयिष्यते ॥
+स्व᳓प्नं सुप्त्वा᳓ य᳓दि प᳓श्यासि पापं᳓ मृगः᳓ सृतिं᳓ य᳓ति धा᳓वाद् अ᳓जुष्टाम् ।  
+परिक्षवा᳓च् छकु᳓नेः पापवादा᳓द् अयं᳓ मणि᳓र् वरणो᳓ वारयिष्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

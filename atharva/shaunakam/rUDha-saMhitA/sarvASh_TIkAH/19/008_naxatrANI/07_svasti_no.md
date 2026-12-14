@@ -18,9 +18,9 @@ The verse is wanting in Ppp.
 स्व॒स्ति नो॑ अ॒स्त्वभ॑यं नो अस्तु॒ नमो॑ऽहोर॒त्राभ्या॑मस्तु ॥७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒स्ति नो॑ अ॒स्त्वभ॑यं नो अस्तु॒ नमो॑ऽहोर॒त्राभ्या॑मस्तु ॥
+स्वस्ति᳓ नो अस्त्व् अ᳓भयं नो अस्तु न᳓मो ऽहोरत्रा᳓भ्याम् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

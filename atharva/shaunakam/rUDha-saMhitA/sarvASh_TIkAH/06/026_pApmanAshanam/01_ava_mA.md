@@ -22,10 +22,10 @@ Anukr. overlooks the deficiency of two syllables.
 Let me go free, O Misery: do thou, the mighty, pity us. Set me uninjured in the world of happiness, O Misery.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ मा पाप्मन्त्सृज व॒शी सन्मृ॑डयासि नः।  
-आ मा॑ भ॒द्रस्य॑ लो॒के पाप्म॑न्धे॒ह्यवि॑ह्रुतम् ॥
+अ᳓व मा पाप्मन्त् सृज वशी᳓ स᳓न् मृदयासि नः ।  
+आ᳓ मा भद्र᳓स्य लोके᳓ पा᳓प्मन् धेह्य् अ᳓विह्रुतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

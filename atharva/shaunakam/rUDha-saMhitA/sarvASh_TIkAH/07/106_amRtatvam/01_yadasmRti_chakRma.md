@@ -23,10 +23,10 @@ irregular than the Anukr. admits.
 Each thoughtless ill that we have done, O Agni, all error in our conduct, Jatavedas! Therefrom do thou, O sapient God, preserve us. May we thy friends, for bliss, have life eternal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदस्मृ॑ति चकृ॒म किं चि॑दग्न उपारि॒म चर॑णे जातवेदः।  
-ततः॑ पाहि॒ त्वं नः॑ प्रचेतः शु॒भे सखि॑भ्यो अमृत॒त्वम॑स्तु नः ॥
+य᳓द् अ᳓स्मृति चकृम᳓ किं᳓ चिद् अग्न उपारिम᳓ च᳓रणे जातवेदः ।  
+त᳓तः पाहि त्वं᳓ नः प्रचेतः शुभे᳓ स᳓खिभ्यो अमृतत्व᳓म् अस्तु नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -36,10 +36,10 @@ makes to mean "also what other oppressors (*bādhakās*) go about."
 All sorcerers made by the Gods, all that arise from mortal men,. These, one and all, let Jangida, healer of all, make impotent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ऋ॒ष्णवो॑ दे॒वकृ॑ता॒ य उ॒तो व॑वृ॒तेऽन्यः।  
-सर्वां॒स्तान्वि॒श्वभे॑षजोऽर॒सां ज॑ङ्गि॒डस्क॑रत् ॥
+य᳓ ऋष्ण᳓वो देव᳓कृता य᳓ उतो᳓ ववृते᳓ ऽन्यः᳓ ।  
+स᳓र्वां स्ता᳓न् विश्व᳓भेषजो ऽरसां᳓ जङ्गिड᳓स् करत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

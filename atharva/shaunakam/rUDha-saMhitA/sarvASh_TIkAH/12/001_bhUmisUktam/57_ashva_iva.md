@@ -21,10 +21,10 @@ it reads *gṛbhir* like our text⌋. The Anukr. calls the first pāda an
 As the horse scattereth the dust, the people who dwelt upon the land, at birth, she scattered, Leader and head of all the world, delightful, the trees' protectress and the plants' upholder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्व॑ इव॒ रजो॑ दुधुवे॒ वि ताञ्जना॒न्य आक्षि॑यन्पृथि॒वीं यादजा॑यत।  
-म॒न्द्राग्रेत्व॑री॒ भुव॑नस्य गो॒पा वन॒स्पती॑नां॒ गृभि॒रोष॑धीनाम् ॥
+अ᳓श्व इव र᳓जो दुधुवे वि᳓ ता᳓न् ज᳓नान् य᳓ आ᳓क्षियन् पृथिवीं᳓ या᳓द् अ᳓जायत ।  
+मन्द्रा᳓ग्रे᳓त्वरी भु᳓वनस्य गोपा᳓ व᳓नस्प᳓तीनां गृ᳓भिर् ओ᳓षधीनाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

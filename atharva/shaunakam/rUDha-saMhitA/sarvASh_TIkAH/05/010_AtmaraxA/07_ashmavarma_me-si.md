@@ -21,10 +21,10 @@ The Anukr. reads 7 + 16: 5 = 28 syllables.
 Thou art my wall of stone against the sinner who from points intermediate fights against me. May he encounter it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्मव॒र्म मे॑ऽसि॒ यो मा॑ दि॒शाम॑न्तर्दे॒शेभ्यो॑ऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत्स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मा दिशा᳓म् अन्तर्देशे᳓भ्यो ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

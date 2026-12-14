@@ -21,10 +21,10 @@ sukhasya nābhiṣ prati tiṣṭha evaṁ*. The Anukr. scans the verse as 9 +
 Arise, advance, speed forth; the car hath goodly fellies, naves, and wheels!! Stand up erect upon thy feet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उत्ति॑ष्ठ॒ प्रेहि॒ प्र द्र॑व॒ रथः॑ सुच॒क्रः सु॑प॒विः सु॒नाभिः॒।  
-प्रति॑ तिष्ठो॒र्ध्वः ॥
+स᳓ उ᳓त् तिष्ठ प्रे᳓हि प्र᳓ द्रव र᳓थः सुचक्रः᳓ ।  
+सुपविः᳓ सुना᳓भिः प्र᳓ति तिष्ठोर्ध्वः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

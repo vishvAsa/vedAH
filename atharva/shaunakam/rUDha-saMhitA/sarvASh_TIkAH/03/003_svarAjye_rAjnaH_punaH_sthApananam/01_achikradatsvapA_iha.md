@@ -41,10 +41,10 @@ quotable, is quite possible.⌋
 Loudly he roared. Here let him labour deftly. Spread, Agni, over spacious earth and heaven. Let Maruts who possesses all treasures yoke thee. Bring him who reverently paid oblations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अचि॑क्रदत्स्व॒पा इ॒ह भु॑व॒दग्ने॒ व्य॑चस्व॒ रोद॑सी उरू॒ची।  
-यु॒ञ्जन्तु॑ त्वा म॒रुतो॑ वि॒श्ववे॑दस॒ आमुं न॑य॒ नम॑सा रा॒तह॑व्यम् ॥
+अ᳓चिक्रदत् स्वपा᳓ इह᳓ भुवद् अ᳓ग्ने व्य् अ᳙चस्व रो᳓दसी उरूची᳓ ।  
+युञ्ज᳓न्तु त्वा मरु᳓तो विश्व᳓वेदस आ᳓मुं᳓ नय न᳓मसा रात᳓हव्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

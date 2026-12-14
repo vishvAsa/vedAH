@@ -20,10 +20,10 @@ Prāt. iii. 3, iv. 68. ⌊Delete the accent mark under *tu* in **d**.⌋
 If one should touch thy coming babe or kill thine infant newly born, The yellow Plant with mighty bow shall pierce him even to the heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ गर्भं॑ प्रतिमृ॒शाज्जा॒तं वा॑ मा॒रया॑ति ते।  
-पि॒ङ्गस्तमु॒ग्रध॑न्वा कृ॒णोतु॑ हृदया॒विध॑म् ॥
+य᳓स् ते ग᳓र्भं प्रतिमृशा᳓ज् जातं᳓ वा मार᳓याति ते ।  
+पिङ्ग᳓स् त᳓म् उग्र᳓धन्वा कृणो᳓तु हृदयावि᳓धम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

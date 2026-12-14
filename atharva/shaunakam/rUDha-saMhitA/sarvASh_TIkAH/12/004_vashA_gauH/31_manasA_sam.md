@@ -17,10 +17,10 @@ gods; thence the priests (*brahmán*) go on to ask for the cow.
 This thought he settles in his mind. This safely goeth to the Gods. Then verily the Brahman priests approach that they may beg the Cow
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन॑सा॒ सं क॑ल्पयति॒ तद्दे॒वाँ अपि॑ गच्छति।  
-ततो॑ ह ब्र॒ह्माणो॑ व॒शामु॑प॒प्रय॑न्ति॒ याचि॑तुम् ॥
+म᳓नसा सं᳓ कल्पयति त᳓द् देवाँ᳓ अ᳓पि गछति ।  
+त᳓तो ह ब्रह्मा᳓णो वशा᳓म् उपप्र᳓यन्ति या᳓चितुम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

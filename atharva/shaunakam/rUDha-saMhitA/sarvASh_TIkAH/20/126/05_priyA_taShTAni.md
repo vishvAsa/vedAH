@@ -8,10 +8,10 @@ title = "०५ प्रिया तष्टानि"
 Kapi hath marred the beauteous things, all deftly wrought, that were my joy. In pieces will I rend his head; the sinner's portion shall be woe. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रि॒या त॒ष्टानि॑ मे क॒पिर्व्य॑क्ता॒ व्य᳡दूदुषत्।  
-शिरो॒ न्व᳡स्य राविषं॒ न सु॒गं दु॒ष्कृते॑ भुवं॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+प्रिया᳓ तष्टा᳓नि मे कपि᳓र् व्य᳙क्ता व्य् अ᳙दूदुषत् ।  
+शि᳓रो न्व् अ᳙स्य राविषं न᳓ सुगं᳓ दुष्कृ᳓ते भुवं वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -29,10 +29,10 @@ skin etc., in the healing rite.
 As the Sun rises, let thy sore disease and yellowness depart. We compass and surround thee with the colour of a ruddy ox.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॒ सूर्य॒मुद॑यतां हृद्द्यो॒तो ह॑रि॒मा च॑ ते।  
-गो रोहि॑तस्य॒ वर्णे॑न॒ तेन॑ त्वा॒ परि॑ दध्मसि ॥
+अ᳓नु सू᳓र्यम् उ᳓द् अयतां हृद्द्योतो᳓ हरिमा᳓ च ते ।  
+गो᳓ रो᳓हितस्य व᳓र्णेन ते᳓न त्वा प᳓रि दध्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

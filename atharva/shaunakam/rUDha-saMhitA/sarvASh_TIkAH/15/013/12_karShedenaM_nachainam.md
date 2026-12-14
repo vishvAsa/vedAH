@@ -13,9 +13,9 @@ title = "१२ कर्षेदेनं नचैनम्"
 कर्षे॑देनं॒ न चै॑नं कर्षे॑त्॥१२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कर्षे॑देनं॒ नचै॑नं॒ कर्षे॑त् ॥
+क᳓र्षेद् एनं न᳓ चैनम् क᳓र्षेत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

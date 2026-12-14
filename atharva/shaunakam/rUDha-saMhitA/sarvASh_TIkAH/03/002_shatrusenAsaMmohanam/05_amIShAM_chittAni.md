@@ -34,10 +34,10 @@ emendation to *cittā́* would remove it.
 Bewildering the senses of our foemen, seize on their bodies and depart, O Apva! Go meet them, flame within their hearts and burn them. Smite thou the foes with darkness and amazement.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मीषां॑ चि॒त्तानि॑ प्रतिमो॒हय॑न्ती गृहा॒णाङ्गा॑न्यप्वे॒ परे॑हि।  
-अ॒भि प्रेहि॒ निर्द॑ह हृ॒त्सु शोकै॒र्ग्राह्या॒मित्रां॒स्तम॑सा विध्य॒ शत्रू॑न् ॥
+अमी᳓षां चित्ता᳓नि प्रतिमोह᳓यन्ती गृहाणा᳓ङ्गान्य् अप्वे प᳓रेहि ।  
+अभि᳓ प्रे᳓हि नि᳓र् दह हृत्सु᳓ शो᳓कैर् ग्रा᳓ह्यामि᳓त्रांस् त᳓मसा विध्य श᳓त्रून् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

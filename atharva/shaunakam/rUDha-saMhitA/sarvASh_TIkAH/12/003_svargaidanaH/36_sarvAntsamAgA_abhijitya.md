@@ -26,10 +26,10 @@ abhicikya*, and in **b** *kāmān samitāu purastāt*.
 All wishes that have blessed those with fulfilment, having won all the worlds have met together. Let them plunge in both stirring-spoon and ladle: raise this and set it in a single vessel.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॑न्त्स॒मागा॑ अभि॒जित्य॑ लो॒कान्याव॑न्तः॒ कामाः॒ सम॑तीतृप॒स्तान्।  
-वि गा॑हेथामा॒यव॑नं च॒ दर्वि॒रेक॑स्मि॒न्पात्रे॒ अध्युद्ध॑रैनम् ॥
+स᳓र्वान्त् समा᳓गा अभिजि᳓त्य लोका᳓न् या᳓वन्तः का᳓माः स᳓म् अतीतृपस् ता᳓न् ।  
+वि᳓ गाहेथाम् आय᳓वनं च द᳓र्विर् ए᳓कस्मिन् पा᳓त्रे अ᳓ध्य् उ᳓द् धरैनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

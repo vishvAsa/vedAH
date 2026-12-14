@@ -19,9 +19,9 @@ read *yā́cati apáḥ* to make out the defined meter.
 When he salutes them reverently he undergoes preparation for a religious ceremony: when he calls for water, he solemnly brings sacrificial water.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑भि॒वद॑ति दी॒क्षामुपै॑ति॒ यदु॑द॒कं याच॑त्य॒पः प्र ण॑यति ॥
+य᳓द् अभिव᳓दति दीक्षा᳓म् उ᳓पैति य᳓द् उदकं᳓ या᳓चत्य् अपः᳓ प्र᳓ णयति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

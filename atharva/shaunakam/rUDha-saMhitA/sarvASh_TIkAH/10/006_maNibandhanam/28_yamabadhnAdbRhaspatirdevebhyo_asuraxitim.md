@@ -17,10 +17,10 @@ Ppp. reads *ojasā tejasā saha*.
 The Amulet Brihaspati made for the Gods, that slew the fiends, That Amulet here hath come to me combined with all prosperities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑म॒त्सर्वा॑भि॒र्भूति॑भिः स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमत् स᳓र्वाभिर् भू᳓तिभिः सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ divinities so named.
 Entrust me, Visvajit, to Trayamana. Guard, Trayamana, all our men, guard all our wealth of quadrupeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्व॑जित्त्रायमा॒णायै॑ मा॒ परि॑ देहि।  
-त्राय॑माणे द्वि॒पाच्च॒ सर्वं॑ नो॒ रक्ष॒ चतु॑ष्पा॒द्यच्च॑ नः॒ स्वम् ॥
+वि᳓श्वजित् त्रायमाणा᳓यै मा प᳓रि देहि ।  
+त्रा᳓यमाणे द्विपा᳓च् च स᳓र्वं नो र᳓क्ष च᳓तुष्पाड् य᳓च् च नः स्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

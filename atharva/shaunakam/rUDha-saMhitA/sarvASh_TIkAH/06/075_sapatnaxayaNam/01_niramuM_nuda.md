@@ -29,10 +29,10 @@ With the repelling oblation
 Indra shattered him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर॒मुं नु॑द॒ ओक॑सः स॒पत्नो॒ यः पृ॑त॒न्यति॑।  
-नै॑र्बा॒ध्ये᳡न ह॒विषेन्द्र॑ एनं॒ परा॑शरीत् ॥
+नि᳓र् अमुं᳓ नुद ओ᳓कसः सप᳓त्नो यः᳓ पृतन्य᳓ति ।  
+नैर्बाध्ये᳙न हवि᳓षे᳓न्द्र एनं प᳓राशरीत् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

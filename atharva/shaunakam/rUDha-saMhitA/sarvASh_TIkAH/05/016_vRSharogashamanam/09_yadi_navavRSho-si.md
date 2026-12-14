@@ -16,9 +16,9 @@ title = "०९ यदि नववृषोऽसि"
 यदि॑ नववृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥९॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ नववृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि नववृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,10 +8,10 @@ title = "१२ सुदेवस्त्वा महानग्नीर्
 Fortunatus, Arnica, te opprimit. Bona est magni viri fututio, Macrum pinguis. femina obtineat. Futue me, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सुदे॑वस्त्वा म॒हान॑ग्नी॒र्बबा॑धते मह॒तः सा॑धु खो॒दन॑म्।  
-कु॒सं पीव॒रो न॑वत् ॥
+सु᳓देवस् त्वा महा᳓नग्नीर् ब᳓बाधते महतः᳓ साधु खोद᳓नम् ।  
+कुसं᳓ पी᳓वरो᳓ नवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

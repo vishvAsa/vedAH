@@ -23,10 +23,10 @@ the cremation ceremony after the fire is lighted⌋.
 The Fathers of our Father, his Grandfathers, those who have entered into air's wide region, Those who inhabit earth or dwell in heaven, these Fathers will we worship with oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये न॑ पि॒तुःपि॒तरो॒ ये पि॑ताम॒हा य आ॑विवि॒शुरु॒र्व१॒॑न्तरि॑क्षम्।  
-य आ॑क्षि॒यन्ति॑पृथि॒वीमु॒त द्यां तेभ्यः॑ पि॒तृभ्यो॒ नम॑सा विधेम ॥
+ये᳓ न पितुः᳓ पित᳓रो ये᳓ पितामहा᳓ य᳓ आविविशु᳓र् उर्व् अ᳙न्त᳓रिक्षम् ।  
+य᳓ आक्षिय᳓न्ति पृथिवी᳓म् उत᳓ द्यां᳓ ते᳓भ्यः पितृ᳓भ्यो न᳓मसा विधेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

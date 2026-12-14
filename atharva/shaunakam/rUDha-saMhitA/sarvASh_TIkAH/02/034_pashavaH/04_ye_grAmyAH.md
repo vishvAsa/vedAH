@@ -24,10 +24,10 @@ kūrūpāḥ:...mumukta devaḥ prajāpatiṣ prajābhis saṁvidānāṁ.*
 Tame animals of every shape, though varied in colour, manifold. alike in nature To them, the first, may Vayu, God, give freedom, Prajapati. rejoicing in his creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ग्रा॒म्याः प॒शवो॑ वि॒श्वरू॑पा॒ विरू॑पाः॒ सन्तो॑ बहु॒धैक॑रूपाः।  
-वा॒युष्टानग्रे॒ प्र मु॑मोक्तु दे॒वः प्र॒जाप॑तिः प्र॒जया॑ संररा॒णः ॥
+ये᳓ ग्राम्याः᳓ पश᳓वो विश्व᳓रूपा वि᳓रूपाः स᳓न्तो बहुधै᳓करूपाः ।  
+वायु᳓ष् टा᳓न् अ᳓ग्रे प्र᳓ मुमोक्तु देवः᳓ प्रजा᳓पतिः प्रज᳓या संरराणः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

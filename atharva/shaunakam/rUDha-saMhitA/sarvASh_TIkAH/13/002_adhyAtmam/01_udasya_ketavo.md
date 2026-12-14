@@ -24,10 +24,10 @@ ceremony when turning toward the sun in the east.
 Radiant, refulgent in the sky are reared the banners of his light, Aditya's, who beholdeth man, mighty in act and bountiful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑स्य के॒तवो॑ दि॒वि शु॒क्रा भ्राज॑न्त ईरते।  
-आ॑दि॒त्यस्य॑ नृ॒चक्ष॑सो॒ महि॑व्रतस्य मी॒ढुषः॑ ॥
+उ᳓द् अस्य केत᳓वो दिवि᳓ शुक्रा᳓ भ्रा᳓जन्त ईरते ।  
+आदित्य᳓स्य नृच᳓क्षसो म᳓हिव्रतस्य मीढु᳓षः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,10 +22,10 @@ bodiless.⌋
 Gandharvas, and Apsarases, Gods, Serpents, Fathers, Holy Men, Seen and unseen, I send them forth that they may strike this army dead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग॑न्धर्वाप्स॒रसः॑ स॒र्पान्दे॒वान्पु॑ण्यज॒नान्पि॒तॄन्।  
-दृ॒ष्टान॒दृष्टा॑निष्णामि॒ यथा॒ सेना॑म॒मूं हन॑न् ॥
+गन्धर्वाप्सर᳓सः सर्पा᳓न् देवा᳓न् पुण्यजना᳓न् पितॄ᳓न् ।  
+दृष्टा᳓न् अदृ᳓ष्टान् इष्णामि य᳓था से᳓नाम् अमूं᳓ ह᳓नन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

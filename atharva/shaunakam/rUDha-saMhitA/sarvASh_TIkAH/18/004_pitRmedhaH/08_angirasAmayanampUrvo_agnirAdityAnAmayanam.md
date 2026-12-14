@@ -25,10 +25,10 @@ syll.).
 The Angirases' pathway is the eastern Agni, the Adityas' path- way is the Garhapatya: The southward Agni is the way of Southerns. To Agni's greatness whom the prayer divideth go powerful, un- scathed with all thy members.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गि॑रसा॒मय॑नं॒पूर्वो॑ अ॒ग्निरा॑दि॒त्याना॒मय॑नं॒ गार्ह॑पत्यो॒ दक्षि॑णाना॒मय॑नं दक्षिणा॒ग्निः।  
-म॑हि॒मान॑म॒ग्नेर्विहि॑तस्य॒ ब्रह्म॑णा॒ सम॑ङ्गः॒ सर्व॒ उप॑ याहि श॒ग्मः॥
+अ᳓ङ्गिरसाम् अ᳓यनं पू᳓र्वो अग्नि᳓र् आदित्या᳓नाम् अ᳓यनं गा᳓र्हपत्यो द᳓क्षिणानाम् अ᳓यनं दक्षिणाग्निः᳓ ।  
+महिमा᳓नम् अग्ने᳓र् वि᳓हितस्य ब्र᳓ह्मणा स᳓मङ्गः स᳓र्व उ᳓प याहि शग्मः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

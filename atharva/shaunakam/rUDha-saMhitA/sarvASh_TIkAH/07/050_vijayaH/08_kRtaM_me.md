@@ -19,10 +19,10 @@ Ppp. reads, for **b**, *savye me jayā ”hitaḥ*, and, in **d**,
 My right hand holds my winnings fast, and in my left is victory. I would that I were winner of cattle and horses, wealth and gold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒तं मे॒ दक्षि॑णे॒ हस्ते॑ ज॒यो मे॑ स॒व्य आहि॑तः।  
-गो॒जिद्भू॑यासमश्व॒जिद्ध॑नंज॒यो हि॑रण्य॒जित् ॥
+कृतं᳓ मे द᳓क्षिणे ह᳓स्ते जयो᳓ मे सव्य᳓ आ᳓हितः ।  
+गोजि᳓द् भूयासम् अश्वजि᳓द् धनंजयो᳓ हिरण्यजि᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

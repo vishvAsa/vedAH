@@ -35,10 +35,10 @@ metrical definition of the Anukr. is very poor.
 Thou in whose dread mouth I present oblation, that these bound victims may obtain their freedom, The people deem that thou art Earth: I know thee thoroughly, and I say thou art Destruction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्या॑स्त आ॒सनि॑ घो॒रे जु॒होम्ये॒षां ब॒द्धाना॑मव॒सर्ज॑नाय॒ कम्।  
-भूमि॒रिति॑ त्वाभि॒प्रम॑न्वते॒ जना॒ निरृ॑ति॒रिति॑ त्वा॒हं परि॑ वेद स॒र्वतः॑ ॥
+य᳓स्यास् त आस᳓नि घोरे᳓ जुहो᳓म्य् एषां᳓ बद्धा᳓नाम् अवस᳓र्जनाय क᳓म् ।  
+भू᳓मिर् इ᳓ति त्वाभिप्र᳓मन्वते ज᳓ना नि᳓रृतिर् इ᳓ति त्वाहं᳓ प᳓रि वेद सर्व᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

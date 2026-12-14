@@ -23,10 +23,10 @@ xvi. 7. 3.
 Him who, unharmed, would injure us, and him who, harmed, would do us harm, I lay between the doubled fangs of Agni, of Vaisvanara.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॑ दि॒प्सददि॑प्सतो॒ दिप्स॑तो॒ यश्च॒ दिप्स॑ति।  
-वै॑श्वान॒रस्य॒ दंष्ट्र॑योर॒ग्नेरपि॑ दधामि॒ तम् ॥
+यो᳓ नो दिप्सा᳓द् अ᳓दिप्सतो दि᳓प्सतो य᳓श् च दि᳓प्सति ।  
+वैश्वानर᳓स्य दं᳓ष्ट्रयोर् अग्ने᳓र् अ᳓पि दधामि त᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

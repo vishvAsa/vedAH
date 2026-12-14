@@ -13,9 +13,9 @@ title = "०७ द्वारो देवीरन्वस्य"
 Ever the Doors divine, and all protect this worshipper's holy work.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वारो॑ दे॒वीरन्व॑स्य॒ विश्वे॑ व्र॒तं र॑क्षन्ति वि॒श्वहा॑ ॥
+द्वा᳓रो देवी᳓र् अ᳓न्व् अस्य वि᳓श्वे व्रतं᳓ रक्षन्ति विश्व᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

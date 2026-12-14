@@ -31,10 +31,10 @@ definition of the Anukr. is mechanically correct. The comm. understands
 May Bhutapati drive away, and Indra, the Sadanvas hence. Let Indra with his bolt quell those who sit upon our dwelling's floor.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भू॑त॒पति॒र्निर॑ज॒त्विन्द्र॑श्चे॒तः स॒दान्वाः॑।  
-गृ॒हस्य॑ बु॒ध्न आसी॑नास्ता॒ इन्द्रो॒ वज्रे॒णाधि॑ तिष्ठतु ॥
+भूतप᳓तिर् नि᳓र् अजत्व् इ᳓न्द्रश् चेतः᳓ सदा᳓न्वाः ।  
+गृह᳓स्य बुध्न᳓ आ᳓सीनास् ता इ᳓न्द्रो व᳓ज्रेणा᳓धि तिष्ठतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

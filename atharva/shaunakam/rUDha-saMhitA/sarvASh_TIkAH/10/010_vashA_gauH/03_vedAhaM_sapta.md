@@ -19,10 +19,10 @@ This verse, with a part of the preceding one, is wanting in Ppp.
 I know the Seven Water-floods, I know the seven distances, I know the head of sacrifice, and Soma shining bright in her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेदा॒हं स॒प्त प्र॒वतः॑ स॒प्त वे॑द परा॒वतः॑।  
-शिरो॑ य॒ज्ञस्या॒हं वे॑द॒ सोमं॑ चास्यां विचक्ष॒णम् ॥
+वे᳓दाहं᳓ सप्त᳓ प्रव᳓तः सप्त᳓ वेद पराव᳓तः ।  
+शि᳓रो यज्ञ᳓स्याहं᳓ वेद सो᳓मं चास्यां विचक्षण᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

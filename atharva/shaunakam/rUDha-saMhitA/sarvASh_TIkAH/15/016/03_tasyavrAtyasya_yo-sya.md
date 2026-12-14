@@ -16,10 +16,10 @@ title = "०३ तस्यव्रात्यस्य योऽस्य"
 His third downward breath is the night of New Moon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ तृ॒तीयो॑ऽपा॒नः सामा॑वा॒स्या᳡ ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य तृती᳓यो ऽपानः᳓ सा᳓मावास्या᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -30,10 +30,10 @@ many for a *purastādbṛhatī*.
 Do thou, O Darbha, make me dear to Brahman and Rajanya, dear to Sudra, and to Arya dear, Yea, dear to every man we love, to every man with eyes to see.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रि॒यं मा॑ दर्भ कृणु ब्रह्मराज॒न्या᳡भ्यां शू॒द्राय॒ चार्या॑य च।  
-यस्मै॑ च का॒मया॑महे॒ सर्व॑स्मै च वि॒पश्य॑ते ॥
+प्रियं᳓ मा दर्भ कृणु ब्रह्मराजन्या᳙भ्याम् शूद्रा᳓य चा᳓र्याय च ।  
+य᳓स्मै च काम᳓यामहे स᳓र्वस्मै च विप᳓श्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

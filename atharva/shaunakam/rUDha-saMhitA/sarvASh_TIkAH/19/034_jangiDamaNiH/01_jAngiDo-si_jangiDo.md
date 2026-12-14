@@ -31,10 +31,10 @@ with *gir* 'swallow'; or from *jan̄gam*, intensive.
 Jangida, thou art Angiras: thou art a guardian, Jangida. Let Jangida, keep safely all our bipeds and our quadrupeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जा॑ङ्गि॒डो᳡ऽसि॑ जङ्गि॒डो रक्षि॑तासि जङ्गि॒डः।  
-द्वि॒पाच्चतु॑ष्पाद॒स्माकं॒ सर्वं॑ रक्षतु जङ्गि॒डः ॥
+जाङ्गिडो᳓ ऽसि जङ्गिडो᳓ र᳓क्षितासि जङ्गिदः᳓ ।  
+द्विपा᳓च् च᳓तुष्पाद् अस्मा᳓कं स᳓र्वं रक्षतु जङ्गिदः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

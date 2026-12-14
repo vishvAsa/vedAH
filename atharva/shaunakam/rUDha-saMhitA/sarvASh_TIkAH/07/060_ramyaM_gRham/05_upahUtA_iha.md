@@ -21,10 +21,10 @@ both editions give *naḥ* with the minority, and with the other texts
 Kind greeting to the cattle here, kind greeting to the goats and sheep! Then, of the food within our homes, kind greeting to the plea- sant drink!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑हूता इ॒ह गाव॒ उप॑हूता अजा॒वयः॑।  
-अथो॒ अन्न॑स्य की॒लाल॒ उप॑हूतो गृ॒हेषु॑ नः ॥
+उ᳓पहूता इह᳓ गा᳓व उ᳓पहूता अजाव᳓यः ।  
+अ᳓थो अ᳓न्नस्य कीला᳓ल उ᳓पहूतो गृहे᳓षु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

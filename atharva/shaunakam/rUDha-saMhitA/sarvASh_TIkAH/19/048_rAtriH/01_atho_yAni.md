@@ -44,10 +44,10 @@ house or the like (*parito naddhe pariśrite gṛhādāu*).
 Then all that we accumulate, all that the treasure-chest contains,. All this do we entrust to thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथो॒ यानि॑ च॒ यस्मा॑ ह॒ यानि॑ चा॒न्तः प॑री॒णहि॑।  
-तानि॑ ते॒ परि॑ दद्मसि ॥
+अ᳓थो या᳓नि च य᳓स्मा ह या᳓नि चान्तः᳓ परीण᳓हि ।  
+ता᳓नि ते प᳓रि दद्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

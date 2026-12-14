@@ -15,9 +15,9 @@ abode \[who knoweth thus\]. Of him in the western quarter
 He who possesses this knowledge becomes the dear home of Vairupa and Vairaja, the Waters and King Varuna.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑रू॒पस्य॑ च॒वै स वै॑रा॒जस्य॑ चा॒पां च॒ वरु॑णस्य च॒ राज्ञः॑ प्रि॒यं धाम॑ भवति॒ तस्य॑प्र॒तीच्यां॑ दि॒शि॥
+वैरूप᳓स्य च वै᳓ स᳓ वैराज᳓स्य चापां᳓ च व᳓रुणस्य च रा᳓ज्ञः प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द । त᳓स्य प्रती᳓च्यां दिशि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

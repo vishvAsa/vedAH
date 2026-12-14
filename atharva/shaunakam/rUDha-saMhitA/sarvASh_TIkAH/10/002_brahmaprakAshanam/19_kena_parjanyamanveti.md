@@ -20,10 +20,10 @@ Ppp. reads *āpnoti* for *anv eti*, and has for **c, d** our 20 **c, d**
 Through whom seeks he Parjanya out, and Soma of the piercing sight? Through whom belief and sacrifice? Through whom was spirit laid in him?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केन॑ प॒र्जन्य॒मन्वे॑ति॒ केन॒ सोमं॑ विचक्ष॒णम्।  
-केन॑ य॒ज्ञं च॑ श्र॒द्धां च॒ केना॑स्मि॒न्निहि॑तं॒ मनः॑ ॥
+के᳓न पर्ज᳓न्यम् अ᳓न्व् एति के᳓न सो᳓मं विचक्षण᳓म् ।  
+के᳓न यज्ञ᳓म् च श्रद्धां᳓ च के᳓नास्मिन् नि᳓हितं म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

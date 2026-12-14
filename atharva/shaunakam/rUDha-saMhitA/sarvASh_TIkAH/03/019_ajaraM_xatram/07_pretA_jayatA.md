@@ -24,10 +24,10 @@ half *indro vaś śarma yacchaty anādhṛṣyā yathā ’satā*. The verse is 
 Advance and be victorious, men I Exceeding mighty be your arms! Smite with sharp-pointed arrows those whose bows are weak. With your strong arms and weapons smite the feeble foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रेता॒ जय॑ता नर उ॒ग्रा वः॑ सन्तु बा॒हवः॑।  
-ती॒क्ष्णेष॑वोऽब॒लध॑न्वनो हतो॒ग्रायु॑धा अब॒लानु॒ग्रबा॑हवः ॥
+प्रे᳓ता ज᳓यता नर उग्रा᳓ वः सन्तु बाह᳓वः ।  
+तीक्ष्णे᳓षवो ऽबल᳓धन्वनो हतोग्रा᳓युधा अबला᳓न् उग्र᳓बाहवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

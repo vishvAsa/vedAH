@@ -16,9 +16,9 @@ title = "१७ ऋतवः पक्तार"
 The Seasons are the dressers, the Groups of Seasons kindle the fire.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तवः॑ प॒क्तार॑ आर्त॒वाः समि॑न्धते ॥
+ऋत᳓वः पक्ता᳓र आर्तवाः᳓ स᳓म् इन्धते ।
 </details>
 
 <details><summary>पदपाठः</summary>

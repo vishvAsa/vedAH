@@ -18,10 +18,10 @@ Ppp. reads in **b** *śroṇīy āstām*.
 The Adityas claim the hinder parts, the loins must be Brihas- pati's. Vata, the God, receives the tail: he stirs the plants and herbs therewith,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒सदा॑सीदादि॒त्यानां॒ श्रोणी॑ आस्तां॒ बृह॒स्पतेः॑।  
-पुच्छं॒ वात॑स्य दे॒वस्य॒ तेन॑ धूनो॒त्योष॑धीः ॥
+भस᳓द् आसीद् आदित्या᳓नां श्रो᳓णी आस्तां बृ᳓हस्प᳓तेः ।  
+पु᳓छं वा᳓तस्य देव᳓स्य ते᳓न धूनोत्य् ओ᳓षधीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

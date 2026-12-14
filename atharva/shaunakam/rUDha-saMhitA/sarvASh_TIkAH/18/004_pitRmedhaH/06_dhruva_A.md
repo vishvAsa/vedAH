@@ -37,10 +37,10 @@ yajamānas tvam ahṛṇīyamānaḥ*.⌋
 Dhruva, ascend thou earth the all sustainer: go thou, O Upa- bhrit, to air's mid-region. Juhu, go skyward with the sacrificer; go, and with Sruva be thy calf beside thee drain all the swelling unreluctant quarters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रुव॒ आ रो॑हपृथि॒वीं वि॒श्वभो॑जसम॒न्तरि॑क्षमुप॒भृदा क्र॑मस्व।  
-जुहु॒ द्यां ग॑च्छ॒ यज॑मानेनसा॒कं स्रु॒वेण॑ व॒त्सेन॒ दिशः॒ प्रपी॑नाः॒ सर्वा॑ धु॒क्ष्वाहृ॑णीयमानः ॥
+ध्रु᳓व आ᳓ रोह पृथिवीं᳓ विश्व᳓भोजसम् अन्त᳓रिक्षम् उपभृ᳓द् आ᳓ क्रमस्व ।  
+जु᳓हु द्यां᳓ गछ य᳓जमानेन साकं᳓ स्रुवे᳓ण वत्से᳓न दि᳓शः प्र᳓पीनाः स᳓र्वा धुक्ष्वा᳓हृण्यमानः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

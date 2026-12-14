@@ -27,10 +27,10 @@ misprinted *susáv-*.
 Both Indra here and Vayu we invoke with an auspicious call, That in assembly all the folk may be benevolent to us, and be inclined to give us gifts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑न्द्रवा॒यू उ॒भावि॒ह सु॒हवे॒ह ह॑वामहे।  
-यथा॑ नः॒ सर्व॒ इज्जनः॒ संग॑त्यां सु॒मना॑ अस॒द्दान॑कामश्च नो॒ भुव॑त् ॥
+इन्द्रवायू᳓ उभा᳓व् इह᳓ सुह᳓वेह᳓ हवामहे ।  
+य᳓था नः स᳓र्व इ᳓ज् ज᳓नः सं᳓गत्यां सुम᳓ना असद् दा᳓नकामश् च नो भु᳓वत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

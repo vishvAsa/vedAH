@@ -23,10 +23,10 @@ metrical irregularities (10 + 12: 11 + 11 = 44).
 Yama is higher and Vivasvan lower: nothing whatever do I see above him. This sacrifice of mine is based on Yama, Vivasvan spread the atmosphere about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒मः परोऽव॑रो॒विव॑स्वा॒न्ततः॒ परं॒ नाति॑ पश्यामि॒ किं च॒न।  
-य॒मे अ॑ध्व॒रो अधि॑ मे॒निवि॑ष्टो॒ भुवो॒ विव॑स्वान॒न्वात॑तान ॥
+यमः᳓ प᳓रो᳓ ऽवरो वि᳓वस्वान् त᳓तः प᳓रं ना᳓ति पश्यामि किं᳓ चन᳓ ।  
+यमे᳓ अध्वरो᳓ अ᳓धि मे नि᳓विष्टो भु᳓वो वि᳓वस्वान् अन्वा᳓ततान ॥
 </details>
 
 <details><summary>पदपाठः</summary>

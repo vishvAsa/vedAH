@@ -21,10 +21,10 @@ Ppp. reads, for **b**, *purā dṛṣṭān parā ”yuṣaḥ*. ⌊In **c**, pr
 Cut them in pieces, Varana! before their destined term of life, Those who would hurt his cattle, those who fain would harm. the realm he rules.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तांस्त्वं प्र च्छि॑न्द्धि वरण पु॒रा दि॒ष्टात्पु॒रायु॑षः।  
-य ए॑नं प॒शुषु॒ दिप्स॑न्ति॒ ये चा॑स्य राष्ट्रदि॒प्सवः॑ ॥
+तां᳓स् त्वं᳓ प्र᳓ छिन्द्धि वरण पुरा᳓ दिष्टा᳓त् पुरा᳓युषः ।  
+य᳓ एनं पशु᳓षु दि᳓प्सन्ति ये᳓ चास्य राष्ट्रदिप्स᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

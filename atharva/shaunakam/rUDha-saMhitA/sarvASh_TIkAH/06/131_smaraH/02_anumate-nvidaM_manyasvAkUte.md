@@ -23,10 +23,10 @@ that the first pāda is *triṣṭubh*.
 Assent to this, O Heavenly Grace! Celestial Purpose, guide it well! Send forth the charm, ye Deities! Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑मतेऽन्वि॒दं म॑न्य॒स्वाकू॑ते॒ समि॒दं नमः॑।  
-देवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ॥
+अ᳓नुमते ऽन्व् इदं᳓ मन्यस्वा᳓कुते स᳓म् इदं᳓ न᳓मः ।  
+दे᳓वाः प्र᳓ हिणुत स्मर᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ as *jīvanaṁ lāti dadāti*.
 I welcome the auspicious Plant, life-giving, wearing every hue. Far from our cattle may it turn the deadly dart which Rudra casts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वरू॑पां सु॒भगा॑म॒च्छाव॑दामि जीव॒लाम्।  
-सा नो॑ रु॒द्रस्या॒स्तां हे॒तिं दू॒रं न॑यतु॒ गोभ्यः॑ ॥
+विश्व᳓रूपां सुभ᳓गाम् अछा᳓वदामि जीवला᳓म् ।  
+सा᳓ नो रुद्र᳓स्यास्तां᳓ हेतिं᳓ दूरं᳓ नयतु गो᳓भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ nimiṣád yád éjati yásya jātáṁ jánamānaṁ ca kévalam*. The comm. re
 I, suppliant, praise and ever call on Agni, sole Lord of all this world, of all that shineth, Of what exists and shall exist hereafter. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ये॒दं प्र॒दिशि॒ यद्वि॒रोच॑ते॒ यज्जा॒तं ज॑नित॒व्यं॑ च॒ केव॑लम्।  
-स्तौम्य॒ग्निं ना॑थि॒तो जो॑हवीमि॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓स्येदं᳓ प्रदि᳓शि य᳓द् विरो᳓चते य᳓ज् जातं᳓ जनितव्यं᳙ च के᳓वलम् ।  
+स्तौ᳓म्य् अग्निं᳓ नाथितो᳓ जोहवीमि स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

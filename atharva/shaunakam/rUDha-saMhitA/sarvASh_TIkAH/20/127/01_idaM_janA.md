@@ -8,10 +8,10 @@ title = "०१ इदं जना"
 Listen to this, ye men, a laud of glorious bounty shall be sung. Thousands sixty, and ninety we, O Kaurama, among the Rusamas have received.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं जना॒ उप॑ श्रुत॒ नरा॒शंस॒ स्तवि॑ष्यते।  
-ष॒ष्टिं स॒हस्रा॑ नव॒तिं च॑ कौरम॒ आ रु॒शमे॑षु दद्महे ॥
+इदं᳓ ज᳓ना उ᳓प श्रुत न᳓राशं᳓स स्त᳓विष्यते ।  
+षष्टिं᳓ सह᳓स्रा नवतिं᳓ च कौरम आ᳓ रुश᳓मेषु दद्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

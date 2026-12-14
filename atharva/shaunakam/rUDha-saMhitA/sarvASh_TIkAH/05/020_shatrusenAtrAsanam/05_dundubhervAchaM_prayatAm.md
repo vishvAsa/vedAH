@@ -20,10 +20,10 @@ verse and 6 and 9 are really the only regular *triṣṭubhs* of the hymn.
 Hearing the Drum's far-reaching voice resounding, let the foe's dame, waked by the roar, afflicted, Grasping her son, run forward in her terror amid the conflict of the deadly weapons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॑न्दु॒भेर्वाचं॒ प्रय॑तां॒ वद॑न्तीमाशृण्व॒ती ना॑थि॒ता घोष॑बुद्धा।  
-नारी॑ पु॒त्रं धा॑वतु हस्त॒गृह्या॑मि॒त्री भी॒ता स॑म॒रे व॒धाना॑म् ॥
+दुन्दुभे᳓र् वा᳓चं प्र᳓यतां व᳓दन्तीम् आशृण्वती᳓ नाथिता᳓ घो᳓षबुद्धा ।  
+ना᳓री पुत्रं᳓ धावतु हस्तगृ᳓ह्यामित्री᳓ भीता᳓ समरे᳓ वधा᳓नाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

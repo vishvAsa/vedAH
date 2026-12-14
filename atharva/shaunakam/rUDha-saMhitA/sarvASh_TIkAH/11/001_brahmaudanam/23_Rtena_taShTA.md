@@ -30,10 +30,10 @@ for *vihitā*, in **c** *aśadhriyaṁ*, emended by another hand to
 Fashioned at first by Right, set by the spirit, this altar of Brahmau- dana was appointed. Place the pure boiler on it, woman! set thou therein the rice mess of Celestial Beings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तेन॑ त॒ष्टा मन॑सा हि॒तैषा ब्र॑ह्मौद॒नस्य॒ विहि॑ता॒ वेदि॒रग्रे॑।  
-अं॑स॒द्रीं शु॒द्धामुप॑ धेहि नारि॒ तत्रौ॑द॒नं सा॑दय दै॒वाना॑म् ॥
+ऋते᳓न तष्टा᳓ म᳓नसा हितै᳓षा᳓ ब्रह्मौदन᳓स्य वि᳓हिता वे᳓दिर् अ᳓ग्रे ।  
+अंसद्रीं᳓ शुद्धा᳓म् उ᳓प धेहि नारि त᳓त्रौदनं᳓ सादय दैवा᳓नाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

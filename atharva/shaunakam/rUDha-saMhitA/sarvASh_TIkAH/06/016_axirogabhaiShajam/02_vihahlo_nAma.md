@@ -29,10 +29,10 @@ mend the meter of **c** if such stuff were worth mending.⌋
 Vihalha is thy father's name, thy mother's is Madavati. Yea, verily thou art not he, thou who hast well protected life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒हह्लो॒ नाम॑ ते पि॒ता म॒दाव॑ती॒ नाम॑ ते मा॒ता।  
-स हि॑न॒ त्वम॑सि॒ यस्त्वमा॒त्मान॒माव॑यः ॥
+विह᳓ह्लो ना᳓म ते पिता᳓ मदा᳓वती ना᳓म ते माता᳓ ।  
+स᳓ हिन त्व᳓म् असि य᳓स् त्व᳓म् आत्मा᳓नम् आ᳓वयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

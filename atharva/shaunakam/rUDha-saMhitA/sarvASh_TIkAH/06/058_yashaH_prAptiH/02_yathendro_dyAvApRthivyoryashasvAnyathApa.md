@@ -21,10 +21,10 @@ ill defined by the Anukr.
 Indra from Heaven and Earth receiveth glory among the plants the Waters have their glory; Even so may we be glorious'mid all the Universal Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथेन्द्रो॒ द्यावा॑पृथि॒व्योर्यश॑स्वा॒न्यथाप॒ ओष॑धीषु॒ यश॑स्वतीः।  
-ए॒वा विश्वे॑षु दे॒वेषु॑ व॒यं सर्वे॑षु य॒शसः॑ स्याम ॥
+य᳓थे᳓न्द्रो द्या᳓वापृथिव्यो᳓र् य᳓शस्वान् य᳓था᳓प ओ᳓षधीषु य᳓शस्वतीः ।  
+एवा᳓ वि᳓श्वेषु देवे᳓षु वयं᳓ स᳓र्वेषु यश᳓सः स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

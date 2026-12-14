@@ -26,10 +26,10 @@ elsewhere.
 Live your full lives and find age delightful, all of you striving, one behind the other. May Tvashtar, maker of fair things, be gracious, and lead your whole lives on to full existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ रो॑ह॒तायु॑र्ज॒रसं॑ वृणा॒ना अ॑नुपू॒र्वं यत॑माना॒ यति॒ स्थ।  
-तान्व॒स्त्वष्टा॑ सु॒जनि॑मा स॒जोषाः॒ सर्व॒मायु॑र्नयतु॒ जीव॑नाय ॥
+आ᳓ रोहता᳓युर् जर᳓सं वृणाना᳓ अनुपूर्वं᳓ य᳓तमाना य᳓ति स्थ᳓ ।  
+ता᳓न् वस् त्व᳓ष्टा सुज᳓निमा सजो᳓षाः स᳓र्वम् आ᳓युर् नयतु जी᳓वनाय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

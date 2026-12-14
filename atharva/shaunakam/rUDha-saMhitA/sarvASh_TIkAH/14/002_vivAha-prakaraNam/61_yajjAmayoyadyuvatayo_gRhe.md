@@ -20,10 +20,10 @@ and calls it a *triṣṭubh*.
 If the bride's sisters, if young maids have danced together in thy house, committing sin with shout and cry. May Agni free thee from that guilt, may Savitar deliver thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यज्जा॒मयो॒यद्यु॑व॒तयो॑ गृ॒हे ते॑ स॒मन॑र्तिषू॒ रोदे॑न कृण्व॒तीर॒घम्।  
-अ॒ग्निष्ट्वा॒तस्मा॒देन॑सः सवि॒ता च॒ प्र मु॑ञ्चताम् ॥
+य᳓ज् जाम᳓यो य᳓द् युवत᳓यो गृहे᳓ ते सम᳓नर्तिषू रो᳓देन कृण्वती᳓र् अघ᳓म् ।  
+अग्नि᳓ष् ट्वा त᳓स्माद् ए᳓नसः सविता᳓ च प्र᳓ मुञ्चताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

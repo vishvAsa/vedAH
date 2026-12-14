@@ -33,9 +33,9 @@ gāyatrī.*\]
 उपो॑ ते॒ बध्वे॒ बद्धा॑नि॒ यदि॒ वासि॒ न्यर्बुदम्॥४५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उपो॑ ते॒ बध्वे॒ बद्धा॑नि॒ यदि॒ वासि॒ न्य᳡र्बुदम् ॥
+उ᳓पो ते ब᳓ध्वे ब᳓द्धानि य᳓दि वा᳓सि न्य᳙र्बुदम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

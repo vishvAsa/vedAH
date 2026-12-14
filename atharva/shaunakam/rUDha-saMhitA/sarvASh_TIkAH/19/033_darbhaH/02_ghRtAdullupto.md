@@ -28,10 +28,10 @@ mahendriyeṇa*. The verse is a sort of variation of v. 28. 14, above;
 Drawn forth from butter, juicy, sweetly-flavoured, firm as the earth, unshaken, overthrowing. Driving off foes and casting them beneath me, mount with the strength of mighty Ones, O Darbha.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तादुल्लु॑प्तो॒ मधु॑मा॒न्पय॑स्वान्भूमिदृं॒होऽच्यु॑तश्च्यावयि॒ष्णुः।  
-नु॒दन्त्स॒पत्ना॒नध॑रांश्च कृ॒ण्वन्दर्भा रो॑ह मह॒तामि॑न्द्रि॒येण॑ ॥
+घृता᳓द् उ᳓ल्लुप्तो म᳓धुमान् प᳓यस्वान् भूमिदृंहो᳓ ऽच्युतश् च्यावयिष्णुः᳓ ।  
+नुद᳓न्त् सप᳓त्नान् अ᳓धरांश् च कृण्व᳓न् द᳓र्भा᳓ रोह महता᳓म् इन्द्रिये᳓ण ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

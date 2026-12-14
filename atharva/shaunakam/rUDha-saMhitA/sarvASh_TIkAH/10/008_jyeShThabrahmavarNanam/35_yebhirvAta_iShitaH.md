@@ -27,10 +27,10 @@ and *āhutīs* in **c**.⌋
 Who gave command unto the wind that blowet! Who ranged the five united heavenly regions? Who were the Gods who cared not for oblations! Which of them brought the sacrificial waters?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येभि॒र्वात॑ इषि॒तः प्र॒वाति॒ ये दद॑न्ते॒ पञ्च॒ दिशः॑ स॒ध्रीचीः॑।  
-य आहु॑तिम॒त्यम॑न्यन्त दे॒वा अ॒पां ने॒तारः॑ कत॒मे त आ॑सन् ॥
+ये᳓भिर् वा᳓त इषितः᳓ प्रवा᳓ति ये᳓ द᳓दन्ते प᳓ञ्च दि᳓शः सध्री᳓चीः ।  
+य᳓ आ᳓हुतिम् अत्य᳓मन्यन्त देवा᳓ अपां᳓ नेता᳓रः कतमे᳓ त᳓ आसन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

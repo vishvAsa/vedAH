@@ -36,10 +36,10 @@ and *ádhirayis* in **d** it might scan as 11 + 12: 11 + 11.⌋
 Vigour art thou, in me do thou plant vigour: riches art thou, so do thou grant me riches. Plenty art thou, so prosper me with plenty: House-holder, hear" a householder's petition.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्रा॑म॒णीर॑सि ग्राम॒णीरु॒त्थाया॒भिषि॑क्तो॒ऽभि मा॑ सिञ्च॒ वर्च॑सा।  
-तेजो॑ऽसि॒ तेजो॒ मयि॑ धार॒याधि॑ र॒यिर॑सि र॒यिं मे॑ धेहि ॥
+ग्रामणी᳓र् असि ग्रामणी᳓र् उत्था᳓य अभि᳓षिक्तो ऽभि᳓ मा सिञ्च व᳓र्चसा ।  
+ते᳓जो ऽसि ते᳓जो म᳓यि धारया᳓धि रयि᳓र् असि रयिं᳓ मे धेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

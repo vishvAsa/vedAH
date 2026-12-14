@@ -27,10 +27,10 @@ the meter.
 Let the man, sower of the germ, lay, as a feather on a shaft. Limb drawn from limb, whate'er is culled from cloud and from the womb of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पर्व॑ताद्दि॒वो योने॒रङ्गा॑दङ्गात्स॒माभृ॑तम्।  
-शेपो॒ गर्भ॑स्य रेतो॒धाः सरौ॑ प॒र्णमि॒वा द॑धत् ॥
+प᳓र्वताद् दिवो᳓ यो᳓नेर् अ᳓ङ्गादङ्गात् समा᳓भृतम् ।  
+शे᳓पो ग᳓र्भस्य रेतोधाः᳓ स᳓रौ पर्ण᳓म् इवा᳓ दधत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

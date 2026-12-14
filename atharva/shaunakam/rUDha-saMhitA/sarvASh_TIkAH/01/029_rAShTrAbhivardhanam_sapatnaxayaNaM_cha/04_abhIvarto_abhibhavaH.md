@@ -21,10 +21,10 @@ normal length, and composed of four out of the five verses of RV. x. 174
 Slayer of rivals, vanquisher, may that victorious Amulet Be bound on me for regal sway and conquest of mine enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भीव॒र्तो अ॑भिभ॒वः स॑पत्न॒क्षय॑णो म॒णिः।  
-रा॒ष्ट्राय॒ मह्यं॑ बध्यतां स॒पत्ने॑भ्यः परा॒भुवे॑ ॥
+अभीवर्तो᳓ अभिभवः᳓ सपत्नक्ष᳓यणो मणिः᳓ ।  
+राष्ट्रा᳓य म᳓ह्यं बध्यतां सप᳓त्नेभ्यः पराभु᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

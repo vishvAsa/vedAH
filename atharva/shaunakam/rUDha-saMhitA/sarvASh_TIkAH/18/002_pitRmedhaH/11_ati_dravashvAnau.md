@@ -35,10 +35,10 @@ dead body to the place of cremation.
 Run and outspeed the two dogs, Sarama's offspring, brindled, four-eyed, upon thy happy pathway. Draw nigh thou to the gracious-minded Fathers who take their pleasure in the feast with Yama.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॑ द्रव॒श्वानौ॑ सारमे॒यौ च॑तुर॒क्षौ श॒बलौ॑ सा॒धुना॑ प॒था।  
-अधा॑पि॒तॄन्त्सु॑वि॒दत्राँ॒ अपी॑हि य॒मेन॒ ये स॑ध॒मादं॒ मद॑न्ति ॥
+अ᳓ति द्रव श्वा᳓नौ सारमेयौ᳓ चतुरक्षौ᳓ शब᳓लौ साधु᳓ना पथा᳓ ।  
+अ᳓धा पितॄ᳓न्त् सुविद᳓त्राँ अ᳓पीहि यमे᳓न ये᳓ सधमा᳓दं म᳓दन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

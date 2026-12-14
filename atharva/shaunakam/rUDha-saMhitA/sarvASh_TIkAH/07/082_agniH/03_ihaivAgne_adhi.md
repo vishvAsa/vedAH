@@ -53,10 +53,10 @@ Fix wealth right here, O Agni; let not the humblers humble you, who were piled b
 may your domain be easy to manage, O Agni; may your worshiper grow unvanquished.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैवाग्ने॒ अधि॑ धारया र॒यिं मा त्वा॒ नि क्र॒न्पूर्व॑चित्ता निका॒रिणः॑।  
-क्ष॒त्रेणा॑ग्ने सु॒यम॑मस्तु॒ तुभ्य॑मुपस॒त्ता व॑र्धतां ते॒ अनि॑ष्टृतः ॥
+इहै᳓वा᳓ग्ने अ᳓ध्य् धारया रयि᳓म् मा᳓ त्वा नि᳓ क्रन् पू᳓र्वचित्ता निकारि᳓णः ।  
+क्षत्रे᳓णाग्ने सुय᳓मम् अस्तु तु᳓भ्यम् उपसत्ता᳓ वर्धतां ते अ᳓निष्टृतः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

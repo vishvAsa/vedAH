@@ -20,10 +20,10 @@ has, for **d**, *prati kṛtyākṛto daha*.
 An eagle found thee: with his snout a wild boar dug thee from the earth. Harm thou, O Plant, the mischievous, and drive the sorcerer away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑प॒र्णस्त्वान्व॑विन्दत्सूक॒रस्त्वा॑खनन्न॒सा।  
-दिप्सौ॑षधे॒ त्वं दिप्स॑न्त॒मव॑ कृत्या॒कृतं॑ जहि ॥
+सुपर्ण᳓स् त्वा᳓न्व् अविन्दत् सूकर᳓स् त्वाखनन् नसा᳓ ।  
+दि᳓प्सौषधे त्वं᳓ दि᳓प्सन्तम् अ᳓व कृत्याकृ᳓तं जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

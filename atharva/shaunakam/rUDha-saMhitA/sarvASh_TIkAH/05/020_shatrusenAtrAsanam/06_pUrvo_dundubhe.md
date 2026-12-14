@@ -28,10 +28,10 @@ exchange places with 8 **c, d**.
 Thou, first of all, O Drum, thy voice shalt utter: over the ridge of earth speak forth exultant. Crunching with might the army of the foemen, declare thy message pleasantly and clearly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पूर्वो॑ दुन्दुभे॒ प्र व॑दासि॒ वाचं॒ भूम्याः॑ पृ॒ष्ठे व॑द॒ रोच॑मानः।  
-अ॑मित्रसे॒नाम॑भि॒जञ्ज॑भानो द्यु॒मद्व॑द दुन्दुभे सू॒नृता॑वत् ॥
+पू᳓र्वो दुन्दुभे प्र᳓ वदासि वा᳓चं भू᳓म्याः पृष्ठे᳓ वद रो᳓चमानः ।  
+अमित्रसेना᳓म् अभिज᳓ञ्जभानो द्युम᳓द् वद दुन्दुभे सूनृ᳓तावत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

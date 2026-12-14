@@ -20,10 +20,10 @@ reads here *pīṅṣá* p.m. ⌊*piṅśá* s.m.⌋.
 Carve thou my rivals, Darbha, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पिं॒श द॑र्भ स॒पत्ना॑न्मे पिं॒श मे॑ पृतनाय॒तः।  
-पिं॒श मे॒ सर्वा॑न्दु॒र्हार्दो॑ पिं॒श मे॑ द्विष॒तो म॑णे ॥
+पिंश᳓ दर्भ सप᳓त्नान् मे पिंश᳓ मे पृतनायतः᳓ ।  
+पिंश᳓ मे स᳓र्वान् दुर्हा᳓र्दो पिंश᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ reading at the end the irregular form *ásam*. Ppp. has *te* for *me* in
 Not all the Gods may pierce, all leagued together, the vast strong shield which Indra gives, and Agni. May that great shield on all sides guard my body, that to full old my life may be extended.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐ॑न्द्रा॒ग्नं वर्म॑ बहु॒लं यदु॒ग्रं विश्वे॑ दे॒वा नाति॒विध्य॑न्ति॒ सर्वे॑।  
-तन्मे॑ त॒न्वं᳡ त्रायतां स॒र्वतो॑ बृ॒हदायु॑ष्माञ्ज॒रद॑ष्टि॒र्यथासा॑नि ॥
+ऐन्द्राग्नं᳓ व᳓र्म बहुलं᳓ य᳓द् उग्रं᳓ वि᳓श्वे देवा᳓ ना᳓तिवि᳓ध्यन्ति स᳓र्वे ।  
+त᳓न् मे तन्वं᳙ त्रायतां सर्व᳓तो बृह᳓द् आ᳓युष्मां जर᳓दष्टिर् य᳓था᳓सानि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

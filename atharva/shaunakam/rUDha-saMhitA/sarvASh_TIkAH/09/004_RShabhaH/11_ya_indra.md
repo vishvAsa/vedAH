@@ -23,10 +23,10 @@ ear of the released bull.
 Let the priest joyfully extol the limbs and members of the Bull Who moved and roared among the kine as Indra moves among the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य इन्द्र॑ इव दे॒वेषु॒ गोष्वे॑ति वि॒वाव॑दत्।  
-तस्य॑ ऋष॒भस्याङ्गा॑नि ब्र॒ह्मा सं स्तौ॑तु भ॒द्रया॑ ॥
+य᳓ इ᳓न्द्र इव देवे᳓षु गो᳓ष्व् एति विवा᳓वदत् ।  
+त᳓स्य ऋषभ᳓स्या᳓ङ्गानि ब्रह्मा᳓ सं᳓ स्तौतु भद्र᳓या ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

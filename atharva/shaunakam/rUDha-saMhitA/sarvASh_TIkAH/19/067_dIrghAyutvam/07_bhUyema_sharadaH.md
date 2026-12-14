@@ -16,9 +16,9 @@ title = "०७ भूयेम शरदः"
 A hundred autumns may we bide.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूये॑म श॒रदः॑ श॒तम् ॥
+भू᳓षेम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

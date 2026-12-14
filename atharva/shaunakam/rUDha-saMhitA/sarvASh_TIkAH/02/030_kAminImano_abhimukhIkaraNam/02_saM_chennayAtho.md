@@ -35,10 +35,10 @@ would be no need to join it with *céd.*⌋
 Ye, Asvins, lead together, ye unite and bring the loving pair. Now have the fortunes of you twain, now have your vows and spirits met.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं चेन्नया॑थो अश्विना का॒मिना॒ सं च॒ वक्ष॑थः।  
-सं वां॒ भगा॑सो अग्मत॒ सं चि॒त्तानि॒ समु॑ व्र॒ता ॥
+सं᳓ चे᳓न् न᳓याथो अश्विना कामि᳓ना सं᳓ च व᳓क्षथः ।  
+सं᳓ वां भ᳓गासो अग्मत सं᳓ चित्ता᳓नि स᳓म् उ व्रता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

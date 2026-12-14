@@ -27,10 +27,10 @@ ii. 314, and Baunack, KZ. xxxv. 516.⌋
 That speed, that lies concealed in thee, O Charger, speed granted to the hawk or wind that wandered, Therewith, Strong Steed, saving in shock of battle endowed with might by might win thou the contest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॒वस्ते॑ अर्व॒न्निहि॑तो॒ गुहा॒ यः श्ये॒ने वात॑ उ॒त योऽच॑र॒त्परी॑त्तः।  
-तेन॒ त्वं वा॑जि॒न्बल॑वा॒न्बले॑ना॒जिं ज॑य॒ सम॑ने पारयि॒ष्णुः ॥
+जव᳓स् ते अर्वन् नि᳓हितो गु᳓हा यः᳓ श्येने᳓ वा᳓ते उत᳓ यो᳓ ऽचरत् प᳓रीत्तः ।  
+ते᳓न त्वं᳓ वाजिन् ब᳓लवान् ब᳓लेनाजिं᳓ जय स᳓मने परयिष्णुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

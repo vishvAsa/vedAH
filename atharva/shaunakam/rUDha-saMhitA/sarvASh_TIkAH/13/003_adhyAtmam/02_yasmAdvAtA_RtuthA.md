@@ -20,11 +20,11 @@ grammatical equivalent of *vā́tās* would improve the rhythm.⌋
 He from whom winds blow pure in ordered season, from whom the seas flow forth in all directions, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॒द्वाता॑ ऋतु॒था पव॑न्ते॒ यस्मा॑त्समु॒द्रा अधि॑ वि॒क्षर॑न्ति।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓स्माद् वा᳓ता ऋतुथा᳓ प᳓वन्ते य᳓स्मात् समुद्रा᳓ अ᳓धि विक्ष᳓रन्ति ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

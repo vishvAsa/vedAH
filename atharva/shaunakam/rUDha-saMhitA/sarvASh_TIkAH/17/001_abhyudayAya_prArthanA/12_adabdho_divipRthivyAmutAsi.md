@@ -23,11 +23,11 @@ but⌋ the comm. omits the word, as the meter plainly requires. The verse
 In heaven and on the earth thou art uninjured, none reach thy greatness in the air's mid region. Increasing by inviolate devotion as such in heaven grant us pro- tection, Indra. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अद॑ब्धो दि॒विपृ॑थि॒व्यामु॒तासि॒ न त॑ आपुर्महि॒मान॑म॒न्तरि॑क्षे।  
-अ॑दब्धेन॒ ब्रह्म॑णावावृधा॒नः स त्वं न॑ इन्द्र दि॒वि षञ्च्छर्म॑ यच्छ॒ तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+अ᳓दब्धो दिवि᳓ पृथिव्या᳓म् उता᳓सि न᳓ त आपुर् महिमा᳓नम् अन्त᳓रिक्षे ।  
+अदब्धेन ब्र᳓ह्मणा वावृधानः᳓ स᳓ त्वं᳓ न इन्द्र दिवि᳓ सं᳓ छ᳓र्म यछ त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

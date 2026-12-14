@@ -34,10 +34,10 @@ all our *saṁhitā*-mss. have the latter; both editions give the former).
 Whoso by stealth or openly would harm us, a friend who knows us, or a stranger, Agni! May the strange she-fiend armed with teeth attack them: O Agni, theirs be neither home nor children!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो न॑स्ता॒यद्दिप्स॑ति॒ यो न॑ आ॒विः स्वो वि॒द्वानर॑णो वा नो अग्ने।  
-प्र॒तीच्ये॒त्वर॑णी द॒त्वती॒ तान्मैषा॑मग्ने॒ वास्तु॑ भू॒न्मो अप॑त्यम् ॥
+यो᳓ न स्ताय᳓द् दि᳓प्सति यो᳓ न आविः᳓ स्वो᳓ विद्वा᳓न् अ᳓रणो वा नो अग्ने ।  
+प्रती᳓च्य् एत्व् अ᳓रणी दत्व᳓ती ता᳓न् मै᳓षाम् अग्ने वा᳓स्तु भून् मो᳓ अ᳓पत्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -37,10 +37,10 @@ With that wherewith you bear a thousand, wherewith all property, O Agni,
 with that bear this sacrifice of ours to heaven, to go to the gods!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॑ स॒हस्रं॒ वह॑सि॒ येना॑ग्ने सर्ववेद॒सम्।  
-तेने॒मं य॒ज्ञं नो॑ वह॒ स्व᳡र्दे॒वेषु॒ गन्त॑वे ॥
+ये᳓ना सह᳓स्रं व᳓हसि ये᳓नाग्ने सर्ववेदस᳓म् ।  
+ते᳓नेमं᳓ यज्ञं᳓ नो वह स्व᳙र् देवे᳓षु ग᳓न्तवे ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

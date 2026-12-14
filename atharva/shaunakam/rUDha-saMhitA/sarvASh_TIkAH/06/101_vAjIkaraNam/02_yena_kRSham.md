@@ -26,10 +26,10 @@ repetition of iv. 4. 6 **c, d**. The comm. reads *vaśam* for *kṛśam* in
 Quo debilem stimulant, quo aegrum excitant (homines), hoc, O Brahmanaspatis, hujus penem in arcus modum extende.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ कृ॒षं वा॒जय॑न्ति॒ येन॑ हि॒न्वन्त्यातु॑रम्।  
-तेना॒स्य ब्र॑ह्मणस्पते॒ धनु॑रि॒वा ता॑नया॒ पसः॑ ॥
+ये᳓न कृषं᳓ वाज᳓यन्ति ये᳓न हिन्व᳓न्त्य् आ᳓तुरम् ।  
+ते᳓नास्य᳓ ब्रह्मणस् पते ध᳓नुर् इवा᳓ तानया प᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

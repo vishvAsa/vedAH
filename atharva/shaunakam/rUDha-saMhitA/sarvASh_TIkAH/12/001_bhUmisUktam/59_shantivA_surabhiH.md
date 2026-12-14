@@ -21,10 +21,10 @@ and by Keś. to 70. 8, 9⌋.
 Mild, gracious, sweetly odorous, milky, with nectar in her breast, May Earth, may Prithivi bestow her benison, with milk, on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॑न्ति॒वा सु॑र॒भिः स्यो॒ना की॒लालो॑ध्नी॒ पय॑स्वती।  
-भूमि॒रधि॑ ब्रवीतु मे पृथि॒वी पय॑सा स॒ह ॥
+शन्तिवा᳓ सुरभिः᳓ स्योना᳓ कीला᳓लोध्नी प᳓यस्वती ।  
+भू᳓मिर् अ᳓धि ब्रवीतु मे पृथिवी᳓ प᳓यसा सह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -36,10 +36,10 @@ connection.⌋
 That which the Gods bound on them when they battled for their royal sway. What Indra made his shield, may that protect us well on every side,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते त॒नूष्वन॑ह्यन्त दे॒वा द्युरा॑जयो दे॒हिनः॑।  
-इन्द्रो॒ यच्च॒क्रे वर्म॒ तद॒स्मान्पा॑तु वि॒श्वतः॑ ॥
+य᳓त् ते᳓ तनू᳓ष्व् अ᳓नह्यन्त देवा᳓ द्यु᳓राजयो देहि᳓नः ।  
+इ᳓न्द्रो य᳓च् चक्रे᳓ व᳓र्म त᳓द् अस्मा᳓न् पातु विश्व᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

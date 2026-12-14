@@ -71,10 +71,10 @@ the allied friend of Indra.
 the allied friend of Indra, [purified by] Vāyu."
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒योः पू॒तः प॒वित्रे॑ण प्र॒त्यङ्सोमो॒ अति॑ द्रु॒तः।  
-इन्द्र॑स्य॒ युजः॒ सखा॑ ॥
+वायोः᳓ पूतः᳓ पवि᳓त्रेण प्रत्य᳓ङ् सो᳓मो अ᳓ति द्रुतः᳓ ।  
+इ᳓न्द्रस्य यु᳓जः स᳓खा ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

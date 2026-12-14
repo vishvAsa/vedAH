@@ -27,10 +27,10 @@ Anukr. means by its definition is obscure.
 May those celestial herbs whose sire was Heaven, the Earth their mother, and their root the ocean. May those celestial healing Plants assist thee to obtain a son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यासां॒ द्यौष्पि॒ता पृ॑थि॒वी मा॒ता स॑मु॒द्रो मूलं॑ वी॒रुधां॑ ब॒भूव॑।  
-तास्त्वा॑ पुत्र॒विद्या॑य॒ दैवीः॒ प्राव॒न्त्वोष॑धयः ॥
+या᳓साम् द्यौः᳓ पिता᳓ पृथिवी᳓ माता᳓ समुद्रो᳓ मू᳓लं वीरु᳓धां बभू᳓व ।  
+ता᳓स् त्वा पुत्रवि᳓द्याय दै᳓वीः प्रा᳓वन्त्व् ओ᳓षधयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ being *triṣṭubh*.
 Go forward on thy way from good to better: Brihaspati pre- cede thy steps and guide thee! Place this man here, within this earth's enclosure, afar from foes with all his men about him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒द्रादधि॒ श्रेयः॒ प्रेहि॒ बृह॒स्पतिः॑ पुरए॒ता ते॑ अस्तु।  
-अथे॒मम॒स्या वर॒ आ पृ॑थि॒व्या आ॒रेश॑त्रुं कृणुहि॒ सर्व॑वीरम् ॥
+भद्रा᳓द् अ᳓धि श्रे᳓यः प्रे᳓हि बृ᳓हस्प᳓तिः पुरएता᳓ ते अस्तु ।  
+अ᳓थेम᳓म् अस्या᳓ व᳓र आ᳓ पृथिव्या᳓ आरे᳓शत्रुं कृणुहि स᳓र्ववीरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

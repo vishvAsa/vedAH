@@ -25,10 +25,10 @@ should properly be *patan̄ga*.
 In heaven, O Bird, and in mid-air thou shinest: thou shinest on the earth and in the waters. Thou hast pervaded both the seas with splendour: a God art thou, O God, light-winner, mighty.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोच॑से दि॒वि रोच॑से अ॒न्तरि॑क्षे॒ पत॑ङ्ग पृथि॒व्यां रो॑चसे॒ रोच॑से अ॒प्स्व१॒॑न्तः।  
-उ॒भा स॑मु॒द्रौ रुच्या॒ व्या᳡पिथ दे॒वो दे॑वासि महि॒षः स्व॒र्जित् ॥
+रो᳓चसे दिवि᳓ रो᳓चसे अन्त᳓रिक्षे प᳓तङ्ग पृथिव्यां᳓ रोचसे रो᳓चसे अप्स्व् अ᳙१न्तः᳓ ।  
+उभा᳓ समुद्रौ᳓ रु᳓च्या व्य् आ᳙पिथ देवो᳓ देवासि महिषः᳓ स्वर्जि᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -8,9 +8,9 @@ title = "०९ क एषाम्"
 Who among these will beat the drum?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क ए॑षां दु॒न्दुभिं॑ हनत् ॥
+क᳓ एषां दुन्दु᳓भिं हनत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -27,11 +27,11 @@ hymn as a "Rudra-hymn."⌋
 Homage to thy loud-shouting hosts and thy long-haired followers! Homage to hosts that are adored, homage to armies that enjoy Homage to all thy troops, O God. Security and bliss be ours!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते घो॒षिणी॑भ्यो॒ नम॑स्ते के॒शिनी॑भ्यः।  
-नमो॒ नम॑स्कृताभ्यो॒ नमः॑ संभुञ्ज॒तीभ्यः॑।  
-नम॑स्ते देव॒ सेना॑भ्यः स्व॒स्ति नो॒ अभ॑यं च नः ॥
+न᳓मस् ते घोषि᳓णीभ्यो न᳓मस् ते केशि᳓नीभ्यः ।  
+न᳓मो न᳓मस्कृताभ्यो न᳓मः संभुञ्जती᳓भ्यः ।  
+न᳓मस् ते देव से᳓नाभ्यः स्वस्ति᳓ नो अ᳓भयं च नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ majority having *duhitár divás*. Ppp. reads in **b** *rātrī ek-*.
 Twenty-and-two hast thou, O Night, eleven, yea, and fewer still. With these protectors guard us well. O Daughter of the Sky, to- day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वौ च॑ ते विंश॒तिश्च॑ ते॒ रात्र्येका॑दशाव॒माः।  
-तेभि॑र्नो अ॒द्य पा॒युभि॒र्नु पा॑हि दुहितर्दिवः ॥
+द्वौ᳓ च ते विंशति᳓श् च ते रा᳓त्र्य् ए᳓कादशावमाः᳓ ।  
+ते᳓भिर् नो अद्य᳓ पायु᳓भिर् नु᳓ पाहि दुहितर् दिवः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

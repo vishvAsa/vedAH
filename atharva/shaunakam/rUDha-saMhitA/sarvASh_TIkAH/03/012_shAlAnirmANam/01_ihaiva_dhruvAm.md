@@ -23,10 +23,10 @@ with *tiṣṭha* for the same; HGS. (i. 27. 2) has the whole verse, with
 Here, even here I fix my firm-set dwelling; flowing with fatness may it stand in safety. May we approach thee, House! with all our people, uncharmed and goodly men, and dwell within thee,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव ध्रु॒वां नि मि॑नोमि॒ शालां॒ क्षेमे॑ तिष्ठाति घृ॒तमु॒क्षमा॑णा।  
-तां त्वा॑ शाले॒ सर्व॑वीराः सु॒वीरा॒ अरि॑ष्टवीरा॒ उप॒ सं च॑रेम ॥
+इहै᳓व᳓ ध्रुवां᳓ नि᳓ मिनोमि शा᳓लां क्षे᳓मे तिष्ठाति घृत᳓म् उक्ष᳓माणा ।  
+तां᳓ त्वा शाले स᳓र्ववीराः सुवी᳓रा अ᳓रिष्टवीरा उ᳓प सं᳓ चरेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

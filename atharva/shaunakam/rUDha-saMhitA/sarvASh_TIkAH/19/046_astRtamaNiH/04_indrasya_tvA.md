@@ -21,10 +21,10 @@ by the Anukr. (13 + 11: 11 + 8 = 43): ⌊see introduction, above⌋.
 Around thy limbs I place the mail of Indra who hath become the Gods' imperial Sovran. Again let all the Deities bring thee hither. Invincible let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य त्वा॒ वर्म॑णा॒ परि॑ धापयामो॒ यो दे॒वाना॑मधिरा॒जो ब॒भूव॑।  
-पुन॑स्त्वा दे॒वाः प्र ण॑यन्तु॒ सर्वेऽस्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+इ᳓न्द्रस्य त्वा व᳓र्मणा प᳓रि धापयामो यो᳓ देवा᳓नाम् अधिराजो᳓ बभू᳓व ।  
+पु᳓नस् त्वा देवाः᳓ प्र᳓ णयन्तु स᳓र्वे᳓ ऽस्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

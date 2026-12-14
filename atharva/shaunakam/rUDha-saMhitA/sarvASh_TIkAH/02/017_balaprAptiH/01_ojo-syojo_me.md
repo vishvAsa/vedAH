@@ -22,9 +22,9 @@ citations.⌋
 Power art thou, give me power. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओजो॒ऽस्योजो॑ मे दाः॒ स्वाहा॑ ॥
+ओ᳓जो ऽस्य् ओ᳓जो मे दाः स्वा᳓हा ।१॥
 </details>
 
 <details><summary>पदपाठः</summary>

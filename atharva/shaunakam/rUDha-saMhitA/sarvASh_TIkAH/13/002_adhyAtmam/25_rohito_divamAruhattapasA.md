@@ -23,10 +23,10 @@ do we meet him elsewhere, save in vss. 39-41.
 Devout, aflame with fervent heat, Rohita hath gone up to heaven. He is re-born, returning to his birthplace, and hath become the Gods' imperial ruler.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहि॑तो दिव॒मारु॑ह॒त्तप॑सा तप॒स्वी।  
-स योनि॒मैति॒ स उ॑ जायते॒ पुनः॒ स दे॒वाना॒मधि॑पतिर्बभूव ॥
+रो᳓हितो दिवम् आ᳓रुहत् त᳓पसा तपस्वी᳓ ।  
+स᳓ यो᳓निम् ऐ᳓ति स᳓ उ जायते पु᳓नः स᳓ देवा᳓नाम् अ᳓धिपतिर् बभूव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

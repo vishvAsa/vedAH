@@ -28,10 +28,10 @@ Baunack, KZ. xxxv. 495, 499.⌋
 Happy be thou and prosper with thy children here: be vigilant to rule the household in this home. Closely unite thy body with this man thy lord. So shalt thou, full of years, address thy company.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ह प्रि॒यंप्र॒जायै॑ ते॒ समृ॑ध्यताम॒स्मिन्गृ॒हे गार्ह॑पत्याय जागृहि।  
-ए॒ना पत्या॑त॒न्वं१॒॑ सं स्पृ॑श॒स्वाथ॒ जिर्वि॑र्वि॒दथ॒मा व॑दासि ॥
+इह᳓ प्रियं᳓ प्रजा᳓यै ते स᳓म् ऋध्यताम् अस्मि᳓न् गृहे᳓ गा᳓र्हपत्याय जागृहि ।  
+एना᳓ प᳓त्या तन्व᳙१ं सं᳓ स्पृशस्वा᳓थ जि᳓र्विर् विद᳓थम् आ᳓ वदासि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

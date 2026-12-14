@@ -22,10 +22,10 @@ by an error of the printer, reads *bájreṇa* for *váj-* in **c**.
 O Agni, bring thou hitherward the Yatudhanas bound and chained. And afterward let Indra tear their heads off with his thunder- bolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वम॑ग्ने यातु॒धाना॒नुप॑बद्धाँ इ॒हा व॑ह।  
-अथै॑षा॒मिन्द्रो॒ वज्रे॒णापि॑ शी॒र्षाणि॑ वृश्चतु ॥
+त्व᳓म् अग्ने यातुधा᳓नान् उ᳓पबद्धाँ इहा᳓ वह ।  
+अ᳓थैषाम् इ᳓न्द्रो व᳓ज्रेणा᳓पि शीर्षा᳓णि वृश्चतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

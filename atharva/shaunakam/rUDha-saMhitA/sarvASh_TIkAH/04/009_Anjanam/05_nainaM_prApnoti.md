@@ -20,10 +20,10 @@ with *yas tvāṁ bibharty āñjana.*⌋
 No imprecation reaches him, no magic, no tormenting fiend, O Salve, Vishkandha seizes not the man who carries thee about.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैनं॒ प्राप्नो॑ति श॒पथो॒ न कृ॒त्या नाभि॒शोच॑नम्।  
-नैनं॒ विष्क॑न्धमश्नुते॒ यस्त्वा॒ बिभ॑र्त्याञ्जन ॥
+नै᳓नं प्रा᳓प्नोति शप᳓थो न᳓ कृत्या᳓ ना᳓भिशो᳓चनम् ।  
+नै᳓नं वि᳓ष्कन्धम् अश्नुते य᳓स् त्वा बि᳓भर्त्य् आञ्जन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

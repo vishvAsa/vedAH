@@ -19,10 +19,10 @@ Ppp. has at the end *bhuvanā ’bhi vaste*.
 The deities begat the Whip of Honey: her embryo assumed all forms and fashions. The mother nourishes that tender infant which at its birth looks on all worlds and beings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मधोः॒ कशा॑मजनयन्त दे॒वास्तस्या॒ गर्भो॑ अभवद्वि॒श्वरू॑पः।  
-तं जा॒तं तरु॑णं पिपर्ति मा॒ता स जा॒तो विश्वा॒ भुव॑ना॒ वि च॑ष्टे ॥
+म᳓धोः क᳓शाम् अजनयन्त देवा᳓स् त᳓स्या ग᳓र्भो अभवद् विश्व᳓रूपः ।  
+तं᳓ जातं᳓ त᳓रुणं पिपर्ति माता᳓ स᳓ जातो᳓ वि᳓श्वा भु᳓वना वि᳓ चष्टे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -42,10 +42,10 @@ He who was born as the wise one, knowing his kinship, proclaims all the births o
 he drew up the sacred word from the midst of the Brahman; from below, upward he stood forth according to his nature.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र यो ज॒ज्ञे वि॒द्वान॑स्य॒ बन्धु॒र्विश्वा॑ दे॒वानां॒ जनि॑मा विवक्ति।  
-ब्रह्म॒ ब्रह्म॑ण॒ उज्ज॑भार॒ मध्या॑न्नी॒चैरु॒च्चैः स्व॒धा अ॒भि प्र त॑स्थौ ॥
+प्र᳓ यो᳓ जज्ञे᳓ विद्वा᳓न् अस्य ब᳓न्धुर् वि᳓श्वा देवा᳓नां ज᳓निमा विवक्ति ।  
+ब्र᳓ह्म ब्र᳓ह्मण उ᳓ज् जभार म᳓ध्यान् निचै᳓र् उच्चैः᳓ स्वधा᳓ अभि᳓ प्र᳓ तस्थौ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

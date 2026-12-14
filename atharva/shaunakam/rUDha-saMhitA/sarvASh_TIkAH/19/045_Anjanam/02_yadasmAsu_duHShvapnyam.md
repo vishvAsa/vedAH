@@ -87,10 +87,10 @@ grammatical and not intolerable in the texts, and to be unparalleled
 Whatever evil dream we have, what'er befall our kine or home, Be this that is salubrity, the evil-hearted's foe applied.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒स्मासु॑ दुः॒ष्वप्न्यं॒ यद्गोषु॒ यच्च॑ नो गृ॒हे।  
-अना॑मग॒स्तं च॑ दु॒र्हार्दः॑ प्रि॒यः प्रति॑ मुञ्चताम् ॥
+य᳓द् अस्मा᳓सु दुष्व᳓प्न्यं य᳓द् गो᳓षु य᳓च् च नो गृहे᳓ ।  
+अ᳓नामगस् तं᳓ च दुर्हा᳓र्दः प्रियः᳓ प्र᳓ति मुञ्चताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

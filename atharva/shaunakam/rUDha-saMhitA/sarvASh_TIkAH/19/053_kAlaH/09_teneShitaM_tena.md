@@ -19,10 +19,10 @@ understands as *iṣitam* or *kāmitam*.
 He made, he stirred this universe to motion, and on him it rests. He, Kala, having now become Brahma, holds Parameshthin up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेने॑षि॒तं तेन॑ जा॒तं तदु॒ तस्मि॒न्प्रति॑ष्ठितम्।  
-का॒लो ह॒ ब्रह्म॑ भू॒त्वा बिभ॑र्ति परमे॒ष्ठिन॑म् ॥
+ते᳓नेषितं᳓ ते᳓न जातं᳓ त᳓द् उ त᳓स्मिन् प्र᳓तिष्ठितम् ।  
+कालो᳓ ह ब्र᳓ह्म भूत्वा᳓ बि᳓भर्ति परमेष्ठि᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

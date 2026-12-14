@@ -18,10 +18,10 @@ Ppp. is corrupt in **c, d**: *medhāṁ sūryeṇo ’dyato dhīrāṇā uta stv
 Intelligence at eve, at morn, Intelligence at noon of day, With the Sun's beams, and by our speech we plant in us Intelligence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒धां सा॒यं मे॒धां प्रा॒तर्मे॒धां म॒ध्यन्दि॑नं॒ परि॑।  
-मे॒धां सूर्य॑स्य र॒श्मिभि॒र्वच॒सा वे॑शयामहे ॥
+मेधां᳓ सायं᳓ मेधां᳓ प्रात᳓र् मेधां᳓ मध्य᳓न्दिनं प᳓रि ।  
+मेधां᳓ सू᳓र्यस्य रश्मि᳓भिर् व᳓चसा᳓ वेशयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

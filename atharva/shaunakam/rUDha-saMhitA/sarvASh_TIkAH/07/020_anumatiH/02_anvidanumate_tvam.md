@@ -26,10 +26,10 @@ also 68. 1 **c, d**, and nearly 46. 1 **c, d**. \*⌊But VS.TS.śśS. have
 Do thou, Anumati! approve, and grant us health and happiness. Accept the offered sacrifice, and, Goddess, give us progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्विद॑नुमते॒ त्वं मंस॑से॒ शं च॑ नस्कृधि।  
-जुषस्व॑ ह॒व्यमाहु॑तं प्र॒जां दे॑वि ररास्व नः ॥
+अ᳓न्व् इ᳓द् अनुमते त्वं᳓ मं᳓ससे शं᳓ च नस् कृधि ।  
+जु᳓ष᳓स्व हव्य᳓म् आ᳓हुतं प्रजां᳓ देवि ररास्व नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -28,10 +28,10 @@ ends **b** with *pṛṣṭyāmayaḥ*.
 I, as the shaft-horse draws the mare beside him, draw thee to myself. Like grass that storm and wind have rent, so be thy mind at- tached to me!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आहं खि॑दामि ते॒ मनो॑ राजा॒श्वः पृ॒ष्ट्यामि॑व।  
-रे॒ष्मच्छि॑न्नं॒ यथा॒ तृणं॒ मयि॑ ते वेष्टतां॒ मनः॑ ॥
+आ᳓हं᳓ खिदामि ते म᳓नो राजाश्वः᳓ पृष्ट्या᳓म् इव ।  
+रेष्म᳓छिन्नम् य᳓था तृ᳓णं म᳓यि ते वेष्टतां म᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

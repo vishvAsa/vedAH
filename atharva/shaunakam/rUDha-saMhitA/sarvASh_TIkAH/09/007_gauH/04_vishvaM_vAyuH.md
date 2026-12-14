@@ -23,9 +23,9 @@ except *vahaḥ* at the end.
 His universe is Vayu, Svarga is his world, Krishpadram is the tendons and Vertebrae.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्वं॑ वा॒युः स्व॒र्गो लो॒कः कृ॑ष्ण॒द्रं वि॒धर॑णी निवे॒ष्यः ॥
+वि᳓श्वं वायुः᳓ स्वर्गो᳓ लोकः᳓ कृष्णद्रं᳓ विध᳓रणी निवेष्यः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

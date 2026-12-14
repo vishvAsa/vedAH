@@ -8,9 +8,9 @@ title = "०४ तद्वात उन्मथायति"
 this the wind stirs and agitates.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्वात॒ उन्म॑थायति ॥
+त᳓द् वा᳓त उ᳓न्मथायति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

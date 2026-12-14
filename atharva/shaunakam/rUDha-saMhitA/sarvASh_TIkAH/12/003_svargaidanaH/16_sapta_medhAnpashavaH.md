@@ -28,10 +28,10 @@ contract to *yāi ’ṣām*.
 Seven victims held the sacrificial essence, the bright one and the one that hath grown feeble. The three-and-thirty Deities attend them. As such, conduct us io the world of Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त मेधा॑न्प॒शवः॒ पर्य॑गृह्ण॒न्य ए॑षां॒ ज्योति॑ष्माँ उ॒त यश्च॒कर्श॑।  
-त्रय॑स्त्रिंशद्दे॒वता॒स्तान्स॑चन्ते॒ स नः॑ स्व॒र्गम॒भि ने॑ष लो॒कम् ॥
+सप्त᳓ मे᳓धान् पश᳓वः प᳓र्य् अगृह्णन् य᳓ एषां ज्यो᳓तिष्माँ उत᳓ य᳓श् चक᳓र्श ।  
+त्र᳓यस्त्रिंशद् देव᳓तास् ता᳓न्त् सचन्ते स᳓ नः स्वर्ग᳓म् अभि᳓ नेष लोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

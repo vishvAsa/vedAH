@@ -23,10 +23,10 @@ imām*.
 Your portion from of old is triply parted, portion of Gods, of Fathers, and of mortals. Know, all, your shares. I deal them out among you. The portion of the Gods shall save this woman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रे॒धा भा॒गो निहि॑तो॒ यः पु॒रा वो॑ दे॒वानां॑ पितॄ॒णां मर्त्या॑नाम्।  
-अंशा॑ञ्जानीध्वं॒ वि भ॑जामि॒ तान्वो॒ यो दे॒वानां॒ स इ॒मां पा॑रयाति ॥
+त्रेधा᳓ भागो᳓ नि᳓हितो यः᳓ पुरा᳓ वो देवा᳓नां पितॄणां᳓ म᳓र्त्यानाम् ।  
+अं᳓शान् जानीध्वं वि᳓ भजामि ता᳓न् वो यो᳓ देवा᳓नां स᳓ इमां᳓ पारयाति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

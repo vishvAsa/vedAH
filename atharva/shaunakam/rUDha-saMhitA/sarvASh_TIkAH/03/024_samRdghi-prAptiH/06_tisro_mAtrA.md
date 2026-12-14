@@ -24,10 +24,10 @@ the Gandharvas!
 Three sheaves are the Gandharvas' claim, the lady of the house hath four. We touch thee with the sheaf that is the most abundant of them all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो मात्रा॑ गन्ध॒र्वाणां॒ चत॑स्रो गृ॒हप॑त्न्याः।  
-तासां॒ या स्फा॒ति॒मत्त॑मा॒ तया॑ त्वा॒भि मृ॑शामसि ॥
+तिस्रो᳓ मा᳓त्रा गन्धर्वा᳓णां च᳓तस्रो गृह᳓पत्न्याः ।  
+ता᳓सां या᳓ स्फातिम᳓त्तमा त᳓या त्वाभि᳓ मृशामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

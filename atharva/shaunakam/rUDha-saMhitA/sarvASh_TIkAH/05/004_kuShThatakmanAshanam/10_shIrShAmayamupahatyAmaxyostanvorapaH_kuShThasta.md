@@ -24,10 +24,10 @@ render it 'blinding.' ⌊Ppp. has for a *śīrṣahatyām upahatya*, and for
 Malady that affects the head, eye-weakness, bodily defect-- All this let Kushtha heal and cure: aye, godlike is the vigorous power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शी॑र्षाम॒यमु॑पह॒त्याम॒क्ष्योस्त॒न्वो॒३॒॑रपः॑।  
-कुष्ठ॒स्तत्सर्वं॒ निष्क॑र॒द्दैवं॑ समह॒ वृष्ण्य॑म् ॥
+शीर्षामयं᳓ उपहत्या᳓म् अक्ष्यो᳓स् तन्वो᳙३ र᳓पः ।  
+कु᳓ष्ठस् त᳓त् स᳓र्वं नि᳓ष् करद् दै᳓वं समह वृ᳓ष्ण्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

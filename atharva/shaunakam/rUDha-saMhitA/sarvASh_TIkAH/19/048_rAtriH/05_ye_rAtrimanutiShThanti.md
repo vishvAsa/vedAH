@@ -31,10 +31,10 @@ but I am not at all sure.⌋
 They who are followers of Night, and they who watch o'er living things. They who protect all cattle, they keep watch and ward over our lives, over our herds keep watch and ward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये रात्रि॑मनु॒तिष्ठ॑न्ति॒ ये च॑ भू॒तेषु॒ जाग्र॑ति।  
-प॒शून्ये सर्वा॒न्रक्ष॑न्ति॒ ते न॑ आ॒त्मसु॑ जाग्रति॒ ते नः॑ प॒शुषु॑ जाग्रति ॥
+ये᳓ रा᳓त्रिम् अनुति᳓ष्ठन्ति ये᳓ च भूते᳓षु जा᳓ग्रति ।  
+पशू᳓न् ये᳓ स᳓र्वान् र᳓क्षन्ति ते᳓ न आत्म᳓सु जाग्रति ते᳓ नः पशु᳓षु जाग्रति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,10 +22,10 @@ The adjectives in **a, b** are fem., seeming to indicate that the
 So planning bliss for you have I come hither to win your friendship: kind am I, and gracious. Born from one source, propitious is your wisdom: knowing full well to all of you it cometh.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒त्थं श्रेयो॒ मन्य॑माने॒दमाग॑मं यु॒ष्माकं॑ स॒ख्ये अ॒हम॑स्मि॒ शेवा॑।  
-स॑मा॒नज॑न्मा॒ क्रतु॑रस्ति॒ वः शि॒वः स वः॒ सर्वाः॒ सं च॑रति प्रजा॒नन् ॥
+इत्थं᳓ श्रे᳓यो म᳓न्यमानेद᳓म् आ᳓गमं युष्मा᳓कं सख्ये᳓ अह᳓म् अस्मि शे᳓वा ।  
+समान᳓जन्मा क्र᳓तुर् अस्ति वः᳓ शिवः᳓ स᳓ वः स᳓र्वाः सं᳓ चरति प्रजान᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

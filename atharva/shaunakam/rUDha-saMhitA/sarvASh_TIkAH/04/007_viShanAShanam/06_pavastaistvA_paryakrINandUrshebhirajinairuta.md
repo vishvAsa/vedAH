@@ -22,10 +22,10 @@ sammārjanītṛṇāiḥ*), and the other out of *dus* and *ṛśya*
 For coverings men have bartered thee, for skins of deer and woven cloths. Thou art a thing of sale, O Plant. Dug up with mattocks, gripe not thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒वस्तै॑स्त्वा॒ पर्य॑क्रीणन्दू॒र्शेभि॑र॒जिनै॑रु॒त।  
-प्र॒क्रीर॑सि॒ त्वमो॑ष॒धेऽभ्रि॑खाते॒ न रू॑रुपः ॥
+पव᳓स्तैस् त्वा प᳓र्य् अक्रीणन् दूर्शे᳓भिर् अजि᳓नैर् उत᳓ ।  
+प्रक्री᳓र् असि त्व᳓म् ओषधे᳓ ऽभ्रिखाते न᳓ रूरुपः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

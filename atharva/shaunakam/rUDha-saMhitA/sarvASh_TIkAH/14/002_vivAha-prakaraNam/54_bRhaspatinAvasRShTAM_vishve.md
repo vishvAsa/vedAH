@@ -17,10 +17,10 @@ etc.
 Her whom Brihaspati hath loosed the Visve Devas keep secure. With all the vigour that is stored in cows do we enrich this girl.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॒नाव॑सृष्टां॒ विश्वे॑ दे॒वा अ॑धारयन्।  
-तेजो॒ गोषु॒ प्रवि॑ष्टं॒यत्तेने॒मां सं सृ॑जामसि ॥
+बृ᳓हस्प᳓तिना᳓वसृष्टां वि᳓श्वे देवा᳓ अधारयन् ।  
+ते᳓जो गो᳓षु प्र᳓विष्टं य᳓त् ते᳓नेमां᳓ सं᳓ सृजामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

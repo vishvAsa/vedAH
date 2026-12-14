@@ -22,10 +22,10 @@ verse *yātudhā́nā durévāḥ;* Ppp. has instead *durevā yātudhānāḥ*.
 If verily in every war the sages joy and exult in thee who win- nest treasures, With mightier power, strong God, extend thy firmness: let not malevolent Kaokas harm thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ चि॒न्नु त्वा॒ धना॒ जय॑न्तं॒ रणे॑रणे अनु॒मद॑न्ति विप्राः।  
-ओजी॑यः शुष्मिन्त्स्थि॒रमा त॑नुष्व॒ मा त्वा॑ दभन्दु॒रेवा॑सः क॒शोकाः॑ ॥
+य᳓दि चिन् नु᳓ त्वा ध᳓ना ज᳓यन्तं र᳓णेरणे अनुम᳓दन्ति विप्राः ।  
+ओ᳓जीयः शुष्मिन्त् स्थिर᳓म् आ᳓ तनुष्व मा᳓ त्वा दभन् दुरे᳓वासः कशो᳓काः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -13,9 +13,9 @@ title = "१० आन्त्राणि जत्रवो"
 Collar-bones are its entrails, straps its intestines.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒न्त्राणि॑ ज॒त्रवो॒ गुदा॑ वर॒त्राः ॥
+आन्त्रा᳓णि जत्र᳓वो गु᳓दा वरत्राः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>

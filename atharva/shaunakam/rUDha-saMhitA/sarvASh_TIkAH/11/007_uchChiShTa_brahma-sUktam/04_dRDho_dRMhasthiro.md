@@ -24,10 +24,10 @@ which gives us no help.
 The firm, the fast, the strong, the hard, Brahma, the All-creating Ten. Gods, as a wheel about the nave, are fixed all round the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दृ॒ढो दृं॑हस्थि॒रो न्यो ब्रह्म॑ विश्व॒सृजो॒ दश॑।  
-नाभि॑मिव स॒र्वत॑श्च॒क्रमुच्छि॑ष्टे दे॒वताः॑ श्रि॒ताः ॥
+दृढो᳓ दृंहस्थिरो᳓ न्यो᳓ ब्र᳓ह्म विश्वसृ᳓जः द᳓श ।  
+ना᳓भिम् इव सर्व᳓तः चक्र᳓म् उ᳓च्छिष्टे देव᳓तास् श्रिताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

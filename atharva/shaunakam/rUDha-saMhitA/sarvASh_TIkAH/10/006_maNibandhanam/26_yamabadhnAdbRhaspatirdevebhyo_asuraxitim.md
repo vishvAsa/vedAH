@@ -17,10 +17,10 @@ together with property, with fortune.
 The Amulet, etc. That Amulet here hath come to me with power and abundant strength, hath come with glory and with wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑मदू॒र्जया॒ पय॑सा स॒ह द्रवि॑णेन श्रि॒या स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमद् ऊर्ज᳓या प᳓यसा सह᳓ द्र᳓विणेन श्रिया᳓ सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

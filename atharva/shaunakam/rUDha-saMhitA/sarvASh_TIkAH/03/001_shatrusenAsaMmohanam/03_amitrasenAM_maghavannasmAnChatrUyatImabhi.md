@@ -24,10 +24,10 @@ badly: cf. i. 19. 4, note.⌋
 O Maghavan, O Indra, thou who slayest fiends, and, Agni, thou, Burn, both of you, against these men, the foeman's host that threatens us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑मित्रसे॒नां म॑घवन्न॒स्मान्छ॑त्रूय॒तीम॒भि।  
-यु॒वं तानि॑न्द्र वृत्रहन्न॒ग्निश्च॑ दहतं॒ प्रति॑ ॥
+अमित्रसेनां᳓ मघवन्न् अस्मा᳓न् छत्रूयती᳓म् अभि᳓ ।  
+युवं᳓ ता᳓म् इन्द्र वृत्रहन्न् अग्नि᳓श् च दहतं प्र᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

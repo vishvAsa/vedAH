@@ -20,10 +20,10 @@ acceptable improvement.
 The Father's sire, the Residue, grandson of Spirit, primal Sire, Lord of the universe, the Bull, dwells on the earth victorious.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒ता ज॑नि॒तुरुच्छि॒ष्टोऽसोः॒ पौत्रः॑ पिताम॒हः।  
-स क्षि॑यति॒ विश्व॒स्येशा॑नो॒ वृषा॒ भूम्या॑मति॒घ्न्यः᳡ ॥
+पिता᳓ जनितु᳓र् उ᳓च्छिस्टो᳓ ऽसोः पौ᳓त्रः पितामहः᳓ ।  
+स᳓ क्षियति वि᳓श्वस्ये᳓शानो वृ᳓षा भू᳓म्याम् अतिघ्न्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

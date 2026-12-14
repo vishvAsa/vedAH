@@ -16,9 +16,9 @@ title = "०८ कुम्भीकादूषीकाः पीयकान
 Kumbhikas, Dushikas, and Piyakas,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कु॒म्भीका॑दू॒षीकाः॒ पीय॑कान् ॥
+कुम्भी᳓काः दूषी᳓काः पी᳓यकान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

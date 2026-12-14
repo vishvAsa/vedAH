@@ -8,10 +8,10 @@ title = "०६ आदित्या ह"
 O singer, the Adityas brought rich guerdon to the Angirases. Singer, they went not near to it. Singer, they did not take the gift.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदि॑त्या ह जरित॒रङ्गि॑रोभ्यो॒ दक्षि॑णाम॒नय॑न्।  
-तां ह॑ जरितः॒ प्रत्या॑यं॒स्तामु ह॑ जरितः॒ प्रत्या॑यन् ॥
+आ᳓दित्या ह जरितर् अ᳓ङ्गिरोभ्यो द᳓क्षिणाम् अन᳓यन् ।  
+तां᳓ ह जरितः प्र᳓त्यायंस् ता᳓म् उ᳓ ह जरितः प्र᳓त्यायन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ unintelligible; its **d** is *punar ṇo naṣṭam ā kṛdhi*.⌋
 From out the distance, far and wide, may Pushan stretch his right hand forth. Let him drive back our lost to us, let us return with what is lost.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ पू॒षा प॒रस्ता॒द्धस्तं॑ दधातु॒ दक्षि॑णम्।  
-पुन॑र्नो न॒ष्टमाज॑तु॒ सं न॒ष्टेन॑ गमेमहि ॥
+प᳓रि पूषा᳓ पर᳓स्ताद् ध᳓स्तं दधातु द᳓क्षिणम् ।  
+पु᳓नर् नो नष्ट᳓म् आ᳓जतु सं᳓ नष्टे᳓न गमेमहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

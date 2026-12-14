@@ -25,10 +25,10 @@ is impossible without harshness.
 Prepare thee, Barhatsama, let the germ be laid within thy side. The Soma-drinking Gods have given a son to thee, thy son and mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि जि॑हीष्व बार्हत्सामे॒ गर्भ॑स्ते॒ योनि॒मा श॑याम्।  
-अदु॑ष्टे दे॒वाः पु॒त्रं सो॑म॒पा उ॑भया॒विन॑म् ॥
+वि᳓ जिहीष्व बार्हत्सामे ग᳓र्भस् ते यो᳓निम् आ᳓ शयाम् ।  
+अ᳓दुष् टे देवाः᳓ पुत्रं᳓ सोमपा᳓ उभयावि᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

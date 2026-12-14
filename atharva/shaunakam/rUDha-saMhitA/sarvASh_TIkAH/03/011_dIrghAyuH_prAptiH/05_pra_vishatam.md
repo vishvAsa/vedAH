@@ -30,10 +30,10 @@ claim within a year and a day ."⌋
 Breath, Respiration, come to him, as two car-oxen to their stall! Let all the other deaths, whereof men count a hundred, pass away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र वि॑शतं प्राणापानावन॒ड्वाहा॑विव व्र॒जम्।  
-व्य॒न्ये य॑न्तु मृ॒त्यवो॒ याना॒हुरित॑रान्छ॒तम् ॥
+प्र᳓ विशतं प्राणापानाव् अनड्वा᳓हाव् इव व्रज᳓म् ।  
+व्य् अ᳙न्ये᳓ यन्तु मृत्य᳓वो या᳓न् आहु᳓र् इ᳓तरान् छत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -16,9 +16,9 @@ title = "०७ अयं वा"
 Now this Agni is Priesthood, and yonder Sun is Royalty.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं वा उ॑अ॒ग्निर्ब्रह्मा॒सावा॑दि॒त्यः क्ष॒त्रम् ॥
+अयं᳓ वा᳓ उ अग्नि᳓र् ब्र᳓ह्मासा᳓व् आदित्यः᳓ क्षत्र᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

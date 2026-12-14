@@ -29,10 +29,10 @@ regard to the transition-sound between *-dan* and *ṣáḍ*, see Prāt. ii.
 Up to the lap of births, to lofty places, hath Rohita, the germ of Dames, ascended. Conjoined with these he found the six realms: seeing his way in front here he received the kingship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रुहो॑ रुरोह॒ रोहि॑त॒ आ रु॑रोह॒ गर्भो॒ जनी॑नां ज॒नुषा॑मु॒पस्थ॑म्।  
-ताभिः॒ संर॑ब्ध॒मन्व॑विन्द॒न्षडु॒र्वीर्गा॒तुं प्र॒पश्य॑न्नि॒ह रा॒ष्ट्रमाहाः॑ ॥
+रु᳓हो रुरोह रो᳓हित आ᳓ रुरोह ग᳓र्भो ज᳓नीनां जनु᳓षाम् उप᳓स्थम् ।  
+ता᳓भिः सं᳓रब्धम् अ᳓न्व् अविन्दन् ष᳓ड् उर्वी᳓र् गातुं᳓ प्रप᳓श्यन्न् इह᳓ राष्ट्र᳓म् आ᳓हाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

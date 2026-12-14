@@ -25,10 +25,10 @@ get an orderly *purastādbṛhatī*.⌋
 From earth's high ridge to middle air I mounted, and from mid- air ascended up to heaven. From the high pitch of heaven's cope I came into the world of light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॒ष्ठात्पृ॑थि॒व्या अ॒हम॒न्तरि॑क्ष॒मारु॑हम॒न्तरि॑क्षा॒द्दिव॒मारु॑हम्।  
-दि॒वो नाक॑स्य पृ॒ष्ठात्स्व॑१र्ज्योति॑रगाम॒हम् ॥
+पृष्ठा᳓त् पृथिव्या᳓ अह᳓म् अन्त᳓रिक्षम् आ᳓रुहम् अन्त᳓रिक्षाद् दि᳓वम् आ᳓रुहम् ।  
+दिवो᳓ ना᳓कस्य पृष्ठा᳓त् स्व᳙१र् ज्यो᳓तिर् अगाम् अह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

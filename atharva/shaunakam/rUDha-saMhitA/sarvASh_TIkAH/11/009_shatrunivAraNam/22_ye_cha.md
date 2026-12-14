@@ -25,11 +25,11 @@ Pet. Lex. conjectures instead *-abhivāśin*, and the comm. reads
 The clever and the foolish ones, those who are twisted round, the deaf, The dusky-hued, the hornless goats and those whose voice is like the buck's, All these, O Arbudi, do thou make visible to our enemies: cause them to look on mists and fog.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये च॒ धीरा॒ ये चाधी॑राः॒ परा॑ञ्चो बधि॒राश्च॒ ये।  
-त॑म॒सा ये च॑ तूप॒रा अथो॑ बस्ताभिवा॒सिनः॑।  
-सर्वां॒स्ताँ अ॑र्बुदे॒ त्वम॒मित्रे॑भ्यो दृ॒शे कु॑रूदा॒रांश्च॒ प्र द॑र्शय ॥
+ये᳓ च धी᳓रा ये᳓ चा᳓धीराः प᳓राञ्चो बधिरा᳓श् च ये᳓ ।  
+तमसा᳓ ये᳓ च तूपरा᳓ अ᳓थो बस्ताभिवासि᳓नः ।  
+स᳓र्वांस् ता᳓म् अर्बुदे त्व᳓म् अमि᳓त्रेभ्यो दृशे᳓ कुरूदारां᳓श् च प्र᳓ दर्शय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

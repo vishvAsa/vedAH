@@ -22,10 +22,10 @@ heed that two of the pādas are *triṣṭubh*. Ppp. reads at end of **b**
 That which hath power of motion, that which flies, or stands, which breathes or breathes not, which, existing, shuts the eye Wearing all forms that entity upholds the earth, and in its close consistence still is only one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदेज॑ति॒ पत॑ति॒ यच्च॒ तिष्ठ॑ति प्रा॒णदप्रा॑णन्निमि॒षच्च॒ यद्भुव॑त्।  
-तद्दा॑धार पृथि॒वीं वि॒श्वरू॑पं॒ तत्सं॒भूय॑ भव॒त्येक॑मे॒व ॥
+य᳓द् ए᳓जति प᳓तति य᳓च् च ति᳓ष्ठति प्राण᳓द् अ᳓प्राणन् निमिष᳓च् च य᳓द् भु᳓वत् ।  
+त᳓द् दाधार पृथिवीं᳓ विश्व᳓रूपं त᳓त् संभू᳓य भवत्य् ए᳓कम् एव᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -18,9 +18,9 @@ only.
 य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥२०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमि॒दं निग॑तं॒ सहः॒ स ए॒ष एक॑ एक॒वृदेक॑ ए॒व ॥
+त᳓म् इदं᳓ नि᳓गतं स᳓हः स᳓ एष᳓ ए᳓क एकवृ᳓द् ए᳓क एव᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ a case (and hence the *pada*-text blunder *hṛ-dyota* in i. 22. 1).
 Forth from the Hills of Snow they stream, and meet in Sindhu here or there. To me the sacred Waters gave the balm that heals the heart's disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॒मव॑तः॒ प्र स्र॑वन्ति॒ सिन्धौ॑ समह सङ्ग॒मः।  
-आपो॑ ह॒ मह्यं॒ तद्दे॒वीर्दद॑न्हृ॒द्द्योत॑भेष॒जम् ॥
+हिम᳓वतः प्र᳓ स्रवन्ति सि᳓न्धौ समह सङ्गमः᳓ ।  
+आ᳓पो ह म᳓ह्यं त᳓द् देवी᳓र् द᳓दन् हृद्द्यो᳓तभेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ fourth pāda is v. 3. 1 **b** etc. (see under that verse). ⌊Cf. vs. 4.⌋
 Each eve that comes our household's Lord is Agni, showing his. loving-kindness every morning. Bestow upon us treasure after treasure: enkindling thee may we increase thy body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा॒यंसा॑यं गृ॒हप॑तिर्नो अ॒ग्निः प्रा॒तःप्रा॑तः सौमन॒सस्य॑ दा॒ता।  
-वसो॑र्वसोर्वसु॒दान॑ एधि व॒यं त्वेन्धा॑नास्त॒न्वं᳡ पुषेम ॥
+सायं᳓सायं गृह᳓पतिर् नो अग्निः᳓ प्रातः᳓प्रातः सौमनस᳓स्य दाता᳓ ।  
+व᳓सोर्वसोर् वसुदा᳓न एधि वयं᳓ त्वे᳓न्धानास् तन्वं᳙ पुषेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

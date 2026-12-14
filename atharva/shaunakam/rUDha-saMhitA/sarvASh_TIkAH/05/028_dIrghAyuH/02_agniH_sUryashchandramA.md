@@ -21,10 +21,10 @@ make the harsh and unusual resolution of the first *ā* of *ārtavās*.
 May Agni, Sun, and Moon, and Earth, and Waters, Sky, Air, the Quarters and the Points between them, And Parts of Years accordant with the Seasons by this three- threaded Amulet preserve me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः सूर्य॑श्च॒न्द्रमा॒ भूमि॒रापो॒ द्यौर॒न्तरि॑क्षं प्र॒दिशो॒ दिश॑श्च।  
-आ॑र्त॒वा ऋ॒तुभिः॑ संविदा॒ना अ॒नेन॑ मा त्रि॒वृता॑ पारयन्तु ॥
+अग्निः᳓ सू᳓र्यश् चन्द्र᳓मा भू᳓मिर् आ᳓पो द्यौ᳓र् अन्त᳓रिक्षं प्रदि᳓शो दि᳓शश् च ।  
+आर्तवा᳓ ऋतु᳓भिः संविदाना᳓ अने᳓न मा त्रिवृ᳓ता पारयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -14,9 +14,9 @@ injures him nor his cattle nor his fellows who knoweth thus.
 Neither Sarva nor Bhava nor Isana slays him who possesses this knowledge, or his cattle, or his kinsmen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॑ प॒शून्न स॑मा॒नान्हि॑नस्ति॒ य ए॒वं वेद॑ ॥
+ना᳓स्य पशू᳓न् न᳓ समाना᳓न् हिनस्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

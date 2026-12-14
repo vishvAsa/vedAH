@@ -21,10 +21,10 @@ Bergaigne, *Rel. Véd.* ii. 122.⌋
 Kama hath slain those who were mine opponents, and given me ample room to grow and prosper. Let the four regions bow them down before me, and let the six expanses bring me fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑धी॒त्कामो॒ मम॒ ये स॒पत्ना॑ उ॒रुं लो॒कम॑कर॒न्मह्य॑मेध॒तुम्।  
-मह्यं॑ नमन्तां प्र॒दिश॒श्चत॑स्रो॒ मह्यं॒ षडु॒र्वीर्घृ॒तमा व॑हन्तु ॥
+अ᳓वधीत् का᳓मो म᳓म ये᳓ सप᳓त्ना उरुं᳓ लोक᳓म् अकरन् म᳓ह्यम् एधतु᳓म् ।  
+म᳓ह्यं नमन्तां प्रदि᳓शश् च᳓तस्रो म᳓ह्यं ष᳓ड् उर्वी᳓र् घृत᳓म् आ᳓ वहन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ as a reduplicated word, "excessively sapless."
 Feeble, O Arrow, is thy shaft, thy poison, too, hath lost its strength. Made of a worthless tree, thy bow, O feeble one, is impotent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र॒सस्त॑ इषो श॒ल्योऽथो॑ ते अर॒सं वि॒षम्।  
-उ॒तार॒सस्य॑ वृ॒क्षस्य॒ धनु॑ष्टे अरसार॒सम् ॥
+अरस᳓स् त इषो शल्यो᳓ ऽथो ते अरसं᳓ विष᳓म् ।  
+उता᳓रस᳓स्य वृक्ष᳓स्य ध᳓नुष् टे अरसारस᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

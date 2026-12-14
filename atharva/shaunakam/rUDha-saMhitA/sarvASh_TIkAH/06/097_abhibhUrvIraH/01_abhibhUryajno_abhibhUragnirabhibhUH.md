@@ -20,10 +20,10 @@ balances the deficiencies of **a, b** by the redundancies of **c, d**.⌋
 The sacrifice is victor, Agni victor, victorious is Soma, Indra conquers: So will we bring oblation unto Agni, this sacrifice that I may win all battles.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भि॒भूर्य॒ज्ञो अ॑भि॒भूर॒ग्निर॑भि॒भूः सोमो॑ अभि॒भूरिन्द्रः॑।  
-अ॒भ्य१॒॑हं वि॑श्वाः॒ पृत॑ना॒ यथासा॑न्ये॒वा वि॑धेमा॒ग्निहो॑त्रा इ॒दं ह॒विः ॥
+अभिभू᳓र् यज्ञो᳓ अभिभू᳓र् अग्नि᳓र् अभिभूः᳓ सो᳓मो अभिभू᳓र् इ᳓न्द्रः ।  
+अभ्य् अ᳙हं᳓ विश्वाः पृ᳓तना य᳓था᳓सान्य् एवा᳓ विधेमाग्नि᳓होत्रा इदं᳓ हविः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

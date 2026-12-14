@@ -24,10 +24,10 @@ bṛhántam*, *gotráṁ hariśríyam* of RV.? cf. my *Noun-inflection*, p. 600,
 Surya the child of Savitar mounted for high felicity Her litter with its cloth of gold, wearing all forms of loveliness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒क्मप्र॑स्तरणंव॒ह्यं विश्वा॑ रू॒पाणि॒ बिभ्र॑तम्।  
-आरो॑हत्सू॒र्या सा॑वि॒त्री बृ॑ह॒तेसौभ॑गाय॒ कम् ॥
+रुक्म᳓प्रस्तरणं वह्यं᳓ वि᳓श्वा रूपा᳓णि बि᳓भ्रतम् ।  
+आ᳓रोहत् सूर्या᳓ सावित्री᳓ बृहते᳓ सौ᳓भगाय क᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

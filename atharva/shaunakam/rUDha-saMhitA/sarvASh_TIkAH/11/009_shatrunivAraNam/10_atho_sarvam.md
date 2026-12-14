@@ -18,10 +18,10 @@ Here the refrain stands again in grammatical connection.
 Then let each greedy beast of prey, and fly and worm regale itself Upon the human corpse where one, Arbudi, hath been pierced by thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथो॒ सर्वं॒ श्वाप॑दं॒ मक्षि॑का तृप्यतु॒ क्रिमिः॑।  
-पौरु॑षे॒येऽधि॒ कुण॑पे रदि॒ते अ॑र्बुदे॒ तव॑ ॥
+अ᳓थो स᳓र्वं श्वा᳓पदं म᳓क्षिका तृप्यतु क्रि᳓मिः ।  
+पौ᳓रुषेये᳓ ऽधि कु᳓णपे रदिते᳓ अर्बुदे त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,10 +17,10 @@ waters.
 His fifth vital breath, called Source, are these Waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ पञ्च॒मः प्रा॒णो योनि॒र्नाम॒ ता इ॒मा आपः॑ ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य पञ्चमः᳓ प्राणो᳓ यो᳓निर् ना᳓म ता᳓ इमा᳓ आ᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

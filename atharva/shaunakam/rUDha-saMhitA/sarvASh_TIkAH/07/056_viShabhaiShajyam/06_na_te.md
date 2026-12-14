@@ -21,10 +21,10 @@ apparently intensifies it.
 No strength in thy two arms hast thou, nor in thy head, nor in thy waist: Then what is that small thing thou so viciously bearest in thy tail?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ते॑ बा॒ह्वोर्बल॑मस्ति॒ न शी॒र्षे नोत म॑ध्य॒तः।  
-अथ॒ किं पा॒पया॑ऽमु॒या पुच्छे॑ बिभर्ष्यर्भ॒कम् ॥
+न᳓ ते बाह्वो᳓र् ब᳓लम् अस्ति न᳓ शीर्षे᳓ नो᳓त᳓ मध्यतः᳓ ।  
+अ᳓थ किं᳓ पाप᳓या ऽमुया᳓ पु᳓छे बिभर्ष्य् अर्भक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

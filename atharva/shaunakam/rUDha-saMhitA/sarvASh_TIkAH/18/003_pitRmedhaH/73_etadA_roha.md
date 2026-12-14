@@ -34,10 +34,10 @@ Anukr. says *saptatis tryadhikā paraḥ:* cf. page 814.⌋
 Mount to this life, removing all defilement: here thine own kindred shine with lofty splendour. Depart thou; be not left behind: go forward, first of those here, unto the world of Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तदा रो॑ह॒ वय॑उन्मृजा॒नः स्वा इ॒ह बृ॒हदु॑ दीदयन्ते।  
-अ॒भि प्रेहि॑ मध्य॒तो माप॑ हास्थाःपितॄ॒णां लो॒कं प्र॑थ॒मो यो अत्र॑ ॥
+एत᳓द् आ᳓ रोह व᳓य उन्मृजानः᳓ स्वा᳓ इह᳓ बृह᳓द् उ दीदयन्ते ।  
+अभि᳓ प्रे᳓हि मध्यतो᳓ मा᳓प हास्थाः पितॄनां᳓ लोकं᳓ प्रथमो᳓ यो᳓ अ᳓त्र ॥
 </details>
 
 <details><summary>पदपाठः</summary>

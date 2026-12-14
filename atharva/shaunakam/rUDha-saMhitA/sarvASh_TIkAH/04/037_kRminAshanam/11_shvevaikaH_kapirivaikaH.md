@@ -25,10 +25,11 @@ absence of interpunction after *stríyas.*
 Youthful, completely decked with hair, one monkey-like, one like a dog,-- So the Gandharva, putting on a lovely look, pursues a dame. Him with an efficacious charm we scare and cause to vanish hence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्वेवैकः॑ क॒पिरि॒वैकः॑ कुमा॒रः स॑र्वकेश॒कः।  
-प्रि॒यो दृ॒श इ॑व भू॒त्वा ग॑न्ध॒र्वः स॑चते॒ स्त्रिय॑स्तमि॒तो ना॑शयामसि॒ ब्रह्म॑णा वी॒र्या॑वता ॥
+श्वे᳓वै᳓कः कपि᳓र् इवै᳓कः कुमारः᳓ सर्वकेशकः᳓ ।  
+प्रियो᳓ दृश᳓ इव भूत्वा᳓ गन्धर्वः᳓ सचते स्त्रि᳓यस् ।  
+त᳓म् इतो᳓ नाशयामसि ब्र᳓ह्मणा वीर्या᳙वता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,9 +22,9 @@ in **c**.
 She rose, she came unto the Gods. They called her, crying, O Vigour, come to us, come hither! God Savitar milked her, he milked forth Vigour. The Gods depend for life upon that Vigour. He who knows this becomes a meet supporter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा पि॒तॄनाग॑च्छ॒त्तां पि॒तरो॑ऽघ्नत॒ सा मा॒सि सम॑भवत्।
+सो᳓द् अक्रामत् सा᳓ पितॄ᳓न् आ᳓गछत् तां᳓ पित᳓रो ऽघ्नत सा᳓ मासि᳓ स᳓म् अभवत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

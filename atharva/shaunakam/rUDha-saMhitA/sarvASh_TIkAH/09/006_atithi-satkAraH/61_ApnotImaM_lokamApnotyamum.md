@@ -20,9 +20,9 @@ demands the resolution *-ti amúm*.
 He gains this world and the world yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒प्नोती॒मं लो॒कमा॒प्नोत्य॒मुम् ॥
+आप्नो᳓तीमं᳓ लोक᳓म् आप्नो᳓त्य् अमु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

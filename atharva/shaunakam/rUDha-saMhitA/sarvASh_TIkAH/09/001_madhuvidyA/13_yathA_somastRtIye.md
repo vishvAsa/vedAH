@@ -24,10 +24,10 @@ accent-mark under *ye* has dropped out.
 As at third sacrifice Soma is the Ribhus' well-beloved one, Even so may they, the Ribhus, store splendour and strength within my soul.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सोम॑स्तृ॒तीये॒ सव॑न ऋभू॒णां भ॑वति प्रि॒यः।  
-ए॒वा म॑ ऋभवो॒ वर्च॑ आ॒त्मनि॑ ध्रियताम् ॥
+य᳓था सो᳓मस् तृती᳓ये स᳓वन ऋभूणां᳓ भवति प्रियः᳓ ।  
+एवा᳓ म ऋभवो व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

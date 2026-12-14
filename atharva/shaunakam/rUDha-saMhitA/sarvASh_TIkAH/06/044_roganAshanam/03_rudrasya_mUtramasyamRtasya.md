@@ -28,10 +28,10 @@ epithet "deciduous" (*svayaṁsrasta*) corroborates the etymology of
 Thou art the stream that Rudra pours, the closest kin of Amrita. Thy name is called Vishanaka: thou sprangest from the Fathers' root, removing illness caused by wind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒द्रस्य॒ मूत्र॑मस्य॒मृत॑स्य॒ नाभिः॑।  
-वि॑षाण॒का नाम॒ वा अ॑सि पितॄ॒णां मूला॒दुत्थि॑ता वातीकृत॒नाश॑नी ॥
+रुद्र᳓स्य मू᳓त्रम् अस्य् अमृ᳓तस्य ना᳓भिः ।  
+विषाणका᳓ ना᳓म वा᳓ असि पितॄणां᳓ मू᳓लाद् उ᳓त्थिता वातीकृतना᳓शनी ॥
 </details>
 
 <details><summary>पदपाठः</summary>

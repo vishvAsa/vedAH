@@ -18,10 +18,10 @@ The great majority of the mss. (all save Bs.D.K.) accent *amāvāsyā́m*.
 When they surround the Sun on the day of New Moon, and that time of Full Moon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यदा॑दि॒त्यम॑भिसंवि॒शन्त्य॑मावा॒स्यां᳡ चै॒व तत्पौ॑र्णमा॒सीं च॑॥
+त᳓स्य व्रा᳓त्यस्य ।  
+य᳓द् आदित्य᳓म् अभिसंविश᳓न्त्य् अमावास्यां᳙ चैव᳓ पौर्णमासीं᳓ च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -29,10 +29,10 @@ Bloomfield in JAOS. xix.² 14.⌋
 Effecting Mrityu's footstep ye came hither, to further times pro- longing your existence, Seated, drive Mrityu to his proper dwelling: then may we, living, speak to the assembly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्योः प॒दं यो॒पय॑न्त॒ एत॒ द्राघी॑य॒ आयुः॑ प्रत॒रं दधा॑नाः।  
-आसी॑ना मृ॒त्युं नु॑दता स॒धस्थेऽथ॑ जी॒वासो॑ वि॒दथ॒मा व॑देम ॥
+मृत्योः᳓ पदं᳓ योप᳓यन्त ए᳓त द्रा᳓घीय आ᳓युः प्रतरं᳓ द᳓धानाः ।  
+आ᳓सीना मृत्युं᳓ नुदता सध᳓स्थे᳓ ऽथ जीवा᳓सो विद᳓थम् आ᳓ वदेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

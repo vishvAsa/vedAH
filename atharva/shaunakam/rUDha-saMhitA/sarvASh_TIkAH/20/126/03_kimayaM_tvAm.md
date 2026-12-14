@@ -8,10 +8,10 @@ title = "०३ किमयं त्वाम्"
 What hath he done to injure thee, this tawny beast Vrishakapi, With whom thou art so angry now? What is the votary's food- ful store? Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-किम॒यं त्वां॑ वृ॒षाक॑पिश्च॒कार॒ हरि॑तो मृ॒गः।  
-यस्मा॑ इर॒स्यसीदु॒ न्व१॒॑र्यो वा॑ पुष्टि॒मद्वसु॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+कि᳓म् अयं᳓ त्वां वृषा᳓कपिश् चका᳓र ह᳓रितो मृगः᳓ ।  
+य᳓स्मा इरस्य᳓सी᳓द् उ न्व् अ᳙१र्यो᳓ वा पुष्टिम᳓द् व᳓सु वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

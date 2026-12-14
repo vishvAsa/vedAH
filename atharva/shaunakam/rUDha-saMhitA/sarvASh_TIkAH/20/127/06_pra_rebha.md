@@ -8,10 +8,10 @@ title = "०६ प्र रेभ"
 O Singer, bring thou forth the hymn that findeth cattle, findeth: wealth. Even as an archer aims his shaft address this prayer unto the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र रे॑भ॒ धीं भ॑रस्व गो॒विदं॑ वसु॒विद॑म्।  
-दे॑व॒त्रेमां॒ वाचं॑ श्रीणी॒हीषु॒र्नावी॑र॒स्तार॑म् ॥
+प्र᳓ रेभ धी᳓म् भरस्व गोवि᳓दं वसुवि᳓दम् ।  
+देवत्रे᳓मां वा᳓चं स्रीणीही᳓षुर्ना᳓वीरस्ता᳓रम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ uses the latter half-verse, not in a way to cast light on its meaning.
 Unto the world of Svarga shalt thou lead us: there may we dwell beside our wife and children. I take thy hand Let not Destruction, let not Malignity come hither and subdue us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒र्गं लो॒कम॒भि नो॑ नयासि॒ सं जा॒यया॑ स॒ह पु॒त्रैः स्या॑म।  
-गृ॒ह्णामि॒ हस्त॒मनु॒ मैत्वत्र॒ मा न॑स्तारी॒न्निरृ॑ति॒र्मो अरा॑तिः ॥
+स्वर्गं᳓ लोक᳓म् अभि᳓ नो नयासि सं᳓ जाय᳓या सह᳓ पुत्रैः᳓ स्याम ।  
+गृह्णा᳓मि ह᳓स्तम् अ᳓नु मै᳓त्व् अ᳓त्र मा᳓ नस् तारीन् नि᳓रृतिर् मो᳓ अ᳓रातिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

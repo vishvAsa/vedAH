@@ -8,9 +8,9 @@ title = "०६ अहुल कुश"
 Lover of Kusa grass, Unploughed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अहु॑ल कुश वर्त्तक ॥
+अ᳓हुल कुश वर्त्तक ॥
 </details>
 
 <details><summary>पदपाठः</summary>

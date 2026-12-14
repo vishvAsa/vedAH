@@ -23,9 +23,9 @@ nouns that precede ⌊aside from *āśíṣo*⌋.
 In this great rite--All hail!--may sapient Indra use lauds, rejoicings, well-yoked coursers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ उक्थाम॒दान्य॒स्मिन्य॒ज्ञे प्र॑वि॒द्वान्यु॑नक्तु सु॒युजः॒ स्वाहा॑ ॥
+इ᳓न्द्र उक्थामदा᳓न्य् अस्मि᳓न् यज्ञे᳓ प्रविद्वा᳓न् युनक्तु सुयु᳓जः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

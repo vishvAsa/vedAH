@@ -26,10 +26,10 @@ comm., is addressed to the sun.*
 Thou, God bedewed with drops, art Lord of infinite prosperity. Grant us thereof, give us thereof: may we enjoy this boon of thine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देव॑ सं॒स्फान॑ सहस्रापो॒षस्ये॑शिषे।  
-तस्य॑ नो रास्व॒ तस्य॑ नो धेहि॒ तस्य॑ ते भक्ति॒वांसः॑ स्याम ॥
+दे᳓व संस्फा᳓न सहस्रापोष᳓स्येशिषे ।  
+त᳓स्य नो रास्व त᳓स्य नो धेहि त᳓स्य ते भक्तिवा᳓म्सः स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

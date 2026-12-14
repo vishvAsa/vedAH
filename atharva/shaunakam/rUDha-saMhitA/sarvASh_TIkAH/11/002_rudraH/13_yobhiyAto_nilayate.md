@@ -23,10 +23,10 @@ Dhammapada, vss. 179, 180⌋. Ppp. reads *ugra* instead of *rudra* in
 Thou, Rudra, followest close the foe who lies in wait to conquer thee. Even as a hunter who pursues the footsteps of the wounded game.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॒३॒॑भिया॑तो नि॒लय॑ते॒ त्वां रु॑द्र नि॒चिकी॑र्षति।  
-प॒श्चाद॑नु॒प्रयु॑ङ्क्षे॒ तं वि॒द्धस्य॑ पद॒नीरि॑व ॥
+यो᳙ ऽभि᳓यातो निल᳓यते त्वां᳓ रुद्र निचि᳓कीर्षति ।  
+पश्चा᳓द् अनुप्र᳓युङ्क्षे तं᳓ विद्ध᳓स्य पदनी᳓र् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

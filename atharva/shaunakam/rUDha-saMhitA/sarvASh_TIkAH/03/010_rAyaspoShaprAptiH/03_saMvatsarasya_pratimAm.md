@@ -31,10 +31,10 @@ Those who attend on you, O Night, as the likeness of the year,
 unite their long-lived offspring with wealth and nourishment!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑वत्स॒रस्य॑ प्रति॒मां यां त्वा॑ रात्र्यु॒पास्म॑हे।  
-सा न॒ आयु॑ष्मतीं प्र॒जां रा॒यस्पोषे॑ण॒ सं सृ॑ज ॥
+संवत्सर᳓स्य प्रतिमां᳓ यां᳓ त्वा रात्र्य् उपा᳓स्महे ।  
+सा᳓ न आ᳓युष्मतीं प्रजां᳓ राय᳓स् पो᳓षेण सं᳓ सृज ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

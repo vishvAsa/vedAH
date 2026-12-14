@@ -8,9 +8,9 @@ title = "१३ त्रीण्युष्ट्रस्य नामान
 Three are the names the camel bears,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीण्यु॒ष्ट्रस्य॒ नामा॑नि ॥
+त्री᳓ण्युष्ट्र᳓स्य ना᳓मानि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

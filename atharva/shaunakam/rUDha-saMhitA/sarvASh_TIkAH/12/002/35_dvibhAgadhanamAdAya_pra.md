@@ -19,10 +19,10 @@ Ppp. begins with *vibhā-;* it omits our vs. 36.
 Agni, the banqueter on flesh, not banished, for the eldest son Taketh a double share of wealth and spoileth it with poverty.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वि॑भागध॒नमा॒दाय॒ प्र क्षि॑णा॒त्यव॑र्त्या।  
-अ॒ग्निः पु॒त्रस्य॑ ज्ये॒ष्ठस्य॒ यः क्र॒व्यादनि॑राहितः ॥
+द्विभागधन᳓म् आदा᳓य प्र᳓ क्षिणात्य् अ᳓वर्त्या ।  
+अग्निः᳓ पुत्र᳓स्य ज्येष्ठ᳓स्य यः᳓ क्रव्या᳓द् अ᳓निराहितः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

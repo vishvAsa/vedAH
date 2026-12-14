@@ -19,10 +19,10 @@ takes no notice of the defective last pāda.
 I with this salutary herb have ruined all their magic arts, The spell which they have cast upon thy field, thy cattle, or thy men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒नया॒हमोष॑ध्या॒ सर्वाः॑ कृ॒त्या अ॑दूदुषम्।  
-यां क्षेत्रे॑ च॒क्रुर्यां गोषु॒ यां वा॑ ते॒ पुरु॑षेषु ॥
+अन᳓याह᳓म् ओ᳓षध्या स᳓र्वाः कृत्या᳓ अदूदुषम् ।  
+यां᳓ क्षे᳓त्रे चक्रु᳓र् यां᳓ गो᳓षु यां᳓ वा ते पु᳓रुषेषु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

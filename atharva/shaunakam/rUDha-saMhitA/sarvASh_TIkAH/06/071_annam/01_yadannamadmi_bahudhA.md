@@ -26,10 +26,10 @@ cákṣuṣy ā́go ásti;* in **c** it contracts *-jagráhā ’hám* into
 What food I eat of varied form and nature, food whether gold, or horse, sheep, goat, or bullock, Whatever gift I have received, may Agni the Hotar make it sacrifice well-offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदन्न॒मद्मि॑ बहु॒धा विरू॑पं॒ हिर॑ण्य॒मश्व॑मु॒त गाम॒जामवि॑म्।  
-यदे॒व किं च॑ प्रतिज॒ग्रहा॒हम॒ग्निष्टद्धोता॒ सुहु॑तं कृणोतु ॥
+य᳓द् अ᳓न्नम् अ᳓द्मि बहुधा᳓ वि᳓रूपं हि᳓रण्यम् अ᳓श्वम् उत᳓ गा᳓म् अजा᳓म् अ᳓विम् ।  
+य᳓द् एव᳓ किं᳓ च प्रतिजग्र᳓हाह᳓म् अग्नि᳓ष् ट᳓द् धो᳓ता सु᳓हुतं कृनोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

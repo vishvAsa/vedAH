@@ -17,11 +17,11 @@ let the moon impart to me mind: to the moon hail!
 Whither, etc. Thither let Chandra lead me, let Chandra vouchsafe me intellect. All hail to Chandra!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ ब्रह्म॒विदो॒ यान्ति॑ दी॒क्षया॒ तप॑सा स॒ह।  
-च॒न्द्रो मा॒ तत्र॑ नयतु॒ मन॑श्च॒न्द्रो द॑धातु मे।  
-च॒न्द्राय॒ स्वाहा॑ ॥
+य᳓त्र ब्रह्मवि᳓दो या᳓न्ति दीक्ष᳓या त᳓पसा सह᳓ ।  
+चन्द्रो᳓ मा त᳓त्र नयतु म᳓नश् चन्द्रो᳓ दधातु मे ।  
+चन्द्रा᳓य स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -32,10 +32,10 @@ body on the cart (for transportation to the funeral pile).
 Go forth, go forth upon the homeward pathways whither our sires of old have gone before us. Then shalt thou look on both the Kings enjoying their sacred food, God Varuna and Yama.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रेहि॒ प्रेहि॑प॒थिभिः॑ पू॒र्याणै॒र्येना॑ ते॒ पूर्वे॑ पि॒तरः॒ परे॑ताः।  
-उ॒भा राजा॑नौस्व॒धया॒ मद॑न्तौ य॒मं प॑श्यासि॒ वरु॑णं च दे॒वम् ॥
+प्रे᳓हि प्रे᳓हि पथि᳓भिः पूर्या᳓णैर् ये᳓ना ते पू᳓र्वे पित᳓रः प᳓रेताः ।  
+उभा᳓ रा᳓जानौ स्वध᳓या म᳓दन्तौ यमं᳓ पश्यासि व᳓रुणं च देव᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

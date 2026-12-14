@@ -20,10 +20,10 @@ Some of the mss. accent *sánim* in **c**. Ppp. reads *ucyate* for
 For hero is this hero bound, Amulet of Udumbara. So may he make our offering sweetly-savoured, and grant us wealth with all good men about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यमौदु॑म्बरो म॒णिर्वी॒रो वी॒राय॑ बध्यते।  
-स नः॑ स॒निं मधु॑मतीं कृणोतु र॒यिं च॑ नः॒ सर्व॑वीरं॒ नि य॑च्छात् ॥
+अय᳓म् औ᳓दुम्बरो मणि᳓र् वीरो᳓ वीरा᳓य बध्यते ।  
+स᳓ नः सनिं᳓ म᳓धुमतीं कृणोतु रयिं᳓ च नः स᳓र्ववीरम् नि᳓ यछात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

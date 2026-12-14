@@ -26,10 +26,10 @@ and v. 8. 6.⌋
 I turn away from evil dream, from dream of sin, from indigence. I make the prayer mine inmost friend. Hence! torturing. dreamy phantasies!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒र्याव॑र्ते दुः॒ष्वप्न्या॑त्पा॒पात्स्वप्न्या॒दभू॑त्याः।  
-ब्रह्मा॒हमन्त॑रं कृण्वे॒ परा॒ स्वप्न॑मुखाः॒ शुचः॑ ॥
+पर्या᳓वर्ते दुष्व᳓प्न्यात् पापा᳓त् स्व᳓प्न्याद् अ᳓भूत्याः ।  
+ब्र᳓ह्माह᳓म् अ᳓न्तरं कृण्वे प᳓रा स्व᳓प्नमुखाः शु᳓चः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

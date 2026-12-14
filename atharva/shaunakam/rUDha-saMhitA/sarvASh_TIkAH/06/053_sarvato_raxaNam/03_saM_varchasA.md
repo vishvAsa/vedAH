@@ -37,10 +37,10 @@ May Tvastr make fortune for us [1];
 May he set right whatever is amiss in our bodies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वर्च॑सा॒ पय॑सा॒ सं त॒नूभि॒रग॑न्महि॒ मन॑सा॒ सं शि॒वेन॑।  
-त्वष्टा॑ नो॒ अत्र॒ वरी॑यः कृणो॒त्वनु॑ नो मार्ष्टु त॒न्वो॒३॒॑ यद्विरि॑ष्टम् ॥
+सं᳓ व᳓र्चसा प᳓यसा सं᳓ तनू᳓भिर् अ᳓गन्महि म᳓नसा सं᳓ शिवे᳓न ।  
+त्व᳓ष्टा नो अ᳓त्र व᳓रीयः कृणोत्व् अ᳓नु नो मार्ष्टु तन्वो᳙३ य᳓द् वि᳓रिष्टम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

@@ -35,10 +35,10 @@ how, as the two are not equal in number of verses.
 Thou who, aglow with heat, makest all bodies green, to thee, red, brown, I bow, the Fever of the wood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं यो अ॑भिशोचयि॒ष्णुर्विश्वा॑ रू॒पाणि॒ हरि॑ता कृ॒णोषि॑।  
-तस्मै॑ तेऽरु॒णाय॑ ब॒भ्रवे॒ नमः॑ कृणोमि॒ वन्या॑य त॒क्मने॑ ॥
+अयं᳓ यो᳓ अभिशोचयिष्णु᳓र् वि᳓श्वा रूपा᳓णि ह᳓रिता कृणो᳓षि ।  
+त᳓स्मै ते ऽरुणा᳓य बभ्र᳓वे न᳓मः कृणोमि व᳓न्याय तक्म᳓ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

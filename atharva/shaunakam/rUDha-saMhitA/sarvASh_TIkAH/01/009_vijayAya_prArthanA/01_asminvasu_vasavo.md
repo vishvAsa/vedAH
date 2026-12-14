@@ -21,10 +21,10 @@ combination *ādityo 'ta* in **c**.
 May Indra, Pushan, Varuria, Mitra, Agni, benignant Gods, maintain this man in riches. May the Adityas and the Vive Devas set and support him in supremest lustre.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मिन्वसु॒ वस॑वो धारय॒न्त्विन्द्रः॑ पू॒षा वरु॑णो मि॒त्रो अ॒ग्निः।  
-इ॒ममा॑दि॒त्या उ॒त विश्वे॑ च दे॒वा उत्त॑रस्मि॒ञ्ज्योति॑षि धारयन्तु ॥
+अस्मि᳓न् व᳓सु व᳓सवो धारयन्त्व् इ᳓न्द्रः पूषा᳓ व᳓रुणो मित्रो᳓ अग्निः᳓ ।  
+इम᳓म् आदित्या᳓ उत᳓ वि᳓श्वे च देवा᳓ उ᳓त्तरस्मिन् ज्यो᳓तिषि धारयन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

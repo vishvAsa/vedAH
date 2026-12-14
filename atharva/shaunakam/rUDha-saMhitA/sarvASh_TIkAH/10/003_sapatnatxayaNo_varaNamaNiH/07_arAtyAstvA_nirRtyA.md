@@ -18,10 +18,10 @@ Ppp. reads, for **d**, *tvaṁ varuṇo vāraya*.
 From Mischief, from Malignity, from incantation, from alarm, From death, from stronger foeman's stroke the Varana will guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अरा॑त्यास्त्वा॒ निरृ॑त्या अभिचा॒रादथो॑ भ॒यात्।  
-मृ॒त्योरोजी॑यसो व॒धाद्व॑र॒णो वा॑रयिष्यते ॥
+अ᳓रात्यास् त्वा नि᳓रृत्या अभिचारा᳓द् अ᳓थो भया᳓त् ।  
+मृत्यो᳓र् ओ᳓जीयसो वधा᳓द् वरणो᳓ वारयिष्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

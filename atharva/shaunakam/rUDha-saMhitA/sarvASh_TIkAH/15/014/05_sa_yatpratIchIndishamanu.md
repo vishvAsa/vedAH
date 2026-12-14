@@ -18,9 +18,9 @@ Most of the mss. accent *apó ‘nnādī́ḥ* (but Bs. has *-ò*). One or two
 He, when he went away to the western region, went away having become King Varuna, and having made the Waters eaters of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स यत्प्र॒तीचीं॒दिश॒मनु॒ व्यच॑ल॒द्वरु॑णो॒ राजा॑ भू॒त्वानु॒व्य᳡चलद॒पो᳡ऽन्ना॒दीः कृ॒त्वा ॥
+स᳓ य᳓त् प्रती᳓चीं दि᳓शम् अ᳓नु व्य᳓चलद् व᳓रुणो रा᳓जा भूत्वा᳓नुव्य᳙चलद् अपो᳓ ऽन्नादीः᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

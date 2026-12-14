@@ -14,9 +14,9 @@ and the waters and king Varuṇa;
 Vairupa and Vairaja, the Waters, and King Varuna followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं वै॑रू॒पं च॑वैरा॒जं चाप॑श्च॒ वरु॑णश्च॒ राजा॑नु॒व्य᳡चलन् ॥
+तं᳓ वैरूपं᳓ च वैराजं᳓ चा᳓पश् च व᳓रुणश् च रा᳓जानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ bṛhaspatiḥ:* compare its version of 5 **b**.
 Each sinful act that we have done,--my mother, father, and my friends,-- From all the guilt this heavenly Plant will be our guard and sure defence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मे॑ मा॒ता यन्मे॑ पि॒ता भ्रात॑रो॒ यच्च॑ मे॒ स्वा यदेन॑श्चकृ॒मा व॒यम्।  
-ततो॑ नो वारयिष्यते॒ऽयं दे॒वो वन॒स्पतिः॑ ॥
+य᳓न् मे माता᳓ य᳓न् मे पिता᳓ भ्रा᳓तरो य᳓च् च मे स्वा᳓ य᳓द् ए᳓नश् चकृमा᳓ वय᳓म् ।  
+त᳓तो नो वारयिष्यते ऽयं᳓ देवो᳓ व᳓नस्प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

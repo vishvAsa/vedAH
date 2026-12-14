@@ -17,10 +17,10 @@ that are petty, as it were—all those worms are slain.
 Of every worm and insect, of the female and the male alike, I crush the head to pieces with a stone and burn the face with fire.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒तासो॑ अस्य वे॒शसो॑ ह॒तासः॒ परि॑वेशसः।  
-अथो॒ ये क्षु॑ल्ल॒का इ॑व॒ सर्वे॒ ते क्रिम॑यो ह॒ताः ॥
+हता᳓सो अस्य वेश᳓सो हता᳓सः प᳓रिवेशसः ।  
+अ᳓थो ये᳓ क्षुल्लका᳓ इव स᳓र्वे ते᳓ क्रि᳓मयो हताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

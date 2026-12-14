@@ -20,10 +20,10 @@ words as exemplifying the disconnection of prefixes from a verb.
 God Agni hath come forth to us, fiend-slayer, chaser of disease, Burning the Yatudhanas up, Kimidins, and deceitful ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॒ प्रागा॑द्दे॒वो अ॒ग्नी र॑क्षो॒हामी॑व॒चात॑नः।  
-दह॒न्नप॑ द्वया॒विनो॑ यातु॒धाना॑न्किमी॒दिनः॑ ॥
+उ᳓प प्रा᳓गाद् देवो᳓ अग्नी᳓ रक्षोहा᳓मीवचा᳓तनः ।  
+द᳓हन्न् अ᳓प द्वयावि᳓नो यातुधा᳓नान् किमीदि᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

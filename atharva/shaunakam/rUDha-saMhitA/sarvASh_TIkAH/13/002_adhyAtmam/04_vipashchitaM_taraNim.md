@@ -27,10 +27,10 @@ Stud.* ii. 261.⌋
 Victorious, inspired, and brightly shining, whom seven strong tawny-coloured coursers carry, Whom Atri lifted from the flood to heaven, thus men behold thee as thy course thou runnest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑प॒श्चितं॑ त॒रणिं॒ भ्राज॑मानं॒ वह॑न्ति॒ यं ह॒रितः॑ स॒प्त ब॒ह्वीः।  
-स्रु॒ताद्यमत्त्रि॒र्दिव॑मुन्नि॒नाय॒ तं त्वा॑ पश्यन्ति परि॒यान्त॑मा॒जिम् ॥
+विपश्चि᳓तं तर᳓णिं भ्रा᳓जमानं व᳓हन्ति यं᳓ हरि᳓तः सप्त᳓ बह्वीः᳓ ।  
+स्रुता᳓द् य᳓म् अ᳓त्त्रिर् दि᳓वम् उन्निना᳓य तं᳓ त्वा पश्यन्ति परिया᳓न्तम् आजि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

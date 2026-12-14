@@ -28,10 +28,10 @@ misdivision (11 + 7: 8 + 8 + 8), it is no *purastajjyotiṣmatī* (44).⌋
 I pray to Agni in each act successful, employed in every sacrifice, the strongest, Fiend-slayer, served with fatness, strengthening worship. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याम॑न्याम॒न्नुप॑युक्तं॒ वहि॑ष्ठं॒ कर्म॑ङ्कर्म॒न्नाभ॑गम॒ग्निमी॑डे।  
-र॑क्षो॒हणं॑ यज्ञ॒वृधं॑ घृ॒ताहु॑तं॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+या᳓मन्यामन्न् उ᳓पयुक्तं व᳓हिष्ठं क᳓र्मङ्कर्मन्न् आ᳓भगम् अग्नि᳓म् ईडे ।  
+रक्षोह᳓णं यज्ञवृ᳓धं घृता᳓हुतं स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

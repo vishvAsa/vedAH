@@ -23,10 +23,10 @@ the seers, Angiras etc."!
 Ros aquarum primigenitus atque arborum, Somae etiam frater es, vatum sacrorum masculus vigor es.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पां रसः॑ प्रथम॒जोऽथो॒ वन॒स्पती॑नाम्।  
-उ॒त सोम॑स्य॒ भ्राता॑स्यु॒तार्शम॑सि॒ वृष्ण्य॑म् ॥
+अपां᳓ र᳓सः प्रथमजो᳓ ऽथो व᳓नस्प᳓तीनाम् ।  
+उत᳓ सो᳓मस्य भ्रा᳓तास्य् उता᳓र्श᳓म् असि वृ᳓ष्ण्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

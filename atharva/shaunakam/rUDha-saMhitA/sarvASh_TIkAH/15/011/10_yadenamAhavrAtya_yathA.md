@@ -17,9 +17,9 @@ thereby gains possession of \[his\] desire.
 When he says to him, Vratya, as thy desire is so be it, he secures to himself thereby the attainment of his desire.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदे॑न॒माह॒व्रात्य॒ यथा॑ ते निका॒मस्तथा॒स्त्विति॑ निका॒ममे॒व तेनाव॑ रुन्द्धे ॥
+य᳓द् एनम् आ᳓ह व्रा᳓त्य य᳓था ते निकाम᳓स् त᳓थास्त्व् इ᳓ति निकाम᳓म् एव᳓ ते᳓ना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

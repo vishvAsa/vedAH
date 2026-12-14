@@ -26,10 +26,10 @@ half.⌋
 All that the World's Lord made, all that for creatures Prajapati and Matarisvan fashioned, All things within the quarters and their spaces, let all these be my manifold defences.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॑ च॒कार॒ भुव॑नस्य॒ यस्पतिः॑ प्र॒जाप॑तिर्मात॒रिश्वा॑ प्र॒जाभ्यः॑।  
-प्र॒दिशो॒ यानि॑ वस॒ते दिश॑श्च॒ तानि॑ मे॒ वर्मा॑णि बहु॒लानि॑ सन्तु ॥
+या᳓नि चका᳓र भु᳓वनस्य य᳓स् प᳓तिः प्रजा᳓पतिर् मातरि᳓श्वा प्रजा᳓भ्यः ।  
+प्रदि᳓शो या᳓नि वसते᳓ दि᳓शश् च ता᳓नि मे व᳓र्माणि बहुला᳓नि सन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,10 +17,10 @@ upon Prajāpati with generative qualities.
 Let those who vex me from the nadir, sinners, extol Prajapati of genial power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिं॒ ते प्र॒जन॑नवन्तमृच्छन्तु।  
-ये मा॑ऽघा॒यवो॑ ध्रु॒वाया॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+प्रजा᳓पतिं ते᳓ प्रज᳓ननवन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓वो ध्रुवा᳓या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

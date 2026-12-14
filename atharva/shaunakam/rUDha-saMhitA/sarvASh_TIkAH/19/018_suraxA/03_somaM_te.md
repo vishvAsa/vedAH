@@ -17,10 +17,10 @@ come upon Soma with the Rudras.
 Let those who vex me from the southern quarter, sinners, sing praise to Soma with the Rudras.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमं॒ ते रु॒द्रव॑न्तमृच्छन्तु।  
-ये मा॑ऽघा॒यवो॒ दक्षि॑णाया दि॒शो᳡ऽभि॒दासा॑त् ॥
+सो᳓मं ते᳓ रुद्र᳓वन्तम् ऋछन्तु ।  
+ये᳓ मा ऽघाय᳓वो द᳓क्षिणाया दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,9 +22,9 @@ W's *pada*-mss. seem to agree in reading *ṛjīṣā́* as fem.⌋ Ppp. reads
 The winnowing-basket is the filter, the chaff the Soma dregs, the water, the pressing-gear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शूर्पं॑ प॒वित्रं॒ तुषा॑ ऋजी॒षाभि॒षव॑णी॒रापः॑ ॥
+शू᳓र्पं पवि᳓त्रं तु᳓षा ऋजीषा᳓भिष᳓वणीर् आ᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

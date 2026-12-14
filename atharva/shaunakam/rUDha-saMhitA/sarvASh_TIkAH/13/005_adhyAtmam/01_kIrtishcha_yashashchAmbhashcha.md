@@ -19,9 +19,9 @@ having the sense of 'might.'
 की॒र्तिश्च॒ यश॒श्चाम्भ॑श्च॒ नभ॑श्च ब्राह्मणवर्च॒सं चान्नं॑ चा॒न्नाद्यं॑ च ॥१४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-की॒र्तिश्च॒ यश॒श्चाम्भ॑श्च॒ नभ॑श्च ब्राह्मणवर्च॒सं चान्नं॑ चा॒न्नाद्यं॑ च ॥
+कीर्ति᳓श् च य᳓शश् चा᳓म्भश् च न᳓भश् च ब्राह्मणवर्चसं᳓ चा᳓न्नं चान्ना᳓द्यं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

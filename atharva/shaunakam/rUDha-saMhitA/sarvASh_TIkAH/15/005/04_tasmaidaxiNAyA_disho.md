@@ -14,9 +14,9 @@ title = "०४ तस्मैदक्षिणाया दिशो"
 They made Sarva the Archer his deliverer from the intermediate space of the southern region, etc, as in verse 1.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॒दक्षि॑णाया दि॒शो अ॑न्तर्दे॒शाच्छ॒र्वमि॑ष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ॥
+त᳓स्मै द᳓क्षिणाया दिशो᳓ अन्तर्देशा᳓च् छर्व᳓म् इष्वास᳓म् अनुष्ठाता᳓रम् अकुर्वन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

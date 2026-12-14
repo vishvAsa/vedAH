@@ -20,10 +20,10 @@ indrād devavarmā ”hus*.
 They call thee, 'Darbha, shield of Gods, they call the Brahmanas- pati. They call thee shield of Indra: thou protectest kingdoms from attack.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वामा॑हुर्देव॒वर्म॒ त्वां द॑र्भ॒ ब्रह्म॑ण॒स्पति॑म्।  
-त्वामिन्द्र॑स्याहु॒र्वर्म॒ त्वं रा॒ष्ट्राणि॑ रक्षसि ॥
+त्वा᳓म् आहुर् देवव᳓र्म त्वां᳓ दर्भ ब्र᳓ह्मणस् प᳓तिम् ।  
+त्वा᳓म् इ᳓न्द्रस्याहुर् व᳓र्म त्वं᳓ राष्ट्रा᳓णि रक्षसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

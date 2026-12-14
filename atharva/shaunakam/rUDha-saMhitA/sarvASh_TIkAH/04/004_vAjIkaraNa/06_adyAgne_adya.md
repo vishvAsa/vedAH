@@ -53,10 +53,10 @@ contraction *-rśye ’va* in **c**.
 Hodie, Agnis! hodie Savitar! hodie dea Sarasvatis! hodie Brahmanaspatis! hujus fascinum velut arcum extende.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒द्याग्ने॑ अ॒द्य स॑वितर॒द्य दे॑वि सरस्वति।  
-अ॒द्यास्य ब्र॑ह्मणस्पते॒ धनु॑रि॒वा ता॑नया॒ पसः॑ ॥
+अद्या᳓ग्ने अद्य᳓ सवितर् अद्य᳓ देवि सरस्वति ।  
+अद्या᳓स्य᳓ ब्रह्मणस् पते ध᳓नुर् इवा᳓ तानया प᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

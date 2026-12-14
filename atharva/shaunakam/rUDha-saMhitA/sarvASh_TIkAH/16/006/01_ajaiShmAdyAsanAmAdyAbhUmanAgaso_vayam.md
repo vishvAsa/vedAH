@@ -24,9 +24,9 @@ Pet. Lex.).
 Now have we conquered and obtained: we have been freed from sin to-day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अजै॑ष्मा॒द्यास॑नामा॒द्याभू॒मना॑गसो व॒यम् ॥
+अ᳓जैष्माद्या᳓सनाम् अद्या᳓मूम् अ᳓नागसो वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

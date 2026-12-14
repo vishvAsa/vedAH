@@ -21,10 +21,10 @@ that spoils the meter in our **c**.
 I have dispelled the piercing pains from feet, knees, hips, and hinder parts, And spine, and from the neck and nape the malady that racked the head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पादा॑भ्यां ते॒ जानु॑भ्यां॒ श्रोणि॑भ्यां॒ परि॒ भंस॑सः।  
-अनू॑कादर्ष॒णीरु॒ष्णिहा॑भ्यः शी॒र्ष्णो रोग॑मनीनशम् ॥
+पा᳓दाभ्यां ते जा᳓नुभ्यां श्रो᳓णिभ्यां प᳓रि भं᳓ससः ।  
+अ᳓नूकाद् अर्षणी᳓र् उष्णि᳓हाभ्यः शीर्ष्णो᳓ रो᳓गम् अनीनशम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

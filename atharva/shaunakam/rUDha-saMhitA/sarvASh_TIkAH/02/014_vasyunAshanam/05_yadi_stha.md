@@ -23,10 +23,10 @@ no heed to it); SPP. retains the manuscript reading. Ppp. has for **a**
 Whether ye be of farm and field, or whether ye be sent by men, Or be ye sprung from Dasyu race, vanish, Sadanvas, and begone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ स्थ क्षे॑त्रि॒याणां॒ यदि॑ वा॒ पुरु॑षेषिताः।  
-यदि॒ स्थ दस्यु॑भ्यो जा॒ता नश्य॑ते॒तः स॒दान्वाः॑ ॥
+य᳓दि स्थ᳓ क्षेत्रिया᳓णां य᳓दि वा पु᳓रुषेषिताः ।  
+य᳓दि स्थ᳓ द᳓स्युभ्यो जाता᳓ न᳓श्यतेतः᳓ सदा᳓न्वाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

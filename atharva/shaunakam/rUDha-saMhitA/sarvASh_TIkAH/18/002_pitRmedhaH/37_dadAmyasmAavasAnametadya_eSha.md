@@ -28,10 +28,10 @@ deposition of the bones in the hole in the ceremony of interment.
 I give this place to him who hath come hither and now is mine, to be a home to rest in: This was the thought of Yama when he answered: This man is. mine. Let him come here to riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ददा॑म्यस्माअव॒सान॑मे॒तद्य ए॒ष आग॒न्मम॒ चेदभू॑दि॒ह।  
-य॒मश्चि॑कि॒त्वान्प्रत्ये॒तदा॑ह॒ममै॒ष रा॒य उप॑ तिष्ठतामि॒ह ॥
+द᳓दाम्य् अस्मा अवसा᳓नम् एत᳓द् य᳓ एष᳓ आ᳓गन् म᳓म चे᳓द् अ᳓भूद् इह᳓ ।  
+यम᳓श् चिकित्वा᳓न् प्र᳓त्य् एत᳓द् आह म᳓मैष᳓ राय᳓ उ᳓प तिष्ठताम् इह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

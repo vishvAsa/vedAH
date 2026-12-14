@@ -19,10 +19,10 @@ Ppp. reads, for **c**, *katimā ”sāṁ bhīmatamā* (like our vs. 45 **c**).
 How many cows, O Narada, knowest thou, born among man- kind I ask thee who dost know, of which must none who is no Brahman eat?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कति॒ नु व॒शा ना॑रद॒ यास्त्वं वे॑त्थ मनुष्य॒जाः।  
-तास्त्वा॑ पृच्छामि वि॒द्वांसं॒ कस्या॒ नाश्नी॑या॒दब्रा॑ह्मणः ॥
+क᳓ति नु᳓ वशा᳓ नारद या᳓स् त्वं᳓ वेत्थ मनुष्यजाः᳓ ।  
+ता᳓स् त्वा पृछामि विद्वां᳓सं क᳓स्या ना᳓श्नीयाद् अ᳓ब्राह्मणः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,10 +18,10 @@ the invoker born.
 From Brahma's summit there went forth a drop that mounted up on high: From that wast thou produced, O Cow, from that the Hotar sprang to life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वो बि॒न्दुरुद॑चर॒द्ब्रह्म॑णः॒ ककु॑दा॒दधि॑।  
-तत॒स्त्वं ज॑ज्ञिषे वशे॒ ततो॒ होता॑जायत ॥
+ऊर्ध्वो᳓ बिन्दु᳓र् उ᳓द् अचरद् ब्र᳓ह्मणः क᳓कुदाद् अ᳓धि ।  
+त᳓तस् त्वं᳓ जज्ञिषे वशे त᳓तो हो᳓ताजायत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

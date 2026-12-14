@@ -24,11 +24,11 @@ independent construction: '\[assign\] to us brilliancy \[and\] strength,
 She who at first was water in the ocean, whom with their wond- rous powers the sages followed, May she whose heart is in the highest heaven, compassed about wit h truth, and everlasting, May she, this Earth, bestow upon us lustre, and grant us power in loftiest dominion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यार्ण॒वेऽधि॑ सलि॒लमग्र॒ आसी॒द्यां मा॒याभि॑र॒न्वच॑रन्मनी॒षिणः॑।  
-यस्या॒ हृद॑यं पर॒मे व्यो᳡मन्त्स॒त्येनावृ॑तम॒मृतं॑ पृथि॒व्याः।  
-सा नो॒ भूमि॒स्त्विषिं॒ बलं॑ रा॒ष्ट्रे द॑धातूत्त॒मे ॥
+या᳓र्णवे᳓ ऽधि सलिल᳓म् अ᳓ग्र आ᳓सीत् यां᳓ माया᳓भिर् अन्व᳓चरन् मनीषि᳓णः ।  
+य᳓स्या हृ᳓दयं परमे᳓ व्यो᳙मन्त् सत्ये᳓ना᳓वृतम् अमृ᳓तं पृथिव्याः᳓ ।  
+सा᳓ नो भू᳓मिस् त्वि᳓षिं ब᳓लं राष्ट्रे᳓ दधातूत्तमे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

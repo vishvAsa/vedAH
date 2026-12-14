@@ -22,10 +22,10 @@ annam* 'liquidized food.'
 Hath some prepared decoction brought inveterate disease on thee, I know the balm that healeth it: we drive the malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑सु॒तेः क्रि॒यमा॑णायाः क्षेत्रि॒यं त्वा॑ व्यान॒शे।  
-वेदा॒हं तस्य॑ भेष॒जं क्षे॑त्रि॒यं ना॑शयामि॒ त्वत् ॥
+य᳓द् आसुतेः᳓ क्रिय᳓मानायाः क्षेत्रियं᳓ त्वा व्यानशे᳓ ।  
+वे᳓दाहं᳓ त᳓स्य भेषजं᳓ क्षेत्रियं᳓ नाशयामि त्व᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

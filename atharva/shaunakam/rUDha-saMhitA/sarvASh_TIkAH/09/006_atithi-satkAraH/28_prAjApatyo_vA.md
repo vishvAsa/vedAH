@@ -16,9 +16,9 @@ title = "२८ प्राजापत्यो वा"
 The arranged sacrifice of the man who offers food is a sacrifice to Prajapati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑जाप॒त्यो वा ए॒तस्य॑ य॒ज्ञो वित॑तो॒ य उ॑प॒हर॑ति ॥
+प्राजापत्यो᳓ वा᳓ एत᳓स्य यज्ञो᳓ वि᳓ततो य᳓ उपह᳓रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

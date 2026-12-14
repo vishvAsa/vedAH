@@ -18,10 +18,10 @@ The sense of 'own' in **c** is given by the middle verb-form.
 Homage to highest Brahma, him who, sprung from Fervour and from toil, Filled all the worlds completely, who made Soma for himself alone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः श्रमा॒त्तप॑सो जा॒तो लो॒कान्त्सर्वा॑न्त्समान॒शे।  
-सोमं॒ यश्च॒क्रे केव॑लं॒ तस्मै॑ ज्ये॒ष्ठाय॒ ब्रह्म॑णे॒ नमः॑ ॥
+यः᳓ श्र᳓मात् त᳓पसो जातो᳓ लोका᳓न्त् स᳓र्वान्त् समानशे᳓ ।  
+सो᳓मं य᳓श् चक्रे᳓ के᳓वलं त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -18,10 +18,10 @@ controlling Indra.
 The pupil is the Master, yea, the pupil is Prajapati. Prajapati shines bright; the bright Viraj grew potent Indra's self.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑चा॒र्यो᳡ ब्रह्मचा॒री ब्र॑ह्मचा॒री प्र॒जाप॑तिः।  
-प्र॒जाप॑ति॒र्वि रा॑जति वि॒राडिन्द्रो॑ऽभवद्व॒शी ॥
+आचार्यो᳙ ब्रह्मचारी᳓ ब्रह्मचरी᳓ प्रजा᳓पतिः ।  
+प्रजा᳓पतिर् वि᳓ राजति विरा᳓ड् इ᳓न्द्रो ऽभवद् वशी᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ the mss.
 Let Yatudhanas mourn, let all greedy Kimidins weep and wail: And, Agni, Indra, may ye both accept this sacrifice of ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ल॑पन्तु यातु॒धाना॑ अ॒त्त्रिणो॒ ये कि॑मी॒दिनः॑।  
-अथे॒दम॑ग्ने नो ह॒विरिन्द्र॑श्च॒ प्रति॑ हर्यतम् ॥
+वि᳓ लपन्तु यातुधा᳓ना अत्त्रि᳓णो ये᳓ किमीदि᳓नः ।  
+अ᳓थेद᳓म् अग्ने नो हवि᳓र् इ᳓न्द्रश् च प्र᳓ति हर्यतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

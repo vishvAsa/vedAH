@@ -21,10 +21,10 @@ is a subject of Prāt. ii. 95. ⌊As for the "years," see n. to vi. 55. 3.⌋
 Year is the car, Full Year the seat for driving, Viraj the pole, the chariot's front is Agni, Indra the warrior, and the Moon the driver.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑वत्स॒रो रथः॑ परिवत्स॒रो र॑थोप॒स्थो वि॒राडी॒षाग्नी र॑थमु॒खम्।  
-इन्द्रः॑ सव्य॒ष्ठाश्च॒न्द्रमाः॒ सार॑थिः ॥
+संवत्सरो᳓ र᳓थः परिवत्सरो᳓ रथोपस्थो᳓ विरा᳓ड् ईषा᳓ग्नी᳓ रथमुख᳓म् ।  
+इ᳓न्द्रः सव्यष्ठा᳓श् चन्द्र᳓माः सा᳓रथिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

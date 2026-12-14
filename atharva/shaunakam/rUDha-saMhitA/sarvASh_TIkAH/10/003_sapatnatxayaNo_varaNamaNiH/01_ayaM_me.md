@@ -23,10 +23,10 @@ which is also in later Skt. recognized as a form of the tree-name.
 Here is my charm the Varana, slayer of rivals, strong in act. With this grasp thou thine enemies, crush those who fain would injure thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं मे॑ वर॒णो म॒णिः स॑पत्न॒क्षय॑णो॒ वृषा॑।  
-ते॒ना र॑भस्व॒ त्वं शत्रू॒न्प्र मृ॑णीहि दुरस्य॒तः ॥
+अयं᳓ मे वरणो᳓ मणिः᳓ सपत्नक्ष᳓यणो वृ᳓षा ।  
+तेना᳓ रभस्व त्वं᳓ श᳓त्रून् प्र᳓ मृणीहि दुरस्यतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

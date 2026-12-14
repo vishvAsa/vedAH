@@ -55,10 +55,10 @@ about and then flung away.
 Those Dasyus who, not eating our oblations, come wilh friends' faces mingled with the Fathers, Those who wear gross those who wear subtile bodies,--from this. our sacrifice let Agni blast them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दस्य॑वःपि॒तृषु॒ प्रवि॑ष्टा ज्ञा॒तिमु॑खा अहु॒ताद॒श्चर॑न्ति।  
-प॑रा॒पुरो॑ नि॒पुरो॒ येभर॑न्त्य॒ग्निष्टान॒स्मात्प्र ध॑माति य॒ज्ञात् ॥
+ये᳓ द᳓स्यवः पितृ᳓षु प्र᳓विष्टा ज्ञाति᳓मुखा अहुता᳓दश् च᳓रन्ति ।  
+परापु᳓रो निपु᳓रो ये᳓ भ᳓रन्त्य् अग्नि᳓ष् टा᳓न् अस्मा᳓त् प्र᳓ धमाति यज्ञा᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

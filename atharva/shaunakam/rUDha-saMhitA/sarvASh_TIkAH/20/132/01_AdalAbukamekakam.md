@@ -8,9 +8,9 @@ title = "०१ आदलाबुकमेककम्"
 Then too the single bottle-gourd,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदला॑बुक॒मेक॑कम् ॥
+आ᳓द᳓लाबुकमे᳓ककम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

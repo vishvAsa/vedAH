@@ -22,10 +22,10 @@ yātudhānān ihā "naya.*
 O Jatavedas, seize, on them: for our advantage art thou born: Agni, be thou our messenger and make the Yatudhanas wail.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ र॑भस्व जातवेदो॒ ऽस्माकार्था॑य जज्ञिषे।  
-दू॒तो नो॑ अग्ने भू॒त्वा या॑तु॒धाना॒न्वि ला॑पय ॥
+आ᳓ रभस्व जातवेदो ऽस्मा᳓का᳓र्थाय जज्ञिषे ।  
+दूतो᳓ नो अग्ने भूत्वा᳓ यातुधा᳓नान् वि᳓ लापय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

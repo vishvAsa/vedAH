@@ -44,10 +44,10 @@ utter lack of sense of rhythm, that attention may well be called to it.⌋
 Strength-giver, winning lengthened life, O Agni, with face and back shining with molten butter, Drink thou the butter and fair milk and honey, and, as a sire his sons, keep this man safely.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑यु॒र्दा अ॑ग्ने ज॒रसं॑ वृणा॒नो घृ॒तप्र॑तीको घृ॒तपृ॑ष्ठो अग्ने।  
-घृ॒तं पी॒त्वा मधु॒ चारु॒ गव्यं॑ पि॒तेव॑ पु॒त्रान॒भि र॑क्षतादि॒मम् ॥
+आयुर्दा᳓ अग्ने जर᳓सं वृणानो᳓ घृत᳓प्रतीको घृत᳓पृष्ठो अग्ने ।  
+घृतं᳓ पीत्वा᳓ म᳓धु चा᳓रु ग᳓व्यं पिते᳓व पुत्रा᳓न् अभि᳓ रक्षताद् इम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,9 +18,9 @@ me—eagle-like sight, unfailing light.
 Let not good hearing and overhearing fail the Eagle's eye, the undecaying light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सुश्रु॑तिश्च॒मोप॑श्रुतिश्च॒ मा हा॑सिष्टां॒ सौप॑र्णं॒ चक्षु॒रज॑स्रं॒ ज्योतिः॑ ॥
+सु᳓श्रुतिश् च मो᳓पश्रुतिश् च मा᳓ हासिष्टां सौ᳓पर्णं च᳓क्षुर् अ᳓जस्रं ज्यो᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

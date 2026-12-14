@@ -19,10 +19,10 @@ urethra'—with a metallic catheter, says the comm.⌋
 I lay the passage open as one cleaves the dam that bars the lake: Thus let, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र ते॑ भिनद्मि॒ मेह॑नं॒ वर्त्रं॑ वेश॒न्त्या इ॑व।  
-ए॒वा ते॒ मूत्रं॑ मुच्यतां ब॒हिर्बालिति॑ सर्व॒कम् ॥
+प्र᳓ ते भिनद्मि मे᳓हनं व᳓र्त्रं वेशन्त्या᳓ इव ।  
+एवा᳓ ते मू᳓त्रं मुच्यतां बहि᳓र् बा᳓ल् इ᳓ति सर्वक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

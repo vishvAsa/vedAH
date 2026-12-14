@@ -18,10 +18,10 @@ Ppp. has in **b** *naśaṁnihi*, in **d** *vādini*.
 Sixty-and-six, O opulent, fifty-and-five, O happy One, Forty-and-four and thirty-three are they, O thou enriched with spoil.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ष॒ष्टिश्च॒ षट्च॑ रेवति पञ्चा॒शत्पञ्च॑ सुम्नयि।  
-च॒त्वार॑श्चत्वारिं॒शच्च॒ त्रय॑स्त्रिं॒शच्च॑ वाजिनि ॥
+षष्टि᳓श् च ष᳓ट् च रेवति पञ्चाश᳓त् प᳓ञ्च सुम्नयि ।  
+चत्वा᳓रश् चत्वारिंश᳓च् च त्र᳓यस् त्रिंश᳓च् च वाजिनि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ Ppp. combines *vā ’bhūtiś* in **a**.
 Prosperity and poverty, kindnesses and malignities, Hunger and thirst of every kind entered the body as a home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूति॑श्च॒ वा अभू॑तिश्च रा॒तयोऽरा॑तयश्च॒ याः।  
-क्षुध॑श्च॒ सर्वा॒स्तृष्णा॑श्च॒ शरी॑र॒मनु॒ प्रावि॑शन् ॥
+भू᳓तिश् च वा᳓ अ᳓भूतिश् च रात᳓यो᳓ ऽरातयश् च याः᳓ ।  
+क्षु᳓धश् च स᳓र्वास् तृ᳓ष्णाश् च श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

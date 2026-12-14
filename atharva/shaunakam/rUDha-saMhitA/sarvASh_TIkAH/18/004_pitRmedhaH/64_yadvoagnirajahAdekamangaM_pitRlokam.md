@@ -34,10 +34,10 @@ L.S.*, i. 57.⌋
 If Agni Jatavedas, as he bore you hence to the Fathers' world, hath left one single. Limb of your bodies, here do I restore it. Fathers, rejoice in heaven with all your members!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वो॑अ॒ग्निरज॑हा॒देक॒मङ्गं॑ पितृलो॒कं ग॒मयं॑ जा॒तवे॑दाः।  
-तद्व॑ ए॒तत्पुन॒राप्या॑ययामि सा॒ङ्गाः स्व॒र्गे पि॒तरो॑ मादयध्वम् ॥
+य᳓द् वो अग्नि᳓र् अ᳓जहाद् ए᳓कम् अ᳓ङ्गं पितृलोकं᳓ गम᳓यं जात᳓वेदाः ।  
+त᳓द् व एत᳓त् पु᳓नर् आ᳓ प्याययामि साङ्गाः᳓ स्वर्गे᳓ पित᳓रो मादयध्वम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

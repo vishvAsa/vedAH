@@ -25,9 +25,9 @@ occurrence not noted⌋, and reads in **b** *vasuruciḥ sūryavarcaso* and
 She mounted up, she came to Other People. They called her, crying, Come, Concealment! hither. Her dear calf was Vaisravana Kubera, a vessel never tempered was her milk-pail. Rajatanabhi, offspring of Kubera, milked her, and from her udder drew concealment. By that concealment live the Other People. He who knows this becomes a meet supporter, and makes all evil disappear and vanish.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा दे॒वानाग॑च्छ॒त्तां दे॒वा अ॑घ्नत॒ सार्ध॑मा॒से सम॑भवत्।
+सो᳓द् अक्रामत् सा᳓ देवा᳓न् आ᳓गछत् तां᳓ देवा᳓ अघ्नत सा᳓र्धमासे᳓ स᳓म् अभवत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ altogether ill-fitting.
 Ere sun and dawn man calls and calls one Deity by the other's name. When the Unborn first sprang into existence he reached that independent sovran lordship; than which aught higher never hath arisen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाम॒ नाम्ना॑ जोहवीति पु॒रा सूर्या॑त्पु॒रोषसः॑।  
-यद॒जः प्र॑थ॒मं सं॑ब॒भूव॒ स ह॒ तत्स्व॒राज्य॑मियाय॒ यस्मा॒न्नान्यत्पर॒मस्ति॑ भू॒तम् ॥
+ना᳓म ना᳓म्ना जोहवीति पुरा᳓ सू᳓र्यात् पुरो᳓ष᳓सः ।  
+य᳓द् अजः᳓ प्रथमं᳓ संबभू᳓व स᳓ ह त᳓त् स्वरा᳓ज्यम् इयाय य᳓स्मान् ना᳓न्य᳓त् प᳓रम् अ᳓स्ति भूत᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

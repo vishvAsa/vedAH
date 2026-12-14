@@ -8,9 +8,9 @@ title = "२० अनामयोपजिह्विका"
 Winged with a falcon's pinion is that harmless swelling of thy tongue. (with previous verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नाम॒योप॑जि॒ह्विका॑ ॥
+अनामयो᳓पजिह्वि᳓का ॥
 </details>
 
 <details><summary>पदपाठः</summary>

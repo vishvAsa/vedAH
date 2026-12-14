@@ -16,10 +16,10 @@ title = "५५ बृहस्पतिनावसृष्टां विश
 Her whom Brihaspati, etc. With all good fortune, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॒नाव॑सृष्टां॒ विश्वे॑ दे॒वा अ॑धारयन्।  
-भगो॒ गोषु॒ प्रवि॑ष्टो॒यस्तेने॒मां सं सृ॑जामसि ॥
+बृ᳓हस्प᳓तिना᳓वसृष्टां वि᳓श्वे देवा᳓ अधारयन् ।  
+भ᳓जो गो᳓षु प्र᳓विष्टो य᳓स् ते᳓नेमां᳓ सं᳓ सृजामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

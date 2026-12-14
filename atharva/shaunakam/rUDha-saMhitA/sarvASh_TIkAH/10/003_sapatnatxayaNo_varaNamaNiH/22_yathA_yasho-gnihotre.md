@@ -19,11 +19,11 @@ accordingly the better-supported reading.
 As glory dwells in sacrifice to Agni, and the hallowing word, So may the Charm, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ यशो॑ऽग्निहो॒त्रे व॑षट्का॒रे यथा॒ यशः॑।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था य᳓शो ऽग्निहोत्रे᳓ वषट्कारे᳓ य᳓था य᳓शः ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

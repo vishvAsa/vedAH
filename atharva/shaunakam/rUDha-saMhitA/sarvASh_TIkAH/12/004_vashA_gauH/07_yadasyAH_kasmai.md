@@ -19,10 +19,10 @@ Or (in **a**), 'for any advantage *or* use.' Ppp. makes 7 **c, d** and 8
 If to his own advantage one applies the long hair of her tail, His colts, in consequence thereof. die, and the wolf destroys his calves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑स्याः॒ कस्मै॑ चि॒द्भोगा॑य॒ बाला॒न्कश्चि॑त्प्रकृ॒न्तति॑।  
-ततः॑ किशो॒रा म्रि॑यन्ते व॒त्सांश्च॒ घातु॑को॒ वृकः॑ ॥
+य᳓द् अस्याः क᳓स्मै चिद् भो᳓गाय बा᳓लान् क᳓श् चित् प्रकृन्त᳓ति ।  
+त᳓तः किशोरा᳓ म्रियन्ते वत्सां᳓श् च घा᳓तुको वृ᳓कः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

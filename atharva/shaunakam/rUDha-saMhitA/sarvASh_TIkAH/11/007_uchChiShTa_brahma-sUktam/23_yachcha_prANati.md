@@ -17,10 +17,10 @@ remnant were born all the gods in heaven, heaven-resorters.
 All things that breathe the breath of life, all creatures that have eyes to see, All the celestial Gods whose home is heaven sprang from the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यच्च॑ प्रा॒णति॑ प्रा॒णेन॒ यच्च॒ पश्य॑ति॒ चक्षु॑षा।  
-उच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ॥
+य᳓च् च प्राण᳓ति प्राणे᳓न य᳓च् च प᳓श्यति च᳓क्षुषा ।  
+उ᳓च्छिष्टाज् जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

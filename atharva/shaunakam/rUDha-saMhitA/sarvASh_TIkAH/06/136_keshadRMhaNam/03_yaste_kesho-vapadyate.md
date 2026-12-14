@@ -19,10 +19,10 @@ form *vṛścáte* (for *vṛścyáte*).
 Thy hair where it is falling off, and with the roots is torn away, I wet and sprinkle with the Plant, the remedy for all disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ केशो॑ऽव॒पद्य॑ते॒ समू॑लो॒ यश्च॑ वृ॒श्चते॑।  
-इ॒दं तं वि॒श्वभे॑षज्या॒भि षि॑ञ्चामि वी॒रुधा॑ ॥
+य᳓स् ते के᳓शो ऽवप᳓द्यते स᳓मूलो य᳓श् च वृश्च᳓ते ।  
+इदं᳓ तं᳓ विश्व᳓भेषज्याभि᳓ षिञ्चामि वीरु᳓धा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

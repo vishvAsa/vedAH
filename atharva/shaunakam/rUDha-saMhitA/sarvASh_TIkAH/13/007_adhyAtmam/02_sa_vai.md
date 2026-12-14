@@ -16,9 +16,9 @@ title = "०२ स वै"
 स वै रात्र्या॑ अजायत॒ तस्मा॒द् रात्रि॑रजायत ॥३०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै रात्र्या॑ अजायत॒ तस्मा॒द्रात्रि॑रजायत ॥
+स᳓ वै᳓ रा᳓त्र्या अजायत त᳓स्माद् रा᳓त्रिर् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -40,10 +40,10 @@ translated above; the form might, of course, be 3d sing., like *duhé,
 Sit near, sit very near beside our Soma: for you I fit the ancient prayer with homage. The praise-song, like a chieftain on his pathway, spreads far and wide. Let all Immortals hear it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वा॑स॒स्थेभ॑वत॒मिन्द॑वे नो यु॒जे वां॒ ब्रह्म॑ पू॒र्व्यं नमो॑भिः।  
-वि श्लोक॑ एतिप॒थ्ये᳡व सू॒रिः शृ॒ण्वन्तु॒ विश्वे॑ अ॒मृता॑स ए॒तत् ॥
+स्वासस्थे᳓ भवतम् इ᳓न्दवे नो युजे᳓ वां ब्र᳓ह्म पूर्व्यं᳓ न᳓मोभिः ।  
+वि᳓ श्लो᳓क एति पथ्ये᳙व सूरिः᳓ शृण्व᳓न्तु वि᳓श्वे अमृ᳓तास एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

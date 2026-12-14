@@ -34,10 +34,10 @@ dveṣaṁn* (= *hreṣann?*) *abhi taṅstanayati*.
 Formed out of wood, compact with straps of leather, loud is the: War-drum as he plays the hero. Whetting thy voice and vanquishing opponents, roar at them like a lion fain to conquer!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒च्चैर्घो॑षो दुन्दु॒भिः स॑त्वना॒यन्वा॑नस्प॒त्यः संभृ॑त उ॒स्रिया॑भिः।  
-वाचं॑ क्षुणुवा॒नो द॒मय॑न्त्स॒पत्ना॑न्त्सिं॒ह इ॑व जे॒ष्यन्न॒भि तं॑स्तनीहि ॥
+उच्चै᳓र्घोषो दुन्दुभिः᳓ सत्वनाय᳓न् वानस्पत्यः᳓ सं᳓भृत उसृइ᳓याभिः ।  
+वा᳓चं क्षुणुवानो᳓ दम᳓यन्त् सप᳓त्नान्त् सिंह᳓ इव जेष्य᳓न्न् अभि᳓ तंस्तनीहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ reading of the comm. at 10. 21.⌋
 Exhibiting, O Arbudi, seven children of the mist and fog, When butter hath been offered, rise with all of these and with the host.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त जा॒तान्न्य᳡र्बुद उदा॒राणां॑ समी॒क्षय॑न्।  
-तेभि॒ष्ट्वमाज्ये॑ हु॒ते सर्वै॒रुत्ति॑ष्ठ॒ सेन॑या ॥
+सप्त᳓ जाता᳓न् न्य᳙र्बुद उदारा᳓णां समीक्ष᳓यन् ।  
+ते᳓भिष् ट्व᳓म् आ᳓ज्ये हुते᳓ स᳓र्वैर् उ᳓त् तिष्ठ से᳓नया ॥
 </details>
 
 <details><summary>पदपाठः</summary>

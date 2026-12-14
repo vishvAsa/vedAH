@@ -31,10 +31,10 @@ note to vi. 32. 2.⌋ SPP., contrary to his usual practice, retains the
 Ye who run hither bending bows, brandishing swords and cast- ing darts. Handless be ye, O enemies! Let Indra mangle you to-day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑तन्वा॒ना आ॒यच्छ॒न्तोऽस्य॑न्तो॒ ये च॒ धाव॑थ।  
-निर्ह॑स्ताः शत्रवः स्थ॒नेन्द्रो॑ वो॒ऽद्य परा॑शरीत् ॥
+आतन्वाना᳓ आय᳓छन्तो᳓ ऽस्यन्तो ये᳓ च धा᳓वथ ।  
+नि᳓र्हस्ताः शत्रवः स्थने᳓न्द्रो वो ऽद्य᳓ प᳓राशरीत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

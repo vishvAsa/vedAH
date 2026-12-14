@@ -25,10 +25,10 @@ in **a** in order to make 58 syllables in the verse.
 With five thou sendest heat: with one removing the curse thou comest in bright sunshine hither. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒ञ्चभिः॒परा॑ङ् तप॒स्येक॑या॒र्वाङश॑स्तिमेषि सु॒दिने॒ बाध॑मान॒स्तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मेव्यो᳡मन् ॥
+पञ्च᳓भिः प᳓राङ् तपस्य् ए᳓कयार्वा᳓ङ् अ᳓शस्तिम् एषि सुदि᳓ने बा᳓धमानस् त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

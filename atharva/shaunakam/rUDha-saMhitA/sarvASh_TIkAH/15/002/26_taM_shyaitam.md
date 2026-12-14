@@ -20,9 +20,9 @@ together at KBU. i. 5.⌋
 Syaita and Naudhasa, the Seven Rishis, and King Soma followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं श्यै॒तं च॑नौध॒सं च॑ सप्त॒र्षय॑श्च॒ सोम॑श्च॒ राजा॑नु॒व्य᳡चलन् ॥
+तं᳓ श्यैत᳓म् च नौधसं᳓ च सप्तर्ष᳓यश् च सो᳓मश् च रा᳓जानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

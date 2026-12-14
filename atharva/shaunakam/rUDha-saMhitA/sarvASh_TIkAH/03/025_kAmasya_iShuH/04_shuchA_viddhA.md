@@ -23,10 +23,10 @@ M.W. read *vyóṣa*⌋.
 Pierced through with fiercely-burning heat, steal to me with thy parching lips, Gentle and humble, all mine own, devoted, with sweet words of love.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒चा वि॒द्धा व्यो॑षया॒ शुष्का॑स्या॒भि स॑र्प मा।  
-मृ॒दुर्निम॑न्युः॒ केव॑ली प्रियवा॒दिन्यनु॑व्रता ॥
+शुचा᳓ विद्धा᳓ व्यो᳙षया शु᳓ष्कास्याभि᳓ सर्प मा ।  
+मृदु᳓र् नि᳓मन्युः के᳓वली प्रियवादि᳓न्य् अ᳓नुव्रता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

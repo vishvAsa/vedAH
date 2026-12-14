@@ -22,10 +22,10 @@ The metrical definition of the Anukr. is mere arithmetic (12 + 10 + 8 =
 Entrust thou us to Dawn, O Mother Night. May Dawn entrust us to the Day, and Day to thee, O splendid. One.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रात्रि॒ मात॑रु॒षसे॑ नः॒ परि॑ देहि।  
-उ॒षो नो॒ अह्ने॒ परि॑ ददा॒त्वह॒स्तुभ्यं॑ विभावरि ॥
+रा᳓त्रि मा᳓तर् उष᳓से नः प᳓रि देहि ।  
+उषो᳓ नो अ᳓ह्ने प᳓रि ददात्व् अ᳓हस् तु᳓भ्यं विभावरि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

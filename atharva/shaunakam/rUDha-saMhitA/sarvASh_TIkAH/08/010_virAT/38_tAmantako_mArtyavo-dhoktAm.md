@@ -13,9 +13,9 @@ title = "३८ तामन्तको मार्त्यवोऽधोक
 तामन्त॑को मार्त्य॒वोऽधो॒क् तां स्व॒धामे॒वाधो॑क्॥७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तामन्त॑को मार्त्य॒वोऽधो॒क्तां स्व॒धामे॒वाधो॑क्।
+ता᳓म् अ᳓न्तको मार्त्यवो᳓ ऽधोक् तां᳓ स्वधा᳓म् एवा᳓धोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>

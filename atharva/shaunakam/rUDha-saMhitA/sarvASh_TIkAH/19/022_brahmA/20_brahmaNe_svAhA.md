@@ -39,9 +39,9 @@ present division of the text seems very unlikely.
 To Brahma, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॒ह्मणे॒ स्वाहा॑ ॥
+ब्रह्म᳓णे स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

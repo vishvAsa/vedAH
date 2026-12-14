@@ -20,9 +20,9 @@ or *nāmabibhrát*.
 Now he to whose house a non-Vratya, calling himself a Vratya, and one in name only, comes as a guest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दि॒वि पुण्या॑लो॒कास्ताने॒व तेनाव॑ रुन्द्धे॥
+ये᳓ दिवि᳓ पु᳓न्या लोका᳓स् ता᳓न् एव᳓ ते᳓ना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

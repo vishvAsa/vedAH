@@ -21,10 +21,10 @@ sacrifice.' The Anukr. takes no notice of the metrical irregularities in
 Charm they have laid within thy well or buried in the burning- ground, Charm they have laid within thy home, this I throw back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ कृ॒त्यां कूपे॑ऽवद॒धुः श्म॑शा॒ने वा॑ निच॒ख्नुः।  
-सद्म॑नि कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते कृत्या᳓म् कू᳓पे ऽवदधुः᳓ श्मशाने᳓ वा निचख्नुः᳓ ।  
+स᳓द्मनि कृत्या᳓म् यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ throughout with one another and with the comm. Ppp. reads in **a-b**
 To thee in truth, O Forest Tree, Indra the mighty One gave strength. Driving away all maladies, strike thou the demons down, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒ग्र इत्ते॑ वनस्पत॒ इन्द्र॑ ओ॒ज्मान॒मा द॑धौ।  
-अमी॑वाः॒ सर्वा॑श्चा॒तयं॑ ज॒हि रक्षां॑स्योषधे ॥
+उग्र᳓ इ᳓त् ते वनस्पत इ᳓न्द्र ओज्मा᳓नम् आ᳓ दधौ ।  
+अ᳓मीवाः स᳓र्वाश् चात᳓यं जहि᳓ र᳓क्षांस्य् ओषधे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

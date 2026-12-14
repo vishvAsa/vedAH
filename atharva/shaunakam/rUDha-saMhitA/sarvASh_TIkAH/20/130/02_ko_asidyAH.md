@@ -8,9 +8,9 @@ title = "०२ को असिद्याः"
 Who took the dark cow's milk away?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑सि॒द्याः पयः॑ ॥
+को᳓ असिद्याः᳓ प᳓यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

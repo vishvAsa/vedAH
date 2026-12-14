@@ -29,10 +29,10 @@ but **a** has 13 syllables unless we contract *me ’dam*.
 May Heaven and Earth, wise pair, may lofty Sukra grant me this thing by reason of the guerdon. May Agni, Soma mark through this libation: may Vayu, Savitar, and Bhaga guard us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यौश्च॑ म इ॒दं पृ॑थि॒वी च॒ प्रचे॑तसौ शु॒क्रो बृ॒हन्दक्षि॑णया पिपर्तु।  
-अनु॑ स्व॒धा चि॑कितां॒ सोमो॑ अ॒ग्निर्वा॒युर्नः॑ पातु सवि॒ता भग॑श्च ॥
+द्यौ᳓श् च म इदं᳓ पृथिवी᳓ च प्र᳓चेतसौ शुक्रो᳓ बृह᳓न् द᳓क्षिणया पिपर्तु ।  
+अ᳓नु स्वधा᳓ चिकितां सो᳓मो अग्नि᳓र् वायु᳓र् नः पातु सविता᳓ भ᳓गश् च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

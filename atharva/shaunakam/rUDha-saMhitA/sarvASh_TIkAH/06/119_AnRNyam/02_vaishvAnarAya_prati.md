@@ -26,10 +26,10 @@ The Anukr. seems to allow the contraction *sāi ‘tān* in **c**.
 I cause Vaisvanara to know, confessing the debt whose payment to the Gods is promised. He knows to tear asunder all these nooses: so may we dwell with him the gentle-minded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒राय॒ प्रति॑ वेदयामि॒ यद्यृ॒णं सं॑ग॒रो दे॒वता॑सु।  
-स ए॒तान्पाशा॑न्वि॒चृतं॑ वेद॒ सर्वा॒नथ॑ प॒क्वेन॑ स॒ह सं भ॑वेम ॥
+वैश्वानरा᳓य प्र᳓ति वेदयामि य᳓दि ऋणं᳓ संगरो᳓ देव᳓तासु ।  
+स᳓ एता᳓न् पा᳓शान् विचृ᳓तम् वेद स᳓र्वान् अ᳓थ पक्वे᳓न सह᳓ सं᳓ भवेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

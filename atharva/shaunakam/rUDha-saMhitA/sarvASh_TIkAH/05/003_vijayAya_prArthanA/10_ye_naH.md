@@ -35,10 +35,10 @@ Those who are our rivals, let them be driven away; with Indra and Agni we beat t
 The Ādityas and the Rudras have made me touch what is above, formidable, mindful, an overlord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये नः॑ स॒पत्ना॒ अप॒ ते भ॑वन्त्विन्द्रा॒ग्निभ्या॒मव॑ बाधामह एनान्।  
-आ॑दि॒त्या रु॒द्रा उ॑परि॒स्पृशो॑ नो उ॒ग्रं चे॒त्तार॑मधिरा॒जम॑क्रत ॥
+ये᳓ नः सप᳓त्ना अ᳓प ते᳓ भवन्त्व् इन्द्राग्नि᳓भ्याम् अ᳓व बाधामह एनान् ।  
+आदित्या᳓ रुद्रा᳓ उपरिस्पृ᳓शो न उग्रं᳓ चेत्ता᳓रम् अधिराज᳓म् अक्रत ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

@@ -60,10 +60,10 @@ By this path, generating manifold wonders, for he is the glowing heat, wide for 
 he rose facing the firm foundation, the summit of the sweet drink, when he directed his own body into his body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒या वि॒ष्ठा ज॒नय॒न्कर्व॑राणि॒ स हि घृणि॑रु॒रुर्वरा॑य गा॒तुः।  
-स प्र॒त्युदै॑द्ध॒रुणं॒ मध्वो॒ अग्रं॒ स्वया॑ त॒न्वा᳡ त॒न्व᳡मैरयत ॥
+अया᳓ विष्ठा᳓ जन᳓यन् क᳓र्वराणि स᳓ हि᳓ घृ᳓णिर् उरु᳓र् व᳓राय गातुः᳓ ।  
+स᳓ प्रत्यु᳓दैद् धरु᳓णं म᳓ध्वो अ᳓ग्रं स्व᳓या तन्वा᳙ तन्व᳙म् ऐरयत ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

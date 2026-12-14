@@ -33,10 +33,10 @@ presents the RV. reading *suṣakhā*. In **d**, Ppp. has *soho ’jo yaj-*.
 Thou, Kama, art victorious, famous, potent, splendid, a friend. to him who seeks thy friendship. Mighty and overpowering in battle, give strength and vigour to the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं का॑म॒ सह॑सासि॒ प्रति॑ष्ठितो वि॒भुर्वि॒भावा॑ सख॒ आ स॑खीय॒ते।  
-त्वमु॒ग्रः पृत॑नासु सास॒हिः सह॒ ओजो॒ यज॑मानाय धेहि ॥
+त्वं᳓ काम स᳓हसासि प्र᳓तिष्ठितो विभु᳓र् विभा᳓वा सख आ᳓ सखीयते᳓ ।  
+त्व᳓म् उग्रः᳓ पृ᳓तनासु ससहिः᳓ स᳓ह ओ᳓जो य᳓जमानाय धेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

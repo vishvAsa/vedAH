@@ -22,10 +22,10 @@ calls the whole hymn "Würfelsegen" ('a blessing for dice').
 Haunters of darkness, shrill in voice, dice-lovers, maddeners of the mind To these have I paid homage, the Gandharva's wives, Apsarases.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याः क्ल॒न्दास्तमि॑षीचयो॒ऽक्षका॑मा मनो॒मुहः॑।  
-ताभ्यो॑ गन्ध॒र्वभ्यो॑ ऽप्स॒राभ्यो॑ऽकरं॒ नमः॑ ॥
+याः᳓ क्लन्दा᳓स् त᳓मिषीचयो ऽक्ष᳓कामा मनोमु᳓हः ।  
+ता᳓भ्यो गन्धर्व᳓भ्यो ऽप्सरा᳓भ्यो ऽकरम् न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

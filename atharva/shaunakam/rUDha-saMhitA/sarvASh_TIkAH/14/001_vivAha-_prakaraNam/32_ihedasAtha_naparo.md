@@ -26,10 +26,10 @@ in **d**.
 Remain ye even here and go no farther: strengthen this man, ye Cows, with plenteous offspring. May Dawns that come for glory, bright with Soma, here may all Gods fix and enchant your spirits.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हेद॑साथ॒ नप॒रो ग॑माथे॒मं गा॑वः प्र॒जया॑ वर्धयाथ।  
-शुभं॑ यतीरु॒स्रियाः॒ सोम॑वर्चसो॒विश्वे॑ दे॒वाः क्र॑न्नि॒ह वो॒ मनां॑सि ॥
+इहे᳓द् असाथ न᳓ परो᳓ गमाथेमं᳓ गावः प्रज᳓या वर्धयाथ ।  
+शु᳓भं यतीर् उस्रि᳓याः सो᳓मवर्चसो वि᳓श्वे देवाः᳓ क्रन्न् इह᳓ वो म᳓नांसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

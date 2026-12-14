@@ -22,11 +22,11 @@ hymn.⌋
 To the upper region, to Brihaspati the Regent, to Svitra the Protector, to Rain the Archer, we present thee, this offering of ours. Do ye preserve it from aggression. To full old age may Destiny conduct us, may full old age deliver us to Mrityu. Then may we be with our prepared oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वायै॑ त्वा दि॒शे बृह॒स्पत॒येऽधि॑पतये श्वि॒त्राय॑ रक्षि॒त्रे व॒र्षायेषु॑मते।  
-ए॒तं परि॑ दद्म॒स्तं नो॑ गोपाय॒तास्माक॒मैतोः॑।  
-दि॒ष्टं नो॒ अत्र॑ ज॒रसे॒ नि ने॑षज्ज॒रा मृ॒त्यवे॒ परि॑ णो ददा॒त्वथ॑ प॒क्वेन॑ स॒ह सं भ॑वेम ॥
+ऊर्ध्वा᳓यै त्वा दिशे᳓ बृ᳓हस्प᳓तये᳓ ऽधिपतये श्वित्रा᳓य रक्षित्रे᳓ वर्षा᳓ये᳓षुमते ।  
+एतं᳓ प᳓रि दद्मस् तं᳓ नो गोपायता᳓स्मा᳓कम् ऐ᳓तोः ।  
+दिष्टं᳓ नो अ᳓त्र जर᳓से नि᳓ नेषज् जरा᳓ मृत्य᳓वे प᳓रि णो ददात्व् अ᳓थ पक्वे᳓न सह᳓ सं᳓ भवेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

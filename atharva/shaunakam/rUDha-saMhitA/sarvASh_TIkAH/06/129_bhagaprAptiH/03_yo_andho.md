@@ -26,10 +26,10 @@ rāme ‘stu śāṅśapo*.
 Blind fortune, with reverted leaves that is deposited in trees-- Give me therewith a happy fate. Fly and begone, Malignities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒न्धो यः पु॑नःस॒रो भगो॑ वृ॒क्षेष्वाहि॑तः।  
-तेन॑ मा भ॒गिनं॑ कृ॒ण्वप॑ द्रा॒न्त्वरा॑तयः ॥
+यो᳓ अन्धो᳓ यः᳓ पुनःसरो᳓ भ᳓गो वृक्षे᳓ष्व् आ᳓हितः ।  
+ते᳓न मा भगि᳓नं कृण्व् अ᳓प द्रान्त्व् अ᳓रातयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

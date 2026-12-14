@@ -23,10 +23,10 @@ both editions give *dákṣiṇā*. The comm. explains the word as meaning
 Reproaches, freedom from reproach, all blamable, all blameless deeds, Bounty, belief, and unbelief entered the body as a home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि॒न्दाश्च॒ वा अनि॑न्दाश्च॒ यच्च॒ हन्तेति॒ नेति॑ च।  
-शरी॑रं श्र॒द्धा दक्षि॒णाश्र॑द्धा॒ चानु॒ प्रावि॑शन् ॥
+निन्दा᳓श् च वा᳓ अ᳓निन्दाश् च य᳓च् च ह᳓न्ते᳓ति ने᳓ति च ।  
+श᳓रीरं श्रद्धा᳓ द᳓क्षिणा᳓श्रद्धा चा᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

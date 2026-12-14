@@ -25,9 +25,9 @@ dīrgham*, at xviii. 2. 3.⌋
 Honour him as superior to himself. So he Both not act against the interests of his princely rank or his kingdom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रेयां॑समेनमा॒त्मनो॑ मानये॒त्तथा॑ क्ष॒त्राय॒ ना वृ॑श्चते॒ तथा॑ रा॒ष्ट्राय॒ना वृ॑श्चते ॥
+श्रे᳓यांसम् एनम् आत्म᳓नो मानयेत् त᳓था क्षत्रा᳓य ना᳓ वृश्चते त᳓था राष्ट्रा᳓य ना᳓ वृश्चते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

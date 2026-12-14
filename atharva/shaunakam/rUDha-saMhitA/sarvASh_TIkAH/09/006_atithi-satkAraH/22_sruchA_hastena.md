@@ -20,9 +20,9 @@ hastena*.
 With ladle, with hand, in life, at the sacrificial post, with cry of Ladle! with exclamation of Vashat!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्रु॒चा हस्ते॑न प्रा॒णे यूपे॑ स्रुक्का॒रेण॑ वषट्का॒रेण॑ ॥
+स्रुचा᳓ ह᳓स्तेन प्राणे᳓ यू᳓पे स्रुक्कारे᳓ण वषट्कारे᳓ण ॥
 </details>
 
 <details><summary>पदपाठः</summary>

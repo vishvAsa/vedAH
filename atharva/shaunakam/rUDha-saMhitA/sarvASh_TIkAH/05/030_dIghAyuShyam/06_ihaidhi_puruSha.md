@@ -21,10 +21,10 @@ filling-out. Ppp. has for **a** *ehi ehi punar ehi*, and reads *hi* for
 O man, stay here among us; stay with all thy spirit: follow not Yama's two messengers. Approach the castles where the living dwell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैधि॑ पुरुष॒ सर्वे॑ण॒ मन॑सा स॒ह।  
-दू॒तौ य॒मस्य॒ मानु॑ गा॒ अधि॑ जीवपु॒रा इ॑हि ॥
+इहै᳓धि पुरुष स᳓र्वेण म᳓नसा सह᳓ ।  
+दूतौ᳓ यम᳓स्य मा᳓नु गा अ᳓धि जीवपुरा᳓ इहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

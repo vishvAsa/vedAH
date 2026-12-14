@@ -25,9 +25,9 @@ structure elsewhere in the section.
 Created by toil and holy fervour, found by devotion, resting in right;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रमे॑ण॒ तप॑सा सृ॒ष्टा ब्रह्म॑णा वि॒त्तर्ते श्रि॒ता ॥
+श्र᳓मेण त᳓पसा सृष्टा᳓ ब्र᳓ह्मणा वित्ता᳓ र्ते᳓ श्रिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

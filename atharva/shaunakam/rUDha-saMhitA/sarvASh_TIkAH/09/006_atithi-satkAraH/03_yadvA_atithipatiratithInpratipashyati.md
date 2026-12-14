@@ -20,9 +20,9 @@ nomenclature affords no ⌊simple⌋ name for one of 23 syllables.
 Verily when a host looks at his guests he looks at the place of sacrifice to the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वा अति॑थिपति॒रति॑थीन्प्रति॒पश्य॑ति देव॒यज॑नं॒ प्रेक्ष॑ते ॥
+य᳓द् वा᳓ अ᳓तिथिपतिर् अ᳓तिथीन् प्रतिप᳓श्यति देवय᳓जनं प्रे᳓क्षते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

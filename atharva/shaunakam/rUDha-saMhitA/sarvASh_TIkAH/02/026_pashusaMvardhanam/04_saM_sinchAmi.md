@@ -26,10 +26,10 @@ calf).'
 I pour together milk of kine, with butter blending strength and juice. Well sprinkled be our men, as true to me as cows are to their herd!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं सि॑ञ्चामि॒ गवां॑ क्षी॒रं समाज्ये॑न॒ बलं॒ रस॑म्।  
-संसि॑क्ता अ॒स्माकं॑ वी॒रा ध्रु॒वा गावो॒ मयि॒ गोप॑तौ ॥
+सं᳓ सिञ्चामि ग᳓वां क्षीर᳓म् स᳓म् आ᳓ज्येन ब᳓लम् र᳓सम् ।  
+सं᳓सिक्ता अस्मा᳓कं वीरा᳓ ध्रुवा᳓ गा᳓वो म᳓यि गो᳓पतौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

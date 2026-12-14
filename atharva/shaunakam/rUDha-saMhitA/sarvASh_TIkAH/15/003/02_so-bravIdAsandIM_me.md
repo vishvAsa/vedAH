@@ -17,9 +17,9 @@ The Anukr. implies *só ab-* and *-tu íti*.
 सो॑ऽब्रवीदास॒न्दीं मे॒ सं भ॑र॒न्त्विति॑ ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो᳡ऽब्र॑वीदास॒न्दीं मे॒ सं भ॑र॒न्त्विति॑ ॥
+सो᳓ ऽब्रवीद् आसन्दीं᳓ मे सं᳓ भरन्त्व् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

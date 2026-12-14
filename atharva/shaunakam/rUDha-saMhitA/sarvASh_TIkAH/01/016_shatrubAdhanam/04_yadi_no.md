@@ -40,10 +40,10 @@ The first *prapāṭhaka* ends here.
 If thou destroy a cow of ours, a human being, or a steed, We pierce thee with this piece of lead so that thou mayst not slay our men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ नो॒ गां हंसि॒ यद्यश्वं॒ यदि॒ पूरु॑षम्।  
-तं त्वा॒ सीसे॑न विध्यामो॒ यथा॒ नो ऽसो॒ अवी॑रहा ॥
+य᳓दि नो गां᳓ हं᳓सि य᳓द्य् अ᳓श्वं य᳓दि पू᳓रुषम् ।  
+तं᳓ त्वा सी᳓सेन विध्यामो य᳓था नो᳓ ऽसो अ᳓वीरहा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

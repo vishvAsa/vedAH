@@ -28,10 +28,10 @@ accent-mark fallen out).
 I yoke thee with the mind of one unwearied still and first of all. Be thou a bearer up the hill: run hither bearing up thy load.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्रा॑न्तस्य त्वा॒ मन॑सा यु॒नज्मि॑ प्रथ॒मस्य॑ च।  
-उत्कू॑लमुद्व॒हो भ॑वो॒दुह्य॒ प्रति॑ धावतात् ॥
+अ᳓श्रान्तस्य त्वा म᳓नसा युन᳓ज्मि प्रथम᳓स्य च ।  
+उ᳓त्कूलम् उद्वहो᳓ भवोदु᳓ह्य प्र᳓ति धावतात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

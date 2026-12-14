@@ -20,10 +20,10 @@ explains *dhrājim* by *vegayuktāṁ gatim*.
 The first approach of Jealousy, and that which followeth the first, The pain, the fire that burns within thy heart we quench and drive away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॒र्ष्याया॒ ध्राजिं॑ प्रथ॒मां प्र॑थ॒मस्या॑ उ॒ताप॑राम्।  
-अ॒ग्निं हृ॑द॒य्यं१॒॑ शोकं॒ तं ते॒ निर्वा॑पयामसि ॥
+ईर्ष्या᳓या ध्रा᳓जिं प्रथमां᳓ प्रथम᳓स्या उता᳓पराम् ।  
+अग्निं᳓ हृदय्य᳙१ं शो᳓कं तं᳓ ते नि᳓र् वापयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

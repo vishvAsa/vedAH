@@ -16,10 +16,10 @@ title = "०९ जहि दर्भ"
 Slay thou my rivals. Darbha, slay the men who fain would fight with me. Slay all who wish me evil, slay the men who hate me, Amulet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॒हि द॑र्भ स॒पत्ना॑न्मे ज॒हि मे॑ पृतनाय॒तः।  
-ज॒हि मे॒ सर्वा॑न्दु॒र्हार्दो॑ ज॒हि मे॑ द्विष॒तो म॑णे ॥
+जहि᳓ दर्भ सप᳓त्नान् मे जहि᳓ मे पृतनायतः᳓ ।  
+जहि᳓ मे स᳓र्वान् दुर्हा᳓र्दो जहि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -35,10 +35,10 @@ authorities do have *kālé*.⌋
 In Kala erst the text produced what is and what is yet to be. From Kala sprang the Richas, and from Kala was the Yajus born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लो ह॑ भू॒तं भव्यं॑ च पु॒त्रो अ॑जनयत्पु॒रा।  
-का॒लादृचः॒ सम॑भव॒न्यजुः॑ का॒लाद॑जायत ॥
+कालो᳓ ह भूतं᳓ भ᳓व्यं च पुत्रो᳓ अजनयत् पुरा᳓ ।  
+काला᳓द् ऋ᳓चः स᳓म् अभवन् य᳓जुः काला᳓द् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

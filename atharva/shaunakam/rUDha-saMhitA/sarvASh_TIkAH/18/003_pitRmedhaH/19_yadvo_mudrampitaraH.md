@@ -35,10 +35,10 @@ avasāna is before *bhūtám*, not after it⌋.
 Fathers, be glorious in yourselves, and follow all that is glad in you and meet for Soma. Give ear and listen, swiftly-moving Sages, benevolent, invoked in our assembly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वो॑ मु॒द्रंपि॑तरः सो॒म्यं च॒ तेनो॑ सचध्वं॒ स्वय॑शसो॒ हि भू॒त।  
-ते अ॑र्वाणः कवय॒ आ शृ॑णोतसुवि॒दत्रा॑ वि॒दथे॑ हू॒यमा॑नाः ॥
+य᳓द् वो मुद्रं᳓ पितरः सोम्यं᳓ च ते᳓नो सचध्वं स्व᳓यशसो हि᳓ भूत᳓ ।  
+ते᳓ अर्वाणः कवय आ᳓ शृणोत सुविद᳓त्रा विद᳓थे हुय᳓मानाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

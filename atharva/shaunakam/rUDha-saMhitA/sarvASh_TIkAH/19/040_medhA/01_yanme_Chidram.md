@@ -30,10 +30,10 @@ yac ca me hṛdaḥ: ayaṁ devo bṛhaspatiḥ saṁ tat siñcatu rādhasā*.
 For each defect of mine in voice and spirit I have approached One vehement and ardent. With all the Deities, fully approving, Brihaspati supply the want!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मे॑ छि॒द्रं मन॑सो॒ यच्च॑ वा॒चः सर॑स्वती मन्यु॒मन्तं॑ ज॒गाम॑।  
-विश्वै॒स्तद्दे॒वैः स॒ह सं॑विदा॒नः सं द॑धातु॒ बृह॒स्पतिः॑ ॥
+य᳓न् मे छिद्रं᳓ म᳓नसो य᳓च् च वाचः᳓ स᳓रस्वती मन्युम᳓न्तं जगा᳓म ।  
+वि᳓श्वैस् त᳓द् देवैः᳓ सह᳓ संविदानः᳓ सं᳓ दधातु बृ᳓हस्प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ reads *upacīkā*, and combines *-kā ”siñcan;* also, in **b**, *dhanvann*.
 That water, Upajikas! which Gods poured for you on thirsty land, With that same water sent by Gods, drive ye away this poison here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वो॑ दे॒वा उ॑पजीका॒ आसि॑ञ्च॒न्धन्व॑न्युद॒कम्।  
-तेन॑ दे॒वप्र॑सूतेने॒दं दू॑षयता वि॒षम् ॥
+य᳓द् वो देवा᳓ उपजीका आ᳓सिञ्चन् ध᳓न्वन्य् उदक᳓म् ।  
+ते᳓न देव᳓प्रसूतेनेदं᳓ दूषयता विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

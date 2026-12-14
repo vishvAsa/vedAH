@@ -22,10 +22,10 @@ text. Some of the mss. leave *upa* at the beginning unaccented.
 To me with wealth and children come the Amulet of Udumbara. With splendour come the Amulet hastened by Indra on its way!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॒ मौदु॑म्बरो म॒णिः प्र॒जया॑ च॒ धने॑न च।  
-इन्द्रे॑ण जिन्वि॒तो म॒णिरा मा॑गन्त्स॒ह वर्च॑सा ॥
+उ᳓प मौ᳓दुम्बरो मणिः᳓ प्रज᳓या च ध᳓नेन च ।  
+इ᳓न्द्रेण जिन्वितो᳓ मणि᳓र् आ᳓ मागन्त् सह᳓ व᳓र्चसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -37,10 +37,10 @@ harmony.⌋
 Now hath it gently crept within, fiend-slaying, chasing malady. And driving all diseases hence, and evil omens, banished them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वी॒३॒॑दं मध्य॒मवा॑सृपद्रक्षो॒हामी॑व॒चात॑नः।  
-अमी॑वाः॒ सर्वा॑श्चा॒तय॑न्ना॒शय॑दभि॒भा इ॒तः ॥
+वी᳓दं᳓ म᳓ध्यम् अ᳓वासृपद् रक्षोहा᳓मीवचा᳓तनः ।  
+अ᳓मीवाः स᳓र्वाश् चात᳓यन् नाश᳓यद् अभिभा᳓ इतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

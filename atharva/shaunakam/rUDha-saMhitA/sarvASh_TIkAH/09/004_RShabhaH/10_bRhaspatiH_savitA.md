@@ -21,10 +21,10 @@ Ppp. reads *manas* for *vayas* in **a**. The Anukr. calls the verse
 Brihaspati, Savitar gave thee vital vigour: thy breath was brought from Tvashtar and from Vayu. In thought I offer thee in air's mid-region. Thy sacrificial grass be Earth and Heaven!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पतिः॑ सवि॒ता ते॒ वयो॑ दधौ॒ त्वष्टु॑र्वा॒योः पर्या॒त्मा त॒ आभृ॑तः।  
-अ॒न्तरि॑क्षे॒ मन॑सा त्वा जुहोमि ब॒र्हिष्टे॒ द्यावा॑पृथि॒वी उ॒भे स्ता॑म् ॥
+बृ᳓हस्प᳓तिः सविता᳓ ते व᳓यो दधौ त्व᳓ष्टुर् वायोः᳓ प᳓र्य् आत्मा᳓ त आ᳓भृतः ।  
+अन्त᳓रिक्षे म᳓नसा त्वा जुहोमि बर्हि᳓ष् टे द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

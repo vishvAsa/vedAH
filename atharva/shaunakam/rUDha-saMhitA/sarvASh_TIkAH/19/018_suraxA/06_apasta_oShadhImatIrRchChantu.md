@@ -17,10 +17,10 @@ the waters with the herbs.
 Let those who vex me from this quarter, sinners give praise to plants' associates the Waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पस्त ओष॑धीमतीरृच्छन्तु।  
-ये मा॑ऽघा॒यव॑ ए॒तस्या॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+अप᳓स् त᳓ ओ᳓षधीमतीर् ऋछन्तु ।  
+ये᳓ माघाय᳓व एत᳓स्या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

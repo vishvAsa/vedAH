@@ -18,10 +18,10 @@ The last half-verse, as noted above, is found in Ppp. as 2 **c, d**.
 Indra made first for Asuras the shaft designed for handless foes: Victorious shall my heroes be with Indra as their constant friend.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑श्चकार प्रथ॒मं नै॑र्ह॒स्तमसु॑रेभ्यः।  
-जय॑न्तु॒ सत्वा॑नो॒ मम॑ स्थि॒रेणेन्द्रे॑ण मे॒दिना॑ ॥
+इ᳓न्द्रश् चकार प्रथमं᳓ नैर्हस्त᳓म् अ᳓सुरेभ्यः ।  
+ज᳓यन्तु स᳓त्वानो म᳓म स्थिरे᳓णे᳓न्द्रेण मेदि᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

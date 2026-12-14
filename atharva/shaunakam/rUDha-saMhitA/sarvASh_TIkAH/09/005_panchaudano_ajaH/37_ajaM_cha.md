@@ -22,10 +22,10 @@ the verse as if this pāda as well as the other two were metrical.
 He cooks the Goat and the five boiled rice messes. May the uni- ted Quarters, all accordant, and intermediate points, accept him from thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒जं च॒ पच॑त॒ पञ्च॑ चौद॒नान्।  
-सर्वा॒ दिशः॒ संम॑नसः स॒ध्रीचीः॒ सान्त॑र्देशाः॒ प्रति॑ गृ॒ह्णन्तु॑ त ए॒तम् ॥
+अजं᳓ च प᳓चत प᳓ञ्च चौदना᳓न् ।  
+स᳓र्वा दि᳓शः सं᳓मनसः सध्री᳓चीः सा᳓न्तर्देशाः प्र᳓ति गृह्न᳓न्तु त एत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

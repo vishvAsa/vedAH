@@ -16,9 +16,9 @@ title = "५१ छिन्ध्या च्छिन्धि"
 Rend, rend to pieces, rend away, destroy, destroy him utterly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-छि॒न्ध्या च्छि॑न्धि॒ प्र च्छि॒न्ध्यपि॑ क्षापय क्षा॒पय॑ ॥
+छिन्ध्य् आ᳓ छिन्धि प्र᳓ छिन्ध्य् अ᳓पि क्षापय क्षाप᳓य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

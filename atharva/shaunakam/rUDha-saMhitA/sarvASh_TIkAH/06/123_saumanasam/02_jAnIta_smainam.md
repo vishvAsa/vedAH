@@ -26,10 +26,10 @@ but TB. *kṛṇutāt*, both without *sma*.
 Do ye acknowledge him in highest heaven: ye know the world here present in assembly. In peace will he who sacrifices follow: show him the joy which comes from pious actions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जा॑नी॒त स्मै॑नं पर॒मे व्यो᳡म॒न्देवाः॒ सध॑स्था वि॒द लो॒कमत्र॑।  
-अ॑न्वाग॒न्ता यज॑मानः स्व॒स्ती᳡ष्टा॑पू॒र्तं स्म॑ कृणुता॒विर॑स्मै ॥
+जानीत᳓ स्मैनं परमे᳓ व्यो᳙मन् दे᳓वाः स᳓धस्था विद᳓ लोक᳓म् अ᳓त्र ।  
+अन्वागन्ता᳓ य᳓जमानः स्वस्ती᳓ष्टापूर्तं᳓ स्म कृणुतावि᳓र् अस्मै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ in a tremble," as in v. 21. 4, 6.⌋
 Before the gathered Plants they fly and scatter, as though a lion's roar or fire dismayed them. Expelled by Plants, let men's and kine's Consumption pass from us to the navigable rivers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिंह॑स्येव स्त॒नथोः॒ सं वि॑जन्ते॒ऽग्नेरि॑व विजन्ते॒ आभृ॑ताभ्यः।  
-गवां॒ यक्ष्मः॒ पुरु॑षाणां वी॒रुद्भि॒रति॑नुत्तो ना॒व्या᳡ एतु स्रो॒त्याः ॥
+सिं᳓हस्येव स्तन᳓थोः सं᳓ विजन्ते ऽग्ने᳓र् इव विजन्ते आ᳓भृताभ्यः ।  
+ग᳓वां य᳓क्ष्मः पु᳓रुषाणां वीरु᳓द्भिर् अ᳓तिनुत्तो नाव्या᳙ एतु स्रोत्याः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ compound in **d**. ⌊In some copies the *i* of *priyā* is broken.⌋
 Rise up, O Godlike Being, rise, Arbudi, with thine army: this, Tribute is sacrificed to thee, Trishandhi's welcome offering
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठ॒ त्वं दे॑वज॒नार्बु॑दे॒ सेन॑या स॒ह।  
-अ॒यं ब॒लिर्व॒ आहु॑त॒स्त्रिष॑न्धे॒राहु॑तिः प्रि॒या ॥
+उ᳓त् तिष्ठ त्वं᳓ देवजना᳓र्बुदे से᳓नया सह᳓ ।  
+अयं᳓ बलि᳓र् व आ᳓हुतस् त्रि᳓षन्धेर् आ᳓हुतिः प्रिया᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

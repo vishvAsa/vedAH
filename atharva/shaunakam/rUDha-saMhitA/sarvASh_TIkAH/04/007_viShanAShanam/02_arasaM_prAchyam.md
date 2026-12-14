@@ -22,10 +22,10 @@ of like formation in **a, b**. Ppp. puts *arasam* after *viṣam* in
 Weak is the poison of the East, weak is the poison of the North, So too this poison of the South counts as a cake of curds and meal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र॒सं प्रा॒च्यं॑ वि॒षम॑र॒सं यदु॑दी॒च्य॑म्।  
-अथे॒दम॑धरा॒च्यं॑ कर॒म्भेण॒ वि क॑ल्पते ॥
+अरसं᳓ प्राच्यं᳙ विष᳓म् अरसं᳓ य᳓द् उदीच्य᳙म् ।  
+अ᳓थेद᳓म् अधराच्यं᳙ करम्भे᳓ण वि᳓ कल्पते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

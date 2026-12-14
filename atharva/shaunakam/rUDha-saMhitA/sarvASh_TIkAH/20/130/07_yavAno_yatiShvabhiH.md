@@ -8,9 +8,9 @@ title = "०७ यवानो यतिष्वभिः"
 Not to the belly comes the grain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यवा॑नो यति॒ष्वभिः॑ कुभिः ॥
+य᳓वानो यतिष्व᳓भिः कुभिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

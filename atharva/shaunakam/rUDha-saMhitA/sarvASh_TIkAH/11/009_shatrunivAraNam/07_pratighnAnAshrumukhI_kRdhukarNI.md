@@ -27,10 +27,10 @@ verse is translated (also vs. 14, and 10. 7) by Bloomfield, in AJP. xi.
 Beating her breast, with tearful face, let the short-earned, the wild-haired hag. Shriek loudly when a man is slain, pierced through by thee, O Arbudi;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑तिघ्ना॒नाश्रु॑मु॒खी कृ॑धुक॒र्णी च॑ क्रोशतु।  
-वि॑के॒शी पुरु॑षे ह॒ते र॑दि॒ते अ॑र्बुदे॒ तव॑ ॥
+प्रतिघ्नाना᳓श्रुमुखी᳓ कृधुकर्णी᳓ च क्रोशतु ।  
+विकेशी᳓ पु᳓रुषे हते᳓ रदिते᳓ अर्बुदे त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

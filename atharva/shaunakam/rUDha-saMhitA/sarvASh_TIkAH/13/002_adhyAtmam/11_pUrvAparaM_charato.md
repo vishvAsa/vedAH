@@ -27,10 +27,10 @@ read *yāto ‘rṇavám* here, as in vii. 81. 1, since the majority of our
 Moving by magic power to east and westward, these two young creatures, sporting, circle ocean. One of the pair beholds all living creatures: with wheels of gold the bay steeds bear the other.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पूर्वाप॒रं च॑रतो मा॒ययै॒तौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
-विश्वा॒न्यो भुव॑ना वि॒चष्टे॑ हैर॒ण्यैर॒न्यं ह॒रितो॑ वहन्ति ॥
+पूर्वापरं᳓ चरतो माय᳓यैतौ᳓ शि᳓शू क्री᳓डन्तौ प᳓रि यातो ऽर्णव᳓म् ।  
+वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्टे हैरण्यै᳓र् अन्यं᳓ हरि᳓तो वहन्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

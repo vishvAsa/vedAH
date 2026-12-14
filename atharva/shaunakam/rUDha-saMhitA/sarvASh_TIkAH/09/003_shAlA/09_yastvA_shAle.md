@@ -21,10 +21,10 @@ tvā?) pr-*. The Anukr. pays no heed to the irregularity of the verse (9
 The man who takes thee as his own, and he who was thy builder,. House! Both these, O Lady of the Home, shall live to long-extended' years.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॑ शाले प्रतिगृ॒ह्णाति॒ येन॒ चासि॑ मि॒ता त्वम्।  
-उ॒भौ मा॑नस्य पत्नि॒ तौ जीव॑तां ज॒रद॑ष्टी ॥
+य᳓स् त्वा शाले प्रतिगृह्णा᳓ति ये᳓न चा᳓सि मिता᳓ त्व᳓म् ।  
+उभौ᳓ मानस्य पत्नि तौ᳓ जी᳓वतां जर᳓दष्टी ॥
 </details>
 
 <details><summary>पदपाठः</summary>

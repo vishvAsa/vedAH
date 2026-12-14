@@ -18,9 +18,9 @@ In **c**, *ca* is to be inserted after *ṛtásya*.
 He who possesses this knowledge becomes, etc., as in verse 1. mutatis mutandis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तस्य॑ च॒ वै सस॒त्यस्य॑ च॒ सूर्य॑स्य च च॒न्द्रस्य॑ च॒ नक्ष॑त्राणां च प्रि॒यं धाम॑ भवति॒ यए॒वं वेद॑ ॥
+ऋत᳓स्य च वै᳓ स᳓ सत्य᳓स्य च सू᳓र्यस्य च चन्द्र᳓स्य च न᳓क्षत्राणां च । प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

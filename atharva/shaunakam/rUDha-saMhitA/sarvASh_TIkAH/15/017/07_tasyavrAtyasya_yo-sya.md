@@ -16,10 +16,10 @@ title = "०७ तस्यव्रात्यस्य योऽस्य"
 His seventh diffused breath is the year.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ सप्त॒मो व्या॒नः स सं॑वत्स॒रः ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य सप्तमो᳓ व्यानः᳓ स᳓ संवत्सरः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

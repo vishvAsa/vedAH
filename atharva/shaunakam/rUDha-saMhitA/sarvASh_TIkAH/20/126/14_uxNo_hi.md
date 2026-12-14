@@ -8,10 +8,10 @@ title = "१४ उक्ष्णो हि"
 Fifteen in number, then, for me a score of bullocks they prepare. And I devour the fat thereof: they fill my belly full with food. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒क्ष्णो हि मे॒ पञ्च॑दश सा॒कं पच॑न्ति विंश॒तिम्।  
-उ॒ताहम॑द्मि॒ पीव॒ इदु॒भा कु॒क्षी पृ॑णन्ति मे॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+उक्ष्णो᳓ हि᳓ मे प᳓ञ्चदश साकं᳓ प᳓चन्ति विंसति᳓म् ।  
+उता᳓ह᳓म् अद्मि पी᳓व इ᳓द् उभा᳓ कुक्षी᳓ पृणन्ति मे वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

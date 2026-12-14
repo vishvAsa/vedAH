@@ -29,10 +29,10 @@ The verse has no *jagatī* character at all.
 We call with lauds from his most lofty dwelling victorious Agni, conqueror in battles. May he conveyus over all distresses, may the God Agni bear us past our troubles.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑तना॒जितं॒ सह॑मानम॒ग्निमु॒क्थ्यैर्ह॑वामहे पर॒मात्स॒धस्था॑त्।  
-स नः॑ पर्ष॒दति॑ दु॒र्गाणि॒ विश्वा॒ क्षाम॑द्दे॒वोऽति॑ दुरि॒तान्य॒ग्निः ॥
+पृतनाजि᳓तं स᳓हमानम् अग्नि᳓म् उक्थ्यै᳓र् हवामहे परमा᳓त् सध᳓स्थात् ।  
+स᳓ नः पर्षद् अ᳓ति दुर्गा᳓णि वि᳓श्वा क्षा᳓मद् देवो᳓ ऽति दुरिता᳓न्य् अग्निः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>

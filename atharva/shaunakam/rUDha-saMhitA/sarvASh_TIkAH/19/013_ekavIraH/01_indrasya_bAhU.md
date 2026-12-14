@@ -41,10 +41,10 @@ reads and combines in **c** *prathamayogā ”gate*.
 These the two sturdy, manly arms of Indra, these that are won- drous, mighty, and successful First, when the need hath come will I employ them by which the heaven of Asuras was conquered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य बा॒हू स्थवि॑रौ॒ वृषा॑णौ चि॒त्रा इ॒मा वृ॑ष॒भौ पा॑रयि॒ष्णू।  
-तौ यो॑क्षे प्रथ॒मो योग॒ आग॑ते॒ याभ्यां॑ जि॒तमसु॑राणां॒ स्व१॒॑र्यत् ॥
+इ᳓न्द्रस्य बाहू᳓ स्थ᳓विरौ वृ᳓षाणौ चित्रा᳓ इमा᳓ वृषभौ᳓ पारयिष्णू᳓ ।  
+तौ᳓ योक्षे प्रथमो᳓ यो᳓ग आ᳓गते या᳓भ्यां जित᳓म् अ᳓सुराणां स्व᳙१र् य᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

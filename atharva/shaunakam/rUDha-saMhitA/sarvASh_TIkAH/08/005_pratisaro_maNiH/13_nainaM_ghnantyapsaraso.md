@@ -17,10 +17,10 @@ title = "१३ नैनं घ्नन्त्यप्सरसो"
 No mortal beings slay him, no Gandharvas, no Apsarases; O'er all the regions he is king, the man who wears this Amulet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैनं॑ घ्नन्त्यप्स॒रसो॒ न ग॑न्ध॒र्वा न मर्त्याः॑।  
-सर्वा॒ दिशो॒ वि रा॑जति॒ यो बिभ॑र्ती॒मं म॒णिम् ॥
+नै᳓नं घ्नन्त्य् अप्सर᳓सो न᳓ गन्धर्वा᳓ न᳓ म᳓र्त्याः ।  
+स᳓र्वा दि᳓शो वि᳓ राजति यो᳓ बि᳓भर्तीमं᳓ मणि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

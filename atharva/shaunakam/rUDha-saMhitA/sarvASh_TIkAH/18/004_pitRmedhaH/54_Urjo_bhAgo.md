@@ -44,10 +44,10 @@ basis.⌋
 The share of vigour which gave this man being, the stone won lordship over foods that nourish. Hymn this with your oblations, Visvamitras: may he, may Yama, lengthen our existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्जो भा॒गो यइ॒मं ज॒जानाश्मान्ना॑ना॒माधि॑पत्यं ज॒गाम॑।  
-तम॑र्चत वि॒श्वमि॑त्रा ह॒विर्भिः॒ सनो॑ य॒मः प्र॑त॒रं जी॒वसे॑ धात् ॥
+ऊर्जो᳓ भागो᳓ य᳓ इमं᳓ जजा᳓ना᳓श्मा᳓न्नानाम् आ᳓धिपत्यं जगा᳓म ।  
+त᳓म् अर्चत विश्व᳓मित्रा हवि᳓र्भिः स᳓ नो यमः᳓ प्रतरं᳓ जीव᳓से धात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,10 +17,10 @@ below; do thou guard us, O shining one; here we are, thy praisers.
 So guard thou us from west and east, protect us from the north and south. O splendid One, preserve us: we, the singers of thy praise, are here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा प॒श्चात्पा॑हि॒ सा पु॒रः सोत्त॒राद॑ध॒रादु॒त।  
-गो॑पा॒य नो॑ विभावरि स्तो॒तार॑स्त इ॒ह स्म॑सि ॥
+सा᳓ पश्चा᳓त् पाहि सा᳓ पुरः᳓ सो᳓त्तरा᳓द् अधरा᳓द् उत᳓ ।  
+गोपाय᳓ नो विभावरि स्तोता᳓रस् त इह᳓ स्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

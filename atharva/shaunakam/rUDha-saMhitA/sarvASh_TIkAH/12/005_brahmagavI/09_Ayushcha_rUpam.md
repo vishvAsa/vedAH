@@ -17,9 +17,9 @@ expiration, and sight, and hearing,—
 Long life and goodly form, and name and fame, inbreathing and expiration, and sight, and hearing;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑श्च रू॒पं च॒ नाम॑ च की॒र्तिश्च॑ प्रा॒णश्चा॑पा॒नश्च॒ चक्षु॑श्च॒ श्रोत्रं॑ च ॥
+आ᳓युश् च रूपं᳓ च ना᳓म च कीर्ति᳓श् च प्राण᳓श् चापान᳓श् च च᳓क्षुश् च श्रो᳓त्रं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ to admit the contraction *naḍe ’va* in 2 **c**, 3 **c**.
 They might be measured with a rein, meted with both extended arms. Let the black locks spring thick and strong and grow like reeds upon thy head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भीशु॑ना॒ मेया॑ आसन्व्या॒मेना॑नु॒मेयाः॑।  
-केशा॑ न॒डा इ॑व वर्धन्तां शी॒र्ष्णस्ते॑ असि॒ताः परि॑ ॥
+अभी᳓शुना मे᳓या आसन् व्यामे᳓नानुमे᳓याः ।  
+के᳓शा नडा᳓ इव वर्धन्तां शीर्ष्ण᳓स् ते असिताः᳓ प᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

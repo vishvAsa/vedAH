@@ -20,10 +20,10 @@ bhejire*.
 The three-and-thirty Gods within his body were disposed as limbs: Some, deeply versed in Holy Lore, some know those three-and- thirty Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ त्रय॑स्त्रिंशद्दे॒वा अङ्गे॒ गात्रा॑ विभेजि॒रे।  
-तान्वै त्रय॑स्त्रिंशद्दे॒वानेके॑ ब्रह्म॒विदो॑ विदुः ॥
+य᳓स्य त्र᳓यस्त्रिंशद् देवा᳓ अ᳓ङ्गे गा᳓त्रा विभेजिरे᳓ ।  
+ता᳓न् वै᳓ त्र᳓यस्त्रिंशद् देवा᳓न् ए᳓के ब्रहम्वि᳓दो विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

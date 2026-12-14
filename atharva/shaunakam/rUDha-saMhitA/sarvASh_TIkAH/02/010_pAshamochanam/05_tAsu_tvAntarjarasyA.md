@@ -19,11 +19,11 @@ tvā jarása ā́;* both the latter read in **b** *nírṛtim.*
 For long life, in the midst of these I set thee. Away pass Nirriti, away Consumption! From family sickness, kinsmen's curse, Destruction, from Druh, from Varuna's noose I thus release thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तासु॑ त्वा॒न्तर्ज॒रस्या द॒धामि॒ प्र यक्ष्म॑ एतु॒ निरृ॑तिः परा॒चैः।  
-ए॒वाहं त्वां क्षे॑त्रि॒यान्निरृ॑त्या जामिशं॒साद्द्रु॒हो मु॑ञ्चामि॒ वरु॑णस्य॒ पाशा॑त्।  
-अ॑ना॒गसं॒ ब्रह्म॑णा त्वा कृणोमि शि॒वे ते॒ द्यावा॑पृथि॒वी उ॒भे स्ता॑म् ॥
+ता᳓सु त्वान्त᳓र् जर᳓स्य् आ᳓ दधा᳓मि प्र᳓ य᳓क्ष्म एतु नि᳓रृतिः पराचैः᳓ ।  
+एवा᳓हं᳓ त्वां᳓ क्षेत्रिया᳓न् नि᳓रृत्या जामिशंसा᳓द् द्रुहो᳓ मुञ्चामि व᳓रुणस्य पा᳓शात् ।  
+अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

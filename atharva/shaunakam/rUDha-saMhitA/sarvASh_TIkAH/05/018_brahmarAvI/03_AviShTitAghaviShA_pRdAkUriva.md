@@ -19,10 +19,10 @@ That is (**a, b**) a poisonous serpent in disguise. At beginning of
 The Brahman's cow is like a snake, charged with due poison, clothed with skin. Rajanya! bitter to the taste is she, and none may eat of her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आवि॑ष्टिता॒घवि॑षा पृदा॒कूरि॑व॒ चर्म॑णा।  
-सा ब्रा॑ह्म॒णस्य॑ राजन्य तृ॒ष्टैषा गौर॑ना॒द्या ॥
+आ᳓विष्टिताघ᳓विषा पृदाकू᳓र् इव च᳓र्मणा ।  
+सा᳓ ब्राह्मण᳓स्य राजन्य तृष्टै᳓षा᳓ गौ᳓र् अनाद्या᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

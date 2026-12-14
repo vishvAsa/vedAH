@@ -23,10 +23,10 @@ order to gain time for his deeds." R.
 Thou in that house, the highest or the lowest, which thy protec- tion guards, bestowest riches. Establish ye the ever-wandering mother, and bring full many deeds to their completion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि तद्द॑धि॒षेऽव॑रे॒ परे॑ च॒ यस्मि॒न्नावि॒थाव॑सा दुरो॒णे।  
-आ स्था॑पयत मा॒तरं॑ जिग॒त्नुमत॑ इन्वत॒ कर्व॑राणि॒ भूरि॑ ॥
+नि᳓ त᳓द् दधिषे᳓ ऽवरे प᳓रे च य᳓स्मिन्न् आ᳓विथा᳓वसा दुरोणे᳓ ।  
+आ᳓ स्थापयत मात᳓रं जिगत्नु᳓म् अ᳓त इन्वत क᳓र्वराणि भू᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

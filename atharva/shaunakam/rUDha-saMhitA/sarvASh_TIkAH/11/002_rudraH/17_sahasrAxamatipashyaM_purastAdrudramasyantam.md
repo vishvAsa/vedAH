@@ -24,10 +24,10 @@ rather absurd; perhaps *jihvayā* (so Ludwig) belongs rather to 'we':
 Let us not outrage with our tongue far-seeing Rudra, thousand- eyed, Inspired with varied lore, who shoots his arrows forward, far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑हस्रा॒क्षम॑तिप॒श्यं पु॒रस्ता॑द्रु॒द्रमस्य॑न्तं बहु॒धा वि॑प॒श्चित॑म्।  
-मोपा॑राम जि॒ह्वयेय॑मानम् ॥
+सहस्राक्ष᳓म् अतिपश्यं᳓ पुर᳓स्ताद् रुद्र᳓म् अ᳓स्यन्तं बहुधा᳓ विपश्चि᳓तम् ।  
+मो᳓पाराम जिह्व᳓ये᳓यमानम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

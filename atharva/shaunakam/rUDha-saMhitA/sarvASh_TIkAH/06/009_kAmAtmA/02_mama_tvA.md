@@ -21,10 +21,10 @@ b**, *māi tvā dūṣaṇimṛgaṁ kṛṇomi hṛdayaspṛgam;* and begins **
 I make thee hang upon mine arm, I make thee lie upon my heart. Thou yieldest to my wish, that thou mayst be submissive to my will.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मम॒ त्वा दो॑षणि॒श्रिषं॑ कृ॒णोमि॑ हृदय॒श्रिष॑म्।  
-यथा॒ मम॒ क्रता॒वसो॒ मम॑ चि॒त्तमु॒पाय॑सि ॥
+म᳓म त्वा᳓ दोषणिश्रि᳓षं कृणो᳓मि हृदयश्रि᳓षम् ।  
+य᳓था म᳓म क्र᳓ताव् अ᳓सो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

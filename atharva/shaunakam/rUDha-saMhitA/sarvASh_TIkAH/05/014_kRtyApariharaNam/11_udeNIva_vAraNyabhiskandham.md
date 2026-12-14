@@ -120,10 +120,10 @@ verse is a fairly regular
 Even as the timid antelope or hind from her assailant flees, So swiftly let the sorcery o'ertake and reach the sorcerer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदे॒णीव॑ वार॒ण्य॑भि॒स्कन्धं॑ मृ॒गीव॑।  
-कृ॒त्या क॒र्तार॑मृच्छतु ॥
+उ᳓द् एणी᳓व वारण्य् अ᳙भिस्क᳓न्धं मृगी᳓व ।  
+कृत्या᳓ कर्ता᳓रम् ऋछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

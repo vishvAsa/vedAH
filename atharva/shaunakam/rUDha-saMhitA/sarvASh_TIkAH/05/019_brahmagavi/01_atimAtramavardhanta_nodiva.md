@@ -24,10 +24,10 @@ Weber's notes.⌋
 The sons of Vitahavya, the Srinjayas, waxed exceeding strong. They well-nigh touched the heavens, but they wronged Bhrigu and were overthrown.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑तिमा॒त्रम॑वर्धन्त॒ नोदि॑व॒ दिव॑मस्पृशन्।  
-भृगुं॑ हिंसि॒त्वा सृञ्ज॑या वैतह॒व्याः परा॑भवन् ॥
+अतिमात्र᳓म् अवर्धन्त नो᳓द् इव दि᳓वम् अस्पृशन् ।  
+भृ᳓गुं हिंसित्वा᳓ सृ᳓ञ्जया वैतहव्याः᳓ प᳓राभवन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

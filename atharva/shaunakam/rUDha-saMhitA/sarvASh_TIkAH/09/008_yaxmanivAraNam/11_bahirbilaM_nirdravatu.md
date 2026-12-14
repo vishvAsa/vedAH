@@ -22,10 +22,10 @@ adverbially, like *bāl* in i. 3. Ppp. has a quite different reading for
 Forth from the hollow let it run, and rumbling sounds from thine inside. I have evoked the poison-taint of all Consumptions out of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॒हिर्बिलं॒ निर्द्र॑वतु॒ काहा॑बाहं॒ तवो॒दरा॑त्।  
-यक्ष्मा॑णां॒ सर्वे॑षां वि॒षं निर॑वोचम॒हं त्वत् ॥
+बहि᳓र् बि᳓लं नि᳓र् द्रवतु का᳓हाबाहं त᳓वोद᳓रात् ।  
+य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓र् अवोचम् अहं᳓ त्व᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

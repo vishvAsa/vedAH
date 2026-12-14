@@ -8,10 +8,10 @@ title = "०८ परिच्छिन्नः क्षेममकरोत
 'Mounting his throne, Parikshit, best of all, hath given us peace and rest,' Saith a Kauravya to his wife as he is ordering his house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑रि॒च्छिन्नः॒ क्षेम॑मकरो॒त्तम॒ आस॑नमा॒चर॑न्।  
-कुला॑यन्कृ॒ण्वन्कौर॑व्यः॒ पति॒र्वद॑ति जा॒यया॑ ॥
+परिछि᳓न्नः क्षे᳓मम् अकरोत् त᳓म आ᳓सनमाच᳓रन् ।  
+कु᳓लायन् कृण्व᳓न् कौ᳓रव्यः प᳓तिर् व᳓दति जाय᳓या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

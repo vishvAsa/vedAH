@@ -21,9 +21,9 @@ required 30 syllables, we have to resolve *pári-ūḍhā*.
 Girt round with inherent power, fortified with faith, protected, by consecration, installed at sacrifice, the world her resting- place;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒धया॒ परि॑हिता श्र॒द्धया॒ पर्यू॑ढा दी॒क्षया॑ गु॒प्ता य॒ज्ञे प्रति॑ष्ठिता लो॒को नि॒धन॑म् ॥
+स्वध᳓या प᳓रिहिता श्रद्ध᳓या प᳓र्यूढा दीक्ष᳓या गुप्ता᳓ यज्ञे᳓ प्र᳓तिष्ठिता लोको᳓ निध᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ not note that **b** is *jagatī*.
 Odana which Prajapati, the firstborn of Order, dressed with fervour for the Brahman, which guards the worlds from breaking atIthe centre,--I with this Odana will conquer Mrityu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमो॑द॒नं प्र॑थम॒जा ऋ॒तस्य॑ प्र॒जाप॑ति॒स्तप॑सा ब्र॒ह्मणेऽप॑चत्।  
-यो लो॒कानां॒ विधृ॑ति॒र्नाभि॒रेषा॒त्तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ॥
+य᳓म् ओदनं᳓ प्रथमजा᳓ ऋत᳓स्य प्रजा᳓पतिस् त᳓पसा ब्रह्म᳓णे᳓ ऽपचत् ।  
+यो᳓ लोका᳓नां वि᳓धृतिर् ना᳓भिरे᳓षात् ते᳓नौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

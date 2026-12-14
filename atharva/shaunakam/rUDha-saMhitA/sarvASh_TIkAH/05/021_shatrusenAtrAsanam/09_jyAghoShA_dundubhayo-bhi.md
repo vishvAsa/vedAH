@@ -19,10 +19,10 @@ noises of the bow-strings.' The verse seems rather out of order.
 To all the quarters of the sky let clang of bowstrings and our Drums. Cry out to hosts of foes that go discomfited in serried ranks.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्या॑घो॒षा दु॑न्दु॒भयो॒ऽभि क्रो॑शन्तु॒ या दिशः॑।  
-सेनाः॒ परा॑जिता य॒तीर॒मित्रा॑णामनीक॒शः ॥
+ज्याघोषा᳓ दुन्दुभ᳓यो ऽभि᳓ क्रोशन्तु या᳓ दि᳓शः ।  
+से᳓नाः प᳓राजिता यती᳓र् अमि᳓त्राणाम् अनीकशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -35,10 +35,10 @@ Anukr. takes no notice of the deficiency of a syllable in **b**. ⌊As to
 The Goat was verily produced from Agni. Through sorrow he beheld, at first, his father. Through him at first the Gods attained to godhead, and, meet for sacrifices, were exalted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒जो ह्य१॒॑ग्नेरज॑निष्ट॒ शोका॒त्सो अ॑पश्यज्जनि॒तार॒मग्रे॑।  
-तेन॑ दे॒वा दे॒वता॒मग्र॑ आय॒न्तेन॒ रोहा॑न्रुरुहु॒र्मेध्या॑सः ॥
+अजो᳓ ह्य् अ᳙ग्ने᳓र् अ᳓जनिष्ट शो᳓कात् सो᳓ अपश्यज् जनिता᳓रम् अ᳓ग्रे ।  
+ते᳓न देवा᳓ देव᳓ताम् अ᳓ग्रा आयन् ते᳓न रो᳓हान् रुरुहुर् मे᳓ध्यासः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

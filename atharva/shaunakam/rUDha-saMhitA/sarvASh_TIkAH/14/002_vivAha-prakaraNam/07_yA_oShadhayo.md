@@ -23,10 +23,10 @@ circumstances mentioned in the verse.'
 May all the Rivers, all the Plants, may all the Forests, all the Fields, O Bride, protect thee from the fiend, guard his sons' mother for her lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ओष॑धयो॒ यान॒द्यो॒३॒॑ यानि॒ क्षेत्रा॑णि॒ या वना॑।  
-तास्त्वा॑ वधु प्र॒जाव॑तीं॒ पत्ये॑रक्षन्तु र॒क्षसः॑ ॥
+या᳓ ओ᳓षधयो या᳓ नद्यो᳙३ या᳓नि क्षे᳓त्राणि या᳓ व᳓ना ।  
+ता᳓स् त्वा वधु प्रजा᳓वतीं प᳓त्ये रक्षन्तु रक्ष᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

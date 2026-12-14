@@ -25,10 +25,10 @@ is a theme of wonder elsewhere also. For *supéṣú* in **a**, read
 Erect among the sleepers he wakes, and is never laid at length, No one hath ever heard that he hath been asleep while others slept.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वः सु॒प्तेषु॑ जागार न॒नु ति॒र्यङ्नि प॑द्यते।  
-न सु॒प्तम॑स्य सु॒प्तेष्वनु॑ शुश्राव॒ कश्च॒न ॥
+ऊर्ध्वः᳓ सुप्ते᳓षु जागार ननु᳓ तिर्य᳓ङ् नि᳓ पद्यते ।  
+न᳓ सुप्त᳓म् अस्य सुप्ते᳓ष्व् अ᳓नु शुश्राव क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

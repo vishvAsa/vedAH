@@ -21,9 +21,9 @@ expressly note such omission⌋.
 Not one of them is incompetent to sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेषां॒ न कश्च॒नाहो॑ता ॥
+ते᳓षां न᳓ क᳓श् चना᳓होता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

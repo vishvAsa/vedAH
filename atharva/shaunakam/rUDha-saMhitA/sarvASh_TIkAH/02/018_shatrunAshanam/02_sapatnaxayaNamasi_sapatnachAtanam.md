@@ -16,9 +16,9 @@ title = "०२ सपत्नक्षयणमसि सपत्नचात
 The rival's ruiner art thou, give me to drive my rivals off. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑पत्न॒क्षय॑णमसि सपत्न॒चात॑नं मे दाः॒ स्वाहा॑ ॥
+सपत्नक्ष᳓यणम् असि सपत्नचा᳓तनं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

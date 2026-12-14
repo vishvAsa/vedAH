@@ -31,10 +31,10 @@ of **d** casts suspicion on the integrity of its prior part.⌋
 Up and begone! What wish hath brought thee hither from thine own house? Thy mightier, I conjure thee. Vain is the hope, O Nirriti, that brought thee. Fly off, Malignity; stay here no longer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठे॒तःकिमि॒च्छन्ती॒दमागा॑ अ॒हं त्वे॑डे अभि॒भूः स्वाद्गृ॒हात्।  
-शू॑न्यै॒षी नि॑रृते॒याज॒गन्धोत्ति॑ष्ठाराते॒ प्र प॑त॒ मेह रं॑स्थाः ॥
+उ᳓त् तिष्ठेतः᳓ कि᳓म् इछ᳓न्तीद᳓म् आ᳓गा अहं᳓ त्वेडे अभिभूः᳓ स्वा᳓द् गृहा᳓त् ।  
+शून्यैषी᳓ निरृते या᳓जग᳓न्थो᳓त् तिष्ठाराते प्र᳓ पत मे᳓ह᳓ रंस्थाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -16,10 +16,10 @@ title = "०३ तस्यव्रात्यस्य योऽस्य"
 His third diffused breath is that Heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ तृ॒तीयो॑ व्या॒नः सा द्यौः ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य तृती᳓यो व्यानः᳓ सा᳓ द्यौः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

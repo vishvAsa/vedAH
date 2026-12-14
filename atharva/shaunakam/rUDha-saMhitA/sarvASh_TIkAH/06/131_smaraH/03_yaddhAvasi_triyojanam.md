@@ -23,10 +23,10 @@ do not properly go together in any *pada*-text.
 If thou shouldst run three leagues away, five leagues, a horse's daily stage, Thence thou shalt come to me again and be the father of our sons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्धाव॑सि त्रियोज॒नं प॑ञ्चयोज॒नमाश्वि॑नम्।  
-तत॒स्त्वं पुन॒राय॑सि पु॒त्राणां॑ नो असः पि॒ता ॥
+य᳓द् धा᳓वसि त्रियोजनं᳓ पञ्चयोजन᳓म् आ᳓श्विनम् ।  
+त᳓तस् त्वं᳓ पु᳓नर् आ᳓यसि पुत्रा᳓णां नो असः पिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

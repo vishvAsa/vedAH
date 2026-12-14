@@ -20,10 +20,10 @@ Ppp. reads at the beginning *yaṁ vaṣ pitā*.
 That which your mother and your sire, to banish sin and un- cleanness from their lips, are cooking. That Odana with hundred streams, sky-reaching, hath in its might prevaded earth and heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं वां॑ पि॒ता पच॑ति॒ यं च॑ मा॒ता रि॒प्रान्निर्मु॑क्त्यै॒ शम॑लाच्च वा॒चः।  
-स ओ॑द॒नः श॒तधा॑रः स्व॒र्ग उ॒भे व्या᳡प॒ नभ॑सी महि॒त्वा ॥
+यं᳓ वां पिता᳓ प᳓चति यं᳓ च माता᳓ रिप्रा᳓न् नि᳓र्मुक्त्यै श᳓मलाच् च वाचः᳓ ।  
+स᳓ ओदनः᳓ शत᳓धारः स्वर्ग᳓ उभे᳓ व्य् आ᳙प न᳓भसी महित्वा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

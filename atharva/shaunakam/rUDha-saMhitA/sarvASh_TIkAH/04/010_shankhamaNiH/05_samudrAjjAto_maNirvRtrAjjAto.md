@@ -26,10 +26,10 @@ syllables.
 From ocean sprang the Amulet, from Vritra sprang the Lord of Day: May this protect us round about from shaft of God and Asura.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मु॒द्राज्जा॒तो म॒णिर्वृ॒त्राज्जा॒तो दि॑वाक॒रः।  
-सो अ॒स्मान्त्स॒र्वतः॑ पातु हे॒त्या दे॑वासु॒रेभ्यः॑ ॥
+समुद्रा᳓ज् जातो᳓ मणि᳓र् वृत्रा᳓ज् जातो᳓ दिवाकरः᳓ ।  
+सो᳓ अस्मा᳓न्त् सर्व᳓तः पातु हेत्या᳓ देवासुरे᳓भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

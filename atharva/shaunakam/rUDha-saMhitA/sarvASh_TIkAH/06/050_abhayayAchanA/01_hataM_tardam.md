@@ -30,10 +30,10 @@ and = *samañcanam bilaṁ sampraviśya gacchantam*.
 Destroy the rat, the mole, the boring beetle, cut off their heads and crush their ribs, O Asvins. Bind fast their mouths; let them not eat our barley: so guard, ye twain, our growing corn from danger.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒तं त॒र्दं स॑म॒ङ्कमा॒खुम॑श्विना छि॒न्तं शिरो॒ अपि॑ पृ॒ष्टीः शृ॑णीतम्।  
-यवा॒न्नेददा॒नपि॑ नह्यतं॒ मुख॒मथाभ॑यं कृणुतं धा॒न्या᳡य ॥
+हतं᳓ तर्दं᳓ समङ्क᳓म् आखु᳓म् अश्विना छिन्तं᳓ शि᳓रो अ᳓पि पृष्टीः᳓ शृणीतम् ।  
+य᳓वान् ने᳓द् अ᳓दान् अ᳓पि नह्यतं मु᳓खम् अ᳓था᳓भयं कृणुतं धान्या᳙य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

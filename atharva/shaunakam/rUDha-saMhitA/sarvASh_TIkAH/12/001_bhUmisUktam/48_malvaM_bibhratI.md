@@ -23,10 +23,10 @@ different text: *sarpaṁ bibhratī surabhir;* and it reads *sūkareṇa* in
 Supporting both the foolish and the weighty she bears the death both of the good and evil. In friendly concord with the boar, Earth opens herself for the wild swine that roams the forest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒ल्वं बिभ्र॑ती गुरु॒भृद्भ॑द्रपा॒पस्य॑ नि॒धनं॑ तिति॒क्षुः।  
-व॑रा॒हेण॑ पृथि॒वी सं॑विदा॒ना सू॑क॒राय॒ वि जि॑हीते मृ॒गाय॑ ॥
+मल्वं᳓ बि᳓भ्रती गुरुभृ᳓द् भद्रपाप᳓स्य निध᳓नं तितिक्षुः᳓ ।  
+वराहे᳓ण पृथिवी᳓ संविदाना᳓ सूकरा᳓य वि᳓ जिहीते मृगा᳓य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

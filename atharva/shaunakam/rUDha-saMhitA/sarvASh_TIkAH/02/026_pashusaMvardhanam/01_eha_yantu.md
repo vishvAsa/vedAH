@@ -22,10 +22,10 @@ without notice the *jagatī* pāda **d.**
 Let them come home, the cattle that have wandered, whom Vayu hath delighted to attend on, Whose forms and figures are well known to Tvashtar. These cows let Savitar drive within this stable.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ह य॑न्तु प॒शवो॒ ये प॑रे॒युर्वा॒युर्येषां॑ सहचा॒रं जु॒जोष॑।  
-त्वष्टा॒ येषां॑ रूपधेयानि॒ वेदा॒स्मिन्तान्गो॒ष्ठे स॑वि॒ता नि य॑च्छतु ॥
+एह᳓ यन्तु पश᳓वो ये᳓ परेयु᳓र् वायु᳓र् ये᳓षां सहचारं᳓ जुजो᳓ष ।  
+त्व᳓ष्टा ये᳓षां रूपधेयानि वे᳓दास्मि᳓न् ता᳓न् गोष्ठे᳓ सविता᳓ नि᳓ यछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ jagrabha bheṣajam*. ⌊See Griffith's note.⌋
 Of all the three terrestrial realms the ground is verily the best. I from the skin that covers these gather a healing medicine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा यास्ति॒स्रः पृ॑थि॒वीस्तासां॑ ह॒ भूमि॑रुत्त॒मा।  
-तासा॒मधि॑ त्व॒चो अ॒हं भे॑ष॒जं समु॑ जग्रभम् ॥
+इमा᳓ या᳓स् तिस्रः᳓ पृथिवी᳓स् ता᳓सां ह भू᳓मिर् उत्तमा᳓ ।  
+ता᳓साम् अ᳓धि त्वचो᳓ अहं᳓ भेषजं᳓ स᳓म् उ जग्रभम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ uncalled-for. Ppp. reads *uvūcī* in **a**, and *ād vṛṣabho* in **b**.
 The Bull, what time thou followedst the way of Indra, summon- ed thee: Thence the Fiend-slayer, angered, took thy water and thy milk away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒नूचीन्द्र॒मैरात्त्वा॑ ऋष॒भो᳡ह्व॑यत्।  
-तस्मा॑त्ते वृत्र॒हा पयः॑ क्षी॒रं क्रु॒द्धो᳡ह॑रद्वशे ॥
+य᳓द् अनू᳓ची᳓न्द्रम् ऐ᳓र् आ᳓त् त्वा ऋषभो᳓ ऽह्वयत् ।  
+त᳓स्मात् ते वृत्रहा᳓ प᳓यः क्षीरं᳓ क्रुद्धो᳓ ऽहरद् वशे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

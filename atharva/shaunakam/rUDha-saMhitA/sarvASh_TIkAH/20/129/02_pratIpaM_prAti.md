@@ -8,9 +8,9 @@ title = "०२ प्रतीपं प्राति"
 These mares come springing forward to Pratipa Pratisutvana. (with previous verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑ती॒पं प्राति॑ सु॒त्वन॑म् ॥
+प्रतीपं᳓ प्रा᳓ति सुत्व᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

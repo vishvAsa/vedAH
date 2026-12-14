@@ -19,9 +19,9 @@ abhavat*. To read *abhavat*, again, fills out the 20 syllables.
 He became Chief Vratya. He held a bow, even that Bow of Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ए॑कव्रा॒त्यो᳡ऽभ॑व॒त्स धनु॒राद॑त्त॒ तदे॒वेन्द्र॑ध॒नुः ॥
+स᳓ एकव्रात्यो᳓ भवत् स᳓ ध᳓नुर् आ᳓दत्त त᳓द् एवे᳓न्द्रधनुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

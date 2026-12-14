@@ -22,10 +22,10 @@ hymn 113, as vs. 2 with 115.
 I have extracted from thy sides, I have extracted from thy heart, I have extracted from thy face the strength and splendour that were thine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॑ ददे व॒क्षणा॑भ्य॒ आ ते॒ऽहं हृद॑याद्ददे।  
-आ ते॒ मुख॑स्य॒ सङ्का॑शा॒त्सर्वं॑ ते॒ वर्च॒ आ द॑दे ॥
+आ᳓ ते ददे वक्ष᳓णाभ्य आ᳓ ते ऽहं᳓ हृ᳓दयाद् ददे ।  
+आ᳓ ते मु᳓खस्य स᳓ङ्काशात् स᳓र्वं ते व᳓र्च आ᳓ ददे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

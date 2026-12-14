@@ -21,10 +21,10 @@ to imply 11 + 10: 8 + 7 + 9 = 45 syllables, or a *bhurik triṣṭubh*.
 The five gold pieces, area light to light him, robes become armour to defend his body; He winneth Svarga as his home who giveth the Goat Panchaud- ana illumed with bountry.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्च॑ रु॒क्मा ज्योति॑रस्मै भवन्ति॒ वर्म॒ वासां॑सि त॒न्वे᳡ भवन्ति।  
-स्व॒र्गं लो॒कम॑श्नुते॒ यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+प᳓ञ्च रुक्मा᳓ ज्यो᳓तिर् अस्मै भवन्ति व᳓र्म वा᳓सांसि तन्वे᳙ भवन्ति ।  
+स्वर्गं᳓ लोक᳓म् अश्नुते यो᳙३ ऽजं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषम् द᳓दाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

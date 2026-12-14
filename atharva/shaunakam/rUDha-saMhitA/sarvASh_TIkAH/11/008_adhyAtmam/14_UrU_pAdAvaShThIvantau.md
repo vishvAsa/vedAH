@@ -20,10 +20,10 @@ in **b**. It also makes our 14 **c, d** and 15 **c, d** exchange places.
 The thighs, the knee-bones, and the feet, the head, the face, Land both the hands, The ribs, the nipples, and the sides--what I ishi hath constructed that?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒रू पादा॑वष्ठी॒वन्तौ॒ शिरो॒ हस्ता॒वथो॒ मुख॑म्।  
-पृ॒ष्टीर्ब॑र्जह्ये᳡ पा॒र्श्वे कस्तत्सम॑दधा॒दृषिः॑ ॥
+ऊरू᳓ पा᳓दाव् अष्ठीव᳓न्तौ शि᳓रो ह᳓स्ताव् अ᳓थो मु᳓खम् ।  
+पृष्टी᳓र् बर्जह्ये पार्श्वे᳓ क᳓स् त᳓त् स᳓म् अदधाद् ऋ᳓षिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

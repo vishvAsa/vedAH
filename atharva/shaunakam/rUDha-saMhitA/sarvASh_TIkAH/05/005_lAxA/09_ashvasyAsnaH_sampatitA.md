@@ -32,10 +32,10 @@ says *dviṣaḍbhir ādyaḥ* (i.e. twice six short of 60 verses).
 Issuing from the horse's blood away she glided to the trees. Become a winged water-brook, and come to us, Arundhati!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्व॑स्या॒स्नः संप॑तिता॒ सा वृ॒क्षाँ अ॒भि सि॑ष्यदे।  
-स॒रा प॑तत्रिणी भू॒त्वा सा न॒ एह्य॑रुन्धति ॥
+अ᳓श्वस्यास्नः᳓ सं᳓पतिता सा᳓ वृक्षाँ᳓ अभि᳓ सिष्यदे ।  
+सरा᳓ पतत्रिणी भूत्वा᳓ सा᳓ न ए᳓ह्य् अरुन्धति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

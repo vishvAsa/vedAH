@@ -21,10 +21,10 @@ This verse is little more intelligible than the preceding. Ppp. puts
 There is no fault in this, no reservation, none when it goes with friends in close alliance. We have laid down this vessel in perfection: the cooked mess shall re-enter him who cooked it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न किल्बि॑ष॒मत्र॒ नाधा॒रो अस्ति॒ न यन्मि॒त्रैः स॒मम॑मान॒ एति॑।  
-अनू॑नं॒ पात्रं॒ निहि॑तं न ए॒तत्प॒क्तारं॑ प॒क्वः पुन॒रा वि॑शाति ॥
+न᳓ कि᳓ल्बिषम् अ᳓त्र ना᳓धारो᳓ अ᳓स्ति न᳓ य᳓न् मित्रैः᳓ सम᳓ममान ए᳓ति ।  
+अ᳓नूनं पा᳓त्रं नि᳓हितं न एत᳓त् पक्ता᳓रं पक्वः᳓ पु᳓नर् आ᳓ विशाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

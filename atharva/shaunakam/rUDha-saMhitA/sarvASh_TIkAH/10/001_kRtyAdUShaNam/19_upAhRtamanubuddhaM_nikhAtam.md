@@ -22,10 +22,10 @@ of this verse as of 15.
 That tool of hatred, understood, made ready, stealthy and buried deep, have we discovered, Let that go back to whence it came, turn thither like a horse and kill the children of the sorcerer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒पाहृ॑त॒मनु॑बुद्धं॒ निखा॑तं॒ वैरं॑ त्सा॒र्यन्व॑विदाम॒ कर्त्र॑म्।  
-तदे॑तु॒ यत॒ आभृ॑तं॒ तत्राश्व॑ इव॒ वि व॑र्ततां॒ हन्तु॑ कृत्या॒कृतः॑ प्र॒जाम् ॥
+उपा᳓हृतम् अ᳓नुबुद्धं नि᳓खातं वै᳓रं त्सार्य् अ᳓न्व् अविदाम क᳓र्त्रम् ।  
+त᳓द् एतु य᳓त आ᳓भृतं त᳓त्रा᳓श्व इव वि᳓ वर्ततां ह᳓न्तु कृत्याकृ᳓तः प्रजा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

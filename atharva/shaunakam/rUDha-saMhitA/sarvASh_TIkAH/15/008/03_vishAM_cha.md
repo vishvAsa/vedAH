@@ -17,9 +17,9 @@ food-eating doth he become the dear abode who knoweth thus.
 He who possesses this knowledge becomes the dear home of the people, kinsmen, food and nourishment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒शां च॒ वै ससब॑न्धूनां॒ चान्न॑स्य चा॒न्नाद्य॑स्य च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ॥
+विशां᳓ च वै᳓ स᳓ स᳓बन्धूनां चा᳓न्नस्य चान्ना᳓द्यस्य च प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

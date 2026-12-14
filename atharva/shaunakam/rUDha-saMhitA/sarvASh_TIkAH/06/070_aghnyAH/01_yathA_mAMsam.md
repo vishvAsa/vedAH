@@ -20,11 +20,11 @@ numbered.⌋
 As wine associates with flesh, as dice attend the gaming-board, As an enamoured man's desire is firmly set upon a dame, So let thy heart and soul, O Cow, be firmly set upou thy calf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ मां॒सं यथा॒ सुरा॒ यथा॒क्षा अ॑धि॒देव॑ने।  
-यथा॑ पुं॒सो वृ॑षण्य॒त स्त्रि॒यां नि॑ह॒न्यते॒ मनः॑।  
-ए॒वा ते॑ अघ्न्ये॒ मनोऽधि॑ व॒त्से नि ह॑न्यताम् ॥
+य᳓था मांस᳓म् य᳓था सु᳓रा य᳓थाक्षा᳓ अधिदे᳓वने ।  
+य᳓था पुंसो᳓ वृषण्यत᳓ स्त्रियां᳓ निहन्य᳓ते म᳓नः ।  
+एवा᳓ ते अघ्न्ये म᳓नो᳓ ऽधि वत्से᳓ नि᳓ हन्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,9 +17,9 @@ ill-success. Of him now etc. etc.
 Whatever we have gained, etc. Let him not be freed from the noose of misery, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ग्राह्याः॑पाशा॒न्मा मो॑चि ॥
+स᳓ ग्रा᳓ह्याः पाशान् मा᳓ मोचि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

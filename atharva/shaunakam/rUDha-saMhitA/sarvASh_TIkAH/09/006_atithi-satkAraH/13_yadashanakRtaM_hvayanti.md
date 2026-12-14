@@ -18,9 +18,9 @@ Some of the mss. read *haviḥkṛ́tam*.
 When they call the man who prepares food they summon the preparer of oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑शन॒कृतं॒ ह्वय॑न्ति हवि॒ष्कृत॑मे॒व तद्ध्व॑यन्ति ॥
+य᳓द् अशनकृ᳓तं ह्व᳓यन्ति हविष्कृ᳓तम् एव᳓ त᳓द् ध्वयन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

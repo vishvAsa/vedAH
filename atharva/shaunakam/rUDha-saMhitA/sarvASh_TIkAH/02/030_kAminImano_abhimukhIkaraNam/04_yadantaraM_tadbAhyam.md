@@ -22,10 +22,10 @@ often elsewhere, 'of every sort and kind.' ⌊Ppp. reads *abāhyaṁ* for
 Let what is inward turn outside, let what is outward be within: Seize and possess, O Plant, the mind of maidens rich in every charm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदन्त॑रं॒ तद्बाह्यं॒ यद्बाह्यं॒ तदन्त॑रम्।  
-क॒न्या॑नां वि॒श्वरू॑पाणां॒ मनो॑ गृभायौषधे ॥
+य᳓द् अ᳓न्तरं त᳓द् बा᳓ह्यं य᳓द् बा᳓ह्यं त᳓द् अ᳓न्तरम् ।  
+कन्या᳙नां विश्व᳓रूपाणां म᳓नो गृभायौषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

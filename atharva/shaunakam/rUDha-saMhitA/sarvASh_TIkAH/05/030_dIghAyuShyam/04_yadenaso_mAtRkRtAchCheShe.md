@@ -19,10 +19,10 @@ mother or father': doubtless wrong.
 If thou art lying there because of mother's or of father's sin, I with my voice declare to thee thy freedom and release there- from.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदेन॑सो मा॒तृकृ॑ता॒च्छेषे॑ पि॒तृकृ॑ताच्च॒ यत्।  
-उ॑न्मोचनप्रमोच॒ने उ॒भे वा॒चा व॑दामि ते ॥
+य᳓त् ए᳓नसो मातृ᳓कृताच् छे᳓षे पितृ᳓कृताच् च य᳓त् ।  
+उन्मोचनप्रमोचने᳓ उभे᳓ वाचा᳓ वदामि ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

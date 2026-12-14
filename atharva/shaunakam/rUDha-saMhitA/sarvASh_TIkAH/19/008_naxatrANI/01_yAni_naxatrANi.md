@@ -21,10 +21,10 @@ the verse 46 syllables, with the Anukr.
 Benign to me be all those Lunar Mansions to which the Moon as he moves on doth honour. All that are in the sky, the air, the waters, on earth, on moun- tains, in the heavenly regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॒ नक्ष॑त्राणि दि॒व्य१॒॑न्तरि॑क्षे अ॒प्सु भूमौ॒ यानि॒ नगे॑षु दि॒क्षु।  
-प्र॑क॒ल्पयं॑श्च॒न्द्रमा॒ यान्येति॒ सर्वा॑णि॒ ममै॒तानि॑ शि॒वानि॑ सन्तु ॥
+या᳓नि न᳓क्षत्राणि दिव्य् अ᳙१न्त᳓रिक्षे अप्सु᳓ भू᳓मौ या᳓नि न᳓गेषु दिक्षु᳓ ।  
+प्रकल्प᳓यंश् चन्द्र᳓मा या᳓न्य् ए᳓ति स᳓र्वाणि म᳓मैता᳓नि शिवा᳓नि सन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

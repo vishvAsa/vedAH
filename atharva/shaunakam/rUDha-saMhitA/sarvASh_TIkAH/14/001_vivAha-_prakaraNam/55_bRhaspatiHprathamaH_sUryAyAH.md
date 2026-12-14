@@ -23,10 +23,10 @@ used together for the purpose.
 It was Brihaspati who first arranged the hair on Surya's head, And therefore, O ye Asvins, we adorn this woman for her lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पतिः॑प्रथ॒मः सू॒र्यायाः॑ शी॒र्षे केशाँ॑ अकल्पयत्।  
-तेने॒माम॑श्विना॒ नारीं॒ पत्ये॒सं शो॑भयामसि ॥
+बृ᳓हस्प᳓तिः प्रथमः᳓ सूर्या᳓याः शीर्षे᳓ के᳓शाँ अकल्पयत् ।  
+ते᳓नेमा᳓म् अश्विना ना᳓रीं प᳓त्ये सं᳓ शोभयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,10 +20,10 @@ The name in Ppp. is *virājas*. In TS., the name is
 Ye Gods who dwell within this westward region, whose name is Radiant, Water forms your arrows. Be kind, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्यां स्थ प्र॒तीच्यां॑ दि॒शि वै॑रा॒जा नाम॑ दे॒वास्तेषां॑ व॒ आप॒ इष॑वः।  
-ते नो॑ मृडत॒ ते नोऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ॥
+ये᳙३ ऽस्यां᳓ स्थ᳓ प्रती᳓च्यां दिशि᳓ वैराजा᳓ ना᳓म देवा᳓स् ते᳓षां व आ᳓प इ᳓षवः ।  
+ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

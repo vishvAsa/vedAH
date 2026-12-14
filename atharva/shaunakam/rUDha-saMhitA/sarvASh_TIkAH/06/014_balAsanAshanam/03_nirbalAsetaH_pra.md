@@ -24,10 +24,10 @@ contraction *iṭe ’va* in **c**.
 Begone, Consumption, hence away, like a young foal that runs. at speed. Then, not pernicious to our men, flee, yearly visitant like grass!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्बला॑से॒तः प्र प॑ताशु॒ङ्गः शि॑शु॒को य॑था।  
-अथो॒ इट॑ इव हाय॒नोऽप॑ द्रा॒ह्यवी॑रहा ॥
+नि᳓र् ब᳓लासेतः᳓ प्र᳓ पताशुङ्गः᳓ शिशुको᳓ यथा ।  
+अ᳓थो इ᳓त इव हायनो᳓ ऽप द्राह्य् अ᳓वीरहा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

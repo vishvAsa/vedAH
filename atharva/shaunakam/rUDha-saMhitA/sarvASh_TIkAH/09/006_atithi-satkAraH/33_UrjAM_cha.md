@@ -18,9 +18,9 @@ Ppp. reads *payas* instead of *sphātim*.
 And the vigour and prosperity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्जां च॒ वा ए॒ष स्फा॒तिं च॑ गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+ऊर्जां᳓ च वा᳓ एष᳓ स्फातिं᳓ च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

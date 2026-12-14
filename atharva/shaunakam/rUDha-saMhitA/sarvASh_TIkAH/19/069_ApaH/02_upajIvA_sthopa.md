@@ -16,9 +16,9 @@ title = "०२ उपजीवा स्थोप"
 Ye live dependent. I fain would live dependent. I fain would live my complete term of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑पजी॒वा स्थोप॑ जीव्यासं॒ सर्व॒मायु॑र्जीव्यासम् ॥
+उपजीवा᳓ स्थो᳓प जीव्यासं स᳓र्वम् आ᳓युर् जीव्यासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

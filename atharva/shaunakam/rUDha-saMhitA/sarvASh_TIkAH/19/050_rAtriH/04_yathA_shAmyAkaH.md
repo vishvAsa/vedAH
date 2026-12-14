@@ -28,10 +28,10 @@ Ppp.) agree with our *evā́*. The majority of mss. have at the end
 As millet hurried through the air before us is beheld no more. So cause the man to vanish, Night, who plans to do us injury.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ शा॒म्याकः॑ प्र॒पत॑न्नप॒वान्नानु॑वि॒द्यते॑।  
-ए॒वा रा॑त्रि॒ प्र पा॑तय॒ यो अ॒स्माँ अ॑भ्यघा॒यति॑ ॥
+य᳓था शाम्या᳓कः प्रप᳓तन्न् अपवा᳓न् ना᳓नुविद्य᳓ते ।  
+एवा᳓ रात्रि प्र᳓ पातय यो᳓ अस्माँ᳓ अभ्यघाय᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

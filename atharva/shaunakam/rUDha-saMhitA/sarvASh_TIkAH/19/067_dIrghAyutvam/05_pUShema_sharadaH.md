@@ -16,9 +16,9 @@ title = "०५ पूषेम शरदः"
 A hundred autumns may we thrive.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पूषे॑म श॒रदः॑ श॒तम् ॥
+पू᳓षेम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

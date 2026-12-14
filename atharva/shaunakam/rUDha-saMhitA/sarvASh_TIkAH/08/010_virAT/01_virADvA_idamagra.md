@@ -20,10 +20,9 @@ sarvam: yam eve ’dam bhaviṣyati na vayam iti.*
 Viraj at first was This. At birth all feared her; the thought, She will become this All, struck terror.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒राड्वा इ॒दमग्र॑ आसी॒त्तस्या॑ जा॒तायाः॒।  
-सर्व॑मबिभेदि॒यमे॒वेदं भ॑वि॒ष्यतीति॑ ॥
+विरा᳓ड् वा᳓ इद᳓म् अ᳓ग्र आसीत् त᳓स्या जाता᳓याः स᳓र्वम् अबिभेद् इय᳓म् एवे᳓दं᳓ भविष्य᳓ती᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,10 +8,10 @@ title = "०४ यमिमं त्वम्"
 Soon may the hound who hunts the boar seize him and bite him in the ear, O Indra, that Vrishakapi whom thou protectest as a friend. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमि॒मं त्वं वृ॒षाक॑पिं प्रि॒यमि॑न्द्राभि॒रक्ष॑सि।  
-श्वा न्व॑स्य जम्भिष॒दपि॒ कर्णे॑ वराह॒युर्विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+य᳓म् इमं᳓ त्वं᳓ वृषा᳓कपिं प्रिय᳓म् इन्द्राभिर᳓क्षसि ।  
+श्वा᳓ न्व् अ᳙स्य जम्भिषद् अ᳓पि क᳓र्णे वराहयु᳓र् वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

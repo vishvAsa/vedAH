@@ -20,10 +20,10 @@ the unusual resolution *-ya-am* at end of **a**.
 The spell that they have cast upon thine army or thy shafts and arms, Spell they have cast upon the drum, this I throw back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुः सेना॑यां॒ यां च॒क्रुरि॑ष्वायु॒धे।  
-दु॑न्दु॒भौ कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रुः᳓ से᳓नायां यां᳓ चक्रु᳓र् इष्वायुधे᳓ ।  
+दुन्दुभौ᳓ कृत्यां᳓ यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

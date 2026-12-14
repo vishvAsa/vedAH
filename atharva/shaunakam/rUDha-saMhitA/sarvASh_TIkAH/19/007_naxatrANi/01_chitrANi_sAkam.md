@@ -35,10 +35,10 @@ full *triṣṭubh*.
 The brilliant lights shining in heaven together, which through the world glide on with rapid motion. And Days, and Firmament with songs I worship, seeking the Twenty-eight-fold for its favour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चि॒त्राणि॑ सा॒कं दि॒वि रो॑च॒नानि॑ सरीसृ॒पाणि॒ भुव॑ने ज॒वानि॑।  
-तु॒र्मिशं॑ सुम॒तिमि॒च्छमा॑नो॒ अहा॑नि गी॒र्भिः स॑पर्यामि॒ नाक॑म् ॥
+चित्रा᳓णि साकं᳓ दिवि᳓ रोचना᳓नि सरीसृपा᳓णि भु᳓वने जवा᳓नि ।  
+तुर्मि᳓शं सुमति᳓म् इछ᳓मानो अ᳓हानि गीर्भिः᳓ सपर्यामि ना᳓कम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

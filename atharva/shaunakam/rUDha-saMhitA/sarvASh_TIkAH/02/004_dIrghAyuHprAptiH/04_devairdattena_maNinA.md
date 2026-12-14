@@ -19,10 +19,10 @@ first by *saṁcaraṇe*, and then by *saṁcaraṇapradeśe.*
 With Jangida that brings delight, Amulet given by the Gods, We in the conflict overcome Vishkandha and all Rakshasas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वैर्द॒त्तेन॑ म॒णिना॑ जङ्गि॒डेन॑ मयो॒भुवा॑।  
-विष्क॑न्धं॒ सर्वा॒ रक्षां॑सि व्याया॒मे स॑हामहे ॥
+देवै᳓र् दत्ते᳓न मणि᳓ना जङ्गिडे᳓न मयोभु᳓वा ।  
+वि᳓ष्कन्धं स᳓र्वा र᳓क्षांसि व्यायामे᳓ सहामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

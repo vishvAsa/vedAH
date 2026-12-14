@@ -19,10 +19,10 @@ sa damba vāyase tvat*. The comm. has *atho* in **d**.
 The human infant in the womb draws vital breath and sends it Lout: When thou, O Prana, quickenest the babe it springs anew to life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपा॑नति॒ प्राण॑ति॒ पुरु॑षो॒ गर्भे॑ अन्त॒रा।  
-य॒दा त्वं प्रा॑ण॒ जिन्व॒स्यथ॒ स जा॑यते॒ पुनः॑ ॥
+अ᳓पानति प्रा᳓णति पु᳓रुषो ग᳓र्भे अन्तरा᳓ ।  
+यदा᳓ त्वं᳓ प्राण जि᳓न्वस्य् अ᳓थ स᳓ जायते पु᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

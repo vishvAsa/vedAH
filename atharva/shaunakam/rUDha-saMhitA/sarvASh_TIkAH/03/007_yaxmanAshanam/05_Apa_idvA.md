@@ -20,10 +20,10 @@ more closely.
 Water, indeed, hath power to heal, Water drives malady away. May water--for it healeth all--free thee from permanent disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आप॒ इद्वा उ॑ भेष॒जीरापो॑ अमीव॒चात॑नीः।  
-आपो॒ विश्व॑स्य भेष॒जीस्तास्त्वा॑ मुञ्चन्तु क्षेत्रि॒यात् ॥
+आ᳓प इ᳓द् वा᳓ उ भेषजी᳓र् आ᳓पो अमीवचा᳓तनीः ।  
+आ᳓पो वि᳓श्वस्य भेषजी᳓स् ता᳓स् त्वा मुञ्चन्तु क्षेत्रिया᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

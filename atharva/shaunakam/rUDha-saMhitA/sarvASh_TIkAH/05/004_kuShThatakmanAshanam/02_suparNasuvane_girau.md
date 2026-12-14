@@ -21,10 +21,10 @@ iv. 9. 9 **b**. Ppp. begins with *suvarṇasavane*, and has for **c, d**
 Brought from the Snowy Mountain, born on the high hill where eagles breed, Men seek to buy thee when they hear: for Fever's Banisher they know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑पर्ण॒सुव॑ने गि॒रौ जा॒तं हि॒मव॑त॒स्परि॑।  
-धनै॑र॒भि श्रु॒त्वा य॑न्ति वि॒दुर्हि त॑क्म॒नाश॑नम् ॥
+सुपर्णसु᳓वने गिरौ᳓ जातं᳓ हिम᳓वतस् प᳓रि ।  
+ध᳓नैर् अभि᳓ श्रुत्वा᳓ यन्ति विदु᳓र् हि᳓ तक्मना᳓शनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

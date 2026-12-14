@@ -8,10 +8,10 @@ title = "१४ यः पर्वतान्व्यदधाद्यो"
 Thou who didst separate the clouds and penetrate the water- floods, To thee, great slayer of the foe, be glory, Indra, yea, to thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः पर्व॑ता॒न्व्य॑दधा॒द्यो अ॒पो व्य॑गाहथाः।  
-इन्द्रो॒ यो वृ॑त्र॒हान्म॒हं तस्मा॑दिन्द्र॒ नमो॑ऽस्तु ते ॥
+यः᳓ प᳓र्वतान् व्य᳙दधाद् यो᳓ अपो᳓ व्यगाहथाः ।  
+इ᳓न्द्रो यो᳓ वृत्रहा᳓न्महं᳓ त᳓स्माद् इन्द्र न᳓मो ऽस्तु ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,9 +18,9 @@ Kāuś. 18. 25. ⌊Cf. note to 3. 1.⌋
 I am the:centre of riches. Fain would I be the centre of mine equals.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाभि॑र॒हंर॑यी॒णां नाभिः॑ समा॒नानां॑ भूयासम् ॥
+ना᳓भिर् अहं᳓ रयीणां᳓ ना᳓भिः समाना᳓नां भूयासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

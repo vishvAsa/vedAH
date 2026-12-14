@@ -26,10 +26,10 @@ without rain."
 Some of thy words bode weal and some misfortune: thou scat- terest them all with friendly feeling. Deep within this three words are laid: among them one hath flown off even as the sound was uttered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वास्त॒ एका॒ अशि॑वास्त॒ एकाः॒ सर्वा॑ बिभर्षि सुमन॒स्यमा॑नः।  
-ति॒स्रो वाचो॒ निहि॑ता अ॒न्तर॒स्मिन्तासा॒मेका॒ वि प॑पा॒तानु॒ घोष॑म् ॥
+शिवा᳓स् त ए᳓का अ᳓शिवास् त ए᳓काः स᳓र्वा बिभर्षि सुमनस्य᳓मानः ।  
+तिस्रो᳓ वा᳓चो नि᳓हिता अन्त᳓र् अस्मि᳓न् ता᳓साम् ए᳓का वि᳓ पपाता᳓नु घो᳓षम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

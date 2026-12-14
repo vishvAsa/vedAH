@@ -18,10 +18,10 @@ earth, bearing all food, O dwelling, do not thou injure those accepting
 Rich in prosperity, rich in milk, founded and built upon the earth, Injure not thy receivers, House who holdest food of every sort!'
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊर्ज॑स्वती॒ पय॑स्वती पृथि॒व्यां निमि॑ता मि॒ता।  
-वि॑श्वा॒न्नं बिभ्र॑ती शाले॒ मा हिं॑सीः प्रतिगृह्ण॒तः ॥
+ऊ᳓र्जस्वती प᳓यस्वती पृथिव्यां᳓ नि᳓मिता मिता᳓ ।  
+विश्वान्नं᳓ बि᳓भ्रती शाले मा᳓ हिंसीः प्रतिगृह्णतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ holds *mucyā́tāi* to be a gloss.⌋
 Verily mighty is the net of mighty Sakra rich in wealth: Therewith press all the foemen down so that not one of them escape!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हद्धि जालं॑ बृह॒तः श॒क्रस्य॑ वा॒जिनी॑वतः।  
-तेन॒ शत्रू॑न॒भि सर्वा॒न्न्यु᳡ब्ज॒ यथा॒ न मुच्या॑तै कत॒मश्च॒नैषा॑म् ॥
+बृह᳓द् धि᳓ जा᳓लं बृहतः᳓ शक्र᳓स्य वाजि᳓नीवतः ।  
+ते᳓न श᳓त्रून् अभि᳓ स᳓र्वान् न्य् उ᳙ब्ज य᳓था न᳓ मु᳓च्यातै कतम᳓श् चनै᳓षाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

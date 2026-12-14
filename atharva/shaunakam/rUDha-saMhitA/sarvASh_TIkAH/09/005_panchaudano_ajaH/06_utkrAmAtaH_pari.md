@@ -23,10 +23,10 @@ sukṛtāṁ yatra lokaḥ;* our **d** is found (nearly) as its 8 **d**.
 Hence come thou forth, vexed by no pain or torment. Mount to the third heaven from the heated vessel. As fire out of the fire hast thou arisen. Conquer and win this lucid world of splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्क्रा॒मातः॒ परि॑ चे॒दत॑प्तस्त॒प्ताच्च॒रोरधि॒ नाकं॑ तृ॒तीय॑म्।  
-अ॒ग्नेर॒ग्निरधि॒ सं ब॑भूविथ॒ ज्योति॑ष्मन्तम॒भि लो॒कं ज॑यै॒तम् ॥
+उ᳓त् कामा᳓तः प᳓रि चेद् अ᳓तप्तस् तप्ता᳓च् चरो᳓र् अ᳓धि ना᳓कं तृती᳓यम् ।  
+अग्ने᳓र् अग्नि᳓र् अ᳓धि सं᳓ बभूविथ ज्यो᳓तिष्मन्तम् अभि᳓ लोकं᳓ जयैत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

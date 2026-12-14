@@ -22,10 +22,10 @@ connection; *asmín* is the only real help.
 Bestow thou life on him, O Jatavedas. Store him with future progeny, O Tvashtar. Send him, O Savitar, full growth of riches. Let this thy servant live a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑र॒स्मै धे॑हि जातवेदः प्र॒जां त्व॑ष्टरधि॒निधे॑ह्य॒स्मै।  
-रा॒यस्पोषं॑ सवित॒रा सु॑वा॒स्मै श॒तं जी॒वाति॑ श॒रद॒स्तवा॒यम् ॥
+आ᳓युर् अस्मै᳓ धेहि जातवेदः प्रजां᳓ त्वष्टर् अधिनि᳓धेहि अस्मै᳓ ।  
+राय᳓स् पो᳓षं सवितर् आ᳓ सुवास्मै᳓ शतं᳓ जीवा᳓ति शर᳓दस् त᳓वाय᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

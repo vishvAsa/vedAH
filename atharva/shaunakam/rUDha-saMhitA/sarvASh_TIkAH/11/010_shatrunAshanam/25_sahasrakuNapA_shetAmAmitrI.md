@@ -21,10 +21,10 @@ evidently sees in it the root *jā*. In **a** he has the strange reading
 Low let the hostile army lie, thousands of corpses, on the ground, Pierced through and rent to pieces where the deadly weapons clash in fight.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑कुणपा शेतामामि॒त्री सेना॑ सम॒रे व॒धाना॑म्।  
-विवि॑द्धा कक॒जाकृ॑ता ॥
+सह᳓स्रकुणपा शेताम् आमित्री᳓ से᳓ना समरे᳓ वधा᳓नाम् ।  
+वि᳓विद्धा ककजा᳓कृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -32,12 +32,12 @@ be Similar. Cf. also the accent of *sarvé* at xiii. 4. 21, and note.⌋
 He beside whom his bay steeds bear the Adityas, by whom as sacrifice go many knowing. The sole light shining spread through various places. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॑दि॒त्यान्ह॒रितः॑ सं॒वह॑न्ति॒ येन॑ य॒ज्ञेन॑ ब॒हवो॒ यन्ति॑ प्रजा॒नन्तः॑।  
-यदेकं॒ ज्योति॑र्बहु॒धा वि॒भाति॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+ये᳓नादित्या᳓न् हरि᳓तः सम्व᳓हन्ति ये᳓न यज्ञे᳓न बह᳓वो य᳓न्ति प्रजान᳓न्तः ।  
+य᳓द् ए᳓कं ज्यो᳓तिर् बहुधा᳓ विभा᳓ति ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

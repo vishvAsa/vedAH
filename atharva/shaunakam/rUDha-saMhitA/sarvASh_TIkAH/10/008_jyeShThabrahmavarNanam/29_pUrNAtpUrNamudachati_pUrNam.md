@@ -25,10 +25,10 @@ of the hymn is (as noted above) wanting in Ppp.
 Forth from the full he lifts the full, the full he sprinkles with the full. Now also may we know the source from which the stream is sprinkled round.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॒र्णात्पू॒र्णमुद॑चति पू॒र्णं पू॒र्णेन॑ सिच्यते।  
-उ॒तो तद॒द्य वि॑द्याम॒ यत॒स्तत्प॑रिषि॒च्यते॑ ॥
+पूर्णा᳓त् पूर्ण᳓म् उ᳓द् अचति पूर्णं᳓ पूर्णे᳓न सिच्यते ।  
+उतो᳓ त᳓द् अद्य᳓ विद्याम य᳓तस् त᳓त् परिषिच्य᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

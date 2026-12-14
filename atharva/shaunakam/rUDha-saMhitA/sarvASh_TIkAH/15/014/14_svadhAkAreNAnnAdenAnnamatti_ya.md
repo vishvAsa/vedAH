@@ -14,9 +14,9 @@ thus.
 He who hath this knowledge eats food with the exclamation Svadha as food-eater.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॑धाका॒रेणा॑न्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ॥
+स्वधाकारे᳓णान्नादे᳓ना᳓न्नम् अत्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

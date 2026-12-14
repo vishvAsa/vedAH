@@ -24,10 +24,10 @@ that his text reads *yayus*), and by *yāvayitā pṛthakkartā;* to
 Who with strong arms o'ercame his strong opponents, who broke and crushed the power of the demons, Who won the rivers and the kine in battle. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य उ॒ग्रीणा॑मु॒ग्रबा॑हुर्य॒युर्यो दा॑न॒वानां॒ बल॑मारु॒रोज॑।  
-येन॑ जि॒ताः सिन्ध॑वो॒ येन॒ गावः॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓ उग्री᳓णाम् उग्र᳓बाहुर् ययु᳓र् यो᳓ दानवा᳓नां ब᳓लम् आरुरो᳓ज ।  
+ये᳓न जिताः᳓ सि᳓न्धवो ये᳓न गा᳓वः स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

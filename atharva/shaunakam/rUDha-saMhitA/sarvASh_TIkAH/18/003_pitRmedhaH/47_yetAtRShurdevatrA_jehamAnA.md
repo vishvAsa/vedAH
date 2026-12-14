@@ -36,10 +36,10 @@ those noted under xiv. 2. 59: other cases at xix. 22. 9, 10; 38. 1
 Come to us, Agni, with the gracious Fathers who dwell in glow- ing light, the very Sages, Who thirsted mid the Gods, who hasten hither, oblation-winners, theme of singers' praises.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येता॑तृ॒षुर्दे॑व॒त्रा जेह॑माना होत्रा॒विदः॒ स्तोम॑तष्टासो अ॒र्कैः।  
-आग्ने॑ याहिस॒हस्रं॑ देवव॒न्दैः स॒त्यैः क॒विभि॒रृषि॑भिर्घर्म॒सद्भिः॑ ॥
+ये᳓ तातृषु᳓र् देवत्रा᳓ जे᳓हमाना होत्रावि᳓दः स्तो᳓मतष्टासो अर्कैः᳓ ।  
+आ᳓ग्ने याहि सह᳓स्रं देववन्दैः᳓ सत्यैः᳓ कवि᳓भिर् ऋ᳓षिभिर् घर्मस᳓द्भिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

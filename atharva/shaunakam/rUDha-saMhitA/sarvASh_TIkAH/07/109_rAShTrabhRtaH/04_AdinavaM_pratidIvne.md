@@ -26,10 +26,10 @@ its text. \*⌊In the Corrections to vol. ii., p. 535⁵, SPP. suggests
 Evil be mine opponent's luck! Sprinkle thou butter over us. Strike, as a tree with lightning flash, mine adversary in the game.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑दिन॒वं प्र॑ति॒दीव्ने॑ घृ॒तेना॒स्माँ अ॒भि क्ष॑र।  
-वृ॒क्षमि॑वा॒शन्या॑ जहि॒ यो अ॒स्मान्प्र॑ति॒दीव्य॑ति ॥
+आदिनवं᳓ प्रतिदी᳓व्ने घृते᳓नास्माँ᳓ अभि᳓ क्षर ।  
+वृक्ष᳓म् इवाश᳓न्या जहि यो᳓ अस्मा᳓न् प्रतिदी᳓व्यति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

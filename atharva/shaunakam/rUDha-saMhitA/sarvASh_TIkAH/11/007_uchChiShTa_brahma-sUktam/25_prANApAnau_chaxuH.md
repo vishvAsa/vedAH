@@ -19,10 +19,10 @@ verse, as noted above, is wanting in Ppp.
 Inbreath and outbreath, eye and ear, decay and freedom from decay, All the celestial Gods whose home is heaven sprang from the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑णापा॒नौ चक्षुः॒ श्रोत्र॒मक्षि॑तिश्च॒ क्षिति॑श्च॒ या।  
-उच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ॥
+प्राणापानौ᳓ च᳓क्षुः श्रो᳓त्रम् अ᳓क्षितिश् च क्षि᳓तिश् च या᳓ ।  
+उ᳓च्छिष्टाज् जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

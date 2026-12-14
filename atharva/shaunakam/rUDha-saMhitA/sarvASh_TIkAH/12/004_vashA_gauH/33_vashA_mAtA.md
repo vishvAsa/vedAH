@@ -20,10 +20,10 @@ Ludwig, by 'no restitution.' Ppp. combines *tasyā ”hur* in **c**.
 The Prince's mother is the Cow: so was it ordered from of old. She, when bestowed upon the priests, cannot be given back, they say.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा मा॒ता रा॑ज॒न्य᳡स्य॒ तथा॒ संभू॑तमग्र॒शः।  
-तस्या॑ आहु॒रन॑र्पणं॒ यद्ब्र॒ह्मभ्यः॑ प्रदी॒यते॑ ॥
+वशा᳓ माता᳓ राजन्य᳙स्य त᳓था सं᳓भूतम् अग्रशः᳓ ।  
+त᳓स्या आहुर् अ᳓नर्पणं य᳓द् ब्रह्म᳓भ्यः प्रदीय᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

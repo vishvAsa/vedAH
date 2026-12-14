@@ -18,10 +18,10 @@ gods defend thee here.
 Let not thy soul go thither, nor be lost to us: slight not the living, go not where the Fathers are. Let all the Gods retain thee here in safety.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा ते॒ मन॒स्तत्र॑ गा॒न्मा ति॒रो भू॒न्मा जी॒वेभ्यः॒ प्र म॑दो॒ मानु॑ गाः पि॒तॄन्।  
-विश्वे॑ दे॒वा अ॒भि र॑क्षन्तु त्वे॒ह ॥
+मा᳓ ते म᳓नस् त᳓त्र गान् मा᳓ तिरो᳓ भून् मा᳓ जीवे᳓भ्यः प्र᳓ मदो मा᳓नु गाः पितॄ᳓न् ।  
+वि᳓श्वे देवा᳓ अभि᳓ रक्षन्तु त्वेह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

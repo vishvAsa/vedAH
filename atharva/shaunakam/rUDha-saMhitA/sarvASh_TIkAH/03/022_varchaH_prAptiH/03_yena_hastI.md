@@ -31,10 +31,10 @@ Anukr. is mechanically correct ⌊52-2 = 50⌋ if we count 13 syllables in
 The strength wherewith the Elephant was dowered, that decks a King among the men, in waters, O Agni, even with that strength make thou me vigorous to-day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ ह॒स्ती वर्च॑सा संब॒भूव॒ येन॒ राजा॑ मनु॒ष्ये॑ष्व॒प्स्व१॒॑न्तः।  
-येन॑ दे॒वा दे॒वता॒मग्र॒ आय॒न्तेन॒ माम॒द्य वर्च॒साग्ने॑ वर्च॒स्विनं॑ कृणु ॥
+ये᳓न हस्ती᳓ व᳓र्चसा संबभू᳓व ये᳓न रा᳓जा मनुष्ये᳙स्व् अप्स्व् अ᳙१न्तः᳓ ।  
+ये᳓न देवा᳓ देव᳓ताम् अ᳓ग्र आ᳓यन् ते᳓न मा᳓म् अद्य᳓ व᳓र्चसा᳓ग्ने वर्चस्वि᳓नं कृणु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

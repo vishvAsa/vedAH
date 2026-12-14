@@ -20,10 +20,10 @@ in **b**, not heeding the corresponding deficiency in **c**.
 Brought forth in olden time, the everlasting, high over all that is was she, the Ancient. The mighty Goddess of the Morn, refulgent with one eye, looketh round with one that winketh,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षा स॒नत्नी॒ सन॑मे॒व जा॒तैषा पु॑रा॒णी परि॒ सर्वं॑ बभूव।  
-म॒ही दे॒व्यु१॒॑षसो॑ विभा॒ती सैके॑नैकेन मिष॒ता वि च॑ष्टे ॥
+एषा᳓ सन᳓त्नी स᳓नम् एव᳓ जातै᳓षा᳓ पुराणी᳓ प᳓रि स᳓र्वं बभूव ।  
+मही᳓ देव्य् उ᳙१ष᳓सो विभाती᳓ सै᳓केनैकेन मिषता᳓ वि᳓ चष्टे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

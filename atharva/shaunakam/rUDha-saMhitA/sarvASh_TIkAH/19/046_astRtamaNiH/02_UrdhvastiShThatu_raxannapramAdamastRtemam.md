@@ -33,10 +33,10 @@ apparently means us to scan thus: 11 + 4 + 11: 15 + 8 + 8 = 57.
 Erect, invincible, be this man's watchful keeper: let not the Panis or the sorcerers harm thee. Shake off thy foes as Indra scattered Dasyus: quell all enemies. Invincible, let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वस्ति॑ष्ठतु॒ रक्ष॒न्नप्र॑माद॒मस्तृ॑ते॒मं मा त्वा॑ दभन्प॒णयो॑ यातु॒धानाः॑।  
-इन्द्र॑ इव॒ दस्यू॒नव॑ धूनुष्व पृतन्य॒तः सर्वा॒ञ्छत्रू॒न्वि ष॑ह॒स्वास्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+ऊर्ध्व᳓स् तिष्ठतु र᳓क्षन्न् अ᳓प्रमादम् अ᳓स्तृतेम᳓म् मा᳓ त्वा दभन् पण᳓यो यातुधा᳓नाः ।  
+इ᳓न्द्र इव द᳓स्यून् अ᳓व धूनुष्व पृतन्यतः᳓ स᳓र्वां छ᳓त्रून् वि᳓ षहस्वा᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

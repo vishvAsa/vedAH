@@ -29,10 +29,10 @@ agreement, O Aśvins,
 do you two establish here among us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒ज्ञानं॑ नः॒ स्वेभिः॑ सं॒ज्ञान॒मर॑णेभिः।  
-सं॒ज्ञान॑मश्विना यु॒वमि॒हास्मासु॒ नि य॑च्छतम् ॥
+संज्ञा᳓नं नः स्वे᳓भिः संज्ञा᳓नम् अ᳓रणेभिः ।  
+संज्ञा᳓नम् अश्विना युव᳓म् इहा᳓स्मा᳓सु नि᳓ यछतम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

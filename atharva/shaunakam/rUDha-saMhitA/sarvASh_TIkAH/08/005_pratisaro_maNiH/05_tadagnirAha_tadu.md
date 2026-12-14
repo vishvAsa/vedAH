@@ -22,10 +22,10 @@ for *-rāis* in **d**. The first half-verse is found again below as xix.
 This Agni hath declared, Soma declared it, Brihaspati, and Savitar, and Indra. So may these Gods whom I have set before me oppose with saving charms and banish witchcraft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद॒ग्निरा॑ह॒ तदु॒ सोम॑ आह॒ बृह॒स्पतिः॑ सवि॒ता तदिन्द्रः॑।  
-ते मे॑ दे॒वाः पु॒रोहि॑ताः प्र॒तीचीः॑ कृ॒त्याः प्र॑तिस॒रैर॑जन्तु ॥
+त᳓द् अग्नि᳓र् आह त᳓द् उ सो᳓म आह बृ᳓हस्प᳓तिः सविता᳓ त᳓द् इ᳓न्द्रः ।  
+ते᳓ मे देवाः᳓ पुरो᳓हिताः प्रती᳓चीः कृत्याः᳓ प्रतिसरै᳓र् अजन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

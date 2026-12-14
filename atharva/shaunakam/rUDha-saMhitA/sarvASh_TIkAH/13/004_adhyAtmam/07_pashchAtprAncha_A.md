@@ -17,9 +17,9 @@ title = "०७ पश्चात्प्राञ्च आ"
 From west to east they bend their way: when he mounts up he shines afar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒श्चात्प्राञ्च॒ आ त॑न्वन्ति॒ यदु॒देति॒ वि भा॑सति ॥
+पश्चा᳓त् प्रा᳓ञ्च आ᳓ तन्वन्ति य᳓द् उदे᳓ति वि᳓ भासति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

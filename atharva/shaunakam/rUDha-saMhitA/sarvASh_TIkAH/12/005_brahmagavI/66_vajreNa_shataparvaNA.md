@@ -16,9 +16,9 @@ title = "६६ वज्रेण शतपर्वणा"
 With hundred-knotted thunderbolt, sharpened and edged with razor-blades,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वज्रे॑ण श॒तप॑र्वणा ती॒क्ष्णेन॑ क्षु॒रभृ॑ष्टिना ॥
+व᳓ज्रेण शत᳓पर्वणा तीक्ष्णे᳓न क्षुर᳓भृष्टिना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

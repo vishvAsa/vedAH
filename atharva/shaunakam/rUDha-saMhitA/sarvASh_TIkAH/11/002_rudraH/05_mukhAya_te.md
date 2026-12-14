@@ -19,10 +19,10 @@ Or 'to thy mouth,' instead of 'face.' The comm. paraphrases
 Homage, O Bhava, Lord of Beasts, unto thy face and all thine eyes, To skin, and hue, and aspect, and to thee when looked at from behind!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मुखा॑य ते पशुपते॒ यानि॒ चक्षूं॑षि ते भव।  
-त्व॒चे रू॒पाय॑ सं॒दृशे॑ प्रती॒चीना॑य ते॒ नमः॑ ॥
+मु᳓खाय ते पशुपते या᳓नि च᳓क्षूंषि ते भव ।  
+त्वचे᳓ रूपा᳓य संदृ᳓शे प्रतीची᳓नाय ते न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

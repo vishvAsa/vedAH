@@ -19,9 +19,9 @@ Ppp. reads instead *pūlyājām*.
 Terrible is she this Brahman's cow, and fearfully venomous, visibly witchcraft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सैषा भी॒मा ब्र॑ह्मग॒व्य१॒॑घवि॑षा सा॒क्षात्कृ॒त्या कूल्ब॑ज॒मावृ॑ता ॥
+सै᳓षा᳓ भीमा᳓ ब्रह्मगव्य् अ᳙१घ᳓विषा साक्षा᳓त् कृत्या᳓ कू᳓ल्बजम् आ᳓वृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

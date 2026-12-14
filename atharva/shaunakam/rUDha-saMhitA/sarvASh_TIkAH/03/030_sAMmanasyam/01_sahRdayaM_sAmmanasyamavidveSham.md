@@ -21,10 +21,10 @@ the meter. The comm. also reads the latter, and for the former
 Freedom from hate I bring to you, concord and unanimity. Love one another as the cow loveth the calf that she hath borne.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सहृ॑दयं सांमन॒स्यमवि॑द्वेषं कृणोमि वः।  
-अ॒न्यो अ॒न्यम॒भि ह॑र्यत व॒त्सं जा॒तमि॑वा॒घ्न्या ॥
+स᳓हृदयं सांमनस्य᳓म् अ᳓विद्वेषं कृणोमि वः ।  
+अन्यो᳓ अन्य᳓म् अभि᳓ हर्यत वत्सं᳓ जात᳓म् इवाघ्न्या᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

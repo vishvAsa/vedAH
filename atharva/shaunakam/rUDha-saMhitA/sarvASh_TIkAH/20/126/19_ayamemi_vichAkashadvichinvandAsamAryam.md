@@ -8,10 +8,10 @@ title = "१९ अयमेमि विचाकशद्विचिन्व
 Distinguishing the Dasa and the Arya, viewing all, I go. I look upon the wise, and drink the simple votary's Soma juice. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यमे॑मि वि॒चाक॑शद्विचि॒न्वन्दास॒मार्य॑म्।  
-पिबा॑मि पाक॒सुत्व॑नो॒ऽभि धीर॑मचाकशं॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+अय᳓म् एमि विचा᳓कशद् विचिन्व᳓न् दा᳓सम् आ᳓र्यम् ।  
+पि᳓बामि पाकसु᳓त्वनो ऽभि᳓ धी᳓रम् अचाकशं वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

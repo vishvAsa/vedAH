@@ -32,10 +32,10 @@ water in exhaling from the earth and coming back as rain.
 The evil sprang from earth; it mounts to heaven and spreads to vast extent. Reverted, shaking him with might, thence on its maker let it fall.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस॒द्भूम्याः॒ सम॑भव॒त्तद्यामे॑ति म॒हद्व्यचः॑।  
-तद्वै ततो॑ विधूपा॒यत्प्र॒त्यक्क॒र्तार॑मृच्छतु ॥
+अ᳓सद् भू᳓म्याः स᳓म् अभवत् त᳓द् या᳓म् एति मह᳓द् व्य᳓चः ।  
+त᳓द् वै᳓ त᳓तो विधूपाय᳓त् प्रत्य᳓क् कर्ता᳓रम् ऋछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

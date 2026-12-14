@@ -18,10 +18,10 @@ thence the priest (*brahmán*) called thee up; for he knew thy guidance
 When into Varuna's belly thou hadst found a passage for thy- self, The Brahman called thee thence, for he knew how to guide and lead thee forth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदु॒दरं॒ वरु॑ण॒स्यानु॒प्रावि॑शथा वशे।  
-तत॑स्त्वा ब्र॒ह्मोद॑ह्वय॒त्स हि ने॒त्रमवे॒त्तव॑ ॥
+य᳓द् उद᳓रं व᳓रुणस्या᳓नुप्रा᳓विशथा वशे ।  
+त᳓तस् त्वा ब्रह्मो᳓द् अह्वयत् स᳓ हि᳓ नेत्र᳓म् अ᳓वेत् त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

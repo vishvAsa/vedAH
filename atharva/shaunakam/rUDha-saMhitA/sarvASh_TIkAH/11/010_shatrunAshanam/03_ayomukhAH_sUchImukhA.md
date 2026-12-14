@@ -27,10 +27,10 @@ instrumentals.
 Let those with iron faces, with faces like needles or like combs, Flesh-eaters, rapid as the wind, cling closely to our foemen with Trishandhi for their thunderbolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अयो॑मुखाः सू॒चीमु॑खा॒ अथो॑ विकङ्क॒तीमु॑खाः।  
-क्र॒व्यादो॒ वात॑रंहस॒ आ स॑जन्त्व॒मित्रा॒न्वज्रे॑ण॒ त्रिष॑न्धिना ॥
+अ᳓योमुखाः सूची᳓मुखा अ᳓थो विकङ्कती᳓मुखाः ।  
+क्रव्या᳓दो वा᳓तरंहसः आ᳓ सजन्त्व् अमि᳓त्रान् व᳓ज्रेण त्रि᳓षन्धिना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

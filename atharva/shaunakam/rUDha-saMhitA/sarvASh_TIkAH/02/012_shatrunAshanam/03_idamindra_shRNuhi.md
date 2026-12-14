@@ -22,10 +22,10 @@ paraśunā.* ⌊An orderly *triṣṭubh* is got by adding *tvám* after
 Hear this my call, O Indra, Soma-drinker, as with a burning heart I oft invoke thee. I smite, as 'twere a tree felled with a hatchet, the man who marreth this my plan and purpose.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमि॑न्द्र शृणुहि सोमप॒ यत्त्वा॑ हृ॒दा शोच॑ता॒ जोह॑वीमि।  
-वृ॒श्चामि॒ तं कुलि॑शेनेव वृ॒क्षं यो अ॒स्माकं॒ मन॑ इ॒दं हि॒नस्ति॑ ॥
+इद᳓म् इन्द्र शृणुहि सोमप य᳓त् त्वा हृदा᳓ शो᳓चता जो᳓हवीमि ।  
+वृश्चा᳓मि तं᳓ कु᳓लिशेनेव वृक्षं᳓ यो᳓ अस्मा᳓कं म᳓न इदं᳓ हिन᳓स्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

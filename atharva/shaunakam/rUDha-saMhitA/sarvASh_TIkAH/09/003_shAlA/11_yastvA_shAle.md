@@ -19,10 +19,10 @@ Ppp. reads *pūrvas* for *śāle* in **a**.
 He who collected timber for the work and built thee up, O House, Made thee for coming progeny, Prajapati, the Lord Supreme.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॑ शाले निमि॒माय॑ संज॒भार॒ वन॒स्पती॑न्।  
-प्र॒जायै॑ चक्रे त्वा शाले परमे॒ष्ठी प्र॒जाप॑तिः ॥
+य᳓स् त्वा शाले निमिमा᳓य संजभा᳓र व᳓नस्प᳓तीन् ।  
+प्रजा᳓यै चक्रे त्वा शाले परमेष्ठी᳓ प्रजा᳓पतिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

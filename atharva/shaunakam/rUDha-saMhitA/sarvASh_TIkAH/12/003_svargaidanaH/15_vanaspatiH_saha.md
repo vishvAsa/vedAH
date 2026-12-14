@@ -23,10 +23,10 @@ Vāit. 10. 8 ⌊in the *paśubandha*⌋.
 Together with the Gods, banning Pis5chas and demons, hath Vanaspati come hither. He shall rise up and send his voice out loudly. May we win all the worlds with him to help us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वन॒स्पतिः॑ स॒ह दे॒वैर्न॒ आग॒न्रक्षः॑ पिशा॒चाँ अ॑प॒बाध॑मानः।  
-स उच्छ्र॑यातै॒ प्र व॑दाति॒ वाचं॒ तेन॑ लो॒काँ अ॒भि सर्वा॑ञ्जयेम ॥
+व᳓नस्प᳓तिः सह᳓ देवै᳓र् न आ᳓गन् र᳓क्षः पिशाचाँ᳓ अपबा᳓धमानः ।  
+स᳓ उ᳓च् छ्रयातै प्र᳓ वदाति वा᳓चं ते᳓न लोकाँ᳓ अभि᳓ स᳓र्वान् जयेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

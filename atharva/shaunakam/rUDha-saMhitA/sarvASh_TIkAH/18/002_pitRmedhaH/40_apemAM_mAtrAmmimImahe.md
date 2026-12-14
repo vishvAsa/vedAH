@@ -16,10 +16,10 @@ title = "४० अपेमां मात्राम्मिमीमहे
 This date we limit, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॒मां मात्रां॑मिमीमहे॒ यथाप॑रं॒ न मासा॑तै।  
-श॒ते श॒रत्सु॑ नो पु॒रा ॥
+अ᳓पेमां᳓ मा᳓त्रां मिमीमहे य᳓था᳓परं न᳓ मा᳓सातै ।  
+शते᳓ शर᳓त्सु नो पुरा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

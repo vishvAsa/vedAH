@@ -33,10 +33,10 @@ in 7 **c**.
 Favour us Mitra, Varuna, Vivasvan, and the Finisher, Portents on earth and in the air, and planets wandering in heaven!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ मि॒त्रः शं वरु॑णः॒ शं वि॒वस्वा॒ञ्छमन्त॑कः।  
-उ॒त्पाताः॒ पार्थि॑वा॒न्तरि॑क्षाः॒ शं नो॑ दि॒विच॑रा॒ ग्रहाः॑ ॥
+शं᳓ नो मित्रः᳓ शं᳓ व᳓रुणः शं᳓ विव᳓स्वां छ᳓म् अ᳓न्तकः ।  
+उत्पा᳓ताः पा᳓र्थिवान्त᳓रिक्षाः शं᳓ नो दिवि᳓चरा ग्र᳓हाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

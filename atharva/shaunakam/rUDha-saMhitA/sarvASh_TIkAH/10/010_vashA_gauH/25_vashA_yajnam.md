@@ -19,10 +19,10 @@ Ppp. reads *yajñam* instead of *sūryam* in **b**. All the mss. have
 The Cow hath welcomed sacrifice: the Cow hath held the Sun in place. Together with the prayer the mess of rice hath passed into the Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा य॒ज्ञं प्रत्य॑गृह्णाद्व॒शा सूर्य॑मधारयत्।  
-व॒शाया॑म॒न्तर॑विशदोद॒नो ब्र॒ह्मणा॑ स॒ह ॥
+वशा᳓ यज्ञं᳓ प्र᳓त्य् अगृह्णाद् वशा᳓ सू᳓र्यम् अधारयत् ।  
+वशा᳓याम् अन्त᳓र् अविशद् ओदनो᳓ ब्रह्म᳓णा सह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

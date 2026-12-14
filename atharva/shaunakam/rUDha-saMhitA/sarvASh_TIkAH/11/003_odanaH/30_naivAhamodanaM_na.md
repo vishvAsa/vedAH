@@ -16,9 +16,9 @@ title = "३० नैवाहमोदनं न"
 I indeed have not eaten the Odana, nor has the Odana eaten me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैवाहमो॑द॒नं न मामो॑द॒नः ॥
+नै᳓वा᳓ह᳓म् ओदनं᳓ न᳓ मा᳓म् ओदनः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>

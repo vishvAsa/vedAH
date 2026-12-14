@@ -40,10 +40,10 @@ from that, O Ādityas,
 release me through the cosmic order of the cosmic order!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दे॑वा देव॒हेड॑नं॒ देवा॑सश्चकृमा व॒यम्।  
-आदि॑त्या॒स्तस्मा॑न्नो यू॒यमृ॒तस्य॒र्तेन॑ मुञ्चत ॥
+य᳓द् देवा देवहे᳓दनं दे᳓वासश् चकृम वय᳓म् ।  
+आ᳓दित्यास् त᳓स्मान् नो युय᳓म् ऋत᳓स्य ऋते᳓न मुञ्चत ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

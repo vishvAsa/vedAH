@@ -28,10 +28,10 @@ reading *upa gā v-*.
 Live with the Life-Creators' life. Die not, live on to lengthened age. Live with the breath of men with souls. Submit not to the power of Death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑षायु॒ष्कृतां॑ जी॒वायु॑ष्माञ्जीव॒ मा मृ॑थाः।  
-प्रा॒णेना॑त्म॒न्वतां॑ जीव मा मृ॒त्योरुद॑गा॒ वश॑म् ॥
+आ᳓युषायुःकृ᳓तां जीवा᳓युष्मान् जीव मा᳓ मृथाः ।  
+प्राणे᳓नात्मन्व᳓ताम् जीव मा मृत्यो᳓र् उ᳓द् अगा व᳓शम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

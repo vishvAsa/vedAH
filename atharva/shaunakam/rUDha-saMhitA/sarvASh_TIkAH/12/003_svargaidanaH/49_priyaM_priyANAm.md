@@ -22,10 +22,10 @@ verse is used of 'the milch-cow etc.' north of the fire.
 To those we love may we do acts that please them. Away to darkness go all those who hate us! Cow, ox, and strength of every kind approach us! Thus let them banish death of human beings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रि॒यं प्रि॒याणां॑ कृणवाम॒ तम॒स्ते य॑न्तु यत॒मे द्वि॒षन्ति॑।  
-धे॒नुर॑न॒ड्वान्वयो॑वय आ॒यदे॒व पौरु॑षेय॒मप॑ मृ॒त्युं नु॑दन्तु ॥
+प्रियं᳓ प्रिया᳓णां कृणवाम त᳓मस् ते᳓ यन्तु यतमे᳓ द्विष᳓न्ति ।  
+धेनु᳓र् अनड्वा᳓न् व᳓योवय आय᳓द् एव᳓ पौ᳓रुषेयम् अ᳓प मृत्युं᳓ नुदन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

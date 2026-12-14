@@ -25,10 +25,10 @@ as *śatrubalāpahārakaṁ tejas*. To *dāivyena* in **d** he supplies
 Let not magicians mar your heat, your vital or diffusive breath. Brilliant and all-possessing Gods, run ye your course with God- like power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा वः॑ प्रा॒णं मा वो॑ऽपा॒नं मा हरो॑ मा॒यिनो॑ दभन्।  
-भ्रा॑जन्तो वि॒श्ववे॑दसो दे॒वा दैव्ये॑न धावत ॥
+मा᳓ वः प्राणं᳓ मा᳓ वो ऽपानं᳓ मा᳓ ह᳓रो मायि᳓नो दभन् ।  
+भ्राजन्तो विश्व᳓वेदसो देवा᳓ दै᳓व्येन धावत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

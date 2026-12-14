@@ -21,10 +21,10 @@ expect *pū́ruṣam* in **a**.
 This man let them deliver from Consumption which the Gods have sent. The father of these Herbs was Heaven, their mother Earth, the Sea their root.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्राय॑न्तामि॒मं पुरु॑षं॒ यक्ष्मा॑द्दे॒वेषि॑ता॒दधि॑।  
-यासां॒ द्यौष्पि॒ता पृ॑थि॒वी मा॒ता स॑मु॒द्रो मूलं॑ वी॒रुधां॑ ब॒भूव॑ ॥
+त्रा᳓यन्ताम् इमं᳓ पु᳓रुसं य᳓क्ष्माद् देवे᳓षिताद् अ᳓धि ।  
+या᳓साम् द्यौः᳓ पिता᳓ पृथिवी᳓ माता᳓ समुद्रो᳓ मू᳓लं वीरु᳓धां बभू᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

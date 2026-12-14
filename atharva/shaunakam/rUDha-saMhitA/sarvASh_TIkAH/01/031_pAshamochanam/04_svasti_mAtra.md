@@ -27,10 +27,10 @@ interpretations (taking it always, however, from *vid* and not from
 Well be it with our mother and our father, well be it with our cows, and beasts, and people. Ours be all happy fortune, grace, and favour. Long, very long may we behold the sunlight.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒स्ति मा॒त्र उ॒त पि॒त्रे नो॑ अस्तु स्व॒स्ति गोभ्यो॒ जग॑ते॒ पुरु॑षेभ्यः।  
-विश्व॑म्सुभू॒तम्सु॑वि॒दत्रं॑ नो अस्तु॒ ज्योगे॒व दृ॑शेम॒ सूर्य॑म् ॥
+स्वस्ति᳓ मात्र᳓ उत᳓ पित्रे᳓ नो अस्तु स्वस्ति᳓ गो᳓भ्यो ज᳓गते पु᳓रुषेभ्यः ।  
+वि᳓श्वम् सुभूत᳓म् सुविद᳓त्रं नो अस्तु ज्यो᳓ग् एव᳓ दृशेम सू᳓र्यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

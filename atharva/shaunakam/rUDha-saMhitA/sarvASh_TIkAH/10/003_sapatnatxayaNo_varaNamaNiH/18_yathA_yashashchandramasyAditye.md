@@ -19,11 +19,11 @@ reading at the end *mām*.
 As glory dwelleth in the Moon and in the Sun who vieweth men, So may the Charm, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ यश॑श्च॒न्द्रम॑स्यादि॒त्ये च॑ नृ॒चक्ष॑सि।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था य᳓शश् चन्द्र᳓मस्य् आदित्ये᳓ च नृच᳓क्षसि ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

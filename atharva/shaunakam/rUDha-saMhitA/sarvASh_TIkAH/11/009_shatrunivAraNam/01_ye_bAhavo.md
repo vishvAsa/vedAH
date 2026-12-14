@@ -25,11 +25,11 @@ mantrasāmarthyodbhāvitān*, or also as *sūryaraśmiprabhavā ulkādaya
 All arms and every arrow, all the power and might that bows possess, The warlike weapon, axes, swords, the plan and purpose in the heart, All this, O Arbudi, make thou visible to our enemies, and let them look on mist and fog.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये बा॒हवो॒ या इष॑वो॒ धन्व॑नां वी॒र्या᳡णि च।  
-अ॒सीन्प॑र॒शूनायु॑धं चित्ताकू॒तं च॒ यद्धृ॒दि।  
-सर्वं॒ तद॑र्बुदे॒ त्वम॒मित्रे॑भ्यो दृ॒शे कु॑रूदा॒रांश्च॒ प्र द॑र्शय ॥
+ये᳓ बाह᳓वो या᳓ इ᳓षवो ध᳓न्वनां वीर्या᳙णि च ।  
+असी᳓न् परशू᳓न् आ᳓युधं चित्ताकूतं᳓ च य᳓द् धृदि᳓ ।  
+स᳓र्वं त᳓द् अर्बुदे त्व᳓म् अमि᳓त्रेभ्यो दृशे᳓ कुरूदारां᳓श् च प्र᳓ दर्शय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

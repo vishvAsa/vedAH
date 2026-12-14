@@ -24,11 +24,11 @@ let earth make me free from rivals.
 May she, the Earth, whereon men sing and dance with varied shout and noise, Whereon men meet in battle, and the war-cry and the drum resound, May she drive off our foemen, may Prithivi rid me of my foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॒ गाय॑न्ति॒ नृत्य॑न्ति॒ भूम्यां॒ मर्त्या॒ व्यै᳡लबाः।  
-यु॒ध्यन्ते॒ यस्या॑माक्र॒न्दो यस्यां॒ वद॑ति दुन्दु॒भिः।  
-सा नो॒ भूमिः॒ प्र णु॑दतां स॒पत्ना॑नसप॒त्नं मा॑ पृथि॒वी कृ॑णोतु ॥
+य᳓स्यां गा᳓यन्ति नृ᳓त्यन्ति भू᳓म्यां म᳓र्त्या व्यै᳙लबाः ।  
+युध्य᳓न्ते य᳓स्याम् आक्रन्दो᳓ य᳓स्याम् व᳓दति दुन्दुभिः᳓ ।  
+सा᳓ नो भू᳓मिः प्र᳓ णुदतां सप᳓त्नान् असपत्नं᳓ मा पृथिवी᳓ कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

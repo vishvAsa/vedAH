@@ -22,10 +22,10 @@ upakakṣe bhavāḥ*.
 Pustules that rise upon the neck, Pustules upon the shoulder- joints, Pustules that, falling of themselves, spring up on every twofold limb:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ग्रैव्या॑ अप॒चितोऽथो॒ या उ॑पप॒क्ष्याः᳡।  
-वि॒जाम्नि॒ या अ॑प॒चितः॑ स्वयं॒स्रसः॑ ॥
+या᳓ ग्रै᳓व्या अपचि᳓तो᳓ ऽथो या᳓ उपपक्ष्याः᳙ ।  
+विजा᳓म्नि या᳓ अपचि᳓तः स्वयंस्र᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

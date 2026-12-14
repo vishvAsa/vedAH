@@ -21,10 +21,10 @@ end of **b**. Ppp. further has *rāyebhyas* at beginning of **c**, and
 We give thee over as a charge to Day and Night, in trust to both. Keep him for me from stingy fiends, from those who fain would feed on him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अह्ने॑ च त्वा॒ रात्र॑ये चो॒भाभ्यां॒ परि॑ दद्मसि।  
-अ॒राये॑भ्यो जिघ॒त्सुभ्य॑ इ॒मं मे॒ परि॑ रक्षत ॥
+अ᳓ह्ने च त्वा रा᳓त्रये चोभा᳓भ्यां प᳓रि दद्मसि ।  
+अरा᳓येभ्यो जिघत्सु᳓भ्य इमं᳓ मे प᳓रि रक्षत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

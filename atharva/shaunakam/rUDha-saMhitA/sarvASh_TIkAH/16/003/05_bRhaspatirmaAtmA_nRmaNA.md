@@ -16,9 +16,9 @@ title = "०५ बृहस्पतिर्मआत्मा नृमणा
 Brihaspati is my soul, he who is called the Friend of man, dear to my heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॑र्मआ॒त्मा नृ॒मणा॒ नाम॒ हृद्यः॑ ॥
+बृ᳓हस्प᳓तिर् म आत्मा᳓ नृम᳓णा ना᳓म हृ᳓द्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

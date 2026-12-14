@@ -21,10 +21,10 @@ either place of the deficient syllable in **a**. Ppp. reads here, for
 Guard against ill of varied kind is Varana this heavenly Plant. The Gods have stayed and driven off Consumption which had seized this man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॑र॒णो वा॑रयाता अ॒यं दे॒वो वन॒स्पतिः॑।  
-यक्ष्मो॒ यो अ॒स्मिन्नावि॑ष्ट॒स्तमु॑ दे॒वा अ॑वीवरन् ॥
+वरणो᳓ वारयाता अयं᳓ देवो᳓ व᳓नस्प᳓तिः ।  
+य᳓क्ष्मो यो᳓ अस्मि᳓न्न् आ᳓विष्टस् त᳓म् उ देवा᳓ अवीवरन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

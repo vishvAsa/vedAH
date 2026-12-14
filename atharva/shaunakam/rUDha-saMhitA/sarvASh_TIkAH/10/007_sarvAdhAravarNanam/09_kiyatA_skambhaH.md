@@ -19,10 +19,10 @@ The Anukr. again passes without notice the redundant syllable in **c**.
 How far within the past hath Skambha entered? How much of him hath reached into the future? That one part which he set in thousand places,--how far did Skambha penetrate within it?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-किय॑ता स्क॒म्भः प्र वि॑वेश भू॒तं किय॑द्भवि॒ष्यद॒न्वाश॑येऽस्य।  
-एकं॒ यदङ्ग॒मकृ॑णोत्सहस्र॒धा किय॑ता स्क॒म्भः प्र वि॑वेश॒ तत्र॑ ॥
+कि᳓यता स्कम्भः᳓ प्र᳓ विवेश भूत᳓म् कि᳓यद् भविष्य᳓द् अन्वा᳓शये ऽस्य ।  
+ए᳓कं य᳓द् अ᳓ङ्गम् अ᳓कृणोत् सहस्रधा᳓ कि᳓यता स्कम्भः᳓ प्र᳓ विवेश त᳓त्र ॥
 </details>
 
 <details><summary>पदपाठः</summary>

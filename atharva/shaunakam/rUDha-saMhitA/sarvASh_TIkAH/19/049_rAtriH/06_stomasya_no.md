@@ -22,10 +22,10 @@ with one syllable wanting in **c**.
 Even as a King, O splendid Night, thou takest pleasure in our hymn. May we through Mornings as they flush have all our good men, round us, and become possessors of all wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तोम॑स्य नो विभावरि॒ रात्रि॒ राजे॑व जोषसे।  
-असा॑म॒ सर्व॑वीरा॒ भवा॑म॒ सर्व॑वेदसो व्यु॒च्छन्ती॒रनू॒षसः॑ ॥
+स्तो᳓मस्य नो विभावरि रा᳓त्रि रा᳓जेव जोषसे ।  
+अ᳓साम स᳓र्ववीरा भ᳓वाम स᳓र्ववेदसो व्युछ᳓न्तीर् अ᳓नूष᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

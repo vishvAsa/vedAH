@@ -29,10 +29,10 @@ kṛd bheṣatodanaḥ*.
 Their station, as of those who rest when weary, is in midmost air: The base whereon this world is built, the sages know or know it not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्ष आसां॒ स्थाम॑ श्रान्त॒सदा॑मिव।  
-आ॒स्थान॑म॒स्य भू॒तस्य॑ वि॒दुष्टद्वे॒धसो॒ न वा॑ ॥
+अन्त᳓रिक्ष आसां स्था᳓म श्रान्तस᳓दाम् इव ।  
+आस्था᳓नम् अस्य᳓ भूत᳓स्य विदु᳓ष् ट᳓द् वेध᳓सो न᳓ वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

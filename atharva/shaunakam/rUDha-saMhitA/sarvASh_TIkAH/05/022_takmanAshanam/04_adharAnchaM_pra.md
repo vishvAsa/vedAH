@@ -22,10 +22,10 @@ reading *kṛtvāya*.
 When I have paid obeisance to Fever I send him downward forth. So let Sakambhara's boxer go again to the Mahavrishas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ध॒राञ्चं॒ प्र हि॑णो॒मि नमः॑ कृ॒त्वा त॒क्मने॑।  
-श॑कम्भ॒रस्य॑ मुष्टि॒हा पुन॑रेतु महावृ॒षान् ॥
+अधरा᳓ञ्चम् प्र᳓ हिणोमि᳓ न᳓मः कृत्वा᳓ तक्म᳓ने ।  
+शकम्भर᳓स्य मुष्टिहा᳓ पु᳓नर् एतु महावृषा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

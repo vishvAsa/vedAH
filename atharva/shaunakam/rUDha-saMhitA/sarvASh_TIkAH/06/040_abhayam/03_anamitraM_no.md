@@ -23,10 +23,10 @@ with *me adharā́g* in **a**, *udák kṛdhi* in **b**, and *paścā́n me* in
 Make thou us free from enemies both from below and from above. O Indra, give us perfect peace, peace from behind and from be- fore.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नमि॒त्रं नो॑ अध॒राद॑नमि॒त्रं न॑ उत्त॒रात्।  
-इन्द्रा॑नमि॒त्रं नः॑ प॒श्चाद॑नमि॒त्रं पु॒रस्कृ॑धि ॥
+अनमित्रं᳓ नो अधरा᳓द् अनमित्रं᳓ न उत्तरा᳓त् ।  
+इ᳓न्द्रानमित्रं᳓ नः पश्चा᳓द् अनमित्रं᳓ पुर᳓स् कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

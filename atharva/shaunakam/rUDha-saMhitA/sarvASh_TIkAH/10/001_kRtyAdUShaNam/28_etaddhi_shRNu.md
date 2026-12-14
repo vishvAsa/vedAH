@@ -18,10 +18,10 @@ Ppp. reads at the end *punaḥ* for *prati*.
 Hearken to this my word; then go thither away whence thou hast come; to him who made thee go thou back.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्धि शृ॒णु मे॒ वचोऽथे॑हि॒ यत॑ ए॒यथ॑।  
-यस्त्वा॑ च॒कार॒ तं प्रति॑ ॥
+एत᳓द् धि᳓ शृणु᳓ मे व᳓चो᳓ ऽथेहि य᳓त एय᳓थ ।  
+य᳓स् त्वा चका᳓र तं᳓ प्र᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

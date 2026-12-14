@@ -20,10 +20,10 @@ Ppp. has *atho puruṣareṣiṇaḥ* for **b**, and this time *viśvadavyas* in
 Flesh-eating Agni is appeased, appeased is he who hurteth men. Now him who burneth every thing, the Flesh-consumer, have I stilled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शा॒न्तो अ॒ग्निः क्र॒व्याच्छा॒न्तः पु॑रुष॒रेष॑णः।  
-अथो॒ यो वि॑श्वदा॒व्य॑१स्तं क्र॒व्याद॑मशीशमम् ॥
+शान्तो᳓ अग्निः᳓ क्रव्या᳓च् छान्तः᳓ पुरुषरे᳓षणः ।  
+अ᳓थो यो᳓ विश्वदाव्य᳙१स् तं᳓ क्रव्या᳓दम् अशीशमम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

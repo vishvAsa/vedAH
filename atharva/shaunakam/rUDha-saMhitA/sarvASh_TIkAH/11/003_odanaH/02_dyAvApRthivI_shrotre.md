@@ -17,9 +17,9 @@ seers the breaths-and-expirations.
 Heaven and Earth are the ears, the Sun and Moon are the eyes, the seven Rishis are the vital airs inhaled and exhaled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यावा॑पृथि॒वी श्रो॒त्रे सू॑र्याचन्द्र॒मसा॒वक्षि॑णी सप्तऋ॒षयः॑ प्राणापा॒नाः ॥
+द्या᳓वापृथिवी᳓ श्रोत्रे᳓ सूर्याचन्द्रम᳓साव् अ᳓क्षिणी सप्तऋष᳓यः प्राणापानाः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>

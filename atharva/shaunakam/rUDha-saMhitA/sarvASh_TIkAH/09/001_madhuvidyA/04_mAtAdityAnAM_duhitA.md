@@ -24,10 +24,10 @@ b**⌋. The Anukr. does not heed the redundant syllable in **c**. ⌊Correct
 Daughter of Vasus, mother of Adityas, centre of Amrit breath of living creatures. The Honey-whip, gold-coloured, dropping fatness, moves as a mighty embryo 'mid mortals.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा॒तादि॒त्यानां॑ दुहि॒ता वसू॑नां प्रा॒णः प्र॒जाना॑म॒मृत॑स्य॒ नाभिः॑।  
-हिर॑ण्यवर्णा मधुक॒शा घृ॒ताची॑ म॒हान्भर्ग॑श्चरति॒ मर्त्ये॑षु ॥
+माता᳓दित्या᳓नां दुहिता᳓ व᳓सूनां प्राणः᳓ प्रजा᳓नाम् अमृ᳓तस्य ना᳓भिः ।  
+हि᳓रण्यवर्णा मधुकशा᳓ घृता᳓ची महा᳓न् भ᳓र्गश् चरति म᳓र्त्येषु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

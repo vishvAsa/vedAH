@@ -19,9 +19,9 @@ read *brahmáṇe*. ⌊As to the meaning, see introduction, p. 932, ¶2.⌋
 Hail to Brahma!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॒ह्मणे॒ स्वाहा॑ ॥
+ब्रह्म᳓णे स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

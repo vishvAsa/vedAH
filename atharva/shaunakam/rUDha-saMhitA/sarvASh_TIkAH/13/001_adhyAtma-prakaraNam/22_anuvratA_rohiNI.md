@@ -36,10 +36,10 @@ by her may we victors in all battles.
 Golden, refulgent, lofty is the Lady, Rohini, Rohita's devoted Consort. Through her may we win various spoil and booty, through her be conquerors in every battle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑व्रता॒ रोहि॑णी॒ रोहि॑तस्य सू॒रिः सु॒वर्णा॑ बृह॒ती सु॒वर्चाः॑।  
-तया॒ वाजा॑न्वि॒श्वरू॑पां जयेम॒ तया॒ विश्वाः॒ पृत॑ना अ॒भि ष्या॑म ॥
+अ᳓नुव्रता रो᳓हिणी रो᳓हितस्य सूरिः᳓ सुव᳓र्णा बृहती᳓ सुव᳓र्चाः ।  
+त᳓या वा᳓जान् विश्व᳓रूपां जयेम त᳓या वि᳓श्वाः पृ᳓तना अभि᳓ ष्याम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

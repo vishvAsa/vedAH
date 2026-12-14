@@ -39,10 +39,10 @@ de l'histoire des religions*, xxxix. 26.⌋
 If thou be fiery glow, or inflammation, or if thy birthplace call for chips of fuel, Rack is thy name, God of the sickly yellow! O Fever, yielding to our prayer avoid us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्य॒र्चिर्यदि॒ वासि॑ शो॒चिः श॑कल्ये॒षि यदि॑ वा ते ज॒नित्र॑म्।  
-ह्रूडु॒र्नामा॑सि हरितस्य देव॒ स नः॑ संवि॒द्वान्परि॑ वृङ्ग्धि तक्मन् ॥
+य᳓द्य् अर्चि᳓र् य᳓दि वा᳓सि शोचिः᳓ शकल्येषि᳓ य᳓दि वा ते जनि᳓त्रम् ।  
+ह्रू᳓डुर् ना᳓मासि हरितस्य देव स᳓ नः संविद्वा᳓न् प᳓रि वृङ्ग्धि तक्मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

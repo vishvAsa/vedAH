@@ -23,10 +23,10 @@ have at the end *-vahāṁ*. Ppp. reads for **b** *mānavāiḥ pañca gṛṣ�
 All the five regions of the heavens, all the five races of man- kind, As after rain the stream brings drift, let them bring increase hitherward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा याः पञ्च॑ प्र॒दिशो॑ मान॒वीः पञ्च॑ कृ॒ष्टयः॑।  
-वृ॒ष्टे शापं॑ न॒दीरि॑वे॒ह स्फा॒तिं स॒माव॑हान् ॥
+इमा᳓ याः᳓ प᳓ञ्च प्रदि᳓शो मानवीः᳓ प᳓ञ्च कृष्ट᳓यः ।  
+वृष्टे᳓ शा᳓पं नदी᳓र् इवेह᳓ स्फातिं᳓ समा᳓वहान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

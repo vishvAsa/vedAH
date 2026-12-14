@@ -23,11 +23,11 @@ properly as 5 × 8 and 34; but pāda **a** may be read as 6⌋.
 Be thou most gracious unto us, Indra, with favourable aid, Rising to heaven's third sphere, invoked with song to quaff the Soma juice, loving thy home to make us blest. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं न॑इन्द्रो॒तिभिः॑ शि॒वाभिः॒ शन्त॑मो भव।  
-आ॒रोहं॑स्त्रिदि॒वं दि॒वो गृ॑णा॒नःसोम॑पीतये प्रि॒यधा॑मा स्व॒स्तये॒ तवेद्वि॑ष्णो बहु॒धा वी॒र्या᳡णि।  
-त्वं नः॑पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+त्वं᳓ न इन्द्रोति᳓भिः शिवा᳓भिः शं᳓तमो भव ।  
+आरो᳓हंस् त्रिदिवं᳓ दिवो᳓ गृणानः᳓ सो᳓मपीतये प्रिय᳓धामा स्वस्त᳓ये त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙नि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ count.
 We draw about us both the arms of Indra, our deliverer. May they protect us thoroughly. O Savitar, thou God, O royal Soma, make thou me pious- minded for my welfare.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ दद्म॒ इन्द्र॑स्य बा॒हू स॑म॒न्तं त्रा॒तुस्त्राय॑तां नः।  
-देव॑ सवितः॒ सोम॑ राजन्सु॒मन॑सं मा कृणु स्व॒स्तये॑ ॥
+प᳓रि दद्म इ᳓न्द्रस्य बाहू᳓ समन्तं᳓ त्रातु᳓स् त्रा᳓यतां नः ।  
+दे᳓व सवितः सो᳓म राजन्त् सुम᳓नसं मा कृणु स्वस्त᳓ये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

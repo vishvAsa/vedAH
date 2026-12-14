@@ -18,10 +18,10 @@ Ppp. combines at the end *vātā ”hitaḥ*.
 The Residue of Sacrifice holdeth Earth, Heaven, and all that is: The Residue of Sacrifice holdeth sea, waters, Moon, and Wind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उच्छि॑ष्टे॒ द्यावा॑पृथि॒वी विश्वं॑ भू॒तं स॒माहि॑तम्।  
-आपः॑ समु॒द्र उच्छि॑ष्टे च॒न्द्रमा॒ वात॒ आहि॑तः ॥
+उ᳓च्छिष्टे द्या᳓वापृथिवी᳓ वि᳓श्वं भूतं᳓ समा᳓हितम् ।  
+आ᳓पः समुद्र᳓ उ᳓च्छिष्टे चन्द्र᳓मा वा᳓त आ᳓हितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,10 +46,10 @@ misplaced: see p. 1016.⌋
 Depart ye two: wipe ye away whatever omens of evil fortune here have told you. Go from this man, both Steers, to him who wills it: ye are my joys here by the giver's Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ प्रच्य॑वेथा॒मप॒ तन्मृ॑जेथां॒ यद्वा॑मभि॒भा अत्रो॒चुः।  
-अ॒स्मादेत॑म॒घ्न्यौतद्वशी॑यो दा॒तुः पि॒तृष्वि॒हभो॑जनौ॒ मम॑ ॥
+आ᳓ प्र᳓ च्यवेथाम् अ᳓प त᳓न् मृजेथां य᳓द् वाम् अभिभा᳓ अ᳓त्रोचुः᳓ ।  
+अस्मा᳓द् ए᳓तम् अघ्न्यौ᳓ त᳓द् व᳓शीयो दातुः᳓ पितृ᳓ष्व् इह᳓भोजनौ म᳓म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

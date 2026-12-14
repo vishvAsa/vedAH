@@ -21,10 +21,10 @@ three *jāgata* pādas (12 + 12: 11) at *Ind. Stud.* viii. 243⌋.
 Afar let her depart: away we drive her whom, made with hands, all-beautiful, Skilled men prepare and fashion like a bride amid her nuptial train.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां क॒ल्पय॑न्ति वह॒तौ व॒धूमि॑व वि॒श्वरू॑पां॒ हस्त॑कृतां चिकि॒त्सवः॑।  
-सारादे॒त्वप॑ नुदाम एनाम् ॥
+यां᳓ कल्प᳓यन्ति वहतौ᳓ वधू᳓म् इव विश्व᳓रूपां ह᳓स्तकृतां चिकित्स᳓वः ।  
+सा᳓रा᳓द् एत्व् अ᳓प नुदाम एनाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

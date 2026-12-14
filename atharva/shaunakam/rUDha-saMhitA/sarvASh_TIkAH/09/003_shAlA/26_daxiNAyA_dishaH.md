@@ -16,9 +16,9 @@ title = "२६ दक्षिणाया दिशः"
 Now from the south side of the house, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दक्षि॑णाया दि॒शः शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्ये᳡भ्यः ॥
+द᳓क्षिणाया दिशः᳓ शा᳓लाया न᳓मो महिम्ने᳓ स्वा᳓हा देवे᳓भ्यः स्वाह्ये᳙भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

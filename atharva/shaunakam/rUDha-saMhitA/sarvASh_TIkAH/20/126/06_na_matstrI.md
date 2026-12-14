@@ -8,10 +8,10 @@ title = "०६ न मत्स्त्री"
 No dame hath ampler charms than I, or greater wealth of love's delights. None with more ardour offers all her beauty to her lord's embrace. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न मत्स्त्री सु॑भ॒सत्त॑रा॒ न सु॒याशु॑तरा भुवत्।  
-न मत्प्रति॑च्यवीयसी॒ न सक्थ्युद्य॑मीयसी॒ विश्व॑स्मादिन्द्र॒ उत्त॑रः ॥
+न᳓ म᳓त् स्त्री᳓ सुभस᳓त्तरा न᳓ सुया᳓शुतरा भुवत् ।  
+न᳓ म᳓त् प्र᳓तिच्यवीयसी न᳓ स᳓क्थ्य् उ᳓द्यमीयसी वि᳓श्वस्माद् इन्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

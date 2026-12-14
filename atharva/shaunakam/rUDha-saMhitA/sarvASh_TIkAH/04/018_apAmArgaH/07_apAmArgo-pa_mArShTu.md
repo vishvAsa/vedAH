@@ -20,10 +20,10 @@ tatsakāśāt*).
 Let Apamarga sweep away chronic disease and every curse, Sweep sorceresses clean away, and all malignant stingy hags.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पामा॒र्गोऽप॑ मार्ष्टु क्षेत्रि॒यं श॒पथ॑श्च॒ यः।  
-अपाह॑ यातुधा॒नीरप॒ सर्वा॑ अरा॒य्यः॑ ॥
+अपामार्गो᳓ ऽप मार्ष्टु क्षेत्रियं᳓ शप᳓थश् च यः᳓ ।  
+अ᳓पा᳓ह यातुधानी᳓र् अ᳓प स᳓र्वा अराय्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

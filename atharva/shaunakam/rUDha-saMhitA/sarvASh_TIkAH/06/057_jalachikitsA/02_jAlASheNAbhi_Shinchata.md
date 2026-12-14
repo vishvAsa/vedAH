@@ -22,10 +22,10 @@ urine to be intended by *jalāṣa* ⌊See Bloomfield, AJP. xii. 425⌋.
 Besprinkle it with anodyne, bedew it with relieving balm: Strong, soothing is the medicine: bless us therewith that we may live.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जा॑ला॒षेणा॒भि षि॑ञ्चत जाला॒षेणोप॑ सिञ्चत।  
-जा॑ला॒षमु॒ग्रं भे॑ष॒जं तेन॑ नो मृड जी॒वसे॑ ॥
+जालाषे᳓णाभि᳓ षिञ्चत जालाषे᳓णो᳓प सिञ्चत ।  
+जालाष᳓म् उग्रं᳓ भेषजं᳓ ते᳓न नो मृड जीव᳓से ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ under the heaven": none of these suits the other occurrence.
 A Pen wherein to dwell at ease, abundance and prosperity, Whate'er is called the birth of day, all this do we bestow on you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वो॑ गो॒ष्ठेन॑ सु॒षदा॒ सं र॒य्या सं सुभू॑त्या।  
-अह॑र्जातस्य॒ यन्नाम॒ तेना॑ वः॒ सं सृ॑जामसि ॥
+सं᳓ वो गोष्ठे᳓न सुष᳓दा सं᳓ रय्या᳓ सं᳓ सु᳓भूत्या ।  
+अ᳓हर्जातस्य य᳓न् ना᳓म ते᳓ना वः सं᳓ सृजामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

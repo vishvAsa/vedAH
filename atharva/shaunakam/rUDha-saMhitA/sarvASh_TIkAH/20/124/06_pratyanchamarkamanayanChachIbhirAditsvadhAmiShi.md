@@ -8,10 +8,10 @@ title = "०६ प्रत्यञ्चमर्कमनयञ्छची�
 Brought the Sun hitherward with mighty powers, and looked about them on their vigorous Godhead. With this may we obtain strength God-appointed, and joy with brave sons through a hundred winters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्यञ्च॑म॒र्कम॑नय॒ञ्छची॑भि॒रादित्स्व॒धामि॑षि॒रां पर्य॑पश्यन्।  
-अ॒या वाजं॑ दे॒वहि॑तं सनेम॒ मदे॑म श॒तहि॑माः सु॒वीराः॑ ॥
+प्रत्य᳓ञ्चम् अर्क᳓म् अनयं छ᳓चीभिर् आ᳓द् इ᳓त् स्वधा᳓म् इषिरा᳓म् प᳓र्य् अपश्यन् ।  
+अया᳓ वा᳓जं देव᳓हितं सनेम म᳓देम शत᳓हिमाः सुवी᳓राः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ that of *-āni yasya* to *-āṅsy asya*, above, x. 7. 20, and see *Gram.*
 Hail to thy rapid car whereon, O Surya, thou circlest in a moment both the limits, Whirled by thy bay steeds, best of all at drawing, thy hundred horses or seven goodly coursers!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒स्ति ते॑ सूर्य च॒रसे॒ रथा॑य॒ येनो॒भावन्तौ॑ परि॒यासि॑ स॒द्यः।  
-यं ते॒ वह॑न्ति ह॒रितो॒ वहि॑ष्ठाः श॒तमश्वा॒ यदि॑ वा स॒प्त ब॒ह्वीः ॥
+स्वस्ति᳓ ते सूर्य चर᳓से र᳓थाय ये᳓नोभा᳓व् अ᳓न्तौ परिया᳓सि सद्यः᳓ ।  
+यं᳓ ते व᳓हन्ति हरि᳓तो व᳓हिष्ठाः शत᳓म् अ᳓श्वा य᳓दि वा सप्त᳓ बह्वीः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

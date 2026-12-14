@@ -24,10 +24,10 @@ collation: his notes give *mahā*.⌋
 The early prayer hath ever come to Vishnu and Varuna by that God's high power and statute. In whose control is all this world that shineth, all that hath powers to see and all that breatheth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ये॒दं प्र॒दिशि॒ यद्वि॒रोच॑ते॒ प्र चान॑ति॒ वि च॒ चष्टे॒ शची॑भिः।  
-पु॒रा दे॒वस्य॒ धर्म॑णा॒ सहो॑भि॒र्विष्णु॑मग॒न्वरु॑णं पू॒र्वहू॑तिः ॥
+य᳓स्येदं᳓ प्रदि᳓शि य᳓द् विरो᳓चते प्र᳓ चा᳓नति वि᳓ च च᳓ष्टे श᳓चीभिः ।  
+पुरा᳓ देव᳓स्य ध᳓र्मणा स᳓होभिर् वि᳓ष्णुम् अगन् व᳓रुणं पूर्व᳓हूतिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

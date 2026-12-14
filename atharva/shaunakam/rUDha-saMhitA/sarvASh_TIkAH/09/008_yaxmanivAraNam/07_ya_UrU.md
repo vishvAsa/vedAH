@@ -19,10 +19,10 @@ Ppp. reads in **c** *balāsam* for *yakṣmaṁ te* \[cf. our 8 c and under
 Disease that creeps about the thighs and, after, reaches both the groins, Consumption from thine inward parts we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ऊ॒रू अ॑नु॒सर्प॒त्यथो॒ एति॑ ग॒वीनि॑के।  
-यक्ष्मं॑ ते अ॒न्तरङ्गे॑भ्यो ब॒हिर्निर्म॑न्त्रयामहे ॥
+य᳓ ऊरू᳓ अनुस᳓र्पत्य् अ᳓थो ए᳓ति गवी᳓निके ।  
+य᳓क्ष्मं ते अन्त᳓र् अ᳓ङ्गेभ्यो बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

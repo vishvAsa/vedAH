@@ -20,10 +20,10 @@ The third pāda is redundant by a syllable.
 May our desire which Gods have roused fulfil itself by day and night. We seek to win Arati: to Arati be our homage paid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र णो॑ व॒निर्दे॒वकृ॑ता॒ दिवा॒ नक्तं॑ च कल्पताम्।  
-अरा॑तिमनु॒प्रेमो॑ व॒यं नमो॑ अ॒स्त्वरा॑तये ॥
+प्र᳓ णो वनि᳓र् देव᳓कृता दि᳓वा न᳓क्तं च कल्पताम् ।  
+अ᳓रातिम् अनुप्रे᳓मो वयं᳓ न᳓मो अस्त्व् अ᳓रातये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

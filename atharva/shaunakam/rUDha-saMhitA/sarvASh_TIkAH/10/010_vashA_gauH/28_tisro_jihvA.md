@@ -20,10 +20,10 @@ The mss., as is usual in such cases, are divided between *duḥpr-* and
 Within the mouth of Varuna three tongues are glittering with light. That which shines midmost of them is this Cow most difficult to hold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो जि॒ह्वा वरु॑णस्या॒न्तर्दी॑द्यत्या॒सनि॑।  
-तासां॒ या मध्ये॒ राज॑ति॒ सा व॒शा दु॑ष्प्रति॒ग्रहा॑ ॥
+तिस्रो᳓ जिह्वा᳓ व᳓रुणस्यान्त᳓र् दीद्यत्य् आस᳓नि ।  
+ता᳓सां या᳓ म᳓ध्ये रा᳓जति सा᳓ वशा᳓ दुष्प्रतिग्र᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

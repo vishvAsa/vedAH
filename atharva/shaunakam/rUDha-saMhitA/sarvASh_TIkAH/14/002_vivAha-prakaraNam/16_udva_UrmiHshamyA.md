@@ -24,10 +24,10 @@ journey.
 So let your wave bear up the pins, and ye, O Waters, spare the thongs; And never may the holy pair, sinless and innocent, suffer harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद्व॑ ऊ॒र्मिःशम्या॑ ह॒न्त्वापो॒ योक्त्रा॑णि मुञ्चत।  
-मादु॑ष्कृतौ॒व्ये᳡नसाव॒घ्न्यावशु॑न॒मार॑ताम् ॥
+उ᳓द् व ऊर्मिः᳓ श᳓म्या हन्त्व् आ᳓पो यो᳓क्त्राणि मुञ्चत ।  
+मा᳓दुष्कृतौ व्ये᳙नसाव् अघ्न्या᳓व् अ᳓शुनम् आ᳓रताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

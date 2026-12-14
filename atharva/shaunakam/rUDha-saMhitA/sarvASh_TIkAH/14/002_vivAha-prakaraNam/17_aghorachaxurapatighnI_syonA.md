@@ -36,10 +36,10 @@ simply a *triṣṭubh*.
 Not evil-eyed no slayer of thy husband, be strong, mild, kind, and gentle to thy household. Mother of heroes, love thy husband's father: be happy, and through thee may we too prosper.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अघो॑रचक्षु॒रप॑तिघ्नी स्यो॒ना श॒ग्मा सु॒शेवा॑ सु॒यमा॑ गृ॒हेभ्यः॑।  
-वी॑र॒सूर्दे॒वृका॑मा॒ सं त्वयै॑धिषीमहि सुमन॒स्यमा॑ना ॥
+अ᳓घोरचक्षुर् अ᳓पतिघ्नी स्योना᳓ शग्मा᳓ सुशे᳓वा सुय᳓मा गृहे᳓भ्यः ।  
+वीरसू᳓र् देवृ᳓कामा सं᳓ त्व᳓यैधिषीमहि सुमस्य᳓माना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

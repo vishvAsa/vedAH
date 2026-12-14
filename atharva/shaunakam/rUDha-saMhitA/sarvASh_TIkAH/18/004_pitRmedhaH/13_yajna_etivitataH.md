@@ -37,11 +37,10 @@ SPP. reads. Two of our mss. (O.R.), and one of SPP's, also have
 Sacrifice, duly offered, comes preparing the sacrificer for the. world of Svarga, Let all the fires, each Jatavedas, welcome Prajapati's completely offered victim. Let them not cast it down while here they cook it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञ ए॑ति॒वित॑तः॒ कल्प॑मान ईजा॒नम॒भि लो॒कं स्व॒र्गम्।  
-तम॒ग्नयः॒ सर्व॑हुतं जुषन्तांप्राजाप॒त्यं मेध्यं॑ जा॒तवे॑दसः।  
-शृ॒तं कृ॒ण्वन्त॑ इ॒हमाव॑ चिक्षिपन् ॥
+यज्ञ᳓ एति वि᳓ततः क᳓ल्पमान ईजान᳓म् अभि᳓ लोकं᳓ स्वर्ग᳓म् ।  
+त᳓म् अग्न᳓यः स᳓र्वहुतं जुषन्तां प्राजापत्यं᳓ मे᳓ध्यं जात᳓वेदसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

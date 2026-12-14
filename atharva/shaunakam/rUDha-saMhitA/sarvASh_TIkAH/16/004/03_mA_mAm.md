@@ -23,9 +23,9 @@ has *me ’mám* for *mā́ mā́m*⌋.
 Let not inward breath desert me; let not outward breath depart and leave me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा मां प्रा॒णोहा॑सी॒न्मो अ॑पा॒नो᳡ऽव॒हाय॒ परा॑ गात् ॥
+मा᳓ मां᳓ प्राणो᳓ हासीन् मो᳓ अपानो᳓ ऽवहा᳓य प᳓रा गात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

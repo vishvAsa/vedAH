@@ -21,10 +21,10 @@ no authority nor occasion for such an understanding; the comm. also says
 That spell through which Gods sever not, nor ever bear each other hate, That spell we lay upon your home, a bond of union for the men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ दे॒वा न वि॒यन्ति॒ नो च॑ विद्वि॒षते॑ मि॒थः।  
-तत्कृ॑ण्मो॒ ब्रह्म॑ वो गृ॒हे सं॒ज्ञानं॒ पुरु॑षेभ्यः ॥
+ये᳓न देवा᳓ न᳓ विय᳓न्ति नो᳓ च विद्विष᳓ते मिथः᳓ ।  
+त᳓त् कृण्मो ब्र᳓ह्म वो गृहे᳓ संज्ञा᳓नं पु᳓रुषेभ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

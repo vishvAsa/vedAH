@@ -21,9 +21,9 @@ tripād gāyatrū;* one sees no reason why.
 Whoso will know Prayer with immediate knowledge, whose mem- bers are the stuff, whose spine the verses:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वि॒द्याद्ब्रह्म॑ प्र॒त्यक्षं॒ परूं॑षि॒ यस्य॑ संभा॒रा ऋचो॒ यस्या॑नूक्य᳡म् ॥
+यो᳓ विद्या᳓द् ब्र᳓ह्म प्रत्य᳓क्षं प᳓रूंषि य᳓स्य संभारा᳓ ऋ᳓चो य᳓स्यानूक्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

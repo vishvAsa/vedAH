@@ -27,10 +27,10 @@ The reading of Ppp. was given under vs. 1. The comm. has *vyathi* in
 The bold whose overpowering might the boldest never hath defied,-- As erst still, unassailable is Indra's wrath, and fame, and force.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाधृ॑ष॒ आ द॑धृषते धृषा॒णो धृ॑षि॒तः शवः॑।  
-पु॒रा यथा॑ व्य॒थिः श्रव॒ इन्द्र॑स्य॒ नाधृ॑षे॒ शवः॑ ॥
+ना᳓धृष आ᳓ दधृषते धृषाणो᳓ धृषितः᳓ श᳓वः ।  
+पुरा᳓ य᳓था व्यथिः᳓ श्र᳓व इ᳓न्द्रस्य ना᳓धृषे श᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

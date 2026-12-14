@@ -35,10 +35,10 @@ expect in Hind. *kērā*.⌋
 Listen to me, Black Snakes and hateful creatures, Lurker-in- Grass, Karait, and Brown, and Spotty, Approach not near the house my friend inhabits: give warning, and rest quiet with your poison.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कैरा॑त॒ पृश्न॒ उप॑तृण्य॒ बभ्र॒ आ मे॑ शृणु॒तासि॑ता॒ अली॑काः।  
-मा मे॒ सख्युः॑ स्ता॒मान॒मपि॑ ष्ठाताश्रा॒वय॑न्तो॒ नि वि॒षे र॑मध्वम् ॥
+कै᳓रात पृ᳓श्न उ᳓पतृण्य ब᳓भ्र आ᳓ मे शृणुता᳓सिता अ᳓लीकाः ।  
+मा᳓ मे स᳓ख्युः स्तामा᳓नम् अ᳓पि ष्ठाताश्राव᳓यन्तो नि᳓ विषे᳓ रमध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -10,9 +10,9 @@ The archer Mahādeva attends him as attendant from the intermediate
 direction of the upward quarter; not śarva etc. etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हा॒दे॒व ए॑नमिष्वा॒स ऊ॒र्ध्वाया॑ दि॒शो अ॑न्तर्दे॒शाद॑नुष्ठा॒तानु॑ तिष्ठति॒ नैनं॑ श॒र्वो न भ॒वो नेशा॑नः॥१७॥
+महादेव᳓ एनम् इष्वास᳓ ऊर्ध्वा᳓या दिशो᳓ अन्तर्देशा᳓द् अनुष्ठाता᳓नु तिष्ठति नै᳓नं शर्वो᳓ न᳓ भवो᳓ ने᳓शानो ॥
 </details>
 
 <details><summary>पदपाठः</summary>

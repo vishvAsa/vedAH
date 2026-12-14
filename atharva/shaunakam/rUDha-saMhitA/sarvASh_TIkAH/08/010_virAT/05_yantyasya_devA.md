@@ -17,9 +17,9 @@ his assembly, fit for the assembly becometh he who knoweth thus.
 She mounted up, she entered the Assembly. He who knows this becomes polite and courtly, and people come as guests to his assembly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्त्य॑स्य दे॒वा दे॒वहू॑तिं प्रि॒यो दे॒वानां॑ भवति॒ य ए॒वं वेद॑ ॥
+य᳓न्त्य् अस्य देवा᳓ देव᳓हूतिं प्रियो᳓ देवा᳓नां भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

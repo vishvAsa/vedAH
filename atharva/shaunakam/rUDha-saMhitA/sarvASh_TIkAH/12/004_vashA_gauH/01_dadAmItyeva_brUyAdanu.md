@@ -22,10 +22,10 @@ to.' ⌊Cf. MGS. i. 8. 6 and p. 150.⌋
 Give the gift, shall be his word: and straightway they have bound the Cow For Brahman priests who beg the boon. That bringeth sons and progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ददा॒मीत्ये॒व ब्रू॑या॒दनु॑ चैना॒मभु॑त्सत।  
-व॒शां ब्र॒ह्मभ्यो॒ याच॑द्भ्य॒स्तत्प्र॒जाव॒दप॑त्यवत् ॥
+द᳓दामी᳓त्य् एव᳓ ब्रूयाद् अ᳓नु चैनाम् अ᳓भुत्सत ।  
+वशां᳓ ब्रह्म᳓भ्यो या᳓चद्भ्यस् त᳓त् प्रजा᳓वद् अ᳓पत्यवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

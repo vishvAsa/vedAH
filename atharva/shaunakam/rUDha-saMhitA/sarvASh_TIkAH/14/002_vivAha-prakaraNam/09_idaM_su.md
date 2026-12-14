@@ -32,11 +32,11 @@ SPP. reads *te*, construing **a-d** together, and **e-f** separately:
 Here these my words, ye men, the benediction through which the wedded pair have found high fortune. May the divine Apsarases, Gandharvas, all they who are these fruitful trees' protectors, Regard this bride with their auspicious, favour, nor harm the nuptial pomp as it advances.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं सु मे॑ नरःशृणुत॒ यया॒शिषा॒ दंप॑ती वा॒मम॑श्नु॒तः।  
-ये ग॑न्ध॒र्वा अ॑प्स॒रस॑श्च दे॒वीरे॒षुवा॑नस्प॒त्येषु॒ येऽधि॑ त॒स्थुः।  
-स्यो॒नास्ते॑ अ॒स्यै व॒ध्वै॑ भवन्तु॒ माहिं॑सिषुर्वह॒तुमु॒ह्यमा॑नम् ॥
+इदं᳓ सु᳓ मे नरः शृणुत य᳓याशि᳓षा दं᳓पती वाम᳓म् अश्नुतः᳓ ।  
+ये᳓ गन्धर्वा᳓ अप्सर᳓सश् च देवी᳓र् एषु᳓ वानस्पत्ये᳓षु ये᳓ ऽधि तस्थुः᳓ ।  
+स्योना᳓स् ते अस्यै᳓ वध्वै᳙ भवन्तु मा᳓ हिंसिषुर् वहतु᳓म् उह्य᳓मानम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

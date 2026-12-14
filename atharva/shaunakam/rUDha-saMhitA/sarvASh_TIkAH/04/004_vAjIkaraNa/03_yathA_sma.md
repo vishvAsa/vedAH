@@ -30,10 +30,10 @@ Bloomfield's note.—With *ánati*, cf. *śvasihí*, vi. l01. 1.⌋
 Sicut tui surgentis (membrum virile) tanquam inflammatum palpitat, hoc illud tui ardentius haec herba faciat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ स्म ते वि॒रोह॑तो॒ऽभित॑प्तमि॒वान॑ति।  
-तत॑स्ते॒ शुष्म॑वत्तरमि॒यं कृ॑णो॒त्वोष॑धिः ॥
+य᳓था स्म ते विरो᳓हतो ऽभि᳓तप्तम् इवा᳓नति ।  
+त᳓तस् ते शु᳓ष्मवत्तरम् इयं᳓ कृणोत्व् ओ᳓षधिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

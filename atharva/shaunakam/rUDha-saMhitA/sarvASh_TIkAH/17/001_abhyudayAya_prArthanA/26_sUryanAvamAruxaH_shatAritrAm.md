@@ -21,10 +21,10 @@ are found in MB. ii. 5. 13, 14. Ppp. reads in **a** *ā ’rikṣam;* and, in
 Thou for our weal, O Surya, hast mounted thy ship with hundred oars. Thou hast transported me to night: so bear me evermore to day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॑र्यनावमारुक्षः श॒तारि॑त्रां स्व॒स्तये॑।  
-रात्रिं॒ मात्य॑पीप॒रोऽहः॑ स॒त्राति॑पारय ॥
+सूर्य नावम् आरुक्षः शता᳓रित्रां स्वस्त᳓ये ।  
+रा᳓त्रिं मा᳓त्य् अपीपरो᳓ ऽहः सत्रा᳓ति पारय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

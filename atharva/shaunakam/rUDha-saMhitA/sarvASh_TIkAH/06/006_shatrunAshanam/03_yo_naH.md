@@ -31,10 +31,10 @@ as in RV. iv. i. 3, *ráthyeva* = *ráthiam iva.*⌋
 Soma, whoever troubleth us, be he a stranger or akin, Deprive him of the strength he hath: slay him thy-self like mighty Dyaus!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॑ सोमाभि॒दास॑ति॒ सना॑भि॒र्यश्च॒ निष्ट्यः॑।  
-अप॒ तस्य॒ बलं॑ तिर म॒हीव॒ द्यौर्व॑ध॒त्मना॑ ॥
+यो᳓ नः सोमाभिदा᳓सति स᳓नाभिर् य᳓श् च नि᳓ष्ट्यः ।  
+अ᳓प त᳓स्य ब᳓लं तिर मही᳓व द्यौ᳓र् वधत्म᳓ना ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

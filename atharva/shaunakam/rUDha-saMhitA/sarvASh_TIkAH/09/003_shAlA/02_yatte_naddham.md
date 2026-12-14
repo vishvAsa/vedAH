@@ -26,10 +26,10 @@ Anukr. seems to imply the abbreviation of *iva* to *’va* in **c**.
 All-wealthy House! each knot and band, each cord that is attached to thee I with my spell untie, as erst Brihaspati disclosed the cave.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ न॒द्धं वि॑श्ववारे॒ पाशो॑ ग्र॒न्थिश्च॒ यः कृ॒तः।  
-बृह॒स्पति॑रिवा॒हं ब॒लं वा॒चा वि स्रं॑सयामि॒ तत् ॥
+य᳓त् ते नद्धं᳓ विश्ववारे पा᳓शो ग्रन्थि᳓श् च यः᳓ कृतः᳓ ।  
+बृ᳓हस्प᳓तिर् इवाहं᳓ बलं᳓ वाचा᳓ वि᳓ स्रंसयामि त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

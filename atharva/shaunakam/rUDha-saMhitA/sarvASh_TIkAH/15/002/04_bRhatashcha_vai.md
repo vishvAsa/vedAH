@@ -49,9 +49,9 @@ wanting.⌋
 He who hath this knowledge becomes the beloved home of the Brihat, the Rathantara the Adityas, and all the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॑ह॒तश्च॒ वै सर॑थन्त॒रस्य॑ चादि॒त्यानां॑ च॒ विश्वे॑षां च दे॒वानां॑ प्रि॒यं धाम॑ भवति॒ तस्य॒ प्राच्यां॑ दि॒शि ॥
+बृहत᳓श् च वै᳓ स᳓ रथंतर᳓स्य चादित्या᳓नां च वि᳓श्वेषां च देवा᳓नां प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द । त᳓स्य प्रा᳓च्यां दिशि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

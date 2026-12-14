@@ -19,10 +19,10 @@ Ppp., as noted above, reads for the second half of this verse our 11
 Through hundred autumn seasons, long to live, I wear this Varana. May it bestow on me great strength, cattle, and royalty and power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं बि॑भर्मि वर॒णमायु॑ष्माञ्छ॒तशा॑रदः।  
-स मे॑ रा॒ष्ट्रं च॑ क्ष॒त्रं च॑ प॒शूनोज॑श्च मे दधत् ॥
+इमं᳓ बिभर्मि वरण᳓म् आ᳓युष्मान् छत᳓शारदः ।  
+स᳓ मे राष्ट्रं᳓ च क्षत्रं᳓ च पशू᳓न् ओ᳓जश् च मे दधत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

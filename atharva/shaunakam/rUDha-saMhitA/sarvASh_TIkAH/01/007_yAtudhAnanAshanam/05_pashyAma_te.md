@@ -22,10 +22,10 @@ intrusion, if it be one, far back.
 Let us behold thy strength, O Jatavedas. Viewer of men, tell us the Yatudhanas. Burnt by thy heat and making declaration let all approach this sacrifice before thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पश्या॑म ते वी॒र्यं॑ जातवेदः॒ प्र णो॑ ब्रूहि यातु॒धाना॑न्नृचक्षः।  
-त्वया॒ सर्वे॒ परि॑तप्ताः पु॒रस्ता॒त्त आ य॑न्तु प्रब्रुवा॒णा उपे॒दम् ॥
+प᳓श्याम ते वीर्यं᳙ जातवेदः प्र᳓ णो ब्रूहि यातुधा᳓नान् नृचक्षः ।  
+त्व᳓या स᳓र्वे प᳓रितप्ताः पुर᳓स्तात् त᳓ आ᳓ यन्तु प्रब्रुवाणा᳓ उ᳓पेद᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

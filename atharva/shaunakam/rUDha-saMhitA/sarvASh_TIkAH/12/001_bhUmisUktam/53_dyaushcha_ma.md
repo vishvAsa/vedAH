@@ -26,10 +26,10 @@ intended⌋.
 Heaven, Earth, the realm of Middle Air have granted me this ample room, Agni, Sun, Waters, all the Gods have joined to give me mental power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यौश्च॑ म इ॒दं पृ॑थि॒वी चा॒न्तरि॑क्षं च मे॒ व्यचः॑।  
-अ॒ग्निः सूर्य॒ आपो॑ मे॒धां विश्वे॑ दे॒वाश्च॒ सं द॑दुः ॥
+द्यौ᳓श् च म इदं᳓ पृथिवी᳓ चान्त᳓रिक्षं च मे व्य᳓चः ।  
+अग्निः᳓ सू᳓र्य आ᳓पो मेधां᳓ वि᳓श्वे देवा᳓श् च सं᳓ ददुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

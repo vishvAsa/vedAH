@@ -20,10 +20,10 @@ suggested by Zimmer; Ppp. unfortunately lacks the verse.
 Terrible is her cutting-up: her bitter flesh is cast away, And it is counted sin among the Fathers if her milk is drunk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रू॒रम॑स्या आ॒शस॑नं तृ॒ष्टं पि॑शि॒तम॑स्यते।  
-क्षी॒रं यद॑स्याः पी॒यते॒ तद्वै पि॒तृषु॒ किल्बि॑षम् ॥
+क्रूर᳓म् अस्या आश᳓सनं तृष्टं᳓ पिशित᳓म् अस्यते ।  
+क्षीरं᳓ य᳓द् अस्याः पीय᳓ते त᳓द् वै᳓ पितृ᳓षु कि᳓ल्बिषम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

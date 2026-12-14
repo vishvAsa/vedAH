@@ -25,10 +25,10 @@ The comm. explains *rāṣṭram* by *asmadīyaṁ janapadam*, and *enam* by
 Subdue with conquering might his other rivals, those yet unborn repel, O Jatavedas. For great felicity protect this kingdom, and in this man let all the Gods be joyful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रान्यान्त्स॒पत्ना॒न्त्सह॑सा॒ सह॑स्व॒ प्रत्यजा॑ताञ्जातवेदो नुदस्व।  
-इ॒दं रा॒ष्ट्रं पि॑पृहि॒ सौभ॑गाय॒ विश्व॑ एन॒मनु॑ मदन्तु दे॒वाः ॥
+प्रा᳓न्या᳓न्त् सप᳓त्नान्त् स᳓हसा स᳓हस्व प्र᳓त्य् अ᳓जातान् जातवेदो नुदस्व ।  
+इदं᳓ राष्ट्रं᳓ पिपृहि सौ᳓भगाय वि᳓श्व एनम् अ᳓नु मदन्तु देवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,11 +46,11 @@ and implying *ava* = 'away'; but rejects them.⌋
 Let the Apsarases, puffed away, go to the river, to the ford,-- Guggulu, Pila, Naladi, Aukshagandhi, Pramandini. Ye have become attentive since the Apsarases have past away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒दीं य॑न्त्वप्स॒रसो॒ऽपां ता॒रम॑वश्व॒सम्।  
-गु॑ल्गु॒लूः पीला॑ नल॒द्यौ॒३॒॑क्षग॑न्धिः प्रमन्द॒नी।  
-तत्परे॑ताप्सरसः॒ प्रति॑बुद्धा अभूतन ॥
+नदीं᳓ यन्त्व् अप्सर᳓सो ऽपां᳓ तार᳓म् अवश्वस᳓म् ।  
+गुल्गुलूः᳓ पी᳓ला नलद्य् औ᳙३क्ष᳓गन्धिः प्रमन्दनी᳓ ।  
+त᳓त् प᳓रेताप्सरसः प्र᳓तिबुद्धा अभूतन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

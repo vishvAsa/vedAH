@@ -19,10 +19,10 @@ Wanting in Ppp., as noted above.
 A boundless sacrifice he performs, he wins himself a boundless world: Who gives the Goat Panchaudana illumined with a priestly fee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑रिमितमे॒व य॒ज्ञमा॒प्नोत्यप॑रिमितं लो॒कमव॑ रुन्द्धे।  
-यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+अ᳓परिमितम् एव᳓ यज्ञ᳓म् आप्नो᳓त्य् अ᳓परिमितं लोक᳓म् अ᳓व रुन्द्धे ।  
+यो᳙३ ऽजं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

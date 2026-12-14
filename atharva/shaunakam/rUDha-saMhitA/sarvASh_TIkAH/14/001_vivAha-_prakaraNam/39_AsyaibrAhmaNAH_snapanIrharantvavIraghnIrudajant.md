@@ -35,10 +35,10 @@ upon her head). The Anukr. does not heed the lack of a syllable in
 Hither let Brahmans bring her bathing water; let them draw such as guards the lives of heroes. Aryaman's fire let her encircle, Pushan! Fathers-in-law stand, with their sons, expectant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आस्यै॑ब्राह्म॒णाः स्नप॑नीर्हर॒न्त्ववी॑रघ्नी॒रुद॑ज॒न्त्वापः॑।  
-अ॑र्य॒म्णो अ॒ग्निंपर्ये॑तु पूष॒न्प्रती॑क्षन्ते॒ श्वशु॑रो दे॒वर॑श्च ॥
+आ᳓स्यै ब्राह्मणाः᳓ स्न᳓पनीर् हरन्त्व् अ᳓वीरघ्नीर् उ᳓द् अजन्त्व् आ᳓पः ।  
+अर्यम्णो᳓ अग्निं᳓ प᳓र्य् एतु पूषन् प्र᳓तीक्षन्ते श्व᳓शुरो देव᳓रश् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

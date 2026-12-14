@@ -25,10 +25,10 @@ way.
 The bands hold fast without a knot: this is the way that Manu- used. I make Vishkandha impotent as one emasculateth bulls.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्रे॒ष्माणो॑ अधारय॒न्तथा॒ तन्मनु॑ना कृ॒तम्।  
-कृ॒णोमि॒ वध्रि॒ विष्क॑न्धं मुष्काब॒र्हो गवा॑मिव ॥
+अश्रेष्मा᳓णो अधारयन् त᳓था त᳓न् म᳓नुना कृत᳓म् ।  
+कृणो᳓मि व᳓ध्रि वि᳓ष्कन्धं मुष्काबर्हो᳓ ग᳓वाम् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

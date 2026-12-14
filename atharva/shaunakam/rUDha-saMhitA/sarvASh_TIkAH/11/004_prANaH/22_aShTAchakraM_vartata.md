@@ -27,10 +27,10 @@ The **d** of *aṣṭā́cakra*, and its retention in the *pada*-text
 It rolleth on, eight-wheeled and single-fellied, and with a thousand eyes, forward and backward. With one half it engendered all creation. What sign is there to tell us of the other?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ष्टाच॑क्रं वर्तत॒ एक॑नेमि स॒हस्रा॑क्षरं॒ प्र पु॒रो नि प॒श्चा।  
-अ॒र्धेन॒ विश्वं॒ भुव॑नं ज॒जान॒ यद॑स्या॒र्धं क॑त॒मः स के॒तुः ॥
+अष्टा᳓चक्रं वर्तत ए᳓कनेमि सह᳓स्राक्षरं प्र᳓ पुरो᳓ नि᳓ पश्चा᳓ ।  
+अर्धे᳓न वि᳓श्वं भु᳓वनं जजा᳓न य᳓द् अस्यार्धं᳓ कतमः᳓ स᳓ केतुः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

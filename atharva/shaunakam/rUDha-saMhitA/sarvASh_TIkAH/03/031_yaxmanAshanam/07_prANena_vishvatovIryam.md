@@ -19,10 +19,10 @@ and renders *samāirayan* in **b** by *sarvatra prāvartayan*.
 The Gods have lifted up with breath the Sun whose might is everywhere. I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णेन॑ वि॒श्वतो॑वीर्यं दे॒वाः सूर्यं॒ समै॑रयन्।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+प्राणे᳓न विश्व᳓तोवीर्यं देवाः᳓ सू᳓र्यं स᳓म् ऐरयन् ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,9 +17,9 @@ well-joined ones: hail!
 Let Indra in this rite in varied manner--All hail!--use powers,. his well-yoked coursers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ युनक्तु बहु॒धा पयां॑स्य॒स्मिन्य॒ज्ञे सु॒युजः॒ स्वाहा॑ ॥
+इ᳓न्द्रो युनक्तु बहुधा᳓ प᳓यांस्य् अस्मि᳓न् यज्ञे᳓ सुयु᳓जः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

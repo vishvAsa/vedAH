@@ -48,10 +48,10 @@ anūrādhā́ḥ*, TB. i. 5. 2⁸), but was thought of as meaning the one 'after
 My bliss be Svati and benignant Chitra, my right First Phalgunis and present Hasta. Radhas, Visakhas, gracious Anuradha, Jyeshtha and happy- starred uninjured Mula.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुण्यं॒ पूर्वा॒ फल्गु॑न्यौ॒ चात्र॒ हस्त॑श्चि॒त्रा शि॒वा स्वा॒ति सु॒खो मे॑ अस्तु।  
-राधे॑ वि॒शाखे॑ सु॒हवा॑नुरा॒धा ज्येष्ठा॑ सु॒नक्ष॑त्र॒मरि॑ष्ट॒ मूल॑म् ॥
+पु᳓ण्यं पू᳓र्वा फ᳓ल्गुन्यौ चा᳓त्र ह᳓स्तश् चित्रा᳓ शिवा᳓ स्वाति᳓ सुखो᳓ मे अस्तु ।  
+रा᳓धे विशा᳓खे सुह᳓वानुराधा᳓ ज्ये᳓ष्ठा सुन᳓क्षत्रम् अ᳓रिष्ट मू᳓लम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

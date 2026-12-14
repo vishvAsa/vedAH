@@ -20,9 +20,9 @@ beginning in our text *āí ’nam* (an accent-sign slipped out of place).
 Authority comes to him who possesses this knowledge, and he becomes the controller of the powerful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐनं॒ वशो॑ गच्छतिव॒शी व॒शिनां॑ भवति॒ य ए॒वं वेद॑ ॥
+ऐ᳓नं व᳓शो गछति वशी᳓ वशि᳓नां भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

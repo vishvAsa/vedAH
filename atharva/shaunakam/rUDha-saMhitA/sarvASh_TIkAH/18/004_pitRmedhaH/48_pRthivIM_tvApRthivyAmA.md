@@ -32,10 +32,10 @@ comm. also, against *pada*-text and accent, understands *adhā ’mṛtās* in
 As Prithivi rests on earth, so do I seat thee. May the God Dhatar lengthen our existence. For you may he who parts in turn find treasures, but let the Dead among the Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒वीं त्वा॑पृथि॒व्यामा वे॑शयामि दे॒वो नो॑ धा॒ता प्र ति॑रा॒त्यायुः॑।  
-परा॑परैतावसु॒विद्वो॑ अ॒स्त्वधा॑ मृ॒ताः पि॒तृषु॒ सं भ॑वन्तु ॥
+पृथिवीं᳓ त्वा पृथिव्या᳓म् आ᳓ वेशयामि देवो᳓ नो धाता᳓ प्र᳓ तिरात्य् आ᳓युः ।  
+प᳓रापरैता वसुवि᳓द् वो अस्त्व् अ᳓धा मृताः᳓ पितृ᳓षु सं᳓ भवन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

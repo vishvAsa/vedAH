@@ -23,10 +23,10 @@ hardly belong together. The comm. explains *aparāddhas* by
 May he, Vaivasvata, prepare our portion; May he whose share is mead with mead besprinkle. Our sin in hasty mood against our mother, or guilt whereby a sire is wronged and angered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑वस्व॒तः कृ॑णवद्भाग॒धेयं॒ मधु॑भागो॒ मधु॑ना॒ सं सृ॑जाति।  
-मा॒तुर्यदेन॑ इषि॒तं न॒ आग॒न्यद्वा॑ पि॒ताऽप॑राद्धो जिही॒डे ॥
+वैवस्वतः᳓ कृणवद् भागधे᳓यं म᳓धुभागो म᳓धुना सं᳓ सृजाति ।  
+मातु᳓र् य᳓द् ए᳓न इषितं᳓ न आ᳓गन् य᳓द् वा पिता᳓ ऽपराद्धो जिहीदे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

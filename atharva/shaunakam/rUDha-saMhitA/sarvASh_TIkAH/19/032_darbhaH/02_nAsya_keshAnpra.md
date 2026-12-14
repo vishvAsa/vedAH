@@ -27,10 +27,10 @@ very bad.
 They cut not off his hair, they strike blow upon the breast for' him. To whom one gives protection by Darbha that hath uninjured leaves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॒ केशा॒न्प्र व॑पन्ति॒ नोर॑सि ताड॒मा घ्न॑ते।  
-यस्मा॑ अच्छिन्नप॒र्णेन॑ द॒र्भेन॒ शर्म॒ यच्छ॑ति ॥
+ना᳓स्य के᳓शान् प्र᳓ वपन्ति नो᳓रसि ताडम् आ᳓ घ्नते ।  
+य᳓स्मा अछिन्नपर्णे᳓न दर्भे᳓न श᳓र्म य᳓छति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

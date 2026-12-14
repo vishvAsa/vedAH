@@ -40,10 +40,10 @@ hymn and 61 verses. The quoted Anukr. says *ekaṣaṣṭiś ca*.⌋
 He hath gone hence and risen on high mounting heaven's ridges by that path Whereon the sons of Angiras, the conquerors of earth, went up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒त ए॒तउ॒दारु॑हन्दि॒वस्पृ॒ष्ठान्यारु॑हन्।  
-प्र भू॒र्जयो॒ यथा॑ प॒था द्यामङ्गि॑रसोय॒युः ॥
+इत᳓ एत᳓ उदा᳓रुहन् दिव᳓स् पृष्ठा᳓न्व् आ᳓रुहन् ।  
+प्र᳓ भूर्ज᳓यो य᳓था पथा᳓ द्या᳓म् अ᳓ङ्गिरसो ययुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

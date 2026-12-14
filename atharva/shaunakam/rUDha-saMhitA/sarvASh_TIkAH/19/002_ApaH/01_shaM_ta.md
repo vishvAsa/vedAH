@@ -23,10 +23,10 @@ makes the combinations *śaṁ tā ”po* and *-ṣyadā ”paś ś-*.
 Blest be the Streams from hills of snow, sweet be spring Waters unto thee. Sweet be swift-running Waters, sweet to thee be Water of the Rains.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं त॒ आपो॑ हैमव॒तीः शमु॑ ते सन्तू॒त्स्याः᳡।  
-शं ते॑ सनिष्य॒दा आपः॒ शमु॑ ते सन्तु व॒र्ष्याः᳡ ॥
+शं᳓ त आ᳓पो हैमवतीः᳓ श᳓म् उ ते सन्तूत्स्याः᳙ ।  
+शं᳓ ते सनिष्यदा᳓ आ᳓पः श᳓म् उ ते सन्तु वर्ष्याः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

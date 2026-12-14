@@ -25,10 +25,10 @@ hantu;* and for **c** it has *ye ‘ntaṣ krimayo gavī naḥ.*
 Uprising let the Sun destroy, and when he sinketh, with his beams. The Worms that live within the cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒द्यन्ना॑दि॒त्यः क्रिमी॑न्हन्तु नि॒म्रोच॑न्हन्तु र॒श्मिभिः॑।  
-ये अ॒न्तः क्रिम॑यो॒ गवि॑ ॥
+उद्य᳓न्न् आदित्यः᳓ क्रि᳓मीन् हन्तु निम्रो᳓चन् हन्तु रश्मि᳓भिः ।  
+ये᳓ अन्तः᳓ क्रि᳓मयो ग᳓वि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

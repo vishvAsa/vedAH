@@ -20,10 +20,10 @@ in **a**, and SPP. gives it in his text; the comm. has *saptaṛṣīn*.
 Or the Seven Rishis we address, Waters divine, Prajapati, Fathers with Yama at their head: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सप्त॒र्षीन्वा इ॒दं ब्रू॑मो॒ऽपो दे॒वीः प्र॒जाप॑तिम्।  
-पि॒तॄन्य॒मश्रे॑ष्ठान्ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+सप्तर्षी᳓न् वा᳓ इदं᳓ ब्रूमो ऽपो᳓ देवीः᳓ प्रजा᳓पतिम् ।  
+पितॄ᳓न् यम᳓श्रेष्ठान् ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

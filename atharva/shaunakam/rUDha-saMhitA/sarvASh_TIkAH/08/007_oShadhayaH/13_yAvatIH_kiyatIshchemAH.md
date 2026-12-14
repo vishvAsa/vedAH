@@ -20,10 +20,10 @@ xxxi. 265.⌋
 These Plants that grow upon the earth, whate'er their number and their size, Let these with all their thousand leaves free me from Death and misery.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑तीः॒ किय॑तीश्चे॒माः पृ॑थि॒व्यामध्योष॑धीः।  
-ता मा॑ सहस्रप॒र्ण्यो᳡ मृ॒त्योर्मु॑ञ्च॒न्त्वंह॑सः ॥
+या᳓वतीः कि᳓यतीश् चेमाः᳓ पृथिव्या᳓म् अ᳓ध्य् ओ᳓षधीः ।  
+ता᳓ मा सहस्रपर्ण्यो᳙ मृत्यो᳓र् मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

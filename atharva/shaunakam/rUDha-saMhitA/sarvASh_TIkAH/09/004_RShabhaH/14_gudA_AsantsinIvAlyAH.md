@@ -14,10 +14,10 @@ title = "१४ गुदा आसन्त्सिनीवाल्याः
 To Surya they assigned the skin, to Sinivali inward parts. The Slaughterer hath the feet, they said, when they distributed the Bull.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गुदा॑ आसन्त्सिनीवा॒ल्याः सू॒र्याया॒स्त्वच॑मब्रुवन्।  
-उ॑त्था॒तुर॑ब्रुवन्प॒द ऋ॑ष॒भं यदक॑ल्पयन् ॥
+गु᳓दा आसन्त् सिनीवाल्याः᳓ सूर्या᳓यास् त्व᳓चम् अब्रुवन् ।  
+उत्थातु᳓र् अब्रुवन् पद᳓ ऋषभं᳓ य᳓द् अ᳓कल्पयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

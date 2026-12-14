@@ -22,10 +22,10 @@ kṛṇotu*. ⌊In **d** of our vs. 40, Ppp. reads *indro yātu*.⌋
 May she, the Earth, assign to us the opulence for which we yearn, May Bhaga share and aid the task and Indra come to lead the way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा नो॒ भूमि॒रा दि॑शतु॒ यद्धनं॑ का॒मया॑महे।  
-भगो॑ अनु॒प्रयु॑ङ्क्ता॒मिन्द्र॑ एतु पुरोग॒वः ॥
+सा᳓ नो भू᳓मिर् आ᳓ दिशतु य᳓द् ध᳓नं काम᳓यामहे ।  
+भ᳓गो अनुप्र᳓युङ्क्ताम् इ᳓न्द्र एतु पुरोगवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

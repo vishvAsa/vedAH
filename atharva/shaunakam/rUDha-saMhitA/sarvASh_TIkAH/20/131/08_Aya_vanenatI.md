@@ -8,9 +8,9 @@ title = "०८ आय वनेनती"
 the entrails and the clotted blood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आय॑ व॒नेन॑ती॒ जनी॑ ॥
+आ᳓य वने᳓नती ज᳓नी ॥
 </details>
 
 <details><summary>पदपाठः</summary>

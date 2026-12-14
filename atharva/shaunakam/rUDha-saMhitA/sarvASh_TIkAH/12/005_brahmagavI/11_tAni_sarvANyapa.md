@@ -53,9 +53,9 @@ anuṣṭubh; 14, 26. sāmny uṣṇih; 15. gāyatrī; 16, 17, 19, 20. prājāpa
 All these blessings of a Kshatriya depart from him when he oppresseth the Brahman and taketh to himself the hhman's cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तानि॒ सर्वा॒ण्यप॑ क्रामन्ति ब्रह्मग॒वीमा॒ददा॑नस्य जिन॒तो ब्रा॑ह्म॒णं क्ष॒त्रिय॑स्य ॥
+ता᳓नि स᳓र्वाण्य् अ᳓प क्रामन्ति ब्रह्मगवी᳓म् आद᳓दानस्य जिनतो᳓ ब्राह्मणं᳓ क्षत्रि᳓यस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

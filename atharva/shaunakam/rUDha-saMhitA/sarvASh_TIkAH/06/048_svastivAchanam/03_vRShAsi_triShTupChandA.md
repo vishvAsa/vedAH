@@ -20,10 +20,10 @@ verses); PB. *vṛṣako ‘si;* GB. *samrāḍ asi*. The comm. identifies the
 Thou art the Bull, the Trishtup's lord: I hold thee fast. Happily bear me to the goal of this my sacrifice. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषा॑सि त्रि॒ष्टुप्छ॑न्दा॒ अनु॒ त्वा र॑भे।  
-स्व॒स्ति मा॒ सं व॑हा॒स्य य॒ज्ञस्यो॒दृचि॒ स्वाहा॑ ॥
+वृ᳓षासि त्रिष्टु᳓प्छन्दा अ᳓नु त्वा᳓ रभे ।  
+स्वस्ति᳓ मा सं᳓ वहास्य᳓ यज्ञ᳓स्योदृ᳓चि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

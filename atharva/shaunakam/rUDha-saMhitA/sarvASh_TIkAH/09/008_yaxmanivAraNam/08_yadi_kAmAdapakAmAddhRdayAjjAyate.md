@@ -17,10 +17,10 @@ from thy heart, thy limbs we expel etc. etc.
 If the disease originates from love, from hatred, from the heart, Forth from the heart and from the limbs we charm the wasting malady.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ कामा॑दपका॒माद्धृद॑या॒ज्जाय॑ते॒ परि॑।  
-हृ॒दो ब॒लास॒मङ्गे॑भ्यो ब॒हिर्निर्म॑न्त्रयामहे ॥
+य᳓दि का᳓माद् अपकामा᳓द् धृ᳓दयाज् जा᳓यते प᳓रि ।  
+हृदो᳓ बला᳓सम् अ᳓ङ्गेभ्यो बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

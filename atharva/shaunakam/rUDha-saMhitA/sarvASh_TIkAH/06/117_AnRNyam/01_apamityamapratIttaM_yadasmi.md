@@ -43,10 +43,10 @@ above). The comm. takes *balinā* as = *balavatā*.
 That which I eat, a debt which still is owing, the tribute due to Yama, which supports me, Thereby may I be free from debt, O Agni. Thou knowest how to rend all bonds asunder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प॒मित्य॒मप्र॑तीत्तं॒ यदस्मि॑ य॒मस्य॒ येन॑ ब॒लिना॒ चरा॑मि।  
-इ॒दं तद॑ग्ने अनृ॒णो भ॑वामि॒ त्वं पाशा॑न्वि॒चृतं॑ वेत्थ॒ सर्वा॑न् ॥
+अपमि᳓त्यम् अ᳓प्रतीत्तं य᳓द् अ᳓स्मि यम᳓स्य ये᳓न बलि᳓ना च᳓रामि ।  
+इदं᳓ त᳓द् अग्ने अनृणो᳓ भवामि त्वं᳓ पा᳓शान् विचृ᳓तं वेत्थ स᳓र्वान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

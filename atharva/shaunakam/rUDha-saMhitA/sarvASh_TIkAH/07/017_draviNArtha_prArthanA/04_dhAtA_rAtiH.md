@@ -33,10 +33,10 @@ May Tvastr, Visnu, accord generously
 Wealth with offspring to the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता रा॒तिः स॑वि॒तेदं जु॑षन्तां प्र॒जाप॑तिर्नि॒धिप॑तिर्नो अ॒ग्निः।  
-त्वष्टा॒ विष्णुः॑ प्र॒जया॑ संररा॒णो यज॑मानाय॒ द्रवि॑णं दधातु ॥
+धाता᳓ रातिः᳓ सविते᳓दं᳓ जुषन्तां प्रजा᳓पतिर् निधि᳓पतिर् नो अग्निः᳓ ।  
+त्व᳓ष्टा वि᳓ष्णुः प्रज᳓या संरराणो᳓ य᳓जमानाय द्र᳓विणं दधातु ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

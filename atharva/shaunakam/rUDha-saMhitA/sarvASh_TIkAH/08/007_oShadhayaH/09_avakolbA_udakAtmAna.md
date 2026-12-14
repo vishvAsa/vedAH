@@ -18,10 +18,10 @@ Literally, 'having the *avakā* as fœtal envelop.'
 Let Plants whose soul is water, girt with Avakas, piercing with their sharp horns expel the malady.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒वको॑ल्बा उ॒दका॑त्मान॒ ओष॑धयः।  
-व्यृ᳡षन्तु दुरि॒तं ती॑क्ष्णशृ॒ङ्ग्यः᳡ ॥
+अव᳓कोल्बा उद᳓कात्मान ओ᳓षधयः ।  
+व्यृ᳙षन्तु दुरितं᳓ तीक्ष्णशृङ्ग्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

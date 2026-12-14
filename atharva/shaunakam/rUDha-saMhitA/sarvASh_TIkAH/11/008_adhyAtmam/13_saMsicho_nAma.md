@@ -20,10 +20,10 @@ Ppp. reads *śaṅsatas* for *saṁsicas* in **a**, and *saṁsṛjya* for
 Casters, those Gods were called who brought together all the elements: When they had fused the mortal man complete, they entered into him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒सिचो॒ नाम॒ ते दे॒वा ये सं॑भा॒रान्त्स॒मभ॑रन्।  
-सर्वं॑ सं॒सिच्य॒ मर्त्यं॑ दे॒वाः पुरु॑ष॒मावि॑शन् ॥
+संसि᳓चो ना᳓म ते᳓ देवा᳓ ये᳓ संभारा᳓न्त् सम᳓भरन् ।  
+स᳓र्वं संसि᳓च्य म᳓र्त्यं देवाः᳓ पु᳓रुषम् आ᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

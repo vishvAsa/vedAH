@@ -32,10 +32,10 @@ arriving at a ford or river-crossing on the bridal journey.
 Thou, Dame, rejoicing, take with kindly spirit wealth worthy to be famed, with all thy heroes. Give, Lords of Light a fair ford, good to drink at: remove the spiteful stump that blocks the pathway.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा म॑न्दसा॒नामन॑सा शि॒वेन॑ र॒यिं धे॑हि॒ सर्व॑वीरं वच॒स्य᳡म्।  
-सु॒गं ती॒र्थं सु॑प्रपा॒णंशु॑भस्पती स्था॒णुं प॑थि॒ष्ठामप॑ दुर्म॒तिं ह॑तम् ॥
+सा᳓ मन्दसाना᳓ म᳓नसा शिवे᳓न रयिं᳓ धेहि स᳓र्ववीरं वचस्य᳙म् ।  
+सुगं᳓ तीर्थं᳓ सुप्रपाणं᳓ शुभस् पती स्थाणुं᳓ पथिष्ठा᳓म् अ᳓प दुर्मतिं᳓ हतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

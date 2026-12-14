@@ -8,9 +8,9 @@ title = "१६ बद्ध वो"
 Barley and ripened rice I seek. On rice and barley hast thou fed, (with previous verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बद्ध॑ वो॒ अघा॒ इति॑ ॥
+ब᳓द्ध वो अ᳓घा इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -28,10 +28,10 @@ prāptavyam*, etc.: all the purest nonsense.
 He who controls this air and men who aid his strength, and wood, and heaven, the lofty seat which Indra loves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ये॒दमा रजो॒ युज॑स्तु॒जे जना॒ वनं॒ स्वः॑᳡।  
-इन्द्र॑स्य॒ रन्त्यं॑ बृ॒हत् ॥
+य᳓स्येद᳓म् आ᳓ र᳓जो यु᳓जस् तुजे᳓ ज᳓ना न᳓वं स्वः᳙ ।  
+इ᳓न्द्रस्य र᳓न्त्यं बृह᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

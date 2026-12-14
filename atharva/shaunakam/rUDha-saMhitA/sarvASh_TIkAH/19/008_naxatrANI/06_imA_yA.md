@@ -31,10 +31,10 @@ see p. 912, line 9.⌋
 These flames of Brahmanaspati borne to all quarters in the- wind, Turn them all hither, Indra, and make them most gracious unto, me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा या ब्र॑ह्मणस्पते॒ विषु॑ची॒र्वात॒ ईर॑ते।  
-स॒ध्रीची॑रिन्द्र॒ ताः कृ॒त्वा मह्यं॑ शि॒वत॑मास्कृधि ॥
+इमा᳓ या᳓ ब्रह्मणस् पते वि᳓षुचीर् वा᳓त ई᳓रते ।  
+सध्री᳓चीर् इन्द्र ताः᳓ कृत्वा᳓ म᳓ह्यं शिव᳓तमास् कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -28,10 +28,10 @@ a syllable, unless we resolve *pū́-ru-e*.
 The sage and poet verily advanceth the statute of that mighty God primeval. He was born here with many more beside him: they slumbered when the foremost side was opened.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नू॒नं तद॑स्य का॒व्यो हि॑नोति म॒हो दे॒वस्य॑ पू॒र्व्यस्य॒ धाम॑।  
-ए॒ष ज॑ज्ञे ब॒हुभिः॑ सा॒कमि॒त्था पूर्वे॒ अर्धे॒ विषि॑ते स॒सन्नु ॥
+नूनं᳓ त᳓द् अस्य काव्यो᳓ हिनोति महो᳓ देव᳓स्य पूर्व्य᳓स्य धा᳓म ।  
+एष᳓ जज्ञे बहु᳓भिः साक᳓म् इत्था᳓ पू᳓र्वे अ᳓र्धे वि᳓षिते सस᳓न् नु᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

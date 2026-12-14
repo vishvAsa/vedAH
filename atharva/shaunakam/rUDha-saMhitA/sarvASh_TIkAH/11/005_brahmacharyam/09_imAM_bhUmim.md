@@ -21,10 +21,10 @@ brahma kṛtvā samidhā upāsata*. 'Worships': i.e., as the comm. explains,
 The Brahmachari first of all brought hither this ample earth as alms, and heaven above it. He makes these twain two fuel-logs, and worships, On these sup- ported rest all living creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मां भूमिं॑ पृथि॒वीं ब्र॑ह्मचा॒री भि॒क्षामा ज॑भार प्रथ॒मो दिवं॑ च।  
-ते कृ॒त्वा स॒मिधा॒वुपा॑स्ते॒ तयो॒रार्पि॑ता॒ भुव॑नानि॒ विश्वा॑ ॥
+इमां᳓ भू᳓मिं पृथिवीं᳓ ब्रह्मचारी᳓ भिक्षा᳓म् आ᳓ जभार प्रथमो᳓ दि᳓वं च ।  
+ते᳓ कृत्वा᳓ समि᳓धाव् उ᳓पास्ते त᳓योर् आ᳓र्पिता भु᳓वनानि वि᳓श्वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,9 +19,9 @@ authorities⌋.
 The Waters, Faith, and rain approach him who possesses this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐन॒मापो॑गच्छ॒त्यैनं॑ श्र॒द्धा ग॑च्छ॒त्यैनं॑ व॒र्षं ग॑च्छति॒ य ए॒वं वेद॑ ॥
+ऐ᳓नम् आ᳓पो गछत्य् ऐ᳓नं श्रद्धा᳓ गछत्य् ऐ᳓नं वर्षं᳓ गछति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

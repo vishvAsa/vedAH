@@ -27,10 +27,10 @@ of **d** *-māni vakti.*
 Mitra or Varuna the foe-destroyer, accordant, grant him death in course of nature! Thus Agni, Hotar-priest, skilled in high statutes, declareth all the deities' generations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्र ए॑नं॒ वरु॑णो वा रि॒शादा॑ ज॒रामृ॑त्युं कृणुतां संविदा॒नौ।  
-तद॒ग्निर्होता॑ व॒युना॑नि वि॒द्वान्विश्वा॑ दे॒वानां॒ जनि॑मा विवक्ति ॥
+मित्र᳓ एनं व᳓रुणो वा रिशा᳓दा जरा᳓मृत्युं कृणुतां संविदानौ᳓ ।  
+त᳓द् अग्नि᳓र् हो᳓ता वयु᳓नानि विद्वा᳓न् वि᳓श्वा देवा᳓नां ज᳓निमा विवक्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

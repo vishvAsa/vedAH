@@ -20,9 +20,9 @@ book xiii. ⌊which is designated by *rohitāis* at Kāuś. 99. 4⌋.
 Hail to the Rohitas!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रो॑हि॒तेभ्यः॒ स्वाहा॑ ॥
+रोहिते᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

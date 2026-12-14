@@ -20,10 +20,10 @@ hymn that the word is better transferred than translated.
 Kama the Bull, slayer of foes, I worship with molten butter, sacrifice, oblation. Beneath my feet cast down mine adversaries with thy great manly power, when I have praised thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सपत्न॒हन॑मृष॒भं घृ॒तेन॒ कामं॑ शिक्षामि ह॒विषाज्ये॑न।  
-नी॒चैः स॒पत्ना॒न्मम॑ पादय॒ त्वम॒भिष्टु॑तो मह॒ता वी॒र्ये᳡ण ॥
+सपत्नह᳓नम् ऋषभं᳓ घृते᳓न का᳓मं शिक्षामि हवि᳓षा᳓ज्येन ।  
+नीचैः᳓ सप᳓त्नान् म᳓म पदय त्व᳓म् अभि᳓ष्टुतो महता᳓ वीर्ये᳙ण ॥
 </details>
 
 <details><summary>पदपाठः</summary>

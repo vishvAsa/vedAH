@@ -14,10 +14,10 @@ title = "१२ इष्वा ऋजीयः"
 Straighter than any arrow let it fly against him, Heaven and Earth. So let that witchcraft seize again the wizard like a beast of chase.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इष्वा॒ ऋजी॑यः पततु॒ द्यावा॑पृथिवी॒ तं प्रति॑।  
-सा तं मृ॒गमि॑व गृह्णातु कृ॒त्या कृ॑त्या॒कृतं॒ पुनः॑ ॥
+इ᳓ष्वा ऋ᳓जीयः पततु द्या᳓वापृथिवी तं᳓ प्र᳓ति ।  
+सा᳓ तं᳓ मृग᳓म् इव गृह्णतु कृत्या᳓ कृत्याकृ᳓तं पु᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

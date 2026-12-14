@@ -20,9 +20,9 @@ madhokaśā ci ghṛtācī*.
 The Whip itself is Heaven, Earth is the handle, the point of juncture is the Air's mid-region. The lash is lightning, and the tip is golden.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒वी द॒ण्डो॒३॒॑न्तरि॑क्षं॒ गर्भो॒ द्यौः कशा॑ वि॒द्युत्प्र॑क॒शो हि॑र॒ण्ययो॑ बि॒न्दुः ॥
+पृथिवी᳓ दण्डो᳓ ऽन्त᳓रिक्षं ग᳓र्भो द्यौः᳓ क᳓शा विद्यु᳓त् प्रकशो᳓ हिरण्य᳓यो बिन्दुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

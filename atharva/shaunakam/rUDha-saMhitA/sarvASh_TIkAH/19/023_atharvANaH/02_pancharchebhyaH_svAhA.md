@@ -16,9 +16,9 @@ title = "०२ पञ्चर्चेभ्यः स्वाहा"
 Hail to the five-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑ञ्च॒र्चेभ्यः॒ स्वाहा॑ ॥
+पञ्चर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

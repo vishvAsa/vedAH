@@ -20,10 +20,10 @@ apparently *gachasi*⌋.
 Two of like colour, two unlike, two coloured black, two coloured red. The tawny and the tawny-eared, Vulture and Wolf, all these are killed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒क्ष्यौ॑ परि॒सर्प॑ति॒ यो नासे॑ परि॒सर्प॑ति।  
-द॒तां यो मद्यं॒ गच्छ॑ति॒ तं क्रिमिं॑ जम्भयामसि ॥
+यो᳓ अक्ष्यौ᳙ परिस᳓र्पति यो᳓ ना᳓से परिस᳓र्पति ।  
+दतां᳓ यो᳓ म᳓द्यं ग᳓छति तं᳓ क्रि᳓मिं जम्भयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,10 +20,10 @@ takes *devebhyas* in **c** first as dative and then as ablative.
 As thou conveyest offerings, Jatavedas! and fashionest the sacri- fice with knowledge, So bear thou to the Gods the prayer we utter. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ ह॒व्यं वह॑सि जातवेदो॒ यथा॑ य॒ज्ञं क॒ल्पय॑सि प्रजा॒नन्।  
-ए॒वा दे॒वेभ्यः॑ सुम॒तिं न॒ आ व॑ह॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓था हव्यं᳓ व᳓हसि जातवेदो य᳓था यज्ञं᳓ कल्प᳓यसि प्रजान᳓न् ।  
+एवा᳓ देवे᳓भ्यः सुमतिं᳓ न आ᳓ वह स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

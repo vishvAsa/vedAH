@@ -18,9 +18,9 @@ As to the meter, see the note to the preceding verse.
 स वा ऋ॒ग्भ्योऽजायत॒ तस्मा॒दृचो॑ऽजायन्त ॥३८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वा ऋ॒ग्भ्यो᳡जा॑यत॒ तस्मा॒दृचो॑ऽजायन्त ॥
+स᳓ वा᳓ ऋग्भ्यो᳓ ऽजायत त᳓स्माद् ऋ᳓चो ऽजायन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>

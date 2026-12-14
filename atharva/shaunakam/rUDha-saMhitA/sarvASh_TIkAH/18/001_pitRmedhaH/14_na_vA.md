@@ -27,10 +27,10 @@ instead *asuṁ yat*, and supplies a verb, *apaharet*, to govern *asum*.
 I will not fold mine arms about thy body: they call it sin when one comes near a sister. Not me--prepare thy pleasure with another. Thy brother seeks not this from thee, O fair one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न वा उ॑ ते त॒नूंत॒न्वा॒३॒॑ सं पि॑पृच्यां पा॒पमा॑हु॒र्यः स्वसा॑रं नि॒गच्छा॑त्।  
-असं॑यदे॒तन्मन॑सोहृ॒दो मे॒ भ्राता॒ स्वसुः॒ शय॑ने॒ यच्छयी॑य ॥
+न᳓ वा᳓ उ ते तनूं᳓ तन्वा᳙३ सं᳓ पिपृच्यां पाप᳓म् आहुर् यः᳓ स्व᳓सारं निग᳓छात् ।  
+अ᳓संयद् एत᳓न् म᳓नसो हृदो᳓ मे भ्रा᳓ता स्व᳓सुः श᳓यने य᳓च् छ᳓यीय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ to *dyāùṣ*.⌋
 May both the Asvins further our devotion. With ceaseless care deliver us, Wide-Ranger! O Father Heaven, keep from us all misfortunes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धि॒ये सम॑श्विना॒ प्राव॑तं न उरु॒ष्या ण॑ उरुज्म॒न्नप्र॑युच्छन्।  
-द्यौ॒३॒॑ष्पित॑र्या॒वय॑ दु॒च्छुना॒ या ॥
+धिये᳓ स᳓म् अश्विना प्रा᳓वतं न उरुष्या᳓ ण उरुज्मन्न् अ᳓प्रयुछन् ।  
+द्यौ᳙३ष् पि᳓तर् याव᳓य दुछु᳓ना या᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

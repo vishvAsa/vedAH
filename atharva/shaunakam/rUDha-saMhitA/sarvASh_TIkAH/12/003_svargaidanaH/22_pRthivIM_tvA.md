@@ -29,10 +29,10 @@ In Kāuś. 61. 30, the verse accompanies the smearing of a vessel
 Earth upon earth l set thee. This thy body is con-substantial,. but in form it differs. Whate'er hath been worn off or scratched in fixing, leak not thereat: I spread a charm to mend it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒वीं त्वा॑ पृथि॒व्यामा वे॑शयामि त॒नूः स॑मा॒नी विकृ॑ता त ए॒षा।  
-यद्य॑द्द्यु॒त्तं लि॑खि॒तमर्प॑णेन॒ तेन॒ मा सु॑स्रो॒र्ब्रह्म॒णापि॒ तद्व॑पामि ॥
+पृथिवीं᳓ त्वा पृथिव्या᳓म् आ᳓ वेशयामि तनूः᳓ समानी᳓ वि᳓कृता त एषा᳓ ।  
+य᳓द्यद् द्युत्तं᳓ लिखित᳓म् अ᳓र्पणेन ते᳓न मा᳓ सुस्रोर् ब्र᳓ह्मणा᳓पि त᳓द् वपामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

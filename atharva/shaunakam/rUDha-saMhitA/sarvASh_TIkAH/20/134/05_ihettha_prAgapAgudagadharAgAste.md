@@ -8,9 +8,9 @@ title = "०५ इहेत्थ प्रागपागुदगधराग
 Here east and west and north and south in iron mayst thou not be caught. The cup.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हेत्थ प्रागपा॒गुद॑ग॒धरा॒गास्ते॑ लाहणि॒ लीशा॑थी ॥
+इहे᳓त्थ᳓ प्रा᳓ग᳓पागु᳓दगध᳓राग् आ᳓स्ते लाहणि ली᳓शाथी ॥
 </details>
 
 <details><summary>पदपाठः</summary>

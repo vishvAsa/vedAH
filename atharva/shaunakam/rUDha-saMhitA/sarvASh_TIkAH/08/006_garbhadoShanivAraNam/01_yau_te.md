@@ -26,10 +26,10 @@ fly about like bees⌋.
 Let neither fiend of evil name, Alinsa, Vatsapa, desire Thy pair of husband-wooers which thy mother cleansed when, thou wast born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ ते॑ मा॒तोन्म॒मार्ज॑ जा॒तायाः॑ पति॒वेद॑नौ।  
-दु॒र्णामा॒ तत्र॒ मा गृ॑धद॒लिंश॑ उ॒त व॒त्सपः॑ ॥
+यौ᳓ ते मातो᳓न्ममा᳓र्ज जाता᳓याः पतिवे᳓दनौ ।  
+दुर्णा᳓मा त᳓त्र मा᳓ गृधद् अलिं᳓श उत᳓ वत्स᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

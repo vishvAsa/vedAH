@@ -25,10 +25,10 @@ comm. reads *ajirvis*, and glosses it with *ajīrṇas*, and Ludwig renders
 Upward must be thy way, O man, not downward: with life and mental vigour I endow thee. Ascend this car eternal, lightly rolling; then full of years shalt thou address the meeting.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒द्यानं॑ ते पुरुष॒ नाव॒यानं॑ जी॒वातुं॑ ते॒ दक्ष॑तातिं कृणोमि।  
-आ हि रोहे॒मम॒मृतं॑ सु॒खं रथ॒मथ॒ जिर्वि॑र्वि॒दथ॒मा व॑दासि ॥
+उद्या᳓नं ते पुरुष ना᳓वया᳓नं जीवा᳓तुं ते द᳓क्षतातिं कृनोमि ।  
+आ᳓ हि᳓ रो᳓हेम᳓म् अमृ᳓तं सुखं᳓ र᳓थम् अ᳓थ जि᳓र्विर् विद᳓थम् आ᳓ वदासि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

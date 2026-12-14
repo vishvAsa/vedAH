@@ -8,10 +8,10 @@ title = "१० स्तुष्व वर्ष्मन्पुरुवर
 Thou in that house which thy protection guardedh bestowest- wealth, the higher and the lower. Thou stablishest the two much-wandering Mothers, and bringest many deeds to their completion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तु॒ष्व व॑र्ष्मन्पुरु॒वर्त्मा॑नं॒ समृभ्वा॑णमि॒नत॑ममा॒प्तमा॒प्त्याना॑म्।  
-आ द॑र्शति॒ शव॑सा॒ भूर्यो॑जाः॒ प्र स॑क्षति प्रति॒मानं॑ पृथि॒व्याः ॥
+स्तुष्व᳓ वर्ष्मन् पुरुव᳓र्त्मानं स᳓म् ऋ᳓भ्वाणम् इन᳓तमम् आप्त᳓म् आप्त्या᳓नाम् ।  
+आ᳓ दर्शति श᳓वसा भू᳓र्योजाः प्र᳓ सक्षति प्रतिमा᳓नं पृथिव्याः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

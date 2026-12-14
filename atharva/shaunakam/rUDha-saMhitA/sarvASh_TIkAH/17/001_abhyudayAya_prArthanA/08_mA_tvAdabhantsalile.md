@@ -23,11 +23,11 @@ ar-*, which is doubtless the true *pada*-text.
 Let not the fowlers who are standing ready injure thee in the flood, within the waters. Ascend this heaven, leaving each curse behind thee, Favour us: let thy gracious love attend us. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा त्वा॑दभन्त्सलि॒ले अ॒प्स्व१॒॑न्तर्ये पा॒शिन॑ उप॒तिष्ठ॒न्त्यत्र॑।  
-हि॒त्वाश॑स्तिं॒दिव॒मारु॑क्ष ए॒तां स नो॑ मृड सुम॒तौ ते॑ स्याम॒ तवेद्वि॑ष्णो बहु॒धा वी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+मा᳓ त्वा दभन्त् सलिले᳓ अप्स्व् अ᳙१न्त᳓र् ये᳓ पाशि᳓न उपति᳓ष्ठन्त्य् अ᳓त्र ।  
+हित्वा᳓शस्तिं दि᳓वम् आ᳓रुक्ष एतां᳓ स᳓ नो मृड सुमतौ᳓ ते स्याम त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙नि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

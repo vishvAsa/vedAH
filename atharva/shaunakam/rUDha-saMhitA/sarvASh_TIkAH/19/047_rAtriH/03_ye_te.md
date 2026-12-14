@@ -33,10 +33,10 @@ in **c** would be a welcome addition to both meter and sense.
 Thy ninety-nine examiners, O Night, who look upon mankind, Eighty-and-eight in number, or seven-and-seventy are they.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॑ रात्रि नृ॒चक्ष॑सो द्र॒ष्टारो॑ नव॒तिर्नव॑।  
-अ॑शी॒तिः सन्त्य॒ष्टा उ॒तो ते॑ स॒प्त स॑प्त॒तिः ॥
+ये᳓ ते रात्रि नृच᳓क्षसो द्रष्टा᳓रो नवती᳓र् न᳓व ।  
+अशीतिः᳓ स᳓न्त्य् अष्टा᳓ उतो᳓ ते सप्त᳓ सप्ततिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ Ppp. reads in **b** *sahasrapoṣas*, and in **d** *‘smā* and *śivāi ’tu*
 He bears oblation, and his seed is butter. Thousand-fold plenty; sacrifice they call him. May he, the Bull, wearing the shape of Indra, come unto us, O Gods, bestowed, with blessing.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आज्यं॑ बिभर्ति घृ॒तम॑स्य॒ रेतः॑ साह॒स्रः पोष॒स्तमु॑ य॒ज्ञमा॑हुः।  
-इन्द्र॑स्य रू॒पमृ॑ष॒भो वसा॑नः॒ सो अ॒स्मान्दे॑वाः शि॒व ऐतु॑ द॒त्तः ॥
+आ᳓जं बिभर्ति घृत᳓म् अस्य रे᳓तः साहस्रः᳓ पो᳓षस् त᳓म् उ यज्ञ᳓म् आहुः ।  
+इ᳓न्द्रस्य रूप᳓म् ऋषभो᳓ व᳓सानः सो᳓ अस्मा᳓न् देवाः शिव᳓ ऐ᳓तु दत्तः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

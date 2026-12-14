@@ -24,10 +24,10 @@ measure out the sacrificial hearth. ⌊Cf. 137. 4, note.⌋
 Earth, may thy summer, and thy rains, and autumn, thy winter, and thy dewy frosts, and spring-time. May thy years, Prithivi! and ordered seasons, and day and night pour out for us abundance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्री॒ष्मस्ते॑ भूमे व॒र्षाणि॑ श॒रद्धे॑म॒न्तः शिशि॑रो वस॒न्तः।  
-ऋ॒तव॑स्ते॒ विहि॑ता हाय॒नीर॑होरा॒त्रे पृ॑थिवि नो दुहाताम् ॥
+ग्रीष्म᳓स् ते भूमे वर्षा᳓णि शर᳓द् धेमन्तः᳓ शि᳓शिरो वसन्तः᳓ ।  
+ऋत᳓वस् ते वि᳓हिता हायनी᳓र् अहोरात्रे᳓ पृथिवि नो दुहाताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

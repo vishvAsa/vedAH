@@ -17,9 +17,9 @@ quit thee: so one says to him.
 Thou hast eaten this turned hitherward; thy downward breath will leave thee; so he said to this one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्यञ्चं॑ चैनं॒ प्राशी॑रपा॒नास्त्वा॑ हास्य॒न्तीत्ये॑नमाह ॥
+प्रत्य᳓ञ्चं चैनं प्रा᳓शीर् अपाना᳓स् त्वा हास्यन्ती᳓त्य् एनम् आह ।
 </details>
 
 <details><summary>पदपाठः</summary>

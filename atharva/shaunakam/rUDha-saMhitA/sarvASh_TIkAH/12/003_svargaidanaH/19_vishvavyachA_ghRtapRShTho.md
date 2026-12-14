@@ -26,10 +26,10 @@ is done. The third pāda lacks a syllable, unless we may resolve
 Soon to be, decked with butter, all-embracing, come to this world wherewith birth unites thee. Seize thou the winnowing-fan which rains have nourished, and let this separate the chaff and refuse.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वव्य॑चा घृ॒तपृ॑ष्ठो भवि॒ष्यन्त्सयो॑निर्लो॒कमुप॑ याह्ये॒तम्।  
-व॒र्षवृ॑द्ध॒मुप॑ यच्छ॒ शूर्पं॒ तुषं॑ प॒लावा॒नप॒ तद्वि॑नक्तु ॥
+विश्व᳓व्यचा घृत᳓पृष्ठो भविष्य᳓न्त् स᳓योनिर् लोक᳓म् उ᳓प याह्य् एत᳓म् ।  
+वर्ष᳓वृद्धम् उ᳓प यछ शू᳓र्पं तु᳓षं पला᳓वान् अ᳓प त᳓द् विनक्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

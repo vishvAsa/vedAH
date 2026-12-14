@@ -27,10 +27,10 @@ the mss. *syonáṁ me s-*, and *purúḥ pṛ-*.
 May my self remain in my body: may I enjoy the full time of life, Rest thee pleasantly: pour forth abundance, purifying thyself in Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒नूस्त॒न्वा᳡ मे सहे द॒तः सर्व॒मायु॑रशीय।  
-स्यो॒नं मे॑ सीद पु॒रुः पृ॑णस्व॒ पव॑मानः स्व॒र्गे ॥
+तनू᳓स् तन्वा᳙ मे सहे दतः᳓ स᳓र्वम् आ᳓युर् अशीय ।  
+स्योनं᳓ मे सीद पुरुः᳓ पृणस्व प᳓वमानः स्वर्गे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

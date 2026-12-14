@@ -24,9 +24,9 @@ that book v. might be intended.⌋ ⌊See pages clvii-viii.⌋
 Hail to the Great Section!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑हत्का॒ण्डाय॒ स्वाहा॑ ॥
+महत्काण्डा᳓य स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

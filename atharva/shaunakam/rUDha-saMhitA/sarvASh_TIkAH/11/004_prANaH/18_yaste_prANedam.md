@@ -18,10 +18,10 @@ Ppp. separates *prāṇa idaṁ* in **a**.
 The man who knows this truth of thee, O Prana, and what bears thee up To him will all present their gift of tribute in that loftiest will all present their gift of tribute in that loftiest world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ प्राणे॒दं वे॑द॒ यस्मिं॑श्चासि॒ प्रति॑ष्ठितः।  
-सर्वे॒ तस्मै॑ ब॒लिं ह॑रान॒मुष्मिं॑ल्लो॒क उ॑त्त॒मे ॥
+य᳓स् ते प्राणेदं᳓ वेद य᳓स्मिंश् चासि प्र᳓तिष्ठितः ।  
+स᳓र्वे त᳓स्मै बलिं᳓ हरान् अमु᳓ष्मिंल् लोक᳓ उत्तमे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

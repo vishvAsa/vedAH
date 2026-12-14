@@ -25,10 +25,10 @@ to *brahmacarya:* see Deussen, p. 281, p. 278.⌋
 By self-restraint a maiden finds a youth to be her wedded lord. By self-restraint the ox and horse seek to win fodder for them- selves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्म॒चर्ये॑ण क॒न्या॒ युवा॑नं विन्दते॒ पति॑म्।  
-अ॑न॒ड्वान्ब्र॑ह्म॒चर्ये॒णाश्वो॑ घा॒सं जि॑गीर्षति ॥
+ब्रह्मच᳓र्येण कन्या᳙ यु᳓वानम् विन्दते प᳓तिम् ।  
+अनड्वा᳓न् ब्रह्मच᳓र्येणा᳓श्वो घासं᳓ जिगीर्षति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

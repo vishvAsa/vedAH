@@ -8,9 +8,9 @@ title = "०५ एतं पृच्छ"
 Question this man, Where do I ask?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तं पृ॑च्छ॒ कुहं॑ पृच्छ ॥
+एतं᳓ पृछ कु᳓हं पृछ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

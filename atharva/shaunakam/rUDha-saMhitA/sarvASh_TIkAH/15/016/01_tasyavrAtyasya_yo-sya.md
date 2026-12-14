@@ -16,10 +16,10 @@ title = "०१ तस्यव्रात्यस्य योऽस्य"
 His first downward breath is the time of Full Moon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ प्रथ॒मोऽपा॒नः सा पौ॑र्णमा॒सी ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य प्रथमो᳓ ऽपानः᳓ सा᳓ पौर्णमासी᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ with them (reading corruptly *anū́kyās*): ⌊Poona ed., p. 420, rightly
 Sweet unto thee be Waters of the waste and Waters of the pool. Sweet be the Waters dug from earth, to thee, and Waters brought in jars.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं त॒ आपो॑ धन्व॒न्याः॒᳡३॒॑ शं ते॑ सन्त्वनू॒प्याः॑।  
-शं ते॑ खनि॒त्रिमा॒ आपः॒ शं याः कु॒म्भेभि॒राभृ॑ताः ॥
+शं᳓ त आ᳓पो धन्वन्या᳙३ः शं᳓ ते सन्त्व् अनूप्याः᳙ ।  
+शं᳓ ते खनित्रि᳓मा आ᳓पः शं᳓ याः᳓ कुम्भे᳓भिर् आ᳓भृताः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

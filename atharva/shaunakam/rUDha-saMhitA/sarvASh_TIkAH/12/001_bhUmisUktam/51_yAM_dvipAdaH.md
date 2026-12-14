@@ -29,11 +29,11 @@ friction of branches is here alluded to, and cites parallels. We may add
 To whom the winged bipeds fly together, birds of each various kind, the swans, the eagles; On whom the Wind comes rushing, Matarisvan, rousing the dust and causing trees to tremble, and flame pursues the blast. hither and thither;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां द्वि॒पादः॑ प॒क्षिणः॑ सं॒पत॑न्ति हं॒साः सु॑प॒र्णाः श॑कु॒ना वयां॑सि।  
-यस्यां॒ वातो॑ मात॒रिश्वेय॑ते॒ रजां॑सि कृ॒ण्वंश्च्या॒वयं॑श्च वृ॒क्षान्।  
-वात॑स्य प्र॒वामु॑प॒वामनु॑ वात्य॒र्चिः ॥
+यां᳓ द्विपा᳓दः पक्षि᳓णः संप᳓तन्ति हंसाः᳓ सुपर्णाः᳓ शकुना᳓ व᳓यांसि ।  
+य᳓स्यां वा᳓तो मातरि᳓श्वे᳓यते र᳓जांसि कृण्वं᳓श् च्याव᳓यंश् च वृक्षा᳓न् ।  
+वा᳓तस्य प्रवा᳓म् उपवा᳓म् अ᳓नु वात्य् अर्चिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ Ppp. reads at the end *prathamobhā*. The mss. all have *ca rtásya* in
 Turned to thee, House! I come to thee, innocent, turned to welcome me: For Fire and Water are within, the first chief door of sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒तीचीं॑ त्वा प्रती॒चीनः॒ शाले॒ प्रैम्यहिं॑सतीम्।  
-अ॒ग्निर्ह्य१॒॑न्तराप॑श्च॒र्तस्य॑ प्रथ॒मा द्वाः ॥
+प्रती᳓चीं त्वा प्रतीची᳓नः शा᳓ले प्रै᳓म्य् अ᳓हिंसतीम् ।  
+अग्नि᳓र् ह्य् अ᳙न्त᳓र् आ᳓पश् च ऋत᳓स्य प्रथमा᳓ द्वाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -16,9 +16,9 @@ title = "५४ ओषन्ती समोषन्ती"
 Consuming, burning all things up, the thunderbolt of spell and charm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑न्ती स॒मोष॑न्ती॒ ब्रह्म॑णो॒ वज्रः॑ ॥
+ओ᳓षन्ती समो᳓षन्ती ब्र᳓ह्मणो व᳓ज्रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

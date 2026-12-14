@@ -18,10 +18,10 @@ Ppp. ⌊see under vs. 25⌋ reads at the end *iti* for *abhi*.
 Hitherward unto thee I bring the Plants that cure all maladies, All Plants wherein physicians have discovered health-bestowing power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑तीषु मनु॒ष्या᳡ भेष॒जं भि॒षजो॑ वि॒दुः।  
-ताव॑तीर्वि॒श्वभे॑षजी॒रा भ॑रामि॒ त्वाम॒भि ॥
+या᳓वतीषु मनुष्या᳙ भेषजं᳓ भिष᳓जो विदुः᳓ ।  
+ता᳓वतीर् विश्व᳓भेषजीर् आ᳓ भरामि त्वा᳓म् अभि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

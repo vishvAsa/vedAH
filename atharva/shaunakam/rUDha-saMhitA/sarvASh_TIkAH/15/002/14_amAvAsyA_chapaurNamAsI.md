@@ -14,9 +14,9 @@ moon the two footmen, mind the etc. etc.
 New Moon Night and Full Moon Night are his running attendants, Mind, etc. as in stanza 1.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑मावा॒स्या᳡ चपौर्णमा॒सी च॑ परिष्क॒न्दौ मनो॑ विप॒थम्।
+अमावास्या᳙ च पौर्णमासी᳓ च परिष्कन्दौ᳓ म᳓नो विपथ᳓म् ।
 </details>
 
 <details><summary>पदपाठः</summary>

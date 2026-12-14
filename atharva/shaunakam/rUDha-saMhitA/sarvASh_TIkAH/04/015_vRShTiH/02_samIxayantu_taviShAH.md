@@ -27,10 +27,10 @@ meter of **d** by reading *óṣadhīr vírūpaḥ;* **a** is the only real
 Let them show forth, the strong, the bounteous Maruts: let plants and shrubs be hung with drops of moisture. Let floods of rain refresh the ground with gladness and herbs spring various with each form and colour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समी॑क्षयन्तु तवि॒षाः सु॒दान॑वो॒ऽपां रसा॒ ओष॑धीभिः सचन्ताम्।  
-व॒र्षस्य॒ सर्गा॑ महयन्तु॒ भूमिं॒ पृथ॑ग्जायन्ता॒मोष॑धयो वि॒श्वरू॑पाः ॥
+स᳓म् ईक्षयन्तु तविषाः᳓ सुदा᳓नवो ऽपां᳓ र᳓सा ओ᳓षधीभिः सचन्ताम् ।  
+वर्ष᳓स्य स᳓र्गा महयन्तु भू᳓मिं पृ᳓थग् जायन्ताम् ओ᳓षधयो विश्व᳓रूपाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

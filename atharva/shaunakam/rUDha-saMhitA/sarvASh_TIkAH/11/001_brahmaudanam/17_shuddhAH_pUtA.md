@@ -33,10 +33,10 @@ seen. But this is all mere suggestion.⌋
 Purified, bright, and holy, let these Women, these lucid waters glide into the caldron. Cattle and many children may they give us. May he who cooks. the Odana go to heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒द्धाः पू॒ता यो॒षितो॑ य॒ज्ञिया॑ इ॒मा आप॑श्च॒रुमव॑ सर्पन्तु शु॒भ्राः।  
-अदुः॑ प्र॒जां ब॑हु॒लान्प॒शून्नः॑ प॒क्तौद॒नस्य॑ सु॒कृता॑मेतु लो॒कम् ॥
+शुद्धाः᳓ पुता᳓ योषि᳓तो यज्ञि᳓या इमा᳓ आ᳓पश् चरु᳓म् अ᳓व सर्पन्तु शुभ्राः᳓ ।  
+अ᳓दुः प्रजां᳓ बहुला᳓न् पशू᳓न् नः पक्तौ᳓दन᳓स्य सुकृ᳓ताम् एतु लोक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

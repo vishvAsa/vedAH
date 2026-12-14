@@ -21,10 +21,10 @@ matured'⌋ *durbalasya*.
 Illumining, as 'twere, with light, thou movest at the head of plants. The saviour of the simple man art thou, and slayer of the fiends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्र॑मे॒ष्योष॑धीनां॒ ज्योति॑षेवाभिदी॒पय॑न्।  
-उ॒त त्रा॒तासि॒ पाक॒स्याथो॑ ह॒न्तासि॑ र॒क्षसः॑ ॥
+अ᳓ग्रम् एष्य् ओ᳓षधीनां ज्यो᳓तिषेवाभिदीप᳓यन् ।  
+उत᳓ त्राता᳓सि पा᳓कस्या᳓थो हन्ता᳓सि रक्ष᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

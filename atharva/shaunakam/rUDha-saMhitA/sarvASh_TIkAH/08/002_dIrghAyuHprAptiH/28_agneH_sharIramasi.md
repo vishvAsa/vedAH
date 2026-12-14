@@ -31,10 +31,10 @@ Anukr. (cf. end of h. 1) says *ādyasahitam*.⌋
 Body of Agni prompt to save, slayer of fiends and foes art thou, Yea, banisher of malady, the healing balm called Putudru.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेः शरी॑रमसि पारयि॒ष्णु र॑क्षो॒हासि॑ सपत्न॒हा।  
-अथो॑ अमीव॒चात॑नः पू॒तुद्रु॒र्नाम॑ भेष॒जम् ॥
+अग्नेः᳓ श᳓रीरम् असि पारयिष्णु᳓ रक्षोहा᳓सि सपत्नहा᳓ ।  
+अ᳓थो अमीवचा᳓तनः पूतु᳓द्रुर् ना᳓म भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

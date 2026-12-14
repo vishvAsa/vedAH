@@ -22,10 +22,10 @@ repeated unintelligently from the preceding⌋.
 Breed, O Vachaspati, joy and understanding, kine i n our stall and children in our consorts. Even here may Prana be our friend: may Agni, O Parameshthin, give thee life and splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाच॑स्पते सौमन॒सं मन॑श्च गो॒ष्ठे नो॒ गा ज॒नय॒ योनि॑षु प्र॒जाः।  
-इ॒हैव प्रा॒णः स॒ख्ये नो॑ अस्तु॒ तं त्वा॑ परमेष्ठि॒न्पर्य॒हमायु॑षा॒ वर्च॑सा दधामि ॥
+वा᳓चस् पते सौमनसं᳓ म᳓नश् च गोष्ठे᳓ नो गा᳓ जन᳓य यो᳓निषु प्रजाः᳓ ।  
+इहै᳓व᳓ प्राणः᳓ सख्ये᳓ नो अस्तु तं᳓ त्वा परमेष्ठिन् प᳓र्य् अह᳓म् आ᳓युषा व᳓र्चसा दधातु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

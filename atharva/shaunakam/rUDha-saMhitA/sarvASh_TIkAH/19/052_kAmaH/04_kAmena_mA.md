@@ -23,10 +23,10 @@ mām* as two words⌋. Ppp. combines *kāmā ”gan* in **a**.
 O Kama, with whatever wish we make this offering to thee, May it be all fulfilled to us. Then taste this sacrifice, All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कामे॑न मा॒ काम॒ आग॒न्हृद॑या॒द्धृद॑यं॒ परि॑।  
-यद॒मीषा॑म॒दो मन॒स्तदैतूप॑ मामि॒ह ॥
+का᳓मेन मा का᳓म आ᳓गन् हृ᳓दयाद् धृ᳓दयं प᳓रि ।  
+य᳓द् अमी᳓षाम् अदो᳓ म᳓नस् त᳓द् ऐ᳓तू᳓प माम् इह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

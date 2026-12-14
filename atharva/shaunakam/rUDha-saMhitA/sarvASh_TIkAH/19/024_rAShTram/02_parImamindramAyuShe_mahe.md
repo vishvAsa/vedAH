@@ -34,10 +34,10 @@ an easier and better text; ⌊his *mā* goes easily as an appositive with
 Invest this Indra for long life, invest him for great princely power, That I may lead him on to eld, that the man watch his princedom long.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परी॒ममिन्द्र॒मायु॑षे म॒हे क्ष॒त्राय॑ धत्तन।  
-यथै॑नं ज॒रसे॒ नयां ज्योक्क्ष॒त्रेऽधि॑ जागरत् ॥
+प᳓रीम᳓म् इ᳓न्द्रम् आ᳓युषे महे᳓ क्षत्रा᳓य धत्तन ।  
+य᳓थैनं जर᳓से न᳓याज् ज्यो᳓क् क्षत्रे᳓ ऽधि जागरत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

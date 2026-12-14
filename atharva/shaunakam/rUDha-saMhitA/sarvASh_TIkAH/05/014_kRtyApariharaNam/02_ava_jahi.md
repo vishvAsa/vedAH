@@ -18,10 +18,10 @@ Ppp. omits, probably by oversight, the first half-verse.
 Beat thou the Yatudhanas back, drive thou away the sorcerer; And chase afar, O Plant, the man who fain would do us injury.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ जहि यातु॒धाना॒नव॑ कृत्या॒कृतं॑ जहि।  
-अथो॒ यो अ॒स्मान्दिप्स॑ति॒ तमु॒ त्वं ज॑ह्योषधे ॥
+अ᳓व जहि यातुधा᳓नान् अ᳓व कृत्याकृ᳓तं जहि ।  
+अ᳓थो यो᳓ अस्मा᳓न् दि᳓प्सति त᳓म् उ त्वं᳓ जह्य् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

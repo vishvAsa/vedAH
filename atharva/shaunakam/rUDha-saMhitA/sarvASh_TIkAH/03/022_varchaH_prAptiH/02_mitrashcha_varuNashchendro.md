@@ -26,10 +26,10 @@ reading *cetutaḥ* (!) and Op. as reading *cetatú*.⌋
 On this have Mitra, Varuna, Indra, and Rudra fixed their thought. May those all-fostering deities anoint and balm me with his strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्रश्च॒ वरु॑ण॒श्चेन्द्रो॑ रु॒द्रश्च॑ चेततुः।  
-दे॒वासो॑ वि॒श्वधा॑यस॒स्ते मा॑ञ्जन्तु॒ वर्च॑सा ॥
+मित्र᳓श् च व᳓रुणश् चे᳓न्द्रो रुद्र᳓श् च चेततु ।  
+देवा᳓सो विश्व᳓धायसस् ते᳓ माञ्जन्तु व᳓र्चसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

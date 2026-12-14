@@ -20,9 +20,9 @@ expects us to resolve *pari-ā-* once, but not both times. Bp. reads
 Uprooting when she is being turned round, destruction when she hath been turned round;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॑ल॒बर्ह॑णी पर्याक्रि॒यमा॑णा॒ क्षितिः॑ प॒र्याकृ॑ता ॥
+मूलब᳓र्हणी पर्याक्रिय᳓माणा क्षि᳓तिः पर्या᳓कृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

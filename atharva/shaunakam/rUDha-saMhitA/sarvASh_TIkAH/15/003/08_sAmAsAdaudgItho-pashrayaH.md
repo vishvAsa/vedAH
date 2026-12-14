@@ -23,9 +23,9 @@ should be something that leans against or is leaned against.
 The Saman was the Cushion, and chanting the bolster.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सामा॑सा॒दउ॑द्गी॒थो᳡ऽप॑श्र॒यः ॥
+सा᳓मासाद᳓ उद्गीथो᳓ ऽपश्रयः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

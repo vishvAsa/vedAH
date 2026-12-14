@@ -22,10 +22,10 @@ epithets in **a** and **b** are not repetitious.
 Let him be treasure-lord of goodly treasures, let him as King be master of the people. Grant unto him great power and might, O Indra, and strip his enemy of strength and vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यम॑स्तु॒ धन॑पति॒र्धना॑नाम॒यं वि॒शां वि॒श्पति॑रस्तु॒ राजा॑।  
-अ॒स्मिन्नि॑न्द्र॒ महि॒ वर्चां॑सि धेह्यव॒र्चसं॑ कृणुहि॒ शत्रु॑मस्य ॥
+अय᳓म् अस्तु ध᳓नपतिर् ध᳓नानाम् अयं᳓ विशां᳓ विश्प᳓तिर् अस्तु रा᳓जा ।  
+अस्मि᳓न्न् इन्द्र म᳓हि व᳓र्चांसि धेह्य् अवर्च᳓सं कृणुहि श᳓त्रुम् अस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

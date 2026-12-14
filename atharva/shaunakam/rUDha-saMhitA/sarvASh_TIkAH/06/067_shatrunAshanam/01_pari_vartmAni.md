@@ -19,10 +19,10 @@ That is (**a**), to prevent access to our villages. The comm. takes
 Indra and Pushan have gone forth along the ways on every side. To-day those hosts of enemies must flee bewildered far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ वर्त्मा॑नि स॒र्वत॒ इन्द्रः॑ पू॒षा च॑ सस्रतुः।  
-मुह्य॑न्त्व॒द्यामूः सेना॑ अमित्राणां परस्त॒राम् ॥
+प᳓रि व᳓र्त्मानि सर्व᳓त इ᳓न्द्रः पूषा᳓ च सस्रतुः ।  
+मु᳓ह्यन्त्व् अद्या᳓मूः᳓ से᳓ना अमित्राणां परस्तरा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

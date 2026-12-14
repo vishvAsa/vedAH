@@ -21,10 +21,10 @@ The three Yajus texts have, in **a**, *kurmás* for *kṛṇmás*, and VS.MS.
 Prosper this man, O Agni, in whose house we offer sacrifice. May Soma bless him, and the God here present, Brahmanaspati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ कृ॒ण्मो ह॒विर्गृ॒हे तम॑ग्ने वर्धया॒ त्वम्।  
-तस्मै॒ सोमो॒ अधि॑ ब्रवद॒यं च॒ ब्रह्म॑ण॒स्पतिः॑ ॥
+य᳓स्य कृण्मो᳓ हवि᳓र् गृहे᳓ त᳓म् अग्ने वर्धया त्व᳓म् ।  
+त᳓स्मै सो᳓मो अ᳓धि ब्रवद् अयं᳓ च ब्र᳓ह्मणस् प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

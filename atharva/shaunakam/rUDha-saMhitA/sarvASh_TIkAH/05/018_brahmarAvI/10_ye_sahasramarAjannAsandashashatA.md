@@ -21,10 +21,10 @@ tvā*. A syllable is lacking in **a**, unnoted by the Anukr.
 They who, themselves ten hundred, were the rulers of a thousand men, The Vaitahavyas, were destroyed for that they ate a Brahman's cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये स॒हस्र॒मरा॑ज॒न्नास॑न्दशश॒ता उ॒त।  
-ते ब्रा॑ह्म॒णस्य॒ गां ज॒ग्ध्वा वै॑तह॒व्याः परा॑भवन् ॥
+ये᳓ सह᳓स्रम् अ᳓राजन्न् आ᳓सन् दशशता᳓ उत᳓ ।  
+ते᳓ ब्राह्मण᳓स्य गां᳓ जग्ध्वा᳓ वैतहव्याः᳓ प᳓राभवन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -29,10 +29,10 @@ rather 'wait upon' (so Grill), only then we should expect rather
 Follow me, Cows, as master of the cattle. Here may this Cow- pen make you grow and prosper, Still while we live may we approach you living, ever increasing with the growth of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मया॑ गावो॒ गोप॑तिना सचध्वम॒यं वो॑ गो॒ष्ठ इ॒ह पो॑षयि॒ष्णुः।  
-रा॒यस्पोषे॑ण बहु॒ला भव॑न्तीर्जी॒वा जीव॑न्ती॒रुप॑ वः सदेम ॥
+म᳓या गावो गो᳓पतिना सचध्वम् अयं᳓ वो गोष्ठ᳓ इह᳓ पोषयिष्णुः᳓ ।  
+राय᳓स् पो᳓षेण बहुला᳓ भ᳓वन्तीर् जीवा᳓ जी᳓वन्तीर् उ᳓प वः सदेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

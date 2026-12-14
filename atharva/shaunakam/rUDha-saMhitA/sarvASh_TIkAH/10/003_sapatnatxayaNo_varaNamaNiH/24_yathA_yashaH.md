@@ -18,11 +18,11 @@ Ppp. reads *jātavedasi* instead of *parameṣṭhini*.
 As glory dwelleth in the Lord of Life and in this God Supreme,. So may the Charm, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ यशः॑ प्र॒जाप॑तौ॒ यथा॒स्मिन्प॑रमे॒ष्ठिनि॑।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था य᳓शः प्रजा᳓पतौ य᳓थास्मि᳓न् परमेष्ठि᳓नि ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

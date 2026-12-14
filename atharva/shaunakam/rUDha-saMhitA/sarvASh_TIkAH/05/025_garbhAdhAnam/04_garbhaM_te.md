@@ -19,10 +19,10 @@ Ppp. reads *rājā varuṇo* for *mitrāvaruṇāu* in **a**.
 Let Mitra-Varuna and God Brihaspati lay the germ in thee. Indra and Agni lay the germ, Dhatar bestow the germ in thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गर्भं॑ ते मि॒त्रावरु॑णौ॒ गर्भं॑ दे॒वो बृह॒स्पतिः॑।  
-गर्भं॑ त॒ इन्द्र॑श्चा॒ग्निश्च॒ गर्भं॑ धा॒ता द॑धातु ते ॥
+ग᳓र्भं ते मित्रा᳓व᳓रुणौ ग᳓र्भम् देवो᳓ बृ᳓हस्प᳓तिः ।  
+ग᳓र्भं त इ᳓न्द्रश् चाग्नि᳓श् च ग᳓र्भं धाता᳓ दधातु ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

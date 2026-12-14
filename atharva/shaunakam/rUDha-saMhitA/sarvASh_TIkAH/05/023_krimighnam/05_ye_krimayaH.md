@@ -19,10 +19,10 @@ in **a** *sitavakṣās*, and in **b** *sitabāhavas*.
 Eastward the Sun is mounting, seen of all, destroying thing unseen, Crushing and killing all the worms invisible and visible.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये क्रिम॑यः शिति॒कक्षा॒ ये कृ॒ष्णाः शि॑ति॒बाह॑वः।  
-ये के च॑ वि॒श्वरू॑पा॒स्तान्क्रिमी॑न् जम्भयामसि ॥
+ये᳓ क्रि᳓मयः शितिक᳓क्षा ये᳓ कृष्णाः᳓ शितिबा᳓हवः ।  
+ये᳓ के᳓ च विश्व᳓रूपास् ता᳓न् क्रि᳓मीन् जम्भयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

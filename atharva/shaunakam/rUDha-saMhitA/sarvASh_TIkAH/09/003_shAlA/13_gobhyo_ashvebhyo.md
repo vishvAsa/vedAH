@@ -19,10 +19,10 @@ Ppp. lacks, probably by an oversight, the second half-verse.
 Homage to kine and steeds! to all that shall be born within the house We loose the bonds that fasten thee, mother of multitudes to come!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गोभ्यो॒ अश्वे॑भ्यो॒ नमो॒ यच्छाला॑यां वि॒जाय॑ते।  
-विजा॑वति॒ प्रजा॑वति॒ वि ते॒ पाशां॑श्चृतामसि ॥
+गो᳓भ्यो अ᳓श्वेभ्यो न᳓मो य᳓च् छा᳓लायां विजा᳓यते ।  
+वि᳓जावति प्र᳓जावति वि᳓ ते पा᳓शांश् चृतामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

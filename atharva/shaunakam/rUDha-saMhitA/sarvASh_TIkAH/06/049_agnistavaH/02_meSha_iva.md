@@ -35,10 +35,10 @@ KZ. xxxiv. 458. Hillebrandt discusses this vs., *Ved. Mythol.* i. 154.⌋
 Thou like a fleece contractest and expandest thee what time the upper stone and that below devour. Closely compressing head with head and breast with breast he crunches up the tendrils with his yellow jaws.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒ष इ॑व॒ वै सं च॒ वि चो॒र्व᳡च्यसे॒ यदु॑त्तर॒द्रावुप॑रश्च॒ खाद॑तः।  
-शी॒र्ष्णा शिरोऽप्स॒साप्सो॑ अ॒र्दय॑न्नं॒शून्ब॑भस्ति॒ हरि॑तेभिरा॒सभिः॑ ॥
+मेष᳓ इव वै᳓ सं᳓ च वि᳓ चोर्व् अ᳙च्यसे य᳓द् उत्तरद्रा᳓व् उ᳓परश् च खा᳓दतः ।  
+शीर्ष्णा᳓ शि᳓रो᳓ ऽप्ससा᳓प्सो अर्द᳓यन्न् अंशू᳓न् बभस्ति ह᳓रितेभिर् आस᳓भिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

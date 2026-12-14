@@ -18,9 +18,9 @@ The distinction between *pṛṣṭí* and *párśu* is not clear.
 The consorts of the Gods are the ribs, the attendants are ribs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वानां॒ पत्नीः॑ पृ॒ष्टय॑ उप॒सदः॒ पर्श॑वः ॥
+देवा᳓नां प᳓त्नीः पृष्ट᳓य उपस᳓दः प᳓र्शवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

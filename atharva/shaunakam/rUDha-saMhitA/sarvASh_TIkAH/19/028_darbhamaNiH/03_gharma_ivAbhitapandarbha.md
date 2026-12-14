@@ -33,10 +33,10 @@ also W's O.D.L.), and completes it secunda manu, giving *sapátnānām*.⌋
 O Darbha, burning round like heat, consuming foes, O Amulet,. Like Indra rending Vala cleave mine adversaries' hearts in twain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घ॒र्म इ॑वाभि॒तप॑न्दर्भ द्विष॒तो नि॒तप॑न्मणे।  
-हृ॒दः स॒पत्ना॑नां भि॒न्द्धीन्द्र॑ इव विरु॒जन् ब॒लम् ॥
+घर्म᳓ इवाभित᳓पन् दर्भ द्विषतो᳓ नित᳓पन् मणे ।  
+हृदः᳓ सप᳓त्नानां भिन्द्धी᳓न्द्र इव विरुजं᳓ बल᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

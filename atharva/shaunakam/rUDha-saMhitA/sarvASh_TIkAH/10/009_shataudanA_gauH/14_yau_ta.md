@@ -18,10 +18,10 @@ Ppp. reads instead *yat te mukhaṁ yā te jihvā ye dantā yā ca te hanū*.
 Let both thy lips, thy nostrils, both thy horns, and these two eyes of thine. Pour for the given, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ त॒ ओष्ठौ॒ ये नासि॑के॒ ये शृङ्गे॒ ये च॒ तेऽक्षि॑णी।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+यौ᳓ त ओ᳓ष्ठौ ये᳓ ना᳓सिके ये᳓ शृ᳓ङ्गे ये᳓ च ते᳓ ऽक्षिणी ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

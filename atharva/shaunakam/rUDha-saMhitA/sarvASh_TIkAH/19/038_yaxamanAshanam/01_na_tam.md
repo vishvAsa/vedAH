@@ -29,10 +29,10 @@ half-verse.⌋
 Never Consumption, never curse touches the man, Arundhati! Whom the delicious odour of the healing Bdellium penetrates
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न तं यक्ष्मा॒ अरु॑न्धते॒ नैनं॑ श॒पथो॑ अश्नुते।  
-यं भे॑ष॒जस्य॑ गुल्गु॒लोः सु॑र॒भिर्ग॒न्धो अ॑श्नु॒ते ॥
+न᳓ तं᳓ य᳓क्ष्मा अ᳓रुन्धते नै᳓नं शप᳓थो अश्नुते ।  
+यं᳓ भेषज᳓स्य गुल्गुलोः᳓ सुरभि᳓र् गन्धो᳓ अश्नुते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

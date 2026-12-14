@@ -23,10 +23,10 @@ lacking in Bp. In **c**, we may pronounce *pratrāsā́mít-*.⌋
 Wrought out of wood, compact with straps of leather, dear to all the clan, Bedewed with sacrificial oil, speak terror to our enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॑नस्प॒त्यः संभृ॑त उ॒स्रिया॑भिर्वि॒श्वगो॑त्र्यः।  
-प्र॑त्रा॒सम॒मित्रे॑भ्यो व॒दाज्ये॑ना॒भिघा॑रितः ॥
+वानस्पत्यः᳓ सं᳓भृत उस्रि᳓याभिर् विश्व᳓गोत्र्यः ।  
+प्रत्रास᳓म् अमि᳓त्रेभ्यो वदा᳓ज्येनाभि᳓घारितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

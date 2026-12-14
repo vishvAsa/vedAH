@@ -22,10 +22,10 @@ in the comm. to Prāt. ii. 68.
 From heaven they come, they visit earth, and rising from earth unite themselves with air's mid-region, Purified, excellent, they with shine in beauty. Thus may they lead us to the world of Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ य॑न्ति दि॒वः पृ॑थि॒वीं स॑चन्ते॒ भूम्याः॑ सचन्ते॒ अध्य॒न्तरि॑क्षम्।  
-शु॒द्धाः स॒तीस्ता उ॑ शुम्भन्त ए॒व ता नः॑ स्व॒र्गम॒भि लो॒कं न॑यन्तु ॥
+आ᳓ यन्ति दिवः᳓ पृथिवीं᳓ सचन्ते भू᳓म्याः सचन्ते अ᳓ध्य् अन्त᳓रिक्षम् ।  
+शुद्धाः᳓ सती᳓स् ता᳓ उ शुम्भन्त एव᳓ ता᳓ नः स्वर्ग᳓म् अभि᳓ लोकं᳓ नयन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

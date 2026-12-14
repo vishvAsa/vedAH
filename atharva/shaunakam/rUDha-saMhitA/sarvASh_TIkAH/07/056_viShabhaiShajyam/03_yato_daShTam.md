@@ -27,10 +27,10 @@ thou art bitten' etc.; and *dhītám* by *pitaṁ sarpādinā*. Ppp. reads
 Whatever bit, or sucked thy blood, we summon thence away from thee The ineffectual poison of the little sharply-stinging gnat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यतो॑ द॒ष्टं यतो॑ धी॒तं तत॑स्ते॒ निर्ह्व॑यामसि।  
-अ॒र्भस्य॑ तृप्रदं॒शिनो॑ म॒शक॑स्यार॒सं वि॒षम् ॥
+य᳓तो दष्टं᳓ य᳓तो धीतं᳓ त᳓तस् ते नि᳓र् ह्वयामसि ।  
+अर्भ᳓स्य तृप्रदंशि᳓नो मश᳓कस्यारसं᳓ विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

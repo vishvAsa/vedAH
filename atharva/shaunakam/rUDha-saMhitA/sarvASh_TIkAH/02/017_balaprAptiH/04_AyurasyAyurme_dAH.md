@@ -17,9 +17,9 @@ The corresponding phrase in Ppp. is: *āyur asyā āyur me dhā svāhā.*
 Life art thou, give me life. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑र॒स्यायु॑र्मे दाः॒ स्वाहा॑ ॥
+आ᳓युर् अस्य् आ᳓युर् मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

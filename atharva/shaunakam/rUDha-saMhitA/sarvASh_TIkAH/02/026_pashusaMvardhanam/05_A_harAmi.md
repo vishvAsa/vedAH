@@ -28,10 +28,10 @@ says *dvyūnaṁ* \[*śatārdhaṁ*\] *turīyah.*
 Hither I bring the milk of cows, hither have brought the juice of corn. Hitherward have our men been brought, hitherward to this house our wives.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ह॑रामि॒ गवां॑ क्षी॒रमाहा॑र्षं धा॒न्यं१॒॑ रस॑म्।  
-आहृ॑ता अ॒स्माकं॑ वी॒रा आ पत्नी॑रि॒दमस्त॑कम् ॥
+आ᳓ हरामि ग᳓वां क्षीर᳓म् आ᳓हार्षं धान्य᳙१ं र᳓सम् ।  
+आ᳓हृता अस्मा᳓कं वीरा᳓ आ᳓ प᳓त्नीर् इद᳓म् अ᳓स्तकम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

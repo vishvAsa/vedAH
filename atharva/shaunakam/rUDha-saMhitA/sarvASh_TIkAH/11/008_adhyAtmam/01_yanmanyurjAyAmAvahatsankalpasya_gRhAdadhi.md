@@ -19,10 +19,10 @@ Ppp. combines in **c** *kā ”san*. ⌊Its **c, d** = our 6 **c, d**.⌋
 When Manyu brought his consort home forth from Sankalpa's dwelling-place, Who were the wooers of the bride, who was the chief who courted her?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्म॒न्युर्जा॒यामाव॑हत्संक॒ल्पस्य॑ गृ॒हादधि॑।  
-क आ॑सं॒ जन्याः॒ के व॒राः क उ॑ ज्येष्ठव॒रो᳡भ॑वत् ॥
+य᳓न् मन्यु᳓र् जाया᳓म् आ᳓वहत् संकल्प᳓स्य गृहा᳓द् अ᳓धि ।  
+क᳓ आसं ज᳓न्याः के᳓ वराः᳓ क᳓ उ ज्येष्ठवरो᳓ ऽभवत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

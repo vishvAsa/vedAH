@@ -24,10 +24,10 @@ Indra's companion in **d**. The verse is not *bhurij*, if we read *vā́tó
 Over the surface of the earth there breathes no wind, there looks. no eye. Lull all the women, lull the dogs to sleep, with Indra as thy friend!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न भूमिं॒ वातो॒ अति॑ वाति॒ नाति॑ पश्यति॒ कश्च॒न।  
-स्त्रिय॑श्च॒ सर्वाः॑ स्वा॒पय॒ शुन॒श्चेन्द्र॑सखा॒ चर॑न् ॥
+न᳓ भू᳓मिं वा᳓तो अ᳓ति वाति ना᳓ति पश्यति क᳓श् चन᳓ ।  
+स्त्रि᳓यश् च स᳓र्वाः स्वाप᳓य शु᳓नश् चे᳓न्द्रसखा च᳓रन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

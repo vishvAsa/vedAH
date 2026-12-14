@@ -24,10 +24,10 @@ accent-mark over the *-dra* of *índra* in **a.**
 Dazing their senses, Indra, come hitherward with the wish and will. With Agni's, Vata's furious rush drive them to every side away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ चि॒त्तानि॑ मो॒हय॑न्न॒र्वाङाकू॑त्या चर।  
-अ॒ग्नेर्वात॑स्य॒ ध्राज्या॒ तान्विषू॑चो॒ वि ना॑शय ॥
+इ᳓न्द्र चित्ता᳓नि मोह᳓यन्न् अर्वा᳓ङ् आ᳓कूत्या चर ।  
+अग्ने᳓र् वा᳓तस्य ध्रा᳓ज्या ता᳓न् वि᳓षूचो वि᳓ नाशय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

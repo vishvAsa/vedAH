@@ -27,10 +27,10 @@ anything in particular.
 Ye foes, come hitherward dismayed like serpents when their heads are gone. Let Indra slay each bravest one of you whom Agni hath con- fused.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒ढा अ॒मित्रा॑श्चरताशी॒र्षाण॑ इ॒वाह॑यः।  
-तेषां॑ वो अ॒ग्निमू॑ढाना॒मिन्द्रो॑ हन्तु॒ वरं॑वरम् ॥
+मूढा᳓ अमि᳓त्राश् चरताशीर्षा᳓ण इवा᳓हयः ।  
+ते᳓षां वो अग्नि᳓मूढानाम् इ᳓न्द्रो हन्तु व᳓रंवरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

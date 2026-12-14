@@ -17,9 +17,9 @@ thou crush in.
 Slay him; rejoice in this; crush his ribs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं ज॑हि॒ तेन॑मन्दस्व॒ तस्य॑ पृ॒ष्टीरपि॑ शृणीहि ॥
+तं᳓ जहि ते᳓न मन्दस्व त᳓स्य पृष्टी᳓र् अ᳓पि शृणीहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

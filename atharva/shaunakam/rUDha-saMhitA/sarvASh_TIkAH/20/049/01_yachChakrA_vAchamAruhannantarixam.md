@@ -8,10 +8,10 @@ title = "०१ यच्छक्रा वाचमारुहन्नन्
 When voices, fain to win mid-air, ascended to the Mighty One, The vigorous God was filled with joy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यच्छ॒क्रा वाच॒मारु॑हन्न॒न्तरि॑क्षं सिषासथः।  
-सं दे॒वा अ॑मद॒न्वृषा॑ ॥
+य᳓च् छक्रा᳓ वा᳓चम् आ᳓रुहन्न् अन्त᳓रिक्षं सिषासथः ।  
+सं᳓ देवा᳓ अमदन् वृ᳓षा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

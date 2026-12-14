@@ -29,10 +29,10 @@ The verse is irregular in meter: 12 + 11: 12 + 13 = 48.
 I part this Odana among the Brahmans, Vishtari, conquering worlds and reaching heaven. Let me not lose it: swelling by its nature, be it my perfect Cow to grant all wishes!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ममो॑द॒नं नि द॑धे ब्राह्म॒णेषु॑ विष्टा॒रिणं॑ लोक॒जितं॑ स्व॒र्गम्।  
-स मे॒ मा क्षे॑ष्ट स्व॒धया॒ पिन्व॑मानो वि॒श्वरू॑पा धे॒नुः का॑म॒दुघा॑ मे अस्तु ॥
+इम᳓म् ओदनं᳓ नि᳓ दधे ब्राह्मणे᳓षु विष्टारि᳓णं लोकजि᳓तं स्वर्ग᳓म् ।  
+स᳓ मे मा᳓ क्षेष्ट स्वध᳓या पि᳓न्वमानो विश्व᳓रूपा धेनुः᳓ कामदु᳓घा मे अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

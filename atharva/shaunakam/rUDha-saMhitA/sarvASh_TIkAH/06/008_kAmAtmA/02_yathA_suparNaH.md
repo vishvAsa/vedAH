@@ -19,10 +19,10 @@ the translators to give it aptness are to no purpose.
 As, when he mounts, the eagle strikes his pinions downward on the earth, So do I strike thy spirit down that thou mayst be in love with me, my darling, never to depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ सुप॒र्णः प्र॒पत॑न्प॒क्षौ नि॒हन्ति॒ भूम्या॑म्।  
-ए॒वा नि ह॑न्मि ते॒ मनो॒ यथा॒ मां का॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ॥
+य᳓था सुपर्णः᳓ प्रप᳓तन् पक्षौ᳓ निह᳓न्ति भू᳓म्याम् ।  
+एवा᳓ नि᳓ हन्मि ते म᳓नो य᳓था मां᳓ कामि᳓न्य् अ᳓सो य᳓था म᳓न् ना᳓पगा अ᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

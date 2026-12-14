@@ -19,10 +19,10 @@ Ppp. combines *yo ‘smabhyam* in **d**.
 Kama, do thou, a mighty Lord and Ruler, let loose ill dream, misfortune, want of children, Homelessness, Kama! utter destitution, upon the sinner who designs my ruin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दुः॒ष्वप्न्यं॑ काम दुरि॒तं च॑ कमाप्र॒जस्ता॑मस्व॒गता॒मव॑र्तिम्।  
-उ॒ग्र ईशा॑नः॒ प्रति॑ मुञ्च॒ तस्मि॒न्यो अ॒स्मभ्य॑मंहूर॒णा चिकि॑त्सात् ॥
+दुष्व᳓प्न्यं काम दुरितं᳓ च कमाप्रज᳓स्ताम् अस्वग᳓ताम् अ᳓वर्तिम् ।  
+उग्र᳓ ई᳓शानः प्र᳓ति मुञ्च त᳓स्मिन् यो᳓ अस्म᳓भ्यम् अंहूरणा᳓ चि᳓कित्सात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

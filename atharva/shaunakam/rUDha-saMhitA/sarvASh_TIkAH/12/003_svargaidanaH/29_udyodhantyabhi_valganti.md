@@ -23,10 +23,10 @@ water to boil.
 Heated, they rage and boil in agitation, they cast about their foam and countless bubbles Like a fond woman when she sees her husband--what time ye waters and these rice-grains mingle,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद्यो॑धन्त्य॒भि व॑ल्गन्ति त॒प्ताः फेन॑मस्यन्ति बहु॒लांश्च॑ बि॒न्दून्।  
-योषे॑व दृ॒ष्ट्वा पति॒मृत्वि॑यायै॒तैस्त॑ण्डु॒लैर्भ॑वता॒ समा॑पः ॥
+उ᳓द् योधन्त्य् अभि᳓ वल्गन्ति तप्ताः᳓ फे᳓नम् अस्यन्ति बहुलां᳓श् च बिन्दू᳓न् ।  
+यो᳓षेव दृष्ट्वा᳓ प᳓तिम् ऋ᳓त्वियायैतै᳓स् तण्डुलै᳓र् भवता स᳓म् आपः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

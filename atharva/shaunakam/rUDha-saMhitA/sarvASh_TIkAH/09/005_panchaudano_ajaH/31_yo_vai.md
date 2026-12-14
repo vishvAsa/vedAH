@@ -27,12 +27,12 @@ place).
 The man who knows the season named the Scorching--the Goat Pafichaudana is this scorching season He lives himself, he verily burns up his hated rival's fame, Who gives the Goat Panchaudana illumined with the priestly fee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वै नैदा॑घं॒ नाम॒र्तुं वेद॑।  
-ए॒ष वै नैदा॑घो॒ नाम॒र्तुर्यद॒जः पञ्चौ॑दनः।  
-निरे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रियं॑ दहति॒ भव॑त्या॒त्मना॑।  
-यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+यो᳓ वै᳓ नै᳓दाघं ना᳓म र्तुं᳓ वे᳓द ।  
+एष᳓ वै᳓ नै᳓दाघो ना᳓म र्तु᳓र् य᳓द् अजः᳓ प᳓ञ्चौदनः ।  
+नि᳓र् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं दहति भ᳓वत्य् आत्म᳓ना ।  
+यो᳙३ ऽजं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

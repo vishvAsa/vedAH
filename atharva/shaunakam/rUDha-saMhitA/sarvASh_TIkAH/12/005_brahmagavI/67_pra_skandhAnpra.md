@@ -16,9 +16,9 @@ title = "६७ प्र स्कन्धान्प्र"
 Strike off the shoulders and the head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र स्क॒न्धान्प्र शिरो॑ जहि ॥
+प्र᳓ स्कन्धा᳓न् प्र᳓ शि᳓रो जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

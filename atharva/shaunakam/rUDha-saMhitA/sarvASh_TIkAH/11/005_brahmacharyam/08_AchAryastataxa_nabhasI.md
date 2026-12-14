@@ -23,10 +23,10 @@ after our vs. 9. The comm. ⌊and two of SPP's authorities⌋ read *tam* for
 The Master fashioned both these cloudy regions, profound and spacious pair, the earth and heaven. The Brahmachari guards them with his Fervour. In him the deities are all one-minded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑चा॒र्य᳡स्ततक्ष॒ नभ॑सी उ॒भे इ॒मे उ॒र्वी ग॑म्भी॒रे पृ॑थि॒वीं दिवं॑ च।  
-ते र॑क्षति॒ तप॑सा ब्रह्मचा॒री तस्मि॑न्दे॒वाः संम॑नसो भवन्ति ॥
+आचार्य᳙स् ततक्ष न᳓भसी उभे᳓ इमे᳓ उर्वी᳓ गम्भीरे᳓ पृथिवीं᳓ दि᳓वं च ।  
+ते᳓ रक्षति त᳓पसा ब्रह्मचारी᳓ त᳓स्मिन् देवाः᳓ सं᳓मनसो भवन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

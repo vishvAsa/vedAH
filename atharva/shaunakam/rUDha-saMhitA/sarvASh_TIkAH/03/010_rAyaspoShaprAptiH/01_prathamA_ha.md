@@ -34,10 +34,10 @@ She indeed shone forth first; she became a milch cow with Yama;
 rich in milk, may she milk for us year after year.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑थ॒मा ह॒ व्यु॑वास॒ सा धे॒नुर॑भवद्य॒मे।  
-सा नः॒ पय॑स्वती दुहा॒मुत्त॑रामुत्तरां॒ समा॑म् ॥
+प्रथमा᳓ ह व्य् उ᳙वास सा᳓ धेनु᳓र् अभवद् यमे᳓ ।  
+सा᳓ नः प᳓यस्वती दुहाम् उ᳓त्तरामुत्तराम् स᳓माम् ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

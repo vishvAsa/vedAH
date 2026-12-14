@@ -19,9 +19,9 @@ somewhat altered and⌋ the remaining vss. are wanting.
 Consume thou, even from the root, the Brahmans' tyrant, god- like Cow!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्म॒ज्यं दे॑व्यघ्न्य॒ आ मूला॑दनु॒संद॑ह ॥
+ब्रह्मज्यं᳓ देव्य् अघ्न्य आ᳓ मू᳓लाद् अनुसं᳓दह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

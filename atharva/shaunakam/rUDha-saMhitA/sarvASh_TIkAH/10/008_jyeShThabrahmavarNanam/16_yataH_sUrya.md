@@ -22,10 +22,10 @@ the verse.
 That, whence the Sun arises, that whither he goes to take his rest, That verily I hold supreme: naught in the world surpasses it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यतः॒ सूर्य॑ उ॒देत्यस्तं॒ यत्र॑ च॒ गच्छ॑ति।  
-तदे॒व म॑न्ये॒ऽहं ज्ये॒ष्ठं तदु॒ नात्ये॑ति॒ किं च॒न ॥
+य᳓तः सू᳓र्यः उदे᳓त्य् अ᳓स्तं य᳓त्र च ग᳓छति ।  
+त᳓द् एव᳓ मन्ये ऽहं᳓ ज्येष्ठं᳓ त᳓द् उ ना᳓त्य् एति किं᳓ चन᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

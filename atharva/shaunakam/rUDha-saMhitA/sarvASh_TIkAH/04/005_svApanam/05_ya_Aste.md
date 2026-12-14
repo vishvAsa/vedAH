@@ -29,10 +29,10 @@ and vi. 91. 2 **a** (*’va* before *vāti?*). Other cases (vii. 81. 1
 The man who sits, the man who walks, whoever stands and clearly sees Of these we closely shut the eyes, even as we closely shut this house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आस्ते॒ यश्चर॑ति॒ यश्च॒ तिष्ठ॑न्वि॒पश्य॑ति।  
-तेषां॒ सं द॑ध्मो॒ अक्षी॑णि॒ यथे॒दं ह॒र्म्यं तथा॑ ॥
+य᳓ आ᳓स्ते य᳓श् च᳓रति य᳓श् च ति᳓ष्ठन् विप᳓श्यति ।  
+ते᳓षां सं᳓ दध्मो अ᳓क्षीणि य᳓थेदं᳓ हर्म्यं᳓ त᳓था ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ is easily read into a regular *anuṣṭubh*.
 We drive thee forth to other folk, to alien cattle, alien steeds, Thee the corpse-eating Agni, thee the Agni who bewilders men,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्ये॑भ्यस्त्वा॒ पुरु॑षेभ्यो॒ गोभ्यो॒ अश्वे॑भ्यस्त्वा।  
-निः क्र॒व्यादं॑ नुदामसि॒ यो अ॒ग्निर्जी॑वित॒योप॑नः ॥
+अ᳓न्येभ्यस् त्वा पु᳓रुषेभ्यो गो᳓भ्यो अ᳓श्वेभ्यस् त्वा ।  
+निः᳓ क्रव्या᳓दं नुदामसि यो᳓ अग्नि᳓र् जीवितयो᳓पनः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

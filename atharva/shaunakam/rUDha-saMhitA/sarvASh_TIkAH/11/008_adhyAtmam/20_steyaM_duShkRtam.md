@@ -18,10 +18,10 @@ Ppp. has the better reading *sahas* for *bṛhat* in **b**.
 Theft, evil-doing, and deceit, truth, sacrifice, exalted fame, Strength, princely power, and energy entered the body as a home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तेयं॑ दुष्कृ॒तं वृ॑जि॒नं स॒त्यं य॒ज्ञो यशो॑ बृ॒हत्।  
-बलं॑ च क्ष॒त्रमोज॑श्च॒ शरी॑र॒मनु॒ प्रावि॑शन् ॥
+स्ते᳓यं दुष्कृतं᳓ वृजिनं᳓ सत्यं᳓ यज्ञो᳓ य᳓शो बृह᳓त् ।  
+ब᳓लं च क्षत्र᳓म् ओ᳓जश् च श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

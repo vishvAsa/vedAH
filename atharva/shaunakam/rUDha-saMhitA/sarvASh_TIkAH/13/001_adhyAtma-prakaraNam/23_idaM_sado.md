@@ -20,10 +20,10 @@ read in **c** *gandharvāḥ*, as if vocative.
 Rohita's seat is Rohini before us: that is the path the speckled Mare pursueth. Kasyapas and Gandharvas lead her upward, and heavenly sages ever watch and guard her,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं सदो॒ रोहि॑णी॒ रोहि॑तस्या॒सौ पन्थाः॒ पृष॑ती॒ येन॒ याति॑।  
-तां ग॑न्ध॒र्वाः क॒श्यपा॒ उन्न॑यन्ति॒ तां र॑क्षन्ति क॒वयोऽप्र॑मादम् ॥
+इदं᳓ स᳓दो रो᳓हिणी रो᳓हितस्यासौ᳓ प᳓न्थाः पृ᳓षती ये᳓न या᳓ति ।  
+तां᳓ गन्धर्वाः᳓ कश्य᳓पा उ᳓न् नयन्ति तां᳓ रक्षन्ति कव᳓यो᳓ ऽप्रमादम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

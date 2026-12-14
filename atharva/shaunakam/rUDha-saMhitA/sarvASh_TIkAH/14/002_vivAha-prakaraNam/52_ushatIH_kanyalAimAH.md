@@ -26,10 +26,10 @@ is bathed.
 These maids who from their father's house have come with long- ing to their lord have let the preparation pass. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑श॒तीः क॒न्यला॑इ॒माः पि॑तृलो॒कात्पतिं॑ य॒तीः।  
-अव॑ दी॒क्षाम॑सृक्षत॒ स्वाहा॑ ॥
+उशतीः᳓ कन्य᳓ला इमाः᳓ पितृलोका᳓त् प᳓तिं यतीः᳓ ।  
+अ᳓व दीक्षा᳓म् असृक्षत स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

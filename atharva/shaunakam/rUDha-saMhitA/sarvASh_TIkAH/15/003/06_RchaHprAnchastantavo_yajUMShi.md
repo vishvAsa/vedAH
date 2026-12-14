@@ -18,9 +18,9 @@ The descriptions in KBU. and JB. have *ātāna* instead of *tantu*.
 Holy verses were the strings lengthwise, and Yajus formulas the cross-tapes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋचः॒प्राञ्च॒स्तन्त॑वो॒ यजूं॑षि ति॒र्यञ्चः॑ ॥
+ऋ᳓चः प्रा᳓ञ्चस् त᳓न्तवो य᳓जूंषि तिर्य᳓ञ्चः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

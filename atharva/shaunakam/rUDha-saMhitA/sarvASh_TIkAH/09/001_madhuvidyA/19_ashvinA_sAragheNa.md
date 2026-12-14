@@ -18,10 +18,10 @@ This verse differs only by one word from vi. 69. 2.
 May both the Asvins, Lords of Light, balm me with honey of the bees, That I may speak among the folk words full of splendour and of strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्वि॑ना सार॒घेण॑ मा॒ मधु॑नाङ्क्तं शुभस्पती।  
-यथा॒ वर्च॑स्वतीं॒ वाच॑मा॒वदा॑नि॒ जनाँ॒ अनु॑ ॥
+अ᳓श्विना सारघे᳓ण मा म᳓धुनाङ्क्तं शुभस् पती ।  
+य᳓था व᳓र्चस्वतीं वा᳓चम् आव᳓दानि ज᳓नाँ अ᳓नु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

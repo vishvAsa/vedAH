@@ -36,10 +36,10 @@ gives *ásti* in *saṁhitā-*, but *asti* in *pada*-text. ⌊Are not
 Thou hast been blessed with blessing by the Brahman, Kanva Narshada. Thou fliest like a flashing dart: there is no fear or danger, Plant! within the limit of thy range.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒णेन॒ पर्यु॑क्तासि॒ कण्वे॑न नार्ष॒देन॑।  
-सेने॑वैषि॒ त्विषी॑मती॒ न तत्र॑ भ॒यम॑स्ति॒ यत्र॑ प्रा॒प्नोष्यो॑षधे ॥
+ब्राह्मणे᳓न प᳓र्युक्तासि क᳓ण्वेन नार्षदे᳓न ।  
+से᳓नेवैषि त्वि᳓षीमती न᳓ त᳓त्र भय᳓म् अस्ति य᳓त्र प्राप्नो᳓ष्य् ओषधे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

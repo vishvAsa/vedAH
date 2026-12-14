@@ -25,10 +25,10 @@ apparently balances the redundancy of **a** against the deficiency of
 Yea, we call Indra hitherward, the winner of wealth in battle and of kine and horses. May he mark this our worship when we call him, Lord of bay steeds, thou art our friend and comrade.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒र्वाञ्च॒मिन्द्र॑म॒मुतो॑ हवामहे॒ यो गो॒जिद्ध॑न॒जिद॑श्व॒जिद्यः।  
-इ॒मं नो॑ य॒ज्ञं वि॑ह॒वे शृ॑णोत्व॒स्माक॑मभूर्हर्यश्व मे॒दी ॥
+अर्वा᳓ञ्चम् इ᳓न्द्रम् अमु᳓तो हवामहे यो᳓ गोजि᳓द् धनजि᳓द् अश्वजि᳓द् यः᳓ ।  
+इमं᳓ नो यज्ञं᳓ विहवे᳓ शृणोत्व् अस्मा᳓कम् अभूर् हर्यश्व मेदी᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

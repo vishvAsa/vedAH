@@ -22,10 +22,10 @@ Ppp. betters the grammar of the last half-verse by reading for **d**
 Sacrifice of one night, or two, Sadyaskri, Ukthya, and Prakri, Call, deep-toned summons are therein, fine parts, through lore, of sacrifice,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॑करा॒त्रो द्वि॑रा॒त्रः स॑द्यः॒क्रीः प्र॒क्रीरु॒क्थ्यः᳡।  
-ओतं॒ निहि॑त॒मुच्छि॑ष्टे य॒ज्ञस्या॒णूनि॑ वि॒द्यया॑ ॥
+एकरात्रो᳓ द्विरात्रः᳓ सद्यःक्रीः᳓ प्रक्री᳓र् उक्थ्यः᳙ ।  
+ओ᳓तं नि᳓हितम् उ᳓च्छिष्टे यज्ञ᳓स्याणू᳓नि विद्य᳓या ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

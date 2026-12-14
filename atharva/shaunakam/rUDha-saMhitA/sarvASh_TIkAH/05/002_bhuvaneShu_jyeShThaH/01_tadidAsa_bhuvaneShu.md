@@ -21,10 +21,10 @@ ignores the considerable metrical irregularities.
 In all the worlds That was the best and highest whence sprang the Mighty One of splendid valour. As soon as born he overcomes his foemen, when those rejoice in him who bring him succour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तदिदा॑स॒ भुव॑नेषु॒ ज्येष्ठं॒ यतो॑ य॒ज्ञ उ॒ग्रस्त्वे॒षनृ॑म्णः।  
-स॒द्यो ज॑ज्ञा॒नो नि रि॑णाति॒ शत्रू॒ननु॒ यदे॑नं॒ मद॑न्ति॒ विश्व॒ ऊमाः॑ ॥
+त᳓द् इ᳓द् आस भु᳓वनेषु ज्ये᳓ष्ठम् य᳓तो यज्ञ᳓ उग्र᳓स् त्वेष᳓नृम्णः ।  
+सद्यो᳓ जज्ञानो᳓ नि᳓ रिणाति श᳓त्रून् अ᳓नु य᳓द् एनं म᳓दन्ति वि᳓श्व ऊ᳓माः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

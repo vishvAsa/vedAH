@@ -17,9 +17,9 @@ oblation.
 O ye eleven Gods who are in heaven, accept this sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॑वा दि॒व्येका॑दश॒ स्थ ते॑ देवासो ह॒विरि॒दं जु॑षध्वम् ॥
+ये᳓ देवा दिव्य् ए᳓कादश स्थ᳓ ते देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -13,9 +13,9 @@ title = "६२ तां धृतराष्ट्र"
 तां धृ॒तरा॑ष्ट्र ऐराव॒तोऽधो॒क् तां वि॒षमे॒वाधो॑क् ॥१५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां धृ॒तरा॑ष्ट्र ऐराव॒तो᳡धो॒क्तां वि॒षमे॒वाधो॑क्।
+तां᳓ धृत᳓राष्ट्र ऐरावतो᳓ ऽधोक् तां᳓ विष᳓म् एवा᳓धोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>

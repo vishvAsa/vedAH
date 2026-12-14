@@ -37,10 +37,10 @@ hail!
 This is your sacrifice, O lord of the sacrifice, with the hymn of praise, with good heroes, svāhā!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ष ते॑ य॒ज्ञो य॑ज्ञपते स॒हसू॑क्तवाकः।  
-सु॒वीर्यः॒ स्वाहा॑ ॥
+एष᳓ ते यज्ञो᳓ यज्ञपते सह᳓सूक्तवाकः ।  
+सुवी᳓र्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

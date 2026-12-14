@@ -20,10 +20,10 @@ h.*⌋
 May these be pleasant to our heart, auspicious, rich in store of milk, These Plants of the Angirases which grow on mountains and on plains.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या रोह॑न्त्याङ्गिर॒सीः पर्व॑तेषु स॒मेषु॑ च।  
-ता नः॒ पय॑स्वतीः शि॒वा ओष॑धीः सन्तु॒ शं हृ॒दे ॥
+या᳓ रो᳓हन्त्य् आङ्गिरसीः᳓ प᳓र्वतेषु समे᳓षु च ।  
+ता᳓ नः प᳓यस्वतीः शिवा᳓ ओ᳓षधीः सन्तु शं᳓ हृदे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

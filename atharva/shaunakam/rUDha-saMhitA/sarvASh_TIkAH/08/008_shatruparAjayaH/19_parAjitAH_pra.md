@@ -23,10 +23,10 @@ iii. 76, iv. 77, the commentary quoting it under each rule.
 Fly, conquered, in alarm, ye foes, run driven by the spell away! Let not one man escape of those when routed by Brihaspati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑जिताः॒ प्र त्र॑सतामित्रा नु॒त्ता धा॑वत॒ ब्रह्म॑णा।  
-बृह॒स्पति॑प्रणुत्तानां॒ मामीषां॑ मोचि॒ कश्च॒न ॥
+प᳓राजिताः प्र᳓ त्रसतामित्रा नुत्ता᳓ धावत ब्र᳓ह्मणा ।  
+बृ᳓हस्प᳓तिप्रनुत्तानां मा᳓मी᳓षां मोचि क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

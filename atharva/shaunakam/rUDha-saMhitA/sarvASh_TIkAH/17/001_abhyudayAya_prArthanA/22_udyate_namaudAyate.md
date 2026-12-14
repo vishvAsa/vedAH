@@ -26,10 +26,10 @@ xvi. 8. 1 **a**.⌋
 Glory to him when rising, when ascending! Glory to him when he hath reached the zenith! To him far-shining, him the self-refulgent, to him the Sovran Lord and King be glory!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑द्य॒ते नम॑उदाय॒ते नम॒ उदि॑ताय॒ नमः॑।  
-वि॒राजे॒ नमः॑ स्व॒राजे॒ नमः॑ स॒म्राजे॒ नमः॑॥
+उद्यते᳓ न᳓म उदायते᳓ न᳓म उ᳓दिताय न᳓मः ।  
+विरा᳓जे न᳓मः स्वरा᳓जे न᳓मः सम्रा᳓जे न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

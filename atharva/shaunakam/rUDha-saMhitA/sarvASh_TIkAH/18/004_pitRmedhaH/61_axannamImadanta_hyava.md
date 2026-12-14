@@ -45,10 +45,10 @@ They have eaten, they have reveled, and they have shaken off their loved ones;
 the self-luminous sages praised with newest thought.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अक्ष॒न्नमी॑मदन्त॒ ह्यव॑ प्रि॒याँ अ॑धूषत।  
-अस्तो॑षत॒ स्वभा॑नवो॒ विप्रा॒यवि॑ष्ठा ईमहे ॥
+अ᳓क्षन्न् अ᳓मीमदन्त ह्य् अ᳓व प्रियाँ᳓ अधूषत ।  
+अ᳓स्तोषत स्व᳓भानवो वि᳓प्रा य᳓विष्ठा ईमहे ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

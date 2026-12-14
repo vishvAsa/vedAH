@@ -33,10 +33,10 @@ it.
 Bring thou the Fathers one and all Agni, to eat the sacrifice. The buried, and the cast away, those burnt with fire, and those exposed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये निखा॑ता॒ येपरो॑प्ता॒ ये द॒ग्धा ये चोद्धि॑ताः।  
-सर्वां॒स्तान॑ग्न॒ आ व॑ह पि॒तॄन्ह॒विषे॒अत्त॑वे ॥
+ये᳓ नि᳓खाता ये᳓ प᳓रोप्ता ये᳓ दग्धा᳓ ये᳓ चो᳓द्धिताः ।  
+स᳓र्वांस् ता᳓न् अग्न आ᳓ वह पितॄ᳓न् हवि᳓षे अ᳓त्तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

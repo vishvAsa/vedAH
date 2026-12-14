@@ -24,10 +24,10 @@ and note) is very obscure; Ppp. reads instead *adhomadhāu;* the comm.
 Auspicious unto thee be rice and barley, causing no painful sick- ness or consumption, these deliver from calamity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वौ ते॑ स्तां व्रीहिय॒वाव॑बला॒साव॑दोम॒धौ।  
-ए॒तौ यक्ष्मं॒ वि बा॑धेते ए॒तौ मु॑ञ्चतो॒ अंह॑सः ॥
+शिवौ᳓ ते स्तां व्रीहियवा᳓व् अबलासा᳓व् अदोमधौ᳓ ।  
+एतौ᳓ य᳓क्ष्मं वि᳓ बाधेते एतौ᳓ मुञ्चतो अँ᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

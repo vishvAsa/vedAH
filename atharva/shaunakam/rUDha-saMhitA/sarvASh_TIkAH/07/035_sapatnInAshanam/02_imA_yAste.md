@@ -20,10 +20,10 @@ the *dhamanīs* the large vessels.
 Hae quot tibi sunt venae atque arteriae harum omnium os tibi lapide occlusi.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा यास्ते॑ श॒तं हि॒राः स॒हस्रं॑ ध॒मनी॑रु॒त।  
-तासां॑ ते॒ सर्वा॑साम॒हमश्म॑ना॒ बिल॒मप्य॑धाम् ॥
+इमा᳓ या᳓स् ते शतं᳓ हिराः᳓ सह᳓स्रं धम᳓नीर् उत᳓ ।  
+ता᳓सां ते स᳓र्वासाम् अह᳓म् अ᳓श्मना बि᳓लम् अ᳓प्य् अधाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

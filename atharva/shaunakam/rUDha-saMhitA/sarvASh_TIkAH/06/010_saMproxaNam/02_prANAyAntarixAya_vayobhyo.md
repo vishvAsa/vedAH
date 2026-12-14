@@ -19,9 +19,9 @@ faculty.
 All hail for breath to Air, for power to life to Vayu, sovran Lord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णाया॒न्तरि॑क्षाय॒ वयो॑भ्यो वा॒यवेऽधि॑पतये॒ स्वाहा॑ ॥
+प्राणा᳓यान्त᳓रिक्षाय व᳓योभ्यो वाय᳓वे᳓ ऽधिपतये स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

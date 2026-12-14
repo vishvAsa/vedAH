@@ -30,10 +30,10 @@ changes; and verbatim at x. 14. 6.⌋
 Pay to the Year your lofty adoration, to the first Year, the second, and the present. Many we abide in the auspicious favour and gracious love of these who claim our worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑दावत्स॒राय॑ परिवत्स॒राय॑ संवत्स॒राय॑ कृणुता बृ॒हन्नमः॑।  
-तेषां॑ व॒यं सु॑म॒तौ य॒ज्ञिया॑ना॒मपि॑ भ॒द्रे सौ॑मन॒से स्या॑म ॥
+इदावत्सरा᳓य परिवत्सरा᳓य संवत्सरा᳓य कृणुता बृह᳓न् न᳓मः ।  
+ते᳓षां वयं᳓ सुमतौ᳓ यज्ञि᳓यानाम् अ᳓पि भद्रे᳓ सौ मनसे᳓ स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

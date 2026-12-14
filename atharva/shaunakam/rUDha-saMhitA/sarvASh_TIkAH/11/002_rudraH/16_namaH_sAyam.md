@@ -17,10 +17,10 @@ homage by day; to Bhava and to śarva, to both have I paid homage.
 Homage at evening and at morn, homage at night, homage by day . To Bhava and to Sarva, both, have I paid lowly reverence,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमः॑ सा॒यं नमः॑ प्रा॒तर्नमो॒ रात्र्या॒ नमो॒ दिवा॑।  
-भ॒वाय॑ च श॒र्वाय॑ चो॒भाभ्या॑मकरं॒ नमः॑ ॥
+न᳓मः सायं᳓ न᳓मः प्रात᳓र् न᳓मो रा᳓त्र्या न᳓मो दि᳓वा ।  
+भवा᳓य च शर्वा᳓य चोभा᳓भ्याम् अकरं न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

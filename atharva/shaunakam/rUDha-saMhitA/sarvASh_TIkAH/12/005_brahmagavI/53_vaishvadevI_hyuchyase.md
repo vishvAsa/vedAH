@@ -18,9 +18,9 @@ Cf. vs. 12 above. Ppp. reads (as there noted) *pūlyājām*.
 Of evil womb, thou witchcraft hid, for Vaisvadevi is thy name,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वदे॒वी ह्यु१॒॑च्यसे॑ कृ॒त्या कूल्ब॑ज॒मावृ॑ता ॥
+वैश्वदेवी᳓ ह्य् उ᳙१च्य᳓से कृत्या᳓ कू᳓ल्बजम् आ᳓वृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

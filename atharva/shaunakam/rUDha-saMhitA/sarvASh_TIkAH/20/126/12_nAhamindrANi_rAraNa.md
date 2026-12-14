@@ -15,10 +15,10 @@ whose dear watery offering here goes to the gods;
 Indra is higher than all!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाहमि॒न्द्राणि॑ रारण॒ सख्यु॑र्वृ॒षाक॑पेरृ॒ते।  
-यस्ये॒दमप्यं॑ ह॒विः प्रि॒यं दे॒वेषु॒ गच्छ॑ति॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+ना᳓ह᳓म् इन्द्रा᳓णि रारण स᳓ख्युर् वृषा᳓कपेर् ऋते᳓ ।  
+य᳓स्येद᳓म् अ᳓प्यं हविः᳓ प्रियं᳓ देवे᳓षु ग᳓छति वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

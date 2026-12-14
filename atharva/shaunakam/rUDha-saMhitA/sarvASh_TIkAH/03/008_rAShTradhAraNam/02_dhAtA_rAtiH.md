@@ -28,10 +28,10 @@ stage of the language) for *ásāni*. The verse as it stands (11 + 12: 11
 May Indra, Tvashtar hear my word with favour, may Dhatar, Rati, Savitar accept it. I call the Goddess Aditi, heroes' mother, that I may be the centre of my kinsmen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता रा॒तिः स॑वि॒तेदं जु॑षन्ता॒मिन्द्र॒स्त्वष्टा॒ प्रति॑ हर्यन्तु मे॒ वचः॑।  
-हु॒वे दे॒वीमदि॑तिं॒ शूर॑पुत्रां सजा॒तानां॑ मध्यमे॒ष्ठा यथासा॑नि ॥
+धाता᳓ रातिः᳓ सविते᳓दं᳓ जुशन्ताम् इ᳓न्द्रस् त्व᳓ष्टा प्र᳓ति हर्यन्तु मे व᳓चः ।  
+हुवे᳓ देवी᳓म् अ᳓दितिं शू᳓रपुत्रां सजाता᳓नां मध्यमेष्ठा᳓ य᳓था᳓सानि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

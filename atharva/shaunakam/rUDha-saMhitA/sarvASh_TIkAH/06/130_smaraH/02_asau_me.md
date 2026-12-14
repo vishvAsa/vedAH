@@ -24,10 +24,10 @@ love is sought.⌋
 I pray, may he remember me, think of me, loving and beloved. Send forth the spell, ye Deities! Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒सौ मे॑ स्मरता॒दिति॑ प्रि॒यो मे॑ स्मरता॒दिति॑।  
-देवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ॥
+असौ᳓ मे स्मरताद् इ᳓ति प्रियो᳓ मे स्मरताद् इ᳓ति ।  
+दे᳓वाः प्र᳓ हिणुत स्मर᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

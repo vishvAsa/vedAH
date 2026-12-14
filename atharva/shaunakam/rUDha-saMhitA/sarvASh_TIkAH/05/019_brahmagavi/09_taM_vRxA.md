@@ -20,10 +20,10 @@ collection of adages.
 The very trees repel the man, and drive him from their sheltering shade, Whoever claims, O Narada, the treasure that a Brahman owns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं वृ॒क्षा अप॑ सेधन्ति च्छा॒यां नो॒ मोप॑गा॒ इति॑।  
-यो ब्रा॑ह्म॒णस्य॒ सद्धन॑म॒भि ना॑रद॒ मन्य॑ते ॥
+तं᳓ वृक्षा᳓ अ᳓प सेधन्ति छायां᳓ नो मो᳓प गा इ᳓ति ।  
+यो᳓ ब्राह्मण᳓स्य स᳓द् ध᳓नम् अभि᳓ नारद म᳓न्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

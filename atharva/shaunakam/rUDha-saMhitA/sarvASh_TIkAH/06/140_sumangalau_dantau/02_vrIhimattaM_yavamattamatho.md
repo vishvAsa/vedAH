@@ -23,10 +23,10 @@ paraphrases *ratnadheyāya* by *ramaṇīyaphalāya*. The verse (8 + 8: 8 +
 Let rice and barley be your food, eat also beans and sesamum. This is the share allotted you, to be your portion, ye two Teeth. Harm not your mother and your sire.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्री॒हिम॑त्तं॒ यव॑मत्त॒मथो॒ माष॒मथो॒ तिल॑म्।  
-ए॒ष वां॑ भा॒गो निहि॑तो रत्न॒धेया॑य दन्तौ॒ मा हिं॑सिष्टं पि॒तरं॑ मा॒तरं॑ च ॥
+व्रीहि᳓म् अत्तं य᳓वम् अत्तम् अ᳓थो मा᳓षम् अ᳓थो ति᳓लम् ।  
+एष᳓ वां भागो᳓ नि᳓हितो रत्नधे᳓याय दन्तौ मा᳓ हिंसिष्टं पित᳓रम् मात᳓रं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

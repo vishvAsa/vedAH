@@ -17,9 +17,9 @@ The *pada*-text reads *viṣṭambhā́ḥ*, undivided.
 His are the nine supports, the casks set in nine several places here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्ये॒मे नव॒ कोशा॑ विष्ट॒म्भा न॑व॒धा हि॒ताः ॥
+त᳓स्येमे᳓ न᳓व को᳓शा विष्टम्भा᳓ नवधा᳓ हिताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

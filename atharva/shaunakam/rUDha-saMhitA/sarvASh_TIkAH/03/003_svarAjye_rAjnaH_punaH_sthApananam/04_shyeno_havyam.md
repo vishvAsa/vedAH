@@ -25,10 +25,10 @@ especially PB. xii. 12. 6.
 May the hawk bring the man who must be summoned, from far away, in alien land, an exile. May both the Asvins make thy pathway easy. Come, and unite yourselves with him, ye Kinsmen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्ये॒नो ह॒व्यं न॑य॒त्वा पर॑स्मादन्यक्षे॒त्रे अप॑रुद्धं॒ चर॑न्तम्।  
-अ॒श्विना॒ पन्थां॑ कृणुतां सु॒गं त॑ इ॒मं स॑जाता अभि॒संवि॑शध्वम् ॥
+श्येनो᳓ हव्यं᳓ नयत्व् आ᳓ प᳓रस्माद् अन्यक्षेत्रे᳓ अ᳓परुद्धं च᳓रन्तम् ।  
+अश्वि᳓ना प᳓न्थां कृणुतां सुगं᳓ त इमं᳓ सजाता अभिसं᳓विशध्वम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -36,10 +36,10 @@ applicability to the situation there is none.
 Sing praise to him the chariot-borne, the famous, Sovran of men, the dread and strong destroyer. O Rudra, praised be gracious to the singer; let thy darts spare us and smite down another.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तु॒हि श्रु॒तंग॑र्त॒सदं॒ जना॑नां॒ राजा॑नं भी॒ममु॑पह॒त्नुमु॒ग्रम्।  
-मृ॒डा ज॑रि॒त्रे रु॑द्र॒स्तवा॑नो अ॒न्यम॒स्मत्ते॒ नि व॑पन्तु॒ सेन्य॑म् ॥
+स्तुहि᳓ श्रुतं᳓ गर्तस᳓दं ज᳓नानां रा᳓जानं भीम᳓म् उपहत्नु᳓म् उग्र᳓म् ।  
+मृडा᳓ जरित्रे᳓ रुद्र स्त᳓वानो अन्य᳓म् अस्म᳓त् ते नि᳓ वपन्तु से᳓न्यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

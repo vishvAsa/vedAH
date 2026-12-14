@@ -17,9 +17,9 @@ curses.
 Bear that away to him who hates, away to him who curses us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वि॑ष॒तेतत्परा॑ वह॒ शप॑ते॒ तत्परा॑ वह ॥
+द्विषते᳓ त᳓त् प᳓रा वह श᳓पते त᳓त् प᳓रा वह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

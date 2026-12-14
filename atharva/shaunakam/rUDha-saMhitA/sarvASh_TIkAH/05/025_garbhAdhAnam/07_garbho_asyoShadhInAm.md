@@ -24,10 +24,10 @@ agrees with it.
 Thou art the germ of plants and herbs, thou art the germ of forest trees, The germ of each existing thing, so here, O Agni, lay the germ.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गर्भो॑ अ॒स्योष॑धीनां॒ गर्भो॒ वन॒स्पती॑नाम्।  
-गर्भो॒ विश्व॑स्य भू॒तस्य॒ सो अ॑ग्ने॒ गर्भ॒मेह धाः॑ ॥
+ग᳓र्भो अस्य् ओ᳓षधीनां ग᳓र्भो व᳓नस्प᳓तीनाम् ।  
+ग᳓र्भो वि᳓श्वस्य भूत᳓स्य सो᳓ अग्ने ग᳓र्भम् ए᳓ह᳓ धाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -30,10 +30,10 @@ Anukr., taking 30 as norm, says simply *sapta*.
 With soporific charm, O Sleep, lull thou to slumber all the folk. Let the rest sleep till break of day, I will remain awake till dawn, like Indra free from scath and harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वप्न॑ स्वप्नाभि॒कर॑णेन॒ सर्वं॒ नि ष्वा॑पया॒ जन॑म्।  
-ओ॑त्सू॒र्यम॒न्यान्त्स्वा॒पया॑व्यु॒षं जा॑गृताद॒हमिन्द्र॑ इ॒वारि॑ष्टो॒ अक्षि॑तः ॥
+स्व᳓प्न स्वप्नाभिक᳓रणेन स᳓र्वं नि᳓ स्वापया ज᳓नम् ।  
+ओत्सूर्य᳓म् अन्या᳓न्त् स्वाप᳓याव्युषं᳓ जागृताद् अह᳓म् इ᳓न्द्र इवा᳓रिष्टो अ᳓क्षितः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,10 +17,10 @@ O death; this homage to the Brāhmans.
 Worship to thy physicians, to thy sorcerers be worship paid! Death! let this reverence be done unto thy Brahmans and thy roots.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते यातु॒धाने॑भ्यो॒ नम॑स्ते भेष॒जेभ्यः॑।  
-नम॑स्ते मृत्यो॒ मूले॑भ्यो ब्राह्म॒णेभ्य॑ इ॒दं नमः॑ ॥
+न᳓मस् ते यातुधा᳓नेभ्यो न᳓मस् ते भेषजे᳓भ्यः ।  
+न᳓मस् ते मृत्यो मू᳓लेभ्यो ब्राह्मणे᳓भ्य इदं᳓ न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

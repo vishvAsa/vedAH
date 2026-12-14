@@ -18,10 +18,10 @@ The Anukr. ought properly to call this verse *bhurij*.
 Let those who vex me from this quarter, sinners, praise Varuna connected with Adityas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वरु॑णं॒ त आ॑दि॒त्यव॑न्तमृच्छन्तु।  
-ये मा॑ऽघा॒यव॑ ए॒तस्या॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+व᳓रुणं त᳓ आदित्य᳓वन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓व एत᳓स्या दिशो᳓ ऽभिदासान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

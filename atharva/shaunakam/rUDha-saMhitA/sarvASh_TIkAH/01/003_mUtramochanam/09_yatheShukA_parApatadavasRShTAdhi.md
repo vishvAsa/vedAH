@@ -23,10 +23,10 @@ omission of the sense-disturbing refrain.
 Even as the arrow flies away when loosened from the archer's bow, Thus let the burthen be discharged from channels that are checked no more.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॑षु॒का प॒राप॑त॒दव॑सृ॒ष्टाधि॒ धन्व॑नः।  
-ए॒वा ते॒ मूत्रं॑ मुच्यतां बहि॒र्बालिति॑ सर्व॒कम् ॥
+य᳓थेषुका᳓ परा᳓पतद् अ᳓वसृष्टा᳓धि ध᳓न्वनः ।  
+एवा᳓ ते मू᳓त्रं मुच्यतां बहिर् बा᳓ल् इ᳓ति सर्वक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

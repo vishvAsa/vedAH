@@ -24,10 +24,10 @@ unusual and indefinite name *mahābṛhatī*.
 Who understandeth well, who hath perceived it, her heart's un- injured Soma-holding beaker? Let the wise Brahman priest therein be joyful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कस्तं प्र वे॑द॒ क उ॒ तं चि॑केत॒ यो अ॑स्या हृ॒दः क॒लशः॑ सोम॒धानो॒ अक्षि॑तः।  
-ब्र॒ह्मा सु॑मे॒धाः सो अ॑स्मिन्मदेत ॥
+क᳓स् तं᳓ प्र᳓ वेद क᳓ उ तं᳓ चिकेत यो᳓ अस्या हृदः᳓ कल᳓शः सोमधा᳓नो अ᳓क्षितः ।  
+ब्रह्मा᳓ सुमेधाः᳓ सो᳓ अस्मिन् मदेत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

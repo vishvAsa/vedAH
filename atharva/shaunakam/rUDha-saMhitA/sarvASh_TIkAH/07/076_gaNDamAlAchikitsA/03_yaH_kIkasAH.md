@@ -42,10 +42,10 @@ Collation gives *talābhyam:* W. seems to take it as a slip for
 I have expelled and banished all Scrofula harboured in the head, And that which bores the breast-bone through, and that which settles in the sole.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कीक॑साः प्रशृ॒णाति॑ तली॒द्य᳡मव॒तिष्ठ॑ति।  
-निर्हा॒स्तं सर्वं॑ जा॒यान्यं यः कश्च॑ क॒कुदि॑ श्रि॒तः ॥
+यः᳓ की᳓कसाः प्रशृणा᳓ति तलीद्य᳙म् अवति᳓ष्ठति ।  
+नि᳓र् हास् तं᳓ स᳓र्वं जाया᳓न्यम् यः᳓ क᳓श् च ककु᳓दि श्रितः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

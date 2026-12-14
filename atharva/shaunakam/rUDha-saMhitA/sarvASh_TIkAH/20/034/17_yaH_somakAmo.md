@@ -8,10 +8,10 @@ title = "१७ यः सोमकामो"
 Lord of Bay steeds, who loves the flowing Soma, He before whom all living creatures tremble. He who smote Sambara and slaughtered Sushna, He the Sole Hero, He, O men, is Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः सोम॑कामो॒ हर्य॑श्वः सू॒रिर्यस्मा॒द्रेज॑न्ते॒ भुव॑नानि॒ विश्वा॑।  
-यो ज॒घान॒ शम्ब॑रं॒ यश्च॒ शुष्णं॒ य ए॑कवी॒रः स ज॑नास॒ इन्द्रः॑ ॥
+यः᳓ सो᳓मकामो ह᳓र्यश्वः सूरि᳓र् य᳓स्माद् रे᳓जन्ते भु᳓वनानि वि᳓श्वा ।  
+यो᳓ जघा᳓न श᳓म्बरं य᳓श् च शु᳓ष्णं य᳓ एकवीरः᳓ स᳓ जनास इ᳓न्द्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ i. 13; MGS. ii. 15. 1 and p. 153, s.v. *bodha-*.⌋
 Two sages, Sense and Vigilance, the sleepless and the watchful one, These, the protectors of thy life, shall be awake both day and night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋषी॑ बोधप्रतीबो॒धाव॑स्व॒प्नो यश्च॒ जागृ॑विः।  
-तौ ते॑ प्रा॒णस्य॑ गो॒प्तारौ॒ दिवा॒ नक्तं॑ च जागृताम् ॥
+ऋ᳓षी बोधप्रतीबोधा᳓व् अस्वप्नो᳓ य᳓श् च जा᳓गृविः ।  
+तौ᳓ ते प्राण᳓स्य गोप्ता᳓रौ दि᳓वा न᳓क्तं च जागृताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -38,10 +38,10 @@ For sap-rich Indra, I mix you sap-rich.
 For long-lived Indra, I mix you long-lived.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रा॑ज॒न्ये᳡ दुन्दु॒भावाय॑ताया॒मश्व॑स्य॒ वाजे॒ पुरु॑षस्य मा॒यौ।  
-इन्द्रं॒ या दे॒वी सु॒भगा॑ ज॒जान॒ सा न॒ ऐतु॒ वर्च॑सा संविदा॒ना ॥
+राजन्ये᳙ दुन्दुभा᳓व् आ᳓यतायाम् अ᳓श्वस्य वा᳓जे पु᳓रुषस्य मायौ᳓ ।  
+इ᳓न्द्रम् या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा सम्विदाना᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

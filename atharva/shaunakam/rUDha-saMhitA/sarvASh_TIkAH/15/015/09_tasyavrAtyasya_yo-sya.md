@@ -17,10 +17,10 @@ creatures (*prajā́*).
 His seventh vital breath, called Unlimited, are these creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ सप्त॒मः प्रा॒णोऽप॑रिमितो॒ नाम॒ ता इ॒माः प्र॒जाः ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य सप्तमः᳓ प्राणो᳓ ऽपरिमितो ना᳓म ता᳓ प्रजाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

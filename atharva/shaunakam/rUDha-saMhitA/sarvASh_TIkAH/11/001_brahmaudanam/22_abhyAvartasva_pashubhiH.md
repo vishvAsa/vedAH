@@ -28,10 +28,10 @@ and SPP. admits in his text the ungrammatical combination.
 Approach this woman here with store of cattle: together with the deities come to meet her. Let not a curse or imprecation reach thee: in thine own seat shine forth exempt from sickness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भ्याव॑र्तस्व प॒शुभिः॑ स॒हैनां॑ प्र॒त्यङे॑नां दे॒वता॑भिः स॒हैधि॑।  
-मा त्वा॒ प्राप॑च्छ॒पथो॒ माभि॑चा॒रः स्वे क्षेत्रे॑ अनमी॒वा वि रा॑ज ॥
+अभ्या᳓वर्तस्व पशु᳓भिः सहै᳓नां प्रत्य᳓ङ् एनां देव᳓ताभिः सहै᳓धि ।  
+मा᳓ त्वा प्रा᳓पच् छप᳓थो मा᳓भिचारः᳓ स्वे᳓ क्षे᳓त्रे अनमीवा᳓ वि᳓ राज ॥
 </details>
 
 <details><summary>पदपाठः</summary>

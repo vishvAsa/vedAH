@@ -29,10 +29,10 @@ and from one another.
 Level the ways: go thitherward, O Agni. Make ready thou the Godward-leading pathways. By these our pious actions may we follow sacrifice dwelling in the seven-rayed heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒माचि॑नुष्वानुस॒म्प्रया॒ह्यग्ने॑ प॒थः क॑ल्पय देव॒याना॑न्।  
-ए॒तैः सु॑कृ॒तैरनु॑ गच्छेम य॒ज्ञं नाके॒ तिष्ठ॑न्त॒मधि॑ स॒प्तर॑श्मौ ॥
+समा᳓चिनुष्वानुसम्प्र᳓याह्य् अ᳓ग्ने पथः᳓ कल्पय देवया᳓नान् ।  
+एतैः᳓ सुकृतै᳓र् अ᳓नु गछेम यज्ञं᳓ ना᳓के ति᳓ष्ठन्तम् अ᳓धि सप्त᳓रश्मौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -24,10 +24,10 @@ quotes a passage quite like to śB. xi. 1. 6¹⁹⌋.
 Agni combines the vital airs. The moon is closely joined with breath. I free. etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः प्रा॒णान्त्सं द॑धाति च॒न्द्रः प्रा॒णेन॒ संहि॑तः।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+अग्निः᳓ प्राणा᳓न्त् सं᳓ दधाति चन्द्रः᳓ प्राणे᳓न सं᳓हितः ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

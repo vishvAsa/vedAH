@@ -28,10 +28,10 @@ two (8 + 8).⌋ ⌊Ppp. omits our last pāda, *sárvam* etc.⌋
 Let it be health and joy to us. Let nothing vex or injure us. Down with the wound! Let all to us be balm, the whole be medicine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं च॑ नो॒ मय॑श्च नो॒ मा च॑ नः॒ किं च॒नाम॑मत्।  
-क्ष॒मा रपो॒ विश्वं॑ नो अस्तु भेष॒जं सर्वं॑ नो अस्तु भेष॒जम् ॥
+शं᳓ च नो म᳓यश् च नो मा᳓ च नः किं᳓ चना᳓ममत् ।  
+क्षमा᳓ र᳓पो वि᳓श्वं नो अस्तु भेषजं᳓ स᳓र्वं नो अस्तु भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

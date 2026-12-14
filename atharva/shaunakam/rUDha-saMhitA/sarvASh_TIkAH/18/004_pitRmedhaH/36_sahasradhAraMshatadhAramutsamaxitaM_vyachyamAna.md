@@ -34,10 +34,10 @@ viácanti yé sádā*.⌋
 Beside the spring with hundred, thousand currents, expanding on the summit of the water, Exhaustless, yielding strength, never reluctant, the Fathers with their sacred food are seated.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑धारंश॒तधा॑र॒मुत्स॒मक्षि॑तं व्य॒च्यमा॑नं सलि॒लस्य॑ पृ॒ष्ठे।  
-ऊर्जं॒दुहा॑न॒मन॑पस्पुरन्त॒मुपा॑सते पि॒तरः॑ स्व॒धाभिः॑ ॥
+सह᳓स्रधारं शत᳓धारम् उ᳓त्सम् अ᳓क्षितं व्यच्य᳓मानं सलिल᳓स्य पृष्ठे᳓ ।  
+ऊ᳓र्जं दु᳓हानम् अ᳓नपस्फुरन्तम् उ᳓पासते पित᳓रः स्वधा᳓भिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

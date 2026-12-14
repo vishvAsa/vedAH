@@ -15,9 +15,9 @@ of the *nārāśansī́s* doth he become the dear abode who knoweth thus.
 He who, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑तिहा॒सस्य॑ च॒वै स पु॑रा॒णस्य॑ च॒ गाथा॑नां च नाराशं॒सीनां॑ च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑॥
+इतिहास᳓स्य च वै᳓ स᳓ पुराण᳓स्य च गा᳓थानां च नाराशंसी᳓नां च प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ reckon the verse (11 + 11: 12 + 11 = 45) a *jagatī*.
 Now, as your steps approach the southern quarter, move in. your circling course about this vessel. Herein, accordant with the Fathers, Yama shall mightily protect your cooked oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दक्षि॑णां॒ दिश॑म॒भि नक्ष॑माणौ प॒र्याव॑र्तेथाम॒भि पात्र॑मे॒तत्।  
-तस्मि॑न्वां य॒मः पि॒तृभिः॑ संविदा॒नः प॒क्वाय॒ शर्म॑ बहु॒लं नि य॑च्छात् ॥
+द᳓क्षिणां दि᳓शम् अभि᳓ न᳓क्षमाणौ पर्या᳓वर्तेथाम् अभि᳓ पा᳓त्रम् एत᳓त् ।  
+त᳓स्मिन् वां यमः᳓ पितृ᳓भिः संविदानः᳓ पक्वा᳓य श᳓र्म बहुलं᳓ नि᳓ यछात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

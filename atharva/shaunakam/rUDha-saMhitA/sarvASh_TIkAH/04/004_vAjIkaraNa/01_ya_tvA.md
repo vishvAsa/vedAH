@@ -28,10 +28,10 @@ treatment of the compound.
 We dig thee from the earth, the Plant which strengthens and exalts the nerves, The Plant which the Gandharva dug for Varuna whose power was lost.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य त्वा॑ गन्ध॒र्वो अख॑न॒द्वरु॑णाय मृ॒तभ्र॑जे।  
-तां त्वा॑ व॒यं ख॑नाम॒स्योष॑धिं शेप॒हर्ष॑णीम् ॥
+यां᳓ त्वा गन्धर्वो᳓ अ᳓खनद् व᳓रुणाय मृत᳓भ्रजे ।  
+तां᳓ त्वा वयं᳓ खनामस्य् ओ᳓षधिं शेपह᳓र्षणीम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

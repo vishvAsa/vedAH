@@ -22,10 +22,10 @@ only two verses ago, he this time declares *kṛśana* a "name of gold."
 We stay disease and indigence, and chase Sadanvas with the Shell. May the all-healing Shell that bears the pearl preserve us from distress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒ङ्खेनामी॑वा॒मम॑तिं श॒ङ्खेनो॒त स॒दान्वाः॑।  
-श॒ङ्खो नो॑ वि॒श्वभे॑षजः॒ कृश॑नः पा॒त्वंह॑सः ॥
+शङ्खे᳓ना᳓मीवाम् अ᳓मतिं शङ्खे᳓नोत᳓ सदा᳓न्वाः ।  
+शङ्खो᳓ नो विश्व᳓भेषजः कृ᳓शनः पात्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

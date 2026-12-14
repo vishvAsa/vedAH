@@ -14,10 +14,10 @@ title = "०६ यस्मात्पक्वादमृतं सम्ब
 From which, matured, sprang Amrit into being, which hath become Gayatris lord and ruler, In which the perfect Vedas have been treasured,--I with this Odana will conquer Mrityu,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॑त्प॒क्वाद॒मृतं॑ संब॒भूव॒ यो गा॑य॒त्र्या अधि॑पतिर्ब॒भूव॑।  
-यस्मि॒न्वेदा॒ निहि॑ता वि॒श्वरू॑पा॒स्तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ॥
+य᳓स्मात् पक्वा᳓द् अमृ᳓तं संबभू᳓व यो᳓ गायत्र्या᳓ अ᳓धिपतिर् बभू᳓व ।  
+य᳓स्मिन् वे᳓दा नि᳓हिता विश्व᳓रूपास् ते᳓नौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

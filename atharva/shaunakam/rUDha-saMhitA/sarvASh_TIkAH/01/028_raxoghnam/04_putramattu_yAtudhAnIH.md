@@ -25,10 +25,10 @@ quoted Anukr.: *pañcame 'ṣṭāu*.
 Let her, the Yatudhani eat son, sister, and her daughter's. child. Now let the twain by turns destroy the wild-haired Yatudhanis- and crush down Arayis to the earth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒त्रम॑त्तु यातुधा॒नीः स्वसा॑रमु॒त न॒प्त्य॑म्।  
-अधा॑ मि॒थो वि॑के॒श्यो॑३ वि घ्न॑तां यातुधा॒न्यो॑३ वि तृ॑ह्यन्तामरा॒य्यः॑ ॥
+पुत्र᳓म् अत्तु यातुधानीः᳓ स्व᳓सारम् उत᳓ नप्त्य᳙म् ।  
+अ᳓धा मिथो᳓ विकेश्यो᳙३ वि᳓ घ्नतां यातुधान्यो᳙३ वि᳓ तृह्यन्ताम् अराय्यः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

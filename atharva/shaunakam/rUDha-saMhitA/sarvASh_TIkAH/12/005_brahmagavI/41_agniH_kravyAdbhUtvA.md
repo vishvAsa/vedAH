@@ -17,9 +17,9 @@ the Brahman-scather, eats him.
 Having become Flesh-eating Agni the Brahman's cow entereth into and devoureth the oppressor of Brahmans.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः क्र॒व्याद्भू॒त्वा ब्र॑ह्मग॒वी ब्र॑ह्म॒ज्यं प्र॒विश्या॑त्ति ॥
+अग्निः᳓ क्रव्या᳓द् भूत्वा᳓ ब्रह्मगवी᳓ ब्रह्मज्यं᳓ प्रवि᳓श्यात्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

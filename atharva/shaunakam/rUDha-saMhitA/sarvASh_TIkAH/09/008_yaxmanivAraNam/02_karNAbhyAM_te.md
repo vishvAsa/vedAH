@@ -20,10 +20,10 @@ under vi. 127. 1. For the obscure *kan̄kūṣa* Ppp. has *kaṅkukha*, and for
 From both thine ears, from parts thereof, thine earache, and the throbbing pain, All malady that wrings thy brow we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कर्णा॑भ्यां ते॒ कङ्कू॑षेभ्यः कर्णशू॒लं वि॒सल्प॑कम्।  
-सर्वं॑ शीर्ष॒र्ण्यं᳡ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+क᳓र्णाभ्यां ते क᳓ङ्कूषेभ्यः कर्णशूलं᳓ विस᳓ल्पकम् ।  
+स᳓र्वं शीर्षन्यं᳙ ते रो᳓गं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

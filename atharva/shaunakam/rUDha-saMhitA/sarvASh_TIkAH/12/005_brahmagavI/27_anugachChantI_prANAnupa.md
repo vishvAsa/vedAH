@@ -21,9 +21,9 @@ gāyatrī.*\]
 Following him, the Brahman's cow extinguisheth the vital breath of the injurer of the Brahman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नु॒गच्छ॑न्ती प्रा॒णानुप॑ दासयति ब्रह्मग॒वी ब्र॑ह्म॒ज्यस्य॑ ॥
+अनुग᳓छन्ती प्राणा᳓न् उ᳓प दासयति ब्रह्मगवी᳓ ब्रह्मज्य᳓स्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

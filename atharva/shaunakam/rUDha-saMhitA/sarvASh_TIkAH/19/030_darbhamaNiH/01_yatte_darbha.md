@@ -25,10 +25,10 @@ translating.
 Darbha, with that good shield of thine, of hundred guards tilt death in eld, Arm thou this man, and with thy might strike thou his adver- saries down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ दर्भ ज॒रामृ॑त्युः श॒तं वर्म॑सु॒ वर्म॑ ते।  
-तेने॒मं व॒र्मिणं॑ कृ॒त्वा स॒पत्नां॑ ज॒हि वी॒र्यैः᳡ ॥
+य᳓त् ते दर्भ जरा᳓मृत्यु शतं᳓ व᳓र्मसु व᳓र्म ते ।  
+ते᳓नेमं᳓ वर्मि᳓णं कृत्वा᳓ सप᳓त्नां जहि᳓ वीर्यैः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

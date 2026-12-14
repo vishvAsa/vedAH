@@ -29,11 +29,11 @@ intended⌋. We should expect at the beginning *brahmā́*. ⌊With **c**, cf.
 Brahma, Dhatar, Prajapati, Worlds, Vedas, Agnis, Rishis Seven. All these have blessed my happy way. May Indra be my guardian, may Brahma protect and shelter me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ प्र॒जाप॑तिर्धा॒ता लो॒का वेदाः॑ सप्तऋ॒षयो॒ऽग्नयः॑।  
-तैर्मे॑ कृ॒तं स्व॒स्त्यय॑न॒मिन्द्रो॑ मे॒ शर्म॑ यच्छतु ब्र॒ह्मा मे॒ शर्म॑ यच्छतु।  
-विश्वे॑ मे दे॒वाः शर्म॑ यच्छन्तु॒ सर्वे॑ मे दे॒वाः शर्म॑ यच्छन्तु ॥
+ब्र᳓ह्म प्रजा᳓पतिर् धाता᳓ लोका᳓ वे᳓दाः सप्तऋष᳓यो ऽग्न᳓यः ।  
+तै᳓र् मे कृतं᳓ स्वस्त्य᳓यनम् इ᳓न्द्रो मे श᳓र्म यछतु ब्रह्मा᳓ मे श᳓र्म यछतु ।  
+वि᳓श्वे मे देवाः᳓ श᳓र्म यछन्तु स᳓र्वे मे देवाः᳓ श᳓र्म यछन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

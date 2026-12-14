@@ -25,10 +25,10 @@ three different and equally worthless explanations. To *indriya* he says
 Let the Bull guard thee with the kine, the Stallien with the fleet- foot steeds. Let Vayu keep thee safe with prayer, and Indra with his mighty power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गोभि॑ष्ट्वा पात्वृष॒भो वृषा॑ त्वा पातु वा॒जिभिः॑।  
-वा॒युष्ट्वा॒ ब्रह्म॑णा पा॒त्विन्द्र॑स्त्वा पात्विन्द्रि॒यैः ॥
+गो᳓भिष् ट्वा पात्व् ऋषभो᳓ वृ᳓षा त्वा पातु वाजि᳓भिः ।  
+वायु᳓ष् त्वा ब्र᳓ह्मणा पात्व् इ᳓न्द्रस् त्वा पात्व् इन्द्रियैः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

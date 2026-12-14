@@ -21,9 +21,9 @@ Here again (as in 2. 4), the mss. vary between *śyāitá* and *śāitá* in
 They made the two Autumn months his protectors from the northern region, and Syaita and Naudhasa superintendents. The two Autumn months. etc. as above.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॒दक्षि॑णाया दि॒शः ॥
+त᳓स्मै द᳓क्षिणाया दिशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

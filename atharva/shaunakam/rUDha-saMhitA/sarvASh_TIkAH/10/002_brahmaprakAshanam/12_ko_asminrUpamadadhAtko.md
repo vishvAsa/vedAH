@@ -19,10 +19,10 @@ Ppp. again *pāuruṣe* at the end.
 Who gave him visible form and shape? Who gave him magni- tude and name? Who gave him motion, consciousness? Who furnished Purusha with feet?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मिन्रू॒पम॑दधा॒त्को म॒ह्मानं॑ च॒ नाम॑ च।  
-गा॒तुं को अ॑स्मि॒न्कः के॒तुं कश्च॒रित्रा॑णि॒ पूरु॑षे ॥
+को᳓ अस्मिन् रूप᳓म् अदधात् को᳓ मह्मा᳓नं च ना᳓म च ।  
+गातुं᳓ को᳓ अस्मिन् कः᳓ केतुं᳓ क᳓श् चरि᳓त्रानि पु᳓रुषे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

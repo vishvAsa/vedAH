@@ -21,10 +21,10 @@ The verse is quoted in Vāit. 28. 28.
 Luller to rest, and gatherer-up of treasures, Savitar like a God whose laws are constant, hath stood like Indra in the war for riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि॒वेश॑नः सं॒गम॑नो॒ वसू॑नां दे॒व इ॑व सवि॒ता स॒त्यध॑र्मा।  
-इन्द्रो॒ न त॑स्थौ सम॒रे धना॑नाम् ॥
+निवे᳓शनः संग᳓मनो व᳓सूनां देव᳓ इव सविता᳓ सत्य᳓धर्मा ।  
+इ᳓न्द्रो न᳓ तस्थौ समरे᳓ ध᳓नानाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

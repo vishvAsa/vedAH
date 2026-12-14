@@ -20,10 +20,10 @@ give *sá॰vratā* (instead of *-tāḥ*) in **c**. The comm. further reads
 No brother hate his brother, no sister to sister be unkind. Unanimous, with one intent, speak ye your speech in friend- liness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा भ्राता॒ भ्रात॑रं द्विक्ष॒न्मा स्वसा॑रमु॒त स्वसा॑।  
-स॒म्यञ्चः॒ सव्र॑ता भू॒त्वा वाचं॑ वदत भ॒द्रया॑ ॥
+मा᳓ भ्रा᳓ता भ्रा᳓तरं द्विक्षन् मा᳓ स्व᳓सारम् उत᳓ स्व᳓सा ।  
+सम्य᳓ञ्चः स᳓व्रता भूत्वा᳓ वा᳓चं वदत भद्र᳓या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

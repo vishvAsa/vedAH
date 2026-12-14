@@ -15,9 +15,9 @@ title = "०७ तस्मैप्रतीच्या दिशो"
 They made Pasupati the Archer his deliverer from the inter- mediate space of the western region, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॑प्र॒तीच्या॑ दि॒शो अ॑न्तर्दे॒शात्प॑शु॒पति॑मिष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ॥
+त᳓स्मै प्रती᳓च्या दिशो᳓ अन्तर्देशा᳓त् पशुप᳓तिम् इष्वास᳓म् अनुष्ठाता᳓रम् अकुर्वन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

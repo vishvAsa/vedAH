@@ -20,10 +20,10 @@ Ppp. reads in **b** *namo ‘stu*, and makes *parācīnāya* and
 Homage to thee at every breath thou drawest in and sendest forth! Homage to thee when turned away, homage to thee seen face to face! This reverence be to all of thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते प्राण प्राण॒ते नमो॑ अस्त्वपान॒ते।  
-प॑रा॒चीना॑य ते॒ नमः॑ प्रती॒चीना॑य ते॒ नमः॒ सर्व॑स्मै त इ॒दं नमः॑ ॥
+न᳓मस् ते प्राण प्राणते᳓ न᳓मो अस्त्व् अपानते᳓ ।  
+पराची᳓नाय ते न᳓मः प्रतीची᳓नाय ते न᳓मः स᳓र्वस्मै त इदं᳓ न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

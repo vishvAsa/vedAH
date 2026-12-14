@@ -17,10 +17,10 @@ by what is of thousand-fold might do we make pass up out of death.
 Here let this man, O Gods, remain: let him not go to yonder world. We rescue him from Mrityu with a charm that hath a thousand powers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं दे॑वा इ॒हैवास्त्व॒यं मामुत्र॑ गादि॒तः।  
-इ॒मं स॒हस्र॑वीर्येण मृ॒त्योरुत्पा॑रयामसि ॥
+अयं᳓ देवा इहै᳓वा᳓स्त्व् अयं᳓ मा᳓मु᳓त्र गाद् इतः᳓ ।  
+इमं᳓ सह᳓स्रवीर्येण मृत्यो᳓र् उ᳓त् पारयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

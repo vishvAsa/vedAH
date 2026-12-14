@@ -48,10 +48,10 @@ O Agni and Viṣṇu, great is your dear domain; enjoying the secret [portions] 
 Growing strong in house after house with good praise, toward you the tongue of ghee shall move.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ना॑विष्णू॒ महि॒ धाम॑ प्रि॒यं वां॑ वी॒थो घृ॒तस्य॒ गुह्या॑ जुषा॒णौ।  
-दमे॑दमे सुष्टु॒त्या वा॑वृधा॒नौ प्रति॑ वां जि॒ह्वा घृ॒तमुच्च॑रण्यात् ॥
+अ᳓ग्नाविष्णू म᳓हि धा᳓म प्रिय᳓म् वां वीथो᳓ घृत᳓स्य गु᳓ह्या जुषाणौ᳓ ।  
+द᳓मेदमे सुष्टुत्या᳓ वावृधानौ᳓ प्र᳓ति वां जिह्वा᳓ घृत᳓म् उ᳓च् चरण्यात् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

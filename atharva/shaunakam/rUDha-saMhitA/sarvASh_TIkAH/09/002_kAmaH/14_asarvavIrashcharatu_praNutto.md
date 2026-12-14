@@ -24,10 +24,10 @@ is a *triṣṭubh* with one *jagatī*-pāda (like 11). ⌊W. usually renders
 To be avoided by his friends, detested, repelled, with few men round him, let him wander. Yea, on the earth descend the lightning-flashes: may the strong God destroy your adversaries.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस॑र्ववीरश्चरतु॒ प्रणु॑त्तो॒ द्वेष्यो॑ मि॒त्राणां॑ परिव॒र्ग्यः१॒॑ स्वाना॑म्।  
-उ॒त पृ॑थि॒व्यामव॑ स्यन्ति वि॒द्युत॑ उ॒ग्रो वो॑ दे॒वः प्र मृ॑णत्स॒पत्ना॑न् ॥
+अ᳓सर्ववीरश् चरतु प्र᳓णुत्तो द्वे᳓ष्यो मित्रा᳓नां परिवर्ग्य᳙१ः स्वा᳓नाम् ।  
+उत᳓ पृथिव्या᳓म् अ᳓व स्यन्ति विद्यु᳓त उग्रो᳓ वो देवः᳓ प्र᳓ मृणत् सप᳓त्नान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

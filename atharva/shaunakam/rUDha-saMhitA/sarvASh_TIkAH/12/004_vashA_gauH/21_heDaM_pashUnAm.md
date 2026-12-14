@@ -21,10 +21,10 @@ note to 11, above.⌋
 Withholding her from Brahmans, he incurs the anger of the beasts, When mortal man appropriates the destined portion of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हेडं॑ पशू॒नां न्ये᳡ति ब्राह्म॒णेभ्योऽद॑दद्व॒शाम्।  
-दे॒वानां॒ निहि॑तं भा॒गं मर्त्य॒श्चेन्नि॑प्रिया॒यते॑ ॥
+हे᳓डं पशूनां᳓ न्य् ए᳙ति ब्राह्मणे᳓भ्यो᳓ ऽददद् वशा᳓म् ।  
+देवा᳓नां नि᳓हितं भागं᳓ म᳓र्त्यश् चे᳓न् निप्रियाय᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

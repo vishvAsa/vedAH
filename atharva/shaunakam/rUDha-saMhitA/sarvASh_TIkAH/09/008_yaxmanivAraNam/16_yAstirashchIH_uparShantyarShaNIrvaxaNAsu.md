@@ -18,10 +18,10 @@ Ppp. reads in **b** *vakṣaṇābhyaḥ*, and omits the following *te*.
 The penetrating pangs that pierce thy stomach as they shoot across, Let them depart and pass away, free from disease and harming not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ति॒रश्चीः॑ उप॒र्षन्त्य॑र्ष॒णीर्व॒क्षणा॑सु ते।  
-अहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ॥
+या᳓स् तिर᳓श्चीः उपर्ष᳓न्त्य् अर्षणी᳓र् वक्ष᳓णासु ते ।  
+अ᳓हिंसन्तीर् अनामया᳓ नि᳓र् द्रवन्तु बहि᳓र् बि᳓लम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

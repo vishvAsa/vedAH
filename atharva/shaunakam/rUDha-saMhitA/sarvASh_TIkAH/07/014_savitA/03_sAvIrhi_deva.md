@@ -28,10 +28,10 @@ For you have impelled, O god, for the first father, height for him, expanse for 
 then impel for us, O Savitṛ, desirable things day by day, abundant in cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सावी॒र्हि दे॑व प्रथ॒माय॑ पि॒त्रे व॒र्ष्माण॑मस्मै वरि॒माण॑मस्मै।  
-अथा॒स्मभ्यं॑ सवित॒र्वार्या॑णि दि॒वोदि॑व॒ आ सु॑वा॒ भूरि॑ प॒श्वः ॥
+सा᳓वीर् हि᳓ देव प्रथमा᳓य पित्रे᳓ वर्ष्मा᳓णम् अस्मै वरिमा᳓णम् अस्मै ।  
+अ᳓थास्म᳓भ्यं सवितर् वा᳓र्याणि दिवो᳓दिव आ᳓ सुवा भू᳓रि पश्वः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

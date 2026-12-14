@@ -20,10 +20,10 @@ about the whole world (*bhū́man*).
 From west to east thou speedest freely, making by magic day and night of diverse colours. This is Aditya, thy transcendent glory, that thou alone art born through all creation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प्राङ्प्र॒त्यङ्स्व॒धया॒ यासि॒ शीभं॒ नाना॑रूपे॒ अह॑नी॒ कर्षि॑ मा॒यया॑।  
-तदा॑दित्य॒ महि॒ तत्ते॒ महि॒ श्रवो॒ यदेको॒ विश्वं॒ परि॒ भूम॒ जाय॑से ॥
+य᳓त् प्रा᳓ङ् प्रत्य᳓ङ् स्वध᳓या या᳓सि शी᳓भं ना᳓नारूपे अ᳓हनी क᳓र्षि माय᳓या ।  
+त᳓द् आदित्य म᳓हि त᳓त् ते म᳓हि श्र᳓वो य᳓द् ए᳓को वि᳓श्वं प᳓रि भू᳓म जा᳓यसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

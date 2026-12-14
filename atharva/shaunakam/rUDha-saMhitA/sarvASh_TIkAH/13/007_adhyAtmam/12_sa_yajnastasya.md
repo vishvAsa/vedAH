@@ -17,9 +17,9 @@ of the sacrifice.
 स य॒ज्ञस्तस्य॑ य॒ज्ञः स य॒ज्ञस्य॒ शिर॑स्कृ॒तम्॥४०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य॒ज्ञस्तस्य॑ य॒ज्ञः स य॒ज्ञस्य॒ शिर॑स्कृ॒तम् ॥
+स᳓ यज्ञ᳓स् त᳓स्य यज्ञः᳓ स᳓ यज्ञ᳓स्य शि᳓रस् कृत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

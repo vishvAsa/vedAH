@@ -31,10 +31,10 @@ lack each a syllable. ⌊A similar antithesis with *upahū* occurred at i.
 Let lively breath invite us: we call vital breath to visit us. Earth and air's middle realm have gathered, Soma, Brihaspati and Dhartar gathered vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उपा॒स्मान्प्रा॒णो ह्व॑यता॒मुप॑ प्रा॒णं ह॑वामहे।  
-वर्चो॑ जग्राह पृथि॒व्य१॒॑न्तरि॑क्षं॒ वर्चः॒ सोमो॒ बृह॒स्पति॑र्विध॒त्ता ॥
+उ᳓पास्मा᳓न् प्राणो᳓ ह्वयताम् उ᳓प प्राणं᳓ हवामहे ।  
+व᳓र्चो जग्राह पृथिव्य् अ᳙१न्त᳓रिक्षं व᳓र्चः सो᳓मो बृ᳓हस्प᳓तिर् विधत्ता᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

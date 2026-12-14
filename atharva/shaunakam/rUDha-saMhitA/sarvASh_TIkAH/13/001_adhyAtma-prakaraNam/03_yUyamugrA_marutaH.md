@@ -26,10 +26,10 @@ in **c** *aśṛṇod abhidyavaḥ*, and in **d** (with the desired accent)
 Ye Maruts, strong and mighty, sons of Prisni, with Indra for ally crush down our foemen. Let Rohita, ye bounteous givers, hear you, thrice-seven Maruts who delight in sweetness!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यू॒यमु॒ग्रा म॑रुतः पृश्निमातर॒ इन्द्रे॑ण यु॒जा प्र मृ॑णीत॒ शत्रू॑न्।  
-आ वो॒ रोहि॑तः शृणवत्सुदानवस्त्रिष॒प्तासो॑ मरुतः स्वादुसंमुदः ॥
+यूय᳓म् उग्रा᳓ मरुतः पृश्निमातर इ᳓न्द्रेण युजा᳓ प्र᳓ मृणीत श᳓त्रून् ।  
+आ᳓ वो रो᳓हितः शृणवत् सुदानवस् त्रिषप्ता᳓सो मरुतः स्वादुसंमुदः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

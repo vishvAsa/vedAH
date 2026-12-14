@@ -27,10 +27,10 @@ ignores the deficiency of a syllable in **b**.
 Together with the Air, O rich in treasure, guard here the white cow and the calf, O mighty! Here are abundant drops for thee, come hither! Here is thy white calf, let thy mind be with us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षेण स॒ह वा॑जिनीवन्क॒र्कीं व॒त्सामि॒ह र॑क्ष वाजिन्।  
-इ॒मे ते॑ स्तो॒का ब॑हु॒ला एह्य॒र्वाङि॒यं ते॑ क॒र्कीह ते॒ मनो॑ऽस्तु ॥
+अन्त᳓रिक्षेन सह᳓ वाजिनीवन् कर्कीं᳓ वत्सा᳓म् इह᳓ रक्ष वाजिन् ।  
+इमे᳓ ते स्तोका᳓ बहुला᳓ ए᳓ह्य् अर्वा᳓ङ् इयं᳓ ते कर्की᳓ह᳓ ते म᳓नो ऽस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

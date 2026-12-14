@@ -29,10 +29,10 @@ Anukr. text (which reads *ādyā dvitīyā bhurik* etc.).
 Let the streams, flow together, let the winds and birds assembled come. Let this my sacrifice delight them always. I offer it with duly mixt oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं सं स्र॑वन्तु॒ सिन्ध॑वः॒ सं वाताः॒ सं प॑त॒त्रिणः॑।  
-इ॒मं य॒ज्ञं प्र॒दिवो॑ मे जुषन्तां संस्रा॒व्ये॑ण ह॒विषा॑ जुहोमि ॥
+सं᳓ सं᳓ स्रवन्तु सि᳓न्धवः सं᳓ वा᳓ताः सं᳓ पतत्रि᳓णः ।  
+इमं᳓ यज्ञं᳓ प्रदि᳓वो मे जुषन्तां संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

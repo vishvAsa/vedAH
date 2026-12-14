@@ -18,10 +18,10 @@ Ppp. combines in **a** *divā ”tapaty*.
 Agni gives shine and heat in heaven: the spacious air is his, the God's Lover of fatness, bearer of oblation, men enkindle him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्दि॒व आ त॑पत्य॒ग्नेर्दे॒वस्यो॒र्व१॒॑न्तरि॑क्षम्।  
-अ॒ग्निं मर्ता॑स इन्धते हव्य॒वाहं॑ घृत॒प्रिय॑म् ॥
+अग्नि᳓र् दिव᳓ आ᳓ तपत्य् अग्ने᳓र् देव᳓स्योर्व् अ᳙१न्त᳓रिक्षम् ।  
+अग्निं᳓ म᳓र्तास इन्धते हव्यवा᳓हं घृतप्रि᳓यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

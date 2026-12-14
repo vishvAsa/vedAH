@@ -35,10 +35,10 @@ the interment of the bone-relics.
 The lowest is the Watery heaven, Pilumati the middlemost; The third and highest, that wherein the Fathers dwell, is called Pradyaus.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑द॒न्वती॒द्यौर॑व॒मा पी॒लुम॒तीति॑ मध्य॒मा।  
-तृ॒तीया॑ ह प्र॒द्यौरिति॒ यस्यां॑ पि॒तर॒आस॑ते ॥
+उदन्व᳓ती द्यौ᳓र् अवमा᳓ पीलु᳓मती᳓ति मध्यमा᳓ ।  
+तृती᳓या ह प्रद्यौ᳓र् इ᳓ति य᳓स्यां पित᳓र आ᳓सते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

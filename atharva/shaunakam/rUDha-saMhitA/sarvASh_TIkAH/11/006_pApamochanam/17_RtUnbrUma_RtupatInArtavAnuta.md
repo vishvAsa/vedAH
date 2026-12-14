@@ -23,10 +23,10 @@ padārthān;* *hāyana* and *samā* are to him simply other names for
 We speak to Seasons, Season-Lords, to years and sections of the year, To Months, half-months, and years complete: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तून्ब्रू॑म ऋतु॒पती॑नार्त॒वानु॒त हा॑य॒नान्।  
-समाः॑ संवत्स॒रान्मासां॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ऋतू᳓न् ब्रूम ऋतुप᳓तीन् आर्तवा᳓न् उत᳓ हायना᳓न् ।  
+स᳓माः संवत्सरा᳓न् मा᳓सांस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

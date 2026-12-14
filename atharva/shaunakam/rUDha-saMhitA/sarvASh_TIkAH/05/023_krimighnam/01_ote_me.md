@@ -26,10 +26,10 @@ has at the end *imam* for *iti*.
 I have called Heaven and Earth to aid, have called divine Sarasvati, Indra and Agni have I called: Let these destroy the worm, I prayed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओते॑ मे॒ द्यावा॑पृथि॒वी ओता॑ दे॒वी सर॑स्वती।  
-ओतौ॑ म॒ इन्द्र॑श्चा॒ग्निश्च॒ क्रिमिं॑ जम्भयता॒मिति॑ ॥
+ओ᳓ते मे द्या᳓वापृथिवी᳓ ओ᳓ता देवी᳓ स᳓रस्वती ।  
+ओ᳓तौ म इ᳓न्द्रश् चाग्नि᳓श् च क्रि᳓मिं जम्भयताम् इ᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

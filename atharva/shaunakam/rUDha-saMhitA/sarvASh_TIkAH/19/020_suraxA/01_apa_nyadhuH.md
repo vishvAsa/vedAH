@@ -34,10 +34,10 @@ is far too irregular (11 + 12: 12 + 9 = 44) to be called simply a
 May Soma, Varuna the King, both Asvins, Yama and Pushan guard us well from Mrityu-- Death caused by men, which Indra-Agni, Dhatar, Brihaspati and Savitar appointed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॒ न्यधुः॒ पौरु॑षेयं व॒धं यमि॑न्द्रा॒ग्नी धा॒ता स॑वि॒ता बृह॒स्पतिः॑।  
-सोमो॑ राजा॒ वरु॑णो अ॒श्विना॑ य॒मः पू॒षास्मान्परि॑ पातु मृ॒त्योः ॥
+अ᳓प न्य᳓धुः पौ᳓रुषेयं वधं᳓ य᳓म् इन्द्राग्नी᳓ धाता᳓ सविता᳓ बृ᳓हस्प᳓तिः ।  
+सो᳓मो राजा व᳓रुणो अश्वि᳓ना यमः᳓ पूषा᳓स्मा᳓न् प᳓रि पातु मृत्योः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

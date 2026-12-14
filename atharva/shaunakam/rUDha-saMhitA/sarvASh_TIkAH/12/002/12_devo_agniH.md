@@ -19,10 +19,10 @@ and below, *saṁkusika-*.
 Agni the God, the Breaker-up, hath mounted to the heights of heaven. Released from all transgression, he hath from the curse delivered us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वो अ॒ग्निः संक॑सुको दि॒वस्पृ॒ष्ठान्यारु॑हत्।  
-मु॒च्यमा॑नो॒ निरेण॒सोऽमो॑ग॒स्माँ अश॑स्त्याः ॥
+देवो᳓ अग्निः᳓ सं᳓कसुको दिव᳓स् पृष्ठा᳓न्य् आ᳓रुहत् ।  
+मुच्य᳓मानो नि᳓र् ए᳓णसो᳓ ऽमोग् अस्माँ᳓ अ᳓शस्त्याः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

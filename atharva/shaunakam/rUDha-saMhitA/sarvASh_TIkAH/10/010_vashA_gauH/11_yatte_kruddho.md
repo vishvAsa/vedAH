@@ -18,10 +18,10 @@ Ppp. reads, in **a-b**, *-patiḥ kṣīraṁ dehi bharad vaśe*.
 O Cow, the milk which in his wrath the Lord of Riches took from thee, That same the vault of heaven now preserveth in three reser- voirs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ क्रु॒द्धो धन॑पति॒रा क्षी॒रमह॑रद्वशे।  
-इ॒दं तद॒द्य नाक॑स्त्रि॒षु पात्रे॑षु रक्षति ॥
+य᳓त् ते क्रुद्धो᳓ ध᳓नपतिर् आ᳓ क्षीर᳓म् अ᳓हरद् वशे ।  
+इदं᳓ त᳓द् अद्य᳓ ना᳓कस् त्रिषु᳓ पा᳓त्रेषु रक्षति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

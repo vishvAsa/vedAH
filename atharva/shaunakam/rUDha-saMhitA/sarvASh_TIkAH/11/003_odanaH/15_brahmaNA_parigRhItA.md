@@ -13,9 +13,9 @@ title = "१५ ब्रह्मणा परिगृहीता"
 Received by the Brahman, it has been carried round.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णा॒ परि॑गृहीता॒ साम्ना॒ पर्यू॑ढा ॥
+ब्र᳓ह्मणा प᳓रिगृहीता सा᳓म्ना प᳓र्यूढा ।
 </details>
 
 <details><summary>पदपाठः</summary>

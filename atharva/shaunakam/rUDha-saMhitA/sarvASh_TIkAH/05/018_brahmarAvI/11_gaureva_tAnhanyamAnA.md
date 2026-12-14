@@ -23,10 +23,10 @@ in Prāt. iv. 96. Ppp. reads *ivā ’carat* in **b**.
 The cow, indeed, when she was slain o'erthrew those Vaitahavyas, who Cooked the last she-goat that remained of Kesaraprabandha's flock.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गौरे॒व तान्ह॒न्यमा॑ना वैतह॒व्याँ अवा॑तिरत्।  
-ये केस॑रप्राबन्धायाश्चर॒माजा॒मपे॑चिरन् ॥
+गौ᳓र् एव᳓ ता᳓न् हन्य᳓माना वैतहव्याँ᳓ अ᳓वातिरत् ।  
+ये᳓ के᳓सरप्राबन्धायाश् चरमा᳓जाम् अ᳓पेचिरन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

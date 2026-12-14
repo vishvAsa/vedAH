@@ -28,10 +28,10 @@ The Anukr. seems to sanction abbreviation to *’va* in **d**.
 Thou breakest ties of kith and kin, thou causest, too, relation- ship: So bruise the sorcerer's offspring, like a reed that groweth in the Rains.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तो अ॒स्यब॑न्धुकृदु॒तो अ॑सि॒ नु जा॑मि॒कृत्।  
-उ॒तो कृ॑त्या॒कृतः॑ प्र॒जां न॒डमि॒वा च्छि॑न्धि॒ वार्षि॑कम् ॥
+उतो᳓ अस्य् अ᳓बन्धुकृद् उतो᳓ असि नु᳓ जामिकृ᳓त् ।  
+उतो᳓ कृत्याकृ᳓तः प्रजां᳓ नद᳓म् इवा᳓ छिन्धि वा᳓र्षिकम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

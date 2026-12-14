@@ -26,10 +26,10 @@ of integration, which does distinguish them.⌋
 Yonder let the Arayis dwell, there where that house is down below. Let utter indigence and all the Yatudhanis settle there.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒सौ यो अ॑ध॒राद्गृ॒हस्तत्र॑ सन्त्वरा॒य्यः॑।  
-तत्र॒ सेदि॒र्न्यु॑च्यतु॒ सर्वा॑श्च यातुधा॒न्यः॑ ॥
+असौ᳓ यो᳓ अधरा᳓द् गृह᳓स् त᳓त्र सन्त्व् अराय्यः᳙ ।  
+त᳓त्र से᳓दिर् न्य् उ᳙च्यतु स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

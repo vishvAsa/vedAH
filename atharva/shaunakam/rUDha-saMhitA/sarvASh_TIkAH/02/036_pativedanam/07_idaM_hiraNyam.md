@@ -33,10 +33,9 @@ bdellium, and *āukṣa* respectively. ⌊BR., iv. 947, suggests
 Here is the Bdellium and the gold, the Auksha and the bliss are here: These bring thee to the husbands, so to find the man whom thou. wouldst have.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं हिर॑ण्यं॒ गुल्गु॑ल्व॒यमौ॒क्षो अ॑थो॒ भगः॑।  
-ए॒ते पति॑भ्य॒स्त्वाम॑दुः प्रतिका॒माय॒ वेत्त॑वे ॥
+इदं᳓ हि᳓रण्यं गु᳓ल्गुल्व् अय᳓म् औक्षो᳓ अथो भ᳓गः । एते᳓ प᳓तिभ्यस् त्वा᳓म् अदुः प्रतिकामा᳓य वे᳓त्तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

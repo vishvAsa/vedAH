@@ -24,9 +24,10 @@ resolution *-bhi-as* being refused in **b** and **c**.
 Further us rightly, favour ye our bodies with your gracious love. Give thou our children happiness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑षू॒दत॑ मृ॒डत॑ मृ॒डया॑ नस्त॒नूभ्यो॑ मय॑स्तो॒केभ्य॑स्कृ॒धि ॥
+सुषूद᳓त मृड᳓त मृड᳓या नस् तनू᳓भ्यो ।  
+म᳓यस् तोके᳓भ्यस् कृधि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

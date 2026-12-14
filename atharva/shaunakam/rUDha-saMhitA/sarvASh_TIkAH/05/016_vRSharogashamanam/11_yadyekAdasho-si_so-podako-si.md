@@ -19,9 +19,9 @@ fifteen syllables called for by the Anukr. Ppp. has *yūpodako ‘si sṛjā
 यद्ये॑काद॒शोऽसि॒ सोऽपो॑दको ऽसि ॥११॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्ये॑काद॒शोऽसि॒ सोऽपो॑दकोऽसि ॥
+य᳓द्य् एकादशो᳓ ऽसि सो᳓ ऽपोदको ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

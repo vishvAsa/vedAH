@@ -19,10 +19,10 @@ the comm., here and to vs. 3 (*śarasaṁhati*).
 Let not the piercers find us, nor let those who wound discover us. O Indra, make the arrows fall, turned, far from us, to every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ विदन्विव्या॒धिनो॒ मो अ॑भिव्या॒धिनो॑ विदन्।  
-आ॒राच्छ॑र॒व्या॑ अ॒स्मद्विषू॑चीरिन्द्र पातय ॥
+मा᳓ नो विदन् विव्याधि᳓नो मो᳓ अभिव्याधि᳓नो विदन् ।  
+आरा᳓च् छरव्या᳙ अस्म᳓द् वि᳓षूचीर् इन्द्र पातय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

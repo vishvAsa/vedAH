@@ -26,10 +26,10 @@ Anukr. says, referring to this last hymn, *catasraḥ* (i.e. 4 over 30).⌋
 Both Gods and mortal men depend for life and being on the Cow. She hath become this universe: all that the Sun surveys is she.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शां दे॒वा उप॑ जीवन्ति व॒शां म॑नु॒ष्या᳡ उ॒त।  
-व॒शेदं सर्व॑मभव॒द्याव॒त्सूर्यो॑ वि॒पश्य॑ति ॥
+वशां᳓ देवा᳓ उ᳓प जीवन्ति वशां᳓ मनुष्या᳙ उत᳓ ।  
+वशे᳓दं᳓ स᳓र्वम् अभवद् या᳓वत् सू᳓र्यो विप᳓श्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

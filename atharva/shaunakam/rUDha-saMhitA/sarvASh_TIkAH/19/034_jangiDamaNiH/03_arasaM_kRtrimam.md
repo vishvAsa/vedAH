@@ -32,10 +32,10 @@ hard to see the reason or sense.
 Baffle the loud factitious howl, make impotent the seven decays. As when an archer speeds the shaft, drive away want, O Jangida,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र॒सं कृ॒त्रिमं॑ ना॒दम॑रसाः स॒प्त विस्र॑सः।  
-अपे॒तो ज॑ङ्गि॒डाम॑ति॒मिषु॒मस्ते॑व शातय ॥
+अरसं᳓ कृत्रि᳓मं नाद᳓म् अरसाः सप्त᳓ वि᳓स्रसः ।  
+अ᳓पेतो᳓ जङ्गिडा᳓मतिम् इ᳓षुम् अ᳓स्तेव शातय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

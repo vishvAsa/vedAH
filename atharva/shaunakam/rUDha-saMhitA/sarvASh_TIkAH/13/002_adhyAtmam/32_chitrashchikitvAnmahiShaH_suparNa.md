@@ -26,10 +26,10 @@ Soc. de linguistique*, x. 86.⌋
 Brilliant, observant, mighty Lord, an Eagle illuming both the spheres and air between them. Day and the Night, clad in the robes of Surya, spread forth more widely all his hero powers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चि॒त्रश्चि॑कि॒त्वान्म॑हि॒षः सु॑प॒र्ण आ॑रो॒चय॒न्रोद॑सी अ॒न्तरि॑क्षम्।  
-अ॑होरा॒त्रे परि॒ सूर्यं॒ वसा॑ने॒ प्रास्य॒ विश्वा॑ तिरतो वी॒र्या᳡णि ॥
+चित्रा᳓श् चिकित्वा᳓न् महिषः᳓ सुपर्ण᳓ आरोच᳓यन् रो᳓दसी अन्त᳓रिक्षम् ।  
+अहोरात्रे᳓ प᳓रि सू᳓र्यं व᳓साने प्रा᳓स्य वि᳓श्वा तिरतो वीर्या᳙णि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

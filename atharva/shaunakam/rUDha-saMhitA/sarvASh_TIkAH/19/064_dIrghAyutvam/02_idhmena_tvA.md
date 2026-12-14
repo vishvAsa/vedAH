@@ -20,10 +20,10 @@ two or three of SPP's authorities give it or have traces of it.
 With fuel and with flaming wood we, Jatavedas, strengthen thee; So do thou strengthen us in turn with children and with store of wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ध्मेन॑ त्वा जातवेदः स॒मिधा॑ वर्धयामसि।  
-तथा॒ त्वम॒स्मान्व॑र्धय प्र॒जया॑ च॒ धने॑न च ॥
+इध्मे᳓न त्वा जातवेदः समि᳓धा वर्धयामसि ।  
+त᳓था त्व᳓म् अस्मा᳓न् वर्धय प्रज᳓या च ध᳓नेन च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

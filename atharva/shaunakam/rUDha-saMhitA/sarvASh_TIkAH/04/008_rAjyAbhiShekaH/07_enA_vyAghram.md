@@ -45,10 +45,10 @@ they urge the lion toward great good fortune;
 like the easily invoked sea standing firm,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ना व्या॒घ्रं प॑रिषस्वजा॒नाः सिं॒हं हि॑न्वन्ति मह॒ते सौभ॑गाय।  
-स॑मु॒द्रं न॑ सु॒भुव॑स्तस्थि॒वांसं॑ मर्मृ॒ज्यन्ते॑ द्वी॒पिन॑म॒प्स्व१॒॑न्तः ॥
+एना᳓ व्याघ्रं᳓ परिषस्वजानाः᳓ सिंहं᳓ हिन्वन्ति महते᳓ सौ᳓भगाय ।  
+समुद्रं᳓ न सुभु᳓वस् तस्थिवां᳓सं मर्मृज्य᳓न्ते द्वीपि᳓नम् अप्स्व् अ᳙१न्तः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

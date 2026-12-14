@@ -20,10 +20,10 @@ contains not far from 40 syllables.
 Indra's protection art thou. I betake me to thee, I enter thee with all my cattle. With all my people and with all my body, with all my soul, with mine entire possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ वरू॑थमसि।  
-तं त्वा॒ प्र प॑द्ये॒ तं त्वा॒ प्र वि॑शामि॒ सर्व॑गुः॒ सर्व॑पूरुषः॒ सर्वा॑त्मा॒ सर्व॑तनूः स॒ह यन्मेऽस्ति॒ तेन॑ ॥
+इ᳓न्द्रस्य व᳓रूथम् असि ।  
+तं᳓ त्वा प्र᳓ पद्ये तं᳓ त्वा प्र᳓ विशामि स᳓र्वगुः स᳓र्वपूरुषः स᳓र्वात्मा स᳓र्वतनूः सह᳓ य᳓न् मे᳓ ऽस्ति ते᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>

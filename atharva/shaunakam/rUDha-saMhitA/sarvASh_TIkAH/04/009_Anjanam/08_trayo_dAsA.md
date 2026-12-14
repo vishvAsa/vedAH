@@ -22,10 +22,10 @@ genuine, it is rather the name of some (constricting?) disease.
 Three are the slaves that serve the Salve, Fever, Consumption, and the Snake. Thy father is the loftiest of mountains, named the Triple- peaked.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रयो॑ दा॒सा आञ्ज॑नस्य त॒क्मा ब॒लास॒ आदहिः॑।  
-वर्षि॑ष्ठः॒ पर्व॑तानां त्रिक॒कुन्नाम॑ ते पि॒ता ॥
+त्र᳓यो दासा᳓ आ᳓ञ्जनस्य तक्मा᳓ बला᳓स आ᳓द् अ᳓हिः ।  
+व᳓र्षिष्ठः प᳓र्वतानां त्रिककु᳓न् ना᳓म ते पिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

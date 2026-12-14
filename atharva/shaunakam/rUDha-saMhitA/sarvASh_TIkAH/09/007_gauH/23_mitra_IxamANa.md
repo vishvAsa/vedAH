@@ -19,9 +19,9 @@ mitrāvaruṇo*.
 He is Mitra when he looks about him, and when he hath turned round he is joy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्र ईक्ष॑माण॒ आवृ॑त्त आन॒न्दः ॥
+मित्र᳓ ई᳓क्षमाण आ᳓वृत्त आनन्दः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

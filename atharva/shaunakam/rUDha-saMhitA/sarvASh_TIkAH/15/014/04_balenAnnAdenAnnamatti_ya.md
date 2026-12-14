@@ -14,9 +14,9 @@ strength as food-eater doth he eat food who knoweth thus.
 He who hath this knowledge eats food with strength as food-eater.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बले॑नान्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ॥
+ब᳓लेनान्नादे᳓ना᳓न्नम् अत्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ SPP's.
 With life's sap let him comfort her, and raise her high with princely sway. In wealth that hath a thousand powers, this pair be inexhausti- ble!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि व॑र्धतां॒ पय॑साभि रा॒ष्ट्रेण॑ वर्धताम्।  
-र॒य्या स॒हस्र॑वर्चसे॒मौ स्ता॒मनु॑पक्षितौ ॥
+अभि᳓ वर्धतां प᳓यसाभि राष्ट्रे᳓ण वर्धताम् ।  
+रय्या᳓ सह᳓स्रवर्चसेमौ᳓ स्ताम् अ᳓नुपक्षितौ ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

@@ -23,10 +23,10 @@ tathā*).
 Quae sunt equi vires, muli, capri, arietis, atque tauri, illas, cor- poris potens! in hoc homine depone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्व॑स्याश्वत॒रस्या॒जस्य॒ पेत्व॑स्य च।  
-अथ॑ ऋष॒भस्य॒ ये वाजा॒स्तान॒स्मिन्धे॑हि तनूवशिन् ॥
+अ᳓श्वस्याश्वतर᳓स्याज᳓स्य पे᳓त्वस्य च ।  
+अ᳓थ ऋषभ᳓स्य ये᳓ वा᳓जास् ता᳓न् अस्मि᳓न् धेहि तनूवशिन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

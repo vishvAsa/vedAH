@@ -26,10 +26,10 @@ The comm. explains *asādās* by *aśvādiyānarahitāḥ padātayaḥ*, and
 Car-borne and carless fighting men, riders and those who go on foot, All these, struck down, let vultures, kites, and all, the birds of air devour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये र॒थिनो॒ ये अ॑र॒था अ॑सा॒दा ये च॑ सा॒दिनः॑।  
-सर्वा॑नदन्तु॒ तान्ह॒तान्गृध्राः॑ श्ये॒नाः प॑त॒त्रिणः॑ ॥
+ये᳓ रथि᳓नो ये᳓ अरथा᳓ असादा᳓ ये᳓ च सादि᳓नः ।  
+स᳓र्वान् अदन्तु ता᳓न् हता᳓न् गृ᳓ध्राः श्येनाः᳓ पतत्रि᳓णः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

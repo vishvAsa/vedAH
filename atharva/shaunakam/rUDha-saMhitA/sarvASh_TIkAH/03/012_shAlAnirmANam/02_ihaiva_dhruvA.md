@@ -27,10 +27,10 @@ priyasatvavāgbhir bālādīnāṁ vāṇībhir yuktā.* Pādas **b** and **c** 
 Even here, O House, stand thou on firm foundation, wealthy in horses, rich in kine and gladness. Wealthy in nourishment. in milk and fatness, rise up for great felicity and fortune.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव ध्रु॒वा प्रति॑ तिष्ठ शा॒ले ऽश्वा॑वती॒ गोम॑ती सू॒नृता॑वती।  
-ऊर्ज॑स्वती घृ॒तव॑ती॒ पय॑स्व॒त्युच्छ्र॑यस्व मह॒ते सौभ॑गाय ॥
+इहै᳓व᳓ ध्रुवा᳓ प्र᳓ति तिष्ठ शाले᳓ ऽश्वावती गो᳓मती सूनृ᳓तावती ।  
+ऊ᳓र्जस्वती घृत᳓वती प᳓यस्वत्य् उ᳓च् छ्रयस्व महते᳓ सौ᳓भगाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

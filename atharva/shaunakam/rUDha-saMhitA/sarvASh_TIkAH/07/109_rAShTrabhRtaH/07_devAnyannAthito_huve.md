@@ -20,10 +20,10 @@ to emend to *ālebhé* in **c**.
 As I invoke the Gods at need, as I have lived in chastity, May these, when I have grasped the Dice, the brown, be kind to one like me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वान्यन्ना॑थि॒तो हु॒वे ब्र॑ह्म॒चर्यं॒ यदू॑षि॒म।  
-अ॒क्षान्यद्ब॒भ्रूना॒लभे॒ ते नो॑ मृडन्त्वी॒दृशे॑ ॥
+देवा᳓न् य᳓न् नाथितो᳓ हुवे᳓ ब्रह्मच᳓र्यं य᳓द् ऊषिम᳓ ।  
+अक्षा᳓न् य᳓द् बभ्रू᳓न् आल᳓भे ते᳓ नो मृडन्त्व् ईदृ᳓शे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

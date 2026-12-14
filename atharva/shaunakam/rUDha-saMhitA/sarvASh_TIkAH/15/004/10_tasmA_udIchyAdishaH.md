@@ -13,9 +13,9 @@ title = "१० तस्मा उदीच्यादिशः"
 तस्मा॒ उदी॑च्या दि॒शः ॥१०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒ उदी॑च्यादि॒शः ॥
+त᳓स्मा उ᳓दीच्या दिशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

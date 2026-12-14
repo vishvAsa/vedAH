@@ -21,10 +21,10 @@ is "untruth" (vs. 5) to be commended as an example. ⌊Weber would read
 यथा॑ भू॒तं च॒ भव्यं॑ च॒ न बि॑भी॒तो न रिष्य॑तः । ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ भू॒तं च॒ भव्यं॑ च॒ न बि॑भी॒तो न रिष्य॑तः।  
-ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥
+य᳓था भूतं᳓ च भ᳓व्यं च न᳓ बिभीतो᳓ न᳓ रि᳓ष्यतः ।  
+एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

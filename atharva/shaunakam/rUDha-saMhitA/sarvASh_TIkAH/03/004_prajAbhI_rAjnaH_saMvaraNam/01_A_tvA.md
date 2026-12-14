@@ -29,10 +29,10 @@ verse has but one real *jagatī* pāda (**a**). ⌊With **d** (= vi. 98. 1
 To thee hath come the kingship with its splendour: On! shine as lord, sole ruler of the people. King! let all regions of the heavens invite thee. Here let men wait on thee and bow before thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑ गन्रा॒ष्ट्रं स॒ह वर्च॒सोदि॑हि॒ प्राङ्वि॒शां पति॑रेक॒राट्त्वं वि रा॑ज।  
-सर्वा॑स्त्वा राजन्प्र॒दिशो॑ ह्वयन्तूप॒सद्यो॑ नम॒स्यो॑ भवे॒ह ॥
+आ᳓ त्वा गन् राष्त्रं᳓ सह᳓ व᳓र्चसो᳓द् इहि प्रा᳓ङ् विशां᳓ प᳓तिर् एकरा᳓ट् त्वं᳓ वि᳓ राज ।  
+स᳓र्वास् त्वा राजन् प्रदि᳓शो ह्वयन्तूपस᳓द्यो नमस्यो᳙ भवेह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

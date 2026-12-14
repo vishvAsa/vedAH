@@ -19,10 +19,10 @@ As noted above, the verse is wanting in Ppp.
 The Goat Panchaudana, when cooked, transporteth, repelling Nirriti, to the world of Svarga. By him may we win worlds which Surya brightens.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒जः प॒क्वः स्व॒र्गे लो॒के द॑धाति॒ पञ्चौ॑दनो॒ निरृ॑तिं॒ बाध॑मानः।  
-तेन॑ लो॒कान्त्सूर्य॑वतो जयेम ॥
+अजः᳓ पक्वः᳓ स्वर्गे᳓ लोके᳓ दधाति प᳓ञ्चौदनो नि᳓रृतिं बा᳓धमानः ।  
+ते᳓न लोका᳓न्त् सू᳓र्यवतो जयेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

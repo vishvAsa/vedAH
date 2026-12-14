@@ -27,10 +27,10 @@ that they put this into women.'
 Asvattha on the Sami-tree. There a male birth is certified. There is the finding of a son: this bring we to the women-folk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समीम॑श्व॒त्थ आरू॑ढ॒स्तत्र॑ पुं॒सुव॑नं कृ॒तम्।  
-तद्वै पु॒त्रस्य॒ वेद॑नं॒ तत्स्त्री॒ष्वा भ॑रामसि ॥
+स᳓मी᳓म् अश्वत्थ᳓ आ᳓रूढस् त᳓त्र पुंसु᳓वनं कृत᳓म् ।  
+त᳓द् वै᳓ पुत्र᳓स्य वे᳓दनं त᳓त् स्त्रीष्व् आ᳓ भरामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

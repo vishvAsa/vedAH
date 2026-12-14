@@ -33,10 +33,10 @@ ms., either of W's or of SPP's, gives that reading.—Cf. *atighnyàs*, xi.
 Here was the horse of Pedu born: this is the way that takes him hence. These are the tracks the courser left, the mighty slayer of the Snakes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं पै॒द्वो अ॑जायते॒दम॑स्य प॒राय॑णम्।  
-इ॒मान्यर्व॑तः प॒दाहि॒घ्न्यो वा॒जिनी॑वतः ॥
+इदं᳓ पैद्वो᳓ अजायतेद᳓म् अस्य परा᳓यणम् ।  
+इमा᳓न्य् अ᳓र्वतः पदा᳓हिघ्न्यो᳓ वाजि᳓नीवतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

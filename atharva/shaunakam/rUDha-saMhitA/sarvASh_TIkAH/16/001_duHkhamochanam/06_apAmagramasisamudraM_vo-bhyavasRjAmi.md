@@ -18,9 +18,9 @@ With the second part compare the opening words of x. 5. 23.
 Thou art in front of the waters. I let loose your sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पामग्र॑मसिसमु॒द्रं वो॒ऽभ्यव॑सृजामि ॥
+अपा᳓म् अ᳓ग्रम् असि समुद्रं᳓ वो ऽभ्य᳓वसृजामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

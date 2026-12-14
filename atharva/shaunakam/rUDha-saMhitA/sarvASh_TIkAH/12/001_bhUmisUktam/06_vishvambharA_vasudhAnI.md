@@ -24,10 +24,10 @@ means 'bringer-to-rest.'⌋
 Firm standing-place, all-bearing, store of treasures, gold-breasted, harbourer of all that moveth. May Earth who bears Agni Vaisvanara, Consort of mighty Indra, give us great possessions
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑श्वंभ॒रा व॑सु॒धानी॑ प्रति॒ष्ठा हिर॑ण्यवक्षा॒ जग॑तो नि॒वेश॑नी।  
-वै॑श्वान॒रं बिभ्र॑ती॒ भूमि॑र॒ग्निमिन्द्रऋ॑षभा॒ द्रवि॑णे नो दधातु ॥
+विश्वंभरा᳓ वसुधा᳓नी प्रतिष्ठा᳓ हि᳓रण्यवक्षा ज᳓गतो निवे᳓शनी ।  
+वैश्वानरं᳓ बि᳓भ्रती भू᳓मिर् अग्नि᳓म् इ᳓न्द्रऋषभा द्र᳓विणे नो दधातु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

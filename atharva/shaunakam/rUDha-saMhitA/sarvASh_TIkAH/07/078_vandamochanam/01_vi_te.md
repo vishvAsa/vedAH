@@ -26,10 +26,10 @@ sticks of *paridhi* as intended by the harness etc.
 I free thee from the cord, I loose the bond, I loose the fastening. Even here, perpetual, Agni, wax thou strong.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ते॑ मुञ्चामि रश॒नां वि योक्त्रं॒ वि नि॒योज॑नम्।  
-इ॒हैव त्वमज॑स्र एध्यग्ने ॥
+वि᳓ ते मुञ्चामि रशनां᳓ वि᳓ यो᳓क्त्रं वि᳓ नियो᳓जनम् ।  
+इहै᳓व᳓ त्व᳓म् अ᳓जस्र एध्य् अग्ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

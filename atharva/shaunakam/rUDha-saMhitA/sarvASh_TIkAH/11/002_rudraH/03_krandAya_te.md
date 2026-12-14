@@ -26,10 +26,10 @@ explaining it as used for a dative.
 We offer homage to thy shout, Bhava! thy breath, thy racking pains: Homage, Immortal One! to thee, to Rudra of the thousand eyes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रन्दा॑य ते प्रा॒णाय॒ याश्च॑ ते भव॒ रोप॑यः।  
-नम॑स्ते रुद्र कृण्मः सहस्रा॒क्षाया॑मर्त्य ॥
+क्र᳓न्दाय ते प्राणा᳓य या᳓श् च ते भव रो᳓पयः ।  
+न᳓मस् ते रुद्र कृण्मः सहस्राक्षा᳓यामर्त्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

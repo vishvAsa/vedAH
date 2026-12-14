@@ -19,9 +19,9 @@ knoweth thus.
 They made the two Winter months his protectors from the region of the nadir, and earth and Agni superintendents. The two Winter months, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्रैष्मौ॒ मासौ॑गो॒प्तारा॒वकु॑र्वन्यज्ञाय॒ज्ञियं॑ च वामदे॒व्यं चा॑नुष्ठा॒तारौ॑ ॥
+ग्रै᳓ष्मौ मा᳓सौ गोप्ता᳓राव् अ᳓कुर्वन् यज्ञायज्ञि᳓यं च वामदेव्यं᳓ चानुष्ठाता᳓रौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

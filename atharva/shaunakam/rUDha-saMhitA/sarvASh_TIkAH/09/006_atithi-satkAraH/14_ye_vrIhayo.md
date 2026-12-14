@@ -21,9 +21,9 @@ the end *aṅśava eva te ‘nūpyante*.
 The grains of rice and barley that are selected are just filaments of the Soma plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये व्री॒हयो॒ यवा॑ निरु॒प्यन्तें॒ऽशव॑ ए॒व ते ॥
+ये᳓ व्रीह᳓यो य᳓वा निरुप्य᳓न्ते ऽंश᳓व एव᳓ ते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

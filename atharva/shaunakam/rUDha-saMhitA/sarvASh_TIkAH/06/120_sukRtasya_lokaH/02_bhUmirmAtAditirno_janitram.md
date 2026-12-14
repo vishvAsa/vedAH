@@ -32,10 +32,10 @@ in Roth's collations. Might it represent a *trā́tv antárikṣam?*⌋
 Earth is our Mother, Aditi our birth-place: our brother Air save us from imprecation! Dyaus, Father, save us, from the world of Fathers! My world not lost, may I approach my kindred.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूमि॑र्मा॒तादि॑तिर्नो ज॒नित्रं॒ भ्राता॒न्तरि॑क्षम॒भिश॑स्त्या नः।  
-द्यौर्नः॑ पि॒ता पित्र्या॒च्छं भ॑वाति जा॒मिमृ॒त्वा माव॑ पत्सि लो॒कात् ॥
+भू᳓मिर् माता᳓दितिर् नो जनि᳓त्रं भ्रा᳓तान्त᳓रिक्षम् अभि᳓शस्त्या नः ।  
+द्यौ᳓र् नः पिता᳓ पि᳓त्र्याच् छं᳓ भवाति जामि᳓म् ऋत्वा᳓ मा᳓व पत्सि लोका᳓त् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>

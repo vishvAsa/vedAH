@@ -24,9 +24,9 @@ is 12 + 8, the second having an added pāda of 11 syllables.
 Unto a thousand sages he hath given sight: thought, light is he in ranging all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं स॒हस्र॒मा नो॑ दृ॒शे क॑वी॒नां म॒तिर्ज्योति॒र्विध॑र्मणि ॥
+अयं᳓ सह᳓स्रम् आ᳓ नो दृशे᳓ कवीनां᳓ मति᳓र् ज्यो᳓तिर् वि᳓धर्मणि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

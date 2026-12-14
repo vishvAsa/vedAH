@@ -23,10 +23,10 @@ ours; but in **c** it has *bhavantu etave*.⌋ ⌊Cf. v. 23. 1 for *ótās*.⌋
 Let the deft Waters, summoned, give permission that we bear them off, And quickly set us on our way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओता॒ आपः॑ कर्म॒ण्या॑ मु॒ञ्चन्त्वि॒तः प्रणी॑तये।  
-स॒द्यः कृ॑ण्व॒न्त्वेत॑वे ॥
+ओ᳓ता आ᳓पः कर्मण्या᳙ मुञ्च᳓न्त्व् इतः᳓ प्र᳓णीतये ।  
+सद्यः᳓ कृण्वन्त्व् ए᳓तवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

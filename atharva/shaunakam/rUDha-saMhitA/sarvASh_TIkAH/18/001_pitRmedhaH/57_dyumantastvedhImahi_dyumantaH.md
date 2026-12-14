@@ -25,10 +25,10 @@ the vs. Here again the comm. reads *havāmahe* for *idhimahi*.⌋
 We, splendid men, deposit thee, we, splendid men, enkindle thee. Splendid, bring splendid Fathers nigh to eat the sacrificial food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यु॒मन्त॑स्त्वेधीमहि द्यु॒मन्तः॒ समि॑धीमहि।  
-द्यु॒मान्द्यु॑म॒त आ व॑हपि॒तॄन्ह॒विषे॒ अत्त॑वे ॥
+द्युम᳓न्तस् त्वेधीमहि द्युम᳓न्तः स᳓म् इधीमहि ।  
+द्युमा᳓न् द्युमत᳓ आ᳓ वह पितॄ᳓न् हवि᳓षे अ᳓त्तवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

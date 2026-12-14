@@ -28,10 +28,10 @@ trayastriṅśakāu* (*tṛtīya-* given above, not here).
 Let not the Rishis, the divine, forsake us, our own, our very selves, our lives' protectors. Do ye, immortal, still attend us mortals, and give us vital power to live the longer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ हासिषु॒रृष॑यो॒ दैव्या॒ ये त॑नू॒पा ये न॑स्त॒न्व᳡स्तनू॒जाः।  
-अम॑र्त्या॒ मर्त्यां॑ अ॒भि नः॑ सचध्व॒मायु॑र्धत्त प्रत॒रं जी॒वसे॑ नः ॥
+मा᳓ नो हासिषुर् ऋ᳓षयो दै᳓व्या ये᳓ तनूपा᳓ ये᳓ नस् तन्व᳙स् तनूजाः᳓ ।  
+अ᳓मर्त्या म᳓र्त्यां अभि᳓ नः सचध्वम् आ᳓युर् धत्त प्रतरं᳓ जीव᳓से नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

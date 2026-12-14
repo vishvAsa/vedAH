@@ -23,10 +23,10 @@ its second half being our **c, d**, without variant. The comm. reads
 I am no help for thee, no refuge, Yami, I will not clasp and press thee to my bosom. This is abhorrent to my mind and spirit--a brother on the couch beside a sister.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ते॑ ना॒थंय॒म्यत्रा॒हम॑स्मि॒ न ते॑ त॒नूं त॒न्वा॒३॒॑ सम्प॑पृच्याम्।  
-अ॒न्येन॒ मत्प्र॒मुदः॑कल्पयस्व॒ न ते॒ भ्राता॑ सुभगे वष्ट्ये॒तत् ॥
+न᳓ ते नाथं᳓ यम्य् अ᳓त्राह᳓म् अस्मि न᳓ ते तनूं᳓ तन्वा᳙३ स᳓म् पपृच्याम् ।  
+अन्ये᳓न म᳓त् प्रमु᳓दः कल्पयस्व न᳓ ते भ्रा᳓ता सुभगे वष्ट्य् एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

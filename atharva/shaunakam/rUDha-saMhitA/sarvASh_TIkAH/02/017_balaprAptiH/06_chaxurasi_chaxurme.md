@@ -16,9 +16,9 @@ title = "०६ चक्षुरसि चक्षुर्मे"
 Eye art thou, give me eyes. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चक्षु॑रसि॒ चक्षु॑र्मे दाः॒ स्वाहा॑ ॥
+च᳓क्षुर् असि च᳓क्षुर् मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,9 +18,9 @@ This superfluous equivalent of §5 is wanting in Ppp.
 She mounted up, she passed within the meeting. He who knows this becomes fit for the meeting, and to his hall of meeting come the people.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा द॑क्षिणा॒ग्नौ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓ दक्षिणाग्नौ᳓ न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,9 +17,9 @@ husks.
 Horses are the grains, oxen the winnowed ricegrains, gnats the husks.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्वाः॒ कणा॒ गाव॑स्तण्डु॒ला म॒शका॒स्तुषाः॑ ॥
+अ᳓श्वाः क᳓णा गा᳓वस् तण्डुला᳓ मश᳓कास् तु᳓षाः ।
 </details>
 
 <details><summary>पदपाठः</summary>

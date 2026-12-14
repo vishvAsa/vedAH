@@ -8,9 +8,9 @@ title = "०९ पृदाकवः"
 Three adders, breathing angrily, are blowing loud the threatening horn. (with next verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृदा॑कवः ॥
+पृ᳓दाकवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

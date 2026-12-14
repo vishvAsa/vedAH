@@ -25,10 +25,10 @@ regular *triṣṭubh* is very strange.
 I quickly sweep away corpse-eating Agni, Death, with his bolt potdepriving men of motion. From household fire, well-knowing, I divide him: so in the world of Fathers be his portion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्र॒व्याद॑म॒ग्निमि॑षि॒तो ह॑रामि॒ जना॑न्दृं॒हन्तं॒ वज्रे॑ण मृ॒त्युम्।  
-नि तं शा॑स्मि॒ गार्ह॑पत्येन वि॒द्वान्पि॑तॄ॒णां लो॒केऽपि॑ भा॒गो अ॑स्तु ॥
+क्रव्या᳓दम् अग्नि᳓म् इषितो᳓ हरामि ज᳓नान् दृंह᳓न्तं व᳓ज्रेण मृत्यु᳓म् ।  
+नि᳓ तं᳓ शास्मि गा᳓र्हपत्येन विद्वा᳓न् पितॄणां᳓ लोके᳓ ऽपि भागो᳓ अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -30,10 +30,10 @@ Kāuś. 50. 13). In Vāit. 29. 10 it accompanies a libation to Rudra.
 Thy snake, thy sharply stinging scorpion, lying concealed, be- wildered, chilled with cold of winter, The worm, O Prithivi, each thing that in the Rains revives and stirs, Creeping, forbear to creep on us! With all things gracious bless thou us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ स॒र्पो वृश्चि॑कस्तृ॒ष्टदं॑श्मा हेम॒न्तज॑ब्धो भृम॒लो गुहा॒ शये॑।  
-क्रिमि॒र्जिन्व॑त्पृथिवि॒ यद्य॒देज॑ति प्रा॒वृषि॒ तन्नः॒ सर्प॒न्मोप॑ सृप॒द्यच्छि॒वं तेन॑ नो मृड ॥
+य᳓स् ते सर्पो᳓ वृ᳓श्चिकस् तृष्ट᳓दंश्मा हेमन्त᳓जब्धो भृमलो᳓ गु᳓हा श᳓ये ।  
+क्रि᳓मिर् जि᳓न्वत् पृथिवि य᳓द्यद् ए᳓जति प्रावृ᳓षि त᳓न् नः स᳓र्पन् मो᳓प सृपद् य᳓च् छिवं᳓ ते᳓न नो मृड ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

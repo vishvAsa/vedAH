@@ -30,10 +30,10 @@ As a tiger, step wide upon the tiger-[skin] toward the great quarters;
 let all the clans desire you, [and] the heavenly, rich-milked waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्या॒घ्रो अधि॒ वैया॑घ्रे॒ वि क्र॑मस्व॒ दिशो॑ म॒हीः।  
-विश॑स्त्वा॒ सर्वा॑ वाञ्छ॒न्त्वापो॑ दि॒व्याः पय॑स्वतीः ॥
+व्याघ्रो᳓ अ᳓धि वै᳓याघ्रे वि᳓ क्रमस्व दि᳓शो महीः᳓ ।  
+वि᳓शस् त्वा स᳓र्वा वाञ्छन्त्व् आ᳓पो दिव्याः᳓ प᳓यस्वतीः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

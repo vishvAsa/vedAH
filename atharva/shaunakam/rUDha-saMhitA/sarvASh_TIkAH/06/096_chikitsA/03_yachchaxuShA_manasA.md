@@ -21,10 +21,10 @@ inserts another *yat* before *manasā* in **a**, and has, for **c, d**,
 From every fault in look, in word, in spirit that we, awake or sleeping, have committed, May Soma, with his godlike nature, cleanse us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यच्चक्षु॑षा॒ मन॑सा॒ यच्च॑ वा॒चोपा॑रि॒म जाग्र॑तो॒ यत्स्व॒पन्तः॑।  
-सोम॒स्तानि॑ स्व॒धया॑ नः पुनातु ॥
+य᳓च् च᳓क्षुषा म᳓नसा य᳓च् च वाचो᳓पारिम᳓ जा᳓ग्रतो य᳓त् स्वप᳓न्तः ।  
+सो᳓मस् ता᳓नि स्वध᳓या नः पुनातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

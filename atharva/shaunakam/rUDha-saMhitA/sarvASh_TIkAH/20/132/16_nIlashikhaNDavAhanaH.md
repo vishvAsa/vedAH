@@ -18,9 +18,9 @@ O blue-crested one! He is verily the killer.
 But the Kyanokhaitis parallel in the Orphic incantation is also striking as you note. They might have some deep albeit tenuous link: the sea-> Kyanokhaitis; the churning of the sea -> nIlagrIva; was nIlashikhaNDa also related to the marine allusion hence?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नील॑शिखण्ड॒वाह॑नः ॥
+नी᳓लशिखण्डवा᳓हनः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

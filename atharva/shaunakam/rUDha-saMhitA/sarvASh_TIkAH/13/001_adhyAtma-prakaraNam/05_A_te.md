@@ -36,10 +36,10 @@ see note to Kāuś. 16. 8. ⌊Ppp., like TB., puts *mṛdho* before *vy ā-* in
 For thee hath Rohita obtained dominion, scattered thine ene- mies, become thy safeguard. So by the potent Sakvaris let Heaven and Earth be milked to- yield thee all thy wishes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॑ रा॒ष्ट्रमि॒ह रोहि॑तोऽहार्षी॒द्व्या᳡स्थ॒न्मृधो॒ अभ॑यं ते अभूत्।  
-तस्मै॑ ते द्यावापृथि॒वी रे॒वती॑भिः॒ कामं॑ दुहाथामि॒ह शक्व॑रीभिः ॥
+आ᳓ ते राष्ट्र᳓म् इह᳓ रो᳓हितो ऽहार्षीद् व्य् आ᳙स्थन् मृ᳓धो अ᳓भयं ते अभूत् ।  
+त᳓स्मै ते द्यावापृथिवी᳓ रेव᳓तीभिः का᳓मं दुहाताम् इह᳓ श᳓क्वरीभिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -8,10 +8,10 @@ title = "०८ अप्रपाणा च"
 Pools with no place for drinking, and the wealthy man who. giveth naught, The pretty girl you may not touch, these things are ordered in: the rules.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप्र॑पा॒णा च॑ वेश॒न्ता रे॒वाँ अप्रति॑दिश्ययः।  
-अय॑भ्या क॒न्या᳡ कल्या॒णी तो॒ता कल्पे॑षु सं॒मिता॑ ॥
+अ᳓प्रपाणा᳓ च वेशन्ता᳓ रेवाँ᳓ अ᳓प्र᳓तिदिश्ययः ।  
+अ᳓यभ्या कन्या᳙ कल्याणी᳓ तोता᳓ क᳓ल्पेषु संमि᳓ता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ the Anukr. if we may take *bārhatagarbha* as meaning *dvibārh-*
 As thou, O Agni Jatavedas, knowest the races of these secret greedy beings, So strengthened by the power of prayer, O Agni, crushing them down a hundred times destroy them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रै॑षामग्ने॒ जनि॑मानि॒ वेत्थ॒ गुहा॑ स॒ताम॒त्त्रिणां॑ जातवेदः।  
-तांस्त्वं ब्रह्म॑णा वावृधा॒नो ज॒ह्ये॑षां शत॒तर्ह॑मग्ने ॥
+य᳓त्रैषाम् अग्ने ज᳓निमानि वे᳓त्थ गु᳓हा सता᳓म् अत्त्रि᳓णां जातवेदः ।  
+तां᳓स् त्वं᳓ ब्र᳓ह्मणा वावृधानो᳓ जह्य् ए᳙षां शतत᳓र्हम् अग्ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

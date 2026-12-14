@@ -29,10 +29,10 @@ funeral pile.
 For thee I yoke these carriers twain to bear thee to the spirit. world. Hasten with them to Yama's home and join his gathered. companies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मौ यु॑नज्मिते॒ वह्नी॒ असु॑नीताय॒ वोढ॑वे।  
-ताभ्यां॑ य॒मस्य॒ सद॑नं॒ समि॑ति॒श्चाव॑ गच्छतात्॥
+इमौ᳓ युनज्मि ते व᳓ह्नी अ᳓सुनीताय वो᳓ढवे ।  
+ता᳓भ्यां यम᳓स्य सा᳓दनं स᳓मितिश् चा᳓व गछतात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

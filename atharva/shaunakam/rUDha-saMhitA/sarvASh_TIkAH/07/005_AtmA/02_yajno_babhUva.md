@@ -25,10 +25,10 @@ last pāda. The Anukr. overlooks the metrical deficiency of **a**.
 Sacrifice was, was manifest among us: it sprang to life and then in time grew stronger. Then it became thedeities' lord and ruler: may it bestow on us abundant riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञो ब॑भूव॒ स आ ब॑भूव॒ स प्र ज॑ज्ञे॒ स उ॑ वावृधे॒ पुनः॑।  
-स दे॒वाना॒मधि॑पतिर्बभूव॒ सो अ॒स्मासु॒ द्रवि॑ण॒मा द॑धातु ॥
+यज्ञो᳓ बभूव स᳓ आ᳓ बभूव स᳓ प्र᳓ जज्ञे स᳓ उ वावृधे पु᳓नः ।  
+स᳓ देवा᳓नाम् अ᳓धिपतिर् बभूव सो᳓ अस्मा᳓सु द्र᳓विणम् आ᳓ दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ syllables.
 Thou who, between the fire and me, passest across the line of shade. Thy root I sever: nevermore mayst thou cast shadow on the ground.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो मा॑भिच्छा॒यम॒त्येषि॒ मां चा॒ग्निं चा॑न्त॒रा।  
-तस्य॑ वृश्चामि ते॒ मूलं॒ न च्छा॒यां क॑र॒वोऽप॑रम् ॥
+यो᳓ माभिछाय᳓म् अत्ये᳓षि मां᳓ चाग्निं᳓ चान्तरा᳓ ।  
+त᳓स्य वृश्चामि ते मू᳓लं न᳓ छायां᳓ करवो᳓ ऽपरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

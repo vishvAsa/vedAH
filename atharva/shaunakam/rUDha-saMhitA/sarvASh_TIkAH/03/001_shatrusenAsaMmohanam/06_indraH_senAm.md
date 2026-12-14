@@ -20,10 +20,10 @@ also has. The comm. further in **c** *dhattām* instead of *dattām.*
 Let Indra daze their army. Let the Maruts slay it with their might. Let Agni take their eyes away, and let the conquered host retreat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रः॒ सेनां॑ मोहयतु म॒रुतो॑ घ्न॒न्त्वोज॑सा।  
-चक्षूं॑ष्य॒ग्निरा द॑त्तां॒ पुन॑रेतु॒ परा॑जिता ॥
+इ᳓न्द्रः से᳓नां मोहयतु मरु᳓तो घ्नन्त्व् ओ᳓जसा ।  
+च᳓क्षूंस्य् अग्नि᳓र् आ᳓ दत्तां पु᳓नर् एतु प᳓राजिता ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

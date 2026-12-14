@@ -21,10 +21,10 @@ Ppp. reads *bhāsi* in **c**. The Anukr. again passes without notice the
 Erected, Rohita hath reached the welkin, wise, young, creating every form and figure. Agni, refulgent with his heightened lustre, in the third realm hath brought us joy and gladness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वो रोहि॑तो॒ अधि॒ नाके॑ अस्था॒द्विश्वा॑ रू॒पाणि॑ ज॒नय॒न्युवा॑ क॒विः।  
-ति॒ग्मेना॒ग्निर्ज्योति॑षा॒ वि भा॑ति तृ॒तीये॑ चक्रे॒ रज॑सि प्रि॒याणि॑ ॥
+ऊर्ध्वो᳓ रो᳓हितो अ᳓धि ना᳓के अस्थाद् वि᳓श्वा रूपा᳓णि जन᳓यन् यु᳓वा कविः᳓ ।  
+तिग्मे᳓नाग्नि᳓र् ज्यो᳓तिषा वि᳓ भाति तृती᳓ये चक्रे र᳓जसि प्रिया᳓णि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

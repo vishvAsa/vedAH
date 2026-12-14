@@ -23,10 +23,10 @@ corresponds with its present form; but **a** invites emendation.
 When men pierced Brihatsaman through, the Brahman, son of Angiras, The ram with teeth in both his jaws, the sheep, devoured their progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये बृ॒हत्सा॑मानमाङ्गिर॒समार्प॑यन्ब्राह्म॒णं जनाः॑।  
-पेत्व॒स्तेषा॑मुभ॒याद॒मवि॑स्तो॒कान्या॑वयत् ॥
+ये᳓ बृह᳓त्सामानम् आङ्गिरस᳓म् आ᳓र्पयन् ब्राह्मणं᳓ ज᳓नाः ।  
+पे᳓त्वस् ते᳓षाम् उभया᳓दम् अ᳓विस् तोका᳓न्य् आवयत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

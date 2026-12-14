@@ -21,10 +21,10 @@ capacities able to pervade all subjects."
 Intelligence, come first to us with store of horses and of kine! Thou with the rays of Surya art our worshipful and holy one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं नो॑ मेधे प्रथ॒मा गोभि॒रश्वे॑भि॒रा ग॑हि।  
-त्वं सूर्य॑स्य र॒श्मिभि॒स्त्वं नो॑ असि य॒ज्ञिया॑ ॥
+त्वं᳓ नो मेधे प्रथमा᳓ गो᳓भिर् अ᳓श्वेभिर् आ᳓ गहि ।  
+त्वं᳓ सू᳓र्यस्य रश्मि᳓भिस् त्व᳓म् नो असि यज्ञिया ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

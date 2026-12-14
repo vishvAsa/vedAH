@@ -19,10 +19,10 @@ I.e., if such is his wish. Ppp. reads, for **b**, *pāpātmam aparājitaḥ*.
 A base Rajanya, spoiled at dice, and ruined by himself, may eat. The Brahman's cow and think, To-day and not tomorrow, let me live!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒क्षद्रु॑ग्धो राज॒न्यः॑ पा॒प आ॑त्मपराजि॒तः।  
-स ब्रा॑ह्म॒णस्य॒ गाम॑द्याद॒द्य जी॒वानि॒ मा श्वः ॥
+अक्ष᳓द्रुग्धो राजन्यः᳙ पाप᳓ आत्मपराजितः᳓ ।  
+स᳓ ब्राह्मण᳓स्य गा᳓म् अद्याद् अद्य᳓ जीवा᳓नि मा᳓ श्वः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

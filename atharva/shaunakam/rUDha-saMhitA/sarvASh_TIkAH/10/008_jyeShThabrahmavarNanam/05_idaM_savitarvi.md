@@ -24,10 +24,10 @@ i. 3¹¹).⌋
 Discern thou this, O Savitar. Six are the twins, one singly born. They claim relationship in that among them which is born alone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं स॑वित॒र्वि जा॑नीहि॒ षड्य॒मा एक॑ एक॒जः।  
-तस्मि॑न्हापि॒त्वमि॑च्छन्ते॒ य ए॑षा॒मेक॑ एक॒जः ॥
+इदं᳓ सवितर् वि᳓ जानीहि ष᳓ड् यमा᳓ ए᳓क एकजः᳓ ।  
+त᳓स्मिन् हापित्व᳓म् इछन्ते य᳓ एषाम् ए᳓क एकजः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

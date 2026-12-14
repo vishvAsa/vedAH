@@ -20,10 +20,10 @@ has *vanave* for *vanve* in **b**, and *yatrā* at beginning of **c**.
 I win thy life from Agni, from the living everlasting Jatavedas. This I procure for thee, that thou, undying, mayst not suffer harm, that thou mayst be content, that all be well with thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेष्टे॑ प्रा॒णम॒मृता॒दायु॑ष्मतो वन्वे जा॒तवे॑दसः।  
-यथा॒ न रिष्या॑ अ॒मृतः॑ स॒जूरस॒स्तत्ते॑ कृणोमि॒ तदु॑ ते॒ समृ॑ध्यताम् ॥
+अग्ने᳓ष् ट प्रान᳓म् अमृ᳓ताद् आ᳓युष्मतो वन्वे जात᳓वेदसः ।  
+य᳓था न᳓ रि᳓ष्या अमृ᳓तः सजू᳓र् अ᳓सस् त᳓त् ते कृणोमि त᳓द् उ ते स᳓म् ऋध्यताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

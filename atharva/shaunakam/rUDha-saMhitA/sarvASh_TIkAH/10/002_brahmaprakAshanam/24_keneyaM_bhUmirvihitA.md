@@ -18,10 +18,10 @@ Ppp. reads, for **a**, *kene ’daṁ bhūmir nihataḥ*.
 By whom was this our earth disposed? By whom was heaven placed over it? By whom was this expanse of air raised up on high and stre- tched across?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केने॒यं भूमि॒र्विहि॑ता॒ केन॒ द्यौरुत्त॑रा हि॒ता।  
-केने॒दमू॒र्ध्वं ति॒र्यक्चा॒न्तरि॑क्षं॒ व्यचो॑ हि॒तम् ॥
+के᳓नेयं᳓ भू᳓मिर् वि᳓हिता के᳓न द्यौ᳓र् उ᳓त्तरा हिता᳓ ।  
+के᳓नेद᳓म् ऊर्ध्वं᳓ तिर्य᳓क् चान्त᳓रिक्षम् व्य᳓चो हित᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

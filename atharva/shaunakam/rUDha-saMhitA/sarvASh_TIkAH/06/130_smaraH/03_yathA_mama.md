@@ -19,10 +19,10 @@ the comm. undauntedly explains it by *amūṁ striyam*.
 That he may think of me, that I may never, never think of him,. Send forth the spell, ye Deities! Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ मम॒ स्मरा॑द॒सौ नामुष्या॒हं क॒दा च॒न।  
-देवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ॥
+य᳓था म᳓म स्म᳓राद् असौ᳓ ना᳓मु᳓ष्याहं᳓ कदा᳓ चन᳓ ।  
+दे᳓वाः प्र᳓ हिणुत स्मर᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

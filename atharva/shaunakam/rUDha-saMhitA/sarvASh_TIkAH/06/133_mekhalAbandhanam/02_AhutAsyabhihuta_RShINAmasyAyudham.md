@@ -23,10 +23,10 @@ etc' (*kṣīrādikam*); to *abhihutā* in **a** it prefixes an explanatory
 Thou, weapon of the Rishis, art adored and served with sacrifice. First tasting of the votive milk, Zone, be a hero-slayer thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आहु॑तास्य॒भिहु॑त॒ ऋषी॑णाम॒स्यायु॑धम्।  
-पूर्वा॑ व्र॒तस्य॑ प्राश्न॒ती वी॑र॒घ्नी भ॑व मेखले ॥
+आ᳓हुतास्य् अभि᳓हुत ऋ᳓षीणाम् अस्य् आ᳓युधम् ।  
+पू᳓र्वा व्रत᳓स्य प्राश्नती᳓ वीरघ्नी᳓ भव मेखले ॥
 </details>
 
 <details><summary>पदपाठः</summary>

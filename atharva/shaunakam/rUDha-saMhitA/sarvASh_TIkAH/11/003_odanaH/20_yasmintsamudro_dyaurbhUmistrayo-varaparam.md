@@ -17,9 +17,9 @@ three, sea, sky, earth.
 Whereon in order rest the three, the ocean, and the heaven, and earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॑न्त्समु॒द्रो द्यौर्भूमि॒स्त्रयो॑ऽवरप॒रं श्रि॒ताः ॥
+य᳓स्मिन्त् समुद्रो᳓ द्यौ᳓र् भू᳓मिस् त्र᳓यो ऽवरपरं᳓ श्रिताः᳓ ।
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

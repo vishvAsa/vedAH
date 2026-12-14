@@ -28,11 +28,11 @@ aright in the Poona ed., p. 1105.⌋
 With all his fiery fervour this Aditya hath gone up on high, Giving my foes into my hand. Let me not by my foeman's prey. Manifold are thy great deeds, thine, O Vishnu. Sate us with cattle of all varied colours. Set me in happiness, in loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑गाद॒यमा॑दि॒त्यो विश्वे॑न॒ तप॑सा स॒ह।  
-स॒पत्ना॒न्मह्यं॑ र॒न्धय॒न्मा चा॒हंद्वि॑ष॒ते र॑धं॒ तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहिप॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+उ᳓द् अगाद् अय᳓म् आदित्यो᳓ वि᳓श्वेन त᳓पसा सह᳓ ।  
+सप᳓त्नान् म᳓ह्यं रन्ध᳓यन् मा᳓ चाहं᳓ द्विषते᳓ रधं त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

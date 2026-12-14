@@ -19,9 +19,9 @@ Vrātya)"—which is possible, but doubtful: compare *átas* in vs. 5.
 From him, verily, sprang Priesthood and Royalty. They said, Into whom shall we enter?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अतो॒ वै ब्रह्म॑च क्ष॒त्रं चोद॑तिष्ठतां॒ ते अ॑ब्रूतां॒ कं प्र वि॑शा॒वेति॑ ॥
+अ᳓तो वै᳓ ब्र᳓ह्म च क्षत्रं᳓ चो᳓द् अतिष्ठतां ते᳓ अब्रूतां कं᳓ प्र᳓ विशावे᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

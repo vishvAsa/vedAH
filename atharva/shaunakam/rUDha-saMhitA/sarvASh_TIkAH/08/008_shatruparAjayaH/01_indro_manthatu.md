@@ -19,10 +19,10 @@ Quoted in Kāuś. 16.9 ⌊see introd.⌋.
 Indra the Shaker shake them up, brave, hero, fortdemolisher, That into thousand fragments we may strike the armies of our foes!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ मन्थतु॒ मन्थि॑ता श॒क्रः शूरः॑ पुरंद॒रः।  
-यथा॒ हना॑म॒ सेना॑ अ॒मित्रा॑णां सहस्र॒शः ॥
+इ᳓न्द्रो मन्थतु म᳓न्थिता शक्रः᳓ शू᳓रः पुरंदरः᳓ ।  
+य᳓था ह᳓नाम से᳓ना अमि᳓त्राणां सहस्रशः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,9 +19,9 @@ apparently wholly arbitrary.
 I have invoked the Protector; I have invoked his protection.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑हूतो मेगो॒पा उप॑हूतो गोपी॒थः ॥
+उ᳓पहूतो मे गोपाः᳓ उ᳓पहूतो गोपीथः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

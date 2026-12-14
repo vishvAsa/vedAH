@@ -24,10 +24,10 @@ twice, not *heṁ*.⌋
 Ho! boring beetle, ho! thou worm, ho! noxious grub and grasshopper! As a priest leaves the unfinished sacrifice, go hence devouring not, injuring not this corn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तर्द॒ है पत॑ङ्ग॒ है जभ्य॒ हा उप॑क्वस।  
-ब्र॒ह्मेवासं॑स्थितं ह॒विरन॑दन्त इ॒मान्यवा॒नहिं॑सन्तो अ॒पोदि॑त ॥
+त᳓र्द है᳓ प᳓तङ्ग है᳓ ज᳓भ्य हा᳓ उ᳓पक्वस ।  
+ब्रह्मे᳓वा᳓संस्थितं हवि᳓र् अ᳓नदन्त इमा᳓न् य᳓वान् अ᳓हिंसन्तो अपो᳓दित ॥
 </details>
 
 <details><summary>पदपाठः</summary>

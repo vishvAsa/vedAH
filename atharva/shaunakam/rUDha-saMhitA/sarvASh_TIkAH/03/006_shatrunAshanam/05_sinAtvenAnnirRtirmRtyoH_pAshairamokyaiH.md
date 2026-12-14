@@ -20,10 +20,10 @@ senseless reading *simātu.*
 Nirriti bind them with the bonds of Death which never may be loosed. Mine enemies, Asvattha! those who hate me and whom I detest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सि॒नात्वे॑ना॒न्निरृ॑तिर्मृ॒त्योः पाशै॑रमो॒क्यैः।  
-अश्व॑त्थ॒ शत्रू॑न्माम॒कान्यान॒हं द्वेष्मि॒ ये च॒ माम् ॥
+सिना᳓त्व् एनान् नि᳓रृतिर् मृत्योः᳓ पा᳓शैर् अमोक्यैः᳓ ।  
+अ᳓श्वत्थ श᳓त्रून् मामका᳓न् या᳓न् अहं᳓ द्वे᳓ष्मि ये᳓ च मा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

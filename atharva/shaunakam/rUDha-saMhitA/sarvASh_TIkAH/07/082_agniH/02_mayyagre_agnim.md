@@ -25,10 +25,10 @@ is different in each text). Ppp. reads at the end *agniḥ*. The meter (8
 Agni I first appropriate with power, with splendour, and with might. I give myself children and lengthened life, with Hail! take Agni to myself.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मय्यग्रे॑ अ॒ग्निं गृ॑ह्णामि स॒ह क्ष॒त्रेण॒ वर्च॑सा॒ बले॑न।  
-मयि॑ प्र॒जां मय्यायु॑र्दधामि॒ स्वाहा॒ मय्य॒ग्निम् ॥
+म᳓य्य् अ᳓ग्रे अग्निं᳓ गृह्णामि सह᳓ क्षत्रे᳓ण व᳓र्चसा ब᳓लेन ।  
+म᳓यि प्रजां᳓ म᳓य्य् आ᳓युर् दधामि स्वा᳓हा म᳓य्य् अग्नि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

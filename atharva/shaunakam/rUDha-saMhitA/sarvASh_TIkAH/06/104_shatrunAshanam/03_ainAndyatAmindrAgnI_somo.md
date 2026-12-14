@@ -23,10 +23,10 @@ asmābhir dattena haviṣā mādyantāu vā*.
 Indra and Agni bind them fast, Soma the King, and both the Friends! May Indra, girt by Maruts, make a bond to bind our enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐना॑न्द्यतामिन्द्रा॒ग्नी सोमो॒ राजा॑ च मे॒दिनौ॑।  
-इन्द्रो॑ म॒रुत्वा॑ना॒दान॑म॒मित्रे॑भ्यः कृणोतु नः ॥
+ऐ᳓नान् द्यताम् इन्द्राग्नी᳓ सो᳓मो रा᳓जा च मेदि᳓नौ ।  
+इ᳓न्द्रो मरु᳓त्वान् आदा᳓नम् अमि᳓त्रेभ्यः कृणोतु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

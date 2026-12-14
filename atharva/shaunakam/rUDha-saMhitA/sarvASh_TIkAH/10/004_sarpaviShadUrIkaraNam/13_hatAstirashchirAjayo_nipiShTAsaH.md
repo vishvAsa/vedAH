@@ -20,10 +20,10 @@ first half recurs as the second of vs. 20.⌋
 Tiraschirajis have been slain, and vipers crushed and brayed to bits. Slay Darvi in the Darbha-grass, Karikrata, and White and Black.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒तास्तिर॑श्चिराजयो॒ निपि॑ष्टासः॒ पृदा॑कवः।  
-दर्विं॒ करि॑क्रतं श्वि॒त्रं द॒र्भेष्व॑सि॒तं ज॑हि ॥
+हता᳓स् ति᳓रश्चिराजयो नि᳓पिष्टासः पृ᳓दाकवः ।  
+द᳓र्विं क᳓रिक्रतं श्वित्रं᳓ दर्भे᳓ष्व् असितं᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

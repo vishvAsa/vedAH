@@ -21,10 +21,10 @@ above, is wanting in Ppp.
 Who was he, first, of all the Gods who fashioned his skull and brain and occiput and forehead, The pile that Purusha's two jaws supported? Who was that God who mounted up to heaven?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒स्तिष्क॑मस्य यत॒मो ल॒लाटं॑ क॒काटि॑कां प्रथ॒मो यः क॒पाल॑म्।  
-चि॒त्वा चित्यं॒ हन्वोः॒ पूरु॑षस्य॒ दिवं॑ रुरोह कत॒मः स दे॒वः ॥
+मस्ति᳓ष्कम् अस्य यतमो᳓ लला᳓तं कका᳓टिकां प्रथमो᳓ यः᳓ कपा᳓लम् ।  
+चित्वा᳓ चि᳓त्यं ह᳓न्वोः पू᳓रुषस्य दि᳓वं रुरोह कतमः᳓ स᳓ देवः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

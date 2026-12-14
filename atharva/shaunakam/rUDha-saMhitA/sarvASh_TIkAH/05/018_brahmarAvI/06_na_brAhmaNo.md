@@ -23,10 +23,10 @@ not divide *dāyādáḥ* ⌊BR. *dāyá* + *āda*⌋ as a compound word.
 No Brahman must be injured, safe as fire from him who loves himself. For Soma is akin to him and Indra guards him from the curse.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ब्रा॑ह्म॒णो हिं॑सित॒व्यो॒३॒॑ऽग्निः प्रि॒यत॑नोरिव।  
-सोमो॒ ह्य॑स्य दाया॒द इन्द्रो॑ अस्याभिशस्ति॒पाः ॥
+न᳓ ब्राह्मणो᳓ हिंसितव्यो᳙३ ऽग्निः᳓ प्रिय᳓तनोर् इव ।  
+सो᳓मो ह्य् अ᳙स्य दायाद᳓ इ᳓न्द्रो अस्याभिशस्तिपाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

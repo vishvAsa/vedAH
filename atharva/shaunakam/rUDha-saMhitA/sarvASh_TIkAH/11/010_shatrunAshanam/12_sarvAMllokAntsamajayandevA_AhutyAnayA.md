@@ -20,10 +20,10 @@ poured, an Asura-destroying weapon.
 The Gods, victorious, won themselves all worlds by this oblation, which Brihaspati Angirasa effused, a very thunderbolt, a weapon to destory the friends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वां॑ल्लो॒कान्त्सम॑जयन्दे॒वा आहु॑त्या॒नया॑।  
-बृह॒स्पति॑राङ्गिर॒सो वज्रं॒ यमसि॑ञ्चतासुर॒क्षय॑णं व॒धम् ॥
+स᳓र्वांल् लोका᳓न्त् स᳓म् अजयन् देवा᳓ आ᳓हुत्यान᳓या ।  
+बृ᳓हस्प᳓तिर् आङ्गिरसो᳓ व᳓ज्रं य᳓म् अ᳓सिञ्चतासुरक्ष᳓यणं वध᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

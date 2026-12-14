@@ -36,10 +36,10 @@ Going to the heavenly world they look not back; they mount up to the two rodases
 who, knowing well, have extended the sacrifice of all-sided stream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व१॒॑र्यन्तो॒ नापे॑क्षन्त॒ आ द्यां रो॑हन्ति॒ रोद॑सी।  
-य॒ज्ञं ये वि॒श्वतो॑धारं॒ सुवि॑द्वांसो वितेनि॒रे ॥
+स्व᳙१र् य᳓न्तो ना᳓पेक्षन्त आ᳓ द्यां᳓ रोहन्ति रो᳓दसी ।  
+यज्ञं᳓ ये᳓ विश्व᳓तोधारं सु᳓विद्वांसो वितेनिरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

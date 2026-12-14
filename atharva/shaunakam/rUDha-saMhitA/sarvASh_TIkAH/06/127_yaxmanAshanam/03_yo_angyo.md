@@ -18,11 +18,11 @@ impel away downward that unknown *yákṣma*.
 We draw from thee piercing pain that penetrates and racks thy limbs, That pierces ears, that pierces eyes, the abscess, and the heart's disease. Downward and far away from thee we banish that unknown. decline.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अङ्ग्यो॒ यः कर्ण्यो॒ यो अ॒क्ष्योर्वि॒सल्प॑कः।  
-वि वृ॑हामो वि॒सल्प॑कं विद्र॒धं हृ॑दयाम॒यम्।  
-परा॒ तमज्ञा॑तं॒ यक्ष्म॑मध॒राञ्चं॑ सुवामसि ॥
+यो᳓ अ᳓ङ्ग्यो यः᳓ क᳓र्ण्यो यो᳓ अक्ष्यो᳓र् विस᳓ल्पकः ।  
+वि᳓ वृहामो विस᳓ल्पकं विद्रधं᳓ हृदयामय᳓म् ।  
+प᳓रा त᳓म् अ᳓ज्ञातम् य᳓क्ष्मम् अधरा᳓ञ्चं सुवामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -16,9 +16,9 @@ title = "०४ न पञ्चमो"
 न प॑ञ्च॒मो न षष्ठः स॑प्त॒मो नाप्यु॑च्यते। य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥१७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न प॑ञ्च॒मो न ष॒ष्ठः स॑प्त॒मो नाप्यु॑च्यते ॥
+न᳓ पञ्चमो᳓ न᳓ षष्ठः᳓ सप्तमो᳓ ना᳓प्य् उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

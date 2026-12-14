@@ -21,10 +21,10 @@ pátantam*. Ppp. (vs. 6) reads in **d** *viddhi śarvā*. Many mss.
 Where now thou seest, Agni Jatavedas! a Yatudhana, standing still or roaming. Or one that flieth through the air's mid-region, kindled to fury as an archer pierce him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रे॒दानीं॒ पश्य॑सि जातवेद॒स्तिष्ठ॑न्तमग्न उ॒त वा॒ चर॑न्तम्।  
-उ॒तान्तरि॑क्षे॒ पत॑न्तं यातु॒धानं॒ तमस्ता॑ विध्य॒ शर्वा॒ शिशा॑नः ॥
+य᳓त्रेदा᳓नीं प᳓श्यसि जातवेदस् ति᳓ष्ठन्तम् अग्न उत᳓ वा च᳓रन्तम् ।  
+उता᳓न्त᳓रिक्षे प᳓तन्तं यातुधा᳓नं त᳓म् अ᳓स्ता विध्य श᳓र्वा शि᳓शानः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

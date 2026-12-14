@@ -18,9 +18,9 @@ make the 13 syllables required by the definition of the Anukr.
 Brahma her guide, the Brahman her lord and ruler;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ पदवा॒यं ब्रा॑ह्म॒णोऽधि॑पतिः ॥
+ब्र᳓ह्म पदवायं᳓ ब्राह्मणो᳓ ऽधिपतिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

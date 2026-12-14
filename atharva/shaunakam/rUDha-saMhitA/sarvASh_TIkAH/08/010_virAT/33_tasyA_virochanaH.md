@@ -49,9 +49,9 @@ plus 67 *avasāna-rcas*. Similarly ms. l. makes 30 hymns; but 259 verses
 The man who hath this knowledge pours its venom on his hated foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॑ वि॒रोच॑नः॒ प्राह्रा॑दिर्व॒त्स आसी॑दयस्पा॒त्रं पात्र॑म्।
+त᳓स्या विरो᳓चनः प्रा᳓ह्रादिर् वत्स᳓ आ᳓सीद् अयस्पात्रं᳓ पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

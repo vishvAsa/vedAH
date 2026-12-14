@@ -28,10 +28,10 @@ perhaps regards the two irregularities as balancing one another.
 The many paths which Gods are wont to travel, the paths which go between the earth and heaven, May they rejoice with me in milk and fatness that I may make rich profit by my purchase.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पन्था॑नो ब॒हवो॑ देव॒याना॑ अन्त॒रा द्यावा॑पृथि॒वी सं॒चर॑न्ति।  
-ते मा॑ जुषन्तां॒ पय॑सा घृ॒तेन॒ यथा॑ क्री॒त्वा धन॑मा॒हरा॑णि ॥
+ये᳓ प᳓न्थानो बह᳓वो देवया᳓ना अन्तरा᳓ द्या᳓वापृथिवी᳓ संच᳓रन्ति ।  
+ते᳓ मा जुषन्तां प᳓यसा घृते᳓न य᳓था क्रीत्वा᳓ ध᳓नम् आह᳓राणि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

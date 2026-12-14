@@ -37,10 +37,10 @@ metrically⌋.
 Depart, O Fathers, ye who merit Soma, by the deep pathways which the Fathers travel; But in a month, rich in fair sons and heroes, come back into our homes to eat oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑ यात पितरःसो॒म्यासो॑ गम्भी॒रैः प॒थिभिः॑ पू॒र्याणैः॑।  
-अधा॑ मासि॒ पुन॒रा या॑त नोगृ॒हान्ह॒विरत्तुं॑ सुप्र॒जसः॑ सु॒वीराः॑ ॥
+प᳓रा यात पितरः सोम्या᳓सो गम्भीरैः᳓ पथि᳓भिः पूर्या᳓णैः ।  
+अ᳓धा मासि पु᳓नर् आ᳓ यात नो गृहा᳓न् हवि᳓र् अ᳓त्तुं सुप्रज᳓सः सुवी᳓राः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

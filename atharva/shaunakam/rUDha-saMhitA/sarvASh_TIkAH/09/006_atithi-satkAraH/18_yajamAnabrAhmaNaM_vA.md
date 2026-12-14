@@ -29,9 +29,9 @@ rather 10 + 8 + 8 + 8 with the Anukr.⌋ Ppp. reads *kṛṇute* and
 Or the host acts in this way to a Yajamana's Brahman: when he looks at the furniture and utensils he says, More here t yet more here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यजमानब्राह्म॒णं वा ए॒तदति॑थिपतिः कुरुते॒ यदा॑हा॒र्या᳡णि॒ प्रेक्ष॑त इ॒दं भूया३ इ॒दा३मिति॑ ॥
+यजमानब्राह्मणं᳓ वा᳓ एत᳓द् अ᳓तिथिपतिः कुरुते य᳓द् आहार्या᳙णि प्रे᳓क्षत इदं᳓ भू᳓या३ इदा᳓३म् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

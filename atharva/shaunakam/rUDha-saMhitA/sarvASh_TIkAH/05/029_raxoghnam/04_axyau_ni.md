@@ -21,10 +21,10 @@ verse in a remedial ceremony.
 Pierce both his eyes, pierce thou the heart within him, crush thou his teeth and cleave his tongue asunder. Rend thou, most youthful Agni, that Pisacha whoso amid them all of this hath eaten.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒क्ष्यौ॒३॒॑ नि वि॑ध्य॒ हृद॑यं॒ नि वि॑ध्य जि॒ह्वां नि तृ॑न्द्धि॒ प्र द॒तो मृ॑णीहि।  
-पि॑शा॒चो अ॒स्य य॑त॒मो ज॒घासाग्ने॑ यविष्ठ॒ प्रति॑ तं शृणीहि ॥
+अक्ष्यौ᳙३ नि᳓ विध्य हृ᳓दयं नि᳓ विध्य जिह्वां᳓ नि᳓ तृन्द्धि प्र᳓ दतो᳓ मृणीहि ।  
+पिशाचो᳓ अस्य᳓ यतमो᳓ जघा᳓सा᳓ग्ने यविष्ठ प्र᳓ति शृणीहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

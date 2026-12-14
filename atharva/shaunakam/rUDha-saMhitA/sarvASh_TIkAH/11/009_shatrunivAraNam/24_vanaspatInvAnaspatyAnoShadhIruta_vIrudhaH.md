@@ -21,11 +21,11 @@ cf. viii. 8. 15, above.⌋ ⌊Cf. Kāuś. 73. 5.⌋
 Tall trees, and those who live in woods, the herbs and creeping plants of Earth, Gandharvas, and Apsarases, Snakes, Beings, Fathers, Gods, All these do thou, O Arbudi, make visible to our enemies: cause them to look on mists and fog.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वन॒स्पती॑न्वानस्प॒त्यानोष॑धीरु॒त वी॒रुधः॑।  
-ग॑न्धर्वाप्स॒रसः॑ स॒र्पान्दे॒वान्पु॑ण्यज॒नान्पि॒तॄन्।  
-सर्वां॒स्ताँ अ॑र्बुदे॒ त्वम॒मित्रे॑भ्यो दृ॒शे कु॑रूदा॒रांश्च॒ प्र द॑र्शय ॥
+व᳓नस्प᳓तीन् वानस्पत्या᳓न् ओ᳓षधीर् उत᳓ वीरु᳓धः ।  
+गन्धर्वाप्सर᳓सः सर्पा᳓न् देवा᳓न् पुण्यजना᳓न् पितॄ᳓न् ।  
+स᳓र्वांस् ताँ᳓ अर्बुदे त्व᳓म् अमि᳓त्रेभ्यो दृशे᳓ कुरूदारां᳓श् च प्र᳓ दर्शय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

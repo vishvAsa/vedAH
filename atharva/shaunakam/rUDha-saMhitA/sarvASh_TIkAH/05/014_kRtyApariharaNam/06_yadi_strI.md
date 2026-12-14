@@ -19,10 +19,10 @@ of *áśvam ’va ’śvābhidhā́niā*, as it should be.
 Whoso, for other's harm hath dealt-woman or man-in magic arts, To him we lead the sorcery back, even as a courser with a rope.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ स्त्री यदि॑ वा॒ पुमा॑न्कृ॒त्यां च॒कार॑ पा॒प्मने॑।  
-तामु॒ तस्मै॑ नयाम॒स्यश्व॑मिवाश्वाभि॒धान्या॑ ॥
+य᳓दि स्त्री᳓ य᳓दि वा पु᳓मान् कृत्यां᳓ चका᳓र पाप्म᳓ने ।  
+ता᳓म् उ त᳓स्मै नयामस्य् अ᳓श्वम् इवाश्वाभिधा᳓न्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

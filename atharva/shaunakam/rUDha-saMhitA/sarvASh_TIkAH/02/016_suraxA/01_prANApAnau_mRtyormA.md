@@ -26,9 +26,9 @@ together if viewed as of the same meter.
 Guard me from death, Inhaling and Exhaling! All bliss to you!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राणा॑पानौ मृ॒त्योर्मा॑ पातं॒ स्वाहा॑ ॥
+प्रा᳓णापानौ मृत्यो᳓र् मा पातं स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

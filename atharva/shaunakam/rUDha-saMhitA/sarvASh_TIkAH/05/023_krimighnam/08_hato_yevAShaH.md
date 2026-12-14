@@ -30,10 +30,10 @@ hatā viśvā ’rātaya anena vacasā mama* (cf. 2 **c, d**).
 The worm Saranga, white of hue, three-headed, with a triple hump, I split and tear his ribs away, I wrench off every head he has.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒तो येवा॑षः॒ क्रिमी॑णां ह॒तो न॑दनि॒मोत।  
-सर्वा॒न्नि म॑ष्म॒षाक॑रं दृ॒षदा॒ खल्वाँ॑ इव ॥
+हतो᳓ ये᳓वाषः क्रि᳓मीणां हतो᳓ नदनिमो᳓त᳓ ।  
+स᳓र्वान् नि᳓ मष्मषा᳓करं दृष᳓दा ख᳓ल्वाँ इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

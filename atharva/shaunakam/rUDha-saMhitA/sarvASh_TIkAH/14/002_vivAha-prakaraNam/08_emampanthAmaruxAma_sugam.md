@@ -27,10 +27,10 @@ at xii. 1. 35; etc.⌋
 Our feet are on this pleasant path, easy to travel, bringing bliss, Whereon no hero suffers harm, which wins the wealth of other men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एमंपन्था॑मरुक्षाम सु॒गं स्व॑स्ति॒वाह॑नम्।  
-यस्मि॑न्वी॒रो न रिष्य॑त्य॒न्येषां॑वि॒न्दते॒ वसु॑ ॥
+ए᳓मं᳓ प᳓न्थाम् अरुक्षाम सुगं᳓ स्वस्तिवा᳓हनम् ।  
+य᳓स्मिन् वीरो᳓ न᳓ रि᳓ष्यत्य् अन्ये᳓षां विन्द᳓ते व᳓सु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,9 +17,9 @@ quality,—
 Great power comes to him and he becomes endowed with great power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐन॑मिन्द्रि॒यंग॑च्छतीन्द्रि॒यवा॑न्भवति ॥
+ऐ᳓नम् इन्द्रियं᳓ गछतीन्द्रिय᳓वान् भवति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

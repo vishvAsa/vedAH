@@ -29,10 +29,10 @@ in **b** has slipped out of place to the left. The Anukr. scans 12: 8 +
 Sursum (estote) herbarum vires, taurorum vigor. Tu, Indra, corporis potens, virorum masculum robur in hoc homine depone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उच्छुष्मौष॑धीनां॒ सार॑ ऋष॒भाणा॑म्।  
-सं पुं॒सामि॑न्द्र॒ वृष्ण्य॑म॒स्मिन्धे॑हि तनूवशिन् ॥
+उ᳓च् छु᳓ष्मौ᳓षधीनां सा᳓रा ऋषभा᳓णाम् ।  
+सं᳓ पुंसा᳓म् इन्द्र वृ᳓ष्ण्यम् अस्मि᳓न् धेहि तनूवशिन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

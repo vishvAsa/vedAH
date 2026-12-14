@@ -20,10 +20,10 @@ The comm. has in **c** *dehi*. The definition of the verse as an
 With Purpose, O Prajapati, with Purpose come thou near to us. Bestow on us a share of luck, and so be swift to hear our call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आकू॑त्या नो बृहस्पत॒ आकू॑त्या न॒ उपा ग॑हि।  
-अथो॒ भग॑स्य नो धे॒ह्यथो॑ नः सु॒हवो॑ भव ॥
+आ᳓कूत्या नो बृहस्पत आ᳓कूत्या न उ᳓पा᳓ गहि ।  
+अ᳓थो भ᳓गस्य नो धेह्य् अ᳓थो नः सुह᳓वो भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

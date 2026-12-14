@@ -20,10 +20,10 @@ note.⌋
 All creatures of the earth and heaven, tame animals and sylvan beasts, Winged and wingless creatures, from the Brahmachari sprang to life,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पार्थि॑वा दि॒व्याः प॒शव॑ आर॒ण्या ग्रा॒म्याश्च॒ ये।  
-अ॑प॒क्षाः प॒क्षिण॑श्च॒ ये ते जा॒ता ब्र॑ह्मचा॒रिणः॑ ॥
+पा᳓र्थिवा दिव्याः᳓ पश᳓व आरण्या᳓ ग्राम्या᳓श् च ये᳓ ।  
+अपक्षाः᳓ पक्षि᳓णश् च ये᳓ ते᳓ जाता᳓ ब्रह्मचारि᳓णः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

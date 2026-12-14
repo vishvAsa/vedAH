@@ -28,10 +28,10 @@ Varuṇa. Ppp. reads in **b** *saṁpṛcchi* and *upājet*.
 Not through desire do I revoke my present: I bring this brind- led cow to contemplate her. Now by what lore, by what inherent nature, knowest thou all things that exist, Atharvan?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न कामे॑न॒ पुन॑र्मघो भवामि॒ सं च॑क्षे॒ कं पृश्नि॑मे॒तामुपा॑जे।  
-केन॒ नु त्वम॑थर्व॒न्काव्ये॑न॒ केन॑ जा॒तेना॑सि जा॒तवे॑दाः ॥
+न᳓ का᳓मेन पु᳓नर्मघो भवामि सं᳓ चक्षे कं᳓ पृ᳓श्निम् एता᳓म् उ᳓पाजे ।  
+के᳓न नु᳓ त्व᳓म् अथर्वन् का᳓व्येन के᳓न जाते᳓नासि जात᳓वेदाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

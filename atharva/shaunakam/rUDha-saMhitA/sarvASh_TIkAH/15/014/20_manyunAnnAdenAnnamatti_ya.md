@@ -14,9 +14,9 @@ fury as food-eater doth he eat food who knoweth thus.
 He who hath this knowledge eats food with Passion as food-eater.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒न्युना॑न्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ॥
+मन्यु᳓नान्नादे᳓ना᳓न्नम् अत्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

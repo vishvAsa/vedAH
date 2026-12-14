@@ -23,10 +23,10 @@ make out the full tale of 101 years.⌋
 To demons and fierce fiends we speak, to Holy Genii, Fathers,. Snakes, And to the hundred deaths and one: may these deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒राया॑न्ब्रूमो॒ रक्षां॑सि स॒र्पान्पु॑ण्यज॒नान्पि॒तॄन्।  
-मृ॒त्यूनेक॑शतं ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+अरा᳓यान् ब्रूमो र᳓क्षांसि सर्पा᳓न् पुण्यजना᳓न् पितॄ᳓न् ।  
+मृत्यू᳓न् ए᳓कशतं ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -26,10 +26,10 @@ knowledge.
 Diksha and Agnyadheya rite that sates the wish, with magic- hymn, Suspended rites, long sessions, are contained within the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ग्न्या॒धेय॒मथो॑ दी॒क्षा का॑म॒प्रश्छन्द॑सा स॒ह।  
-उत्स॑न्ना य॒ज्ञाः स॒त्राण्युच्छि॒ष्टेऽधि॑ स॒माहि॑ताः ॥
+अग्न्याधे᳓यम् अ᳓थो दीक्षा᳓ कामप्र᳓श् छ᳓न्दसा सह᳓ ।  
+उ᳓त्सन्ना यज्ञाः᳓ सत्रा᳓ण्य् उ᳓च्छिष्टे᳓ ऽधि समा᳓हिताः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

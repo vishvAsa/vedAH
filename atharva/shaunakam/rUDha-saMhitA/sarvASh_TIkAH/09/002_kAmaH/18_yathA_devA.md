@@ -20,10 +20,10 @@ meter is like that of vs. 17.
 As Gods repelled the Asuras, and Indra down to the lowest darkness drove the demons, So, Kama, from this world, to distant places, drive thou the men who are mine adversaries.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ दे॒वा असु॑रा॒न्प्राणु॑दन्त॒ यथेन्द्रो॒ दस्यू॑नध॒मं तमो॑ बबा॒धे।  
-तथा॒ त्वं का॑म॒ मम॒ ये स॒पत्ना॒स्तान॒स्माल्लो॒कात्प्र णु॑दस्व दू॒रम् ॥
+य᳓था देवा᳓ अ᳓सुरान् प्रा᳓णुदन्त य᳓थे᳓न्द्रो द᳓स्यून् अधमं᳓ त᳓मो बबाधे᳓ ।  
+त᳓था त्वं᳓ काम म᳓म ये᳓ सप᳓त्नास् ता᳓न् अस्मा᳓ल् लोका᳓त् प्र᳓ णुदस्व दूर᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

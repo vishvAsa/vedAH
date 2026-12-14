@@ -20,10 +20,10 @@ Ppp. reads *prāṇo sarvam* ⌊sandhi!⌋ for *prāṇaṁ sarve* in **b**, and
 Prana is Deshtri, and Viraj Prana is reverenced by all. He is the Sun, he is the Moon. Prana is called Prajapati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णो वि॒राट्प्रा॒णो देष्ट्री॑ प्रा॒णं सर्व॒ उपा॑सते।  
-प्रा॒णो ह॒ सूर्य॑श्च॒न्द्रमाः॑ प्रा॒णमा॑हुः प्र॒जाप॑तिम् ॥
+प्राणो᳓ विरा᳓ट् प्राणो᳓ दे᳓ष्ट्री प्रानं᳓ स᳓र्व उ᳓पासते ।  
+प्राणो᳓ ह सू᳓र्यश् चन्द्र᳓माः प्राण᳓म् आहुः प्रजा᳓पतिम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

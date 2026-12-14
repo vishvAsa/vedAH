@@ -28,10 +28,10 @@ gartarūpam;* what is meant is obscure.
 Adhvaryu, cleanse that face of the Supporter. Make room, well knowing, for the molten butter. Purify duly all the limbs with fatness. I make a path to heaven amid the Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॒भ्रेर॑ध्वर्यो॒ मुख॑मे॒तद्वि मृ॒ड्ढ्याज्या॑य लो॒कं कृ॑णुहि प्रवि॒द्वान्।  
-घृ॒तेन॒ गात्रानु॒ सर्वा॒ वि मृ॑ड्ढि कृ॒ण्वे पन्थां॑ पि॒तृषु॒ यः स्व॒र्गः ॥
+बभ्रे᳓र् अध्वर्यो मु᳓खम् एत᳓द् वि᳓ मृड्ढ्य् आ᳓ज्याय लोकं᳓ कृणुहि प्रविद्वा᳓न् ।  
+घृते᳓न गा᳓त्रा᳓नु स᳓र्वा वि᳓ मृड्ढि कृण्वे᳓ प᳓न्थां पितृ᳓षु यः᳓ स्वर्गः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

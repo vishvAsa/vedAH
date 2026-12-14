@@ -21,10 +21,10 @@ nouns in our **d** would rectify the meter.
 As over honey flies besmear this honey which the bees have made, So may both Asvins lay in me splendour and strength and power and might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ मक्षा॑ इ॒दं मधु॑ न्य॒ञ्जन्ति॒ मधा॒वधि॑।  
-ए॒वा मे॑ अश्विना॒ वर्च॒स्तेजो॒ बल॒मोज॑श्च ध्रियताम् ॥
+य᳓था म᳓क्षाः इदं᳓ म᳓धु न्यञ्ज᳓न्ति म᳓धाव् अ᳓धि ।  
+एवा᳓ मे अश्विना व᳓र्चस् ते᳓जो ब᳓लम् ओ᳓जश् च ध्रियताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

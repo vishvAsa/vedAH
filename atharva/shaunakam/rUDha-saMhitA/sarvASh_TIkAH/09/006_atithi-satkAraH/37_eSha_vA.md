@@ -20,9 +20,9 @@ syllable (unless we read *ná aśnīyāt*) of being full measure.
 The man should not eat before the guest who is a Brahman versed in holy lore.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ष वा अति॑थि॒र्यच्छ्रोत्रि॑य॒स्तस्मा॒त्पूर्वो॒ नाश्नी॑यात् ॥
+एष᳓ वा᳓ अ᳓तिथिर् य᳓च् छ्रो᳓त्रियस् त᳓स्मात् पू᳓र्वो ना᳓श्नीयात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

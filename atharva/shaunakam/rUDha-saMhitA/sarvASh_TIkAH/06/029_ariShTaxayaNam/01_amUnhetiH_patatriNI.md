@@ -22,10 +22,10 @@ addition damages the meter of the *pāda*, but the Anukr. overlooks this.
 On these men yonder fall the winged missile: the screeching of the Owl is ineffective, And that the Dove beside the fire hath settled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मून्हे॒तिः प॑त॒त्रिणी॒ न्ये᳡तु॒ यदुलू॑को॒ वद॑ति मो॒घमे॒तत्।  
-यद्वा॑ क॒पोतः॑ प॒दम॒ग्नौ कृ॒णोति॑ ॥
+अमू᳓न् हेतिः᳓ पतत्रि᳓णी न्य् ए᳙तु य᳓द् उ᳓लूको व᳓दति मोघ᳓म् एत᳓त् ।  
+य᳓द् वा कपो᳓त पद᳓म् अग्नौ᳓ कृणो᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -28,10 +28,10 @@ overlook the accent oi *jáhāni: nét* can hardly mean aught else than
 Thousand-horned Bull, may Jatavedas, worshipped with butter, balmed with Soma, rich in heroes, Besought, ne'er quit me; may I ne'er forsake thee. Give me abundant men and herds of cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑शृङ्गो वृष॒भो जा॒तवे॑दा घृ॒ताहु॑तः॒ सोम॑पृष्ठः सु॒वीरः॑।  
-मा मा॑ हासीन्नाथि॒तो नेत्त्वा॒ जहा॑नि गोपो॒षं च॑ मे वीरपो॒षं च॑ धेहि ॥
+सह᳓स्रशृङ्गो वृषभो᳓ जात᳓वेदा घृता᳓हुतः सो᳓मपृष्ठः सुवी᳓रः ।  
+मा᳓ मा हासीन् नाथितो᳓ ने᳓त् त्वा ज᳓हानि गोपोषं᳓ च मे वीरपोषं᳓ च धेहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

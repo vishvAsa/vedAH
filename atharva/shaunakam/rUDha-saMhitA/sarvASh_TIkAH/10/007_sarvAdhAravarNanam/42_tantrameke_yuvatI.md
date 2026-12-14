@@ -28,10 +28,10 @@ cf. RV. i. 113. 3.⌋
 Singly the two young Maids of different colours approach the six-pegged warp in turns and weave it. The one draws out the threads, the other lays them: they break them not, they reach no end of labour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒न्त्रमेके॑ युव॒ती विरू॑पे अभ्या॒क्रामं॑ वयतः॒ षण्म॑यूखम्।  
-प्रान्या तन्तूं॑स्ति॒रते॑ ध॒त्ते अ॒न्या नाप॑ वृञ्जाते॒ न ग॑मातो॒ अन्त॑म् ॥
+तन्त्र᳓म् ए᳓के युवती᳓ वि᳓रूपे अभ्याक्रा᳓मं वयतः ष᳓ण्मयूखम् ।  
+प्रा᳓न्या᳓ त᳓न्तूंस् तिर᳓ते धत्ते᳓ अन्या᳓ ना᳓प वृञ्जाते न᳓ गमातो अ᳓न्तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

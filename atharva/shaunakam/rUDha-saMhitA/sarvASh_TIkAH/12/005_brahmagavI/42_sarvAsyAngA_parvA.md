@@ -16,9 +16,9 @@ title = "४२ सर्वास्याङ्गा पर्वा"
 She sunders all his members, joints, and roots.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॒स्याङ्गा॒ पर्वा॒ मूला॑नि वृश्चति ॥
+स᳓र्वास्या᳓ङ्गा प᳓र्वा मू᳓लानि वृश्चति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ SPP. and the comm. and Ppp. Correct the *Index* accordingly.⌋
 Both fellow teeth have been invoked, gentle and bringing happi- ness. Else whither let the fierceness of your nature turn away, O Teeth! Harm not your mother or your sire.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑हूतौ स॒युजौ॑ स्यो॒नौ दन्तौ॑ सुम॒ङ्गलौ॑।  
-अ॒न्यत्र॑ वां घो॒रं त॒न्वः१॒॑ परै॑तु दन्तौ॒ मा हिं॑सिष्टं पि॒तरं॑ मा॒तरं॑ च ॥
+उ᳓पहूतौ सयु᳓जौ स्योनौ᳓ द᳓न्तौ सुमङ्ग᳓लौ ।  
+अन्य᳓त्र वां घोरं᳓ तन्वः᳙ प᳓रैतु दन्तौ मा᳓ हिंसिष्टं पित᳓रं मात᳓रं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

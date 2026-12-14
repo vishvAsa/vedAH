@@ -30,10 +30,10 @@ it, pādas **b, c, d** are good *triṣṭubhs*.
 Thundering, shouting, ruddy-hued, and pallid, he bears along the earth great manly vigour. Down on the ridge of earth the Brahmachari pours seed, and this gives life to heaven's four regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भि॒क्रन्द॑न्स्त॒नय॑न्नरु॒णः शि॑ति॒ङ्गो बृ॒हच्छेपोऽनु॒ भूमौ॑ जभार।  
-ब्र॑ह्मचा॒री सि॑ञ्चति॒ सानौ॒ रेतः॑ पृथि॒व्यां तेन॑ जीवन्ति प्र॒दिश॒श्चत॑स्रः ॥
+अभिक्र᳓न्दन् स्तन᳓यन्न् अरुणः᳓ शितिङ्गो᳓ बृह᳓च् छे᳓पो᳓ ऽनु भू᳓मौ जभार ।  
+ब्रह्मचारी᳓ सिञ्चति सा᳓नौ रे᳓तः पृथिव्यां᳓ ते᳓न जीवन्ति प्रदि᳓शश् च᳓तस्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

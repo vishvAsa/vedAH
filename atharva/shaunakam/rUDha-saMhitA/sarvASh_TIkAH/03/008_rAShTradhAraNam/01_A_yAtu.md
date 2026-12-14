@@ -32,10 +32,10 @@ richtend nach.'⌋
 Let Mitra come, arranging, with the Seasons, lulling the Earth to rest with gleams of splendour. And so let Agni, Varuna, and Vayu make our dominion tran- quil and exalted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ या॑तु मि॒त्र ऋ॒तुभिः॒ कल्प॑मानः संवे॒शय॑न्पृथि॒वीमु॒स्रिया॑भिः।  
-अथा॒स्मभ्यं॒ वरु॑णो वा॒युर॒ग्निर्बृ॒हद्रा॒ष्ट्रं सं॑वे॒श्यं॑ दधातु ॥
+आ᳓ यातु मित्र᳓ ऋतु᳓भिः क᳓ल्पमानः संवेश᳓यन् पृथिवी᳓म् उस्रि᳓याभिः ।  
+अ᳓थास्म᳓भ्यम् व᳓रुणो वायु᳓र् अग्नि᳓र् बृह᳓द् राष्ट्रं᳓ संवेश्य᳙म् दधातु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

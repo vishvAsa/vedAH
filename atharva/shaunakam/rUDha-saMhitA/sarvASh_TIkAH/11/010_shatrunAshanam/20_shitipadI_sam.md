@@ -22,10 +22,10 @@ for *sicas*, as in the other passage ⌊9. 18: comm. p. 181¹⁷⌋.
 Let White-foot fall upon those wings of our opponents' arma- ment; Mazed and bewildered be those hands of foes this day, O Nyar- budi.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॑तिप॒दी सं प॑तत्व॒मित्रा॑नाम॒मूः सिचः॑।  
-मुह्य॑न्त्व॒द्यामूः सेना॑ अ॒मित्रा॑णां न्यर्बुदे ॥
+शितिपदी᳓ सं᳓ पतत्व् अमि᳓त्रानाम् अमूः᳓ शि᳓चः ।  
+मु᳓ह्यन्त्व् अद्या᳓मूः᳓ से᳓नाः अमि᳓त्रानां न्यर्बुदे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

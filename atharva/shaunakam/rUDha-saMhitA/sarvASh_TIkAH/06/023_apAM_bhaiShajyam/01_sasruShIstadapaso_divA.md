@@ -24,10 +24,10 @@ syllable, unless we resolve *sa-sṛ-u-*.
 Here flow the restless ones, they flow unceasing through the day and night, Most excellently wise I call the Goddess Waters hitherward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒स्रुषी॒स्तद॒पसो॒ दिवा॒ नक्तं॑ च स॒स्रुषीः॑।  
-वरे॑ण्यक्रतुर॒हम॒पो दे॒वीरुप॑ ह्वये ॥
+सस्रु᳓षीस् त᳓द् अप᳓सो दि᳓वा न᳓क्तं च सस्रु᳓षीः ।  
+व᳓रेण्यक्रतुर् अह᳓म् अपो᳓ देवी᳓र् उ᳓प ह्वये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

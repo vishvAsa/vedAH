@@ -8,9 +8,9 @@ title = "०६ कुहाकं पक्वकम्"
 Where, whom that knoweth do I ask?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कुहा॑कं पक्व॒कं पृ॑च्छ ॥
+कु᳓हाकं पक्वकं᳓ पृछ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

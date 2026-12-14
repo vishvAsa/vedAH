@@ -18,10 +18,10 @@ The fourth pāda lacks a syllable.
 Misfortune! go thou far away: we turn thy harmful dart aside. I know thee well, Arati! as oppressor, one who penetrates.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒रोऽपे॑ह्यसमृद्धे॒ वि ते॑ हे॒तिं न॑यामसि।  
-वेद॑ त्वा॒हं नि॒मीव॑न्तीं नितु॒दन्ती॑मराते ॥
+परो᳓ ऽपेह्य् असमृद्धे वि᳓ ते हेति᳓म् नयामसि ।  
+वे᳓द त्वाहं᳓ निमी᳓वन्तीं नितुद᳓न्तीम् अराते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

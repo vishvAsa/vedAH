@@ -19,9 +19,9 @@ All the mss. read *práyastā*, but Bp. has *pra॰yáṅchaṅtī*, Bs.
 Poison when in agitation, fever when seasoned with condi- ments;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒षं प्र॒यस्य॑न्ती त॒क्मा प्रय॑स्ता ॥
+विषं᳓ प्रय᳓स्यन्ती तक्मा᳓ प्र᳓यस्ता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

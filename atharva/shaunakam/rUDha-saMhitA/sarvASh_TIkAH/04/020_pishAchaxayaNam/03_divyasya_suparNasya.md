@@ -20,10 +20,10 @@ upon them. ⌊Bloomfield discusses this vs., AJP. xvii. 402.⌋
 The pupil, verily, art thou of that celestial Engle's eye. On earth hast thou alighted as a weary woman seeks her couch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒व्यस्य॑ सुप॒र्णस्य॒ तस्य॑ हासि क॒नीनि॑का।  
-सा भूमि॒मा रु॑रोहिथ व॒ह्यं श्रा॒न्ता व॒धूरि॑व ॥
+दिव्य᳓स्य सुपर्ण᳓स्य त᳓स्य हासि कनी᳓निका ।  
+सा᳓ भू᳓मिम् आ᳓ रुरोहिथ वह्यं᳓ श्रान्ता᳓ वधू᳓र् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

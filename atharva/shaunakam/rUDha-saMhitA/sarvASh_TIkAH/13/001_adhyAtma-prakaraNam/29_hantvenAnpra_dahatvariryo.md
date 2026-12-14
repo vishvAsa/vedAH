@@ -20,10 +20,10 @@ verbs in **a**. Ppp. has also *agnis* for *aris* in **b**.
 Let him smite down in death and burn the foeman who attacketh me. Our adversaries we consume through Agni the Carnivorous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हन्त्वे॑ना॒न्प्र द॑ह॒त्वरि॒र्यो नः॑ पृत॒न्यति॑।  
-क्र॒व्यादा॒ग्निना॑ व॒यं स॒पत्ना॒न्प्र द॑हामसि ॥
+ह᳓न्त्व् एनान् प्र᳓ दहत्व् अ᳓रिर् यो᳓ नः पृतन्य᳓ति ।  
+क्रव्या᳓दाग्नि᳓ना वयं᳓ सप᳓त्नान् प्र᳓ दहामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

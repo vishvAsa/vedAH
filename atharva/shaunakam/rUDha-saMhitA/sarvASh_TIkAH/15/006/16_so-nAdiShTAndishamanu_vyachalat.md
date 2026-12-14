@@ -13,9 +13,9 @@ title = "१६ सोऽनादिष्टान्दिशमनु व्
 He went away to the unindicated region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोऽना॑दिष्टां॒दिश॒मनु॒ व्य᳡चलत् ॥
+सो᳓ ऽनादिष्टां दि᳓शम् अ᳓नु व्य् अ᳙चलत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

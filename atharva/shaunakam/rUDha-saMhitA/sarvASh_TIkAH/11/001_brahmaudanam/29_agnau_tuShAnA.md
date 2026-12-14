@@ -22,10 +22,10 @@ regarding the 'wiping away' as done with the foot.
 Lay thou the chaff in Agni Jatavedas: remove the husks and drive them to a distance. That, we have heard, that is the House-Lord's portion: we know the share allotted to Destruction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नौ तुषा॒ना व॑प जा॒तवे॑दसि प॒रः क॒म्बूकाँ॒ अप॑ मृड्ढि दू॒रम्।  
-ए॒तं शु॑श्रुम गृहरा॒जस्य॑ भा॒गमथो॑ विद्म॒ निरृ॑तेर्भाग॒धेय॑म् ॥
+अग्नौ᳓ तु᳓षान् आ᳓ वप जात᳓वेदसि परः᳓ कम्बू᳓काँ अ᳓प मृड्ढि दूर᳓म् ।  
+एतं᳓ शुश्रुम गृहराज᳓स्य भाग᳓म् अ᳓थो विद्म नि᳓रृतेर् भागधे᳓यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

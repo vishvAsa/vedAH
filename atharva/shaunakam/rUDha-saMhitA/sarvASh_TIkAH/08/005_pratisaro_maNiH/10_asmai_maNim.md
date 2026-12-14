@@ -19,10 +19,10 @@ Vāiśvānara, and all\_ the seers.
 May the Gods bind the Charm on him for armour, Indra, and Vishnu, Savitar Rudra, Agni, Prajapati, sublimest Parameshlhin, Viraj, Vaisvanara, and all the Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै म॒णिं वर्म॑ बध्नन्तु दे॒वा इन्द्रो॒ विष्णुः॑ सवि॒ता रु॒द्रो अ॒ग्निः।  
-प्र॒जाप॑तिः परमे॒ष्ठी वि॒राड्वै॑श्वान॒र ऋष॑यश्च॒ सर्वे॑ ॥
+अस्मै᳓ मणिं᳓ व᳓र्म बध्नन्तु देवा᳓ इ᳓न्द्रो वि᳓ष्णुः सविता᳓ रुद्रो᳓ अग्निः᳓ ।  
+प्रजा᳓पतिः परमेष्ठी᳓ विरा᳓ड् वैश्वानर᳓ ऋ᳓षयश् च स᳓र्वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

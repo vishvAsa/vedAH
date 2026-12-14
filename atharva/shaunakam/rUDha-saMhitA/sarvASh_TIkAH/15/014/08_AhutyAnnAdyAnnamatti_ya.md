@@ -14,9 +14,9 @@ food-eater doth he eat food who knoweth thus.
 He who hath this knowledge eats food with oblation as food-eater.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आहु॑त्यान्ना॒द्यान्न॑मत्ति॒ य ए॒वं वेद॑ ॥
+आ᳓हुत्यान्नाद्या᳓न्नम् अत्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -14,10 +14,10 @@ title = "०३ रेवतीरनाधृषः सिषासवः"
 Endowed with wealth, denying not, give freely fain to give your gifts! Ye stay the hair from falling off: ye strengthen and increase its growth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रेव॑ती॒रना॑धृषः सिषा॒सवः॑ सिषासथ।  
-उ॒त स्थ के॑श॒दृंह॑णी॒रथो॑ ह केश॒वर्ध॑नीः ॥
+रे᳓वतीर् अ᳓नाधृषः सिषास᳓वः सिषासथ ।  
+उत᳓ स्थ᳓ केशदृँ᳓हणीर् अ᳓थो ह केशव᳓र्धनीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

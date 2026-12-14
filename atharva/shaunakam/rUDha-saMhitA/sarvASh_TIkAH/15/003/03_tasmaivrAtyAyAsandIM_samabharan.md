@@ -19,9 +19,9 @@ viii. 12, and my note to xiv. 2. 65⌋.
 They brought the couch for that Vratya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॒व्रात्या॑यास॒न्दीं सम॑भरन् ॥
+त᳓स्मै व्रा᳓त्यायासन्दीं᳓ स᳓म् अभरन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

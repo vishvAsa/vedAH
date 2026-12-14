@@ -28,10 +28,10 @@ overlooked by the Anukr. in its treatment of the meter.
 Far as the heavens and earth are spread in compass, far as the Seven Rivers are extended, So far my spell, the antidote of poison, have I spoken hence,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑ती॒ द्यावा॑पृथि॒वी व॑रि॒म्णा याव॑त्स॒प्त सिन्ध॑वो वितष्ठि॒रे।  
-वाचं॑ वि॒षस्य॒ दूष॑णीं॒ तामि॒तो निर॑वादिषम् ॥
+या᳓वती द्या᳓वापृथिवी᳓ वरिम्णा᳓ या᳓वत् सप्त᳓ सि᳓न्धवो वितष्ठिरे᳓ ।  
+वा᳓चं विष᳓स्य दू᳓षणीं ता᳓म् इतो᳓ नि᳓र् अवादिषम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

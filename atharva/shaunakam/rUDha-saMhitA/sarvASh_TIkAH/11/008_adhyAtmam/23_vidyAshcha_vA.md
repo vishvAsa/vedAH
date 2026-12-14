@@ -21,10 +21,10 @@ representing the Atharvan hymns.
 All knowledge and all ignorance, each other thing that one may learn, Entered the body, prayer, and hymns, and songs, and sacrificial texts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्याश्च॒ वा अवि॑द्याश्च॒ यच्चा॒न्यदु॑पदे॒श्य᳡म्।  
-शरी॑रं॒ ब्रह्म॒ प्रावि॑श॒दृचः॒ सामाथो॒ यजुः॑ ॥
+विद्या᳓श् च वा᳓ अ᳓विद्याश् च य᳓च् चान्य᳓द् उपदेश्य᳙म् ।  
+श᳓रीरं ब्र᳓ह्म प्रा᳓विशद् ऋ᳓चः सा᳓मा᳓थो य᳓जुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

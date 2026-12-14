@@ -32,10 +32,10 @@ substitute the older grammatical equivalent in **a**, *trī́ ca vīryā̀*
 With friendly thoughts the Deities, three-and thirty, and three great Powers preserved it in the Waters. He made heroic powers with the gold that lies upon this Moon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रय॑स्त्रिंशद्दे॒वता॒स्त्रीणि॑ च वी॒र्या᳡णि प्रिया॒यमा॑णा जुगुपुर॒प्स्व॑१॒॑न्तः।  
-अ॒स्मिंश्च॒न्द्रे अधि॒ यद्धिर॑ण्यं॒ तेना॒यं कृ॑णवद्वी॒र्या॑णि ॥
+त्र᳓यस्त्रिंशद् देव᳓तास् त्री᳓णि च वीर्या᳙णि प्रियाय᳓माना जुगुपुर् अप्स्व् अ᳙न्तः᳓ ।  
+अस्मिं᳓श् चन्द्रे᳓ अ᳓धि य᳓द् धि᳓रण्यं ते᳓नायं᳓ कृणवद् वीर्या᳙णि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

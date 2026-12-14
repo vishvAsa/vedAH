@@ -19,9 +19,9 @@ The first pāda is not metrically defined by the Anukr.
 He, when he went away to the upper region, went away having become Brihaspati and having made the exclamation Vashat an eater of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स यदू॒र्ध्वांदिश॒मनु॒ व्यच॑ल॒द्बृह॒स्पति॑र्भू॒त्वानु॒व्य᳡चलद्वषट्का॒रम॑न्ना॒दं कृ॒त्वा॥
+स᳓ य᳓द् ऊर्ध्वां᳓ दि᳓शम् अ᳓नु व्य᳓चलद् बृ᳓हस्प᳓तिर् भूत्वा᳓नुव्य᳙चलद् वषट्कार᳓म् अन्नादं᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

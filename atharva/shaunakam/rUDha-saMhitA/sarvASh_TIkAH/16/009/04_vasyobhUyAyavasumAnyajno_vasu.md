@@ -36,9 +36,9 @@ here quoted from the Old Anukr. is *pañcaparyāya uttaraḥ:* see p. 792.⌋
 Sacrifice is fraught with wealth for the increase of prosperity. I would win riches; fain would I be wealthy. Do thou bestow wealth upon me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॑स्यो॒भूया॑य॒वसु॑मान्य॒ज्ञो वसु॑ वंसिषीय॒ वसु॑मान्भूयासं॒ वसु॒ मयि॑ धेहि ॥
+वस्योभू᳓याय व᳓सुमान् यज्ञो᳓ व᳓सु वंसिषीय व᳓सुमान् भूयासं व᳓सु म᳓यि धेहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

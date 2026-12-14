@@ -18,10 +18,10 @@ possession she is born.
 Like a rich treasure stored away in safety is the Brahmans' Cow. Therefore men come to visit her, with whomsoever she is born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ शेव॒धिर्निहि॑तो ब्राह्म॒णानां॒ तथा॑ व॒शा।  
-तामे॒तद॒च्छाय॑न्ति॒ यस्मि॒न्कस्मिं॑श्च॒ जाय॑ते ॥
+य᳓था शेवधि᳓र् नि᳓हितो ब्राह्मणा᳓नां त᳓था वशा᳓ ।  
+ता᳓म् एत᳓द् अछा᳓यन्ति य᳓स्मिन् क᳓स्मिंश् च जा᳓यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

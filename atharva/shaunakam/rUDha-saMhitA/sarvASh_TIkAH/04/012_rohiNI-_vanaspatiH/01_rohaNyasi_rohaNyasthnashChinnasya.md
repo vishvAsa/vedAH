@@ -32,10 +32,10 @@ an *anuṣṭubh*. The comm. gives *asnas* for *asthnas* in **b**.
 Thou art the healer, making whole, the healer of the broken bone: Make thou this whole, Arundhati!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोह॑ण्यसि॒ रोह॑ण्य॒स्थ्नश्छि॒न्नस्य॒ रोह॑णी।  
-रो॒हये॒दम॑रुन्धति ॥
+रो᳓हण्य् असि रो᳓हण्य् अस्थ्न᳓श् छिन्न᳓स्य रो᳓हणी ।  
+रोह᳓येद᳓म् अरुन्धति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

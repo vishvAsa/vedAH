@@ -18,10 +18,10 @@ Muir understands a "son" of such description.
 No broad-browed calf with wide-set ears is ever in his homestead born. Within whose kingdom is detained, through want of sense, a Brahman's dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न वि॑क॒र्णः पृ॒थुशि॑रा॒स्तस्मि॒न्वेश्म॑नि जायते।  
-यस्मि॑न्रा॒ष्ट्रे नि॑रु॒ध्यते॑ ब्रह्मजा॒याचि॑त्त्या ॥
+न᳓ विकर्णः᳓ पृथु᳓शिरास् त᳓स्मिन् वे᳓श्मनि जायते ।  
+य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

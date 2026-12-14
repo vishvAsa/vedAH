@@ -21,10 +21,10 @@ into two verses, the hymn would conform to the norm of the second book
 The strong-winged bird discovered thee, the boar unearthed thee with his snout. Refute mine adversary's speech. Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑प॒र्णस्त्वान्व॑विन्दत्सूक॒रस्त्वा॑खनन्न॒सा।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+सुपर्ण᳓स् त्वा᳓न्व् अविन्दत् सूकर᳓स् त्वाखनन् नसा᳓ ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृण्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

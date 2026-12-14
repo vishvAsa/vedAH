@@ -22,10 +22,10 @@ dhīyatām*. ⌊For **c**, compare vs. 4.⌋ Ppp. also has for **d** our 4
 Join thou together hair with hair, join thou together skin with skin. Let blood and bone grow strong in thee. Unite the broken part,. O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-लोम॒ लोम्ना॒ सं क॑ल्पया त्व॒चा सं क॑ल्पया॒ त्वच॑म्।  
-असृ॑क्ते॒ अस्थि॑ रोहतु छि॒न्नं सं धे॑ह्योषधे ॥
+लो᳓म लो᳓म्ना सं᳓ कल्पया त्वचा᳓ सं᳓ कल्पया त्व᳓चम् ।  
+अ᳓सृक् ते अ᳓स्थि रोहतु छिन्नं᳓ सं᳓ धेह्य् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

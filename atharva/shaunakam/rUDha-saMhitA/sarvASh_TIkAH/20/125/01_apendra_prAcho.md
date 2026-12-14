@@ -8,10 +8,10 @@ title = "०१ अपेन्द्र प्राचो"
 Drive all our enemies away, O Indra, the western, mighty Con- queror, and the eastern, Hero, drive off our northern foes and southern, that we in thy wide shelter may be joyful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॑न्द्र॒ प्राचो॑ मघवन्न॒मित्रा॒नपापा॑चो अभिभूते नुदस्व।  
-अपोदी॑चो॒ अप॑ शूराध॒राच॑ उ॒रौ यथा॒ तव॒ शर्म॒न्मदे॑म ॥
+अ᳓पेन्द्र प्रा᳓चो मघवन्न् अमि᳓त्रान् अ᳓पा᳓पाचो अभिभूते नुदस्व ।  
+अ᳓पो᳓दीचो अ᳓प शूराधरा᳓च उरौ᳓ य᳓था त᳓व श᳓र्मन् म᳓देम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,9 +18,9 @@ Ppp. adds *divi tapati divy ā bhāti* ⌊*svargo* etc.⌋.
 He having been invited in the sky, regales, invited, in that which wears all various forms in the sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूतो दि॒वि भ॑क्षय॒त्युप॑हूत॒स्तस्मि॒न्यद्दि॒वि वि॒श्वरू॑पम् ॥
+स᳓ उ᳓पहूतो दिवि᳓ भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓द् दिवि᳓ विश्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

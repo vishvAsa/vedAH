@@ -26,10 +26,10 @@ appears to be quotable from elsewhere.
 Not many have had power enough; the feeble ones have not prevailed, Like scattered fragments of a reed: ne'er are the wicked pros- perous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ब॒हवः॒ सम॑शक॒न्नार्भ॒का अ॒भि दा॑धृषुः।  
-वे॒णोरद्गा॑ इवा॒भितो ऽस॑मृद्धा अघा॒यवः॑ ॥
+न᳓ बह᳓वः स᳓म् अशकन् ना᳓र्भका᳓ अभि᳓ दाधृषुः ।  
+वेणो᳓र् अ᳓द्गा इवाभि᳓तो᳓ ऽसमृद्धा अघाय᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

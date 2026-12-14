@@ -28,11 +28,11 @@ relation of the nave to the felly.
 Close as the felly and the spoke, fixt as the wheel-rim on the nave, As an enamoured man's desire is firmly set upon a dame, So let thy heart and soul, O Cow, be firmly set upon thy calf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ प्र॒धिर्यथो॑प॒धिर्यथा॒ नभ्यं॑ प्र॒धावधि॑।  
-यथा॑ पुं॒सो वृ॑षण्य॒त स्त्रि॒यां नि॑ह॒न्यते॒ मनः॑।  
-ए॒वा ते॑ अघ्न्ये॒ मनोऽधि॑ व॒त्से नि ह॑न्यताम् ॥
+य᳓था प्रधि᳓र् य᳓थोपधि᳓र् य᳓था न᳓भ्यं प्रधा᳓व् अ᳓धि ।  
+य᳓था पुंसो᳓ वृषण्यत᳓ स्त्रियां᳓ निहन्य᳓ते म᳓नः ।  
+एवा᳓ ते अघ्न्ये म᳓नो᳓ ऽधि वत्से᳓ नि᳓ हन्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

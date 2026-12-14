@@ -22,10 +22,10 @@ in **c**. Pāda **c** is *jagatī*.
 Cleanse us Vaisvanara with rays of splendour! With breath and clouds let quickening Vayu cleanse us. And, rich in milky rain, let Earth and Heaven, worshipful, holy, cleanse us with their water.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रो र॒श्मिभि॑र्नः पुनातु॒ वातः॑ प्रा॒णेने॑षि॒रो नभो॑भिः।  
-द्यावा॑पृथि॒वी पय॑सा॒ पय॑स्वती ऋ॒ताव॑री यज्ञिये नः पुनीताम् ॥
+वैश्वानरो᳓ रश्मि᳓भिर् नः पुनातु वा᳓तः प्राणे᳓नेषिरो᳓ न᳓भोभिः ।  
+द्या᳓वापृथिवी᳓ प᳓यसा प᳓यस्वती ऋता᳓वरी यज्ञिये न पुनीताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

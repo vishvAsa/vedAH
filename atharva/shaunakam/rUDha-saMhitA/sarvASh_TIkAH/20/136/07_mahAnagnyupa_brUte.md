@@ -8,10 +8,10 @@ title = "०७ महानग्न्युप ब्रूते"
 Arnica eum alloquitur: Tum etiam tu defecisti. Ut tua. Arbor! (verbera) Pinsunt, sic etiam nunc (me permole).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑हान॒ग्न्युप॑ ब्रूते भ्र॒ष्टोऽथाप्य॑भूभुवः।  
-यथै॒व ते॑ वनस्पते॒ पिप्प॑ति॒ तथै॑वेति ॥
+महानग्न्यु᳓प ब्रूते भ्रष्टो᳓था᳓प्यभूभुवः ।  
+य᳓थैव᳓ ते वनस्पते पि᳓प्पति त᳓थैवेति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

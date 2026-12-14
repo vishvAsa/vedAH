@@ -23,10 +23,10 @@ after *garbhas* in **a** (and AGS. reads *āitu*), and omitting *atra* in
 As arrow to the quiver, so let a male embryo enter thee. Then from thy side be born a babe, a ten-month child, thy hero son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॒ योनिं॒ गर्भ॑ एतु॒ पुमा॒न्बाण॑ इवेषु॒धिम्।  
-आ वी॒रोऽत्र॑ जायतां पु॒त्रस्ते॒ दश॑मास्यः ॥
+आ᳓ ते यो᳓निं ग᳓र्भ एतु पु᳓मान् बा᳓ण इवेषुधि᳓म् ।  
+आ᳓ वीरो᳓ ऽत्र जायतां पुत्र᳓स् ते द᳓शमास्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,9 +20,9 @@ scans as 9 + 9. The "verse" seems to be prose.⌋
 Make the old firm, make new hair spring, lengthen what has already grown.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दृंह॑ प्र॒त्नान् ज॒नयाजा॑तान् जा॒तानु॒ वर्षी॑यसस्कृधि ॥
+दृं᳓ह प्रत्ना᳓न् जन᳓या᳓जातान् जाता᳓न् उ व᳓र्षीयसस् कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

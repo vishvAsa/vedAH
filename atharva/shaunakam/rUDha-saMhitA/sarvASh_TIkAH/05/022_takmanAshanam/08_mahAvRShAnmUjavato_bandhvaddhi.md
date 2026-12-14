@@ -25,10 +25,10 @@ apābhajaṁ pṛthivyāḥ pūrve ardhe*.
 Go hence and eat thy kinsmen the Mahavrishas and Mujavans. These or those foreign regions we proclaim to Fever for his home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑हावृ॒षान्मूज॑वतो॒ बन्ध्व॑द्धि प॒रेत्य॑।  
-प्रैतानि॑ त॒क्मने॑ ब्रूमो अन्यक्षे॒त्राणि॒ वा इ॒मा ॥
+महावृषा᳓न् मू᳓जवतो ब᳓न्ध्व् अद्धि परे᳓त्य ।  
+प्रै᳓ता᳓नि तक्म᳓ने ब्रूमो अन्यक्षेत्रा᳓णि वा᳓ इमा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,10 +22,10 @@ makes equivalent to *ṛjavaḥ pakṣā yasyāḥ.*
 The shaft of Kama, pointed well, that withers and consumes the spleen. With hasty feathers, all aglow, therewith I pierce thee to the heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या प्ली॒हानं॑ शो॒षय॑ति॒ काम॒स्येषुः॒ सुसं॑नता।  
-प्रा॒चीन॑पक्षा॒ व्यो॑षा॒ तया॑ विध्यामि त्वा हृ॒दि ॥
+या᳓ प्लीहा᳓नं शोष᳓यति का᳓मस्ये᳓षुः सु᳓संनता ।  
+प्राची᳓नपक्षा व्यो᳙षा त᳓या विध्यामि त्वा हृदि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

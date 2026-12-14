@@ -29,10 +29,10 @@ snake-poison.—Cf. vii. 88, below.⌋
 I with this eye destroy thine eye, and with this poison conquer thine. Live not, O Snake, but die the death: back go thy venom on thyself.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चक्षु॑षा ते॒ चक्षु॑र्हन्मि वि॒षेण॑ हन्मि ते वि॒षम्।  
-अहे॑ म्रि॒यस्व॒ मा जी॑वीः प्र॒त्यग॒भ्ये॑तु त्वा वि॒षम् ॥
+च᳓क्षुषा ते च᳓क्षुर् हन्मि विषे᳓ण हन्मि ते विष᳓म् ।  
+अ᳓हे म्रिय᳓स्व मा᳓ जीवीः प्रत्य᳓ग् अभ्य् ए᳙तु त्वा विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

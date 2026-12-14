@@ -26,10 +26,10 @@ that case, perhaps we might render *sá evá* by 'the same.'⌋
 He only made the worlds of life, he only gathered the worlds of living things together. Their son did he become who was their Father: no other higher power than he existeth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ए॒व सं भुव॑ना॒न्याभ॑र॒त्स ए॒व सं भुव॑नानि॒ पर्यै॑त्।  
-पि॒ता सन्न॑भवत्पु॒त्र ए॑षां॒ तस्मा॒द्वै नान्यत्पर॑मस्ति॒ तेजः॑ ॥
+स᳓ एव᳓ सं᳓ भु᳓वनान्य् आ᳓भरत् स᳓ एव᳓ सं᳓ भु᳓वनानि प᳓र्य् ऐत् ।  
+पिता᳓ स᳓न्न् अभवत् पुत्र᳓ एषां त᳓स्माद् वै᳓ ना᳓न्य᳓त् प᳓रम् अस्ति ते᳓जः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

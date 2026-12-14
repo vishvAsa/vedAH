@@ -22,11 +22,11 @@ adds further at the end *śivās te santv oṣadhīḥ*. The comm. gives
 Gracious to thee be Heaven and Earth, bringing no grief, and drawing nigh! Pleasantly shine the Sun for thee, the Wind blow sweetly to thy heart! Let the celestial Waters full of milk flow happily for thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वे ते॑ स्तां॒ द्यावा॑पृथि॒वी अ॑संता॒पे अ॑भि॒श्रियौ॑।  
-शं ते॒ सूर्य॒ आ त॑पतु॒ शं वातो॑ वातु ते हृ॒दे।  
-शि॒वा अ॒भि क्ष॑रन्तु॒ त्वापो॑ दि॒व्याः पय॑स्वतीः ॥
+शिवे᳓ ते स्तां द्या᳓वापृथिवी᳓ असंतापे᳓ अभिश्रि᳓यौ ।  
+शं᳓ ते सू᳓र्य आ᳓ तपतु शं᳓ वा᳓तो वातु ते हृदे᳓ ।  
+शिवा᳓ अभि᳓ क्षरन्तु त्वा᳓पो दिव्याः᳓ प᳓यस्वतीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -14,9 +14,9 @@ title = "११ स यत्पशूननुव्यचलद्रुद्
 He, when he went away to animals, went away having become Rudra and having made herbs eaters of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स यत्प॒शूननु॒व्यच॑लद्रु॒द्रो भू॒त्वानु॒व्य᳡चल॒दोष॑धीरन्ना॒दीः कृ॒त्वा ॥
+स᳓ य᳓त् पशू᳓न् अ᳓नु व्य᳓चलद् रुद्रो᳓ भूत्वा᳓नुव्य᳙चलद् ओ᳓षधीर् अन्नादीः᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

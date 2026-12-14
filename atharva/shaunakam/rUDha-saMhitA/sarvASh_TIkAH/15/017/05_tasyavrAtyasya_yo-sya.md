@@ -16,10 +16,10 @@ title = "०५ तस्यव्रात्यस्य योऽस्य"
 His fifth diffused breath are the Seasons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ पञ्च॒मो व्या॒नस्त ऋ॒तवः॑ ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य पञ्चमो᳓ व्यान᳓स् त᳓ ऋत᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

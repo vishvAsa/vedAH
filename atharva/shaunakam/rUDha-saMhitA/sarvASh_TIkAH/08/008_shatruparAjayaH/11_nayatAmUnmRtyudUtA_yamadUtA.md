@@ -20,10 +20,10 @@ apparently is the same with our **d**.
 Bear them away, Death's messengers! envoys of Yama! bind them fast. More than a thousand be their slain: the club of Bhava pierce them through!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नय॑ता॒मून्मृ॑त्युदूता॒ यम॑दूता॒ अपो॑म्भत।  
-प॑रःसह॒स्रा ह॑न्यन्तां तृ॒णेढ्वे॑नान्म॒त्यं᳡ भ॒वस्य॑ ॥
+न᳓यतामू᳓न् मृत्युदूता य᳓मदूता अ᳓पोम्भत ।  
+परःसहस्रा᳓ हन्यन्तां तृणे᳓द्व् एनान् मत्यं᳙ भव᳓स्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

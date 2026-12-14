@@ -17,9 +17,9 @@ Nearly all our mss. (all save Bp.D.R.) accent *bhūmés* and *bhūmís*.
 स वै भूमे॑रजायत॒ तस्मा॒द् भूमि॑रजायत ॥३५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै भूमे॑रजायत॒ तस्मा॒द्भूमि॑रजायत ॥
+स᳓ वै᳓ भू᳓मेर् अजायत त᳓स्माद् भू᳓मिर् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

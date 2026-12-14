@@ -22,10 +22,10 @@ ends a corruptly with *pṛṣṇipathāṁ*.⌋
 When we have found her ducked and drenched, a hapless cow whose calf hath died, Let all my woe depart and let abundant riches come to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दु॒र्भगां॒ प्रस्न॑पितां मृ॒तव॑त्सामुपेयि॒म।  
-अपै॑तु॒ सर्वं॒ मत्पा॒पं द्रवि॑णं॒ मोप॑ तिष्ठतु ॥
+य᳓द् दुर्भ᳓गां प्र᳓स्नपितां मृत᳓वत्साम् उपेयिम᳓ ।  
+अ᳓पैतु स᳓र्वं म᳓त् पापं᳓ द्र᳓विणं मो᳓प तिष्ठतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

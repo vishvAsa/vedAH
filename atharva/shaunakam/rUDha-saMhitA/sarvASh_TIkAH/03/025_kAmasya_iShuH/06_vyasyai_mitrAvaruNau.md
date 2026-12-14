@@ -23,10 +23,10 @@ The fifth *anuvāka* has 5 hymns and 35 verses. The quoted Anukr. says
 Mitra and Varuna, expel all thought and purpose from her heart. Deprive her of her own free will and make her subject unto me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्य॑स्यै मित्रावरुणौ हृ॒दश्चि॒त्तान्य॑स्यतम्।  
-अथै॑नामक्र॒तुं कृ॒त्वा ममै॒व कृ॑णुतं॒ वशे॑ ॥
+व्य् अ᳙स्यै मित्रावरुणौ हृद᳓श् चित्ता᳓न्य् अस्यतम् ।  
+अ᳓थैनाम् अक्रतुं᳓ कृत्वा᳓ म᳓मैव᳓ कृणुतं व᳓शे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

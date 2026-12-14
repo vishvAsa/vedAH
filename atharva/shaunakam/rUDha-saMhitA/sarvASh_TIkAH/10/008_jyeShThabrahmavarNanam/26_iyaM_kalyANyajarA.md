@@ -22,10 +22,10 @@ Cf. note to iv. 5. 5.⌋
 This fair one is untouched by age, immortal in a mortal's house. He for whom she was made lies low, and he who formed her hath grown old.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं क॑ल्या॒ण्य१॒॑जरा॒ मर्त्य॑स्या॒मृता॑ गृ॒हे।  
-यस्मै॑ कृ॒ता शये॒ स यश्च॒कार॑ ज॒जार॒ सः ॥
+इयं᳓ कल्याण्य् अ᳙१ज᳓रा म᳓र्त्यस्यामृ᳓ता गृहे᳓ ।  
+य᳓स्मै कृता᳓ श᳓ये स᳓ य᳓श् चका᳓र जजा᳓र सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

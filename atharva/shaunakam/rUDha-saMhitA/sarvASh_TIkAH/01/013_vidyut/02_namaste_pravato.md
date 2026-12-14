@@ -24,10 +24,10 @@ reading is corrupt. ⌊Pischel discusses *pravát* (= 'stream') at length,
 Homage to thee, Child of the Flood whence thou collectest fer- vent heat! Be gracious to our bodies, give our children happiness and joy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते प्रवतो नपा॒द्यत॒स्तपः॑ स॒मूह॑सि।  
-मृ॒डया॑ नस्त॒नूभ्यो॒ मय॑स्तो॒केभ्य॑स्कृधि ॥
+न᳓मस् ते प्रवतो नपाद् य᳓तस् त᳓पः समू᳓हसि ।  
+मृड᳓या नस् तनू᳓भ्यो म᳓यस् तोके᳓भ्यस् कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

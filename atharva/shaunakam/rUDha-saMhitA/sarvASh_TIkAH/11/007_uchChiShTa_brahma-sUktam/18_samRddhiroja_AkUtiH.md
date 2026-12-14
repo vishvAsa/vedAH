@@ -20,10 +20,10 @@ alternative for 'dips.'⌋
 Welfare, resolve and energy, the six expanses, kingship, sway, Prayer, and direction, and the year, oblation, planets, are there- in;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समृ॑द्धि॒रोज॒ आकू॑तिः क्ष॒त्रं रा॒ष्ट्रं षडु॒र्व्यः᳡।  
-सं॑वत्स॒रोऽध्युच्छि॑ष्ट॒ इडा॑ प्रै॒षा ग्रहा॑ ह॒विः ॥
+स᳓मृद्धिर् ओ᳓ज आ᳓कुतिः क्षत्रं᳓ राष्ट्रं᳓ ष᳓ड् उर्व्यः᳙ ।  
+संवत्सरो᳓ ऽध्य् उ᳓च्छिस्त इ᳓डा प्रैषा᳓ ग्र᳓हा हविः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

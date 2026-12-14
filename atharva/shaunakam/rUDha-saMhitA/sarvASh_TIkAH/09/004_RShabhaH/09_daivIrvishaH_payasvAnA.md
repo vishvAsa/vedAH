@@ -19,10 +19,10 @@ one face who makes offering (*ā-hu*) of a bull to a Brahman.
 Thou, vigorous, reachest to the tribes of heaven. Thee they call Indra, thee they call Sarasvan. Turned to one aim, that Brahman gives a thousand who offers up the Bull as his oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दैवी॒र्विशः॒ पय॑स्वा॒ना त॑नोषि॒ त्वामिन्द्रं॒ त्वां सर॑स्वन्तमाहुः।  
-स॒हस्रं॒ स एक॑मुखा ददाति॒ यो ब्रा॑ह्म॒ण ऋ॑ष॒भमा॑जु॒होति॑ ॥
+दै᳓वीर् वि᳓शः प᳓यस्वान् आ᳓ तनोषि त्वा᳓म् इ᳓न्द्रं त्वां᳓ स᳓रस्वन्तम् आहुः ।  
+सह᳓स्रं स᳓ ए᳓कमुखा ददाति यो᳓ ब्राह्मण᳓ ऋषभ᳓म् आजुहो᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

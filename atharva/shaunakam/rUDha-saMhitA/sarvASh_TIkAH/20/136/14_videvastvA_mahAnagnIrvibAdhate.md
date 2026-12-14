@@ -8,10 +8,10 @@ title = "१४ विदेवस्त्वा महानग्नीर्
 Infelix, Amice, te opprimit. Bona est magni viri fututio. Flava puollula, opere suo perfecto, procurrit.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विदे॑वस्त्वा म॒हान॑ग्नी॒र्विबा॑धते मह॒तः सा॑धु खो॒दन॑म्।  
-कु॑मारी॒का पि॑ङ्गलि॒का कार्द॒ भस्मा॑ कु॒ धाव॑ति ॥
+वि᳓देवस् त्वा महा᳓नग्नीर् वि᳓बाधते महतः᳓ साधु खोद᳓नम् ।  
+कुमारीका᳓ पिङ्गलिका᳓ का᳓र्द भ᳓स्मा कु धा᳓वति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

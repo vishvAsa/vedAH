@@ -33,10 +33,10 @@ reading; but SPP. reports *idáṁ vaḥ* and *indaváḥ;* none give
 Fellow-inhabitants, such is your title, for Dice with looks of power support dominion. As such with offerings may we serve you, Indus! May we have riches in our own possession.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संव॑सव॒ इति॑ वो नाम॒धेय॑मुग्रंप॒श्या रा॑ष्ट्र॒भृतो॒ ह्य१॒॑क्षाः।  
-तेभ्यो॑ व इन्दवो ह॒विषा॑ विधेम व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+सं᳓वसव इ᳓ति वो नामधे᳓यम् उग्रंपश्या᳓ राष्ट्रभृ᳓तो ह्य् अ᳙क्षाः᳓ ।  
+ते᳓भ्यो व इन्दवो हवि᳓षा विधेम वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

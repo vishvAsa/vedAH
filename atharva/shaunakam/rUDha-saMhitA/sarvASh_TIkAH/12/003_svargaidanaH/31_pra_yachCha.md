@@ -30,10 +30,10 @@ in the quotation of **b**.⌋
 Present the sickle: quickly bring it hither. Let them out plants and joints with hands that harm not. So may the plants be free from wrath against us, they o'er whose realm Soma hath won dominion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र य॑च्छ॒ पर्शुं॑ त्व॒रया ह॑रौ॒षमहिं॑सन्त॒ ओष॑धीर्दान्तु॒ पर्व॑न्।  
-यासां॒ सोमः॒ परि॑ रा॒ज्यं᳡ ब॒भूवाम॑न्युता नो वी॒रुधो॑ भवन्तु ॥
+प्र᳓ यछ प᳓र्शुं त्वर᳓या᳓ हरौस᳓म् अ᳓हिंसन्त ओ᳓षधीर् दान्तु प᳓र्वन् ।  
+या᳓सां सो᳓मः प᳓रि राज्यं᳙ बभू᳓वा᳓मन्युता नो वीरु᳓धो भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

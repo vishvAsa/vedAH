@@ -20,9 +20,9 @@ Ppp. inserts before this verse our vs. 23 above; and it omits *eva tat*.
 When he summons the door-keeper he gives instruction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्क्ष॒त्तारं॒ ह्वय॒त्या श्रा॑वयत्ये॒व तत् ॥
+य᳓त् क्षत्ता᳓रं ह्व᳓यत्य् आ᳓ श्रावयत्य् एव᳓ त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

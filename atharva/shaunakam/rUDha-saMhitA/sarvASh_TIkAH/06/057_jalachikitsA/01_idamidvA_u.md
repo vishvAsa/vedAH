@@ -21,10 +21,10 @@ used *tripurasaṁhṛtisamaye*.
 This is a medicine indeed, Rudra's own medicine is this, Wherewith he warns the arrow off one-shafted, with a hundred tips.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमिद्वा उ॑ भेष॒जमि॒दं रु॒द्रस्य॑ भेष॒जम्।  
-येनेषु॒मेक॑तेजनां श॒तश॑ल्यामप॒ब्रव॑त् ॥
+इद᳓म् इ᳓द् वा᳓ उ भेषज᳓म् इदं᳓ रुद्र᳓स्य भेषज᳓म् ।  
+ये᳓ने᳓षुम् ए᳓कतेजनां शत᳓शल्याम् अपब्र᳓वत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

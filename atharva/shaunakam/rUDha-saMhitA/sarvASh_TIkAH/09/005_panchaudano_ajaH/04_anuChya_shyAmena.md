@@ -23,10 +23,10 @@ The *pada*-text divides *paru॰śaḥ*, by Prāt. iv. 19.
 Cut up this skin with the grey knife, Dissector! dividing joint from joint, and mangle nothing Do him no injury: limb by limb arrange him, and send him up to the third cope of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑छ्य श्या॒मेन॒ त्वच॑मे॒तां वि॑शस्तर्यथाप॒र्व१॒॑सिना॒ माभि मं॑स्थाः।  
-माभि द्रु॑हः परु॒शः क॑ल्पयैनं तृ॒तीये॒ नाके॒ अधि॒ वि श्र॑यैनम् ॥
+अ᳓नुछ्य श्यामे᳓न त्व᳓चम् एतां᳓ विशस्तर् यथापर्व् अ᳙१सि᳓ना मा᳓भि᳓ मंस्थाः ।  
+मा᳓भि᳓ द्रुहः परुशः᳓ कल्पयैनं तृती᳓ये ना᳓के अ᳓धि वि᳓ श्रयैनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

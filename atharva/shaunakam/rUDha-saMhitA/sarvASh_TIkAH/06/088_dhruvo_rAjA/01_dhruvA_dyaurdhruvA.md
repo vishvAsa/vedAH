@@ -21,10 +21,10 @@ d**. TB. (ii. 4. 2⁸) and ĀpśS. (xiv. 27. 7) follow our order, but have
 Firm is the sky, firm is the earth, and firm is all this living world; Firm are these mountains on their base, and stedfast is this King of men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वा द्यौर्ध्रु॒वा पृ॑थि॒वी ध्रु॒वं विश्व॑मि॒दं जग॑त्।  
-ध्रु॒वासः॒ पर्व॑ता इ॒मे ध्रु॒वो राजा॑ वि॒शाम॒यम् ॥
+ध्रुवा᳓ द्यौ᳓र् ध्रुवा᳓ पृथिवी᳓ ध्रुवं᳓ वि᳓श्वम् इदं᳓ ज᳓गत् ।  
+ध्रुवा᳓सः प᳓र्वता इमे᳓ ध्रुवो᳓ रा᳓जा विशा᳓म् अय᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

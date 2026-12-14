@@ -20,10 +20,10 @@ In Ppp., the *a* of *abhūt* in **d** is elided. The comm. reads
 Thou art a grasper, holding fast both hands: drivest fiends away. A holder both of progeny and riches hath this Ring become.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒न्तासि॒ यच्छ॑से॒ हस्ता॒वप॒ रक्षां॑सि सेधसि।  
-प्र॒जां धनं॑ च गृह्णा॒नः प॑रिह॒स्तो अ॑भूद॒यम् ॥
+यन्ता᳓सि य᳓छसे ह᳓स्ताव् अ᳓प र᳓क्षांसि सेधसि ।  
+प्रजां᳓ ध᳓नं च गृह्णानः᳓ परिहस्तो᳓ अभूद् अय᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

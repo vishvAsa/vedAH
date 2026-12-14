@@ -27,10 +27,10 @@ conjectured by BR., and also explained by the comm.
 As, free from jealousy, the strong Adityas have been the Vasus' and the Rudras' fellows. So free from jealousy, Lord of Three Titles! cause thou these people here to be one-minded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑दि॒त्या वसु॑भिः सम्बभू॒वुर्म॒रुद्भि॑रु॒ग्रा अहृ॑णीयमानाः।  
-ए॒वा त्रि॑णाम॒न्नहृ॑णीयमान इ॒माञ्जना॒न्त्संम॑नसस्कृधी॒ह ॥
+य᳓थादित्या᳓ व᳓सुभिः सम्बभूवु᳓र् मरु᳓द्भिर् उग्रा᳓ अ᳓हृणीयमानाः ।  
+एवा᳓ त्रिणामन्न् अ᳓हृणीयमान इमा᳓न् ज᳓नान्त् सं᳓मनसस् कृधीह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -28,10 +28,10 @@ emendation of *vātamāyās*.
 Mounting the lofty ones, he, bright, unwearied, splendidly shining, makes two separate colours, While through all worlds that are he sends his lustre, radiant, observant, mighty, wind-approacher.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒रोह॑न्छु॒क्रो बृ॑ह॒तीरत॑न्द्रो॒ द्वे रू॒पे कृ॑णुते॒ रोच॑मानः।  
-चि॒त्रश्चि॑कि॒त्वान्म॑हि॒षो वात॑माया॒ याव॑तो लो॒कान॒भि यद्वि॒भाति॑ ॥
+आरो᳓हन् छुक्रो᳓ बृहती᳓र् अ᳓तन्द्रो द्वे᳓ रूपे᳓ कृणुते रो᳓चमानः ।  
+चित्र᳓श् चिकित्वा᳓न् महिषो᳓ वा᳓तमाया या᳓वतो लोका᳓न् अभि᳓ य᳓द् विभा᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

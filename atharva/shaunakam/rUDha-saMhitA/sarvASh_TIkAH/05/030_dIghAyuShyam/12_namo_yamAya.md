@@ -24,10 +24,10 @@ the meaning; *utpāraṇa* is the action-noun to *ut-pāray* (viii. 1.
 Homage be paid to Yama, to Mrityu, and to the Fathers, and to those who guide us! I honour first, for this man's preservation, that Agni who well knoweth how to save him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ य॒माय॒ नमो॑ अस्तु मृ॒त्यवे॒ नमः॑ पि॒तृभ्य॑ उ॒त ये नय॑न्ति।  
-उ॒त्पार॑णस्य॒ यो वेद॒ तम॒ग्निं पु॒रो द॑धे॒ऽस्मा अ॑रि॒ष्टता॑तये ॥
+न᳓मो यमा᳓य न᳓मो अस्तु मृत्य᳓वे न᳓मः पितृ᳓भ्य उत᳓ ये᳓ न᳓यन्ति ।  
+उत्पा᳓रणस्य यो᳓ वे᳓द त᳓म् अग्निं᳓ पुरो᳓ दधे ऽस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

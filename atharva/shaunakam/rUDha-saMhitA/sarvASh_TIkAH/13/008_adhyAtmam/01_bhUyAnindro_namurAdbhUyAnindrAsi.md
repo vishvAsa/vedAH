@@ -26,9 +26,9 @@ here a similar identification.⌋
 भूया॒निन्द्रो॑ नमु॒राद् भूया॑निन्द्रासि मृ॒त्युभ्यः॑ ॥४६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूया॒निन्द्रो॑ नमु॒राद्भूया॑निन्द्रासि मृ॒त्युभ्यः॑ ॥
+भू᳓यान् इ᳓न्द्रो नमुरा᳓द् भू᳓यान् इन्द्रासि मृत्यु᳓भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

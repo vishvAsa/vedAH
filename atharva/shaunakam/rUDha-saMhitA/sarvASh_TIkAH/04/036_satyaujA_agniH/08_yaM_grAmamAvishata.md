@@ -19,10 +19,10 @@ syllables ⌊or read *yáṁ-yaṁ*⌋.
 Into whatever village this mine awful power penetrates, Thence the Pisachas flee away, and plot no further mischief there.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं ग्राम॑मावि॒शत॑ इ॒दमु॒ग्रं सहो॒ मम॑।  
-पि॑शा॒चास्तस्मा॑न्नश्यन्ति॒ न पा॒पमुप॑ जानते ॥
+यं᳓ ग्रा᳓मम् आविश᳓त इद᳓म् उग्रं᳓ स᳓हो म᳓म ।  
+पिशाचा᳓स् त᳓स्मान् नश्यन्ति न᳓ पाप᳓म् उ᳓प जानते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

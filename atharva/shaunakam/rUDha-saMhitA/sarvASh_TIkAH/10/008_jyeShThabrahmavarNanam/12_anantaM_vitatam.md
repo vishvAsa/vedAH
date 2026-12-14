@@ -22,10 +22,10 @@ definition of the Anukr. fits the verse (9 + 10: 11 + 10 = 40) fairly.
 The infinite to every side extended, the finite and the infinite around us, These twain Heaven's Lord divides as he advances, knowing the past hereof and all the future
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒न्तं वित॑तं पुरु॒त्रान॒न्तमन्त॑वच्चा॒ सम॑न्ते।  
-ते ना॑कपा॒लश्च॑रति विचि॒न्वन्वि॒द्वान्भू॒तमु॒त भव्य॑मस्य ॥
+अनन्तं᳓ वि᳓ततं पुरुत्रा᳓नन्त᳓म् अ᳓न्तवच् चा स᳓मन्ते ।  
+ते᳓ नाकपाल᳓श् चरति विचिन्व᳓न् विद्वा᳓न् भूत᳓म् उत᳓ भ᳓व्यम् अस्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

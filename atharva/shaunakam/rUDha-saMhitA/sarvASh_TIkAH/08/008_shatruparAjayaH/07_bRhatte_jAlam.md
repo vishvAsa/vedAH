@@ -22,10 +22,10 @@ maghavann amitrāṅ śaśvatībhyaḥ.*
 Great is thy net, brave Indra, thine the mighty match for a thousand, Lord of Hundred Powers! Holding them, with his host, therewith hath Indra slaughtered Dasyus a hundred, thousand, myriad, hundred millions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हत्ते॒ जालं॑ बृह॒त इ॑न्द्र शूर सहस्रा॒र्घस्य॑ श॒तवी॑र्यस्य।  
-तेन॑ श॒तं स॒हस्र॑म॒युतं॒ न्य᳡र्बुदं ज॒घान॑ श॒क्रो दस्यू॑नामभि॒धाय॒ सेन॑या ॥
+बृह᳓त् ते जा᳓लं बृहत᳓ इन्द्र शूर सहस्रार्घ᳓स्य शत᳓वीर्यस्य ।  
+ते᳓न शतं᳓ सह᳓स्रम् अयु᳓तं न्य᳙र्बुदं जघा᳓न शक्रो᳓ द᳓स्यूनाम् अभिधा᳓य से᳓नया ॥
 </details>
 
 <details><summary>पदपाठः</summary>

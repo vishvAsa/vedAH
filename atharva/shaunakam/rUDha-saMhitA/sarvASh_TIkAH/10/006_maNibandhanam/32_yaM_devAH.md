@@ -18,10 +18,10 @@ The Anukr. passes without notice the redundant syllable in **a**.
 The Charm to which men, Fathers, Gods look ever for their maintenance, May this be fastened on me here, to crown me with surpassing power
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं दे॒वाः पि॒तरो॑ मनु॒ष्या᳡ उप॒जीव॑न्ति सर्व॒दा।  
-स मा॒यमधि॑ रोहतु म॒णिः श्रैष्ठ्या॑य मूर्ध॒तः ॥
+यं᳓ देवाः᳓ पित᳓रो मनुष्या᳙ उपजी᳓वन्ति सर्वदा᳓ ।  
+स᳓ माय᳓म् अ᳓धि रोहतु मणिः᳓ श्रै᳓ष्ठ्याय मूर्धतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

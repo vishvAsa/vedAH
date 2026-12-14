@@ -20,10 +20,10 @@ be compared v. 30. 9 **a**.
 The throbbing pain in all thy limbs that rends thy frame with fever-throes, All malady that wrings thy brow we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ङ्गभे॒दम॑ङ्गज्व॒रं वि॑श्वा॒ङ्ग्यं᳡ वि॒सल्प॑कम्।  
-सर्वं॑ शीर्ष॒र्ण्यं᳡ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+अङ्गभेद᳓म् अङ्गज्वर᳓म् विश्वाङ्ग्यं᳙ विस᳓ल्पकम् ।  
+स᳓र्वं शीर्षन्यं᳙ ते रो᳓गं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,10 +18,10 @@ Ppp. puts **b** before **a**.
 Ye who maintain Amrit and sacrifices, ye who support rivers and human beings, To me, O Heaven and Earth, be ye auspicious, Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अ॒मृतं॑ बिभृ॒थो ये ह॒वींषि॒ ये स्रो॒त्या बि॑भृ॒थो ये म॑नु॒ष्या॑न्।  
-द्यावा॑पृथिवी॒ भव॑तं मे स्यो॒ने ते नो॑ मुञ्चत॒मंह॑सः ॥
+ये᳓ अमृ᳓तं बिभृथो᳓ ये᳓ हवीं᳓षि ये᳓ स्रोत्या᳓ बिभृथो᳓ ये᳓ मनुष्या᳙न् ।  
+द्या᳓वापृथिवी भ᳓वतं मे स्योने᳓ ते᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

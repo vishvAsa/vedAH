@@ -20,10 +20,10 @@ below.
 Whatever wound the arrow, or the staff, or violence inflicts, Thereof thou art the remedy: as such restore this man to health.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्द॒ण्डेन॒ यदिष्वा॒ यद्वारु॒र्हर॑सा कृ॒तम्।  
-तस्य॒ त्वम॑सि॒ निष्कृ॑तिः॒ सेमं निष्कृ॑धि॒ पूरु॑षम् ॥
+य᳓द् दण्डे᳓न य᳓द् इ᳓ष्वा य᳓द् वा᳓रुर् ह᳓रसा कृत᳓म् ।  
+त᳓स्य त्व᳓म् असि नि᳓ष्कृतिः से᳓मं᳓ नि᳓ष् कृधि पू᳓रुषम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

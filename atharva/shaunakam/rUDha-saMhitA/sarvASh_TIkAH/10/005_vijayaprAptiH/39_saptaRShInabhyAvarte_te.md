@@ -16,10 +16,10 @@ title = "३९ सप्तऋषीनभ्यावर्ते ते"
 I turn me to the Rishis Seven. May they, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑प्तऋ॒षीन॒भ्याव॑र्ते।  
-ते मे॒ द्रवि॑णं यच्छन्तु॒ ते मे॑ ब्राह्मणवर्च॒सम् ॥
+सप्तऋषी᳓न् अभ्या᳓वर्ते ।  
+ते᳓ मे द्र᳓विणं यछन्तु ते᳓ मे ब्राह्मणवर्चस᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

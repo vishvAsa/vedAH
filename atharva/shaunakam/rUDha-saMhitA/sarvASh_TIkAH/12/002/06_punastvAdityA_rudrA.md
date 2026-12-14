@@ -25,10 +25,10 @@ syll.) is artificially described by the Anukr. It is made in Vāit. 28.
 Again have the Adityas, Rudras, Vasus, the Brahman, bringer of good things, O Agni, Again hath Brahmanaspati disposed thee for long life lasting through a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुन॑स्त्वादि॒त्या रु॒द्रा वस॑वः॒ पुन॑र्ब्र॒ह्मा वसु॑नीतिरग्ने।  
-पुन॑स्त्वा॒ ब्रह्म॑ण॒स्पति॒राधा॑द्दीर्घायु॒त्वाय॑ श॒तशा॑रदाय ॥
+पु᳓नस् त्वादित्या᳓ रुद्रा᳓ व᳓सवः पु᳓नर् ब्रह्मा᳓ व᳓सुनीतिर् अग्ने ।  
+पु᳓नस् त्वा ब्र᳓ह्मणस् प᳓तिर् आ᳓धाद् दीर्घायुत्वा᳓य शत᳓शारदाय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

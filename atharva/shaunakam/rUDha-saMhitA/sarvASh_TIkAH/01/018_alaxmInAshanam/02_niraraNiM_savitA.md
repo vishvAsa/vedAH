@@ -30,10 +30,10 @@ occurrence of a *triṣṭubh* pāda in a *jagatī* verse ⌊**d**, no less than
 Let Savitar, Mitra, Varuna, and Aryaman drive away Stinginess from both the hands and feet: May Favour, granting us her bounties, drive her off. The Gods created Favour for our happiness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निरर॑णिं सवि॒ता सा॑विषक्प॒दोर्निर्हस्त॑यो॒र्वरु॑णो मि॒त्रो अ॑र्य॒मा।  
-निर॒स्मभ्य॒मनु॑मती॒ ररा॑णा॒ प्रेमां दे॒वा अ॑साविषुः॒ सौभ॑गाय ॥
+नि᳓र् अ᳓रणिं सविता᳓ साविषक् पदो᳓र् नि᳓र् ह᳓स्तयोर् व᳓रुणो मित्रो᳓ अर्यमा᳓ ।  
+नि᳓र् अस्म᳓भ्यम् अ᳓नुमती र᳓राणा प्रे᳓मां᳓ देवा᳓ असाविषुः सौ᳓भगाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

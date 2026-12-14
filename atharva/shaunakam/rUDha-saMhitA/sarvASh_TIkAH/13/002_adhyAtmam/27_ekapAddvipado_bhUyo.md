@@ -29,10 +29,10 @@ rejection of one of the resolutions *abhí eti* or *tanú-am*.
 The single-footed hath outstepped the biped, the biped overtakes the triple-footed. The biped hath outstridden the six-footed: these sit around the single-footed's body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑पा॒द्द्विप॑दो॒ भूयो॒ वि च॑क्र॒मे द्विपा॒त्त्रिपा॑दम॒भ्ये᳡ति प॒श्चात्।  
-द्विपा॑द्ध॒ षट्प॑दो॒ भूयो॒ वि च॑क्रमे॒ त एक॑पदस्त॒न्वं१॒॑ समा॑सते ॥
+ए᳓कपाद् द्वि᳓पदो भू᳓यो वि᳓ चक्रमे᳓ द्वि᳓पात् त्रि᳓पादम् अभ्य् ए᳙ति पश्चा᳓त् ।  
+द्वि᳓पाद् ध ष᳓ट्पदो भू᳓यो वि᳓ चक्रमे त᳓ ए᳓कपदस् तन्व᳙१ं स᳓म् आसते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

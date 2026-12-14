@@ -22,10 +22,10 @@ reading *dṛthās* in **b**.
 Let the Impeller goad thee on. Rest not in peace upon thy bed. Terrible is the shaft of Love: therewith I pierce thee to the heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑त्तु॒दस्त्वोत्तु॑दतु॒ मा धृ॑थाः॒ शय॑ने॒ स्वे।  
-इषुः॒ काम॑स्य॒ या भी॒मा तया॑ विध्यामि त्वा हृ॒दि ॥
+उत्तुद᳓स् त्वो᳓त् तुदतु मा᳓ धृथाः श᳓यने स्वे᳓ ।  
+इ᳓षुः का᳓मस्य या᳓ भीमा᳓ त᳓या विध्यामि त्वा हृदि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

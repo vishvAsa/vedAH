@@ -26,10 +26,10 @@ text ought to read in **c**, as there, *níḥ ṣv-*. ⌊Pronounce, as there,
 Varuna, free us from all snares that bind us, Varuna's bonds, the upper and the lower. Drive from us evil dream, drive off misfortune: then let us pass into the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रास्मत्पाशा॑न्वरुण मुञ्च॒ सर्वा॒न्य उ॑त्त॒मा अ॑ध॒मा वा॑रु॒णा ये।  
-दुः॒ष्वप्न्यं॑ दुरि॒तं निः ष्वा॒स्मदथ॑ गच्छेम सुकृ॒तस्य॑ लो॒कम् ॥
+प्रा᳓स्म᳓त् पा᳓शान् वरुण मुञ्च स᳓र्वान् य᳓ उत्तमा᳓ अधमा᳓ वारुणा᳓ ये᳓ ।  
+दुष्व᳓प्न्यं दुरितं᳓ नि᳓ ष्वास्म᳓द् अ᳓थ गछेम सुकृत᳓स्य लोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

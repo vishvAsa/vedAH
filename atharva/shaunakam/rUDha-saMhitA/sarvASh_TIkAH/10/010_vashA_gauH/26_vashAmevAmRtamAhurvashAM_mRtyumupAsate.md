@@ -20,10 +20,10 @@ Anukr. is bad; it ⌊seems to be 8 + 8: 8 + 14⌋.
 They call the Cow immortal life, pay homage to the Cow as Death. She hath become this universe, Fathers, and Rishis, hath become the Gods, and men, and Asuras.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शामे॒वामृत॑माहुर्व॒शां मृ॒त्युमुपा॑सते।  
-व॒शेदं सर्व॑मभवद्दे॒वा म॑नु॒ष्या॒३॒॑ असु॑राः पि॒तर॒ ऋष॑यः ॥
+वशा᳓म् एवा᳓मृ᳓तम् आहुर् वशां᳓ मृत्यु᳓म् उ᳓पासते ।  
+वशे᳓दं᳓ स᳓र्वम् अभवद् देवा᳓ मनुष्या᳙३ अ᳓सुराः पित᳓र ऋ᳓षयः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

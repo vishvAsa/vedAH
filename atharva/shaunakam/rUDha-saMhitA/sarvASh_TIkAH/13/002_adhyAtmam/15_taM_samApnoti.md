@@ -24,10 +24,10 @@ of **c** halts badly without it.
 He finishes his race with speed and never turns his thought aside, Thereby he keeps not from the Gods enjoyment of the Drink of Life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं समा॑प्नोति जू॒तिभि॒स्ततो॒ नाप॑ चिकित्सति।  
-तेना॒मृत॑स्य भ॒क्षं दे॒वानां॒ नाव॑ रुन्धते ॥
+तं᳓ स᳓म् आप्नोति जूति᳓भिस् त᳓तो ना᳓प चिकित्सति ।  
+ते᳓नामृ᳓तस्य भक्षं᳓ देवा᳓नां ना᳓व रुन्धते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

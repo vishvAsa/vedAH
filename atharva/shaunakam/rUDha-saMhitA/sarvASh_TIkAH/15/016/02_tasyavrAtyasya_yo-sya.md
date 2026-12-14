@@ -17,10 +17,10 @@ title = "०२ तस्यव्रात्यस्य योऽस्य"
 His second downward breath is the eighth day after Full Moon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ द्वि॒तीयो॑ऽपा॒नः साष्ट॑का ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य द्विती᳓यो ऽपानः᳓ सा᳓ष्टका ।
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,10 +18,10 @@ slaughterer the joints.
 He drew them close, he pressed them fast, he made thy knotted. bands secure: With Indra's help we loose them as a skilful Slaughterer severs joints.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ य॑याम॒ सं ब॑बर्ह ग्र॒न्थींश्च॑कार ते दृ॒ढान्।  
-परूं॑षि वि॒द्वाञ्छस्ते॒वेन्द्रे॑ण॒ वि चृ॑तामसि ॥
+आ᳓ ययाम सं᳓ बबर्ह ग्रन्थीं᳓श् चकार ते दृढा᳓न् ।  
+प᳓रूंषि विद्वां᳓ छ᳓स्तेवे᳓न्द्रेण वि᳓ चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

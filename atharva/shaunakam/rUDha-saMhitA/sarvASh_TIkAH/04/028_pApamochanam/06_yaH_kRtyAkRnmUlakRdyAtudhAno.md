@@ -24,10 +24,10 @@ reading *dhattām* in **b**; both editions give *-tam*.
 Hurl your bolt, strong Gods, at the Yatudhana, him who makes ready roots and deals in magic: Lords of this world both quadruped and biped, Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कृ॑त्या॒कृन्मू॑ल॒कृद्या॑तु॒धानो॒ नि तस्मि॑न्धत्तं॒ वज्र॑मु॒ग्रौ।  
-याव॒स्येशा॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+यः᳓ कृत्याकृ᳓न् मूलकृ᳓द् यातुधा᳓नो नि᳓ त᳓स्मिन् धत्तं व᳓ज्रम् उग्रौ᳓ ।  
+या᳓व् अस्ये᳓शथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

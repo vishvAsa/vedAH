@@ -23,10 +23,10 @@ MGS. i. 11. 16, and p. 150.⌋
 Indra the rescuer, Indra the helper, Indra the brave who hears each invocation, Sakra I call, Indra invoked of many. May Indra Maghavan pros- per and bless us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रा॒तार॒मिन्द्र॑मवि॒तार॒मिन्द्रं॒ हवे॑हवे सु॒हवं॒ शूर॒मिन्द्र॑म्।  
-हु॒वे नु॑ श॒क्रं पु॑रुहू॒तमिन्द्रं॑ स्व॒स्ति न॒ इन्द्रो॑ म॒घवा॑न्कृणोतु ॥
+त्राता᳓रम् इ᳓न्द्रम् अविता᳓रम् इ᳓न्द्रं ह᳓वेहवे सुह᳓वं शू᳓रम् इ᳓न्द्रम् ।  
+हुवे᳓ नु शक्रं᳓ पुरुहूत᳓म् इ᳓न्द्रं स्वस्ति᳓ न इ᳓न्द्रो मघ᳓वान् कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

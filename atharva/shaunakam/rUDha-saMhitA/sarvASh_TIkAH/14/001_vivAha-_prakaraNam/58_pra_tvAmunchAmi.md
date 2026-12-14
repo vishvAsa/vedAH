@@ -29,10 +29,10 @@ shorter equivalent forms, our text is most clearly at fault⌋.
 Now from the bond of Varuna I loose thee, wherein the blessed Savitar hath bound thee. O bride, I give thee here beside thy husband fair space and room and pleasant paths to travel.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र त्वा॑मुञ्चामि॒ वरु॑णस्य॒ पाशा॒द्येन॒ त्वाब॑ध्नात्सवि॒ता सु॒शेवाः॑।  
-उ॒रुं लो॒कंसु॒गमत्र॒ पन्थां॑ कृणोमि॒ तुभ्यं॑ स॒हप॑त्न्यै वधु ॥
+प्र᳓ त्वा मुञ्चामि व᳓रुणस्य पा᳓शाद् ये᳓न त्वा᳓बध्नात् सविता᳓ सुशे᳓वाः ।  
+उरुं᳓ लोकं᳓ सुग᳓म् अ᳓त्र प᳓न्थां कृणोमि तु᳓भ्यं सह᳓पत्न्यै वधु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

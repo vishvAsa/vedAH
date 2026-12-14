@@ -19,10 +19,10 @@ for **d**, *ko vāśām ko anṛtaṁ dadhāu*.
 Who set the seed in him and said, Still be the thread of life spun out? Who gave him intellect besides? Who gave him voice and gestic power?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मि॒न्रेतो॒ न्य᳡दधा॒त्तन्तु॒रा ता॑यता॒मिति॑।  
-मे॒धां को अ॑स्मि॒न्नध्यौ॑ह॒त्को बा॒णं को नृतो॑ दधौ ॥
+को᳓ अस्मिन् रे᳓तो न्य् अ᳙दधात् त᳓न्तुर् आ᳓ तायताम् इ᳓ति ।  
+मेधां᳓ को᳓ अस्मिन्न् अ᳓ध्य् औहत् को᳓ बाणं᳓ को᳓ नृ᳓तो दधौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

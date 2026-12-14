@@ -45,10 +45,10 @@ line 4.⌋
 Earth alleviation, air alleviation, heaven alleviation, waters alleviation, plants alleviation, trees alleviation, all Gods my al- leviation, collective Gods my alleviation, alleviation by allevia- tions. By these alleviations, these universal alleviations, I allay all that is terrific here, all that is cruel, all that is wicked. This hath been calmed, this is now auspicious. Let all be favourable to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒वी शान्ति॑र॒न्तरि॑क्षं॒ शान्ति॒र्द्यौः शान्ति॒रापः॒ शान्ति॒रोष॑धयः॒ शान्ति॒र्वन॒स्पत॑यः॒ शान्ति॒र्विश्वे॑ मे दे॒वाः शान्तिः॒ सर्वे॑ मे देवाः॒ शान्तिः॒ शान्तिः॒ शान्तिः॒ शान्ति॑भिः।  
-ताभिः॒ शान्ति॑भिः॒ सर्व॒ शान्ति॑भिः॒ शम॑यामो॒ऽहं यदि॒ह घो॒रं यदि॒ह क्रू॒रं यदि॒ह पा॒पं तच्छा॒न्तं तच्छि॒वं सर्व॑मे॒व शम॑स्तु नः ॥
+पृथिवी᳓ शा᳓न्तिर् अन्त᳓रिक्षं शा᳓न्तिर् द्यौः᳓ शा᳓न्तिर् आ᳓पः शा᳓न्तिर् ओ᳓षधयः शा᳓न्तिर् व᳓नस्प᳓तयः शा᳓न्तिर् वि᳓श्वे मे देवाः᳓ शा᳓न्तिः स᳓र्वे मे देवाः शा᳓न्तिः शा᳓न्तिः शा᳓न्तिः शा᳓न्तिभिः ।  
+य᳓द् इह᳓ घोरं᳓ य᳓द् इह᳓ क्रूरं᳓ य᳓द् इह᳓ पापं᳓ त᳓च् छान्तं᳓ त᳓च् छिवं᳓ स᳓र्वम् एव᳓ श᳓म् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

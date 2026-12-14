@@ -20,10 +20,10 @@ Ppp. reads in **b** *nāṣṭrātta* (*-tu?*) *jīvyāḥ*. ⌊See note to iii.
 One and a hundred modes of death, dangers that may be over- come, May Gods deliver thee from this when Agni, dear to all men, bids.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये मृ॒त्यव॒ एक॑शतं॒ या ना॒ष्ट्रा अ॑तिता॒र्याः᳡।  
-मु॒ञ्चन्तु॒ तस्मा॒त्त्वां दे॒वा अ॒ग्नेर्वै॑श्वान॒रादधि॑ ॥
+ये᳓ मृत्य᳓व ए᳓कशतं या᳓ नाष्ट्रा᳓ अतितार्याः᳙ ।  
+मुञ्च᳓न्तु त᳓स्मात् त्वां᳓ देवा᳓ अग्ने᳓र् वैश्वानरा᳓द् अ᳓धि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

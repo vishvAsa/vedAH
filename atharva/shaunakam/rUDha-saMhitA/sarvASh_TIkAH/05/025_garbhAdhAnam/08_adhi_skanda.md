@@ -24,10 +24,10 @@ is by Prāt. ii. 104.
 Rise up, put forth thy manly strength, and lay thy germ within the womb. A bull art thou with vigorous strength: for progeny we bring thee near.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अधि॑ स्कन्द वी॒रय॑स्व॒ गर्भ॒मा धे॑हि॒ योन्या॑म्।  
-वृषा॑सि वृष्ण्यावन्प्र॒जायै॒ त्वा न॑यामसि ॥
+अ᳓धि स्कन्द वीर᳓यस्व ग᳓र्भम् आ᳓ धेहि यो᳓न्याम् ।  
+वृ᳓षासि वृष्ण्यावन् प्रजा᳓यै त्वा᳓ नयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

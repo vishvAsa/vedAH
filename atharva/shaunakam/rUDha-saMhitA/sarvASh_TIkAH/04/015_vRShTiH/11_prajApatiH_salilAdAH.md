@@ -31,10 +31,10 @@ iii. 38, note.⌋
 Sending up waters from the flood and ocean Prajapati move the sea to agitation! Forth flow the moisture of the vigorous stallion! With this thy roar of thunder come thou hither,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिः सलि॒लादाः स॑मु॒द्रादाप॑ ई॒रय॑न्नुद॒धिम॑र्दयाति।  
-प्र प्या॑यतां॒ वृष्णो॒ अश्व॑स्य॒ रेतो॒ऽर्वाङे॒तेन॑ स्तनयि॒त्नुनेहि॑ ॥
+प्रजा᳓पतिः सलिला᳓द् आ᳓ समुद्रा᳓द् आ᳓प ईर᳓यन्न् उदधि᳓म् अर्दयाति ।  
+प्र᳓ प्यायतां वृ᳓ष्णो अ᳓श्वस्य रे᳓तो ऽर्वा᳓न् एते᳓न स्तनयित्नु᳓ने᳓हि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

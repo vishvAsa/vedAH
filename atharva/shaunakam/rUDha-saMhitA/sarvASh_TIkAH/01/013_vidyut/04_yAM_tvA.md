@@ -26,10 +26,10 @@ Foy, KZ. xxxiv. 226.⌋
 Thou, Arrow, which the host of Gods created, making it strong and mighty for the shooting, Be gracious, lauded thus, to our assembly. To thee, that Arrow,. be our homage, Goddess!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां त्वा॑ दे॒वा असृ॑जन्त॒ विश्व॒ इषुं॑ कृण्वा॒ना अस॑नाय धृ॒ष्णुम्।  
-सा नो॑ मृड वि॒दथे॑ गृणा॒ना तस्यै॑ ते॒ नमो॑ अस्तु देवि ॥
+यां᳓ त्वा देवा᳓ अ᳓सृजन्त वि᳓श्व इ᳓षुं कृण्वाना᳓ अ᳓सनाय धृष्णु᳓म् ।  
+सा᳓ नो मृड विद᳓थे गृणाना᳓ त᳓स्यै ते न᳓मो अस्तु देवि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

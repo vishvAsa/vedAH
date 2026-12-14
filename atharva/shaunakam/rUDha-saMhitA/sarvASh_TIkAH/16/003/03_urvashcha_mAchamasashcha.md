@@ -20,9 +20,9 @@ The translation follows the suggestion of the Pet. Lexx., to emend
 Let not the Boiler and the Cup fail tme: let not the Supporter and the Sustainer abandon me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒र्वश्च॑ माचम॒सश्च॒ मा हा॑सिष्टां ध॒र्ता च॑ मा ध॒रुण॑श्च॒ मा हा॑सिष्टाम् ॥
+उर्व᳓श् च मा चमस᳓श् च मा᳓ हासिष्टां धर्ता᳓ च मा धरु᳓णश् च मा᳓ हासिष्टाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

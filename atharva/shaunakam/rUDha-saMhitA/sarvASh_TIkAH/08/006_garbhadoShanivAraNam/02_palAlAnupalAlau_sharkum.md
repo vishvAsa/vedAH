@@ -24,10 +24,10 @@ accusatives.
 Palala, Anupalala, Sarku, Koka, Malimlucha, Palijaka Vavri- vasas and Asresha, Rikshagriva and Pramilin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑लालानुपला॒लौ शर्कुं॒ कोकं॑ मलिम्लु॒चं प॒लीज॑कम्।  
-आ॒श्रेषं॑ व॒व्रिवा॑सस॒मृक्ष॑ग्रीवं प्रमी॒लिन॑म् ॥
+पलालानुपलालौ᳓ श᳓र्कुं को᳓कं मलिम्लुचं᳓ पली᳓जकम् ।  
+आश्रे᳓षं वव्रि᳓वाससम् ऋ᳓क्षग्रीवं प्रमीलि᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

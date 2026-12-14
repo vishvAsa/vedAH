@@ -18,10 +18,10 @@ Some of the mss. (P.M.E.) read in **c** *aty akṣad* (K. *akṣyad*).
 Come with the Sun, come hitherward with every creature that hath eyes, Bearing auspicious lights with her the Cow hath looked across the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं हि सूर्ये॑णागत॒ समु॒ सर्वे॑ण॒ चक्षु॑षा।  
-व॒शा स॑मु॒द्रमत्य॑ख्यद्भ॒द्रा ज्योतीं॑षि॒ बिभ्र॑ती ॥
+सं᳓ हि᳓ सू᳓र्येणागत स᳓म् उ स᳓र्वेण च᳓क्षुषा ।  
+वशा᳓ समुद्र᳓म् अ᳓त्य् अख्यद् भद्रा᳓ ज्यो᳓तींषि बि᳓भ्रती ॥
 </details>
 
 <details><summary>पदपाठः</summary>

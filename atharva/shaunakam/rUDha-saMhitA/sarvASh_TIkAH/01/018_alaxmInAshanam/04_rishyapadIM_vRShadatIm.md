@@ -27,10 +27,10 @@ word. In part of our edition the *ṁ* is broken off from *vṛ́ṣadatiṁ.*
 Antelope-foot, and Bullock-tooth, Cow-terrifier, Vapour-form, The Licker, and the Spotted Hag, all these we drive away from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रिश्य॑पदीं॒ वृष॑दतीं गोषे॒धां वि॑ध॒मामु॒त।  
-वि॑ली॒ढ्यं॑ लला॒म्यं१॒॑ ता अ॒स्मन्ना॑शयामसि ॥
+रि᳓श्यपदीं वृ᳓षदतीं गोषेधां᳓ विधमा᳓म् उत᳓ ।  
+विलीढ्यं᳙ ललाम्य᳙१ं ता᳓ अस्म᳓न् नाशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

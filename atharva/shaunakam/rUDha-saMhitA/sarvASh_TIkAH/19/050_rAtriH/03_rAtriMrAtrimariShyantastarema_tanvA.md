@@ -14,10 +14,10 @@ title = "०३ रात्रिंरात्रिमरिष्यन्�
 Uninjured in our bodies may we pass through each succeeding night, And let malignities fail to pass, as men without a boat the depth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रात्रिं॑रात्रि॒मरि॑ष्यन्त॒स्तरे॑म त॒न्वा᳡ व॒यम्।  
-ग॑म्भी॒रमप्ल॑वा इव॒ न त॑रेयु॒ररा॑तयः ॥
+रा᳓त्रिंरात्रिम् अ᳓रिष्यन्तस् त᳓रेम तन्वा᳙ वय᳓म् ।  
+गम्भीर᳓म् अ᳓प्लवा इव न᳓ तरेयुर् अ᳓रातयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

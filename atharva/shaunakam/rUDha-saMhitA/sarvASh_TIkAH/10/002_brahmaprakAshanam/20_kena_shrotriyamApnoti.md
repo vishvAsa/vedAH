@@ -19,10 +19,10 @@ Ppp. has for **b** our 19 **b** again; also *puruṣaḥ* in **c**.
 What leads him to the learned priest? What leads him to this Lord Supreme? How doth he gain this Agni? By whom hath he measured out the year?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केन॒ श्रोत्रि॑यमाप्नोति॒ केने॒मं प॑रमे॒ष्ठिन॑म्।  
-केने॒मम॒ग्निं पूरु॑षः॒ केन॑ संवत्स॒रं म॑मे ॥
+के᳓न श्रो᳓त्रियम् आप्नोति के᳓नेमं᳓ परमेष्ठि᳓नम् ।  
+के᳓नेम᳓म् अग्निं᳓ पू᳓रुषः के᳓न संवत्सरं᳓ ममे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

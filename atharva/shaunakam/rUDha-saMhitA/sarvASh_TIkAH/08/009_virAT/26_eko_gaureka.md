@@ -23,10 +23,10 @@ Anukr. here says *kutaḥ*.⌋
 One is the Cow, one is the Single Spirit, one is the law, single are benedictions. The Spirit dwelling on the earth is single: the Single Season never is transcended.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒को गौरेक॑ एकऋ॒षिरेकं॒ धामै॑क॒धाशिषः॑।  
-य॒क्षं पृ॑थि॒व्यामे॑क॒वृदे॑क॒र्तुर्नाति॑ रिच्यते ॥
+एको᳓ गौ᳓र् ए᳓क एकऋषि᳓र् ए᳓कं धा᳓मैकधा᳓शि᳓षः ।  
+यक्षं᳓ पृथिव्या᳓म् एकवृ᳓द् एकर्तु᳓र् ना᳓ति रिच्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

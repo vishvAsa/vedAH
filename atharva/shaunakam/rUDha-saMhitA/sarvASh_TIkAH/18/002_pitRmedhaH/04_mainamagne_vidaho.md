@@ -47,10 +47,10 @@ parallel. BR. render by 'platzen machen.' Different is the sense of
 Burn him not up, nor quite consume him, Agni. Let not his body or his skin be scattered. O Jatavedas, when thou hast matured him, then send him on his way unto the Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मैन॑मग्ने॒ विद॑हो॒ माभि॑ शूशुचो॒ मास्य॒ त्वचं॑ चिक्षिपो॒ मा शरी॑रम्।  
-शृ॒तं य॒दा कर॑सिजातवे॒दोऽथे॑मेनं॒ प्र हि॑णुतात्पि॒तॄँरुप॑ ॥
+मै᳓नम् अग्ने वि᳓ दहो मा᳓भि शूशुचो मा᳓स्य त्व᳓चं चिक्षिपो मा᳓ श᳓रीरम् ।  
+शृतं᳓ यदा᳓ क᳓रसि जातवेदो᳓ ऽथेम् एनं प्र᳓ हिणुतात् पितॄ᳓ँर् उ᳓प ॥
 </details>
 
 <details><summary>पदपाठः</summary>

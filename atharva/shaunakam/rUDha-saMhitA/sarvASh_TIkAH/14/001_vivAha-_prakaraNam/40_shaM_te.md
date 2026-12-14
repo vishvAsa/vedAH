@@ -35,10 +35,10 @@ versions of the marriage-rites; ⌊cf. note to vs. 41⌋. Āpast. (Wint., p.
 Blest be the gold to thee, and blest the water, blest the yoke's opening, and blest the pillar. Blest he the waters with their hundred cleansings: blest be thy body's union with thy husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं ते॒ हिर॑ण्यं॒शमु॑ स॒न्त्वापः॒ शं मे॒थिर्भ॑वतु॒ शं यु॒गस्य॒ तर्द्म॑।  
-शं त॒ आपः॑श॒तप॑वित्रा भवन्तु॒ शमु॒ पत्या॑ त॒न्वं१॒॑ सं स्पृ॑शस्व ॥
+शं᳓ ते हि᳓रण्यं श᳓म् उ सन्त्व् आ᳓पः शं᳓ मेथि᳓र् भवतु शं᳓ युग᳓स्य त᳓र्द्म ।  
+शं᳓ त आ᳓पः शत᳓पवित्रा भवन्तु श᳓म् उ प᳓त्या तन्व᳙१ं सं᳓ स्पृशस्व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,10 +22,10 @@ of *sthā* after *revatīs* would rectify it.
 Thou art the best of medicines, most excellent of Plants art thou, As Soma 'mid the wandering stars, as Varuna among the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रेष्ठ॑मसि भेष॒जानां॒ वसि॑ष्ठं॒ वीरु॑धानाम्।  
-सोमो॒ भग॑ इव॒ यामे॑षु दे॒वेषु॒ वरु॑णो॒ यथा॑ ॥
+श्रे᳓ष्ठम् असि भेषजा᳓नां व᳓सिष्ठं वी᳓रुधानाम् ।  
+सो᳓मो भ᳓ग इव या᳓मेषु देवे᳓षु व᳓रुणो य᳓था ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,9 +21,9 @@ and *paridhe ’va te;* and it adds its version of 9: *yat parṣeṇam*
 The pillow-coverings that they bring are the green sticks that surround the sacrificial altar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्क॑शिपूपबर्ह॒णमा॒हर॑न्ति परि॒धय॑ ए॒व ते ॥
+य᳓त् कशिपूपबर्हण᳓म् आह᳓रन्ति परिध᳓य एव᳓ ते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

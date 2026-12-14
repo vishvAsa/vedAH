@@ -29,10 +29,10 @@ by *patan̄gādi*. Pāda **b** is redundant, unless we contract *-bhā́
 Hearken to me, lord of the female borer, lord of the female grub! ye rough-toothed vermin! Whate'er ye be, dwelling in woods, and piercing, we crush and mangle all those piercing insects.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तर्दा॑पते॒ वघा॑पते॒ तृष्ट॑जम्भा॒ आ शृ॑णोत मे।  
-य आ॑र॒ण्या व्य᳡द्व॒रा ये के च॒ स्थ व्य᳡द्व॒रास्तान्त्सर्वा॑ञ्जम्भयामसि ॥
+त᳓र्दापते व᳓घापते तृ᳓ष्टजम्भा आ᳓ शृणोत मे ।  
+य᳓ आरण्या᳓ व्यद्वरा᳓ ये᳓ के᳓ च स्थ᳓ व्यद्वरा᳓स् ता᳓न्त् स᳓र्वान् जम्भयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

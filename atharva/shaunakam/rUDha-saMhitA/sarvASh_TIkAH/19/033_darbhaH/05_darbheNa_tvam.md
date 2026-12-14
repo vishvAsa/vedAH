@@ -36,10 +36,10 @@ reckoned 27. 14-15 as 3 verses, the sum would be 69.⌋
 Achieve heroic deeds with Darbha, wearing this Darbha never let thy soul be troubled. In splendour and precedence over others illumine like the Sun the heaven's four regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒र्भेण॒ त्वं कृ॑णवद्वी॒र्या᳡णि द॒र्भं बिभ्र॑दा॒त्मना॒ मा व्य॑थिष्ठाः।  
-अ॑ति॒ष्ठाय॒ वर्च॒साधा॒न्यान्त्सूर्य॑ इ॒वा भा॑हि प्र॒दिश॒श्चत॑स्रः ॥
+दर्भे᳓ण त्वं᳓ कृणवद् वीर्या᳙णि दर्भं᳓ बि᳓भ्रद् आत्म᳓ना मा᳓ व्यथिष्ठाः ।  
+अतिष्ठा᳓य व᳓र्चसा᳓धान्या᳓न्त् सू᳓र्य इवा᳓ भाहि प्रदि᳓शश् च᳓तस्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

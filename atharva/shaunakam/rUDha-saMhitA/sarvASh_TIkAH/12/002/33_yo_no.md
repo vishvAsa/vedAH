@@ -30,10 +30,10 @@ touched.
 That Agni, Fathers! who, himself immortal, hath entered and possessed our mortal bosoms, Even him I grasp and hold the God with me, Let him not hate us, may we never hate him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॑ अ॒ग्निः पि॑तरो हृ॒त्स्व१॒॑न्तरा॑वि॒वेशा॒मृतो॒ मर्त्ये॑षु।  
-मय्य॒हं तं॒ परि॑ गृह्णामि दे॒वं मा सो अ॒स्मान्द्वि॑क्षत॒ मा व॒यं तम् ॥
+यो᳓ नो अग्निः᳓ पितरो हृत्स्व् अ᳙न्त᳓र् आविवे᳓शामृ᳓तो म᳓र्त्येषु ।  
+म᳓य्य् अहं᳓ तं प᳓रि गृह्णामि देवं᳓ मा᳓ सो᳓ अस्मा᳓न् द्विक्षत मा᳓ वयं᳓ त᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

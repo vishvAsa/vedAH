@@ -22,10 +22,10 @@ of the Prāt. rules (ii. 88, iv. 83) mention *strāísūyam* (p.
 Prajapati, Anumati, Sinivali have ordered it. Elsewhere may he effect the birth of maids, but here prepare a boy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑ति॒रनु॑मतिः सिनीवा॒ल्य॑चीक्लृपत्।  
-स्त्रैषू॑यम॒न्यत्र॒ दध॒त्पुमां॑समु दधदि॒ह ॥
+प्रजा᳓पतिर् अ᳓नुमतिः सिनीवाल्य् अ᳙चीक्ळ्पत् ।  
+स्त्रै᳓षूयम् अन्य᳓त्र द᳓धत् पु᳓मांसम् उ दधत् इह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

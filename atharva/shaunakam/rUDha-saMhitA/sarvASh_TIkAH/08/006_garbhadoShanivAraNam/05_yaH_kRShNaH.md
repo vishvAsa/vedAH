@@ -19,10 +19,10 @@ Ppp. reads, in **c, d**, *asyā bhaṅsaso muṣkayor apa* ⌊cf. vss. 2, 23⌋.
 The black and hairy Asura, and Stambaja and Tundika, Arayas from this girl we drive, from bosom, waist, and parts below.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कृ॒ष्णः के॒श्यसु॑र स्तम्ब॒ज उ॒त तुण्डि॑कः।  
-अ॒राया॑नस्या मु॒ष्काभ्यां॒ भंस॒सोऽप॑ हन्मसि ॥
+यः᳓ कृष्णः᳓ केश्य् अ᳓सुर स्तम्बज᳓ उत᳓ तु᳓ण्डिकः ।  
+अरा᳓यान् अस्या मुष्का᳓भ्यां भं᳓ससो᳓ ऽप हन्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

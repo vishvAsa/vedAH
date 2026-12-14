@@ -25,10 +25,10 @@ discussion of *mení* ('hurt done to another in vengeful anger'),
 Dart against dart, destroyer of destruction, thou art the missile sent to meet the missile. Reach thy superior, thou; surpass thine equal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दूष्या॒ दूषि॑रसि हे॒त्या हे॒तिर॑सि मे॒न्या मे॒निर॑सि।  
-आ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं क्रा॑म ॥
+दू᳓ष्या दू᳓षिर् असि हेत्या᳓ हेति᳓र् असि मेन्या᳓ मेनि᳓र् असि ।  
+आप्नुहि᳓ श्रे᳓यांसम् अ᳓ति समं᳓ क्राम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

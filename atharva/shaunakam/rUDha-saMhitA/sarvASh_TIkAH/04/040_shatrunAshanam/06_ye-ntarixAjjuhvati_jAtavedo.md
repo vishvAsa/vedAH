@@ -20,10 +20,10 @@ yasyām*). The other texts take no notice of such a quarter.
 Those who pay sacrifice, O Jatavedas, from air assail us from the midway quarter. For harming Vayu be they turned and troubled! I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॑३॒॑ऽन्तरि॑क्षा॒ज्जुह्व॑ति जातवेदो व्य॒ध्वाया॑ दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-वा॒युमृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+ये᳙३ ऽन्त᳓रिक्षाज् जु᳓ह्वति जातवेदो व्यध्वा᳓या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+वायु᳓म् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

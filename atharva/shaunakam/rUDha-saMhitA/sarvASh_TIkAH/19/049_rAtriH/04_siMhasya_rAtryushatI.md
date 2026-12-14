@@ -34,10 +34,10 @@ authorities read *vibhātī́ḥ* at the end.⌋ \*⌊Cf. *áśvabudhna*, RV. x.
 With eager haste hath Night assumed the vigour of leopard,. tiger, or of tawny lion, The horse's neighing and the wild-man's bellow, Thou takest many a form when thou appearest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिं॒हस्य॒ रात्र्यु॑श॒ती पीं॒षस्य॑ व्या॒घ्रस्य॑ द्वी॒पिनो॒ वर्च॒ आ द॑दे।  
-अश्व॑स्य ब्र॒ध्नं पुरु॑षस्य मा॒युं पु॒रु रू॒पाणि॑ कृणुषे विभा॒ती ॥
+सिंह᳓स्य रा᳓त्र्य् उशती᳓ पींष᳓स्य व्याघ्र᳓स्य द्वीपि᳓नो व᳓र्च आ᳓ ददे ।  
+अ᳓श्वस्य ब्रध्नं᳓ पु᳓रुषस्य मायुं᳓ पुरु᳓ रूपा᳓णि कृणुषे विभाती᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ addressed.
 Down upon thee, from head to foot, I draw the pangs of long- ing love. Send forth the charm, ye Deities! Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि शी॑र्ष॒तो नि प॑त्त॒त आ॒ध्यो॒३॒॑ नि ति॑रामि ते।  
-देवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ॥
+नि᳓ शीर्षतो᳓ नि᳓ पत्तत᳓ आध्यो᳙३ नि᳓ तिरामि ते ।  
+दे᳓वाः प्र᳓ हिणुत स्मर᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

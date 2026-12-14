@@ -20,10 +20,10 @@ notice of the deficiency.
 This, O Immortal One, I know of thee, thy progress to the sky thy dwelling-place in loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेद॒ तत्ते॑ अमर्त्य॒ यत्त॑ आ॒क्रम॑णं दि॒वि।  
-यत्ते॑ स॒धस्थं॑ पर॒मे व्यो᳡मन् ॥
+वे᳓द त᳓त् ते अमर्त्य य᳓त् त आक्र᳓मणं दिवि᳓ ।  
+य᳓त् ते सध᳓स्थं परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -18,9 +18,9 @@ At the beginning, read in our text *tásmā* for *tásmāi*.
 They made the Awful God, the Archer, his deliverer from the intermediate space of the northern region, etc, as above.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॑उदी॑च्या॑ दि॒शो अ॑न्तर्दे॒शादु॒ग्रं दे॑वमिष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ॥
+त᳓स्मा उ᳓दीच्या दिशो᳓ अन्तर्देशा᳓द् उग्रं᳓ देव᳓म् इष्वास᳓म् अनुष्ठाता᳓रम् अकुर्वन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

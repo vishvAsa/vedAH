@@ -27,10 +27,10 @@ reports no variant⌋, but that need not prevent our understanding instead
 Whereon the Deities, whereon men too have purified themselves, Exalting fatness, cleanse thyself, Agni, therein and mount to heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॑न्दे॒वा अमृ॑जत॒ यस्मि॑न्मनु॒ष्या᳡ उ॒त।  
-तस्मि॑न्घृत॒स्तावो॑ मृ॒ष्ट्वा त्वम॑ग्ने॒ दिवं॑ रुह ॥
+य᳓स्मिन् देवा᳓ अ᳓मृजत य᳓स्मिन् मनुष्या᳙ उत᳓ ।  
+त᳓स्मिन् घृतस्ता᳓वो मृष्ट्वा᳓ त्व᳓म् अग्ने दि᳓वं रुह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

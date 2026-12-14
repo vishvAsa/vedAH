@@ -26,10 +26,10 @@ expresses the same doubt, WZKM. viii. 369: cf. his *Todtengebräuche*, p.
 On pathways swept by wind, directed upward, passing beyond the lower, on the higher, Thrice seven times have the Rishis, the Departed, forced Mrityu backward with the fastened fetter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑दी॒चीनैः॑ प॒थिभि॑र्वायु॒मद्भि॑रति॒क्राम॒न्तोऽव॑रा॒न्परे॑भिः।  
-त्रिः स॒प्त कृत्व॒ ऋष॑यः॒ परे॑ता मृ॒त्युं प्रत्यौ॑हन्पद॒योप॑नेन ॥
+उदीची᳓नैः पथि᳓भिर् वायुम᳓द्भिर् अतिक्रा᳓मन्तो᳓ ऽवरान् प᳓रेभिः ।  
+त्रिः᳓ सप्त᳓ कृ᳓त्व ऋ᳓षयः प᳓रेता मृत्युं᳓ प्र᳓त्य् औहन् पदयो᳓पनेन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

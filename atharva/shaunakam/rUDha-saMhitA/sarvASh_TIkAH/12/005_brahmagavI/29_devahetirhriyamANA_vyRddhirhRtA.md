@@ -22,9 +22,9 @@ resolution *ví-ṛd-*.
 A destructive missile of Gods when she is being seized, misfortune when carried away;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑वहे॒तिर्ह्रि॒यमा॑णा॒ व्यृ᳡द्धिर्हृ॒ता ॥
+देवहेति᳓र् ह्रिय᳓माणा व्यृ᳙द्धि᳓र् हृता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

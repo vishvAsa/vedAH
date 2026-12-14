@@ -19,10 +19,10 @@ Pādas **b** and **c** are identical with 36 **a, b**. Instead of
 Rising to heaven, immortal, hear my calling. Cleansed by prayer, sacrifices bear thee upward. Bay coursers, ever on the road, convey thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒रोह॒न्द्याम॒मृतः॒ प्राव॑ मे॒ वचः॑।  
-उत्त्वा॑ य॒ज्ञा ब्रह्म॑पूता वहन्त्यध्व॒गतो॒ हर॑यस्त्वा वहन्ति ॥
+आरो᳓हन् द्या᳓म् अमृ᳓तः प्रा᳓व मे व᳓चः ।  
+उ᳓त् त्वा यज्ञा᳓ ब्र᳓ह्मपूता वहन्त्य् अध्वग᳓तो ह᳓रयस् त्वा वहन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

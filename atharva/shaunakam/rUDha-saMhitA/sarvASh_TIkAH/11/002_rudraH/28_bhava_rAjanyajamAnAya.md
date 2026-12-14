@@ -18,10 +18,10 @@ gracious to his bipeds \[and\] quadrupeds.
 King Bhava, favour him who offers worship, for thou art Pasupati, Lord of victims. Be gracious to the quadruped and biped of the believer in the Gods' existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भव॑ राज॒न्यज॑मानाय मृड पशू॒नां हि प॑शु॒पति॑र्ब॒भूथ॑।  
-यः श्र॒द्दधा॑ति॒ सन्ति॑ दे॒वा इति॒ चतु॑ष्पदे द्वि॒पदे॑ऽस्य मृड ॥
+भ᳓व रजन् य᳓जमानाय मृड पशूनां᳓ हि᳓ पशुप᳓तिर् बभू᳓थ ।  
+यः᳓ श्रद्द᳓धाति स᳓न्ति देवा᳓ इ᳓ति च᳓तुष्पदे द्विप᳓दे ऽस्य मृड ॥
 </details>
 
 <details><summary>पदपाठः</summary>

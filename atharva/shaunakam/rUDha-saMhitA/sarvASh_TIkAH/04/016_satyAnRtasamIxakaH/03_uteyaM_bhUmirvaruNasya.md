@@ -23,10 +23,10 @@ udare*.
 This earth, too, is King Varuna's possession, and the high heaven whose ends are far asunder. The loins of Varuna are both the oceans, and this small drop of water, too, contains him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तेयं भूमि॒र्वरु॑णस्य॒ राज्ञ॑ उ॒तासौ द्यौर्बृ॑ह॒ती दूरेअन्ता।  
-उ॒तो स॑मु॒द्रौ वरु॑णस्य कु॒क्षी उ॒तास्मिन्नल्प॑ उद॒के निली॑नः ॥
+उते᳓यं᳓ भू᳓मिर् व᳓रुणस्य रा᳓ज्ञ उता᳓सौ᳓ द्यौ᳓र् बृहती᳓ दूरे᳓अन्ता ।  
+उतो᳓ समुद्रौ᳓ व᳓रुणस्य कुक्षी᳓ उता᳓स्मि᳓न्न् अ᳓ल्प उदके᳓ नि᳓लीनः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ The first half-verse we had above as i. 16. 3 **a, b**, with *idám* for
 This overcomes Vishkandha, this chases the greedy fiends away: May this our panacea, may Jangida save us from distress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं विष्क॑न्धं सहते॒ ऽयं बा॑ध॒ते अ॒त्त्रिणः॑।  
-अ॒यं नो॑ वि॒श्वभे॑षजो जङ्गि॒डः पा॒त्वंह॑सः ॥
+अयं᳓ वि᳓ष्कन्धं सहते ऽयं᳓ बाधते᳓ अत्त्रि᳓णः ।  
+अयं᳓ नो विश्व᳓भेषजो जङ्गिडः᳓ पात्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

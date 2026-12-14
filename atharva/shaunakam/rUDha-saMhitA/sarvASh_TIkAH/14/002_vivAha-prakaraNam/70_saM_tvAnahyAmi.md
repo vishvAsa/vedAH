@@ -23,10 +23,10 @@ uses the verse (with 1. 42) at the girding of the bride.
 With all the milk that is in Earth I gird thee, with all the milk that Plants contain I dress thee. I gird thee round with children and with riches. Do thou, thus girt, receive the offered treasure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं त्वा॑नह्यामि॒ पय॑सा पृथि॒व्याः सं त्वा॑ नह्यामि॒ पय॒सौष॑धीनाम्।  
-सं त्वा॑ नह्यामिप्र॒जया॒ धने॑न॒ सा संन॑द्धा सनुहि॒ वाज॒मेमम् ॥
+सं᳓ त्वा नह्यामि प᳓यसा पृथिव्याः᳓ सं᳓ त्वा नह्यामि प᳓यसौ᳓षधीनाम् ।  
+सं᳓ त्वा नह्यामि प्रज᳓या ध᳓नेन सा᳓ सं᳓नद्धा सनुहि वा᳓जम् ए᳓म᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

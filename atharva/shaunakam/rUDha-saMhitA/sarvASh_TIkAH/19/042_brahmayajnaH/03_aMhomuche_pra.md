@@ -40,10 +40,10 @@ he makes = *idam* in the sense of *idānīm!*⌋
 To him who frees from woe mine hymn I offer, to the Good Guardian, as I seek his favour. Accept this offering of mine, O Indra. Fulfilled be all the sacri- ficer's wishes!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अं॑हो॒मुचे॒ प्र भ॑रे मनी॒षामा सु॒त्राव्णे॑ सुम॒तिमा॑वृणा॒नः।  
-इ॒ममि॑न्द्र॒ प्रति॑ ह॒व्यं गृ॒भाय॑ स॒त्याः स॑न्तु॒ यज॑मानस्य॒ कामाः॑ ॥
+अंहोमु᳓चे प्र᳓ भरे मनीषा᳓म् आ᳓ सुत्रा᳓व्णे सुमति᳓म् आवृणानः᳓ ।  
+इम᳓म् इन्द्र प्र᳓ति हव्यं᳓ गृभा᳓य सत्याः᳓ सन्तु य᳓जमानस्य का᳓माः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

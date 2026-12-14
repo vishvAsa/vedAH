@@ -23,10 +23,10 @@ by Hillebrandt, *Ved. Mythol.* i. 491.⌋
 Worship with sacrificial gift King Yama, Vivasvan's son who gathers men together, Yama who was the first to die of mortals, the first who travelled to the world before us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो म॒मार॑प्रथ॒मो मर्त्या॑नां॒ यः प्रे॒याय॑ प्रथ॒मो लो॒कमे॒तम्।  
-वै॑वस्व॒तं सं॒गम॑नं॒जना॑नां य॒मं राजा॑नं ह॒विषा॑ सपर्यत ॥
+यो᳓ ममा᳓र प्रथमो᳓ म᳓र्त्यानां यः᳓ प्रेया᳓य प्रथमो᳓ लोक᳓म् एत᳓म् ।  
+वैवस्वतं᳓ संग᳓मनं ज᳓नानां यमं᳓ रा᳓जानं हवि᳓षा सपर्यत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

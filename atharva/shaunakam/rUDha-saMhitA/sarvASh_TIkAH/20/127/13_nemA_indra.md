@@ -8,10 +8,10 @@ title = "१३ नेमा इन्द्र"
 O Indra, let these cows be safe, their master free from injury. Let not the hostile-hearted or the robber have control of them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नेमा इ॑न्द्र॒ गावो॑ रिष॒न्मो आ॒सां गोप॑ रीरिषत्।  
-मासा॑म॒मित्र॒युर्ज॑न॒ इन्द्र॒ मा स्ते॒न ई॑शत ॥
+ने᳓मा᳓ इन्द्र गा᳓वो रिषन् मो᳓ आसां᳓ गो᳓प रीरिषत् ।  
+मा᳓साम् अमि᳓त्रयु᳓र्जन इ᳓न्द्र मा᳓ स्तेन᳓ ईशत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

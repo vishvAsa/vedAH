@@ -20,9 +20,9 @@ we must read *prati-ā́śrāvayati evá*. ⌊A hyphen is missing after the
 He (the door-keeper) pronounces the sacrificial formula in his answer to what he hears.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प्र॑तिशृ॒णोति॑ प्र॒त्याश्रा॑वयत्ये॒व तत् ॥
+य᳓त् प्रतिशृणो᳓ति प्रत्या᳓श्रावयत्य् एव᳓ त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

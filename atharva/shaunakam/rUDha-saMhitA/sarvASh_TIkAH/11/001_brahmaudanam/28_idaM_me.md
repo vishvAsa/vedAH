@@ -30,10 +30,10 @@ rice-dish and reads *upa-* for *apa-*⌋).
 Here is my gold, a light immortal: ripened grain from the field this Cow of Plenty give me! This wealth I place among the Brahmans, making a path that leads to heaven among the Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं मे॒ ज्योति॑र॒मृतं॒ हिर॑ण्यं प॒क्वं क्षेत्रा॑त्काम॒दुघा॑ म ए॒षा।  
-इ॒दं धनं॒ नि द॑धे ब्राह्म॒णेषु॑ कृ॒ण्वे पन्थां॑ पि॒तृषु॒ यः स्व॒र्गः ॥
+इदं᳓ मे ज्यो᳓तिर् अमृ᳓तं हि᳓रण्यं पक्वं᳓ क्षे᳓त्रात् कामदु᳓घा म एषा᳓ ।  
+इदं᳓ ध᳓नं नि᳓ दधे ब्राह्मणे᳓षु कृण्वे᳓ प᳓न्थां पितृ᳓षु यः᳓ स्वर्गः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

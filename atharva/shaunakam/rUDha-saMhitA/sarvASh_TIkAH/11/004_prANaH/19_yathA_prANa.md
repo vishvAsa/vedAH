@@ -20,10 +20,10 @@ Ppp. has for **d** *yas tvā śuśrāva śuśruvaḥ;* and the comm. also reads
 As all these living creatures are thy tributaries, Prana, so Shall they bring tribute unto him who hears thee with attentive ears.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ प्राण बलि॒हृत॒स्तुभ्यं॒ सर्वाः॑ प्र॒जा इ॒माः।  
-ए॒वा तस्मै॑ ब॒लिं ह॑रा॒न्यस्त्वा॑ शृ॒णव॑त्सुश्रवः ॥
+य᳓था प्राण बलिहृ᳓तस् तु᳓भ्यं स᳓र्वाः प्रजा᳓ इमाः᳓ ।  
+एवा᳓ त᳓स्मै बलिं᳓ हरान् य᳓स् त्वा शृण᳓वत् सुश्रवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

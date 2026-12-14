@@ -19,10 +19,10 @@ vocative, in **a**; both texts emend to *śát-*.
 Handless be these our enemies! We enervate their languid limbs. So let us part among ourselves, in hundreds, Indra! all their wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्ह॑स्ताः सन्तु॒ शत्र॒वोऽङ्गै॑षां म्लापयामसि।  
-अथै॑षामिन्द्र॒ वेदां॑सि शत॒शो वि भ॑जामहै ॥
+नि᳓र्हस्ताः सन्तु श᳓त्रवो᳓ ऽङ्गैषां म्लापयामसि ।  
+अ᳓थैषाम् इन्द्र वे᳓दांसि शतशो᳓ वि᳓ भजामहै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

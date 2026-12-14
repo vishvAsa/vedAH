@@ -19,9 +19,9 @@ This is vs. 14 over again, with two more items prefixed.
 य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥२२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ च॒ तप॑श्च की॒र्तिश्च॒ यश॑श्चाम्भश्च॒ नभ॑श्च ब्राह्मणवर्च॒सं चान्नं॑ चा॒न्नाद्यं॑ च ॥
+ब्र᳓ह्म च त᳓पश् च कीर्ति᳓श् च य᳓शश् चाम्भश् च न᳓भश् च ब्राह्मणवर्चसं᳓ चा᳓न्नं चान्ना᳓द्यं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

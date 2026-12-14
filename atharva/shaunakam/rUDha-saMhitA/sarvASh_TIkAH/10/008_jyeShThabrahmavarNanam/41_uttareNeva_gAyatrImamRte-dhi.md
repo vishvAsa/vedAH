@@ -20,10 +20,10 @@ obscure to let us choose between them.
 Over the Gayatri, above the immortal world he strode away. Those who by Song discovered Song--where did the Unborn see that thing?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त॑रेणेव गाय॒त्रीम॒मृतेऽधि॒ वि च॑क्रमे।  
-साम्ना॒ ये साम॑ संवि॒दुर॒जस्तद्द॑दृशे॒ क्व᳡ ॥
+उ᳓त्तरेणेव गयत्री᳓म् अमृ᳓ते᳓ ऽधि वि᳓ चक्रमे ।  
+सा᳓म्ना ये᳓ सा᳓म संविदु᳓र् अज᳓स् त᳓द् ददृशे क्व᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

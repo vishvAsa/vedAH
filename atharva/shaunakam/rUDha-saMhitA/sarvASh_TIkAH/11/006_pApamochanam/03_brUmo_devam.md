@@ -19,10 +19,10 @@ MS. has nearly the same verse in ii. 7. 13, but with **a** like our 2
 We call on Savitar the God, on Pushan the establisher, Tvashtar the foremost we address: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रू॒मो दे॒वं स॑वि॒तारं॑ धा॒तार॑मु॒त पू॒षण॑म्।  
-त्वष्टा॑रमग्रि॒यं ब्रू॑म॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ब्रूमो᳓ देवं᳓ सविता᳓रं धाता᳓रम् उत᳓ पूष᳓णम् ।  
+त्व᳓ष्टारम् अग्रियं᳓ ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

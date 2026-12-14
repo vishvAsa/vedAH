@@ -20,10 +20,10 @@ meeting death.'
 The man who knows his fuel laid in order by the Kshatriya Sets not his foot upon the steep declivity that leads to Death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑स्य स॒मिधं॒ वेद॑ क्ष॒त्रिये॑ण स॒माहि॑ताम्।  
-नाभि॑ह्वा॒रे प॒दं नि द॑धाति॒ स मृ॒त्यवे॑ ॥
+यो᳓ अस्य समि᳓धं वे᳓द क्षत्रि᳓येण समा᳓हिताम् ।  
+ना᳓भिह्वारे᳓ पदं᳓ नि᳓ दधाति स᳓ मृत्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

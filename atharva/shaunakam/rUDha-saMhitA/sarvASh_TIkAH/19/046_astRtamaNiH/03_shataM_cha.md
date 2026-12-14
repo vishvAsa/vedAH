@@ -37,10 +37,10 @@ good *pan̄kti*, as defined by the Anukr.
 Indra hath lent the power of sight, and vital breath and strength to this. Whom even a hundred combatants, striking, have failed to over- come. Invincible, let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं च॑ न प्र॒हर॑न्तो नि॒घ्नन्तो॒ न त॑स्ति॒रे।  
-तस्मि॒न्निन्द्रः॒ पर्य॑दत्त॒ चक्षुः॑ प्रा॒णमथो॒ बल॒मस्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+शतं᳓ च न प्रह᳓रन्तो निघ्न᳓न्तो न᳓ तस्तिरे᳓ ।  
+त᳓स्मिन्न् इ᳓न्द्रः प᳓र्य् अदत्त च᳓क्षुः प्राण᳓म् अ᳓थो ब᳓लम् अ᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ love, which are to be expelled from some woman's heart.
 To heaven, as 'twere, have soared this man's two vultures, staggering, dusky hued. The Parcher and the Drier-up, the pair who parch and dry his heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑स्य श्या॒वौ वि॑थु॒रौ गृध्रौ॒ द्यामि॑व पेततुः।  
-उ॑च्छोचनप्रशोच॒नाव॒स्योच्छोच॑नौ हृ॒दः ॥
+उ᳓द् अस्य श्यावौ᳓ विथुरौ᳓ गृ᳓ध्रौ द्या᳓म् इव पेततुः ।  
+उच्छोचनप्रशोचन᳓व् अस्यो᳓च्छो᳓चनौ हृदः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

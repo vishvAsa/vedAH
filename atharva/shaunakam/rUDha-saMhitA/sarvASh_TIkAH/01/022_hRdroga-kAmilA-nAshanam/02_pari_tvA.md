@@ -22,10 +22,10 @@ Ppp. has a different second half-verse: *yathā tvam arapā 'so atho
 यथा॒यम॑र॒पा अस॒दथो॒ अह॑रितो॒ भुव॑त्॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ त्वा॒ रोहि॑तै॒र्वर्णै॑र्दीर्घायु॒त्वाय॑ दध्मसि।  
-यथा॒यम॑र॒पा अस॒दथो॒ अह॑रितो॒ भुव॑त् ॥
+प᳓रि त्वा रो᳓हितैर् व᳓र्णैर् दीर्घायुत्वा᳓य दध्मसि ।  
+य᳓थाय᳓म् अरपा᳓ अ᳓सद् अ᳓थो अ᳓हरितो भु᳓वत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

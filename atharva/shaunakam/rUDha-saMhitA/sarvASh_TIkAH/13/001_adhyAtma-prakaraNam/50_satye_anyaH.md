@@ -19,10 +19,10 @@ adds another pāda: *satye adbhis samāhitaḥ*.
 One is deposited in Truth, one kindled in the waters: both Agnis of Rohita who found the light are set aflame with prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒त्ये अ॒न्यः स॒माहि॑तो॒ऽप्स्व१॒॑न्यः समि॑ध्यते।  
-ब्रह्मे॑द्धाव॒ग्नी ई॑जाते॒ रोहि॑तस्य स्व॒र्विदः॑ ॥
+सत्ये᳓ अन्यः᳓ समा᳓हितो ऽप्स्व् अ᳙१न्यः᳓ स᳓म् इध्यते ।  
+ब्र᳓ह्मेद्धाव् अग्नी᳓ ईजाते रो᳓हितस्य स्वर्वि᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

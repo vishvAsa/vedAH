@@ -38,10 +38,10 @@ by the Ppp. *sūtre.*⌋
 What magic they have wrought for thee in dish unbaked or burnt dark-red, What they have wrought in flesh undressed,--conquer the sorcerers therewith.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुरा॒मे पात्रे॒ यां च॒क्रुर्नी॑ललोहि॒ते।  
-आ॒मे मां॒से कृ॒त्यां यां च॒क्रुस्तया॑ कृत्या॒कृतो॑ जहि ॥
+यां᳓ ते चक्रु᳓र् आमे᳓ पा᳓त्रे यां᳓ चक्रु᳓र् नीललोहिते᳓ ।  
+आमे᳓ मांसे᳓ कृत्यां᳓ यां᳓ चक्रु᳓स् त᳓या कृत्याकृ᳓तो जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

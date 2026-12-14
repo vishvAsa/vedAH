@@ -20,10 +20,10 @@ or 'herewith' i.e. 'with this spell'?⌋
 The shaft that Rudra hath shot forth against thy members and thy heart, Here do we draw from thee to-day, and turn it hence to every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ रु॒द्र इषु॒मास्य॒दङ्गे॑भ्यो॒ हृद॑याय च।  
-इ॒दं ताम॒द्य त्वद्व॒यं विषू॑चीं॒ वि वृ॑हामसि ॥
+यां᳓ ते रुद्र᳓ इ᳓षुम् आ᳓स्यद् अ᳓ङ्गेभ्यो हृ᳓दयाय च ।  
+इदं᳓ ता᳓म् अद्य᳓ त्व᳓द् वयं᳓ वि᳓षूचीं वि᳓ वृहामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

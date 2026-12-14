@@ -22,10 +22,10 @@ Ppp. reads for **b** *vasujid gojit saṁdhanājiti*, and in **c**
 Rohita, conqueror of cows and riches and gathered spoil, is heaven's and earth's upholder. Over earth's greatness would I tell my kinship with thee who hast a thousand births and seven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहि॑ते॒ द्यावा॑पृथि॒वी अधि॑ श्रि॒ते व॑सु॒जिति॑ गो॒जिति॑ संधना॒जिति॑।  
-स॒हस्रं॒ यस्य॒ जनि॑मानि स॒प्त च॑ वो॒चेयं॑ ते॒ नाभिं॒ भुव॑न॒स्याधि॑ म॒ज्मनि॑ ॥
+रो᳓हिते द्या᳓वापृथिवी᳓ अ᳓धि श्रिते᳓ वसुजि᳓ति गोजि᳓ति संधनाजि᳓ति ।  
+सह᳓स्रं य᳓स्य ज᳓निमानि सप्त᳓ च वोचे᳓यं ते ना᳓भिं भु᳓वनस्या᳓धि मज्म᳓नि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

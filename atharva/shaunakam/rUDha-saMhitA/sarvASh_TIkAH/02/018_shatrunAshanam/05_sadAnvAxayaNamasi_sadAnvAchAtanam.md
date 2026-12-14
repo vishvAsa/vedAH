@@ -18,9 +18,9 @@ Read in our edition *sadānvācā́t-*.
 Sadanvas' ruiner art thou, give me to drive Sadanvas off. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑दान्वा॒क्षय॑णमसि सदान्वा॒चात॑नं मे दाः॒ स्वाहा॑ ॥
+सदान्वाक्ष᳓यणम् असि सदान्वाचा᳓तनं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ from necessary or certain.
 Gentle be signs of coming change, and that which is and is not. done! Gentle be past and future, yea, let all be gracious unto us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शा॒न्तानि॑ पूर्वरू॒पाणि॑ शा॒न्तं नो॑ अस्तु कृताकृ॒तम्।  
-शा॒न्तं भू॒तं च॒ भव्यं॑ च॒ सर्व॑मे॒व शम॑स्तु नः ॥
+शान्ता᳓नि पूर्वरूपा᳓णि शान्तं᳓ नो अस्तु कृताकृत᳓म् ।  
+शान्तं᳓ भूतं᳓ च भ᳓व्यं च स᳓र्वम् एव᳓ श᳓म् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -31,10 +31,10 @@ accompany a certain *graha* in the building of the fire-altar.
 Dear unto all men, facing all directions, with hands and palms on every side extended, He, the sole God, engendering earth and heaven, beareth them with his wings and arms together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वि॒श्वच॑र्षणिरु॒त वि॒श्वतो॑मुखो॒ यो वि॒श्वत॑स्पाणिरु॒त वि॒श्वत॑स्पृथः।  
-सं बा॒हुभ्यां॑ भरति॒ सं पत॑त्त्रै॒र्द्यावा॑पृथि॒वी ज॒नय॑न्दे॒व एकः॑ ॥
+यो᳓ विश्व᳓चर्षणिर् उत᳓ विश्व᳓तोमुखो यो᳓ विश्व᳓तस्पाणिर् उत᳓ विश्व᳓तस्पृथः ।  
+सं᳓ बाहु᳓भ्यां भरति सं᳓ प᳓तत्रैर् द्या᳓वापृथिवी᳓ जन᳓यन् देव᳓ ए᳓कः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ of SPP's authorities⌋ reads *devās* at end of **a**, and treats *te* in
 Let the dressed offering and divine Ones serve thee: creep from. the fire again, own these as masters. Made pure with Soma rest within the Brahmans: let not thine eaters, Rishis' sons, be injured.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शृ॒तं त्वा॑ ह॒व्यमुप॑ सीदन्तु दै॒वा निः॒सृप्या॒ग्नेः पुन॑रेना॒न्प्र सी॑द।  
-सोमे॑न पू॒तो ज॒ठरे॑ सीद ब्र॒ह्मणा॑मार्षे॒यास्ते॒ मा रि॑षन्प्राशि॒तारः॑ ॥
+शृतं᳓ त्वा हव्य᳓म् उ᳓प सीदन्तु दैवा᳓ निःसृ᳓प्याग्नेः᳓ पु᳓नर् एनान् प्र᳓ सीद ।  
+सो᳓मेन पूतो᳓ जथ᳓रे सीद ब्रह्म᳓णाम् आर्षेया᳓स् ते मा᳓ रिषन् प्राशिता᳓रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

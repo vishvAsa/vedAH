@@ -27,12 +27,12 @@ it. ⌊Ppp. has *jayatāt saḥ:* presumably answering to the end of pāda
 In the third heaven above us stands the Asvattha tree, the seat of Gods: There is embodiment of life that dies not: thence was Kushtha born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्व॒त्थो दे॑व॒सद॑नस्तृ॒तीय॑स्यामि॒तो दि॒वि।  
-तत्रा॒मृत॑स्य॒ चक्ष॑णं॒ ततः॒ कुष्ठो॑ अजायत।  
-स कुष्ठो॑ वि॒श्वभे॑षजः सा॒कं सोमे॑न तिष्ठति।  
-त॒क्मानं॒ सर्वं॑ नाशय॒ सर्वा॑श्च यातुधा॒न्यः᳡ ॥
+अश्वत्थो᳓ देवस᳓दनस् तृती᳓यस्याम् इतो᳓ दिवि᳓ ।  
+त᳓त्रामृ᳓तस्य च᳓क्षणं त᳓तः कु᳓ष्ठो अजायत ।  
+स᳓ कु᳓ष्ठो विश्व᳓भेषजः साकं᳓ सो᳓मेन तिष्ठति ।  
+तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

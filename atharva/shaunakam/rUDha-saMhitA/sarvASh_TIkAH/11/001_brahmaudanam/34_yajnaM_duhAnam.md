@@ -28,10 +28,10 @@ awkward *ca*, his note, p. 139.⌋
 May we adore thee, Sacrifice that yieldeth an everlasting son, cow, home of treasures, Together with increasing store of riches, long life and immor- tality of children.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञं दुहा॑नं॒ सद॒मित्प्रपी॑नं॒ पुमां॑सं धे॒नुं सद॑नं रयी॒णाम्।  
-प्र॑जामृत॒त्वमु॒त दी॒र्घमायू॑ रा॒यश्च॒ पोषै॒रुप॑ त्वा सदेम ॥
+यज्ञं᳓ दु᳓हानं स᳓दम् इ᳓त् प्र᳓पीनं पु᳓मांसं धेनुं᳓ स᳓दनं रयीणा᳓म् ।  
+प्रजामृतत्व᳓म् उत᳓ दीर्घ᳓म् आ᳓यु राय᳓श् च पो᳓षैर् उ᳓प त्वा सदेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

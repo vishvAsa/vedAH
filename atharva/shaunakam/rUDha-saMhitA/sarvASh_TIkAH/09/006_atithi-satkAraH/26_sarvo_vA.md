@@ -23,9 +23,9 @@ out).
 All that man's sin whose food they do not eat remains unblot- ted out.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वो॒ वा ए॒षोऽज॒ग्धपा॑प्मा॒ यस्यान्नं॒ नाश्नन्ति॑ ॥
+स᳓र्वो वा᳓ एसो᳓ ऽजग्ध᳓पाप्मा य᳓स्या᳓न्नम् ना᳓श्न᳓न्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -27,10 +27,10 @@ Most of our mss. accent *svā̀n* in **c**.
 Snatching away the vertebra, while with her thought she seeks her son, Her husband, brother, kin, when one, Arbudi! hath been pierc- ed by thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒कर्ष॑न्ती क॒रूक॑रं॒ मन॑सा पु॒त्रमि॒च्छन्ती॑।  
-पतिं॒ भ्रात॑र॒मात्स्वान्र॑दि॒ते अ॑र्बुदे॒ तव॑ ॥
+संक᳓र्षन्ती करू᳓करं म᳓नसा पुत्र᳓म् इछ᳓न्ती ।  
+प᳓तिं भ्रा᳓तरम् आ᳓त् स्वा᳓न् रदिते᳓ अर्बुदे त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

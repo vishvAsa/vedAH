@@ -8,10 +8,10 @@ title = "१० परिवृक्ता च"
 The favourite wife neglected, and the man who safely shuns the fight, A sluggish horse whom none may guide, these things are order- ed in the rules.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑वृ॒क्ता च॒ महि॑षी स्व॒स्त्या᳡ च यु॒धिंग॒मः।  
-अना॑शु॒रश्चाया॒मी तो॒ता कल्पे॑षु सं॒मिता॑ ॥
+प᳓रिवृक्ता᳓ च म᳓हिषी स्वस्त्या᳙ च युधिं᳓ गमः᳓ ।  
+अ᳓नाशुर᳓श्चा᳓यामी᳓ तोता᳓ क᳓ल्पेषु संमि᳓ता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

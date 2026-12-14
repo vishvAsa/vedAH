@@ -18,10 +18,10 @@ spotted, the swarthy, the black herbs—all \[of them\] do we address
 The tawny-coloured, and the pale, the variegated and the red, The dusky-tinted, and the black,--all Plants we summon hither- ward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ब॒भ्रवो॒ याश्च॑ शु॒क्रा रोहि॑णीरु॒त पृश्न॑यः।  
-असि॑क्नीः कृ॒ष्णा ओष॑धीः॒ सर्वा॑ अ॒च्छाव॑दामसि ॥
+या᳓ बभ्र᳓वो या᳓श् च शुक्रा᳓ रो᳓हिणीर् उत᳓ पृ᳓श्नयः ।  
+अ᳓सिक्नीः कृष्णा᳓ ओ᳓षधीः स᳓र्वा अछा᳓वदामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

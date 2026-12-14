@@ -23,10 +23,10 @@ the second, and *vardhayatas* for *dhārayatam* in **b**; also *aho* for
 Confirm the princely power in him, Agni and Soma! grant him wealth. In all the circuit of his rule make him yet higher for your friend.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै क्ष॒त्रम॑ग्नीषोमाव॒स्मै धा॑रयतं र॒यिम्।  
-इ॒मं रा॒ष्ट्रस्या॑भीव॒र्गे कृ॑णु॒तं यु॒ज उत्त॑रम् ॥
+अस्मै᳓ क्षत्र᳓म् अग्नीषोमाव् अस्मै᳓ धारयतं रयि᳓म् ।  
+इमं᳓ राष्ट्र᳓स्याभीवर्गे᳓ कृणुत᳓म् युज᳓ उ᳓त्तरम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

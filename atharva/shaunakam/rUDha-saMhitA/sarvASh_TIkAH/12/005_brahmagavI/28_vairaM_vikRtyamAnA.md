@@ -21,9 +21,9 @@ emendation, might possibly be intended here.
 Hostility when being cut to pieces, woe to children when the portions are distributed,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वैरं॑ विकृ॒त्यमा॑ना॒ पौत्रा॑द्यं विभा॒ज्यमा॑ना ॥
+वै᳓रं विकृत्य᳓माना पौ᳓त्राद्यं विभाज्य᳓माना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

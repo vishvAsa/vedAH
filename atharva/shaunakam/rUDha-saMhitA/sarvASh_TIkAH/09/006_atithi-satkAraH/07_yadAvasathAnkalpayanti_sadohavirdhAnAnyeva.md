@@ -17,9 +17,9 @@ oblation-holders (*havirdhā́na*).
 When they arrange dwelling-rooms they arrange the sacred chamber and the shed for housing the Soma cars.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑वस॒थान्क॒ल्पय॑न्ति सदोहविर्धा॒नान्ये॒व तत्क॑ल्पयन्ति ॥
+य᳓द् आवसथा᳓न् कल्प᳓यन्ति सदोहविर्धाना᳓न्य् एव᳓ त᳓त् कल्पयन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

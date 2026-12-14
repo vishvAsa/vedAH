@@ -26,10 +26,10 @@ and 838.⌋
 From the consumptive man I pluck Decline as 'twere a severed part. I cut the bond that fetters him, even as a root of cucumber.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्ब॒लासं॑ बला॒सिनः॑ क्षि॒णोमि॑ मुष्क॒रं य॑था।  
-छि॒नद्म्य॑स्य॒ बन्ध॑नं॒ मूल॑मुर्वा॒र्वा इ॑व ॥
+नि᳓र् बला᳓सं बलासि᳓नः क्षिणो᳓मि मुष्करं᳓ यथा ।  
+छिन᳓द्म्य् अस्य ब᳓न्धनं मू᳓लम् उर्वार्वा᳓ इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

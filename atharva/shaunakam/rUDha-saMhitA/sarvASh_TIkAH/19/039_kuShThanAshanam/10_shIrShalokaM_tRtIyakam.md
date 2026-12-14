@@ -30,10 +30,10 @@ instead *sadantī*.
 O thou who hast all-reaching might drive away Fever, drive it down, racking Fever, tertian, continual, lasting for a year.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शी॑र्षलो॒कं तृती॑यकं सद॒न्दिर्यश्च॑ हाय॒नः।  
-त॒क्मानं॑ विश्वधावीर्याध॒राञ्चं॒ परा॑ सुव ॥
+शीर्षशोकं᳓ तृ᳓तीयकं सदंदि᳓र् य᳓श् च हायनः᳓ ।  
+तक्मा᳓नं विश्वधावीर्याधरा᳓ञ्चं प᳓रा सुव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

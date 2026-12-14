@@ -29,10 +29,10 @@ redundant syllable in **a**.
 Whatever evil I have done within this last triennium, From all that woe and misery let the waters shield and guard me well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑र्वा॒चीनं॑ त्रैहाय॒णादनृ॑तं॒ किं चो॑दि॒म।  
-आपो॑ मा॒ तस्मा॒त्सर्व॑स्माद्दुरि॒तात्पा॒न्त्वंह॑सः ॥
+य᳓द् अर्वाची᳓नं त्रैहायणा᳓द् अ᳓नृतं किं᳓ चोदिम᳓ ।  
+आ᳓पो मा त᳓स्मात् स᳓र्वस्माद् दुरिता᳓त् पान्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

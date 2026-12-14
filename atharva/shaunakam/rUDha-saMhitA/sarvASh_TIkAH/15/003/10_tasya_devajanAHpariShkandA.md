@@ -21,9 +21,9 @@ his authorities.⌋
 The hosts of Gods were his attendants, solemn vows his messengers, and all creatures his worshippers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॑ देवज॒नाःप॑रिष्क॒न्दा आस॑न्त्संक॒ल्पाः प्र॑हा॒य्या॒३॒॑ विश्वा॑नि भू॒तान्यु॑प॒सदः॑ ॥
+त᳓स्य देवजनाः᳓ परिष्कन्दा᳓ आ᳓सन्त् संकल्पाः᳓ प्रहाय्या᳙३ वि᳓श्वानि भूता᳓न्य् उपस᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

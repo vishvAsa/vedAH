@@ -26,10 +26,10 @@ the Vulgate as they stand in Ppp. seems therefore to be as follows: 3
 On whom the men of old before us battled, on whom the Gods attacked the hostile demons, The varied home of bird, and kine and horses, this Prithivi vouchsafe us luck and splendour!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॒ पूर्वे॑ पूर्वज॒ना वि॑चक्रि॒रे यस्यां॑ दे॒वा असु॑रान॒भ्यव॑र्तयन्।  
-गवा॒मश्वा॑नां॒ वय॑सश्च वि॒ष्ठा भगं॒ वर्चः॑ पृथि॒वी नो॑ दधातु ॥
+य᳓स्यां पू᳓र्वे पूर्वजना᳓ विचक्रिरे᳓ य᳓स्यां देवा᳓ अ᳓सुरान् अभ्य᳓वर्तयन् ।  
+ग᳓वाम् अ᳓श्वानां व᳓यसश् च विष्ठा᳓ भ᳓गं व᳓र्चः पृथिवी᳓ नो दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ The verse corresponds, without variant, to RV. x. 85. 14 **a, b** and 15
 When on your three-wheeled chariot, O ye Asvins, ye came as suitors unto Surya's bridal, Where was one chariot-wheel of yours? Where stood ye for the sire's command?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑श्विनापृ॒च्छमा॑ना॒वया॑तं त्रिच॒क्रेण॑ वह॒तुं सू॒र्यायाः॑।  
-क्वैकं॑ च॒क्रंवा॑मासी॒त्क्व᳡ दे॒ष्ट्राय॑ तस्थथुः ॥
+य᳓द् अश्विना पृछ᳓मानाव् अ᳓यातं त्रिचक्रे᳓ण वहतुं᳓ सूर्या᳓याः ।  
+क्वै᳓कं चक्रं᳓ वाम् आसीत् क्व᳙ देष्ट्रा᳓य तस्थथुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

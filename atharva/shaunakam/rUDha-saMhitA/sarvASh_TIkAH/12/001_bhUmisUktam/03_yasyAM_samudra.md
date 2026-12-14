@@ -24,10 +24,10 @@ giving our 3 **c, d** as second half of vs. 5, with the easier reading
 In whom the sea, and Sindhu, and the waters, in whom our food and corn-lands had their being, In whom this all that breathes and moves is active, this Earth. assign us foremost rank and station!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॑ समु॒द्र उ॒त सिन्धु॒रापो॒ यस्या॒मन्नं॑ कृ॒ष्टयः॑ संबभू॒वुः।  
-यस्या॑मि॒दं जिन्व॑ति प्रा॒णदेज॒त्सा नो॒ भूमिः॑ पूर्व॒पेये॑ दधातु ॥
+य᳓स्यां समुद्र᳓ उत᳓ सि᳓न्धुर् आ᳓पो य᳓स्याम् अ᳓न्नं कृष्ट᳓यः संबभूवुः᳓ ।  
+य᳓स्याम् इदं᳓ जि᳓न्वति प्राण᳓द् ए᳓जत् सा᳓ नो भू᳓मिः पूर्वपे᳓ये दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

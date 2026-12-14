@@ -19,9 +19,9 @@ end. For the summation of *avasānarcas* (112), see p. 771, near end.⌋
 Faith Sacrifice, the world, food and nourishment approach him who possesses this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐनं॑ श्र॒द्धाग॑च्छ॒त्यैनं॑ य॒ज्ञो ग॑च्छ॒त्यैनं॑ लो॒को ग॑च्छ॒त्यैन॒मन्नं॑ गच्छ॒त्यैन॑म॒न्नाद्यं॑गच्छति॒ य ए॒वं वेद॑ ॥
+ऐ᳓नं श्रद्धा᳓ गछत्य् ऐ᳓नं यज्ञो᳓ गछत्य् ऐ᳓नं लोको᳓ गछत्य् ऐ᳓नम् अ᳓न्नं गछत्य् ऐ᳓नम् अन्ना᳓द्यं गछति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

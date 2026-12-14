@@ -23,10 +23,10 @@ to the other two fires.
 When, angered that a man hath died, we in our wrath have banished thee, That deed is easily set right through thee: we kindle thee again.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्त्वा॑ क्रु॒द्धाः प्र॑च॒क्रुर्म॒न्युना॒ पुरु॑षे मृ॒ते।  
-सु॒कल्प॑मग्ने॒ तत्त्वया॒ पुन॒स्त्वोद्दी॑पयामसि ॥
+य᳓त् त्वा क्रुद्धाः᳓ प्रचक्रु᳓र् मन्यु᳓ना पु᳓रुषे मृते᳓ ।  
+सुक᳓ल्पम् अग्ने त᳓त् त्व᳓या पु᳓नस् त्वो᳓द् दीपयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -47,10 +47,10 @@ We think of the ordinances of Vāyu and Savitṛ, [ye] who sustain that which ha
 who have become the two overlords of all: release us from transgression.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒योः स॑वि॒तुर्वि॒दथा॑नि मन्महे॒ यावा॑त्म॒न्वद्वि॒शथो॒ यौ च॒ रक्ष॑थः।  
-यौ विश्व॑स्य परि॒भू ब॑भू॒वथु॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+वायोः᳓ सवितु᳓र् विद᳓थानि मन्महे या᳓व् आत्मन्व᳓द् विश᳓थो यौ᳓ च र᳓क्षथः ।  
+यौ᳓ वि᳓श्वस्य परिभू᳓ बभूव᳓थुस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

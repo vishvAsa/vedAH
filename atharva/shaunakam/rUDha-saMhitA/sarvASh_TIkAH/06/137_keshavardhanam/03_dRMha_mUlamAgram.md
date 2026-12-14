@@ -18,10 +18,10 @@ herb; let the black hairs grow out of thy head like reeds.
 Strengthen the roots, prolong the points, lengthen the middle part, O Plant. Let the black locks spring thick and strong and grow like reeds upon thy head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दृंह॒ मूल॒माग्रं॑ यच्छ॒ वि मध्यं॑ यामयौषधे।  
-केशा॑ न॒डा इ॑व वर्धन्तां शी॒र्ष्णस्ते॑ असि॒ताः परि॑ ॥
+दृं᳓ह मू᳓लम् आ᳓ग्रं यछ वि᳓ म᳓ध्यं यामयौषधे ।  
+के᳓शा नडा᳓ इव वर्धन्ताम् शीर्ष्ण᳓स् ते असिताः᳓ प᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

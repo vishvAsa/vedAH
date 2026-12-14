@@ -29,10 +29,10 @@ them objects to *juhomi.*
 The eye of sacrifice, source, and beginning--with voice, ear, spirit unto him I offer. To this our sacrifice wrought by Visvakarman may the Gods come gracious and kindly-hearted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञस्य॒ चक्षुः॒ प्रभृ॑ति॒र्मुखं॑ च वा॒चा श्रोत्रे॑ण॒ मन॑सा जुहोमि।  
-इ॒मं य॒ज्ञं वित॑तं वि॒श्वक॑र्म॒णा दे॒वा य॑न्तु सुमन॒स्यमा॑नाः ॥
+यज्ञ᳓स्य च᳓क्षुः प्र᳓भृतिर् मु᳓खं च वाचा᳓ श्रो᳓त्रेण म᳓नसा जुहोमि ।  
+इमं᳓ यज्ञं᳓ वि᳓ततं विश्व᳓कर्मणा᳓ देवा᳓ यन्तु सुमनस्य᳓मानाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

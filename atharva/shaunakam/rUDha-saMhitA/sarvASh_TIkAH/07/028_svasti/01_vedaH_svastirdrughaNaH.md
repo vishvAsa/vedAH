@@ -40,10 +40,10 @@ reads *paraśur vediṣ paraśu nas svasti*, and, in **d**, *havir idaṁ* for
 Blest be the Broom, may the Mace bring a blessing, and may the Altar and the Hatchet bless us. Worshipful Gods, may they accept this worship, lovers of sacri- fice, and sacrificers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वे॒दः स्व॒स्तिर्द्रु॑घ॒णः स्व॒स्तिः प॑र॒शुर्वेदिः॑ पर॒शुर्नः॑ स्व॒स्ति।  
-ह॑वि॒ष्कृतो॑ यज्ञिया य॒ज्ञका॑मास्ते दे॒वासो॑ य॒ज्ञमि॒मं जु॑षन्ताम् ॥
+वेदः᳓ स्वस्ति᳓र् द्रुघणः᳓ स्वस्तिः᳓ परशु᳓र् वे᳓दिः परशु᳓र् नः स्वस्ति᳓ ।  
+हविष्कृ᳓तो यज्ञिया यज्ञ᳓कामास् ते देवा᳓सो यज्ञ᳓म् इमं᳓ जुषन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

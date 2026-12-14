@@ -20,10 +20,10 @@ SPP. reads *kā́se*.
 Rapidly as the beams of light, the rays of Surya, fly away, So, Cough! fly rapidly away over the current of the sea!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सूर्य॑स्य र॒श्मयः॑ परा॒पत॑न्त्याशु॒मत्।  
-ए॒वा त्वं का॑से॒ प्र प॑त समु॒द्रस्यानु॑ विक्ष॒रम् ॥
+य᳓था सू᳓र्यस्य रश्म᳓यः पराप᳓तन्त्य् आशुम᳓त् ।  
+एवा᳓ त्वं᳓ कासे प्र᳓ पत समुद्र᳓स्या᳓नु विक्षर᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ The verse (11 + 12: 34 = 57) has one more syllable than a regular
 Indra, exalting thee with prayer, imploring, Rishis have sat them down in holy Session. Manifold are thy great deeds, thine, O Vishnu,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वामि॑न्द्र॒ब्रह्म॑णा व॒र्धय॑न्तः स॒त्त्रं नि षे॑दु॒रृष॑यो॒ नाध॑माना॒स्तवेद्वि॑ष्णोबहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहिपर॒मे व्यो᳡मन् ॥
+त्वा᳓म् इन्द्र ब्र᳓ह्मणा वर्ध᳓यन्तः सत्त्रं᳓ नि᳓ षेदुर् ऋ᳓षयो ना᳓धमानास् त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

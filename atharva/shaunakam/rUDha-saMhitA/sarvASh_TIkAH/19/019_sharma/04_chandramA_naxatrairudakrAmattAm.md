@@ -16,10 +16,10 @@ title = "०४ चन्द्रमा नक्षत्रैरुदक्
 Chandramas arose with the Constellation. To that fort, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒न्द्रमा॒ नक्ष॑त्रै॒रुद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+चन्द्र᳓मा न᳓क्षत्रैर् उ᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

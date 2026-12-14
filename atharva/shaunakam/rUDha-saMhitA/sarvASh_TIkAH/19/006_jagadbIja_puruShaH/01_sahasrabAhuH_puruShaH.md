@@ -27,10 +27,10 @@ have only 500 heads"! But even the AV. comm. glosses *sahasrākṣaḥ* by
 Purusha hath a thousand arms, a thousand eyes, a thousand feet. On every side pervading earth he fills a space ten fingers wide.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑बाहुः॒ पुरु॑षः सहस्रा॒क्षः स॒हस्र॑पात्।  
-स भूमिं॑ वि॒श्वतो॑ वृ॒त्वात्यति॑ष्ठद्दशाङ्गु॒लम् ॥
+सह᳓स्रबाहुः पु᳓रुषः सहस्राक्षः᳓ सह᳓स्रपात् ।  
+स᳓ भू᳓मिं विश्व᳓तो वृत्वा᳓त्य् अ᳓तिष्ठद् दशाङ्गुल᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

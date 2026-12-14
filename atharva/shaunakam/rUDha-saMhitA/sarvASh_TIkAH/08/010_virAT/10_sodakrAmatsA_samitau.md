@@ -16,9 +16,9 @@ title = "१० सोदक्रामत्सा समितौ"
 Thus did they cry to her:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा समि॑तौ॒ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓ स᳓मितौ न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

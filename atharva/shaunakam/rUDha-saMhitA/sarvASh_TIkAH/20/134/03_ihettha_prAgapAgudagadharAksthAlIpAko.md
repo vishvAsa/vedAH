@@ -8,9 +8,9 @@ title = "०३ इहेत्थ प्रागपागुदगधराक
 Here east and west and north and south the offering of rice clings on. The leaf of the Asvattha tree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हेत्थ प्रागपा॒गुद॑ग॒धरा॒क्स्थाली॑पाको॒ वि ली॑यते ॥
+इहे᳓त्थ᳓ प्रा᳓ग᳓पागु᳓दगध᳓राक् स्था᳓लीपाको वि᳓ लीयते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,9 +18,9 @@ Anukr.
 He who hath this knowledge eats food with Devotion as food-eater.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णान्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ॥
+ब्र᳓ह्मणान्नादे᳓ना᳓न्नम् अत्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

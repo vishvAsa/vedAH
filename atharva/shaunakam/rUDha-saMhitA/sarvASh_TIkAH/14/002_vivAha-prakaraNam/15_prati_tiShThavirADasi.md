@@ -21,10 +21,10 @@ is lost. The second half-verse appears again below as 21 **c, d**.
 Take thou thy stand, a Queen art thou, like Vishnu here, Sarasvati! O Sinivali, let her bear children, and live in Bhaga's grace.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रति॑ तिष्ठवि॒राड॑सि॒ विष्णु॑रिवे॒ह स॑रस्वति।  
-सिनी॑वालि॒ प्र जा॑यतां॒ भग॑स्यसुम॒ताव॑सत् ॥
+प्र᳓ति तिष्ठ विरा᳓ड् असि वि᳓ष्णुर् इवेह᳓ सरस्वति ।  
+सि᳓नीवालि प्र᳓ जायतां भ᳓गस्य सुमता᳓व् असत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

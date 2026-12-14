@@ -20,10 +20,10 @@ morsure.'⌋
 Honey-born, honey-dropping, rich in honey, honeysweet, this herb, Is medicine that heals the wound and kills the gnat that bites and stings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं वी॒रुन्मधु॑जाता मधु॒श्चुन्म॑धु॒ला म॒धूः।  
-सा विह्रु॑तस्य भेष॒ज्यथो॑ मशक॒जम्भ॑नी ॥
+इयं᳓ वीरु᳓न् म᳓धुजाता मधुश्चु᳓न् मधुला᳓ मधूः᳓ ।  
+सा᳓ वि᳓ह्रुतस्य भेषज्य् अ᳓थो मशकज᳓म्भनी ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

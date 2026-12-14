@@ -14,9 +14,9 @@ title = "०१ स ध्रुवान्दिशमनु"
 He went his way to the region of the nadir.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ध्रु॒वांदिश॒मनु॒ व्य᳡चलत् ॥
+स᳓ ध्रुवां᳓ दि᳓शम् अ᳓नु व्य् अ᳙चलत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

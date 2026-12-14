@@ -40,11 +40,11 @@ Agni seems to rest on Agni's chief function of "carrying"; cf. RV. x.
 Prajapati, supreme and sovran ruler, Indra by form and by his shoulder Agni, Came to Visvanara, came to all men's Bullock: he firmly forti- fied and held securely.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ रू॒पेणा॒ग्निर्वहे॑न प्र॒जाप॑तिः परमे॒ष्ठी वि॒राट्।  
-वि॒श्वान॑रे अक्रमत वैश्वान॒रे अ॑क्रमतान॒डुह्य॑क्रमत।  
-सोऽदृं॑हयत॒ सोऽधा॑रयत ॥
+इ᳓न्द्रो रूपे᳓णाग्नि᳓र् व᳓हेन प्रजा᳓पतिः परमेष्ठी᳓ विरा᳓ट् ।  
+विश्वा᳓नरे अक्रमत वैश्वानरे᳓ अक्रमतानदु᳓ह्य् अक्रमत ।  
+सो᳓ ऽदृंहयत सो᳓ ऽधारयत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

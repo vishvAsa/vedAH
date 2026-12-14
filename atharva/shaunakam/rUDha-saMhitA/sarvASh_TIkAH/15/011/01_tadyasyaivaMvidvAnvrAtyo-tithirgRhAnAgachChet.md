@@ -31,9 +31,9 @@ hitherto.
 Let him to whose house the Vratya who possesses this knowledge comes as a guest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्यस्यै॒वंवि॒द्वान्व्रात्योऽति॑थिर्गृ॒हाना॒गच्छे॑त् ॥
+त᳓द् य᳓स्यैवं᳓ विद्वा᳓न् व्रा᳓त्यो᳓ ऽतिथिर् गृहा᳓न् आग᳓छेत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

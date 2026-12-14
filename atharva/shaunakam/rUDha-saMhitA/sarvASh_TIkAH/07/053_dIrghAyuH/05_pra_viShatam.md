@@ -19,10 +19,10 @@ rather 'let this man, a treasury of old age' (so Henry).
 Enter him, both ye breaths, like two draught-oxen entering their stall. Let him, the treasure of old age, still wax in strength, uninjured,. here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र वि॑षतं प्राणापानावन॒ड्वाहा॑विव व्र॒जम्।  
-अ॒यं ज॑रि॒म्णः शे॑व॒धिररि॑ष्ट इ॒ह व॑र्धताम् ॥
+प्र᳓ विषतं प्राणापानाव् अनड्वा᳓हाव् इव व्रज᳓म् ।  
+अयं᳓ जरिम्नः᳓ शेवधि᳓र् अ᳓रिष्ट इह᳓ वर्धताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

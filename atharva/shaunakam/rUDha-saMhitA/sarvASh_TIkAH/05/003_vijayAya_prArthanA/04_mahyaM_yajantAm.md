@@ -21,10 +21,10 @@ our text except for ending with *mām iha*.
 For me let them present all mine oblations, and let my mind's intention be accomplished. May I be guiltless of the least transgression: may all the Gods come hither and protect me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मह्यं॑ यजन्तां॒ मम॒ यानी॒ष्टाकू॑तिः स॒त्या मन॑सो मे अस्तु।  
-एनो॒ मा नि गां॑ कत॒मच्च॑ना॒हं विश्वे॑ दे॒वा अ॒भि र॑क्षन्तु मे॒ह ॥
+म᳓ह्यं यजन्तां म᳓म या᳓नीष्टा᳓कूतिः सत्या᳓ म᳓नसो मे अस्तु ।  
+ए᳓नो मा᳓ नि᳓ गां कतम᳓च् चनाहं᳓ वि᳓श्वे देवा᳓ अभि᳓ रक्षन्तु मेह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

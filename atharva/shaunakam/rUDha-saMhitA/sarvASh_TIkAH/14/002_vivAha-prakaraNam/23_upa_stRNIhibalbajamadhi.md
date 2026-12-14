@@ -20,10 +20,10 @@ when the bride sits down on the nuptial bed.
 Over the ruddy-coloured skin strew thou the grass, the Balbuja. Let her, the mother of good sons, sit there and serve this Agni here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ स्तृणीहि॒बल्ब॑ज॒मधि॒ चर्म॑णि॒ रोहि॑ते।  
-तत्रो॑प॒विश्य॑ सुप्र॒जा इ॒मम॒ग्निं स॑पर्यतु॥
+उ᳓प स्तृणीहि ब᳓ल्बजम् अ᳓धि च᳓र्मणि रो᳓हिते ।  
+त᳓त्रोपवि᳓श्य सुप्रजा᳓ इम᳓म् अग्निं᳓ सपर्यतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

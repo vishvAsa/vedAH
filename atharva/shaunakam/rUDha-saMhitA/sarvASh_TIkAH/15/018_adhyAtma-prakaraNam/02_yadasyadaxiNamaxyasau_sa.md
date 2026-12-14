@@ -17,9 +17,9 @@ his left eye, that is yonder moon.
 The right eye is the Sun and the left eye is the Moon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑स्य॒दक्षि॑ण॒मक्ष्य॒सौ स आ॑दि॒त्यो यद॑स्य स॒व्यमक्ष्य॒सौ स च॒न्द्रमाः॑ ॥
+य᳓द् अस्य द᳓क्षिणम् अ᳓क्ष्य् असौ᳓ स᳓ आदित्यो᳓ य᳓द् अस्य सव्य᳓म् अ᳓क्ष्य् असौ᳓ स᳓ चन्द्र᳓माः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -33,10 +33,10 @@ VS. (xxxii. 8) and TA. (x. 1. 3) have the first half-verse: VS. reads in a paçy
 Vena beholds That Highest which lies hidden, wherein this All resumes one form and fashion. Thence Prisni milked all life that had existence: the hosts that know the light with songs extolled her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वे॒नस्तत्प॑श्यत्पर॒मं गुहा॒ यद्यत्र॒ विश्वं॒ भव॒त्येक॑रूपम्।  
-इ॒दं पृश्नि॑रदुह॒ज्जाय॑मानाः स्व॒र्विदो॑ अ॒भ्य॑नूषत॒ व्राः ॥
+वेन᳓स् त᳓त् पश्यत् परमं᳓ गु᳓हा य᳓द् य᳓त्र वि᳓श्वं भ᳓वत्य् ए᳓करूपम् ।  
+इदं᳓ पृ᳓श्निर् अदुहज् जा᳓यमानाः स्वर्वि᳓दो अभ्य् अ᳙नूषत व्राः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

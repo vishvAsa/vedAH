@@ -22,10 +22,10 @@ deficient.
 May Indra Maghavan give me name and glory. May Heaven and Earth, this couple, make me famous. May Savitar the deity make me honoured. Here may the man who gives the guerdon love me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒शसं॒ मेन्द्रो॑ म॒घवा॑न्कृणोतु य॒शसं॒ द्यावा॑पृथि॒वी उ॒भे इ॒मे।  
-य॒शसं॑ मा दे॒वः स॑वि॒ता कृ॑णोतु प्रि॒यो दा॒तुर्दक्षि॑णाया इ॒ह स्या॑म् ॥
+यश᳓सं मे᳓न्द्रो मघ᳓वान् कृणोतु यश᳓सं द्या᳓वापृथिवी᳓ उभे᳓ इमे᳓ ।  
+यश᳓सं मा देवः᳓ सविता᳓ कृणोतु प्रियो᳓ दातु᳓र् द᳓क्षिणाया इह᳓ स्याम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,10 +18,10 @@ Ppp. puts this verse after our 17.
 When, covered round about with gold, thou stoodest there, O Holy One, The ocean turned into a horse and mounted on thy back, O Cow,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भीवृ॑ता॒ हिर॑ण्येन॒ यद॑तिष्ठ ऋतावरि।  
-अश्वः॑ समु॒द्रो भू॒त्वाध्य॑स्कन्दद्वशे त्वा ॥
+अभी᳓वृता हि᳓रण्येन य᳓द् अतिष्ठ ऋतावरि ।  
+अ᳓श्वः समुद्रो᳓ भूत्वा᳓ध्य् अस्कन्दद् वशे त्वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

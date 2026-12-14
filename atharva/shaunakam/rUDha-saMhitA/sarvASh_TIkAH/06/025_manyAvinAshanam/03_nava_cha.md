@@ -20,10 +20,10 @@ every time in **a**, and combines *manyā ’bhi, grāivyā ’bhi, skandā
 Those nine-and-ninety which, combined, attack the shoulder round about, Let them all vanish hence away like plaguing insects' buzz and hum!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नव॑ च॒ या न॑व॒तिश्च॑ सं॒यन्ति॒ स्कन्ध्या॑ अ॒भि।  
-इ॒तस्ताः सर्वा॑ नश्यन्तु वा॒का अ॑प॒चिता॑मिव ॥
+न᳓व च या᳓ नवति᳓श् च संय᳓न्ति स्क᳓न्ध्या अभि᳓ ।  
+इत᳓स् ताः᳓ स᳓र्वा नश्यन्तु वाका᳓ अपचि᳓ताम् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

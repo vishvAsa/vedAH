@@ -23,10 +23,10 @@ notice of the deficiency of the first pāda.
 Best of the regions is indeed this western wherein the King and gracious Lord is Soma. Thither resort for rest, follow the pious. Then gain the laden chargers, O ye couple.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒तीची॑ दि॒शामि॒यमिद्वरं॒ यस्यां॒ सोमो॑ अधि॒पा मृ॑डि॒ता च॑।  
-तस्यां॑ श्रयेथां सु॒कृतः॑ सचेथा॒मधा॑ प॒क्वान्मि॑थुना॒ सं भ॑वाथः ॥
+प्रती᳓ची दिशा᳓म् इय᳓म् इ᳓द् व᳓रं य᳓स्यां सो᳓मो अधिपा᳓ मृडिता᳓ च ।  
+त᳓स्यां श्रयेथां सुकृ᳓तः सचेथाम् अ᳓धा पक्वा᳓न् मिथुना सं᳓ भवाथः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

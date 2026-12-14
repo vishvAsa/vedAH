@@ -23,10 +23,10 @@ by the Anukr.
 I cook the offering, I present oblation: only my wife attends the holy service. A youthful world, a son hath been begotten. Begin a life that brings success and triumph.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं प॑चाम्य॒हं द॑दामि॒ ममे॑दु॒ कर्म॑न्क॒रुणेऽधि॑ जा॒या।  
-कौमा॑रो लो॒को अ॑जनिष्ट पु॒त्रो३॒॑न्वार॑भेथां॒ वय॑ उत्त॒राव॑त् ॥
+अहं᳓ पचाम्य् अहं᳓ ददामि म᳓मेद् उ क᳓र्मन् करु᳓णे᳓ ऽधि जाया᳓ ।  
+कौ᳓मारो लोको᳓ अजनिष्ट पुत्रो᳙३ ऽन्वा᳓रभेथां व᳓य उत्तरा᳓वत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -26,10 +26,11 @@ reluctant to translate *haṅsa* by 'goose.'⌋
 Hansa, what time he rises up, leaves in the flood one foot un- moved. If he withdrew it there would be no more tomorrow or to-day, Never would there be night, no more would daylight shine or morning flush.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एकं॒ पादं॒ नोत्खि॑दति सलि॒लाद्धं॒स उ॒च्चर॑न्।  
-यद॒ङ्ग स तमु॑त्खि॒देन्नैवाद्य न श्वः स्या॑न्न रात्री॒ नाहः॑ स्या॒न्न व्यु᳡च्छेत्क॒दा च॒न ॥
+ए᳓कं पा᳓दं नो᳓त् खिदति सलिला᳓द् धंस᳓ उच्च᳓रन् ।  
+य᳓द् अङ्ग᳓ स᳓ त᳓म् उत्खिदे᳓न् नै᳓वा᳓द्य᳓ न᳓ श्वः᳓ स्यात् ।  
+न᳓ रा᳓त्री ना᳓हः स्यान् न᳓ व्य् उ᳙छेत् कदा᳓ चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

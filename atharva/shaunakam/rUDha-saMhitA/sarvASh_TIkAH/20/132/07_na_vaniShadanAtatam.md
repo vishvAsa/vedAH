@@ -8,9 +8,9 @@ title = "०७ न वनिषदनाततम्"
 He shall not gain it unspread out.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न व॑निष॒दना॑ततम् ॥
+न᳓ वनिषद᳓नाततम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

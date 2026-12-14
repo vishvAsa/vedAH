@@ -23,10 +23,10 @@ pādas; and **a** and **c** will pass if we resolve *naārī iyam* and
 She hath come home this dame come home to bless us: this her appointed world hath Dhatar shown her. So may Prajapati, and both the Asvins, Aryaman, Bhaga gladden her with offspring.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वानारी॒यमस्त॒माग॑न्नि॒मं धा॒ता लो॒कम॒स्यै दि॑देश।  
-ताम॑र्य॒मा भगो॑ अ॒श्विनो॒भाप्र॒जाप॑तिः प्र॒जया॑ वर्धयन्तु ॥
+शिवा᳓ ना᳓रीय᳓म् अ᳓स्तम् आ᳓गन्न् इमं᳓ धाता᳓ लोक᳓म् अस्यै᳓ दिदेश ।  
+ता᳓म् अर्यमा᳓ भ᳓गो अश्वि᳓नोभा᳓ प्रजा᳓पतिः प्रज᳓या वर्धयन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

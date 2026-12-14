@@ -33,10 +33,10 @@ that *kaśyapa* punningly suggests *paśyaka* 'seer,' and cites TA. i. 8.
 Thou art the sight of Kasyapa and of the hound who hath four eyes. Make the Pisacha manifest as Surya when he rides at noon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒श्यप॑स्य॒ चक्षु॑रसि शु॒न्याश्च॑ चतुर॒क्ष्याः।  
-वी॒ध्रे सूर्य॑मिव॒ सर्प॑न्तं॒ मा पि॑शा॒चं ति॒रस्क॑रः ॥
+कश्य᳓पस्य च᳓क्षुर् असि शुन्या᳓श् च चतुरक्ष्याः᳓ ।  
+वीध्रे᳓ सू᳓र्यम् इव स᳓र्पन्तं मा᳓ पिशाचं᳓ तिर᳓स् करः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

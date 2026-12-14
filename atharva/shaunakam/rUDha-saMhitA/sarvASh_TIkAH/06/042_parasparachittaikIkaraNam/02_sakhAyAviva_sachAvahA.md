@@ -21,10 +21,10 @@ manyuṁ nayāmasi* ⌊cf. MP. ii. 22. 2⌋ *sakhike ’va sacāvahāi*.
 Together let us walk as friends: thy wrathful feeling I remove. Beneath a heavy stone we cast thy wrath away and bury it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सखा॑याविव सचावहा॒ अव॑ म॒न्युं त॑नोमि ते।  
-अ॒धस्ते॒ अश्म॑नो म॒न्युमुपा॑स्यामसि॒ यो गु॒रुः ॥
+स᳓खायाव् इव सचावहा अ᳓व मन्युं᳓ तनोमि ते ।  
+अध᳓स् ते अ᳓श्मनो मन्यु᳓म् उ᳓पास्यामसि यो᳓ गुरुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

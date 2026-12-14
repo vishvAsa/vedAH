@@ -8,9 +8,9 @@ title = "१८ अदूहमित्यां पूषकम्"
 The biestings only have they milked:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदू॑हमि॒त्यां पूष॑कम् ॥
+अ᳓दूहमित्यां᳓ पू᳓षकम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

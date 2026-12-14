@@ -18,9 +18,9 @@ verses; but others with *varcas* and *tejas* as the gifts sought.
 Ear art thou, give me hearing! Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रोत्र॑मसि॒ श्रोत्रं॑ मे दाः॒ स्वाहा॑ ॥
+श्रो᳓त्रम् असि श्रो᳓त्रं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

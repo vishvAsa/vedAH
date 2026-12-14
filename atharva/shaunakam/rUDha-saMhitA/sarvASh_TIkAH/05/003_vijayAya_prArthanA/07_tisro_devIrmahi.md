@@ -26,10 +26,10 @@ jānātv asmāt*. The Anukr. ignores the extra syllable in **a**.
 Do ye three Goddesses give ample shelter and all success to us ourselves and children. Let us not lose our children or our bodies: let us not benefit the foe, King Soma!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तिस्रो॑ देवी॒र्महि॑ नः॒ शर्म॑ यच्छत प्र॒जायै॑ नस्त॒न्वे॒३॒॑ यच्च॑ पु॒ष्टम्।  
-मा हा॑स्महि प्र॒जया॒ मा त॒नूभि॒र्मा र॑धाम द्विष॒ते सो॑म राजन् ॥
+ति᳓स्रो देवीर् म᳓हि नः श᳓र्म यछत प्रजा᳓यै नस् तन्वे᳙३ य᳓च् च पुष्ट᳓म् ।  
+मा᳓ हास्महि प्रज᳓या मा᳓ तनू᳓भिर् मा᳓ रधाम द्विषते᳓ सोम राजन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -33,10 +33,10 @@ the matter as an essential element of the ritual, see Winternitz, p.
 In your due season, Parents! come together. Mother and sire be ye of future children. Embrace this woman like a happy lover. Raise ye up offspring here: increase your riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संपि॑तरा॒वृत्वि॑ये सृजेथां मा॒ता पि॒ता च॒ रेत॑सो भवाथः।  
-मर्य॑ इव॒ योषा॒मधि॑रोहयैनां प्र॒जां कृ॑ण्वाथामि॒ह पु॑ष्यतं र॒यिम् ॥
+सं᳓ पितराव् ऋ᳓त्विये सृजेथां माता᳓ पिता᳓ च रे᳓तसो भवाथः ।  
+म᳓र्य इव यो᳓षाम् अ᳓धि रोहयैनां प्रजां᳓ कृण्वाथाम् इह᳓ पुष्यतं रयि᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

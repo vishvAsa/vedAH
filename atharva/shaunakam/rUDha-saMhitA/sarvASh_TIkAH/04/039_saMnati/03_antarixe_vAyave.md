@@ -19,10 +19,10 @@ TS. has a corresponding passage, in the form as given above.
 Vayu in air hath had mine homage. May he bless me. As I have bowed me down to Vayu in the air, so let the Favour- ing Graces bow them down to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षे वा॒यवे॒ सम॑नम॒न्त्स आ॑र्ध्नोत्।  
-यथा॒न्तरि॑क्षे वा॒यवे॑ स॒मन॑मन्ने॒वा मह्यं॑ सं॒नमः॒ सं न॑मन्तु ॥
+अन्त᳓रिक्षे वाय᳓वे स᳓म् अनमन्त् स᳓ आर्ध्नोत् ।  
+य᳓थान्त᳓रिक्षे वाय᳓वे सम᳓नमन्न् एवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

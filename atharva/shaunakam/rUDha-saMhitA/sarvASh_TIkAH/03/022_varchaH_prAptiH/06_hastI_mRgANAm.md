@@ -25,10 +25,10 @@ elephant."
 Now hath the Elephant become chief of all pleasant beasts to ride. With his high fortune and his strength I grace and conscorate myself.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒स्ती मृ॒गाणां॑ सु॒षदा॑मति॒ष्ठावा॑न्ब॒भूव॒ हि।  
-तस्य॒ भगे॑न॒ वर्च॑सा॒भि षि॑ञ्चामि॒ माम॒हम् ॥
+हस्ती᳓ मृगा᳓णां सुष᳓दाम् अतिष्ठा᳓वान् बभू᳓व हि᳓ ।  
+त᳓स्य भ᳓गेन व᳓र्चसाभि᳓ षिञ्चामि मा᳓म् अह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

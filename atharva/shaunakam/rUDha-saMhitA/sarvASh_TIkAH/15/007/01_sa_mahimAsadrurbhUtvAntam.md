@@ -33,9 +33,9 @@ authorities.⌋^([\[1\]](#cite_note-1))
 He, having become moving majesty, went to the ends of the earth. He became the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स म॑हि॒मासद्रु॑र्भू॒त्वान्तं॑ पृथि॒व्या अ॑गच्छ॒त्स स॑मु॒द्रो᳡ऽभ॑वत् ॥
+स᳓ महिमा᳓ स᳓द्रुर् भूत्वा᳓न्तं पृथिव्या᳓ अगछत् स᳓ समुद्रो᳓ ऽभवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

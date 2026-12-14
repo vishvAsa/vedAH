@@ -22,10 +22,10 @@ and resolving *cāyitu-ā́*. *Divás p-* is prescribed by Prāt. ii. 68.
 The Asvins' Honey-whip was born from heaven and earth, from middle air, and ocean, and from fire and wind. All living creatures welcome it with joyful hearts, fraught with the store of Amrit it hath gathered up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वस्पृ॑थि॒व्या अ॒न्तरि॑क्षात्समु॒द्राद॒ग्नेर्वाता॑न्मधुक॒शा हि ज॒ज्ञे।  
-तां चा॑यि॒त्वामृतं॒ वसा॑नां हृ॒द्भिः प्र॒जाः प्रति॑ नन्दन्ति॒ सर्वाः॑ ॥
+दिव᳓स् पृथिव्या᳓ अन्त᳓रिक्षात् समुद्रा᳓द् अग्ने᳓र् वा᳓तान् मधुकशा᳓ हि᳓ जज्ञे᳓ ।  
+तां᳓ चायित्वा᳓मृ᳓तं व᳓सानां हृद्भिः᳓ प्रजाः᳓ प्र᳓ति नन्दन्ति स᳓र्वाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

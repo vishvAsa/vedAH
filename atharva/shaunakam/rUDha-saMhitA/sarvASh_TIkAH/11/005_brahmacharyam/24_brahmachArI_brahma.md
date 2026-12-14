@@ -24,10 +24,10 @@ therefore, 24 **a, b**, 26 **c, d**, 23, 24 **c, d**.⌋ The GB. cites
 The Brahmachari wields the radiant Brahma wherein all Gods are woven close together; Creating breath, inhaling and exhaling, voice, mind, and heart, Brahma and holy wisdom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मचा॒री ब्रह्म॒ भ्राज॑द्बिभर्ति॒ तस्मि॑न्दे॒वा अधि॒ विश्वे॑ स॒मोताः॑।  
-प्रा॑णापा॒नौ ज॒नय॒न्नाद्व्या॒नं वाचं॒ मनो॒ हृद॑यं॒ ब्रह्म॑ मे॒धाम् ॥
+ब्रह्मचारी᳓ ब्र᳓ह्म भ्रा᳓जद् बिभर्ति त᳓स्मिन् देवा᳓ अ᳓धि वि᳓श्वे समो᳓ताः ।  
+प्राणापानौ᳓ जन᳓यन्न् आ᳓द् व्यानं᳓ वा᳓चं म᳓नो हृ᳓दयं ब्र᳓ह्म मेधा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

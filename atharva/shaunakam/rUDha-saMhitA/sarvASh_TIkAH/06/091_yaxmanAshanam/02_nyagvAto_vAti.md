@@ -21,10 +21,10 @@ Anukr. ignores the deficiency of our text.
 Vita breathes downward from above, and downward Surya sends his heat: Downward is drawn the milch-cow's milk: so downward go thy malady!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न्य१॒॑ग्वातो॑ वाति॒ न्य᳡क्तपति॒ सूर्यः॑।  
-नी॒चीन॑म॒घ्न्या दु॑हे॒ न्य᳡ग्भवतु ते॒ रपः॑ ॥
+न्य᳙१ग् वा᳓तो वाति न्य᳙क् तपति सू᳓र्यः ।  
+नीची᳓नम् अघ्न्या᳓ दुहे न्य᳙ग् भवतु ते र᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

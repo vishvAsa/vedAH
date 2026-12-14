@@ -28,10 +28,10 @@ of streams.
 Gather your strength, my friends; the stream flows stony: acquit yourselves as men, and cross the river. Abandon here the powers that were malignant, and let us cross to powers exempt from sickness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्म॑न्वती रीयते॒ सं र॑भध्वं वी॒रय॑ध्वं॒ प्र त॑रता सखायः।  
-अत्रा॑ जहीत॒ ये अस॑न्दु॒रेवा॑ अनमी॒वानुत्त॑रेमाभि॒ वाजा॑न् ॥
+अ᳓श्मन्वती रीयते सं᳓ रभध्वं वीर᳓यध्वं प्र᳓ तरता सखायः ।  
+अ᳓त्रा जहीत ये᳓ अ᳓सन् दुरे᳓वा अनमीवा᳓न् उ᳓त् तरेमाभि वा᳓जान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

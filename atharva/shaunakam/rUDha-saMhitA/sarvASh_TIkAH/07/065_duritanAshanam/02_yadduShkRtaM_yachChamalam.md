@@ -21,10 +21,10 @@ obviously necessary correction. The comm. reads *tvayā*.
 Whatever evil we have done, whatever vile or sinful act, With thee, O Apamarga, who lookest all ways, we wipe it off.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दु॑ष्कृ॒तं यच्छम॑लं॒ यद्वा॑ चेरिम पा॒पया॑।  
-त्वया॒ तद्वि॑श्वतोमु॒खापा॑मा॒र्गाप॑ मृज्महे ॥
+य᳓द् दुष्कृतं᳓ य᳓च् छ᳓मलं य᳓द् वा चेरिम पाप᳓या ।  
+त्व᳓या त᳓द् विश्वतोमुखा᳓पामार्गा᳓प मृज्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

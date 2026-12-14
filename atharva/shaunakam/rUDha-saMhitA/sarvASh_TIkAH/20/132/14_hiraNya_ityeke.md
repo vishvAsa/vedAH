@@ -13,9 +13,9 @@ Golden is one of them, he said.
 These incantations are said to be the mysterious "prattle" of my ancient clansman aitasha: the aitasha pralApa whose magical meaning was misunderstood. In them, the reference to the golden camel is an element that links the AV tradition with the I-Ir border zone -- it is notable that the founder of the Iranian counter-religion was also known by the name of the golden camel.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑र॒ण्य इत्येके॑ अब्रवीत् ॥
+हिरण्य᳓ इ᳓त्ये᳓के अब्रवीत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

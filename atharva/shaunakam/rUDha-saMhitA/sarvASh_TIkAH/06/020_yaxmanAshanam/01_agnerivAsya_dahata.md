@@ -28,10 +28,10 @@ syllable in **a**. \*⌊The metrical difficulty is in the prior part of
 He goes away as 'twere from this fierce burning fire, inebriated and lamenting he departs. Let him, the lawless, seek another and not us. Worship be paid to Fever armed with fiery heat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेरि॒वास्य॒ दह॑त एति शु॒ष्मिण॑ उ॒तेव॑ म॒त्तो वि॒लप॒न्नपा॑यति।  
-अ॒न्यम॒स्मदि॑च्छतु॒ कं चि॑दव्र॒तस्तपु॑र्वधाय॒ नमो॑ अस्तु त॒क्मने॑ ॥
+अग्ने᳓र् इवा᳓स्य द᳓हत एति शुष्मि᳓ण उते᳓व मत्तो᳓ विल᳓पन्न् अ᳓पायति ।  
+अन्य᳓म् अस्म᳓द् इछतु कं᳓ चिद् अव्रत᳓स् त᳓पुर्वधाय न᳓मो अस्तु तक्म᳓ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -30,10 +30,10 @@ Anukr. says *saptabhir ūnā tu “vaśāḥ*," i.e. 'the cows\[-hymn\] is a
 If in his home one cooks the Cow, sacrificed or not sacrificed. Wronger of Gods and Brahmans' he departs, dishonest, from the world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ हु॒तां यद्यहु॑ताम॒मा च॒ पच॑ते व॒शाम्।  
-दे॒वान्त्सब्रा॑ह्मणानृ॒त्वा जि॒ह्मो लो॒कान्निरृ॑च्छति ॥
+य᳓दि हुतं᳓ य᳓द्य् अ᳓हुताम् अमा᳓ च प᳓चते वशा᳓म् ।  
+देवा᳓न्त् स᳓ब्राह्मणान् ऋत्वा᳓ जिह्मो᳓ लोका᳓न् नि᳓र् ऋछति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

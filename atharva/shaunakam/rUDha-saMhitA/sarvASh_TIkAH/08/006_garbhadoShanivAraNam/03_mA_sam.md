@@ -20,10 +20,10 @@ Ppp. reads *javam* instead of *bajam* in **d**. The comm. identifies
 Approach not, come not hitherward: creep not thou in-between her thighs. I set, to guard her, Baja, that which chases him of evil name.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा सं वृ॑तो॒ मोप॑ सृप ऊ॒रू माव॑ सृपोऽन्त॒रा।  
-कृ॒णोम्य॑स्यै भेष॒जं ब॒जं दु॑र्णाम॒चात॑नम् ॥
+मा᳓ सं᳓ वृतो मो᳓प सृप ऊरू᳓ मा᳓व सृपो ऽन्तरा᳓ ।  
+कृणो᳓म्य् अस्यै भेषजं᳓ बजं᳓ दुर्णामचा᳓तनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -44,10 +44,10 @@ be added that W's O. gives *-padīmáṁnvāítád*, and his Op. *ánu: āitát*
 Three paces hath the stake gone up, and followed her, the four- footed, with devout observance. He with the Syllable copies the praise-song; he thoroughly purifies at Order's centre.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीणि॑ प॒दानि॑रु॒पो अन्व॑रोह॒च्चतु॑ष्पदी॒मन्वे॑तद्व्र॒तेन॑।  
-अ॒क्षरे॑ण॒ प्रति॑ मिमीतेअ॒र्कमृ॒तस्य॒ नाभा॑व॒भि सं पु॑नाति ॥
+त्री᳓णि पदा᳓नि रुपो᳓ अ᳓न्व् अरोहच् च᳓तुष्पदीम् अ᳓न्व् एतद् व्रते᳓न ।  
+अक्ष᳓रेण प्र᳓ति मिमीते अर्क᳓म् ऋत᳓स्य ना᳓भाव् अभि᳓ सं᳓ पुनाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

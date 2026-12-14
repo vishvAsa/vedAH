@@ -36,10 +36,10 @@ three, of the pādas are *triṣṭubh*.
 Come hither, quickly come, thou milker of the kine; into the caldron pour milk of the radiant cow. Most precious Savitar hath looked upon the heaven. After Dawn's going-forth he sends his light abroad.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ द्रव॒ पय॑सा गोधुगो॒षमा घ॒र्मे सि॑ञ्च॒ पय॑ उ॒स्रिया॑याः।  
-वि नाक॑मख्यत्सवि॒ता वरे॑ण्योऽनुप्र॒याण॑मु॒षसो॒ वि रा॑जति ॥
+उ᳓प द्रव प᳓यसा गोधुग् ओष᳓म् आ᳓ घर्मे᳓ सिञ्च प᳓य उस्रि᳓यायाः ।  
+वि᳓ ना᳓कम् अख्यत् सविता᳓ व᳓रेण्यो ऽनुप्रया᳓णम् उष᳓सो वि᳓ राजति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

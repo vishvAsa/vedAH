@@ -29,10 +29,10 @@ of the excess of two syllables in **a**.
 Still conquering, banishing the curse, mighty, with thy reverted. bloom. Thee and all Plants have I invoked: Hence let it save us! was my prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑त्य॒जितं॑ शपथ॒याव॑नीं॒ सह॑मानां पुनःस॒राम्।  
-सर्वाः॒ सम॒ह्व्योष॑धीरि॒तो नः॑ पारया॒दिति॑ ॥
+सत्यजि᳓तं शपथया᳓वनीं स᳓हमानां पुनःसरा᳓म् ।  
+स᳓र्वाः स᳓म् अह्व्य् ओ᳓षधीर् इतो᳓ नः पारयाद् इ᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

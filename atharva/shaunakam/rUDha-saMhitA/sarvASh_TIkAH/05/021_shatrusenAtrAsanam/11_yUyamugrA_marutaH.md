@@ -31,10 +31,10 @@ constituting one paragraph (unmetrical) with our vs. 12.
 Do ye, O mighty Maruts, sons of Prisni, crush down, with Indra for ally, our foemen. King Soma. Varuna, great God and sovran, Indra too, aye, Death,--
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यू॒यमु॒ग्रा म॑रुतः पृश्निमातर॒ इन्द्रे॑ण यु॒जा प्र मृ॑णीत॒ शत्रू॑न्।  
-सोमो॒ राजा॒ वरु॑णो॒ राजा॑ महादे॒व उ॒त मृ॒त्युरिन्द्रः॑ ॥
+यूय᳓म् उग्रा᳓ मरुतः पृश्निमातर इ᳓न्द्रेण युजा᳓ प्र᳓ मृनीत श᳓त्रून् ।  
+सो᳓मो रा᳓जा व᳓रुणो रा᳓जा महादेव᳓ उत᳓ मृत्यु᳓र् इ᳓न्द्रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

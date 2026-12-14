@@ -18,9 +18,9 @@ separately described by the Anukr.
 य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥२४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥
+य᳓ एतं᳓ देव᳓म् एकवृ᳓तं वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

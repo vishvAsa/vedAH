@@ -34,10 +34,10 @@ can be read as eight syllables in either form.
 Mar not our consecrating rite, our intellect, or fervent zeal. Gracious to us for lengthened life, propitious let the Mothers be.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ मे॒धां मा नो॑ दी॒क्षां मा नो॑ हिंसिष्टं॒ यत्तपः॑।  
-शि॒वा नः॒ शं स॒न्त्वायु॑षे शि॒वा भ॑वन्तु मा॒तरः॑ ॥
+मा᳓ नो मेधां᳓ मा᳓ नो दीक्षां᳓ मा᳓ नो हिंसिष्टं य᳓त् त᳓पः ।  
+शिवा᳓ नः शं᳓ सन्त्व् आ᳓युषे शिवा᳓ भवन्तु मात᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

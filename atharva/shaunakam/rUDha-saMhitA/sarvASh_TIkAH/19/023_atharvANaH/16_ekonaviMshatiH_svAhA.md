@@ -16,9 +16,9 @@ title = "१६ एकोनविंशतिः स्वाहा"
 Hail, nineteen!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॑कोनविंश॒तिः स्वाहा॑ ॥
+एकोनविंशतिः᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

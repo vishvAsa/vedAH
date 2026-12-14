@@ -22,10 +22,10 @@ have *-mahi*.
 Thou art victorious in thy might I am endowed with conquering strength: Possessed of overpowering force we two will quell our enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वम॑सि॒ सह॑मानो॒ऽहम॑स्मि॒ सह॑स्वान्।  
-उ॒भौ सह॑स्वन्तौ भू॒त्वा स॒पत्ना॑न्सहिषीमहि ॥
+त्व᳓म् असि स᳓हमानो ऽह᳓म् अस्मि स᳓हस्वान् ।  
+उभौ᳓ स᳓हस्वन्तौ भूत्वा᳓ सप᳓त्नान् सहिषीवहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

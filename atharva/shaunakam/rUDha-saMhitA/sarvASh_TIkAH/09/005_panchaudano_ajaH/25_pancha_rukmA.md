@@ -22,10 +22,10 @@ him his wishes who' etc.⌋
 The five gold pieces, and the five new garments, and the five milch-kine yield him all his wishes. Who gives the Goat Panchaudana illumined with a priestly fee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्च॑ रु॒क्मा पञ्च॒ नवा॑नि॒ वस्त्रा॒ पञ्चा॑स्मै धे॒नवः॑ काम॒दुघा॑ भवन्ति।  
-यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+प᳓ञ्च रुक्मा᳓ प᳓ञ्च न᳓वानि व᳓स्त्रा प᳓ञ्चास्मै धेन᳓वः कामदु᳓घा भवन्ति ।  
+यो᳙३ ऽजं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

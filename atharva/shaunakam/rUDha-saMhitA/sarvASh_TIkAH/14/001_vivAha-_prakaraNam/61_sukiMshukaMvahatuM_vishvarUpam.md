@@ -26,10 +26,10 @@ loke*. The verse is a good *triṣṭubh*.
 Mount this, all-hued. gold tinted, strong wheeled, fashioned of Kinsuka, this chariot lightly rolling, Bound for the world of life immortal, Surya! Made for thy lord a happy bride's procession.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑किंशु॒कंव॑ह॒तुं वि॒श्वरू॑पं॒ हिर॑ण्यवर्णं सु॒वृतं॑ सुच॒क्रम्।  
-आ रो॑ह सूर्येअ॒मृत॑स्य लो॒कं स्यो॒नं पति॑भ्यो वह॒तुं कृ॑णु॒ त्वम् ॥
+सुकिंशुकं᳓ वहतुं᳓ विश्व᳓रूपं हि᳓रण्यवर्णं सुवृ᳓तं सुचक्र᳓म् ।  
+आ᳓ रोह सूर्ये अमृ᳓तस्य लोकं᳓ स्योनं᳓ प᳓तिभ्यो वहतुं᳓ कृणु त्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,9 +24,9 @@ following verse, thus ⌊making 83 a *tṛca* and 84 a *caturṛca*.⌋ ⌊An
 वी॒हि स्वामाहु॑तिं जुषा॒णो मन॑सा॒ स्वाहा॒ मन॑सा॒ यदि॒दं जु॒होमि॑ ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वी॒हि स्वामाहु॑तिं जुषा॒णो मन॑सा॒ स्वाहा॒ मन॑सा॒ यदि॒दं जु॒होमि॑ ॥
+वीहि᳓ स्वा᳓म् आ᳓हुतिं जुषानो᳓ म᳓नसा स्वा᳓हा म᳓नसा य᳓द् इदं᳓ जुहो᳓मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

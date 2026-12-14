@@ -17,10 +17,10 @@ teats—let them yield etc. etc.
 So let thy tail and all the hairs thereof, thine udder, and thy teats, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ पुच्छं॒ ये ते॒ बाला॒ यदूधो॒ ये च॑ ते॒ स्तनाः॑।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓त् ते पु᳓छं ये᳓ ते बा᳓ला य᳓द् ऊ᳓धो ये᳓ च ते स्त᳓नाः ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

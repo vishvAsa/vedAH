@@ -23,10 +23,10 @@ a syllable in **a**. \*⌊Intending *dadhato?*⌋
 Perfectly do the Agnis know each other, one visitor of plants and one of rivers, And all the Gods who shine and glow in heaven. Gold is the light of him who cooks oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सम॒ग्नयः॑ विदुर॒न्यो अ॒न्यं य ओष॑धीः॒ सच॑ते॒ यश्च॒ सिन्धू॑न्।  
-याव॑न्तो दे॒वा दि॒व्या॒३॒॑तप॑न्ति॒ हिर॑ण्यं॒ ज्योतिः॒ पच॑तो बभूव ॥
+स᳓म् अग्न᳓यः विदुर् अन्यो᳓ अन्यं᳓ य᳓ ओ᳓षधीः स᳓चते य᳓श् च सि᳓न्धून् ।  
+या᳓वन्तो देवा᳓ दिव्य् आ᳙३त᳓पन्ति हि᳓रण्यं ज्यो᳓तिः प᳓चतो बभूव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

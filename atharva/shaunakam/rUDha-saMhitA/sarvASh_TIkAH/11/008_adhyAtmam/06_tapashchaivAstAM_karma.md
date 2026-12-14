@@ -20,10 +20,10 @@ read *mahati* (so our Bp.E.; P.M. *mahaty árṇavé*).
 Fervour and Action were the two, in depths of the great billowy sea; Fervour sprang up from Action: this they served and worship- ped as supreme.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तप॑श्चै॒वास्तां॒ कर्म॑ चा॒न्तर्म॑ह॒त्य᳡र्ण॒वे।  
-तपो॑ ह जज्ञे॒ कर्म॑ण॒स्तत्ते ज्ये॒ष्ठमुपा॑सत ॥
+त᳓पश् चैवा᳓स्तां क᳓र्म चान्त᳓र् महत्य् अ᳙र्णवे᳓ ।  
+त᳓पो ह जज्ञे क᳓र्मणस् त᳓त् ते᳓ ज्येष्ठ᳓म् उ᳓पासत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -38,10 +38,10 @@ his perplexity.
 Rapidly as the fancy flies forth with conceptions of the mind. So following the fancy's flight, O Cough, flee rapidly away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ मनो॑ मनस्के॒तैः प॑रा॒पत॑त्याशु॒मत्।  
-ए॒वा त्वं का॑से॒ प्र प॑त॒ मन॒सोऽनु॑ प्रवा॒य्य᳡म् ॥
+य᳓था म᳓नो मनस्केतैः᳓ पराप᳓तत्य् आशुम᳓त् ।  
+एवा᳓ त्वं᳓ कासे प्र᳓ पत म᳓नसो᳓ ऽनु प्रवाय्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

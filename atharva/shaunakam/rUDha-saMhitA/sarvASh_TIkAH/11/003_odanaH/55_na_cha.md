@@ -20,9 +20,9 @@ The comm. explains *sarvajyāním* by *prajāpśvādirūpasya sarvasyā
 तं वा अ॒हं नार्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म् ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न च॑ प्रा॒णं रु॒णद्धि॑ सर्वज्या॒निं जी॑यते ॥
+न᳓ च प्रानं᳓ रुण᳓द्धि सर्वज्यानिं᳓ जीयते ।
 </details>
 
 <details><summary>पदपाठः</summary>

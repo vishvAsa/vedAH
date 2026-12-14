@@ -31,10 +31,10 @@ glossed by *khaṭvā* (no. 112, ed. 1870) or *paryan̄kikā* (no. 700, ed.
 Whatever magic hath been wrought on cushion, chair, or canopy. Each spell to mar the wedding rites, all this we throw into the bath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑स॒न्द्यामु॑प॒धाने॒ यद्वो॑प॒वास॑ने कृ॒तम्।  
-वि॑वा॒हे कृ॒त्यां यांच॒क्रुरा॒स्नाने॒ तां नि द॑ध्मसि ॥
+य᳓द् आसन्द्या᳓म् उपधा᳓ने य᳓द् वोपवा᳓सने कृत᳓म् ।  
+विवाहे᳓ कृत्यां᳓ यां᳓ चक्रु᳓र् आस्ना᳓ने तां᳓ नि᳓ दध्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

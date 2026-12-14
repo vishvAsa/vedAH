@@ -18,11 +18,11 @@ calf, milk for me etc. etc.
 Heaven is the Cow, her calf Aditya. May she yield with her calf the Sun food, strength, and all my wish, life first of all, and offspring, plenty, wealth. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यौर्धे॒नुस्तस्या॑ आदि॒त्यो व॒त्सः।  
-सा म॑ आदि॒त्येन॑ व॒त्सेनेष॒मूर्जं॒ कामं॑ दुहाम्।  
-आयुः॑ प्रथ॒मं प्र॒जां पोषं॑ र॒यिं स्वाहा॑ ॥
+द्यौ᳓र् धेनु᳓स् त᳓स्या आदित्यो᳓ वत्सः᳓ ।  
+सा᳓ म आदित्ये᳓न वत्से᳓ने᳓षम् ऊ᳓र्जं का᳓मं दुहाम् ।  
+आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓षं रयिं᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

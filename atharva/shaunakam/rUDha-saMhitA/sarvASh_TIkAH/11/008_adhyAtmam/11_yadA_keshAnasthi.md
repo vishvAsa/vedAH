@@ -18,10 +18,10 @@ The comm. reads *sam abharat* in **b**.
 When he had brought together hair, sinew and bone, marrow and flesh. And to the body added feet, then to what world did he depart?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒दा केशा॒नस्थि॒ स्नाव॑ मां॒सं म॒ज्जान॒माभ॑रत्।  
-शरी॑रं कृ॒त्वा पाद॑व॒त्कं लो॒कमनु॒ प्रावि॑शत् ॥
+यदा᳓ के᳓शान् अ᳓स्थि स्ना᳓व मांसं᳓ मज्जा᳓नम् आ᳓भरत् ।  
+श᳓रीरं कृत्वा᳓ पा᳓दवत् कं᳓ लोक᳓म् अ᳓नु प्रा᳓विशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

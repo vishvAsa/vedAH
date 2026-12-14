@@ -24,10 +24,10 @@ of **c** is probably *vṛkṣé ’va sthā́-mn-i*.
 We set around thee with the spell as 'twere a gathered arma- ment. Stay quiet like a rooted tree. Dug up with mattocks, gripe not thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ ग्राम॑मि॒वाचि॑तं॒ वच॑सा स्थापयामसि।  
-तिष्ठा॑ वृ॒क्ष इ॑व॒ स्थाम्न्यभ्रि॑खाते॒ न रू॑रुपः ॥
+प᳓रि ग्रा᳓मम् इवा᳓चितं व᳓चसा स्थापयामसि ।  
+ति᳓ष्ठा वृक्ष᳓ इव स्था᳓म्न्य् अ᳓भ्रिखाते न᳓ रूरुपः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

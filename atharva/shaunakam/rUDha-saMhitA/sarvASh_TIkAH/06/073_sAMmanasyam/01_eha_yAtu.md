@@ -23,10 +23,10 @@ and visits or requites.'
 Let Varuna come hither, Soma, Agni, Brihaspati come hither with the Vasus! Unanimous, ye kinsmen, come united, come to the glory of this mighty guardian.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एह या॑तु॒ वरु॑णः॒ सोमो॑ अ॒ग्निर्बृह॒स्पति॒र्वसु॑भि॒रेह या॑तु।  
-अ॒स्य श्रिय॑मुप॒संया॑त॒ सर्व॑ उ॒ग्रस्य॑ चे॒त्तुः संम॑नसः सजाताः ॥
+ए᳓ह᳓ यातु व᳓रुणः सो᳓मो अग्नि᳓र् बृ᳓हस्प᳓तिर् व᳓सुभिर् ए᳓ह᳓ यातु ।  
+अस्य᳓ श्रि᳓यम् उपसं᳓यात स᳓र्व उग्र᳓स्य चेत्तुः᳓ सं᳓मनसः सजाताः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

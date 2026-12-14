@@ -19,9 +19,9 @@ All the *saṁhitā*-mss. read *-tyù3gró* ⌊K. *ū̀g-*⌋. This verse also h
 Death is she when she loweth, and a fierce God when she whis- keth her tail;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्युर्हि॑ङ्कृण्व॒त्यु१॒॑ग्रो दे॒वः पुच्छं॑ प॒र्यस्य॑न्ती ॥
+मृत्यु᳓र् हिङ्कृण्वत्य् उ᳙१ग्रो᳓ देवः᳓ पु᳓छं पर्य᳓स्यन्ती ॥
 </details>
 
 <details><summary>पदपाठः</summary>

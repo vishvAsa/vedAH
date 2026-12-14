@@ -17,9 +17,9 @@ title = "०६ तस्येमे सर्वे"
 तस्ये॒मे सर्वे॑ या॒तव॒ उप॑ प्र॒शिष॑मासते ॥२७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्ये॒मे सर्वे॑ या॒तव॒ उप॑ प्र॒शिष॑मासते ॥
+त᳓स्येमे᳓ स᳓र्वे यात᳓व उ᳓प प्रशि᳓षम् आसते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

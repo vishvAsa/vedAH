@@ -28,10 +28,10 @@ and AśS. *yajamāne*. The comm. gives several diverse explanations of
 Kuhl), the Queen of Gods and immortality, called to assist, enjoy this sacrifice of' ours! Let her, desirous of our worship, hear to-day: may she, intelligent, give increase of our wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कु॒हूर्दे॒वाना॑म॒मृत॑स्य॒ पत्नी॒ हव्या॑ नो अस्य ह॒विषो॑ जुषेत।  
-शृ॑णोतु य॒ज्ञमु॑श॒ती नो॑ अ॒द्य रा॒यस्पोषं॑ चिकि॒तुषी॑ दधातु ॥
+कुहू᳓र् देवा᳓नाम् अमृ᳓तस्य प᳓त्नी ह᳓व्या नो अस्य हवि᳓षो जुषेत ।  
+शृनोतु यज्ञ᳓म् उशती᳓ नो अद्य᳓ राय᳓स् पो᳓षं चिकितु᳓षी दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,10 +18,10 @@ serpents, other-folks, demons, run after our enemies.
 Rise up, with all your banners rise; prepare your strength, ye vapoury Forms! Serpents and fiends and Other Folk, charge and pursue our enemies!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठत॒ सं न॑ह्यध्व॒मुदा॑राः के॒तुभिः॑ स॒ह।  
-सर्पा॒ इत॑रजना॒ रक्षां॑स्य॒मित्रा॒ननु॑ धावत ॥
+उ᳓त् तिष्ठत सं᳓ नह्यध्वम् उ᳓दाराः केतु᳓भिः सह᳓ ।  
+स᳓र्पा इ᳓तरजना र᳓क्षांस्य् अमि᳓त्रान् अ᳓नु धावत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ kānīno ’ta babhrū pitā tava*.
 Silachi is thy name: thy sire, O goat-brown! is a damsel's son. Thou hast been sprinkled by the mouth of Yama's tawny- coloured horse.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सि॑ला॒ची नाम॑ कानी॒नोऽज॑बभ्रु पि॒ता तव॑।  
-अश्वो॑ य॒मस्य॒ यः श्या॒वस्तस्य॑ हा॒स्नास्यु॑क्षि॒ता ॥
+सिलाची᳓ ना᳓म कानीनो᳓ ऽजबभ्रु पिता᳓ त᳓व ।  
+अ᳓श्वो यम᳓स्य यः᳓ श्याव᳓स् त᳓स्य हास्ना᳓स्य् उक्षिता᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ the better reading *vṛścikasya ca* ⌊cf. our 15 **c, d**, below⌋.
 This is the remedy against Aghasva and the adder, both: Indra and Paidva have subdued and tamed the vicious snake for me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑घा॒श्वस्ये॒दं भे॑ष॒जमु॒भयो॑ स्व॒जस्य॑ च।  
-इन्द्रो॒ मेऽहि॑मघा॒यन्त॒महिं॑ पै॒द्वो अ॑रन्धयत् ॥
+अघाश्व᳓स्येदं᳓ भेषज᳓म् उभ᳓यो स्वज᳓स्य च ।  
+इ᳓न्द्रो मे᳓ ऽहिम् अघाय᳓न्तम् अ᳓हिं पैद्वो᳓ अरन्धयत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

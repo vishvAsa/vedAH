@@ -19,10 +19,10 @@ Ppp. has at the end *samāhitāḥ*.
 The name of Prana is bestowed on Matarisvan and on Wind. On Prana, past and future, yea, on Prana everything depends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णमा॑हुर्मात॒रिश्वा॑नं॒ वातो॑ ह प्रा॒ण उ॑च्यते।  
-प्रा॒णे ह॑ भू॒तं भव्यं॑ च प्रा॒णे सर्वं॒ प्रति॑ष्ठितम् ॥
+प्राणं᳓ आहुर् मातरि᳓श्वानं वा᳓तो ह प्राण᳓ उच्यते ।  
+प्राणे᳓ ह भूतं᳓ भ᳓व्यं च प्राणे᳓ स᳓र्वं प्र᳓तिष्ठितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

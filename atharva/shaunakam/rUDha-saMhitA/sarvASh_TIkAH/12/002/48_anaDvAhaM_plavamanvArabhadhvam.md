@@ -25,10 +25,10 @@ verse *bhurij*.
 Seize with firm hold the Ox who boundeth forward: he will uplift you from disgrace and trouble. Enter this ship of Savitar; let us flee from poverty over all the six expenses.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒ड्वाहं॑ प्ल॒वम॒न्वार॑भध्वं॒ स वो॒ निर्व॑क्षद्दुरि॒ताद॑व॒द्यात्।  
-आ रो॑हत सवि॒तुर्नाव॑मे॒तां ष॒ड्भिरु॒र्वीभि॒रम॑तिं तरेम ॥
+अनड्वा᳓हं प्लव᳓म् अन्वा᳓रभध्वं स᳓ वो नि᳓र् वक्षद् दुरिता᳓द् अवद्या᳓त् ।  
+आ᳓ रोहत सवितु᳓र् ना᳓वम् एतां᳓ षड्भि᳓र् उर्वी᳓भिर् अ᳓मतिं तरेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

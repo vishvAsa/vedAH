@@ -26,11 +26,11 @@ brings no help, only reading *abadhnata* for *akṛṇvata* at the end.
 Kasyapa formed and fashioned thee, Kasyapa raised and sent thee forth. Indra wore thee, and, wearing thee, won in the wrestling-match with man. The Amulet of boundless might the Gods have made a coat of mail.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒श्यप॒स्त्वाम॑सृजत क॒श्यप॑स्त्वा॒ समै॑रयत्।  
-अबि॑भ॒स्त्वेन्द्रो॒ मानु॑षे॒ बिभ्र॑त्संश्रेषि॒णे᳡ज॑यत्।  
-म॒णिं स॒हस्र॑वीर्यं॒ वर्म॑ दे॒वा अ॑कृण्वत ॥
+कश्य᳓पस् त्वा᳓म् असृजत कश्य᳓पस् त्वा स᳓म् ऐरयत् ।  
+अ᳓बिभस् त्वे᳓न्द्रो मा᳓नुषे बि᳓भ्रत् संश्रेषिणे᳓ ऽजयत् ।  
+मणिं᳓ सह᳓स्रवीर्यं व᳓र्म देवा᳓ अकृण्वत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

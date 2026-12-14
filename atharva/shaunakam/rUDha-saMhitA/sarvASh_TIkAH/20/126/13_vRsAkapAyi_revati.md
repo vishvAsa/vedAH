@@ -8,10 +8,10 @@ title = "१३ वृसाकपायि रेवति"
 Wealthy Vrishakapayi, blest with sons and consorts of thy sons, Indra will eat thy bulls, thy dear oblation that effecteth much. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृसा॑कपायि॒ रेव॑ति॒ सुपु॑त्र॒ आदु॒ सुस्नु॑षे।  
-घस॑त्त॒ इन्द्र॑ उ॒क्षणः॑ प्रि॒यं का॑चित्क॒रं ह॒विर्विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+वृ᳓साकपायि रे᳓वति सु᳓पुत्र आ᳓द् उ सु᳓स्नुषे ।  
+घ᳓सत् त इ᳓न्द्र उक्ष᳓णः प्रियं᳓ काचित्करं᳓ हवि᳓र् वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

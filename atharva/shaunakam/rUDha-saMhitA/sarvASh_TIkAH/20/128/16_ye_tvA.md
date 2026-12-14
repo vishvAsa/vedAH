@@ -8,10 +8,10 @@ title = "१६ ये त्वा"
 They yoke the white mares, on the Bay's right harness Auchchai- hsravasa. He joyeth as he carrieth Indra the foremost of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त्वा॑ श्वे॒ता अजै॑श्रव॒सो हार्यो॑ यु॒ञ्जन्ति॒ दक्षि॑णम्।  
-पूर्वा॒ नम॑स्य दे॒वानां॒ बिभ्र॑दिन्द्र महीयते ॥
+ये᳓ त्वा श्वेता᳓ अ᳓जैश्रवसो᳓ हा᳓र्यो युञ्ज᳓न्ति द᳓क्षिणम् ।  
+पू᳓र्वा न᳓मस्य देवा᳓नां बि᳓भ्रद् इन्द्र महीयते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

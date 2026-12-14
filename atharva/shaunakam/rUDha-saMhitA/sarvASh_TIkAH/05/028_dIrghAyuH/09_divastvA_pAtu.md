@@ -20,10 +20,10 @@ Ppp. combines at the end *-purā ’yam*. This verse also is called
 The golden guard thee from the sky, the silvern guard thee from the air, The iron guard thee from the earth! This man hath reached the forts of Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वस्त्वा॑ पातु॒ हरि॑तं॒ मध्या॑त्त्वा पा॒त्वर्जु॑नम्।  
-भूम्या॑ अय॒स्मयं॑ पातु॒ प्रागा॑द्देवपु॒रा अ॒यम् ॥
+दिव᳓स् त्वा पातु ह᳓रितं म᳓ध्यात् त्वा पात्व् अ᳓र्जुनम् ।  
+भू᳓म्या अयस्म᳓यं पातु प्रा᳓गाद् देवपुरा᳓ अय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

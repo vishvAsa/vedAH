@@ -26,10 +26,10 @@ nights," and *samā* "half-months."
 The Seasons, and the Seasons' Lords I worship, annual parts and groups. Half years, Years, Months, I offer to the Lord of all existing things.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तून्य॑ज ऋतु॒पती॑नार्त॒वानु॒त हा॑य॒नान्।  
-समाः॑ संवत्स॒रान्मासा॑न्भू॒तस्य॒ पत॑ये यजे ॥
+ऋतू᳓न् यज ऋतुप᳓तीन् आर्तवा᳓न् उत᳓ हायना᳓न् ।  
+स᳓माः संवत्सरा᳓न् मा᳓सान् भूत᳓स्य प᳓तये यजे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

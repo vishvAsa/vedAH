@@ -19,9 +19,9 @@ meal. The verse is wanting in Ppp.
 The food they bring before the general distribution represents the two sacrificial cakes of rice meal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्पु॒रा प॑रिवे॒षात्खा॒दमा॒हर॑न्ति पुरो॒डाशा॑वे॒व तौ ॥
+य᳓त् पुरा᳓ परिवेषा᳓त् स्वाद᳓म् आह᳓रन्ति पुरोदा᳓शाव् एव᳓ तौ᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

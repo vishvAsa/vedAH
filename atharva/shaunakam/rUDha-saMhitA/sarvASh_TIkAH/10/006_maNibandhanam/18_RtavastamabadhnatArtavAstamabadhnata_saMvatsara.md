@@ -18,10 +18,10 @@ As noted above, this verse and the one following are wanting in Ppp.
 The seasons formed that Amulet, the Groups of Seasons fashion- ed it. The Year having constructed it preserveth everything that is.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तव॒स्तम॑बध्नतार्त॒वास्तम॑बध्नत।  
-सं॑वत्स॒रस्तं ब॒द्ध्वा सर्वं॑ भू॒तं वि र॑क्षति ॥
+ऋत᳓वस् त᳓म् अबध्नतार्तवा᳓स् त᳓म् अबध्नत ।  
+संवत्सर᳓स् तं᳓ बद्ध्वा᳓ स᳓र्वं भूतं᳓ वि᳓ रक्षति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,11 +22,11 @@ syllables than belong to an *atidhṛti*.
 Thou guardest well the four celestial regions, pervading heaven, and earth with light and splendour. Thou givest help to all these living creatures, and, knowing,. followest the path of Order. Manifold are thy great deed, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं र॑क्षसेप्र॒दिश॒श्चत॑स्र॒स्त्वं शो॒चिषा॒ नभ॑सी॒ वि भा॑सि।  
-त्वमि॒मा विश्वा॒ भुव॒नानु॑तिष्ठस ऋ॒तस्य॒ पन्था॒मन्वे॑षि वि॒द्वांस्तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वंनः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+त्वं᳓ रक्षसे प्रदि᳓शश् च᳓तस्रस् त्वं᳓ शोचि᳓षा न᳓भसी वि᳓ भासि ।  
+त्व᳓म् इमा᳓ वि᳓श्वा भु᳓वना᳓नु तिष्ठस ऋत᳓स्य प᳓न्थाम् अ᳓न्व् एषि विद्वां᳓स् त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

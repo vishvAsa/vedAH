@@ -28,10 +28,10 @@ under vs. 17.⌋
 The man who hates us, Earth! who fights against us, who threaten us with thought or deadly weapon, make him our thrall as thou hast done aforetime.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॒ द्वेष॑त्पृथिवि॒ यः पृ॑त॒न्याद्यो᳡भि॒दासा॒न्मन॑सा॒ यो व॒धेन॑।  
-तं नो॑ भूमे रन्धय पूर्वकृत्वरि ॥
+यो᳓ नो द्वे᳓षत् पृथिवि यः᳓ पृतन्या᳓द् यो᳓ ऽभिदा᳓सान् म᳓नसा यो᳓ वधे᳓न ।  
+तं᳓ नो भूमे रन्धय पूर्वकृत्वरि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

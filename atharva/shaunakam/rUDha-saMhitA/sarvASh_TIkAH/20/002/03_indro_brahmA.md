@@ -8,9 +8,9 @@ title = "०३ इन्द्रो ब्रह्मा"
 Let Indra the Brahman from the Brahman's cup drink Trishtups, according to the season Soma from heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ ब्र॒ह्मा ब्राह्म॑णात्सु॒ष्टुभः॑ स्व॒र्कादृ॒तुना॒ सोमं॑ पिबतु ॥
+इ᳓न्द्रो ब्रह्मा᳓ ब्रा᳓ह्मणात् सुष्टु᳓भः स्वर्का᳓द् ऋतु᳓ना सो᳓मं पिबतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

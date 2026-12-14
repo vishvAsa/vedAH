@@ -21,10 +21,10 @@ corrupt. The comm. explains *pada* as either 'place' (*sthāna*) or
 For length of life I use the name of Agni the Consuming God, Whose smoke the sage who knows the truth beholds proceeding. from his mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेः सां॑तप॒नस्या॒हमायु॑षे प॒दमा र॑भे।  
-अ॑द्धा॒तिर्यस्य॒ पश्य॑ति धू॒ममु॒द्यन्त॑मास्य॒तः ॥
+अग्नेः᳓ साम्तपन᳓स्याह᳓म् आ᳓युषे पद᳓म् आ᳓ रभे ।  
+अद्धाति᳓र् य᳓स्य प᳓श्यति धूम᳓म् उद्य᳓न्तम् आस्यतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

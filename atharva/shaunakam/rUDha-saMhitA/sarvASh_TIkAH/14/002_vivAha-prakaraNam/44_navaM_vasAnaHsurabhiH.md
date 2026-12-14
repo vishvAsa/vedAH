@@ -21,10 +21,10 @@ garment.
 Clad in new garments, fragrant, well-apparelled, to meet reful- gent Dawn have I arisen. I, like a bird that quits the egg, am freed from sin and purified.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नवं॒ वसा॑नःसुर॒भिः सु॒वासा॑ उ॒दागां॑ जी॒व उ॒षसो॑ विभा॒तीः।  
-आ॒ण्डात्प॑त॒त्रीवा॑मुक्षि॒विश्व॑स्मा॒देन॑स॒स्परि॑ ॥
+न᳓वं व᳓सानः सुरभिः᳓ सुवा᳓सा उदा᳓गां जीव᳓ उष᳓सो विभातीः᳓ ।  
+आण्डा᳓त् पतत्री᳓वामुक्षि वि᳓श्वस्माद् ए᳓नसस् प᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

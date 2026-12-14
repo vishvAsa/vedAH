@@ -27,10 +27,10 @@ majority of his authorities (with which our O.Op.R.T. agree).
 Unmarried men who toiled and have departed, the childless, having left their foes behind them, Have found on high the world whereto they mounted, reflecting on the ridge of vaulted heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अग्र॑वःशशमा॒नाः प॑रे॒युर्हि॒त्वा द्वेषां॒स्यन॑पत्यवन्तः।  
-ते द्यामु॒दित्या॑विदन्तलो॒कं नाक॑स्य पृ॒ष्ठे अधि॒ दीध्या॑नाः ॥
+ये᳓ अ᳓ग्रवः शशमानाः᳓ परेयु᳓र् हित्वा᳓ द्वे᳓षांस्य् अ᳓नपत्यवन्तः ।  
+ते᳓ द्या᳓म् उदि᳓त्याविदन्त लोकं᳓ ना᳓कस्य पृष्ठे᳓ अ᳓धि दी᳓ध्यानाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

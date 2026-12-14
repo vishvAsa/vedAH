@@ -29,10 +29,10 @@ verse had occurred earlier in the text; but it has not been found.
 This portion I who understand deliver to Visvakarman first-born son of Order. So may we follow to the end, unbroken, beyond old age, the thread which we have given.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तं भा॒गं परि॑ ददामि वि॒द्वान्विश्व॑कर्मन्प्रथम॒जा ऋ॒तस्य॑।  
-अ॒स्माभि॑र्द॒त्तं ज॒रसः॑ प॒रस्ता॒दच्छि॑न्नं॒ तन्तु॒मनु॒ सं त॑रेम ॥
+एतं᳓ भागं᳓ प᳓रि ददामि विद्वा᳓न् वि᳓श्वकर्मन् प्रथमजा᳓ ऋत᳓स्य ।  
+अस्मा᳓भिर् दत्तं᳓ जर᳓सः पर᳓स्ताद् अ᳓छिन्नं त᳓न्तुम् अ᳓नु सं᳓ तरेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

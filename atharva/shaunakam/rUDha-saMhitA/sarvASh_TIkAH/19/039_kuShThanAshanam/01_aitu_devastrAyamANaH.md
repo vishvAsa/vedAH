@@ -22,10 +22,10 @@ have blunderingly *āitu* instead of *ā́: etu;* SPP. emends to the latter.
 Let Kushtha from the Hill of Snow come, a divine deliverer. Banish thou all Consumption, drive all sorceresses far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐतु॑ दे॒वस्त्रा॑यमाणः॒ कुष्ठो॑ हि॒मव॑त॒स्परि॑।  
-त॒क्मानं॒ सर्वं॑ नाशय॒ सर्वा॑श्च यातुधा॒न्यः᳡  ॥
+ऐ᳓तु देव᳓स् त्रायमाणः कु᳓ष्ठो हिम᳓वतस् प᳓रि ।  
+तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

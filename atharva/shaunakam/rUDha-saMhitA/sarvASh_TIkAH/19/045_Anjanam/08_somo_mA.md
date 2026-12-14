@@ -19,9 +19,10 @@ jagadāpyāyanakāritvādidharmeṇa*.
 May Soma protect me with Soma-power, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमो॑ मा॒ सौम्ये॑नावतु प्रा॒णाया॑पा॒नायायु॑षे॒ वर्च॑स॒ ओज॑से तेज॑से स्व॒स्तये॑ सुभू॒तये॒ स्वाहा॑ ॥
+सो᳓मो मा सौ᳓म्येनावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ।  
+ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

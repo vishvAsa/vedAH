@@ -21,10 +21,10 @@ Ppp. reads at end of **a** *pṛthivyāṣ;* at end of **d**, *ugrā anapatiḥ*
 In sundry spots, repeatedly reflecting, men view upon the earth: her course and action; For she, the first-born daughter of the Maruts, derives her origin from Wind and Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पश्य॑न्त्यस्याश्चरि॒तं पृ॑थि॒व्यां पृथ॒ङ्नरो॑ बहु॒धा मीमां॑समानाः।  
-अ॒ग्नेर्वाता॑न्मधुक॒शा हि ज॒ज्ञे म॒रुता॑मु॒ग्रा न॒प्तिः ॥
+प᳓श्यन्त्य् अस्याश् चरितं᳓ पृथिव्यां᳓ पृ᳓थङ् न᳓रो बहुधा᳓ मी᳓मांसमानाः ।  
+अग्ने᳓र् वा᳓तान् मधुकशा᳓ हि᳓ जज्ञे᳓ मरु᳓ताम् उग्रा᳓ नप्तिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

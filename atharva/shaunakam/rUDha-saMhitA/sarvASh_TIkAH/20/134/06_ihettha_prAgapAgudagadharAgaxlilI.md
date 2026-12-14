@@ -8,9 +8,9 @@ title = "०६ इहेत्थ प्रागपागुदगधराग
 Here east and west and north and south fain would it clasp what would not clasp. Emmet hole.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हेत्थ प्रागपा॒गुद॑ग॒धरा॒गक्ष्लिली॒ पुच्छिली॑यते ॥
+इहे᳓त्थ᳓ प्रा᳓ग᳓पागु᳓दगध᳓राग् अ᳓क्ष्लि᳓ली पु᳓छि᳓लीयते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

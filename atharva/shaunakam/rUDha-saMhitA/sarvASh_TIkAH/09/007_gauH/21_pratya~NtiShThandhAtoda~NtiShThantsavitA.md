@@ -18,9 +18,9 @@ The metrical definition requires the resolution *dhātā́ údan̄*. Read
 Standing westwards he is Dhatar, standing northwards Savitar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्यङ्तिष्ठ॑न्धा॒तोद॒ङ्तिष्ठ॑न्त्सवि॒ता ॥
+प्रत्य᳓ङ् ति᳓ष्ठन् धातो᳓दङ् ति᳓ष्ठन्त् सविता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

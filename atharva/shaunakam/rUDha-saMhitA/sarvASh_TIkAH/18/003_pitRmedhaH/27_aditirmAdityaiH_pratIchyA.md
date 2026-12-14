@@ -17,10 +17,10 @@ arm-moved etc. etc.
 From westward Aditi was Adityas save me! etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदि॑तिर्मादि॒त्यैः प्र॒तीच्या॑ दि॒शः पा॑तु बाहु॒च्युता॑ पृथि॒वीद्यामि॑वो॒परि॑।  
-लो॑क॒कृतः॑ पथि॒कृतो॑ यजामहे॒ ये दे॒वानां॑ हु॒तभा॑गा इ॒ह स्थ॥
+अ᳓दितिर् मादित्यैः᳓ प्रती᳓च्या दिशः᳓ पातु बाहुच्यु᳓ता पृथिवी᳓ द्या᳓म् इवोप᳓रि ।  
+लोककृ᳓तः पथिकृ᳓तो यजामहे ये᳓ देवा᳓नां हुत᳓भागा इह᳓ स्थ᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

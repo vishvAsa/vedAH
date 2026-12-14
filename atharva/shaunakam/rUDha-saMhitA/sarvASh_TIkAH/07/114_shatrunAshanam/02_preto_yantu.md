@@ -21,10 +21,10 @@ h. 115: see note to the preceding vs.⌋
 Let pain and suffering pass away, let cares and curses vanish. hence. Let Agni slay the fiendish hags, Soma kill bags who trouble us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रेतो य॑न्तु॒ व्या᳡ध्यः॒ प्रानु॒ध्याः प्रो अश॑स्तयः।  
-अ॒ग्नी र॑क्ष॒स्विनी॑र्हन्तु॒ सोमो॑ हन्तु दुरस्य॒तीः ॥
+प्रे᳓तो᳓ यन्तु व्या᳙ध्यः प्रा᳓नुध्याः᳓ प्रो᳓ अ᳓शस्तयः ।  
+अग्नी᳓ रक्षस्वि᳓नीर् हन्तु सो᳓मो हन्तु दुरस्यतीः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

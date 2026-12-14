@@ -13,9 +13,9 @@ title = "२५ ससर्वानन्तर्देशाननु व्
 He went away to all the intermediate spaces.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ससर्वा॑नन्तर्दे॒शाननु॒ व्य᳡चलत् ॥
+स᳓ स᳓र्वान् अन्तर्देशा᳓न् अ᳓नु व्य् अ᳙चलत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

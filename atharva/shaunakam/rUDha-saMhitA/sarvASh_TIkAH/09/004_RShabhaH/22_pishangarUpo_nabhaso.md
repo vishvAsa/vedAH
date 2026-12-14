@@ -27,10 +27,10 @@ but overlooks the accent of *nabhasó:* cf. *támas-ā* and *tamasā́*
 With close connexion mingle with the cows in this our cattle- pen: Mingle, the Bull's prolific flow, and, Indra! thine heroic strength!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒शङ्ग॑रूपो नभ॒सो व॑यो॒धा ऐ॒न्द्रः शुष्मो॑ वि॒श्वरू॑पो न॒ आग॑न्।  
-आयु॑र॒स्मभ्यं॒ दध॑त्प्र॒जां च॑ रा॒यश्च॒ पोषै॑र॒भि नः॑ सचताम् ॥
+पिश᳓ङ्गरूपो नभसो᳓ वयोधा᳓ ऐन्द्रः᳓ शु᳓ष्मो विश्व᳓रूपो न आ᳓गन् ।  
+आ᳓युर् अस्म᳓भ्यं द᳓धत् प्रजां᳓ च राय᳓श् च पो᳓षैर् अभि᳓ नः सचताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

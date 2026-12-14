@@ -25,10 +25,10 @@ svadhām ajatām etam eṣā.*
 Erst Indra, wounded, made this strengthening portion, eternal food: thine is it, here presented. With this live full of vigour through the autumns. Let not thy strength be drained. Leeches have helped thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ ए॒तां स॑सृजे वि॒द्धो अग्र॑ ऊ॒र्जां स्व॒धाम॒जरां॒ सा त॑ ए॒षा।  
-तया॒ त्वं जी॑व श॒रदः॑ सु॒वर्चा॒ मा त॒ आ सु॒स्रोद्भि॒षज॑स्ते अक्रन् ॥
+इ᳓न्द्र एतां᳓ ससृजे विद्धो᳓ अ᳓ग्र ऊर्जां᳓ स्वधा᳓म् अज᳓रां सा᳓ त एषा᳓ ।  
+त᳓या त्वं᳓ जीव शर᳓दः सुव᳓र्चा मा᳓ त आ᳓ सुस्रो᳓द् भिष᳓जस् ते अक्रन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

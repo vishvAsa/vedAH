@@ -17,11 +17,11 @@ heroism; it yields to him strength, more and more etc. etc.
 The Charm Brihaspati hath bound, the fatness-dropping citron- wood, the potent Khadira, for strength, This Charm hath Indra put on him for power and manly puissance. It yieldeth strength to strengthen him, again, again, from morn to morn, having approached the deities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्म॒णिं फालं॑ घृत॒श्चुत॑मु॒ग्रं ख॑दि॒रमोज॑से।  
-तमिन्द्रः॒ प्रत्य॑मुञ्च॒तौज॑से वी॒र्या᳡य॒ कम्।  
-सो अ॑स्मै॒ बल॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् मणिं᳓ फा᳓लं घृतश्चु᳓तम् उग्रं᳓ कधिर᳓म् ओ᳓जसे ।  
+त᳓म् इ᳓न्द्रः प्र᳓त्य् अमुञ्चतौ᳓जसे वीर्या᳙य क᳓म् ।  
+सो᳓ अस्मै ब᳓लम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

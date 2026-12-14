@@ -24,11 +24,11 @@ pāda.
 O Indra, come unto my call, This will I do. So hear it thou. Let these exertions for the sake of Indra guide my wish aright. Therewith, O Jatavedas, Lord of Bodies! may we win us strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒न्द्रा या॑हि मे॒ हव॑मि॒दं क॑रिष्यामि॒ तच्छृ॑णु।  
-इ॒म ऐ॒न्द्रा अ॑तिस॒रा आकू॑तिं॒ सं न॑मन्तु मे।  
-तेभिः॑ शकेम वी॒र्यं१॒॑ जात॑वेद॒स्तनू॑वशिन् ॥
+इन्द्रा᳓ याहि मे ह᳓वम् इदं᳓ करिष्यामि त᳓च् छृणु ।  
+इम᳓ ऐन्द्रा᳓ अतिसरा᳓ आ᳓कूतिं सं᳓ नमन्तु मे ।  
+ते᳓भिः शकेम वीर्य᳙१ं जा᳓तवेदस् त᳓नूवशिन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

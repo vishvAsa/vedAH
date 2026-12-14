@@ -18,10 +18,10 @@ etc. etc.
 He who having this knowledge besprinkles flesh and offers it wins for himself thereby as much as he gains by the perfor- mance of a very successful Twelve-Day sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वान् मां॒समु॑प॒सिच्यो॑प॒हर॑ति ।  
-याव॑द् द्वादशा॒हेने॒ष्ट्वा सुस॑मृद्धेनावरु॒न्धे ताव॑देनेनाव॑ रुन्धे ।
+स᳓ य᳓ एवं᳓ विद्वा᳓न् मांस᳓म् उपसि᳓च्योपह᳓रति ।  
+या᳓वद् द्वादशाहे᳓नेष्ट्वा᳓ सु᳓समृद्धेनावरुन्द्धे᳓ ता᳓वद् एनेना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

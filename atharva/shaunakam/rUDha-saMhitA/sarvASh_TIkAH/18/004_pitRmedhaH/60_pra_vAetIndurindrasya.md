@@ -39,10 +39,10 @@ corruptions have spoiled meter as well as sense.⌋
 Indu is moving forth to Indra's destined place, and slights not as a friend the promise of his friend. Thou, Soma, comest nigh as bridegroom meets the bride, reach- ing the beaker by a course of hundred paths.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र वाए॒तीन्दु॒रिन्द्र॑स्य॒ निष्कृ॑तिं॒ सखा॒ सख्यु॒र्न प्र मि॑नाति संगि॒रः।  
-मर्य॑इव॒ योषाः॒ सम॑र्षसे॒ सोमः॑ क॒लशे॑ श॒तया॑मना प॒था ॥
+प्र᳓ वा᳓ एती᳓न्दुर् इ᳓न्द्रस्य नि᳓ष्कृतिं स᳓खा स᳓ख्युर् न᳓ प्र᳓ मिनाति संगिरः᳓ ।  
+म᳓र्य इव यो᳓षाः स᳓म् अर्षसे सो᳓मः कल᳓शे शत᳓यामना पथा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

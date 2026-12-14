@@ -8,10 +8,10 @@ title = "१२ यदिन्द्रादो दाशराज्ञे"
 When, Indra, thou, as no man could, didst plunge into the Ten Kings' fight, That was a guard for every man: for he is formed to stay disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑न्द्रादो दाशरा॒ज्ञे मानु॑षं॒ वि गा॑हथाः।  
-विरू॑पः॒ सर्व॑स्मा आसीत्स॒ह य॒क्षाय॒ कल्प॑ते ॥
+य᳓द् इन्द्रादो दाशराज्ञे᳓ मा᳓नुषं वि᳓ गाहथाः ।  
+वि᳓रूपः स᳓र्वस्मा आसीत् सह᳓ यक्षा᳓य क᳓ल्पते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

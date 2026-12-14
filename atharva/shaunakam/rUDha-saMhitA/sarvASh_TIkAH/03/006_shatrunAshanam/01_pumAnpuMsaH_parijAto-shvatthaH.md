@@ -24,10 +24,10 @@ hard *khadira* (masc).
 Masculine springs from masculine, Asvattha grows from Kha- dira, May it destroy mine enemies, who hate me and whom I detest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुमा॑न्पुं॒सः परि॑जातोऽश्व॒त्थः ख॑दि॒रादधि॑।  
-स ह॑न्तु॒ शत्रू॑न्माम॒कान्यान॒हं द्वेष्मि॒ ये च॒ माम् ॥
+पु᳓मान् पुंसः᳓ प᳓रिजातो ऽश्वत्थः᳓ खदिरा᳓द् अ᳓धि ।  
+स᳓ हन्तु श᳓त्रून् मामका᳓न् या᳓न् अहं᳓ द्वे᳓ष्मि ये᳓ च मा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -32,10 +32,10 @@ the mss. in reading *payasph-*.
 Sarasvati vouchsafe me wealth, household prosperity, and corn! Let Sinivali bring them, and this Amulet of Udumbara.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ मे॒ धनं॒ सर॑स्वती॒ पय॑स्फातिं च धा॒न्य॑म्।  
-सि॑नीवा॒ल्युपा व॑हाद॒यं चौदु॑म्बरो म॒णिः ॥
+आ᳓ मे ध᳓नं स᳓रस्वती प᳓यस्फातिं च धान्य᳙म् ।  
+सिनीवाल्य् उ᳓पा᳓ वहाद् अयं᳓ चौ᳓दुम्बरो मणिः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,10 +17,10 @@ Aśvins, make ye the mark, in order to thousand-fold prosperity.
 Even as Gods and Asuras, even as mortal men have done, Do ye, that these may multiply in thousands, Asvins! make the mark.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ च॒क्रुर्दे॑वासु॒रा यथा॑ मनु॒ष्या᳡ उ॒त।  
-ए॒वा स॑हस्रपो॒षाय॑ कृणु॒तं लक्ष्मा॑श्विना ॥
+य᳓था चक्रु᳓र् देवासुरा᳓ य᳓था मनुष्या᳙ उत᳓ ।  
+एवा᳓ सहस्रपोषा᳓य कृणुतं᳓ ल᳓क्ष्माश्विना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

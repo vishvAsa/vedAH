@@ -23,10 +23,10 @@ in **c** ⌊render it rather 'brought hither or back'?⌋.
 Return, thy life now vanished into distance! Return, the breath thou drawest and exhalest! Agni hath snatched it from Destruction's bosom: into thyself again I introduce it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॒र्यत्ते॒ अति॑हितं परा॒चैर॑पा॒नः प्रा॒णः पुन॒रा तावि॑ताम्।  
-अ॒ग्निष्टदाहा॒र्निरृ॑तेरु॒पस्था॒त्तदा॒त्मनि॒ पुन॒रा वे॑शयामि ते ॥
+आ᳓युर् य᳓त् ते अ᳓तिहितं पराचै᳓र् अपानः᳓ प्राणः᳓ पु᳓नर् आ᳓ ता᳓व् इताम् ।  
+अग्नि᳓ष् ट᳓द् आ᳓हार् नि᳓रृतेर् उप᳓स्थात् त᳓द् आत्म᳓नि पु᳓नर् आ᳓ वेशयामि ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

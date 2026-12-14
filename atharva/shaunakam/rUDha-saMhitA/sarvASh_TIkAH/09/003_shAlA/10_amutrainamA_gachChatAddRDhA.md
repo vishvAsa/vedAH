@@ -22,10 +22,10 @@ and begins **c** with *tasyas*. ⌊As to *amútra*, cf. Oldenberg, IFA. vi.
 There let her come to meet this man. Firm, strongly fastened,. and prepared Art thou whose several limbs and joints we part and loosen one by one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मुत्रै॑न॒मा ग॑च्छताद्दृ॒ढा न॒द्धा परि॑ष्कृता।  
-यस्या॑स्ते विचृ॒ताम॒स्यङ्ग॑मङ्गं॒ परु॑ष्परुः ॥
+अमु᳓त्रैनम् आ᳓ गछताद् दृढा᳓ नद्धा᳓ प᳓रिष्कृता ।  
+य᳓स्यास् ते विचृता᳓मस्य् अ᳓ङ्गमङ्गं प᳓रुष्परुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

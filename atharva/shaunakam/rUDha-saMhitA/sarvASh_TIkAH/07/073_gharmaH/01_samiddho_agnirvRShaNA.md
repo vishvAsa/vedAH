@@ -27,10 +27,10 @@ the *gharma* as the heated sacrificial butter in the *mahāvīra* dish.
 Inflamed is Agni, Heroes! charioteer of heaven. The caldron boils: the meath is drained to be your food. For we, O Asvins, singers sprung from many a house, invite you to be present at our banquetings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑द्धो अ॒ग्निर्वृ॑षणा र॒थी दि॒वस्त॒प्तो घ॒र्मो दु॑ह्यते वामि॒षे मधु॑।  
-व॒यं हि वां॑ पुरु॒दमा॑सो अश्विना हवामहे सध॒मादे॑षु का॒रवः॑ ॥
+स᳓मिद्धो अग्नि᳓र् वृषणा रथी᳓ दिव᳓स् तप्तो᳓ घर्मो᳓ दुह्यते वाम् इषे᳓ म᳓धु ।  
+वयं᳓ हि᳓ वां पुरुद᳓मासो अश्विना हवामहे सधमा᳓देषु कार᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

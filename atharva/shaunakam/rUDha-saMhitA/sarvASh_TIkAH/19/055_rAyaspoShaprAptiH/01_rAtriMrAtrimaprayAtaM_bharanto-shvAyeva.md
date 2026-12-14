@@ -92,10 +92,10 @@ Night after night bringing [food] without negligence, as grass to a horse standi
 rejoicing together in vigor with wealth's increase, o Agni, may we, your neighbors, not suffer harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रात्रिं॑रात्रि॒मप्र॑यातं॒ भर॒न्तोऽश्वा॑येव॒ तिष्ठ॑ते घा॒सम॒स्मै।  
-रा॒यस्पोषे॑ण॒ समि॒षा मद॑न्तो॒ मा ते॑ अग्ने॒ प्रति॑वेशा रिषाम ॥
+रा᳓त्रिंरात्रिम् अ᳓प्रयातं भ᳓रन्तो᳓ ऽश्वायेव ति᳓ष्ठते घास᳓म् अस्मै᳓ ।  
+राय᳓स् पो᳓षेण स᳓म् इषा᳓ म᳓दन्तो मा᳓ ते अग्ने प्र᳓तिवेशा रिषाम ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

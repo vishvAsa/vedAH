@@ -27,10 +27,10 @@ book exceed the ordinary measure. ⌊For vss. 15, 17-20, cf. AJP. xii.
 On thee have mounted Brihati and Pankti. and Kakup with great splendour, Jatavedas! The cry of Vashat with the voice uplifted and Rohita with seed on thee have mounted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑ रुरोह बृह॒त्यु॒३॒॑त प॒ङ्क्तिरा क॒कुब्वर्च॑सा जातवेदः।  
-आ त्वा॑ रुरोहोष्णिहाक्ष॒रो व॑षट्का॒र आ त्वा॑ रुरोह॒ रोहि॑तो॒ रेत॑सा स॒ह ॥
+आ᳓ त्वा रुरोह बृहत्य् उ᳙त᳓ पङ्क्ति᳓र् आ᳓ ककु᳓ब् व᳓र्चसा जातवेदः ।  
+आ᳓ त्वा रुरोहोष्णिहाक्षरो᳓ वषट्कार᳓ आ᳓ त्वा रुरोह रो᳓हितो रे᳓तसा सह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

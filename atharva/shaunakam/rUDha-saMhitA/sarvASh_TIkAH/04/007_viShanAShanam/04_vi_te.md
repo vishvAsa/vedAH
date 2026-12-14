@@ -27,10 +27,10 @@ to stop working. But see also Weber's note.⌋
 Intoxicater! like a shaft we make thy spirit fly away, Like a pot boiling on the fire, we with our word remove thee hence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ते॒ मदं॑ मदावति श॒रमि॑व पातयामसि।  
-प्र त्वा॑ च॒रुमि॑व॒ येष॑न्तं॒ वच॑सा स्थापयामसि ॥
+वि᳓ ते म᳓दं मदावति शर᳓म् इव पातयामसि ।  
+प्र᳓ त्वा चरु᳓म् इव ये᳓षन्तं व᳓चसा स्थापयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -24,10 +24,10 @@ Anukr. seems to scan as 11 + 12: 10 + 14 + 6 = 53.⌋ Ppp. omits *ye nāu*
 And those, Vachaspati, our own five seasons, sacred to Visva- karman their creator. Even here our friend be Prana: Parameshthin, may Rohita vouchsafe the life and splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाच॑स्पत ऋ॒तवः॒ पञ्च॒ ये नौ॑ वैश्वकर्म॒णाः परि॒ ये सं॑बभू॒वुः।  
-इ॒हैव प्रा॒णः स॒ख्ये नो॑ अस्तु॒ तं त्वा॑ परमेष्ठि॒न्परि॒ रोहि॑त॒ आयु॑षा॒ वर्च॑सा दधातु ॥
+वा᳓चस् पत ऋत᳓वः प᳓ञ्च ये᳓ नौ वैश्वकर्मणाः᳓ प᳓रि ये᳓ संबभूवुः᳓ ।  
+इहै᳓व᳓ प्राणः᳓ सख्ये᳓ नो अस्तु तं᳓ त्वा परमेष्ठिन् प᳓रि रो᳓हित आ᳓युषा व᳓र्चसा दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

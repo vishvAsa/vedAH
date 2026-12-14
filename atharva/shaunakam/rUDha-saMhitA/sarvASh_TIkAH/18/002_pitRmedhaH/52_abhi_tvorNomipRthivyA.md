@@ -22,10 +22,10 @@ heir of the dead man.⌋
 Round thee auspiciously I wrap the vesture of our Mother Earth: Be bliss among the living mine, oblation mid the Fathers thine!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वो॑र्णोमिपृथि॒व्या मा॒तुर्वस्त्रे॑ण भ॒द्रया॑।  
-जी॒वेषु॑ भ॒द्रं तन्मयि॑ स्व॒धा पि॒तृषु॒सा त्वयि॑ ॥
+अभि᳓ त्वोर्णोमि पृथिव्या᳓ मातु᳓र् व᳓स्त्रेण भद्र᳓या ।  
+जीवे᳓षु भद्रं᳓ त᳓न् म᳓यि स्वधा᳓ पितृ᳓षु सा᳓ त्व᳓यि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

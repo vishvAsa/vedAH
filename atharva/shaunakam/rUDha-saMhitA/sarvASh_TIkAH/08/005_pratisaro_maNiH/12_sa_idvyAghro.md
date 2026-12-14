@@ -22,10 +22,10 @@ deprives us of its witness.
 A tiger verily is he, he is a lion, and a bull, Subduer of his foes is he, the man who wears this Amulet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स इद्व्या॒घ्रो भ॑व॒त्यथो॑ सिं॒हो अथो॒ वृषा॑।  
-अथो॑ सपत्न॒कर्श॑नो॒ यो बिभ॑र्ती॒मं म॒णिम् ॥
+स᳓ इ᳓द् व्याघ्रो᳓ भवत्य् अ᳓थो सिंहो᳓ अ᳓थो वृ᳓षा ।  
+अ᳓थो सपत्नक᳓र्शनो यो᳓ बि᳓भर्तीमं᳓ मणि᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

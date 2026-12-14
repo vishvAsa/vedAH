@@ -22,10 +22,10 @@ hymn with it.' The comm. reads *elavak-* in **a**.
 This lowly reverence have I paid to Rudra's dogs with mighty mouths, Hounds terrible with bark and howl, who gorge unmasticated food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒द्रस्यै॑लबका॒रेभ्यो॑ऽसंसूक्तगि॒लेभ्यः॑।  
-इ॒दं म॒हास्ये॑भ्यः॒ श्वभ्यो॑ अकरं॒ नमः॑ ॥
+रुद्र᳓स्यैलबकारे᳓भ्यो ऽसंसूक्तगिले᳓भ्यः ।  
+इदं᳓ महा᳓स्येभ्यः श्व᳓भ्यो अकरं न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

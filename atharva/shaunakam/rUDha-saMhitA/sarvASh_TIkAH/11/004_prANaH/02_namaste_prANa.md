@@ -18,10 +18,10 @@ Ppp. reads in **c** *‘stu* for *prāṇa*.
 Homage, O Prana, to thy roar, to thunder-peal and lightning flash! Homage, O Prana, unto thee what time thou sendest down thy rain!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते प्राण॒ क्रन्दा॑य॒ नम॑स्ते स्तनयि॒त्नवे॑।  
-नम॑स्ते प्राण वि॒द्युते॒ नम॑स्ते प्राण॒ वर्ष॑ते ॥
+न᳓मस् ते प्राण क्र᳓न्दाय न᳓मस् ते स्तनयित्न᳓वे ।  
+न᳓मस् ते प्राण विद्यु᳓ते न᳓मस् ते प्राण व᳓र्षते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

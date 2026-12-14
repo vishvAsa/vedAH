@@ -25,10 +25,10 @@ B.s.m. has it), and with the comm. The latter defines it simply as
 Self-smiting, beating breast and thigh, careless of unguent, with their hair dishevelled, weeping, hags shall run together, when a man is slain, when thou, O Arbudi, hast pierced.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑तिघ्ना॒नाः सं धा॑व॒न्तूरः॑ पटू॒रावा॑घ्ना॒नाः।  
-अ॑घा॒रिणी॑र्विके॒श्यो᳡ रुद॒त्यः१॒॑ पुरु॑षे ह॒ते र॑दि॒ते अ॑र्बुदे॒ तव॑ ॥
+प्रतिघ्नानाः᳓ सं᳓ धावन्तू᳓रः पटूरा᳓व् आघ्नानाः᳓ ।  
+अघारि᳓णीर् विकेश्यो᳙ रुदत्यः᳙ पु᳓रुषे हते᳓ रदिते᳓ अर्बुदे त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

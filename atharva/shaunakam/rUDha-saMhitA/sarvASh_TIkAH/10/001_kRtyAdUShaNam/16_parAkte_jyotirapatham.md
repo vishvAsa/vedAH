@@ -23,10 +23,10 @@ and the description of the Anukr. appears to sanction it.
 No path leads hitherward for thee to travel. Turn thee from us: far off, thy light is yonder. Fly hence across the ninety floods, the rivers most hard to pass. Begone, and be not wounded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑क्ते॒ ज्योति॒रप॑थं ते अ॒र्वाग॒न्यत्रा॒स्मदय॑ना कृणुष्व।  
-परे॑णेहि नव॒तिं ना॒व्या॒३॒॑ अति॑ दु॒र्गाः स्रो॒त्या मा क्ष॑णिष्ठाः॒ परे॑हि ॥
+प᳓राक् ते ज्यो᳓तिर् अ᳓पथं ते अर्वा᳓ग् अन्य᳓त्रास्म᳓द् अ᳓यना कृणुष्व ।  
+प᳓रेणेहि नवतिं᳓ नाव्या᳙३ अ᳓ति दुर्गाः᳓ स्रोत्या᳓ मा᳓ क्षणिष्ठाः प᳓रेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

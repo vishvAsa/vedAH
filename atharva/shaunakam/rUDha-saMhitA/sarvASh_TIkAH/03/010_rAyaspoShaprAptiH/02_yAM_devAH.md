@@ -24,10 +24,10 @@ rātrim up-*, and at the end *-galā*. For *saṁvatsarásya pátnī* (cf. vs.
 May she whom Gods accept with joy, Night who approacheth. as a cow, She who is Consort of the Year, bring us abundant happiness
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां दे॒वाः प्र॑ति॒नन्द॑न्ति॒ रात्रिं॑ धे॒नुमु॑पाय॒तीम्।  
-सं॑वत्स॒रस्य॒ या पत्नी॒ सा नो॑ अस्तु सुमङ्ग॒ली ॥
+यां᳓ देवाः᳓ प्रतिन᳓न्दन्ति रा᳓त्रिम् धेनु᳓म् उपायती᳓म् ।  
+संवत्सर᳓स्य या᳓ प᳓त्नी सा᳓ नो अस्तु सुमङ्गली᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ in **c**.
 God Savitar shall take thy hand, and Soma the King shall make thee rich in goodly offspring, Let Agni, Lord Omniscient, make thee happy, till old old age a wife unto thy husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वस्ते॑ सवि॒ताहस्तं॑ गृह्णातु॒ सोमो॒ राजा॑ सुप्र॒जसं॑ कृणोतु।  
-अ॒ग्निः सु॒भगां॑ ज॒तवे॑दाः॒पत्ये॒ पत्नीं॑ ज॒रद॑ष्टिं कृणोतु ॥
+देव᳓स् ते सविता᳓ ह᳓स्तं गृह्णातु सो᳓मो रा᳓जा सुप्रज᳓सं कृणोतु ।  
+अग्निः᳓ सुभ᳓गां जत᳓वेदाः प᳓त्ये प᳓त्नीं जर᳓दष्टिम् कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

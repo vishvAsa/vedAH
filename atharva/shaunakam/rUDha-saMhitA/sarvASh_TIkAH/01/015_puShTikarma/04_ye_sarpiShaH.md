@@ -21,10 +21,10 @@ from vs. 3, which is of course right.
 All streams of melted butter, and all streams of water and of milk With all these confluent streams of mine we make abundant riches flow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये स॒र्पिषः॑ सं॒स्रव॑न्ति क्षी॒रस्य॑ चोद॒कस्य॑ च।  
-तेभि॑र्मे॒ सर्वैः॑ संस्रा॒वैर्धनं॒ सं स्रा॑वयामसि ॥
+ये᳓ सर्पि᳓षः संस्र᳓वन्ति क्षीर᳓स्य चोदक᳓स्य च ।  
+ते᳓भिर् मे स᳓र्वैः संस्रावै᳓र् ध᳓नं सं᳓ स्रावयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

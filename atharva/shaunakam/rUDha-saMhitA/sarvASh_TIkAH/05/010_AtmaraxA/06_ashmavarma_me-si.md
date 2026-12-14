@@ -19,10 +19,10 @@ It is possible to read these verses as 7 + 12 (or 13 ⌊or 14⌋): 5 = 24
 ए॒तत् स ऋ॑च्छात् ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्मव॒र्म मे॑ऽसि॒ यो मो॒र्ध्वाया॑ दि॒शोऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत्स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मोर्ध्वा᳓या दिशो᳓ ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

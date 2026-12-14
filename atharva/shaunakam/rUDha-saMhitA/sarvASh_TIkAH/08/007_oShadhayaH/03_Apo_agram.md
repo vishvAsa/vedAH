@@ -21,10 +21,10 @@ have *-śan*.
 The Waters are the best, and heavenly Plants. From every limb of thine have they removed Consumption caused by sin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ अग्रं॑ दि॒व्या ओष॑धयः।  
-तास्ते॒ यक्ष्म॑मेन॒स्य१॒॑मङ्गा॑दङ्गादनीनशन् ॥
+आ᳓पो अ᳓ग्रं दिव्या᳓ ओ᳓षधयः ।  
+ता᳓स् ते य᳓क्ष्मम् एनस्य᳙१म् अ᳓ङ्गादङ्गाद् अनीनशन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ come, O Anumati.
 Let the beasts stream together to this cow-pen. Brihaspati who knoweth lead them hither! Let Sinivali guide the foremost homeward. When they have come, Anumati! enclose them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं गो॒ष्ठं प॒शवः॒ सं स्र॑वन्तु॒ बृह॒स्पति॒रा न॑यतु प्रजा॒नन्।  
-सि॑नीवा॒ली न॑य॒त्वाग्र॑मेषामाज॒ग्मुषो॑ अनुमते॒ नि य॑च्छ ॥
+इमं᳓ गोष्ठं᳓ पश᳓वः सं᳓ स्रवन्तु बृ᳓हस्प᳓तिर् आ᳓ नयतु प्रजान᳓न् ।  
+सिनीवाली᳓ नयत्व् आ᳓ग्रम् एषाम् आजग्मु᳓षो अनुमते नि᳓ यछ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

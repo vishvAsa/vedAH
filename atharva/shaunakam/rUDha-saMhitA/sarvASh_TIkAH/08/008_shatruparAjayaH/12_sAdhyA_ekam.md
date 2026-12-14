@@ -19,10 +19,10 @@ ekā udyatā*.
 Forth go the Sadhyas in their might bearing one netpole raised aloft. One pole the Rudras carry, one the Vasus, and the Adityas one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा॒ध्या एकं॑ जालद॒ण्डमु॒द्यत्य॑ य॒न्त्योज॑सा।  
-रु॒द्रा एकं॒ वस॑व॒ एक॑मादि॒त्यैरेक॒ उद्य॑तः ॥
+साध्या᳓ ए᳓कं जालदण्ड᳓म् उद्य᳓त्य यन्त्य् ओ᳓जसा ।  
+रुद्रा᳓ ए᳓कं व᳓सव ए᳓कम् आदित्यै᳓र् ए᳓क उ᳓द्यतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

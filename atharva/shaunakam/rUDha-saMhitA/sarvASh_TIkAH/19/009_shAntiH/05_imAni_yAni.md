@@ -22,10 +22,10 @@ verse (10 + 8 + 7: 8 + 8 = 41) is ill defined by the Anukr.
 These five sense-organs with the mind as sixth, sharpened by Prayer, abiding in my heart, By which the awful spell was made, even by these be peace to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मानि॒ यानि॒ पञ्चे॑न्द्रि॒याणि॒ मनः॑षष्ठानि मे हृ॒दि ब्रह्म॑णा॒ संशि॑तानि।  
-यैरे॒व स॑सृ॒जे घो॒रं तैरे॒व शान्ति॑रस्तु नः ॥
+इमा᳓नि या᳓नि प᳓ञ्चेन्द्रिया᳓नि म᳓नःषष्ठानि मे हृदि᳓ ब्र᳓ह्मणा सं᳓शितानि ।  
+यै᳓र् एव᳓ ससृजे᳓ घोरं᳓ तै᳓र् एव᳓ शा᳓न्तिर् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

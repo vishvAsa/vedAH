@@ -25,10 +25,10 @@ the whole hymn, which he entitles "formula against diarrhœa."
 As in its flight the arrow's point hangs between earth and firmament, So stand this Munja grass between ailment and dysenteric ill!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ द्यां च॑ पृथि॒वीं चा॒न्तस्तिष्ठ॑ति॒ तेज॑नम्।  
-ए॒वा रोगं॑ चास्रा॒वं चा॒न्तस्ति॑ष्ठतु॒ मुञ्ज॒ इत् ॥
+य᳓था द्यां᳓ च पृथिवीं᳓ चान्त᳓स् ति᳓ष्ठति ते᳓जनम् ।  
+एवा᳓ रो᳓गं चास्रावं᳓ चान्त᳓स् तिष्ठतु मु᳓ञ्ज इ᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

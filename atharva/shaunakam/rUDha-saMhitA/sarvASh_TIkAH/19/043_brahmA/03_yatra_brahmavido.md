@@ -17,11 +17,11 @@ impart to me sight: to the sun hail!
 Whither, etc. Thither let Surya lead me, let Surya vouchsafe me power of sight. All hail to Surya
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ ब्रह्म॒विदो॒ यान्ति॑ दी॒क्षया॒ तप॑सा स॒ह।  
-सूर्यो॑ मा॒ तत्र॑ नयतु॒ चक्षुः॒ सूर्यो॑ दधातु मे।  
-सूर्या॑य॒ स्वाहा॑ ॥
+य᳓त्र ब्रह्मवि᳓दो या᳓न्ति दीक्ष᳓या त᳓पसा सह᳓ ।  
+सू᳓र्यो मा त᳓त्र नयतु च᳓क्षुः सू᳓र्यो दधातु मे ।  
+सू᳓र्याय स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

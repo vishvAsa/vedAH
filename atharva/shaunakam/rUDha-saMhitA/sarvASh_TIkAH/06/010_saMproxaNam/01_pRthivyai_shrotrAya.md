@@ -18,9 +18,9 @@ It is not easy to read 22 syllables in the verse.
 All hail for hearing to the Earth, to Trees, to Agni, sovran Lord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒व्यै श्रोत्रा॑य॒ वन॒स्पति॑भ्यो॒ऽग्नयेऽधि॑पतये॒ स्वाहा॑ ॥
+पृथिव्यै᳓ श्रो᳓त्राय व᳓नस्प᳓तिभ्यो ऽग्न᳓ये᳓ ऽधिपतये स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

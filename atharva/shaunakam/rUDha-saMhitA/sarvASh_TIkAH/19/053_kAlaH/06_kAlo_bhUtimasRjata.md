@@ -20,10 +20,10 @@ Ppp. reads bhūtam *asṛjat;* it also omits *ha* in **c**.
 Kala created land; the Sun in Kala hath his light and heat. In Kala rest all things that be: in Kala doth the eye discern.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लो भू॒तिम॑सृजत का॒ले तप॑ति॒ सूर्यः॑।  
-का॒ले ह॒ विश्वा॑ भू॒तानि॑ का॒ले चक्षु॒र्वि प॑श्यति ॥
+कालो᳓ भूति᳓म् असृजत काले᳓ त᳓पति सू᳓र्यः ।  
+काले᳓ ह वि᳓श्वा भूता᳓नि काले᳓ च᳓क्षुर् वि᳓ पश्यति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

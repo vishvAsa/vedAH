@@ -19,9 +19,9 @@ Anukr. notices this time that the verse is *bhurij*.
 Loss of power while sacrificially presented, humiliation when she hath been offered;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभू॑तिरुपह्रि॒यमा॑णा॒ परा॑भूति॒रुप॑हृता ॥
+अ᳓भूतिर् उपह्रिय᳓माणा प᳓राभूतिर् उ᳓पहृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

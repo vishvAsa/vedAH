@@ -25,10 +25,10 @@ have *pṛṣṭyā̀mayam*. Ppp. reads at the beginning *āśarīraṁ*, and in
 Lumbago and rheumatic pain, consumptive cough, and pleurisy, And fever which each Autumn brings, may Jangida make- powerless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आश॑रीकं॒ विश॑रीकं ब॒लासं॑ पृष्ट्याम॒यम्।  
-त॒क्मानं॑ वि॒श्वशा॑रदमर॒सान् ज॑ङ्गि॒डस्क॑रत् ॥
+आ᳓शरीकं वि᳓शरीकं बला᳓सं पृष्ट्यामय᳓म् ।  
+तक्मा᳓नं विश्व᳓शारदम् अरसां᳓ जङ्गिड᳓स् करत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

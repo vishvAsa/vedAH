@@ -19,9 +19,9 @@ is simply *prathama* (or *-mā*): see under the next *anuvāka*.
 All hail for vision to the Stars, to Heaven, to Surya, sovran Lord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वे चक्षु॑षे॒ नक्ष॑त्रेभ्यः॒ सूर्या॒याधि॑पतये॒ स्वाहा॑ ॥
+दिवे᳓ च᳓क्षुषे न᳓क्षत्रेभ्यः सू᳓र्याया᳓धिपतये स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ sound *kiṣ kiṣ*,' or 'constantly injuring' (from the root *kiṣk*).
 Sniffer, and Feeler, him who eats raw flesh, and him who licks his lips, Arayas with the tails of dogs, the yellow Baja hath destroyed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नुजि॒घ्रं प्र॑मृ॒शन्तं॑ क्र॒व्याद॑मु॒त रे॑रि॒हम्।  
-अ॒रायां॑छ्वकि॒ष्किणो॑ ब॒जः पि॒ङ्गो अ॑नीनशत् ॥
+अनुजिघ्रं᳓ प्रमृश᳓न्तं क्रव्या᳓दम् उत᳓ रेरिह᳓म् ।  
+अरा᳓यां छ्वकिष्कि᳓णो बजः᳓ पिङ्गो᳓ अनीनशत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

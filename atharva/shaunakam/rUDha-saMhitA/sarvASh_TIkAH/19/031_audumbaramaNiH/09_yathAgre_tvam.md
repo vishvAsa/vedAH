@@ -20,10 +20,10 @@ unaccented. The majority accent *sphā́tim* in **c**. Ppp. reads in **d**
 As thou, O Forest Tree, wast born with increase when thy life began, So let Sarasvati bestow abundant growth of wealth on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथाग्रे॒ त्वं व॑नस्पते पु॒ष्ठ्या स॒ह ज॑ज्ञि॒षे।  
-ए॒वा धन॑स्य मे स्फा॒तिमा द॑धातु॒ सर॑स्वती ॥
+य᳓था᳓ग्रे त्वं᳓ वनस्पते पुष्ठ्या᳓ सह᳓ जज्ञिषे᳓ ।  
+एवा᳓ ध᳓नस्य मे स्फाति᳓म् आ᳓ दधातु स᳓रस्वती ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

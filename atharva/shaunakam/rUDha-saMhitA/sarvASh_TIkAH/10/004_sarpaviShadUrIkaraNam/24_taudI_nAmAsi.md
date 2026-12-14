@@ -21,10 +21,10 @@ combines *vā ’si* in **b**, and has the easier reading *pados* for
 Thou art a maid called Taudi, or Ghritachi is thy name. Thy place; Is underneath my foot. I take the poison-killing remedy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तौदी॒ नामा॑सि क॒न्या᳡ घृ॒ताची॒ नाम॒ वा अ॑सि।  
-अ॑धस्प॒देन॑ ते प॒दमा द॑दे विष॒दूष॑णम् ॥
+तौ᳓दी ना᳓मासि कन्या᳙ घृता᳓ची ना᳓म वा᳓ असि ।  
+अधस्पदे᳓न ते पद᳓म् आ᳓ ददे विषदू᳓षणम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,10 +22,10 @@ the antithesis of **a** and b, admirably suggested by Deussen's
 A God, thou injurest the Gods: thou movest in the ocean's depth. Men kindle common Agni: him only the higher sages know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वो दे॒वान्म॑र्चयस्य॒न्तश्च॑रस्यर्ण॒वे।  
-स॑मा॒नम॒ग्निमि॑न्धते॒ तं वि॑दुः क॒वयः॒ परे॑ ॥
+देवो᳓ देवा᳓न् मर्चयस्य् अन्त᳓श् चरस्य् अर्णवे᳓ ।  
+समान᳓म् अग्नि᳓म् इन्धते तं᳓ विदुः कव᳓यः प᳓रे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

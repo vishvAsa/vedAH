@@ -10,9 +10,9 @@ Mātariśvan and Pavamāna the two drawers of the rough vehicle, the wind
 the charioteer, the whirlwind the goad,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा॑त॒रिश्वा॑ च॒पव॑मानश्च विपथवा॒हौ वातः॒ सार॑थी रे॒ष्मा प्र॑तो॒दः ॥
+मातरि᳓श्वा च प᳓वमानश् च विपथवाहौ᳓ वा᳓तः सा᳓रथी रेष्मा᳓ प्रतोदः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ noted a reference to Delbrück's *Altindische Syntax*, p. 161.⌋
 This meath do I announce, mingled with butter, to the Angi- rases and the Adityas. With pure hands ne'er laid roughly on a Brahman go, pious. couple, to the world of Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑दि॒त्येभ्यो॒ अङ्गि॑रोभ्यो॒ मध्वि॒दं घृ॒तेन॑ मि॒श्रं प्रति॑ वेदयामि।  
-शु॒द्धह॑स्तौ ब्राह्मण॒स्यानि॑हत्यै॒तं स्व॒र्गं सु॑कृता॒वपी॑तम् ॥
+आदित्ये᳓भ्यो अ᳓ङ्गिरोभ्यो म᳓ध्व् इदं᳓ घृते᳓न मिश्रं᳓ प्र᳓ति वेदयामि ।  
+शुद्ध᳓हस्तौ ब्राह्मणस्या᳓निहत्यैतं᳓ स्वर्गं᳓ सुकृताव् अ᳓पीतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

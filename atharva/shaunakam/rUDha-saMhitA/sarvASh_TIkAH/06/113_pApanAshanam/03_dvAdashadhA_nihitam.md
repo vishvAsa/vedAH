@@ -26,10 +26,10 @@ eleventh *anuvāka;* the Anukr. says: *prāk tasmāt saptatriṅśaḥ*.
 Stored in twelve separate places lies what Trita hath wiped away, the sins of human beings. Thence if the female fiend hath made thee captive, the Gods by prayer shall banish her and free thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वा॑दश॒धा निहि॑तं त्रि॒तस्याप॑मृष्टं मनुष्यैन॒सानि॑।  
-ततो॒ यदि॑ त्वा॒ ग्राहि॑रान॒शे तां ते॑ दे॒वा ब्रह्म॑णा नाशयन्तु ॥
+द्वादशधा᳓ नि᳓हितं त्रित᳓स्या᳓पमृष्टम् मनुष्यैनसा᳓नि ।  
+त᳓तो य᳓दि त्वा ग्रा᳓हिर् आनशे᳓ तां᳓ ते देवा᳓ ब्र᳓ह्मणा नाशयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

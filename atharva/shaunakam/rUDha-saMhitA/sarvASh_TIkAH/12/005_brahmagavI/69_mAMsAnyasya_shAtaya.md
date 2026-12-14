@@ -16,9 +16,9 @@ title = "६९ मांसान्यस्य शातय"
 Tear out his sinews, cause his flesh to fall in pieces from his frame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मां॒सान्य॑स्य शातय॒ स्नावा॑न्यस्य॒ सं वृ॑ह ॥
+मांसा᳓न्य् अस्य शातय स्ना᳓वान्य् अस्य सं᳓ वृह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

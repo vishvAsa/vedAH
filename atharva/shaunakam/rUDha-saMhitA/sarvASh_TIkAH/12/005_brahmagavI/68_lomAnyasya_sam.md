@@ -17,9 +17,9 @@ off;—
 Snatch thou the hair from off his head, and from his body strip the skin:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-लोमा॑न्यस्य॒ सं छि॑न्धि॒ त्वच॑मस्य॒ वि वे॑ष्टय ॥
+लो᳓मान्य् अस्य सं᳓ छिन्धि त्व᳓चम् अस्य वि᳓ वेष्टय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

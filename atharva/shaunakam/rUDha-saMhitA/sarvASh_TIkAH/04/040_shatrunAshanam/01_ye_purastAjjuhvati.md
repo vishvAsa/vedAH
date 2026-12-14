@@ -26,10 +26,10 @@ Anukr.
 O Jatavedas, eastward sacrificers, as foes assail us from the eastern quarter. May they, turned back, be pained for harming Agni. I drive them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पु॒रस्ता॒ज्जुह्व॑ति जातवेदः॒ प्राच्या॑ दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-अ॒ग्निमृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+ये᳓ पुर᳓स्ताज् जु᳓ह्वति जातवेदः प्रा᳓च्या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+अग्नि᳓म् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

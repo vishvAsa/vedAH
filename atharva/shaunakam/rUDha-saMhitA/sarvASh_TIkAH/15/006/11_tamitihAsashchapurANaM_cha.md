@@ -15,9 +15,9 @@ and the *gā́thās* ('songs') and the *nārāśansī́s* ('eulogies').
 Itihasa and Purana and Gathas and Narasansis followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमि॑तिहा॒सश्च॑पुरा॒णं च॒ गाथा॑श्च नाराशं॒सीश्चा॑नु॒व्य᳡चलन् ॥
+त᳓म् इतिहास᳓श् च पुराणं᳓ च गा᳓थाश् च नाराशंसी᳓श् चानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

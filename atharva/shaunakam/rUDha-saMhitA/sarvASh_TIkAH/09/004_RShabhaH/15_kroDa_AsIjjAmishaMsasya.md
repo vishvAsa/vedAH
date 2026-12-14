@@ -21,10 +21,10 @@ obscure. The first pāda has a redundant syllable.
 They made a jest of kindred's curse: a jar of Soma juice was set, What time the deities, convened, assigned the Bull's divided parts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रो॒ड आ॑सीज्जामिशं॒सस्य॒ सोम॑स्य॒ क॒लशो॑ धृ॒तः।  
-दे॒वाः सं॒गत्य॒ यत्सर्व॑ ऋष॒भं व्यक॑ल्पयन् ॥
+क्रोड᳓ आसीज् जामिशंस᳓स्य सो᳓मस्य क्ल᳓शो धृतः᳓ ।  
+देवाः᳓ संग᳓त्य य᳓त् स᳓र्व ऋषभं᳓ व्य᳓कल्पयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

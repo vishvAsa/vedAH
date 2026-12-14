@@ -29,10 +29,10 @@ ends here: cf. p. 389.⌋
 The Night hath come, the gatherer of treasures, bestowing strength, prosperity, and riches. To New Moon's Night let us present oblation: pouring out strength, with milk hath she come hither.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आग॒न्रात्री॑ स॒ङ्गम॑नी॒ वसू॑ना॒मूर्जं॑ पु॒ष्टं वस्वा॑वे॒शय॑न्ती।  
-अ॑मावा॒स्या᳡यै ह॒विषा॑ विधे॒मोर्जं॒ दुहा॑ना॒ पय॑सा न॒ आग॑न् ॥
+आ᳓गन् रा᳓त्री सङ्ग᳓मनी व᳓सूनाम् ऊ᳓र्जं पुष्टं᳓ व᳓स्व् आवेश᳓यन्ती ।  
+अमावास्या᳙यै हवि᳓षा विधेमो᳓र्जं दु᳓हाना प᳓यसा न आ᳓गन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

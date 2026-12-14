@@ -20,9 +20,9 @@ ca saṁdhī*. Bp. reads *īśé* for *īṣé*.
 The threshing-floor is its dish, the wooden swords its shoulders, the car-shafts its backbones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-खलः॒ पात्रं॒ स्फ्यावंसा॑वी॒षे अ॑नू॒क्ये᳡ ॥
+ख᳓लः पा᳓त्रं स्फ्या᳓व् अं᳓साव् ईषे᳓ अनूक्ये᳙ ।
 </details>
 
 <details><summary>पदपाठः</summary>

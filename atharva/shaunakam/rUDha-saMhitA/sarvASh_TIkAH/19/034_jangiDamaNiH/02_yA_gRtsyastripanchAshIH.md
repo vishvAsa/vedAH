@@ -70,10 +70,10 @@ construes *vic* does not seem to me admissible.⌋
 Dice-witcheries, the fifty-threes, the hundred witchcraft-practi- sers, All these may Jangida make weak, bereft of their effectual force.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या गृत्स्य॑स्त्रिपञ्चा॒शीः श॒तं कृ॑त्या॒कृत॑श्च॒ ये।  
-सर्वा॑न्विनक्तु॒ तेज॑सोऽर॒सान् ज॑ङ्गि॒डस्क॑रत् ॥
+या᳓ गृ᳓त्स्यस् त्रिपञ्चाशीः᳓ शतं᳓ कृत्याकृ᳓तश् च ये᳓ ।  
+स᳓र्वान् विनक्तु ते᳓जसो ऽरसां᳓ जङ्गिद᳓स् करत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

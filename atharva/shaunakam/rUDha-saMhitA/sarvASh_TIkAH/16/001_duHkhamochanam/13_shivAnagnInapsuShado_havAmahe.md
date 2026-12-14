@@ -17,9 +17,9 @@ dominion \[and\] splendor, O divine \[waters\].
 We call the gracious Fires that dwell in waters. Goddesses, grant me princely power and splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वान॒ग्नीन॑प्सु॒षदो॑ हवामहे॒ मयि॑ क्ष॒त्रं वर्च॒ आ ध॑त्त दे॒वीः ॥
+शिवा᳓न् अग्नी᳓न् अप्सुष᳓दो हवामहे म᳓यि क्षत्रं᳓ व᳓र्च आ᳓ धत्त देवीः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

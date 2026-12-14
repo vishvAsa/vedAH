@@ -22,10 +22,10 @@ bewitched thee, if a man of thine own' etc.—supply *abhicacā́ra*⌋.
 If any man, a stranger or akin, hath cast a spell on thee, I with my voice to thee declare thy freedom and release there- from.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्त्वा॑भिचे॒रुः पुरु॑षः॒ स्वो यदर॑णो॒ जनः॑।  
-उ॑न्मोचनप्रमोच॒ने उ॒भे वा॒चा व॑दामि ते ॥
+य᳓त् त्वाभिचेरुः᳓ पु᳓रुषः स्वो᳓ य᳓द् अ᳓रणो ज᳓नः ।  
+उन्मोचनप्रमोचने᳓ उभे᳓ वाचा᳓ वदामि ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ authority of only one of his mss., unaccountably substitutes *pra॰ayám*
 Ye who have counted up the earth's expanses, and in the sky smoothed out the air's mid-region, Whose going-forth hath ne'er been reached by any, deliver us, ye two, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ययोः॒ संख्या॑ता॒ वरि॑मा॒ पार्थि॑वानि॒ याभ्यां॒ रजो॑ युपि॒तम॒न्तरि॑क्षे।  
-ययोः॑ प्रा॒यं नान्वा॑नशे॒ कश्च॒न तौ नो॑ मुञ्चत॒मंह॑सः ॥
+य᳓योः सं᳓ख्याता व᳓रिमा पा᳓र्हिवानि या᳓भ्यां र᳓जो युपित᳓म् अन्त᳓रिक्षे ।  
+य᳓योः प्रायं᳓ ना᳓न्व् आनशे क᳓श् चन᳓ तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

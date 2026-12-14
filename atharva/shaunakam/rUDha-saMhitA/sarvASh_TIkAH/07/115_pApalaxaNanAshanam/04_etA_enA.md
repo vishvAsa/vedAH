@@ -27,10 +27,10 @@ however, he does take it as a causative.⌋
 I have disparted these and those like cows who stray on common land. Here let auspicious Fortunes stay: hence have I banished evil ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ता ए॑ना॒ व्याक॑रं खि॒ले गा विष्ठि॑ता इव।  
-रम॑न्तां॒ पुण्या॑ ल॒क्ष्मीर्याः पा॒पीस्ता अ॑नीनशम् ॥
+एता᳓ एना व्या᳓करं खिले᳓ गा᳓ वि᳓ष्ठिता इव ।  
+र᳓मन्तां पु᳓ण्या लक्ष्मी᳓र् याः᳓ पापी᳓स् ता᳓ अनीनशम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

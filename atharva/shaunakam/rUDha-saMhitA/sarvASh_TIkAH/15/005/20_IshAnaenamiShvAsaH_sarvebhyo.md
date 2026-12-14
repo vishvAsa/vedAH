@@ -14,9 +14,9 @@ from all the intermediate directions; not śarva, ⌊not Bhava, not Īśāna,
 Isana the Archer, a deliverer, delivers him from all the intermediate regions. Neither Sarva nor Bhava, nor Isana
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ईशा॑नएनमिष्वा॒सः सर्वे॑भ्यो अन्तर्दे॒शेभ्यो॑ऽनुष्ठा॒तानु॑ तिष्ठति नैनं॑ श॒र्वो नभ॒वो नेशा॑नः ॥
+ई᳓शान एनम् इष्वासः᳓ स᳓र्वेभ्यो अन्तर्देशे᳓भ्यो ऽनुष्ठाता᳓नु तिष्ठति । नै᳓नं शर्वो᳓ न᳓ भवो᳓ ने᳓शानो ॥
 </details>
 
 <details><summary>पदपाठः</summary>

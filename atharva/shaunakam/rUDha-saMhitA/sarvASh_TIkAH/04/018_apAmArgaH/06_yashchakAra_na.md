@@ -34,10 +34,10 @@ failed of thorough revision at W's hands.⌋
 No power had he who wrought the spell: he hurt his foot, he broke his toe. His act hath brought us happiness and pain and sorrow to him- self.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॒कार॒ न श॒शाक॒ कर्तुं॑ श॒श्रे पाद॑म॒ङ्गुरि॑म्।  
-च॒कार॑ भ॒द्रम॒स्मभ्य॑मा॒त्मने॒ तप॑नं॒ तु सः ॥
+य᳓श् चका᳓र न᳓ शशा᳓क क᳓र्तुं शश्रे᳓ पा᳓दम् अङ्गु᳓रिम् ।  
+चका᳓र भद्र᳓म् अस्म᳓भ्यम् आत्म᳓ने त᳓पनम् तु᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

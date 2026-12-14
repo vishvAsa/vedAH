@@ -22,10 +22,10 @@ rather *kakummatī* than *śan̄kumatī*. ⌊It becomes a perfectly regular
 Thou, rugged Plant, art rude and rough, Visha, Vishataki art thou. That thou mayest be cast off by him, as by a bull a barren cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृ॒ष्टासि॑ तृष्टि॒का वि॒षा वि॑षात॒क्य᳡सि।  
-परि॑वृक्ता॒ यथास॑स्यृष॒भस्य॑ व॒शेव॑ ॥
+तृष्टा᳓सि तृष्टिका᳓ विषा᳓ विषातक्य् अ᳙सि ।  
+प᳓रिवृक्ता य᳓था᳓सस्य् ऋषभ᳓स्य वशे᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

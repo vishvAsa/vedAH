@@ -18,10 +18,10 @@ Ppp. has again *dadhmasi* in **b**.
 To Autumn we deliver thee, to Winter, Spring and Summer's care. We trust thee with auspicious years wherein the plants and herbs grow up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒रदे॑ त्वा हेम॒न्ताय॑ वस॒न्ताय॑ ग्री॒ष्माय॒ परि॑ दद्मसि।  
-व॒र्षाणि॒ तुभ्यं॑ स्यो॒नानि॒ येषु॒ वर्ध॑न्त॒ ओष॑धीः ॥
+शर᳓दे त्वा हेमन्ता᳓य वसन्ता᳓य ग्रीष्मा᳓य प᳓रि दद्मसि ।  
+वर्षा᳓णि तु᳓भ्यं स्योना᳓नि ये᳓षु व᳓र्धन्त ओ᳓षधीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

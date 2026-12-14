@@ -57,11 +57,11 @@ comments on the verse, *Rel. Véd.* i. 84, note, ii. 472.
 Let the hoar-frost be sweet to thee. sweetly on thee the rain descend! O full of coolness, thou cool Plant, full of fresh moisture, fresh- ening Herb, Bless us in waters, female Frog: calm and allay this Agni here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं॑ ते नीहा॒रोभ॑वतु॒ शं ते॑ प्रु॒ष्वाव॑ शीयताम्।  
-शीति॑के॒ शीति॑कावति॒ ह्लादि॑के॒ह्लादि॑कावति।  
-म॑ण्डू॒क्य१॒॑प्सु शं भु॑व इ॒मं स्व१॒॑ग्निं श॑मय ॥
+शं ते नीहारो᳓ भवतु शं᳓ ते प्रुष्वा᳓व शीयताम् ।  
+शी᳓तिके शी᳓तिकावति ह्ला᳓दिके ह्ला᳓दिकावति ।  
+मण्डूक्य् अ᳙१प्सु᳓ शं᳓ भुव इमं᳓ स्व् अ᳙ग्निं᳓ शमय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

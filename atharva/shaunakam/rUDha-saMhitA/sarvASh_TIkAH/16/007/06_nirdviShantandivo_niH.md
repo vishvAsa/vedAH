@@ -18,9 +18,9 @@ Compare x. 5. 25 etc.; we should expect *bhajāmas* here as there.
 We scorch out of heaven and earth and firmament the man who hates us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्द्वि॒षन्तं॑दि॒वो निः पृ॑थि॒व्या निर॒न्तरि॑क्षाद्भजाम ॥
+नि᳓र् द्विष᳓न्तं दिवो᳓ निः᳓ पृथिव्या᳓ नि᳓र् अन्त᳓रिक्षाद् भजाम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -39,10 +39,10 @@ Whatever, whichever pieces of wood we place for you, O Agni,
 may all that be clarified butter for you; relish that, O youngest one!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑ग्ने॒ यानि॒ कानि॑ चि॒दा ते॒ दारू॑णि द॒ध्मसि॑।  
-सर्वं॒ तद॑स्तु मे शि॒वं तज्जु॑षस्व यविष्ठ्य ॥
+य᳓द् अग्ने या᳓नि का᳓नि चिद् आ᳓ ते दा᳓रूणि दध्म᳓सि ।  
+स᳓र्वं त᳓द् अस्तु मे शिवं᳓ त᳓ज् जुषस्व यविष्ठ्य ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

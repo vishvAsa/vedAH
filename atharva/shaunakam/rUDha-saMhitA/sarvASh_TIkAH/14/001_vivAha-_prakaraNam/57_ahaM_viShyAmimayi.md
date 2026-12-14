@@ -23,10 +23,10 @@ with the ungirding of the bride.
 I free her: he who sees, within my bosom, my heart's nest knows how her fair form hath struck me. I taste no stolen food: myself untying Varuna's nooses I am freed in spirit.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं विष्या॑मि॒मयि॑ रू॒पम॑स्या॒ वेद॒दित्प॑श्य॒न्मन॑सः कु॒लाय॑म्।  
-न स्तेय॑मद्मि॒मन॒सोद॑मुच्ये स्व॒यं श्र॑थ्ना॒नो वरु॑णस्य॒ पाशा॑न् ॥
+अहं᳓ वि᳓ ष्यामि म᳓यि रूप᳓म् अस्या वे᳓दद् इ᳓त् पश्यन् म᳓नसः कुला᳓यम् ।  
+न᳓ स्ते᳓यम् अद्मि म᳓नसो᳓द् अमुच्ये स्वयं᳓ श्रथ्नानो᳓ व᳓रुणस्य पा᳓शान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ it balances the redundancy of **b** with the deficiency of **c**.⌋
 They who have given a cow who drops a calf each season, or an ox, A coverlet, a robe, or gold, go to the loftiest sphere of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नुपू॒र्वव॑त्सां धे॒नुम॑न॒ड्वाह॑मुप॒बर्ह॑णम्।  
-वासो॒ हिर॑ण्यं द॒त्त्वा ते य॑न्ति॒ दिव॑मुत्त॒माम् ॥
+अनुपूर्व᳓वत्सां धेनु᳓म् अनड्वा᳓हम् उपब᳓र्हणम् ।  
+वा᳓सो हि᳓रण्यं दत्त्वा᳓ ते᳓ यन्ति दि᳓वम् उत्तमा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

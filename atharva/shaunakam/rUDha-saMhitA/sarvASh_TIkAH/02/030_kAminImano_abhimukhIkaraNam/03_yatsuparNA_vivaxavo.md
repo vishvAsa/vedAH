@@ -26,10 +26,10 @@ declines to sanction the contraction *śalyé ’va* in **d**.
 When eagles, calling out aloud, are screaming in the joy of health, Then to my calling let her come, as to the arrow's neck the shaft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्सु॑प॒र्णा वि॑व॒क्षवो॑ अनमी॒वा वि॑व॒क्षवः॑।  
-तत्र॑ मे गछता॒द्धवं॑ श॒ल्य इ॑व॒ कुल्म॑लं॒ यथा॑ ॥
+य᳓त् सुपर्णा᳓ विवक्ष᳓वो अनमीवा᳓ विवक्ष᳓वः ।  
+त᳓त्र मे गछताद् ध᳓वं शल्य᳓ इव कु᳓ल्मलं य᳓था ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ liquid. With **a, b** compare RV. ii. 23. 12.
 If any King who deems himself mighty would eat a Brahman up, Rent and disrupted is that realm wherein a Brahman is oppres- sed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒ग्रो राजा॒ मन्य॑मानो ब्राह्म॒णं यो जिघ॑त्सति।  
-परा॒ तत्सि॑च्यते रा॒ष्ट्रं ब्रा॑ह्म॒णो यत्र॑ जी॒यते॑ ॥
+उग्रो᳓ रा᳓जा म᳓न्यमानो ब्राह्मणं᳓ यो᳓ जि᳓घत्सति ।  
+प᳓रा त᳓त् सिच्यते राष्ट्रं᳓ ब्राह्मणो᳓ य᳓त्र जीय᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ viṣaṁ*.⌋
 Thou creature who inflictest wounds both with thy mouth and with thy tail, No poison in thy mouth hast thou: what at thy tail's root will there be?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य उ॒भाभ्यां॑ प्र॒हर॑सि॒ पुच्छे॑न चा॒स्ये᳡न च।  
-आ॒स्ये॒३॒॑ न ते॑ वि॒षं किमु॑ ते पुच्छ॒धाव॑सत् ॥
+य᳓ उभा᳓भ्यां प्रह᳓रसि पु᳓छेन चास्ये᳙न च ।  
+आस्ये᳙३ न᳓ ते विषं᳓ कि᳓म् उ ते पुछधा᳓व् असत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ necessity of reckoning the verse as *virāj*. Ppp. combines in **b**
 Thou pourest out the Waters first, and corn-lands afterward, O Cow. Thirdly thou pourest princely sway. O Cow, thou pourest food and milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पस्त्वं धु॑क्षे प्रथ॒मा उ॒र्वरा॒ अप॑रा वशे।  
-तृ॒तीयं॑ रा॒ष्ट्रं धु॒क्षेऽन्नं॑ क्षी॒रं व॑शे॒ त्वम् ॥
+अप᳓स् त्वं᳓ धुक्षे प्रथमा᳓ उर्व᳓रा अ᳓परा वशे ।  
+तृती᳓यं राष्ट्रं᳓ धुक्षे᳓ ऽन्नं क्षीरं᳓ वशे त्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

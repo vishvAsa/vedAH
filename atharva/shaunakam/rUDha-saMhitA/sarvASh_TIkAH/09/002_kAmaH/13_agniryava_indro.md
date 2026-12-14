@@ -24,10 +24,10 @@ being intended between *yáva* 'barley' and the root *yu* 'repel';
 Agni averts, Indra averts, and Soma: may the averting Gods avert this foeman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्यव॒ इन्द्रो॒ यवः॒ सोमो॒ यवः॑।  
-य॑व॒यावा॑नो दे॒वा य॑वयन्त्वेनम् ॥
+अग्नि᳓र् य᳓व इ᳓न्द्रो य᳓वः सो᳓मो य᳓वः ।  
+यवया᳓वानो देवा᳓ यवयन्त्व् एनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

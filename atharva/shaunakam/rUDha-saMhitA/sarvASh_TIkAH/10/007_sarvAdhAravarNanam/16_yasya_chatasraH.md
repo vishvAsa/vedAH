@@ -23,10 +23,10 @@ text against his fifteen authorities, which give *prapyasā́s*.
 Who out of many, tell me, is that Skambha, He whose chief arteries stand there, the sky's four regions, he irk whom Sacrifice putteth forth its might?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ चत॑स्रः प्र॒दिशो॑ ना॒ड्य१॒॑स्तिष्ठ॑न्ति प्रथ॒माः।  
-य॒ज्ञो यत्र॒ परा॑क्रान्तः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्य च᳓तस्रः प्रदि᳓शो नाड्य᳙१स् ति᳓ष्ठन्ति प्रथमाः᳓ ।  
+यज्ञो᳓ य᳓त्र प᳓राक्रान्तः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

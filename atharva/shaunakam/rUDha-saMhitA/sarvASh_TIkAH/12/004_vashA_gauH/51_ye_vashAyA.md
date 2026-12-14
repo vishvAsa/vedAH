@@ -18,10 +18,10 @@ Ppp. combines in **a** *vaśāyā ’dā-*, and in **c-d** *jālmā ”vṛś-*.
 The men of evil counsel who advise refusal of the Cow, Miscreants, through their foolishness, are subjected to Indra's wrath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये व॒शाया॒ अदा॑नाय॒ वद॑न्ति परिरा॒पिणः॑।  
-इन्द्र॑स्य म॒न्यवे॑ जा॒ल्मा आ वृ॑श्चन्ते॒ अचि॑त्त्या ॥
+ये᳓ वशा᳓या अ᳓दानाय व᳓दन्ति परिरापि᳓णः ।  
+इ᳓न्द्रस्य मन्य᳓वे जाल्मा᳓ आ᳓ वृश्चन्ते अ᳓चित्त्या ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

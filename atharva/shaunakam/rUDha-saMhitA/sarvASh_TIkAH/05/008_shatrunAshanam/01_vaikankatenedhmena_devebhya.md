@@ -20,10 +20,10 @@ Ppp. reads *sādaya*, which is better, in **c**, and combines *sarvā
 With fuel of Vikankata bring molten butter to the Gods. O Agni, make them joyful here: let them all come unto my call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑कङ्क॒तेने॒ध्मेन॑ दे॒वेभ्य॒ आज्यं॑ वह।  
-अग्ने॒ ताँ इ॒ह मा॑दय॒ सर्व॒ आ य॑न्तु मे॒ हव॑म् ॥
+वैकङ्कते᳓नेध्मे᳓न देवे᳓भ्य आ᳓ज्यं वह ।  
+अ᳓ग्ने ता᳓म् इह᳓ मादय स᳓र्व आ᳓ यन्तु मे ह᳓वम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

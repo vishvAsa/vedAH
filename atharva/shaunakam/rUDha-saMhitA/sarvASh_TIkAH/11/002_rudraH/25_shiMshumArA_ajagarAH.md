@@ -35,10 +35,10 @@ leaves it out.
 Porpoises, serpents, strange aquatic monsters, fishes, and things unclean at which thou shootest. Nothing is far for thee, naught checks thee, Bhava! The whole earth in a moment thou surveyest. From the east sea thou smitest in the northern.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शिं॒शु॒मारा॑ अजग॒राः पु॑री॒कया॑ ज॒षा मत्स्या॑ रज॒सा येभ्यो॒ अस्य॑सि।  
-न ते॑ दू॒रं न प॑रि॒ष्ठास्ति॑ ते भव स॒द्यः सर्वा॒न्परि॑ पश्यसि॒ भूमिं॒ पूर्व॑स्माद्धं॒स्युत्त॑रस्मिन्समु॒द्रे ॥
+शिशुमा᳓रा अजगराः᳓ पुरीक᳓या जषा᳓ म᳓त्स्या रजसा᳓ ये᳓भ्यो अ᳓स्यसि ।  
+न᳓ ते दूरं᳓ न᳓ परिष्ठा᳓स्ति ते भव सद्यः᳓ स᳓र्वान् प᳓रि पश्यसि भू᳓मिं पू᳓र्वस्माद् धंस्य् उ᳓त्तरस्मिन् समुद्रे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

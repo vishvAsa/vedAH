@@ -13,9 +13,9 @@ title = "४२ तां पृथी"
 तां पृथी॑ वै॒न्योऽधो॒क् तां कृ॒षिं च॑ स॒स्यं चा॑धोक् ॥११॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां पृथी॑ वै॒न्यो᳡धो॒क्तां कृ॒षिं च॑ स॒स्यं चा॑धोक्।
+तां᳓ पृ᳓थी वैन्यो᳙ ऽधोक् तां᳓ कृषिं᳓ च सस्यं᳓ चाधोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>

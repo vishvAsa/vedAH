@@ -20,10 +20,10 @@ Ppp. preserves unity of construction through the verse, by reading, for
 This will stay witchcraft wrought for thee, will guard thee from the fear of man: From all distress and misery this Varana will shield thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं ते॑ कृ॒त्यां वित॑तां॒ पौरु॑षेयाद॒यं भ॒यात्।  
-अ॒यं त्वा॒ सर्व॑स्मात्पा॒पाद्व॑र॒णो वा॑रयिष्यते ॥
+अयं᳓ ते कृत्यां᳓ वि᳓तताम् पौ᳓रुषेयाद् अयं᳓ भया᳓त् ।  
+अयं᳓ त्वा स᳓र्वस्मात् पापा᳓द् वरणो᳓ वारयिष्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

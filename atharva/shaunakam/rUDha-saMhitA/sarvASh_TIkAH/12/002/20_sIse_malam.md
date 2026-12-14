@@ -19,10 +19,10 @@ Compare xiv. 2. 67. ⌊Cf. MGS. ii. 1. 10.⌋
 Wipe off pollution, lay it in the lead and in the black-hued sheep, And headache in the cushion; then be cleansed and fit to sacri- fice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीसे॒ मलं॑ सादयि॒त्वा शी॑र्ष॒क्तिमु॑प॒बर्ह॑णे।  
-अव्या॒मसि॑क्न्यां मृ॒ष्ट्वा शु॒द्धा भ॑वत य॒ज्ञियाः॑ ॥
+सी᳓से म᳓लं सादयित्वा᳓ शीर्षक्ति᳓म् उपब᳓र्हणे ।  
+अ᳓व्याम् अ᳓सिक्न्यां मृष्ट्वा᳓ शुद्धा᳓ भवत यज्ञि᳓याः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

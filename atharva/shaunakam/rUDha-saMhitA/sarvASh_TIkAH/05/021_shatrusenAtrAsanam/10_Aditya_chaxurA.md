@@ -21,10 +21,10 @@ who are to be hampered in going, after losing their power of arm.
 Aditya, take their sight away! Follow them close, ye motes of light. Let them cleave fast to foot-bound hosts when strength of arm hath past away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदि॑त्य॒ चक्षु॒रा द॑त्स्व॒ मरी॑च॒योऽनु॑ धावत।  
-प॑त्स॒ङ्गिनी॒रा स॑जन्तु॒ विग॑ते बाहुवी॒र्ये॑ ॥
+आ᳓दित्य च᳓क्षुर् आ᳓ दत्स्व म᳓रीचयो᳓ ऽनु धावत ।  
+पत्सङ्गि᳓नीर् आ᳓ सजन्तु वि᳓गते बाहुवीर्ये᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

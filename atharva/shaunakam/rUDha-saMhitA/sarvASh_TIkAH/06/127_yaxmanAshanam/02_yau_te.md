@@ -25,10 +25,10 @@ in **b** (= *apakṛṣṭam āśritāu;* and *kakṣe* = *bāhumūle*, comm.).
 Those nerves of thine, Consumption! which stand closely hidden in thy groin I know the balm for that disease: the magic cure is Sipudru.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ ते॑ बलास॒ तिष्ठ॑तः॒ कक्षे॑ मु॒ष्कावप॑श्रितौ।  
-वेदा॒हं तस्य॑ भेष॒जं ची॒पुद्रु॑रभि॒चक्ष॑णम् ॥
+यौ᳓ ते बलास ति᳓ष्ठतः क᳓क्षे मुष्का᳓व् अ᳓पश्रितौ ।  
+वे᳓दाहं᳓ त᳓स्य भेषजं᳓ चीपु᳓द्रुर् अभिच᳓क्षणम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

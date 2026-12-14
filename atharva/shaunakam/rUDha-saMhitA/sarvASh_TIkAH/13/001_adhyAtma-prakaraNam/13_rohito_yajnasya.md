@@ -27,10 +27,10 @@ the Anukr. ⌊52 syllables⌋ ⌊nearly⌋ fits it mechanically.
 Rohita is the sire and mouth of worship: to him with voice, ear, heart I pay oblation. To Rohita come Gods with joyful spirit. May he by risings raise me till I join him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहि॑तो य॒ज्ञस्य॑ जनि॒ता मुखं॑ च॒ रोहि॑ताय वा॒चा श्रोत्रे॑ण॒ मन॑सा जुहोमि।  
-रोहि॑तं दे॒वा य॑न्ति सुमन॒स्यमा॑नाः॒ स मा॒ रोहैः॑ सामि॒त्यै रो॑हयतु ॥
+रो᳓हितो यज्ञ᳓स्य जनिता᳓ मु᳓खं च रो᳓हिताय वाचा᳓ श्रो᳓त्रेण म᳓नसा जुहोमि ।  
+रो᳓हितं देवा᳓ यन्ति सुमनस्य᳓मानाः स᳓ मा रो᳓हैः सामित्यै᳓ रोहयतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -34,10 +34,10 @@ accusative: so that both meter and syntax combine to cast suspicion on
 Bringing delight, prolonging our existence, here let our own, the Fathers, dwell together. Coming with sacrifice may we assist them, living long lives through many autumn seasons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वि॑शन्त्वि॒हपि॒तरः॒ स्वा नः॑ स्यो॒नं कृ॒ण्वन्तः॑ प्रति॒रन्त॒ आयुः॑।  
-तेभ्यः॑ शकेम ह॒विषा॒नक्ष॑माणा॒ ज्योग्जीव॑न्तः श॒रदः॑ पुरू॒चीः ॥
+सं᳓ विशन्त्व् इह᳓ पित᳓रः स्वा᳓ नः स्योनं᳓ कृण्व᳓न्तः प्रतिर᳓न्त आ᳓युः ।  
+ते᳓भ्यः शकेम हवि᳓षा न᳓क्षमाणा ज्यो᳓ग् जी᳓वन्तः शर᳓दः पुरूचीः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

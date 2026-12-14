@@ -19,10 +19,10 @@ Ppp. omits *nas* before *brūhi* in **a**, and has at the end *arāmasi*
 Do us no harm, but comfort us: avoid thou us, and be not wroth. Never let us contend with thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ हिंसी॒रधि॑ नो ब्रूहि॒ परि॑ णो वृङ्ग्धि॒ मा क्रु॑धः।  
-मा त्वया॒ सम॑रामहि ॥
+मा᳓ नो हिंसीर् अ᳓धि नो ब्रूहि प᳓रि णो वृङ्ग्धि मा᳓ क्रुधः ।  
+मा᳓ त्व᳓या स᳓म् अरामहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

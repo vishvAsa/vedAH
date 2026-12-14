@@ -23,10 +23,10 @@ under *úpa* accordingly.⌋
 With reverence we sign thy praise, O Hotar-priest Vaisvanara. Over our children keep thou watch, over our bodies, kine, and lives.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ त्वा॒ नम॑सा व॒यं होत॑र्वैश्वानर स्तु॒मः।  
-स नः॑ प्र॒जास्वा॒त्मसु॒ गोषु॑ प्रा॒णेषु॑ जागृहि ॥
+उ᳓प त्वा न᳓मसा वयं᳓ हो᳓तर् वैश्वानर स्तुमः᳓ ।  
+स᳓ नः प्रजा᳓स्व् आत्म᳓सु गो᳓षु प्राणे᳓षु जागृहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

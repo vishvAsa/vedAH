@@ -19,10 +19,10 @@ The comm. understands *vātikṛta* as *vātarogāviṣṭaśarīra*. ⌊Cf. vi.
 Asuras buried thee in earth: the Gods again uplifted thee. Healer of sickness caused by wounds and healer of the missile's rent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असु॑रास्त्वा॒ न्य᳡खनन्दे॒वास्त्वोद॑वप॒न्पुनः॑।  
-वा॒तीकृ॑तस्य भेष॒जीमथो॑ क्षि॒प्तस्य॑ भेष॒जीम् ॥
+अ᳓सुरास् त्वा न्य् अ᳙खनन् देवा᳓स् त्वो᳓द् अवपन् पु᳓नः ।  
+वाती᳓कृतस्य भेषजी᳓म् अ᳓थो क्षिप्त᳓स्य भेषजी᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

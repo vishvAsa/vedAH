@@ -26,10 +26,10 @@ duritā́ni víśvā*. In **d**, both RV. and Ppp. (also the comm.) end with
 Drive forth the Dove, chase it with holy verses: rejoicing bring we hither food and cattle, Obliterating traces of misfortune. Most fleet may it fly forth and leave us vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒चा क॒पोतं॑ नुदत प्र॒णोद॒मिषं॒ मद॑न्तः॒ परि॒ गां न॑यामः।  
-सं॑लो॒भय॑न्तो दुरि॒ता प॒दानि॑ हि॒त्वा न॒ ऊर्जं॒ प्र प॑दा॒त्पथि॑ष्ठः ॥
+ऋचा᳓ कपो᳓तं नुदत प्रणो᳓दम् इ᳓षं म᳓दन्तः प᳓रि गां᳓ नयामः ।  
+संलोभ᳓यन्तो दुरिता᳓ पदा᳓नि हित्वा᳓ न ऊ᳓र्जं प्र᳓ पदात् प᳓थिष्ठः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ may well be the case. Ppp. ⌊has *hastāṁ* and⌋ combines *saptarṣayas*.
 This second hand of Aditi, this ladle which the Seven Rishis, world-creators, fashioned. May this scoop deftly pile upon the altar, therein, the members of the rice-oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदि॑ते॒र्हस्तां॒ स्रुच॑मे॒तां द्वि॒तीयां॑ सप्तऋ॒षयो॑ भूत॒कृतो॒ यामकृ॑ण्वन्।  
-सा गात्रा॑णि वि॒दुष्यो॑द॒नस्य॒ दर्वि॒र्वेद्या॒मध्ये॑नं चिनोतु ॥
+अ᳓दितेर् ह᳓स्तां स्रु᳓चम् एतां᳓ द्विती᳓यां सप्तऋष᳓यो भूतकृ᳓तो या᳓म् अ᳓कृण्वन् ।  
+सा᳓ गा᳓त्राणि विदु᳓ष्य् ओदन᳓स्य द᳓र्विर् वे᳓द्याम् अ᳓ध्य् एनं चिनोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

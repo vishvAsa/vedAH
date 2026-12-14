@@ -20,10 +20,10 @@ bkogyabhūtām*.
 That which upholds the Earth, the all-sustainer, that which hath filled air's middle realm with moisture, Which, raised on high in grandeur, stablished heaven,--I with this Odana will conquer Mrityu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो दा॒धार॑ पृथि॒वीं वि॒श्वभो॑जसं॒ यो अ॒न्तरि॑क्ष॒मापृ॑णा॒द्रसे॑न।  
-यो अस्त॑भ्ना॒द्दिव॑मू॒र्ध्वो म॑हि॒म्ना ते॑नौद॒नेनाति॑ तराणि मृ॒त्युम् ॥
+यो᳓ दाधा᳓र पृथिवीं᳓ विश्व᳓भोजसं यो᳓ अन्त᳓रिक्षम् आ᳓पृणाद् र᳓सेन ।  
+यो᳓ अ᳓स्तभ्नाद् दि᳓वम् ऊर्ध्वो᳓ महिम्ना᳓ तेनौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

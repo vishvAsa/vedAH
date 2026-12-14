@@ -21,10 +21,10 @@ Ppp. begins *pra jyotiṣmantaṁ sukṛtāṁ lok-;* and reads **c, d** thus:
 Seeking the world of good men who have worshipped, he gives the Goat Panchaudana to the Brahman. Win thou this world as thy complete possession. Auspicious unto us be he, accepted!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॑जा॒नानां॑ सु॒कृतां॑ लो॒कमीप्स॒न्पञ्चौ॑दनं ब्र॒ह्मणे॒ऽजं द॑दाति।  
-स व्या᳡प्तिम॒भि लो॒कं ज॑यै॒तं शि॒वो॒३॒॑ऽस्मभ्यं॒ प्रति॑गृहीतो अस्तु ॥
+ईजाना᳓नां सुकृ᳓तां लोक᳓म् ई᳓प्सन् प᳓ञ्चौदनं ब्रह्म᳓णे ऽजं᳓ ददाति ।  
+स᳓ व्या᳙प्तिम् अभि᳓ लोकं᳓ जयैतं᳓ शिवो᳙३ ऽस्म᳓भ्यं प्र᳓तिगृहीतो अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

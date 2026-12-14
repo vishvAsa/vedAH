@@ -19,12 +19,12 @@ vs. 6. Ppp. reads *hiraṇyena nāur* ⌊and omits **c, d**⌋.
 There moved through heaven a golden ship, a ship with cordage wrought of gold: There is embodiment of life that dies not; thence was Kushtha born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑र॒ण्ययी॒ नौर॑चर॒द्धिर॑ण्यबन्धना दि॒वि।  
-तत्रा॒मृत॑स्य॒ चक्ष॑णं॒ ततः॒ कुष्ठो॑ अजायत।  
-स कुष्ठो॑ वि॒श्वभे॑षजः सा॒कं सोमे॑न तिष्ठति।  
-त॒क्मानं॒ सर्वं॑ नाशय॒ सर्वा॑श्च यातुधा॒न्यः᳡ ॥
+हिरण्य᳓यी नौ᳓र् अचरद् धि᳓रण्यबन्धना दिवि᳓ ।  
+त᳓त्रामृ᳓तस्य च᳓क्षणं त᳓तः कु᳓ष्ठो अजायत ।  
+स᳓ कु᳓ष्ठो विश्व᳓भेषजः साकं᳓ सो᳓मेन तिष्ठति ।  
+तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -26,10 +26,10 @@ branch, and with vs. 7 made to float away.
 With mental power I drive them forth, drive them with intellect and charm. We banish and expel them with the branch of an Asvattha tree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रैणा॑न्नुदे॒ मन॑सा॒ प्र चि॒त्तेनो॒त ब्रह्म॑णा।  
-प्रैणा॑न्वृ॒क्षस्य॒ शाख॑याश्व॒त्थस्य॑ नुदामहे ॥
+प्रै᳓णान् नुदे म᳓नसा प्र᳓ चित्ते᳓नोत᳓ ब्र᳓ह्मणा ।  
+प्रै᳓णान् वृक्ष᳓स्य शा᳓खयाश्वत्थ᳓स्य नुदामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

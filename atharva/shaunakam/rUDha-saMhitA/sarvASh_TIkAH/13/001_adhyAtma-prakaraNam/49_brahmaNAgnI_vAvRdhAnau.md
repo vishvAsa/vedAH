@@ -21,10 +21,10 @@ vs. 28 **b**.
 Both Agins-Rohita's who found the light of heaven--made strong by prayer, Waxing by prayer, adored with prayer, by prayer enkindled, sacrificed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णा॒ग्नी वा॑वृधा॒नौ ब्रह्म॑वृद्धौ॒ ब्रह्मा॑हुतौ।  
-ब्रह्मे॑द्धाव॒ग्नी ई॑जाते॒ रोहि॑तस्य स्व॒र्विदः॑ ॥
+ब्र᳓ह्मणाग्नी᳓ वावृधानौ᳓ ब्र᳓ह्मवृद्धौ ब्र᳓ह्माहुतौ ।  
+ब्र᳓ह्मेद्धाव् अग्नी᳓ ईजाते रो᳓हितस्य स्वर्वि᳓दः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

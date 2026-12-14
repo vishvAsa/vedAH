@@ -25,10 +25,10 @@ new garment.
 Now let this artificial comb, wrought with a hundred teeth, remove Aught of impurity that dims the hair upon this woman's head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒त्रिमः॒कण्ट॑कः श॒तद॒न्य ए॒षः।  
-अपा॒स्याः केश्यं॒ मल॒मप॑ शीर्ष॒ण्यं᳡ लिखात् ॥
+कृत्रि᳓मः क᳓ण्टकः शत᳓दन् य᳓ एषः᳓ ।  
+अ᳓पास्याः᳓ के᳓श्यं म᳓लम् अ᳓प शीर्षण्यं᳙ लिखात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

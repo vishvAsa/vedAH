@@ -22,10 +22,10 @@ casts no light on the strange and obscure meaning.
 Whom Visvakarman with oblation followed, when she was set in mid-air's billowy ocean A useful vessel, hid, when, for enjoyment, she was made mani- fest to those with mothers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याम॒न्वैच्छ॑द्ध॒विषा॑ वि॒श्वक॑र्मा॒न्तर॑र्ण॒वे रज॑सि॒ प्रवि॑ष्टाम्।  
-भु॑जि॒ष्यं१॒॑ पात्रं॒ निहि॑तं॒ गुहा॒ यदा॒विर्भोगे॑ अभवन्मातृ॒मद्भ्यः॑ ॥
+या᳓म् अन्वै᳓छद् धवि᳓षा विश्व᳓कर्मान्त᳓र् अर्णवे᳓ र᳓जसि प्र᳓विष्टाम् ।  
+भुजिष्य᳙१ं पा᳓त्रं नि᳓हितं गु᳓हा य᳓द् आवि᳓र् भो᳓गे अभवन् मातृम᳓द्भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

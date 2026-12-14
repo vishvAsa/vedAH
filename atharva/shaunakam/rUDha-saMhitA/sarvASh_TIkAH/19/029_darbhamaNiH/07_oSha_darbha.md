@@ -17,10 +17,10 @@ The majority of mss. combine in **a-b** *me óṣa*, and SPP. follows them.
 Burn thou, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑ दर्भ स॒पत्ना॑न्मे॒ ओष॑ मे पृतनाय॒तः।  
-ओष॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ ओष॑ मे द्विष॒तो म॑णे ॥
+ओ᳓ष दर्भ सप᳓त्नान् मे ओ᳓ष मे पृतनायतः᳓ ।  
+ओ᳓ष मे स᳓र्वान् दुर्हा᳓र्दो ओ᳓ष मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

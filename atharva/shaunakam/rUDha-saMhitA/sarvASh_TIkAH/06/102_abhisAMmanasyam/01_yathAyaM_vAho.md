@@ -21,10 +21,10 @@ or adjunct⌋ of the verbs—which is also possible.
 Even as this ox, O Asvins, steps and turns together with his mate, So let thy fancy turn itself, come nearer, and unite with me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒यं वा॒हो अ॑श्विना स॒मैति॒ सं च॒ वर्त॑ते।  
-ए॒वा माम॒भि ते॒ मनः॑ स॒मैतु॒ सं च॑ वर्तताम् ॥
+य᳓थयं᳓ वाहो᳓ अश्विना समै᳓ति सं᳓ च व᳓र्तते ।  
+एवा᳓ मा᳓म् अभि᳓ ते म᳓नः समै᳓तु सं᳓ च वर्तताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

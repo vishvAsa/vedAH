@@ -18,9 +18,9 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 यदि॑ द्विवृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ द्विवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि द्विवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -32,10 +32,10 @@ resolution *vi-śu-ā* to make it full ⌊*víśvāni* would be easier⌋.
 I round the circumjacent worlds have travelled to see the far- extended thread of Order. Wherein the Gods, obtaining life eternal, have risen upward to one common birthplace.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ विश्वा॒ भुव॑नान्यायमृ॒तस्य॒ तन्तुं॒ वित॑तं दृ॒शे कम्।  
-यत्र॑ दे॒वा अ॒मृत॑मानशा॒नाः स॑मा॒ने योना॒वध्यैर॑यन्त ॥
+प᳓रि वि᳓श्वा भु᳓वनान्य् आयम् ऋत᳓स्य त᳓न्तुं वि᳓ततं दृशे᳓ क᳓म् ।  
+य᳓त्र देवा᳓ अमृ᳓तम् आनशानाः᳓ समाने᳓ यो᳓नाव् अ᳓ध्य् ऐ᳓रयन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ The comm. reads *udyatam* (= *grahavikāreṇo ’dbhrāntam*) instead of
 Let Agni gently soothe thy mind when fierce excitement troubles it. Well-skilled I make a medicine that thou no larger mayst be mad.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निष्टे॒ नि श॑मयतु॒ यदि॑ ते॒ मन॒ उद्यु॑तम्।  
-कृ॑णोमि वि॒द्वान्भे॑ष॒जं यथानु॑न्मदि॒तोऽस॑सि ॥
+अग्नि᳓ष् टे नि᳓ शमयतु य᳓दि ते म᳓न उ᳓द्यतम् ।  
+कृणोमि विद्वा᳓न् भेषजं᳓ य᳓था᳓नुन्मदितो᳓ ऽससि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

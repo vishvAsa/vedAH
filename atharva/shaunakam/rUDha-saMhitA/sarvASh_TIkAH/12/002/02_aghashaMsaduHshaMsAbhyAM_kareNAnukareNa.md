@@ -21,10 +21,10 @@ p. 72⌋.
 With this we chase and banish all consumptive malady and Death, With sinner andamalicious man, with helper and with minister,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑घशंसदुःशं॒साभ्यां॑ क॒रेणा॑नुक॒रेण॑ च।  
-यक्ष्मं॑ च॒ सर्वं॒ तेने॒तो मृ॒त्युं च॒ निर॑जामसि ॥
+अघशंसदुःशंसा᳓भ्यां करे᳓णानुकरे᳓ण च ।  
+य᳓क्ष्मं च स᳓र्वं ते᳓नेतो᳓ मृत्युं᳓ च नि᳓र् अजामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

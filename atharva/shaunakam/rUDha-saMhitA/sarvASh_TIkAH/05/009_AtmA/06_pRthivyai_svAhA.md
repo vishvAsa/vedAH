@@ -17,9 +17,9 @@ title = "०६ पृथिव्यै स्वाहा"
 All hail to Eartht!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॒थि॒व्यै स्वाहा॑ ॥
+पृथिव्यै᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,9 +8,9 @@ title = "०२ इहेत्थ प्रागपागुदगधराग
 Here east and west and north and south sit the calves sprinkling Curds and oil.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हेत्थ प्रागपा॒गुद॑ग॒धरा॑ग्व॒त्साः पुरु॑षन्त आसते ॥
+इहे᳓त्थ᳓ प्रा᳓ग᳓पागु᳓दगध᳓राग् वत्साः᳓ पु᳓रुषन्त आसते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

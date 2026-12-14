@@ -21,10 +21,10 @@ gopám*, as two separate words.
 May all the Gods be on my side in battle, the Maruts led by Indra, Vishnu, Agni. Mine be the middle air's extended region, and may the Wind blow favouring these my wishes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मम॑ दे॒वा वि॑ह॒वे स॑न्तु॒ सर्व॒ इन्द्र॑वन्तो म॒रुतो॒ विष्णु॑र॒ग्निः।  
-ममा॒न्तरि॑क्षमु॒रुलो॑कमस्तु॒ मह्यं॒ वातः॑ पवतां॒ कामा॑या॒स्मै ॥
+म᳓म देवा᳓ विहवे᳓ सन्तु स᳓र्व इ᳓न्द्रवन्तो मरु᳓तो वि᳓ष्णुर् अग्निः᳓ ।  
+म᳓मान्त᳓रिक्षम् उरु᳓लोकम् अस्तु म᳓ह्यं वा᳓तः पवतां का᳓मायास्मै᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

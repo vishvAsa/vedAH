@@ -18,10 +18,10 @@ living man.
 Come back as thou art called to come, knowing the outlet of the path, And the Approach and its ascent, the way of every living man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑हूतः॒ पुन॒रेहि॑ वि॒द्वानु॒दय॑नं प॒थः।  
-आ॒रोह॑णमा॒क्रम॑णं॒ जीव॑तोजीव॒तोऽय॑नम् ॥
+अ᳓नुहूतः पु᳓नर् ए᳓हि विद्वा᳓न् उद᳓यनं पथः᳓ ।  
+आरो᳓हणम् आक्र᳓मणं जी᳓वतोजीवतो᳓ ऽयनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

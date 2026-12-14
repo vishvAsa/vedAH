@@ -17,9 +17,9 @@ maternal connection.
 She cuts off relationship on the father's side and destroys mater- nal kinship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-छि॒नत्त्य॑स्य पितृब॒न्धु परा॑ भावयति मातृब॒न्धु ॥
+छिन᳓त्त्य् अस्य पितृबन्धु᳓ प᳓रा भावयति मातृबन्धु᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

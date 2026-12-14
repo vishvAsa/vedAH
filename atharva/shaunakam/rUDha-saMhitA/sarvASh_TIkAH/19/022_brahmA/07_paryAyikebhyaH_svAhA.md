@@ -16,9 +16,9 @@ title = "०७ पर्यायिकेभ्यः स्वाहा"
 To those composed in strophes, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑र्यायि॒केभ्यः॒ स्वाहा॑ ॥
+पर्यायिके᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -32,10 +32,10 @@ accepts *-pālá-*; ⌊c.f. the phonetic relation of *udumbara* and
 Choosing her husband's world, O man, this woman lays herself down beside thy lifeless body. Preserving faithfully the ancient custom. Bestow upon here both wealth and offspring.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं नारी॑पतिलो॒कं वृ॑णा॒ना नि प॑द्यत॒ उप॑ त्वा मर्त्य॒ प्रेत॑म्।  
-धर्मं॑पुरा॒णम॑नुपा॒लय॑न्ती॒ तस्यै॑ प्र॒जां द्रवि॑णं चे॒ह धे॑हि ॥
+इयं᳓ ना᳓री पतिलोकं᳓ वृणाना᳓ नि᳓ पद्यत उ᳓प त्वा मर्त्य प्रे᳓तम् ।  
+ध᳓र्मं पुराण᳓म् अनुपाल᳓यन्ती त᳓स्यै प्रजां᳓ द्र᳓विणं चेह᳓ धेहि ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>

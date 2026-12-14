@@ -30,10 +30,10 @@ Those eastern quarters of yours, those northern, and those below, O earth, and t
 may they be auspicious to me as I wander; may I, leaning upon the world, not fall down!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॒ प्राचीः॑ प्र॒दिशो॒ या उदी॑ची॒र्यास्ते॑ भूमे अध॒राद्याश्च॑ प॒श्चात्।  
-स्यो॒नास्ता मह्यं॒ चर॑ते भवन्तु॒ मा नि प॑प्तं॒ भुव॑ने शिश्रिया॒णः ॥
+या᳓स् ते प्रा᳓चीः प्रदि᳓शो या᳓ उ᳓दीचीर् या᳓स् ते भूमे अधरा᳓द् या᳓श् च पश्चा᳓त् ।  
+स्योना᳓स् ता᳓ म᳓ह्यं च᳓रते भवन्तु मा᳓ नि᳓ पप्तं भु᳓वने शिश्रियाणः᳓ ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

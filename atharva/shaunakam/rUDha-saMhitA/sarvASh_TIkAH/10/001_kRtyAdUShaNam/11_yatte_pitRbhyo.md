@@ -21,10 +21,10 @@ The first half-verse is wholly corrupt in Ppp.
 If, as they gave thy parents aught, they named thee, or at sacri- fice, From all their purposed evil let these healing herbs deliver thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ पि॒तृभ्यो॒ दद॑तो य॒ज्ञे वा॒ नाम॑ जगृ॒हुः।  
-सं॑दे॒श्या॒३॒॑त्सर्व॑स्मात्पा॒पादि॒मा मु॑ञ्चन्तु॒ त्वौष॑धीः ॥
+य᳓त् ते पितृ᳓भ्यो द᳓दतो यज्ञे᳓ वा ना᳓म जगृहुः᳓ ।  
+संदेश्या᳙३त् स᳓र्वस्मात् पापा᳓द् इमा᳓ मुञ्चन्तु त्वौ᳓षधीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

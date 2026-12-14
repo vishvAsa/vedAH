@@ -35,10 +35,10 @@ Indra added further heroic quality.'
 Then when thou sprangest into life, Jangida of un-measured strength, Indra, O mighty One, bestowed great power upon thee from the first.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथो॑पदान भगवो॒ जाङ्गि॒डामि॑तवीर्य।  
-पु॒रा त॑ उ॒ग्रा ग्र॑सत॒ उपेन्द्रो॑ वी॒र्यं᳡ ददौ ॥
+अ᳓थोपदान भगवो जा᳓ङ्गिडा᳓मितवीर्य ।  
+पुरा᳓ त उग्रा᳓ ग्रसत उ᳓पे᳓न्द्रो वीर्यं᳙ ददौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

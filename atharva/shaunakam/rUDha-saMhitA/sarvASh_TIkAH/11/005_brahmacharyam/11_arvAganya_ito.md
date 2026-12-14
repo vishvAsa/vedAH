@@ -23,10 +23,10 @@ see "Corrections") for *tān* in **d**.⌋
 Hitherward one, hence from the earth the other, two Agnis meet between these cloudy regions. Close to these two firm rays of light are clinging. The Brahma- chari enters them through Fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒र्वाग॒न्य इ॒तो अ॒न्यः पृ॑थि॒व्या अ॒ग्नी स॒मेतो॒ नभ॑सी अन्त॒रेमे।  
-तयोः॑ श्रयन्ते र॒श्मयोऽधि॑ दृ॒ढास्ताना ति॑ष्ठति॒ तप॑सा ब्रह्मचा॒री ॥
+अर्वा᳓ग् अन्य᳓ इतो᳓ अन्यः᳓ पृथिव्या᳓ अग्नी᳓ समे᳓तो न᳓भसी अन्तरे᳓मे᳓ ।  
+त᳓योः श्रयन्ते रश्म᳓यो᳓ ऽधि दृढा᳓स् ता᳓न् आ᳓ तिष्ठति त᳓पसा ब्रह्मचारी᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

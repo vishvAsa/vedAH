@@ -32,10 +32,10 @@ Then Indra obtained (apnot) you as ye went
 Therefore ye are waters (ápah).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प्रेषि॑ता॒ वरु॑णे॒नाच्छीभं॑ स॒मव॑ल्गत।  
-तदा॑प्नो॒दिन्द्रो॑ वो य॒तीस्तस्मा॒दापो॒ अनु॑ ष्ठन ॥
+य᳓त् प्रे᳓षिता व᳓रुणेना᳓च् छी᳓भम् सम᳓वल्गत ।  
+त᳓द् आप्नोद् इ᳓न्द्रो वो यती᳓स् त᳓स्माद् आ᳓पो अ᳓नु ष्ठन ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

@@ -27,10 +27,10 @@ syllables, unnoticed by the Anukr.
 I place upon the lap of Earth the Goddess, a firm auspicious stone to bring thee children. Stand on it, thou, greeted with joy, resplendent: a long long life may Savitar vouchsafe thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्यो॒नं ध्रु॒वंप्र॒जायै॑ धारयामि॒ तेऽश्मा॑नं दे॒व्याः पृ॑थि॒व्या उ॒पस्थे॑।  
-तमाति॑ष्ठानु॒माद्या॑ सु॒वर्चा॑ दी॒र्घं त॒ आयुः॑ सवि॒ता कृ॑णोतु ॥
+स्योनं᳓ ध्रुवं᳓ प्रजा᳓यै धारयामि ते᳓ ऽश्मानं देव्याः᳓ पृथिव्या᳓ उप᳓स्थे ।  
+त᳓म् आ᳓ तिष्ठानुमा᳓द्या सुव᳓र्चा दीर्घं᳓ त आ᳓युः सविता᳓ कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

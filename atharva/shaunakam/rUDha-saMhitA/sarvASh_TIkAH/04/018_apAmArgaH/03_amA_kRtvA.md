@@ -35,10 +35,10 @@ resolution *kṛtu-ā́* makes the verse a full *anuṣṭubh*. ⌊Bp. also has
 When one puts poison in a dish of unbaked clay to kill a man, It cracks when set upon the fire with the sharp sound of many stones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मा कृ॒त्वा पा॒प्मानं॒ यस्तेना॒न्यं जिघां॑सति।  
-अश्मा॑न॒स्तस्यां॑ द॒ग्धायां॑ बहु॒लाः फट्क॑रिक्रति ॥
+अमा᳓ कृत्वा᳓ पाप्मा᳓नं य᳓स् ते᳓नान्यं᳓ जि᳓घांसति ।  
+अ᳓श्मानस् त᳓स्यां दग्धा᳓यां बहुलाः᳓ फ᳓ट् करिक्रति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

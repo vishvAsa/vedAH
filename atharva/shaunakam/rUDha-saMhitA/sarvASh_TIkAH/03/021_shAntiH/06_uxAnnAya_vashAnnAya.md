@@ -29,10 +29,10 @@ To the one having an ox for food, having a barren cow for food, having soma on t
 to those fires of whom Vaiśvānara is the eldest, let this be offered!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒क्षान्ना॑य व॒शान्ना॑य॒ सोम॑पृष्ठाय वे॒धसे॑।  
-वै॑श्वान॒रज्ये॑ष्ठेभ्य॒स्तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+उक्षा᳓न्नाय वशा᳓न्नाय सो᳓मपृष्ठाय वेध᳓से ।  
+वैश्वानर᳓ज्येष्ठेभ्यस् ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

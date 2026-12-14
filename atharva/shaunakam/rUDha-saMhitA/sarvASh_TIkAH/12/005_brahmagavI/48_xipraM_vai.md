@@ -26,9 +26,9 @@ JAOS. xv., p. xlv.⌋
 Quickly around his funeral fire dance women with dishevelled locks, Striking the hand upon the breast and uttering their evil shriek.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षि॒प्रं वै तस्या॒दह॑नं॒ परि॑ नृत्यन्ति के॒शिनी॑राघ्ना॒नाः पा॒णिनोर॑सि कुर्वा॒णाः पा॒पमै॑ल॒बम् ॥
+क्षिप्रं᳓ वै᳓ त᳓स्याद᳓हनं प᳓रि नृत्यन्ति केशि᳓नीर् आघ्नानाः᳓ पाणि᳓नो᳓रसि कुर्वाणाः᳓ पाप᳓म् ऐलब᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

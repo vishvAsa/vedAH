@@ -21,10 +21,10 @@ of *-dā́ya* to *-dhā́ya* in **b**, and the translation implies the change.
 He waits, and aiming with his shaft smites him who first would shoot at him, And, when the foeman deals a blow before him, following strikes him down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त ह॑न्ति पूर्वा॒सिनं॑ प्रत्या॒दायाप॑र॒ इष्वा॑।  
-उ॒त पूर्व॑स्य निघ्न॒तो नि ह॒न्त्यप॑रः॒ प्रति॑ ॥
+उत᳓ हन्ति पूर्वासि᳓नं प्रत्यादा᳓या᳓पर इ᳓ष्वा ।  
+उत᳓ पू᳓र्वस्य निघ्नतो᳓ नि᳓ हन्त्य् अ᳓परः प्र᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

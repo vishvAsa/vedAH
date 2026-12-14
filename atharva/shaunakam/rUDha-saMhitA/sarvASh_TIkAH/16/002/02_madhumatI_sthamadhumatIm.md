@@ -18,9 +18,9 @@ like to our second clause at iii. 20. 10: cf. *Gram.* §738 a.⌋
 Are pleasant. May I obtain a pleasant voice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मधु॑मती स्थ॒मधु॑मतीं॒ वाच॑मुदेयम् ॥
+म᳓धुमती स्थ म᳓धुमतीं वा᳓चम् उदेयम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

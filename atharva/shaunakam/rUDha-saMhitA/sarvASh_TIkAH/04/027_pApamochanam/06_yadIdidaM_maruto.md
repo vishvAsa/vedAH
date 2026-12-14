@@ -29,10 +29,10 @@ citation from PB. xiii. 3. 12.⌋ Several mss. (including our Op.) have
 Whether with stormy might the Maruts established this All, or Gods with their celestial power, Ye, kindly Gods, are able to restore it. May they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदीदि॒दं म॑रुतो॒ मारु॑तेन॒ यदि॑ देवा॒ दैव्ये॑ने॒दृगार॑।  
-यू॒यमी॑शिध्वे वसव॒स्तस्य॒ निष्कृ॑ते॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+य᳓दी᳓द् इदं᳓ मरुतो मा᳓रुतेन य᳓दि देवा दै᳓व्येनेदृ᳓ग् आ᳓र ।  
+यूय᳓म् ईशिध्वे वसवस् त᳓स्य नि᳓ष्कृतेस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

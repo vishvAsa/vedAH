@@ -19,11 +19,10 @@ Ppp. reads *devīr āpo*.
 Ye are the share of Agni. Grant, O heavenly Waters unto us the Waters' brilliant energy. By statute of Prajapati I set you down for this our world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेर्भा॒ग स्थ॑।  
-अ॒पां शु॒क्रमा॑पो देवी॒र्वर्चो॑ अ॒स्मासु॑ धत्त।  
-प्र॒जाप॑तेर्वो॒ धाम्ना॒स्मै लो॒काय॑ सादये ॥
+अग्ने᳓र् भाग᳓ स्थ अपां᳓ शुक्र᳓म् आपो देवीर् व᳓र्चो अस्मा᳓सु धत्त ।  
+प्रजा᳓पतेर् वो धा᳓म्नास्मै᳓ लोका᳓य सादये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,13 +21,13 @@ Anukr. gives it a name (*ākṛti*) applying properly to 88 syllables. In
 The man who knows the season called Surpassing takes to him- self the conquering fame, his hated rival's conquering fame. The Goat Panchaudana is this Conquering season. He lives himself, he verily burns up his hated rival's fame Who gives the Goat Panchaudana illumined with a priestly fee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वा अ॑भि॒भुवं॒ नाम॒र्तुं वेद॑।  
-अ॑भि॒भव॑न्तीमभिभवन्तीमे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रिय॒मा द॑त्ते।  
-ए॒ष वा अ॑भि॒भूर्नाम॒र्तुर्यद॒जः पञ्चौ॑दनः।  
-निरे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रियं॑ दहति॒ भव॑त्या॒त्मना॑।  
-यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+यो᳓ वा᳓ अभिभु᳓वं ना᳓म र्तुं᳓ वे᳓द ।  
+अभिभ᳓वन्तीमभिभवन्तीम् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं आ᳓ दत्ते ।  
+एष᳓ वा᳓ अभिभू᳓र् ना᳓म र्तु᳓र् य᳓द् अजः᳓ प᳓ञ्चौदनः ।  
+नि᳓र् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं दहति भ᳓वत्य् आत्म᳓ना ।  
+यो᳙३ ऽजं᳓ प᳓ञ्चौदनं द᳓क्षिनाज्योतिषं द᳓दाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

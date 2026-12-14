@@ -17,10 +17,10 @@ thousand-named—be they remedial \[when\] brought.
 Germ of the Waters, Agni's food, Plants ever growing fresh and new, Sure, healing, bearing thousand names, let them be all collected here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेर्घा॒सो अ॒पां गर्भो॒ या रोह॑न्ति॒ पुन॑र्णवाः।  
-ध्रु॒वाः स॒हस्र॑ना॒म्नीर्भे॑ष॒जीः स॒न्त्वाभृ॑ताः ॥
+अग्ने᳓र् घासो᳓ अपां᳓ ग᳓र्भो या᳓ रो᳓हन्ति पु᳓नर्णवाः ।  
+ध्रुवाः᳓ सह᳓स्रनाम्नी᳓र् भेषजीः᳓ सन्त्व् आ᳓भृताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

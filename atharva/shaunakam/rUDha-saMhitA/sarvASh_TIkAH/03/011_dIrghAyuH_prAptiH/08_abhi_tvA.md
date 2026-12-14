@@ -29,11 +29,11 @@ lost under *a-*). There is no *bṛhatī* element in the verse.
 Old age hath girt thee with its bonds even as they bind a bull with rope. The death held thee at thy birth bound with a firmly-knotted noose, Therefrom, with both the hands of Truth, Brihaspati hath loose- ned thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वा॑ जरि॒माहि॑त॒ गामु॒क्षण॑मिव॒ रज्ज्वा॑।  
-यस्त्वा॑ मृ॒त्युर॒भ्यध॑त्त॒ जाय॑मानं सुपा॒शया॑।  
-तं ते॑ स॒त्यस्य॒ हस्ता॑भ्या॒मुद॑मुञ्च॒द्बृह॒स्पतिः॑ ॥
+अभि᳓ त्वा जरिमा᳓हित गा᳓म् उक्ष᳓णम् इव र᳓ज्ज्वा ।  
+य᳓स् त्वा मृत्यु᳓र् अभ्य᳓धत्त जा᳓यमानं सुपाश᳓या ।  
+तं᳓ ते सत्य᳓स्य ह᳓स्ताभ्याम् उ᳓द् अमुञ्चद् बृ᳓हस्प᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

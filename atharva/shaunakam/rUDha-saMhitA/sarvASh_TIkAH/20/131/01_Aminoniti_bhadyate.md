@@ -8,9 +8,9 @@ title = "०१ आमिनोनिति भद्यते"
 He minishes, he splits in twain:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आमि॑नोनि॒ति भ॑द्यते ॥
+आ᳓मिनोनिति᳓ भद्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

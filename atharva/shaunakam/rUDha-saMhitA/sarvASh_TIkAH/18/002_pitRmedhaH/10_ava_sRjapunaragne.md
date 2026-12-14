@@ -34,10 +34,10 @@ noted.⌋
 Away O Agni, to the Fathers, send him who, offered in thee, goes with our oblations. Wearing new life let him approach his offspring, and splendid, be invested with a body,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ सृज॒पुन॑रग्ने पि॒तृभ्यो॒ यस्त॒ आहु॑त॒श्चर॑ति स्व॒धावा॑न्।  
-आयु॒र्वसा॑न॒ उप॑ यातु॒शेषः॒ सं ग॑च्छतां त॒न्वा᳡ सु॒वर्चाः॑ ॥
+अ᳓व सृज पु᳓नर् अग्ने पितृ᳓भ्यो य᳓स् त आ᳓हुतश् च᳓रति स्वधा᳓वान् ।  
+आ᳓युर् व᳓सान उ᳓प यातु शे᳓षः सं᳓ गछतां तन्वा᳙ सुव᳓र्चाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

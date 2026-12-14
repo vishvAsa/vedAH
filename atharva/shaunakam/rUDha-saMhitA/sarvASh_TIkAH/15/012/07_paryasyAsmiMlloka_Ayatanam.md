@@ -17,9 +17,9 @@ being permitted by a thus-knowing Vrātya, makes oblation.
 The abode of the man who sacrifices when permitted by the Vratya who possesses this knowledge is long left remaining in this world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पर्य॑स्या॒स्मिंल्लो॒क आ॒यत॑नं शिष्यते॒ य ए॒वं वि॒दुषा॒ व्रात्ये॒नाति॑सृष्टोजु॒होति॑ ॥
+प᳓र्य् अस्यास्मिं᳓ल् लोक᳓ आय᳓तनं शिष्यते य᳓ एवं᳓ विदु᳓षा व्रा᳓त्येना᳓तिसृष्टो जुहो᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

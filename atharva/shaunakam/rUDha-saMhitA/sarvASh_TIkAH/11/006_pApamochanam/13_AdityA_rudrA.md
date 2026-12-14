@@ -19,10 +19,10 @@ Perhaps **b** is rather 'the divine Atharvans in heaven'; Ppp. reads
 Adityas, Rudra, Vasus, Gods aloft in heaven, Atharvan's sons, The sages, sons of Angiras: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑दि॒त्या रु॒द्रा वस॑वो दि॒वि दे॒वा अथ॑र्वाणः।  
-अङ्गि॑रसो मनी॒षिण॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+आदित्या᳓ रुद्रा᳓ व᳓सवो दिवि᳓ देवा᳓ अ᳓थर्वानः ।  
+अ᳓ङ्गिरसो मनीषि᳓णस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

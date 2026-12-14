@@ -19,9 +19,9 @@ as a whole verse.
 Subduing all our adversaries, Agni, give us their food, their strength and their possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॑नग्ने॒ सह॑मानः स॒पत्ना॒नैषा॒मूर्जं॑ र॒यिम॒स्मासु॑ धेहि ॥
+स᳓र्वान् अग्ने स᳓हमानः सप᳓त्नान् ऐ᳓षाम् ऊ᳓र्जं रयि᳓म् अस्मा᳓सु धेहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

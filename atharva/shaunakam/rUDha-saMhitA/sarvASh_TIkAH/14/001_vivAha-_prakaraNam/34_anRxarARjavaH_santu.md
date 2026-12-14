@@ -26,10 +26,10 @@ to accompany the sending out of a guard for the bride. ⌊Cf. Wint., p.
 Straight in direction be the paths, and thornless, whereby our fellows travel to the wooing. With Bhaga and with Aryaman Dhatar endue the pair with strength!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नृक्ष॒राऋ॒जवः॑ सन्तु॒ पन्था॑नो॒ येभिः॒ सखा॑यो॒ यन्ति॑ नो वरे॒यम्।  
-सं भगे॑न॒सम॑र्य॒म्णा सं धा॒ता सृ॑जतु॒ वर्च॑सा ॥
+अनृक्षरा᳓ ऋज᳓वः सन्तु प᳓न्थनो ये᳓भिः स᳓खायो य᳓न्ति नो वरेय᳓म् ।  
+सं᳓ भ᳓गेन स᳓म् अर्यम्णा᳓ सं᳓ धाता᳓ सृजतु व᳓र्चसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

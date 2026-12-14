@@ -34,10 +34,10 @@ comprehension of the meaning of the hymn. \*⌊See Prāt. ii. 40, note, p.
 The mighty Ruler of these worlds beholds as though from close at hand, The man who thinks he acts by stealth: all this the Gods perceive and know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हन्नेषामधिष्ठा॒ता अ॑न्ति॒कादि॑व पश्यति।  
-यस्ता॒यन्मन्य॑ते॒ चर॒न्त्सर्वं॑ दे॒वा इ॒दं वि॑दुः ॥
+बृह᳓न् एषाम् अधिष्ठाता᳓ अन्तिका᳓द् इव पश्यति ।  
+य᳓ स्ताय᳓न् म᳓न्यते च᳓रन्त् स᳓र्वं देवा᳓ इदं᳓ विदुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

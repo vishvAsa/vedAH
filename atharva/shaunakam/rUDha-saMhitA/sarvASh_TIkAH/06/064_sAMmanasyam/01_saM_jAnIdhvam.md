@@ -22,10 +22,10 @@ the *pū́rve* gives, at any rate, a past meaning to *-te*.
 Agree and be united: let your minds be all of one accord, Even as the Gods of ancient days, unanimous, await their share.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं जा॑नीध्वं॒ सं पृ॑च्यध्वं॒ सं वो॒ मनां॑सि जानताम्।  
-दे॒वा भा॒गं यथा॒ पूर्वे॑ संजाना॒ना उ॒पास॑ते ॥
+सं᳓ जानीध्वं सं᳓ पृच्यध्वं सं᳓ वो म᳓नांसि जानताम् ।  
+देवा᳓ भागं᳓ य᳓था पू᳓र्वे सम्जानाना᳓ उपा᳓सते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

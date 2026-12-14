@@ -27,10 +27,10 @@ of *ha*.
 On measure Brihati is based, and measure on the measurer: From magic might came magic might, from magic might came Matali.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॑ह॒ती परि॒ मात्रा॑या मा॒तुर्मात्राधि॒ निर्मि॑ता।  
-मा॒या ह॑ जज्ञे मा॒याया॑ मा॒याया॒ मात॑ली॒ परि॑ ॥
+बृहती᳓ प᳓रि मा᳓त्राया मातु᳓र् मा᳓त्रा᳓धि नि᳓र्मिता ।  
+माया᳓ ह जज्ञे माया᳓या माया᳓या मा᳓तली प᳓रि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

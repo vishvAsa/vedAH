@@ -33,10 +33,10 @@ verse is, if we make no resolutions in **d**, a regular triṣṭubh.
 She who is Lady of the earth's four regions, in whom our food and corn-lands had their being, Nurse in each place of breathing, moving creatures, this Earth. vouchsafe us kine with milk that fails not!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्या॒श्चत॑स्रः प्र॒दिशः॑ पृथि॒व्या यस्या॒मन्नं कृ॒ष्टयः॑ संबभू॒वुः।  
-या बिभ॑र्ति बहु॒धा प्रा॒णदेज॒त्सा नो॒ भूमि॒र्गोष्वप्यन्ने॑ दधातु ॥
+य᳓स्याश् च᳓तस्रः प्रदि᳓शः पृथिव्या᳓ य᳓स्याम् अ᳓न्नम् कृष्ट᳓यः संबभूवुः᳓ ।  
+या᳓ बि᳓भर्ति बहुधा᳓ प्राण᳓द् ए᳓जत् सा᳓ नो भू᳓मिर् गो᳓ष्व् अ᳓प्य् अ᳓न्ने दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

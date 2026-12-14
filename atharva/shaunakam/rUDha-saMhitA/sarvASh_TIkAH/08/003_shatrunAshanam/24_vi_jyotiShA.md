@@ -25,10 +25,10 @@ RV. (and TS.) has before it *rákṣase* (sing.).
 Agni shines far and wide with lofty splendour, and by his great- ness makes all things apparent. He conquers godless and malign enchantments, and sharpens both his horns to gore the ogres.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ज्योति॑षा बृह॒ता भा॑त्य॒ग्निरा॒विर्विश्वा॑नि कृणुते महि॒त्वा।  
-प्रादे॑वीर्मा॒याः स॑हते दु॒रेवाः॒ शिशी॑ते॒ शृङ्गे॒ रक्षो॑भ्यो वि॒निक्ष्वे॑ ॥
+वि᳓ ज्यो᳓तिषा बृहता᳓ भात्य् अग्नि᳓र् आवि᳓र् वि᳓श्वानि कृणुते महित्वा᳓ ।  
+प्रा᳓देवीर् मायाः᳓ सहते दुरे᳓वाः शि᳓शीते शृ᳓ङ्गे र᳓क्षोभ्यो विनि᳓क्षे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -30,15 +30,15 @@ bhurik sāmnī bṛhatī; 55. sāmny uṣṇih; 56. prājāpatyā bṛhatī.*\]
 And thence, etc. . . . with other basis . . . Without standing-ground and resting-place thou wilt die . . . Having taken my stand on truth. With this I ate it, with this I came to it. Now this Odana is complete with all members, joints, and body. Complete, verily, with all his members, joints, and body is he who possesses this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्यया॑ प्रति॒ष्ठया॒ प्राशी॒र्यया॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-अ॑प्रतिष्ठा॒नो᳡नायत॒नो म॑रिष्य॒सीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-स॒त्ये प्र॑ति॒ष्ठाय॑।  
-तयै॑नं॒ प्राशि॑षं॒ तयै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्य᳓या प्रतिष्ठ᳓या प्रा᳓शीर् य᳓या चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+अप्रतिष्ठानो᳓ ऽनायतनो᳓ मरिष्यसी᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+सत्ये᳓ प्रतिष्ठा᳓य ।  
+त᳓यैनं प्रा᳓शिषं त᳓यैनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>

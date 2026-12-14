@@ -27,10 +27,10 @@ treats *yajñiyāsas* in **b** as nominative.
 Rest in the roaring frame of wood: be parted from husk and chaff, ye Sacrificial Fibres. May we surpass in glory all our rivals. I cast beneath my feet the men who hate us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑पश्व॒से द्रु॒वये॑ सीदता यू॒यं वि वि॑च्यध्वं यज्ञियास॒स्तुषैः॑।  
-श्रि॒या स॑मा॒नानति॒ सर्वा॑न्त्स्यामाधस्प॒दं द्वि॑ष॒तस्पा॑दयामि ॥
+उपश्वसे᳓ द्रुव᳓ये सीदता यूयं᳓ वि᳓ विच्यध्वं यज्ञियासस् तु᳓षैः ।  
+श्रिया᳓ समाना᳓न् अ᳓ति स᳓र्वान्त् स्यामाधस्पदं᳓ द्विषत᳓स् पादयामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,9 +17,9 @@ the Brahman,—
 Of the Kshatriya who taketh to himself this Brahman's cow and oppresseth the Brahman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तामा॒ददा॑नस्य ब्रह्मग॒वीं जि॑न॒तो ब्रा॑ह्म॒णं क्ष॒त्रिय॑स्य ॥
+ता᳓म् आद᳓दानस्य ब्रह्मगवीं᳓ जिनतो᳓ ब्राह्मणं᳓ क्षत्रि᳓यस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

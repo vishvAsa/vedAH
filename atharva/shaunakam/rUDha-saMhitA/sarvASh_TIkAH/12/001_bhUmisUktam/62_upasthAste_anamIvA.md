@@ -23,10 +23,10 @@ is a perfectly regular *triṣṭubh*.
 Let thy breasts, frec from sickness and Consumption, be. Prithivi, produced for our advantage. Through long-extended life wakeful and watching still may we be thy tributary servants.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑प॒स्थास्ते॑ अनमी॒वा अ॑य॒क्ष्मा अ॒स्मभ्यं॑ सन्तु पृथिवि॒ प्रसू॑ताः।  
-दी॒र्घं न॒ आयुः॑ प्रति॒बुध्य॑माना व॒यं तुभ्यं॑ बलि॒हृतः॑ स्याम ॥
+उपस्था᳓स् ते अनमीवा᳓ अयक्ष्मा᳓ अस्म᳓भ्यं सन्तु पृथिवि प्र᳓सूताः ।  
+दीर्घं᳓ न आ᳓युः प्रतिबु᳓ध्यमाना वयं᳓ तु᳓भ्यं बलिहृ᳓तः स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ Anukr. ignores the deficiency of **a**, as the redundancy of 3 **a**.
 We know thy name, O Conference: thy name is interchange of talk. Let all the company who join the Conference agree with me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्म ते॑ सभे॒ नाम॑ न॒रिष्टा॒ नाम॒ वा अ॑सि।  
-ये ते॒ के च॑ सभा॒सद॑स्ते मे सन्तु॒ सवा॑चसः ॥
+विद्म᳓ ते सभे ना᳓म नरि᳓ष्टा ना᳓म वा᳓ असि ।  
+ये᳓ ते के᳓ च सभास᳓दस् ते मे सन्तु स᳓वाचसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

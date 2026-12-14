@@ -22,10 +22,10 @@ fuel.
 With retroverted fruit hast thou, O Apamarga, sprung and grown. Hence into distance most remote drive every curse away from, me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑ती॒चीन॑फलो॒ हि त्वमपा॑मार्ग रु॒रोहि॑थ।  
-सर्वा॒न्मच्छ॒पथाँ॒ अधि॒ वरी॑यो यावया इ॒तः ॥
+प्रतीची᳓नफलो हि᳓ त्व᳓म् अ᳓पामार्ग रुरो᳓हिथ ।  
+स᳓र्वान् म᳓च् छप᳓थाम् अ᳓धि व᳓रीयो यवया इतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

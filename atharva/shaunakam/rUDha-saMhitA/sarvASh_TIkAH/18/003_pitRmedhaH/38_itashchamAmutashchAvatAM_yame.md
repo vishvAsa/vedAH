@@ -61,10 +61,10 @@ ceremony the driving up of the two *havirdhānas*.
 From this side and from that let both assist me. As, speeding, ye have come like two twin sisters, Religious-hearted votaries brought you forward. Knowing your several places be ye seated.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒तश्च॑मा॒मुत॑श्चावतां य॒मे इ॑व॒ यत॑माने॒ यदै॒तम्।  
-प्र वां॑ भर॒न्मानु॑षा देव॒यन्त॒आ सी॑दतां॒ स्वमु॑ लो॒कं विदा॑ने ॥
+इत᳓श् च मामु᳓तश् चावतां यमे᳓ इव य᳓तमाने य᳓द् ऐत᳓म् ।  
+प्र᳓ वां भरन् मा᳓नुषा देवय᳓न्तो आ᳓ सीदतां स्व᳓म् उ लोकं᳓ वि᳓दाने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

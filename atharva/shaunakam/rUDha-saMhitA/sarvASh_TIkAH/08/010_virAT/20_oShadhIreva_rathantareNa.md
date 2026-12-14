@@ -21,9 +21,9 @@ devay-*. O.K. again accent *jānā́ti*.
 She rose, she came unto the Gods: they killed her: but in a fortnight she again was living. Fortnightly, hence, men serve the Gods with Vasat! Who knows this knows the way which Gods pass over.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑धीरे॒व र॑थन्त॒रेण॑ दे॒वा अ॑दुह्र॒न्व्यचो॑ बृ॒हता ॥
+ओ᳓षधीर् एव᳓ रथंतरे᳓ण देवा᳓ अदुह्रन् व्य᳓चो बृह᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

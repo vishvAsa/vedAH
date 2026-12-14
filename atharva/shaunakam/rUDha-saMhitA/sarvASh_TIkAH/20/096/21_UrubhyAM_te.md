@@ -8,10 +8,10 @@ title = "२१ ऊरुभ्यां ते"
 From what is voided from within, and from thy hair, and from thy nails, From all thyself, from top to toe, I drive thy malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒रुभ्यां॑ ते अष्ठी॒वद्भ्यां॒ पार्ष्णि॑भ्यां॒ प्रप॑दाभ्याम्।  
-यक्ष्मं॑ भस॒द्यं१॒॑ श्रोणि॑भ्यां॒ भास॑दं॒ भंस॑सो॒ वि वृ॑हामि ते ॥
+ऊरु᳓भ्यां ते अष्ठीव᳓द्भ्यां पा᳓र्ष्णिभ्यां प्र᳓पदाभ्याम् ।  
+य᳓क्ष्मं भसद्य᳙१ं श्रो᳓णिभ्यां भा᳓सदं भां᳓ससो वि᳓ वृहामि ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

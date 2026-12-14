@@ -20,10 +20,10 @@ Bs.E. combine in **b** *amṛ́tās su-*. The Anukr. does not heed the
 Surya's bay steeds refulgent and immortal draw the light-rolling. chariot on for ever. Drinker of fatness, Rohita, resplendent, hath entered into various-coloured heaven,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒स्याश्वा॒ हर॑यः केतु॒मन्तः॒ सदा॑ वहन्त्य॒मृताः॑ सु॒खं रथ॑म्।  
-घृ॑त॒पावा॒ रोहि॑तो॒ भ्राज॑मानो॒ दिवं॑ दे॒वः पृष॑ती॒मा वि॑वेश ॥
+सू᳓र्यस्या᳓श्वा ह᳓रयः केतुम᳓न्तः स᳓दा वहन्त्य् अमृ᳓ताः सुखं᳓ र᳓थम् ।  
+घृतपा᳓वा रो᳓हितो भ्रा᳓जमानो दि᳓वं देवः᳓ पृ᳓षतीम् आ᳓ विवेश ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

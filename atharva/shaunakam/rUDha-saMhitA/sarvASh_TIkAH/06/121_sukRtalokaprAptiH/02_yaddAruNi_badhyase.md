@@ -22,10 +22,10 @@ three verses, the norm of the book.
 If thou art bound with cord or tied to timber, fixt in the earth, or by a word imprisoned, Our Agni Garhapatya here shall free thee, and lead thee up into the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दारु॑णि ब॒ध्यसे॒ यच्च॒ रज्ज्वां॒ यद्भूम्यां॑ ब॒ध्यसे॒ यच्च॑ वा॒चा।  
-अ॒यं तस्मा॒द्गार्ह॑पत्यो नो अ॒ग्निरुदिन्न॑याति सुकृ॒तस्य॑ लो॒कम् ॥
+य᳓द् दा᳓रुणि बध्य᳓से य᳓च् च र᳓ज्ज्वां य᳓द् भू᳓म्यां बध्य᳓से य᳓च् च वाचा᳓ ।  
+अयं᳓ त᳓स्माद् गा᳓र्हपत्यो नो अग्नि᳓र् उ᳓द् इ᳓न् नयाति सुकृत᳓स्य लोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

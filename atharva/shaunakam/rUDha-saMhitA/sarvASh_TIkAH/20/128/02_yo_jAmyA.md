@@ -8,10 +8,10 @@ title = "०२ यो जाम्या"
 He who defiles a sister, he who willingly would harm a friend, The fool who slights his elder, these, they say, must suffer down. below.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो जा॒म्या अप्र॑थय॒स्तद्यत्सखा॑यं॒ दुधू॑र्षति।  
-ज्येष्ठो॒ यद॑प्रचेता॒स्तदा॑हु॒रध॑रा॒गिति॑ ॥
+यो᳓ जाम्या᳓ अ᳓प्रथयस् त᳓द् य᳓त् स᳓खायं दु᳓धूर्षति ।  
+ज्ये᳓ष्ठो य᳓द् अप्रचेतास् त᳓द् आहुर् अ᳓धराग् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ devāya;* of Kali he says *parājayahetuḥ pañcasaṁkhyāyukto ‘kṣaviṣa
 My homage to the strong, the brown, the sovran lord among the dice! Butter on Kali I bestow: may he be kind to one like me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमु॒ग्राय॑ ब॒भ्रवे॒ नमो॒ यो अ॒क्षेषु॑ तनूव॒शी।  
-घृ॒तेन॒ कलिं॑ शिक्षामि॒ स नो॑ मृडाती॒दृशे॑ ॥
+इद᳓म् उग्रा᳓य बभ्र᳓वे न᳓मो यो᳓ अक्षे᳓षु तनूवशी᳓ ।  
+घृते᳓न क᳓लिं शिक्षामि स᳓ नो मृडातीदृ᳓शे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

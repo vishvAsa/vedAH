@@ -21,10 +21,10 @@ enough. Ppp. reads for **b** *ahiṁ mādhāya bibhrati*.
 All those who on their shoulders bear a head of monstrous magnitude, Who pierce the women's loins with pain,--those demons, Indra drive away!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॒त्मान॑मतिमा॒त्रमंस॑ आ॒धाय॒ बिभ्र॑ति।  
-स्त्री॒णां श्रो॑णिप्रतो॒दिन॒ इन्द्र॒ रक्षां॑सि नाशय ॥
+य᳓ आत्मा᳓नम् अतिमात्र᳓म् अं᳓स आधा᳓य बि᳓भ्रति ।  
+स्त्रीणां᳓ श्रोणिप्रतोदि᳓न इ᳓न्द्र र᳓क्षांसि नाशय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

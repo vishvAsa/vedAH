@@ -27,10 +27,10 @@ unnecessary and very venturesome suggestion to explain it.
 Hence, Sores and Pustules, fly away even as the eagle from his home. Let Surya bring a remedy, the Moon shine forth and banish you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑चितः॒ प्र प॑तत सुप॒र्णो व॑स॒तेरि॑व।  
-सूर्यः॑ कृ॒णोतु॑ भेष॒जं च॒न्द्रमा॒ वोऽपो॑च्छतु ॥
+अ᳓पचितः प्र᳓ पतत सुपर्णो᳓ वसते᳓र् इव ।  
+सू᳓र्यः कृणो᳓तु भेषजं᳓ चन्द्र᳓मा वो᳓ ऽपोछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

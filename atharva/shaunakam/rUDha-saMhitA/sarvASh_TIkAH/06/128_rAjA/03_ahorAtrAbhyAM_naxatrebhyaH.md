@@ -21,10 +21,10 @@ W's note⌋ in xi. 3. 34. The first half-verse is metrically irregular.
 Fair weather to the day and night, and to the stars and sun and moon. Give favourable weather thou, King, Weather Prophet, unto us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑होरा॒त्राभ्यां॒ नक्ष॑त्रेभ्यः सूर्याचन्द्र॒मसा॑भ्याम्।  
-भ॑द्रा॒हम॒स्मभ्यं॑ राज॒ञ्छक॑धूम॒ त्वं कृ॑धि ॥
+अहोरात्रा᳓भ्यां न᳓क्षत्रेभ्यः सुर्याचन्द्रम᳓साभ्याम् ।  
+भद्राह᳓म् अस्म᳓भ्यं राजन् छ᳓कधूम त्वं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,12 +26,12 @@ beginning of **c** read *téna* (accent-sign slipped out of place).
 Waters, your ceremonial share of Waters which the waters hold, which aids our sacrifice to Gods, This as a remnant here I leave. Do not thou wash it clean away. With this we let the man go by who hates us and whom we abhor. Him would I fain o'erthrow and slay with this our ceremonial act, with this our prayer, our thunder-bolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो व॑ आपो॒ऽपां भा॒गो॒३॒॑प्स्व॒न्तर्य॑जु॒ष्यो᳡ देव॒यज॑नः।  
-इ॒दं तमति॑ सृजामि॒ तं माभ्यव॑निक्षि।  
-तेन॒ तम॒भ्यति॑सृजामो॒ यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः।  
-तं व॑धेयं॒ तं स्तृ॑षीया॒नेन॒ ब्रह्म॑णा॒नेन॒ कर्म॑णा॒नया॑ मे॒न्या ॥
+यो᳓ व आपो ऽपां᳓ भागो᳓ ऽप्स्व् अ᳙न्त᳓र् यजुष्यो᳙ देवय᳓जनः ।  
+इदं᳓ त᳓म् अ᳓ति सृजामि तं᳓ मा᳓भ्य᳓वनिक्षि ।  
+ते᳓न त᳓म् अभ्य᳓तिसृजामो यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ।  
+तं᳓ वधेयं तं᳓ स्तृषीयाने᳓न ब्र᳓ह्मणाने᳓न क᳓र्मणान᳓या मेन्या᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

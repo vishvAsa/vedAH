@@ -23,10 +23,10 @@ resolve *ta-ā́n*.
 All these now dwelling on the earth, mine offspring, these whom, this woman here, my wife, hath borne me, Invite them all unto the vessel: knowing their kinship have the children met together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑न्तो अ॒स्याः पृ॑थि॒वीं सच॑न्ते अ॒स्मत्पु॒त्राः परि॒ ये सं॑बभू॒वुः।  
-सर्वां॒स्ताँ उप॒ पात्रे॑ ह्वयेथां॒ नाभिं॑ जाना॒नाः शिश॑वः स॒माया॑न् ॥
+या᳓वन्तो अस्याः᳓ पृथिवीं᳓ स᳓चन्ते अस्म᳓त् पुत्राः᳓ प᳓रि ये᳓ संबभूवुः᳓ ।  
+स᳓र्वांस् ताँ᳓ उ᳓प पा᳓त्रे ह्वयेथां ना᳓भिं जानानाः᳓ शि᳓शवः समा᳓यान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

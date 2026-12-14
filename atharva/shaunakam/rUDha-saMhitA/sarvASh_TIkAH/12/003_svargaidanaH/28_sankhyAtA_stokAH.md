@@ -25,10 +25,10 @@ This verse, as noted above, is wanting in Ppp. It is quoted in Kāuś. 61.
 Numbered, they visit earth, these drops of moisture, commensu- rate with plants and vital breathings, Unnumbered, scattered, beautiful in colour, the bright, ones have pervaded all refulgence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संख्या॑ता स्तो॒काः पृ॑थि॒वीं स॑चन्ते प्राणापा॒नैः संमि॑ता॒ ओष॑धीभिः।  
-असं॑ख्याता ओ॒प्यमा॑नाः सु॒वर्णाः॒ सर्वं॒ व्या᳡पुः॒ शुच॑यः शुचि॒त्वम् ॥
+सं᳓ख्याता स्तोकाः᳓ पृथिवीं᳓ सचन्ते प्राणापानैः᳓ सं᳓मिता ओ᳓षधीभिः ।  
+अ᳓संख्याता ओप्य᳓मानाः सुव᳓र्णाः स᳓र्वं व्या᳙पुः शु᳓चयः शुचित्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

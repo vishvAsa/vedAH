@@ -37,10 +37,10 @@ tisraś cā ’vabodhyās tṛtīye*.
 If thou art far away beyond the rivers, far away from men, This Herb shall seem to bind thee fast and bring thee back my prisoner.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ वासि॑ तिरोज॒नं यदि॑ वा न॒द्य᳡स्तिरः।  
-इ॒यं ह॒ मह्यं॒ त्वामोष॑धिर्ब॒द्ध्वेव॒ न्यान॑यत् ॥
+य᳓दि वा᳓सि तिरोजनं᳓ य᳓दि वा नद्य᳙स् तिरः᳓इ ।  
+इयं᳓ ह म᳓ह्यं त्वा᳓म् ओ᳓षधिर् बद्ध्वे᳓व न्या᳓नयत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -15,9 +15,9 @@ title = "०२ तं बृहच्चरथन्तरम्"
 The Brihat, the Rathantara, the Adityas and all the Gods followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं बृ॒हच्च॑रथन्त॒रं चा॑दि॒त्याश्च॒ विश्वे॑ च दे॒वा अ॑नु॒व्य᳡चलन् ॥
+तं᳓ बृह᳓च् च रथंतरं᳓ चादित्या᳓श् च वि᳓श्वे च देवा᳓ अनुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

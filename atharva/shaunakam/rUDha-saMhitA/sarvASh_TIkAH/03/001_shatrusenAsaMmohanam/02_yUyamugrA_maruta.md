@@ -39,10 +39,10 @@ his collation) *yeṣām* for *hy eṣām*, as Ppp. readings.⌋
 Mighty are ye for such a deed, O Maruts. Go forward, overcome them and destroy them. The Vasus slew, and these were left imploring. Wise Agni as our messenger assail them!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यू॒यमु॒ग्रा म॑रुत ई॒दृशे॑ स्था॒भि प्रेत॑ मृ॒णत॒ सह॑ध्वम्।  
-अमी॑मृण॒न्वस॑वो नाथि॒ता इ॒मे अ॒ग्निर्ह्ये॑षां दू॒तः प्र॒त्येतु॑ वि॒द्वान् ॥
+यूय᳓म् उग्रा᳓ मरुत ईदृ᳓शे स्थाभि᳓ प्रे᳓त मृण᳓त स᳓हध्वम् ।  
+अ᳓मीमृणन् व᳓सवो नाथिता᳓ इमे᳓ अग्नि᳓र् ह्य् ए᳙षां दूतः᳓ प्रत्ये᳓तु विद्वा᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

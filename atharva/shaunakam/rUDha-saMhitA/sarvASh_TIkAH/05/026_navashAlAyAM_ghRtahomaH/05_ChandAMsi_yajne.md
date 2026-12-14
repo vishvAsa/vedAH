@@ -19,9 +19,9 @@ vs. 1.
 As a dame brings her son--All hail! O Maruts, connected, in the rite bring measures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-छन्दां॑सि य॒ज्ञे म॑रुतः॒ स्वाहा॑ मा॒तेव॑ पु॒त्रं पि॑पृते॒ह यु॒क्ताः ॥
+छ᳓न्दांसि यज्ञे᳓ मरुतः स्वा᳓हा माते᳓व पुत्रं᳓ पिपृतेह᳓ युक्ताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

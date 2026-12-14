@@ -27,10 +27,10 @@ a RV. phrase, and found elsewhere: see under that verse.
 When, ignorant, we violate the statutes of you, O Deities, with whom is knowledge, Wise Agni shall correct our faults and failings, and Soma who hath entered into Brahmans.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वो॑ व॒यं प्र॑मि॒नाम॑ व्र॒तानि॑ वि॒दुषां॑ देवा॒ अवि॑दुष्टरासः।  
-अ॒ग्निष्टद्वि॒श्वादा पृ॑णातु वि॒द्वान्त्सोम॑स्य॒ यो ब्रा॑ह्म॒णाँ आ॑वि॒वेश॑ ॥
+य᳓द् वो वयं᳓ प्रमिना᳓म व्रता᳓नि विदु᳓षां देवा अ᳓विदुष्टरासः ।  
+अग्नि᳓ष् ट᳓द् विश्वा᳓द् आ᳓ पृणातु विद्वा᳓न्त् सो᳓मस्य यो᳓ ब्राह्मणाँ᳓ आविवे᳓श ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

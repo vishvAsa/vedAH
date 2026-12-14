@@ -44,10 +44,10 @@ neither one thing nor the other⌋.
 Rise to your mother, flames of Jatavedas! I send you up by paths which Fathers traverse. With headlong speed the Oblation bearer bore our gifts: toil ye, and place the offerer where the righteous dwell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ रो॑हत॒जनि॑त्रीं जातवेदसः पितृ॒याणैः॒ सं व॒ आ रो॑हयामि।  
-अवा॑ड्ढ॒व्येषि॒तो ह॑व्यवा॒हई॑जा॒नं यु॒क्ताः सु॒कृतां॑ धत्त लो॒के ॥
+आ᳓ रोहत ज᳓नित्रीं जातवेदसः पितृया᳓नैः सं᳓ व आ᳓ रोहयामि ।  
+अ᳓वाड् ढव्ये᳓षितो᳓ हव्यवाह᳓ ईजानं᳓ युक्ताः᳓ सुकृ᳓तां धत्त लोके᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ These are names of various trees. Ppp. combines *ne ’hi* in **d**.
 Thou springest from blest Plaxa, or Asvattha, Dhava, Khadira, Parna, or blest Nyagrodha, so come thou to use, Arundhati!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒द्रात्प्ल॒क्षान्निस्ति॑ष्ठस्यश्व॒त्थात्ख॑दि॒राद्ध॒वात्।  
-भ॒द्रान्न्य॒ग्रोधा॑त्प॒र्णात्सा न॒ एह्य॑रुन्धति ॥
+भद्रा᳓त् प्लक्षा᳓न् नि᳓स् तिष्ठस्य् अश्वत्था᳓त् खदिरा᳓द् धवा᳓त् ।  
+भद्रा᳓न् न्यग्रो᳓धात् पर्णा᳓त् सा᳓ न ए᳓ह्य् अरुन्धति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

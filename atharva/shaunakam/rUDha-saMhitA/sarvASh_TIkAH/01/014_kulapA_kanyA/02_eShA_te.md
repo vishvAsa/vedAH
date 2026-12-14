@@ -25,10 +25,10 @@ sense, may be as old as the Veda?⌋
 King Yama, let this maiden be surrendered as a wife to thee: Bound let her be meanwhile within, her mother's, brother's, father's house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षा ते॑ राजन्क॒न्या॑ व॒धूर्नि धू॑यतां यम।  
-सा मा॒तुर्ब॑ध्यतां गृ॒हे ऽथो॒ भ्रातु॒रथो॑ पि॒तुः ॥
+एषा᳓ ते राजन् कन्या᳙ वधू᳓र् नि᳓ धूयताम् यम ।  
+सा᳓ मातु᳓र् बध्यतां गृहे᳓ ऽथो भ्रा᳓तुर् अ᳓थो पितुः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

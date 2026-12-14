@@ -21,10 +21,10 @@ used in the comm. to Kāuś. 26. 40. *Muñcāsi* in **b** is a misprint for
 I bind on me my happy fate with holy prayer and energy. Foeless destroyer of the foe, it hath subdued mine enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णा॒ तेज॑सा स॒ह प्रति॑ मुञ्चामि मे शि॒वम्।  
-अ॑सप॒त्नः स॑पत्न॒हा स॒पत्ना॒न्मेऽध॑राँ अकः ॥
+ब्र᳓ह्मणा ते᳓जसा सह᳓ प्र᳓ति मुञ्चामि मे शिव᳓म् ।  
+असपत्नः᳓ सपत्नहा᳓ सप᳓त्नान् मे᳓ ऽधराँ अकः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

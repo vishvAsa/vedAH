@@ -28,10 +28,10 @@ second and fourth pādas are *triṣṭubh*. ⌊Ppp. has *śrutam ekaṁ
 O'er the dressed Goat lay a dressed skin to robe him prepared, in perfect form, with all his members. Rise upward to the loftiest vault of heaven: with thy four feet stand firmly in the regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शृ॒तम॒जं शृ॒तया॒ प्रोर्णु॑हि त्व॒चा सर्वै॒रङ्गैः॒ संभृ॑तं वि॒श्वरू॑पम्।  
-स उत्ति॑ष्ठे॒तो अ॑भि॒ नाक॑मुत्त॒मं प॒द्भिश्च॒तुर्भिः॒ प्रति॑ तिष्ठ दि॒क्षु ॥
+शृत᳓म् अजं᳓ शृत᳓या प्रो᳓र्णुहि त्वचा᳓ स᳓र्वैर् अ᳓ङ्गैः सं᳓भृतं विश्व᳓रूपम् ।  
+स᳓ उ᳓त् तिस्ठेतो᳓ अभि ना᳓कम् उत्तमं᳓ पद्भि᳓श् चतु᳓र्भिः प्र᳓ति तिष्ठ दिक्षु᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

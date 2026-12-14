@@ -8,10 +8,10 @@ title = "२० अन्त्रेभ्यस्ते गुदाभ्य
 From thighs, from knee-caps, and from heels, and from the forepart of the feet, From hips, from stomach, and from groin, I drive thy malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्त्रेभ्य॑स्ते॒ गुदा॑भ्यो वनि॒ष्ठोरु॒दरा॒दधि॑।  
-यक्ष्मं॑ कु॒क्षिभ्यां॑ प्ला॒शेर्नाभ्या॒ वि वृ॑हामि ते ॥
+आन्त्रे᳓भ्यस् ते गु᳓दाभ्यो वनिष्ठो᳓र् उद᳓राद् अ᳓धि ।  
+य᳓क्ष्मं कुक्षि᳓भ्यां प्लाशे᳓र् ना᳓भ्या वि᳓ वृहामि ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

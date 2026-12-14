@@ -32,10 +32,10 @@ May they from us unloosen the bonds of tribulation,
 Those that burn, delighting, granting delight,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒व॒त्स॒रीणा॑ म॒रुतः॑ स्व॒र्का उ॒रुक्ष॑याः॒ सग॑णा॒ मानु॑षासः।  
-ते अ॒स्मत्पाशा॒न्प्र मु॑ञ्च॒न्त्वेन॑सः सांतप॒ना म॑त्स॒रा मा॑दयि॒ष्णवः॑ ॥
+सम्वत्सरी᳓णा मरु᳓तः स्वर्का᳓ उरु᳓क्षयाः स᳓गणा मा᳓नुषासः ।  
+ते᳓ अस्म᳓त् पा᳓शान् प्र᳓ मुञ्चन्त्व् ए᳓नसस् सांतपना᳓ मत्सरा᳓ मादयिष्ण᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

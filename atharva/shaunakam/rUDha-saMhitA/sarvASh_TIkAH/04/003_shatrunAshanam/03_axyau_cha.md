@@ -27,10 +27,10 @@ We crush and rend to pieces both thine eyes, O Tiger, and thy
 jaws and all the twenty claws we break.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒क्ष्यौ॑ च ते॒ मुखं॑ च ते॒ व्याघ्र॑ जम्भयामसि।  
-आत्सर्वा॑न्विंश॒तिं न॒खान् ॥
+अक्ष्यौ᳙ च ते मु᳓खं च ते व्या᳓घ्र जम्भयामसि ।  
+आ᳓त् स᳓र्वान् विंशतिं᳓ नखा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

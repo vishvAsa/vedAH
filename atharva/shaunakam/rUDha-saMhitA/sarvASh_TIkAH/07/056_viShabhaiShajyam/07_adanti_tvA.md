@@ -22,10 +22,10 @@ makes the addressee a snake. ⌊Pischel, *Ved. Stud.* i. 62, discusses
 The emmets make a meal of thee and peahens tear and mangle thee: All ye are crying out, In sooth the scorpion's poison hath no strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒दन्ति॑ त्वा पि॒पीलि॑का॒ वि वृ॑श्चन्ति मयू॒र्यः᳡।  
-सर्वे॑ भल ब्रवाथ॒ शार्को॑टमर॒सं वि॒षम् ॥
+अद᳓न्ति त्वा पिपी᳓लिका वि᳓ वृश्चन्ति मयूर्यः᳙ ।  
+स᳓र्वे भल ब्रवाथ शा᳓र्कोटम् अरसं᳓ विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,11 +23,11 @@ by number of syllables, but very irregular in structure (8 + 10: 13 +
 Thou art the vanquisher of all, O Indra, omniscient Indra, and invoked of many. Indra, send forth this hymn that fitly lauds thee. Favour us let thy gracious love attend us. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्रासिविश्व॒जित्स॑र्व॒वित्पु॑रुहू॒तस्त्वमि॑न्द्र।  
-त्वमि॑न्द्रे॒मं सु॒हवं॒स्तोम॒मेर॑यस्व॒ स नो॑ मृड सुम॒तौ ते॑ स्याम॒ तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+त्व᳓म् इन्द्रासि विश्वजि᳓त् सर्ववि᳓त् पुरुहूत᳓स् त्व᳓म् इन्द्र ।  
+त्व᳓म् इन्द्रेमं᳓ सुह᳓वं स्तो᳓मम् ए᳓रयस्व स᳓ नो मृड सुमतौ᳓ ते स्याम त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

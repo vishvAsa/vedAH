@@ -26,10 +26,10 @@ bandhám etám*. Ppp. has *-yān pra mumugdhi pāśān* for **b**, and, for
 To thee, sharp-pointed Nirriti, be homage! Loose thou the binding fetters wrought of iron. To me, in truth, again doth Yama give thee. To him, to Yama, yea, to Death, be homage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ऽस्तु ते निरृते तिग्मतेजोऽय॒स्मया॒न्वि चृ॑ता बन्धपा॒शान्।  
-य॒मो मह्यं॒ पुन॒रित्त्वां द॑दाति॒ तस्मै॑ य॒माय॒ नमो॑ अस्तु मृ॒त्यवे॑ ॥
+न᳓मो ऽस्तु ते निरृते तिग्मतेजो ऽयस्म᳓यान् वि᳓ चृता बन्धपाशा᳓न् ।  
+यमो᳓ म᳓ह्यम् पु᳓नर् इ᳓त् त्वा᳓म् ददाति त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

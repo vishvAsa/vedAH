@@ -27,11 +27,11 @@ the water-bolts: cf. introd.⌋. ⌊Cf. vii. 31. 1 **d**.⌋
 Thou art the step of Vishnu, rival-slayer, sharpened by earth, aglow with fire of Agni, Earth have I ranged: from earth we bar him who hates us and whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्णोः॒ क्रमो॑ऽसि सपत्न॒हा पृ॑थि॒वीसं॑शितो॒ऽग्निते॑जाः।  
-पृ॑थि॒वीमनु॒ वि क्र॑मे॒ऽहं पृ॑थि॒व्यास्तं निर्भ॑जामो॒ यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः।  
-स मा जी॑वी॒त्तं प्रा॒णो ज॑हातु ॥
+वि᳓ष्णोः क्र᳓मो ऽसि सपत्नहा᳓ पृथिवी᳓संशितो ऽग्नि᳓तेजाः ।  
+पृथिवी᳓म् अ᳓नु वि᳓ क्रमे ऽहं᳓ पृथिव्या᳓स् तं᳓ नि᳓र् भजामो यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ।  
+स᳓ मा᳓ जीवीत् तं᳓ प्रानो᳓ जहातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

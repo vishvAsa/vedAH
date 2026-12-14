@@ -32,10 +32,10 @@ the meter conjecturally by adding *mó vyānó*.
 Let not the vital breath he draws forsake him, let not his expiration part and leave him. I give him over to the Seven Rishis: let them conduct him to old age in safety.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मेमं प्रा॒णो हा॑सी॒न्मो अ॑पा॒नो᳡व॒हाय॒ परा॑ गात्।  
-स॑प्त॒र्षिभ्य॑ एनं॒ परि॑ ददामि॒ ते ए॑नं स्व॒स्ति ज॒रसे॑ वहन्तु ॥
+मे᳓मं᳓ प्राणो᳓ हासीन् मो᳓ अपानो᳓ ऽवहा᳓य प᳓रा गात् ।  
+सप्तर्षि᳓भ्य एनं प᳓रि ददामि ते᳓ एनं स्वस्ति᳓ जर᳓से वहन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

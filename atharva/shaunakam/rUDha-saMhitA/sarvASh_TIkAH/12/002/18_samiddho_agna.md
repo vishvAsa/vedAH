@@ -26,10 +26,10 @@ calling the verse *nicṛt*.
 O Agni, kindled and adored, turn not away to visit us. Shine brightly even there in heaven, so that we long may see the Sun.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑द्धो अग्न आहुत॒ स नो॒ माभ्यप॑क्रमीः।  
-अत्रै॒व दी॑दिहि॒ द्यवि॒ ज्योक्च॒ सूर्यं॑ दृ॒शे ॥
+स᳓मिद्धो अग्न आहुत स᳓ नो मा᳓भ्य᳓पक्रमीः ।  
+अ᳓त्रैव᳓ दीदिहि द्य᳓वि ज्यो᳓क् च सू᳓र्यं दृशे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

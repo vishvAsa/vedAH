@@ -17,10 +17,10 @@ title = "२३ मधुमान्भवति मधुमदस्याह
 Sweet is the man, sweet are his goods and chattels: he who knows this conquers the worlds of sweetness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मधु॑मान्भवति॒ मधु॑मदस्याहा॒र्यं᳡ भवति।  
-मधु॑मतो लो॒काञ्ज॑यति॒ य ए॒वं वेद॑ ॥
+म᳓धुमान् भवति म᳓धुमद् अस्याहार्यं᳙ भवति ।  
+म᳓धुमतो लोका᳓न् जयति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

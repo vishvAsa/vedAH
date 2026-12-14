@@ -26,10 +26,10 @@ of the verse should not have been overlooked by the Anukr. ⌊Cf. i. 20. 2
 Whatever deadly missile launched to-day flies forth to slaughter us. We take both arms of Indra to encompass us on every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒द्य सेन्यो॑ व॒धो जिघां॑सन्न उ॒दीर॑ते।  
-इन्द्र॑स्य॒ तत्र॑ बा॒हू स॑म॒न्तं परि॑ दद्मः ॥
+यो᳓ अद्य᳓ से᳓न्यो वधो᳓ जि᳓घांसन् न उदी᳓रते ।  
+इ᳓न्द्रस्य त᳓त्र बाहू᳓ समन्तं᳓ प᳓रि दद्मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

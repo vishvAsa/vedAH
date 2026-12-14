@@ -13,9 +13,9 @@ title = "१४ ऋचा कुम्भ्यधिहितार्त्व
 The jar covered with the Rich has been solemnly directed by the priestly office.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒चा कु॒म्भ्यधि॑हि॒तार्त्वि॑ज्येन॒ प्रेषि॑ता ॥
+ऋचा᳓ कुम्भ्य् अ᳓धिहिता᳓र्त्विज्येन प्रे᳓षिता ।
 </details>
 
 <details><summary>पदपाठः</summary>

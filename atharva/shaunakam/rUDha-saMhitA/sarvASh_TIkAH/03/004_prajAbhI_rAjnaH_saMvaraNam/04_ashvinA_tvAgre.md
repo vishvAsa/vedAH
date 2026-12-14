@@ -24,10 +24,10 @@ change of *kṛṣva* to *kṛṇuṣva.*
 First shall the Asvins, Varuna and Mitra, the Universal Gods, and Maruts call thee. Then turn thy mind to giving gifts of treasures, thence, mighty one, distribute wealth among us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒श्विना॒ त्वाग्रे॑ मि॒त्रावरु॑णो॒भा विश्वे दे॒वा म॒रुत॒स्त्वा ह्व॑यन्तु।  
-अधा॒ मनो॑ वसु॒देया॑य कृणुष्व॒ ततो॑ न उ॒ग्रो वि भ॑जा॒ वसू॑नि ॥
+अश्वि᳓ना त्वा᳓ग्रे मित्रा᳓व᳓रुणोभा᳓ वि᳓श्वे᳓ देवा᳓ मरु᳓तस् त्वा᳓ ह्वयन्तु ।  
+अ᳓धा म᳓नो वसुदे᳓याय कृणुष्व त᳓तो न उग्रो᳓ वि᳓ भजा व᳓सूनि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

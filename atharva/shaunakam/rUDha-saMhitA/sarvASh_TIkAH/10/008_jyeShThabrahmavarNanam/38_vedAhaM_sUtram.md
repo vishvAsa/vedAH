@@ -17,10 +17,10 @@ in; the string of the string I know, likewise the great *brā́hmaṇa*.
 I know the drawn-out string, the thread whereon these creatures all are strung. I know the thread's thread also, thus I know the mighty Brah- ma na.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेदा॒हं सूत्रं॒ वित॑तं॒ यस्मि॒न्नोताः॑ प्र॒जा इ॒माः।  
-सूत्रं॒ सूत्र॑स्या॒हं वे॒दाथो॒ यद्ब्राह्म॑णं म॒हद् ॥
+वे᳓दाहं᳓ सू᳓त्रं वि᳓ततं य᳓स्मिन्न् ओ᳓ताः प्रजा᳓ इमाः᳓ ।  
+सू᳓त्रं सू᳓त्रस्याहं᳓ वेदा᳓थो य᳓द् ब्रा᳓ह्मणं मह᳓द् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

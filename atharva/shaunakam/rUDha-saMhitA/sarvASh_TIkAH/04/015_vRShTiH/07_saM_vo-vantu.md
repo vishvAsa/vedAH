@@ -25,10 +25,10 @@ its accent.
 Let the boon Maruts, let the springs and coiling serpents tend! you well. Urged by the Maruts let the clouds pour down their rain upon. the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वो॑ऽवन्तु सु॒दान॑व॒ उत्सा॑ अजग॒रा उ॒त।  
-म॒रुद्भिः॒ प्रच्यु॑ता मे॒घा वर्ष॑न्तु पृथि॒वीमनु॑ ॥
+सं᳓ वो ऽवन्तु सुदा᳓नव उ᳓त्सा अजगरा᳓ उत᳓ ।  
+मरु᳓द्भिः प्र᳓च्युता मेघा᳓ व᳓र्षन्तु पृथिवी᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

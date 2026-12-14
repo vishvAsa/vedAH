@@ -23,10 +23,10 @@ but with *śvaśruvā́m* in **b**: cf. Wint, p. 66.⌋
 Over thy husband's fathers and his brothers be imperial queen. Over thy husband's sister and, his mother bear supreme control.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒म्राज्ञ्ये॑धि॒श्वशु॑रेषु स॒म्राज्ञ्यु॒त दे॒वृषु॑।  
-नना॑न्दुः स॒म्राज्ञ्ये॑धि स॒म्राज्ञ्यु॒तश्व॒श्र्वाः ॥
+सम्रा᳓ज्ञ्य् एधि श्व᳓शुरेषु सम्रा᳓ज्ञ्य् उत᳓ देवृ᳓षु ।  
+न᳓नान्दुः सम्रा᳓ज्ञ्य् एधि सम्रा᳓ज्ञ्य् उत᳓ श्वश्र्वाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

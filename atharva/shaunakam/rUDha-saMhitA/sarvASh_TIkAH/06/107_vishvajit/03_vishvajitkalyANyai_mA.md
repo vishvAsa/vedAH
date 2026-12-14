@@ -18,10 +18,10 @@ Ppp. has *sarvavid viśvavid* instead of *viśvajit* at the beginning.
 To Visvajit entrust me, O Kalyani. Guard, O Kalyani, all our men, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्व॑जित्कल्या॒ण्यै᳡ मा॒ परि॑ देहि।  
-कल्या॑णि द्वि॒पाच्च॒ सर्वं॑ नो॒ रक्ष॒ चतु॑ष्पा॒द्यच्च॑ नः॒ स्वम् ॥
+वि᳓श्वजित् कल्याण्यै᳓ मा प᳓रि देहि ।  
+क᳓ल्याणि द्विपा᳓च् च स᳓र्वं नो र᳓क्ष च᳓तुष्पाड् य᳓च् च नः स्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

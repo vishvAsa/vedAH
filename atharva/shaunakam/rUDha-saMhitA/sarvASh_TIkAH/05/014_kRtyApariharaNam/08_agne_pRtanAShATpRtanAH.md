@@ -21,10 +21,10 @@ unmetrical, and the third hardly metrical.
 Agni, victorious in fight, subdue the armies of our foes! Back on the sorcerer we cast his sorcery, and beat it home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ पृतनाषा॒ट्पृत॑नाः सहस्व।  
-पुनः॑ कृ॒त्यां कृ॑त्या॒कृते॑ प्रति॒हर॑णेन हरामसि ॥
+अ᳓ग्ने पृतनाषाट् पृ᳓तनाः सहस्व ।  
+पु᳓नः कृत्यां᳓ कृत्याकृ᳓ते प्रतिह᳓रणेन हरामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

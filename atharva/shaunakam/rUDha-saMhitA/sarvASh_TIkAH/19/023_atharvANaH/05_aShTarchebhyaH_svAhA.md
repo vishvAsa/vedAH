@@ -16,9 +16,9 @@ title = "०५ अष्टर्चेभ्यः स्वाहा"
 Hail to the eight-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ष्ट॒र्चेभ्यः॒ स्वाहा॑ ॥
+अष्टर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ acceptably.
 Hitherward, having yoked his steeds, came Imprecation, thousand-eyed, Seeking my curser, as a wolf the home of one who owneth sheep.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॒ प्रागा॑त्सहस्रा॒क्षो यु॒क्त्वा श॒पथो॒ रथ॑म्।  
-श॒प्तार॑मन्वि॒च्छन्मम॒ वृक॑ इ॒वावि॑मतो गृ॒हम् ॥
+उ᳓प प्रा᳓गात् सहस्राक्षो᳓ युक्त्वा᳓ शप᳓थो र᳓थम् ।  
+शप्ता᳓रम् अन्विछ᳓न् म᳓म वृ᳓क इवा᳓विमतो गृह᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

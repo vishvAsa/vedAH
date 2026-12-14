@@ -25,10 +25,10 @@ to *-tvāi* (a form found in MS.śB. and Āp.), or by emending it to
 Advance him, Indra! Let him be ruler of all akin to him. Grant him sufficiency of wealth: guide him to life and length of days.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रे॒मं प्र॑त॒रं कृ॑धि सजा॒ताना॑मसद्व॒शी।  
-रा॒यस्पोषे॑ण॒ सं सृ॑ज जी॒वात॑वे ज॒रसे॑ नय ॥
+इ᳓न्द्रेमं᳓ प्रतरं᳓ कृधि सजाता᳓नाम् असद् वशी᳓ ।  
+राय᳓स् पो᳓षेण सं᳓ सृज जीवा᳓तवे जर᳓से नय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

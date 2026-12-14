@@ -24,11 +24,11 @@ old Anukr. says *ādyāt para ekādaśahīnaṣaṣṭiḥ*.
 With Brihat I invoke the mind, with Matarisvan both the breaths, The eye from Surya, and the ear from Air, the body from the Earth. We, with Sarasvati who suits the mind, call Speech to come to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॑ह॒ता मन॒ उप॑ ह्वये मात॒रिश्व॑ना प्राणापा॒नौ।  
-सूर्या॒च्चक्षु॑र॒न्तरि॑क्षा॒च्छ्रोत्रं॑ पृथि॒व्याः शरी॑रम्।  
-सर॑स्वत्या॒ वाच॒मुप॑ ह्वयामहे मनो॒युजा॑ ॥
+बृहता᳓ म᳓न उ᳓प ह्वये मातरि᳓श्वना प्राणापानौ᳓ ।  
+सू᳓र्याच् च᳓क्षुर् अन्त᳓रिक्षाच् छ्रो᳓त्रं पृथिव्याः᳓ श᳓रीरम् ।  
+स᳓रस्वत्या वा᳓चम् उ᳓प ह्वयामहे मनोयु᳓जा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

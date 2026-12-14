@@ -30,10 +30,9 @@ with resolution *ga-tu-ā́* ⌊or insert *sā́* before *subhágā*⌋.
 O Agni, may this woman find a husband. Then verily King Soma makes her happy. May she bear sons, chief lady of the household, blessed and bearing rule beside her consort.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यम॑ग्ने॒ नारी॒ पतिं॑ विदेष्ट॒ सोमो॒ हि राजा॑ सु॒भगां॑ कृ॒णोति॑।  
-सुवा॑ना पु॒त्रान्महि॑षी भवाति ग॒त्वा पतिं॑ सु॒भगा॒ वि रा॑जतु ॥
+इय᳓म् अग्ने ना᳓री प᳓तिम् विदेष्ट सो᳓मो हि᳓ रा᳓जा सुभ᳓गां कृणो᳓ति । सु᳓वाना पुत्रा᳓न् म᳓हिषी भवाति गत्वा᳓ प᳓तिं सुभ᳓गा वि᳓ राजतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

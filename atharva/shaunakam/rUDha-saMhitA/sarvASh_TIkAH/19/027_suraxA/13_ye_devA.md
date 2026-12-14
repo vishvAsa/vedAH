@@ -23,9 +23,9 @@ text inserts in vs. 11 *divyās* after *devās*.
 O ye eleven Gods who are on earth, accept this sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॑वा पृथि॒व्यामेका॑दश॒ स्थ ते॑ देवासो ह॒विरि॒दं जु॑षध्वम् ॥
+ये᳓ देवा पृथिव्या᳓म् ए᳓कादश स्थ᳓ ते देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ then *paripāṇaḥ* etc.
 Upon the strong is bound the strong, this magic cord, this Amu- let, Potent, foe-slayer, served by valiant heroes, happy and fortu- nate defence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं प्र॑तिस॒रो म॒णिर्वी॒रो वी॒राय॑ बध्यते।  
-वी॒र्य᳡वान्त्सपत्न॒हा शूर॑वीरः परि॒पाणः॑ सुम॒ङ्गलः॑ ॥
+अयं᳓ प्रतिसरो᳓ मणि᳓र् वीरो᳓ वीरा᳓य बध्यते ।  
+वीर्य᳙वान्त् सपत्नहा᳓ शू᳓रवीरः परिपा᳓णः सुमङ्ग᳓लः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

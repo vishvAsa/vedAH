@@ -23,10 +23,9 @@ Gram.* §960.⌋
 When the guest hath eaten he should eat. This is the rule for the animation of the sacrifice and the preservation of its continuity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑शि॒ताव॒त्यति॑थावश्नीयाद्य॒ज्ञस्य॑ सात्म॒त्वाय॑।  
-य॒ज्ञस्यावि॑च्छेदाय॒ तद्व्र॒तम् ॥
+अशिता᳓वत्य् अ᳓तिथाव् अश्नीयाद् यज्ञ᳓स्य सात्मत्वा᳓य यज्ञ᳓स्या᳓विछेदाय त᳓द् व्रत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,10 +8,10 @@ title = "०७ उवे अम्ब"
 Mother whose love is quickly won,I say what verily will be, My breast, O mother, and my head and both my hips seem quivering Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒वे अ॑म्ब सुलाभिके॒ यथे॑वा॒ङ्ग भ॑वि॒ष्यति॑।  
-भ॒सन्मे॑ अम्ब॒ सक्थि॑ मे॒ शिरो॑ मे॒ वीव᳡ हृष्यति॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+उवे᳓ अम्ब सुलाभिके य᳓थेवाङ्गं᳓ भविष्य᳓ति ।  
+भस᳓न् मे अम्ब स᳓क्थि मे शि᳓रो मे वी᳓व हृष्यति वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

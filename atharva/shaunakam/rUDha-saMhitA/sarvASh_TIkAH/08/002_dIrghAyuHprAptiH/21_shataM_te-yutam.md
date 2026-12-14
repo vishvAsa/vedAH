@@ -24,10 +24,10 @@ under i. 35. 4. ⌊We had a "*sataḥpan̄kti*" at vi. 20. 3.⌋
 A hundred, yea, ten thousand years we give thee, ages two, three, four. May Indra, Agni, all the Gods, with willing favour look on thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं ते॒ऽयुतं॑ हाय॒नान्द्वे यु॒गे त्रीणि॑ च॒त्वारि॑ कृण्मः।  
-इ॑न्द्रा॒ग्नी विश्वे॑ दे॒वास्तेऽनु॑ मन्यन्ता॒महृ॑णीयमानाः ॥
+शतं᳓ ते ऽयु᳓तं हायना᳓न् द्वे᳓ युगे᳓ त्री᳓णि चत्वा᳓रि कृण्मः ।  
+इन्द्राग्नी᳓ वि᳓श्वे देवा᳓स् ते᳓ ऽनु मन्यन्ताम् अ᳓हृणीयमानाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

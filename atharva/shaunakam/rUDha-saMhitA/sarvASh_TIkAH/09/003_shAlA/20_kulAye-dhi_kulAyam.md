@@ -19,10 +19,10 @@ Ppp. has *martyas* in **c**.
 Nest upon nest hath been imposed, compartment on compart- ment laid: There man shall propagate his kind, and there shall everything born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कु॒लायेऽधि॑ कु॒लायं॒ कोशे॒ कोशः॒ समु॑ब्जितः।  
-तत्र॒ मर्तो॒ वि जा॑यते॒ यस्मा॒द्विश्वं॑ प्र॒जाय॑ते ॥
+कुला᳓ये᳓ ऽधि कुला᳓यं को᳓शे को᳓शः स᳓मुब्जितः ।  
+त᳓त्र म᳓र्तो वि᳓ जायते य᳓स्माद् वि᳓श्वं प्रजा᳓यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -31,10 +31,10 @@ as Oldenberg, note to śGS., p. 139, overlooking the meter, suggests.⌋
 For lofty Jatavedas I have brought the fuel hither first. May he who knoweth all bestow faith and intelligence on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ स॒मिध॒माहा॑र्षं बृह॒ते जा॒तवे॑दसे।  
-स मे॑ श्र॒द्धां च॑ मे॒धां च॑ जा॒तवे॑दाः॒ प्र य॑च्छतु ॥
+अ᳓ग्ने समि᳓धम् आ᳓हार्षं बृहते᳓ जात᳓वेदसे ।  
+स᳓ मे श्रद्धां᳓ च मेधां᳓ च जात᳓वेदाः प्र᳓ यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

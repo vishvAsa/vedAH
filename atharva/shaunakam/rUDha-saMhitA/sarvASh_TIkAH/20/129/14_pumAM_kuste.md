@@ -8,9 +8,9 @@ title = "१४ पुमां कुस्ते"
 As by their dung the course of kine. What wouldst thou in the home of men? (with previous verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुमां॑ कु॒स्ते निमि॑च्छसि ॥
+पु᳓मां कुस्ते᳓ नि᳓मिछसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

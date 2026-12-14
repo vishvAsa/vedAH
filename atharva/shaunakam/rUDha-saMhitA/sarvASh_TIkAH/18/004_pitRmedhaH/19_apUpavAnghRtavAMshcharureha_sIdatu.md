@@ -16,10 +16,10 @@ title = "१९ अपूपवान्घृतवांश्चरुरे�
 Enriched with cake and butter, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पू॒पवा॑न्घृ॒तवां॑श्च॒रुरेह सी॑दतु।  
-लो॑क॒कृतः॑ पथि॒कृतो॑ यजामहे॒ येदे॒वानां॑ हु॒तभा॑गा इ॒ह स्थ ॥
+अपूप᳓वान् घृत᳓वांश् चरु᳓र् ए᳓ह᳓ सीदतु ।  
+लोककृ᳓तः पथिकृ᳓तो यजामहे ये᳓ देवा᳓नां हुत᳓भागा इह᳓ स्थ᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

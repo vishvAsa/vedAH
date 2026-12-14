@@ -18,10 +18,10 @@ RV. has *vṛ́ṣā śukréṇa* at beginning of **b**.
 That Agni who with sharpened flame of fire consumes the Rakshasas, So may he bear us past our foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो रक्षां॑सि नि॒जूर्व॑त्य॒ग्निस्ति॒ग्मेन॑ शो॒चिषा॑।  
-स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+यो᳓ र᳓क्षांसि निजू᳓र्वत्य् अग्नि᳓स् तिग्मे᳓न शोचि᳓षा ।  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

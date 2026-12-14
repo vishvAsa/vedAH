@@ -33,10 +33,10 @@ right. The Anukr. takes no notice of any irregularity in the verse.
 The strength that was in waters hath ascended. Mount o'er the tribes which thou hast generated. Creating Soma, waters, plants and cattle, bring hitherward both quadrupeds and bipeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद्वाज॒ आ ग॒न्यो अ॒प्स्व१॒॑न्तर्विश॒ आ रो॑ह॒ त्वद्यो॑नयो॒ याः।  
-सोमं॒ दधा॑नो॒ऽप ओष॑धी॒र्गाश्चतु॑ष्पदो द्वि॒पद॒ आ वे॑शये॒ह ॥
+उ᳓द् वा᳓ज आ᳓ गन् यो᳓ अप्स्व् अ᳙१न्त᳓र् वि᳓श आ᳓ रोह त्व᳓द्योनयो याः᳓ ।  
+सो᳓मं द᳓धानो ऽप᳓ ओ᳓षधीर् गा᳓श् च᳓तुष्पदो द्विप᳓द आ᳓ वेशयेह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

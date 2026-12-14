@@ -22,10 +22,10 @@ mṛḍayata té yáṁ dviṣmó yáś ca no dvéṣṭi táṁ vo jámbhe dadh
 Ye Gods whose home is in this upmost region, Yearners by name, Brihaspati forms your arrows. Be kind and gracious unto us and bless us. To you be reverence, to you be welcome!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्यां स्थोर्ध्वायां॑ दि॒श्यव॑स्वन्तो॒ नाम॑ दे॒वास्तेषां॑ वो॒ बृह॒स्पति॒रिष॑वः।  
-ते नो॑ मृडत॒ ते नोऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ॥
+ये᳙३ ऽस्यां᳓ स्थो᳓र्ध्वा᳓यां दिश्य् अ᳓वस्वन्तो ना᳓म देवा᳓स् ते᳓षां वो बृ᳓हस्प᳓तिर् इ᳓षवः ।  
+ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

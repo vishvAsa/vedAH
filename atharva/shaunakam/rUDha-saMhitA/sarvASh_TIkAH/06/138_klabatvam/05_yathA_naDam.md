@@ -20,10 +20,10 @@ with the preceding noun (*nāḍyāù*, *śépas*) and supplies *śilāyās* wit
 Ut mulieres mattam (tegetem) facturae arundinem lapide findunt, sic fascinum tuum cum testiculis ob istam mulierem findo.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ न॒डं क॒शिपु॑ने॒ स्त्रियो॑ भि॒न्दन्त्यश्म॑ना।  
-ए॒वा भि॑नद्मि ते॒ शेपो॒ऽमुष्या॒ अधि॑ मु॒ष्कयोः॑ ॥
+य᳓था नड᳓म् कशि᳓पुने स्त्रि᳓यो भिन्द᳓न्त्य् अ᳓श्मना ।  
+एवा᳓ भिनद्मि ते शे᳓पो ऽमु᳓ष्या अ᳓धि मुष्क᳓योः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

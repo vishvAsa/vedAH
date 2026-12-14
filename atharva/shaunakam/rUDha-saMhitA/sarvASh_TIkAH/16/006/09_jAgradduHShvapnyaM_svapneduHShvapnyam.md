@@ -18,9 +18,9 @@ Literally 'of one waking' and 'in sleep.' The *pada*-text reads
 Evil day-dream, evil dream in sleep,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जा॑ग्रद्दुःष्व॒प्न्यं स्व॑प्नेदुःष्व॒प्न्यम् ॥
+जाग्रद्दुष्वप्न्यं᳓ स्वप्नेदुष्वप्न्य᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

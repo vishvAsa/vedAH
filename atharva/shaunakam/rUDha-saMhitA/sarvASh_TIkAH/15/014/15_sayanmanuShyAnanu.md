@@ -14,9 +14,9 @@ moved out after, making the cry *svā́hā* ('hail') \[his\] food-eater;
 He, when he went away to men, went away having become Agni and having made the exclamation Svaha an eater of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सयन्म॑नु॒ष्या॒३॒॑ननु॒ व्यच॑लद॒ग्निर्भू॒त्वानु॒व्य᳡चलत्स्वाहाका॒रम॑न्ना॒दंकृ॒त्वा ॥
+स᳓ य᳓न् मनुष्या᳙३न् अ᳓नु व्य᳓चलद् अग्नि᳓र् भूत्वा᳓नुव्य᳙चलत् स्वाहाकार᳓म् अन्नादं᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

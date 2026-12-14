@@ -29,10 +29,10 @@ hide of a red ox.
 Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, let her bear children, and live in Bhaga's grace.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शर्म॒ वर्मै॒तदाह॑रा॒स्यै नार्या॑ उप॒स्तिरे॑।  
-सिनी॑वालि॒ प्र जा॑यतां॒ भग॑स्य सुम॒ताव॑सत्॥
+शर्म व᳓र्मैत᳓द् आ᳓ हरास्यै᳓ ना᳓र्या उपस्ति᳓रे ।  
+सि᳓नीवालि प्र᳓ जायतां भ᳓गस्य सुमता᳓व् असत् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

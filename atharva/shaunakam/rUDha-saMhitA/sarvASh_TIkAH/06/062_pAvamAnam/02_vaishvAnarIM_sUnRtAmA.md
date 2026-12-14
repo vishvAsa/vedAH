@@ -30,10 +30,10 @@ as often elsewhere, the hopelessness of a rendering.
 Lay hold on Sunrita whose forms and regions have fair smooth backs, her who is all men's treasure. Through her may we, in sacrificial banquets singing her glory, be the lords of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रीं सू॒नृता॒मा र॑भध्वं॒ यस्या॒ आशा॑स्त॒न्वो᳡ वी॒तपृ॑ष्ठाः।  
-तया॑ गृ॒णन्तः॑ सध॒मादे॑षु व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+वैश्वानरीं᳓ सूनृ᳓ताम् आ᳓ रभध्वं य᳓स्या आ᳓शास् तन्वो᳙ वीत᳓पृष्ठाः ।  
+त᳓या गृण᳓न्तः सधमा᳓देषु वयं᳓ स्याम प᳓तयो रयीना᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

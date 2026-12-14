@@ -23,10 +23,10 @@ the deceased person who is addressed.
 Let him, O Yama, go to those Rishis austere, of Fervour born, First followers of Law, the sons of Law, upholders of the Law.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये चि॒त्पूर्व॑ऋ॒तसा॑ता ऋ॒तजा॑ता ऋता॒वृधः॑।  
-ऋषी॒न्तप॑स्वतो यम तपो॒जाँ अपि॑ गच्छतात् ॥
+ये᳓ चित् पू᳓र्व ऋत᳓साता ऋत᳓जाता ऋतावृ᳓धः ।  
+ऋ᳓षीन् त᳓पस्वतो यम तपोजाँ᳓ अ᳓पि गछतात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

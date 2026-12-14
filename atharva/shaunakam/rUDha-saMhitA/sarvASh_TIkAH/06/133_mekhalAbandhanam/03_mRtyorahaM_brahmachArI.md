@@ -23,10 +23,10 @@ Pāda **c** has a redundant syllable.
 As I am now Death's Brahmachari claiming out of the living world a man for Yama, So with Austerity and Prayer and Fervour I bind this Girdle round the man before me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्योर॒हं ब्र॑ह्मचा॒री यदस्मि॑ नि॒र्याच॑न्भू॒तात्पुरु॑षं य॒माय॑।  
-तम॒हं ब्रह्म॑णा॒ तप॑सा॒ श्रमे॑णा॒नयै॑नं॒ मेख॑लया सिनामि ॥
+मृत्यो᳓र् अहं᳓ ब्रह्मचारी᳓ य᳓द् अ᳓स्मि निर्या᳓चन् भूता᳓त् पु᳓रुषं यमा᳓य ।  
+त᳓म् अहं᳓ ब्र᳓ह्मणा त᳓पसा श्र᳓मेणान᳓यैनं मे᳓खलया सिनामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

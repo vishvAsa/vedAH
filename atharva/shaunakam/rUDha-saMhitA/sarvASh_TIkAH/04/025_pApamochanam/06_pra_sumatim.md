@@ -26,10 +26,10 @@ etc.—Render the subjunctive in **b** by 'cause ye' etc.?⌋
 Ye, Savitar and Vayu, to assist us, enjoy the hymn and the delightful cheerer. Come hither downward from the stream of blessing. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र सु॑म॒तिं स॑वितर्वाय ऊ॒तये॒ मह॑स्वन्तं मत्स॒रं मा॑दयाथः।  
-अ॒र्वाग्वा॒मस्य॑ प्र॒वतो॒ नि य॑च्छतं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+प्र᳓ सुमतिं᳓ सवितर् वाय ऊत᳓ये म᳓हस्वन्तं मत्सरं᳓ मादयाथः ।  
+अर्वा᳓ग् वाम᳓स्य प्रव᳓तो नि᳓ यछतं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

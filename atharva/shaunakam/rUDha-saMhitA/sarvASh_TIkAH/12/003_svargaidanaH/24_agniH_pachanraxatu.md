@@ -25,10 +25,10 @@ the kettle.
 Eastward may Agni as he cooks preserve thee. Southward may Indra, grit by Maruts, guard thee, Varuna strengthen and support thee westward, and Soma on the north hold thee together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः पच॑न्रक्षतु त्वा पु॒रस्ता॒दिन्द्रो॑ रक्षतु दक्षिण॒तो म॒रुत्वा॑न्।  
-वरु॑णस्त्वा दृंहाद्ध॒रुणे॑ प्र॒तीच्या॑ उत्त॒रात्त्वा॒ सोमः॒ सं द॑दातै ॥
+अग्निः᳓ प᳓चन् रक्षतु त्वा पुर᳓स्ताद् इ᳓न्द्रो रक्षतु दक्षिणतो᳓ मरु᳓त्वान् ।  
+व᳓रुणस् त्वा दृंहाद् धरु᳓णे प्रती᳓च्या उत्तरा᳓त् त्वा सो᳓मः सं᳓ ददातै ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -24,10 +24,10 @@ takes *jīyáte* as from root *ji*, which is of course equally possible.
 A mighty Ruler thus art thou, unconquered, vanquisher of foes, Even thou whose friend is never slain, whose friend is never over- come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शा॒स इ॒त्था म॒हाँ अ॑स्यमित्रसा॒हो अ॑स्तृ॒तः।  
-न यस्य॑ ह॒न्यते॒ सखा॒ न जी॒यते॑ क॒दा च॒न ॥
+शास᳓ इत्था᳓ महाँ᳓ अस्य् अमित्रसाहो᳓ अस्तृतः᳓ ।  
+न᳓ य᳓स्य हन्य᳓ते स᳓खा न᳓ जीय᳓ते कदा᳓ चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

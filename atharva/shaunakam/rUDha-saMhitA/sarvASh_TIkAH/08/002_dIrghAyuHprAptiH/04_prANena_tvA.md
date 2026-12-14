@@ -18,10 +18,10 @@ homage to thy breath have I made.
 I blow upon thee with the breath of bipeds and quadrupeds, as on a fire new-kindled. To thee, O Death, and to thy sight and breath have I paid reverence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णेन॑ त्वा द्वि॒पदां॒ चतु॑ष्पदाम॒ग्निमि॑व जा॒तम॒भि सं ध॑मामि।  
-नम॑स्ते मृत्यो॒ चक्षु॑षे॒ नमः॑ प्रा॒णाय॑ तेऽकरम् ॥
+प्राणे᳓न त्वा द्विप᳓दां च᳓तुष्पदाम् अग्नि᳓म् इव जात᳓म् अभि᳓ सं᳓ धमामि ।  
+न᳓मस् ते मृत्यो च᳓क्षुषे न᳓मः प्राणा᳓य ते ऽकरम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

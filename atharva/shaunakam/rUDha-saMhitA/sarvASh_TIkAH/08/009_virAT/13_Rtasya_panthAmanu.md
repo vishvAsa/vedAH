@@ -22,10 +22,10 @@ has *rétasā* and TS. *jyótiṣā;* TS. gives rákṣati for *jínvati* in
 The three have passed along the path of Order--three warm libations have regarded offspring One quickens progeny, one strengthens vigour, and one protects the kingdom of the pious.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तस्य॒ पन्था॒मनु॑ ति॒स्र आगु॒स्त्रयो॑ घ॒र्मा अनु॒ रेत॒ आगुः॑।  
-प्र॒जामेका॒ जिन्व॒त्यूर्ज॒मेका॑ रा॒ष्ट्रमेका॑ रक्षति देवयू॒नाम् ॥
+ऋत᳓स्य प᳓न्थाम् अ᳓नु तिस्र᳓ आ᳓गुस् त्र᳓यो घर्मा᳓ अ᳓नु रे᳓त आ᳓गुः ।  
+प्रजा᳓म् ए᳓का जि᳓न्वत्य् ऊ᳓र्जम् ए᳓का राष्ट्र᳓म् ए᳓का रक्षति देवयूना᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

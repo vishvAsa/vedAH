@@ -21,10 +21,10 @@ vadhūyor vāso vadhvaś ca vastram;* and *dhattām* at the end.
 The priestly meed wherewith ye twain present me, the vesture of the bride, the nuptial garment, This do ye both, Brihaspati and Indra, bestow with loving-kind- ness on the Brahman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं मे॑ द॒त्तोब्र॑ह्मभा॒गं व॑धू॒योर्वाधू॑यं॒ वासो॑ व॒ध्व᳡श्च॒ वस्त्र॑म्।  
-यु॒वं ब्र॒ह्मणे॑ऽनु॒मन्य॑मानौ॒ बृह॑स्पते सा॒कमिन्द्र॑श्च द॒त्तम् ॥
+यं᳓ मे दत्तो᳓ ब्रह्मभागं᳓ वधूयो᳓र् वा᳓धूयं वा᳓सो वध्व᳙श् च व᳓स्त्रम् ।  
+युवं᳓ ब्रह्म᳓णे ऽनुम᳓न्यमानौ बृ᳓हस्पते साक᳓म् इ᳓न्द्रश् च दत्त᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

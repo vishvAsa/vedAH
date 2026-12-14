@@ -15,9 +15,9 @@ who knoweth thus.
 He who, etc., as above.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒चां च॒ वै ससाम्नां॑ च॒ यजु॑षां च॒ ब्रह्म॑णश्च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ॥
+ऋचां᳓ च वै᳓ स᳓ सा᳓म्नां च य᳓जुषां च ब्र᳓ह्मणश् च प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

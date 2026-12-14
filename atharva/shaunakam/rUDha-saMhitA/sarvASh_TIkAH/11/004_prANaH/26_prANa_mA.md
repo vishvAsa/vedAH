@@ -35,10 +35,10 @@ bhavet*. Does this mean that we have no right to count the
 Thou, Prana, never shalt be hid, never shalt be estranged from me. I bind thee on myself for life, O Prana, like the Waters' germ.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राण॒ मा मत्प॒र्यावृ॑तो॒ न मद॒न्यो भ॑विष्यसि।  
-अ॒पां गर्भ॑मिव जी॒वसे॒ प्राण॑ ब॒ध्नामि॑ त्वा॒ मयि॑ ॥
+प्रा᳓ण मा᳓ म᳓त् पर्या᳓वृतो न᳓ म᳓द् अन्यो᳓ भविष्यसि ।  
+अपां᳓ ग᳓र्भम् इव जीव᳓से प्रा᳓ण बध्ना᳓मि त्वा म᳓यि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

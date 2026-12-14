@@ -20,10 +20,10 @@ portion of water.
 Oppressor of the Brahmans! tears wept by the man who suffers wrong, These are the share of water which the Gods have destined to be thine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्रू॑णि॒ कृप॑माणस्य॒ यानि॑ जी॒तस्य॑ वावृ॒तुः।  
-तं वै ब्र॑ह्मज्य ते दे॒वा अ॒पां भा॒गम॑धारयन् ॥
+अ᳓श्रूणि कृ᳓पमानस्य या᳓नि जीत᳓स्य वावृतुः᳓ ।  
+तं᳓ वै᳓ ब्रह्मज्य ते देवा᳓ अपां᳓ भाग᳓म् अधारयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

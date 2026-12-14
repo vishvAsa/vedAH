@@ -30,10 +30,10 @@ gives *trayastriṅśā́saḥ sv-*, as do we.
 Come from the Asuras in lofty, glory, he hath approached the Gods in search of greatness. Winners of heavenly light, the Three-and-Thirty endowed this Sleep with his supreme dominion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॑ह॒द्गावासु॑रे॒भ्योऽधि॑ दे॒वानुपा॑वर्तत महि॒मान॑मि॒च्छन्।  
-तस्मै॒ स्वप्ना॑य दधु॒राधि॑पत्यं त्रयस्त्रिं॒शासः॒ स्व᳡रानशा॒नाः ॥
+बृहद्गा᳓वा᳓सुरेभ्यो᳓ ऽधि देवा᳓न् उ᳓पावर्तत महिमा᳓नम् इछ᳓न् ।  
+त᳓स्मै स्व᳓प्नाय दधुर् आ᳓धिपत्यं त्रयस्त्रिंशा᳓सः स्व᳙र् आनशानाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

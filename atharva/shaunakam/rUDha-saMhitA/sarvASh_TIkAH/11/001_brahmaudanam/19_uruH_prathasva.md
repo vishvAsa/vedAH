@@ -26,10 +26,10 @@ The comm. has again *pakvā*. ⌊Correct the Berlin ed. to *paktā́*.⌋
 Expand thyself abroad in all thy greatness, with thousand Prish- thas, in the world of virtue. Grandfathers, fathers, children, and descendants, fifteenth am I to thee when I have dressed it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒रुः प्र॑थस्व मह॒ता म॑हि॒म्ना स॒हस्र॑पृष्ठः सुकृ॒तस्य॑ लो॒के।  
-पि॑ताम॒हाः पि॒तरः॑ प्र॒जोप॒जाऽहं प॒क्ता प॑ञ्चद॒शस्ते॑ अस्मि ॥
+उरुः᳓ प्रथस्व महता᳓ महिम्ना᳓ सह᳓स्रपृष्ठः सुकृत᳓स्य लोके᳓ ।  
+पितामहाः᳓ पित᳓रः प्रजो᳓पजा᳓हं᳓ पक्ता᳓ पञ्चदश᳓स् ते अस्मि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

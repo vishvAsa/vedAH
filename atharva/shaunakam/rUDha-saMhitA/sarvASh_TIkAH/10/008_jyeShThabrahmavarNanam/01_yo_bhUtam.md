@@ -19,10 +19,10 @@ The concluding pāda is that of some of the verses of the preceding hymn
 Worship to loftiest Brahma, Lord of what hath been and what shall be, To him who rules the universe, and heavenly light is all his own!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो भू॒तं च॒ भव्यं॑ च॒ सर्वं॒ यश्चा॑धि॒तिष्ठ॑ति।  
-स्व१॒॑र्यस्य॑ च॒ केव॑लं॒ तस्मै॑ ज्ये॒ष्ठाय॒ ब्रह्म॑णे॒ नमः॑ ॥
+यो᳓ भूतं᳓ च भ᳓व्यं च स᳓र्वं य᳓श् चाधिति᳓ष्ठति ।  
+स्व् अ᳙१र्य᳓स्य च के᳓वलं त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

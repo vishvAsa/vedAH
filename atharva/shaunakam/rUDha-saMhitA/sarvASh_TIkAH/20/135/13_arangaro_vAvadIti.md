@@ -8,10 +8,10 @@ title = "१३ अरङ्गरो वावदीति"
 The ready praiser loudly speaks though fastened triply with a strap. Yea, he commends the freshening draught, deprecates languor of disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑रंग॒रो वा॑वदीति त्रे॒धा ब॒द्धो व॑र॒त्रया॑।  
-इरा॑मह॒ प्रशं॑स॒त्यनि॑रा॒मप॑ सेधति ॥
+अरंगरो᳓ वावदीति त्रेधा᳓ बद्धो᳓ वरत्र᳓या ।  
+इ᳓रामह प्र᳓शंसत्य् अ᳓निराम् अ᳓प सेधति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

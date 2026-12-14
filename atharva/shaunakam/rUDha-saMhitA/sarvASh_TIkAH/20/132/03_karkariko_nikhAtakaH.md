@@ -8,9 +8,9 @@ title = "०३ कर्करिको निखातकः"
 The lute dug up from out the ground:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॑र्करि॒को निखा॑तकः ॥
+कर्करिको᳓ नि᳓खातकः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

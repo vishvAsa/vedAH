@@ -20,11 +20,10 @@ reading, *duhrām*, which ought to have been adopted in our text.
 The quarters are the Cows, their calf is Chandra. May they yield with their calf the Moon food, strength and all my wish, life first of all, and offspring, plenty, wealth. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिशो॑ धे॒नव॒स्तासां॑ च॒न्द्रो व॒त्सः।  
-ता मे॑ च॒न्द्रेण॑ व॒त्सेनेष॒मूर्जं॒ कामं॑ दुहा॒म्।  
-आयुः॑ प्रथ॒मं प्र॒जां पोषं॑ र॒यिं स्वाहा॑ ॥
+दि᳓शो धेन᳓वस् ता᳓सां चन्द्रो᳓ वत्सः᳓ ।  
+ता᳓ मे चन्द्रे᳓ण वत्से᳓ने᳓षम् ऊ᳓र्जं का᳓मं दुहाम् आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓सं रयिं᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

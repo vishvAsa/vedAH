@@ -23,10 +23,10 @@ abundantly.'⌋
 O Hundred-handed, gather up. O Thousand-handed, pour thou forth. Bring hither increase of the corn prepared and yet to be pre- pared.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शत॑हस्त स॒माह॑र॒ सह॑स्रहस्त॒ सं कि॑र।  
-कृ॒तस्य॑ का॒र्य॑स्य चे॒ह स्फा॒तिं स॒माव॑ह ॥
+श᳓तहस्त समा᳓हर स᳓हस्रहस्त सं᳓ किर ।  
+कृत᳓स्य कार्य᳙स्य चेह᳓ स्फातिं᳓ समा᳓वह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

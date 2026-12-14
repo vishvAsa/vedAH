@@ -20,10 +20,10 @@ verses.
 I turn me to the regions bright with splendour. May they bestow upon me wealth and glory of a Brahman's rank.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिशो॒ ज्योति॑ष्मतीर॒भ्याव॑र्ते।  
-ता मे॒ द्रवि॑णं यच्छन्तु॒ ता मे॑ ब्राह्मणवर्च॒सम् ॥
+दि᳓शो ज्यो᳓तिष्मतीर् अभ्या᳓वर्ते ।  
+ता᳓ मे द्र᳓विणं यछन्तु ता᳓ मे ब्राह्मणवर्चस᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

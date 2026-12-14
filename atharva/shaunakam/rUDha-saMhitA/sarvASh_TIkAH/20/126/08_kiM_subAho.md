@@ -8,10 +8,10 @@ title = "०८ किं सुबाहो"
 Dame with the lovely hands and arms, with broad hair-plaits and ample hips, Why, O thou hero's wife, art thou angry with our Vrishakapi? Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-किं सु॑बाहो स्वङ्गुरे॒ पृथु॑ष्टो॒ पृथु॑जाघने।  
-किं शू॑रपत्नि न॒स्त्वम॒भ्य᳡मीषि वृ॒षाक॑पिं॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+किं᳓ सुबाहो स्वङ्गुरे पृ᳓थुष्टो पृ᳓थुजाघने ।  
+किं᳓ शूरपत्नि नस् त्व᳓म् अभ्य् अ᳙मीषि वृषा᳓कपिं वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

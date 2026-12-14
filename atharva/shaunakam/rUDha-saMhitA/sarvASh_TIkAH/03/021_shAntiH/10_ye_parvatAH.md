@@ -23,10 +23,10 @@ see Hillebrandt, *Ved. Mythol.* i. 60 f.⌋
 The mountains where the Soma grows, the waters lying calm and still, Vata, Parjanya, Agni's self have made the Flesh-consumer rest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पर्व॑ताः॒ सोम॑पृष्ठा॒ आप॑ उत्तान॒शीव॑रीः।  
-वातः॑ प॒र्जन्य॒ आद॒ग्निस्ते क्र॒व्याद॑मशीशमन् ॥
+ये᳓ प᳓र्वताः सो᳓मपृष्ठा आ᳓प उत्तानशी᳓वरीः ।  
+वा᳓तः पर्ज᳓न्य आ᳓द् अग्नि᳓स् ते᳓ क्रव्या᳓दम् अशीशमन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

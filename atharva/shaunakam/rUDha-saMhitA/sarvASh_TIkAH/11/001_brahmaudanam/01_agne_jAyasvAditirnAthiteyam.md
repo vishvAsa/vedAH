@@ -26,10 +26,10 @@ kalpita odano brahmāudanaḥ*.
 Agni, spring forth! Here Aditi, afflicted, cooks a Brahmaudana, yearning for children. Let the Seven Rishis, World-creators, rub thee into existence here with gift of offspring.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ जाय॒स्वादि॑तिर्नाथि॒तेयं ब्र॑ह्मौद॒नं प॑चति पु॒त्रका॑मा।  
-स॑प्तऋ॒षयो॑ भूत॒कृत॒स्ते त्वा॑ मन्थन्तु प्र॒जया॑ स॒हेह॑ ॥
+अ᳓ग्ने जा᳓यस्वा᳓दितिर् नाथिते᳓यं᳓ ब्रह्मौदनं᳓ पचति पुत्र᳓कामा ।  
+सप्तऋष᳓यो भूतकृ᳓तस् ते᳓ त्वा मन्थन्तु प्रज᳓या सहे᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

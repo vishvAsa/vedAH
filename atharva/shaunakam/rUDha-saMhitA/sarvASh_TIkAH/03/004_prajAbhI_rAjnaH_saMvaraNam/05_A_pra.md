@@ -27,10 +27,10 @@ known, unless here.
 Speed to us hither from the farthest distance. Propitious unto thee be Earth and Heaven. Even so hath Varuna this King asserted, he who himself hath called thee: come thou hither.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ प्र द्र॑व पर॒मस्याः॑ परा॒वतः॑ शि॒वे ते॒ द्यावा॑पृथि॒वी उ॒भे स्ता॑म्।  
-तद॒यं राजा॒ वरु॑ण॒स्तथा॑ह॒ स त्वा॒यम॑ह्व॒त्स उ॑पे॒दमेहि॑ ॥
+आ᳓ प्र᳓ द्रव परम᳓स्याः पराव᳓तः शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ।  
+त᳓द् अयं᳓ रा᳓जा व᳓रुणस् त᳓थाह स᳓ त्वाय᳓म् अह्वत् स᳓ उपेद᳓म् ए᳓हि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

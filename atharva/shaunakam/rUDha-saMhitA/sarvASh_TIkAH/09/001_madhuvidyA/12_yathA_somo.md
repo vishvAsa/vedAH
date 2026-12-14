@@ -17,10 +17,10 @@ Indra-and-Agni, let splendor be maintained in my self.
 As at the second sacrifice Indra and Agni love him well, Let the pair, Indra Agni, lay splendour and strength within my soul.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सोमो॑ द्वि॒तीये॒ सव॑न इन्द्रा॒ग्न्योर्भ॑वति प्रि॒यः।  
-ए॒वा म॑ इन्द्राग्नी॒ वर्च॑ आ॒त्मनि॑ ध्रियताम् ॥
+य᳓था सो᳓मो द्विती᳓ये स᳓वन इन्द्राग्न्यो᳓र् भवति प्रियः᳓ ।  
+एवा᳓ म इन्द्राग्नी व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

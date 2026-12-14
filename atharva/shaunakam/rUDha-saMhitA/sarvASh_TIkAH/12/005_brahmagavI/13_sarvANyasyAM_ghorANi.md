@@ -16,9 +16,9 @@ title = "१३ सर्वाण्यस्यां घोराणि"
 In her are all horrors and all death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॑ण्यस्यां घो॒राणि॒ सर्वे॑ च मृ॒त्यवः॑ ॥
+स᳓र्वाण्य् अस्यां घोरा᳓णि स᳓र्वे च मृत्य᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

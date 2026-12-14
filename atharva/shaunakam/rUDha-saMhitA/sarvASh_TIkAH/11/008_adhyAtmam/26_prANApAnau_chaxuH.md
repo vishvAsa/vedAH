@@ -19,10 +19,10 @@ The first three pādas are the same with 4 **a, b, c**, above.
 Inbreath and outbreath, ear and eye, decay and freedom from decay. Breath upward and diffused, voice, mind, these quickly with the body move,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑णापा॒नौ चक्षुः॒ श्रोत्र॒मक्षि॑तिश्च॒ क्षिति॑श्च॒ या।  
-व्या॑नोदा॒नौ वाङ्मनः॒ शरी॑रेण॒ त ई॑यन्ते ॥
+प्राणापानौ᳓ च᳓क्षुः श्रो᳓त्रम् अ᳓क्षितिश् च क्षि᳓तिश् च या᳓ ।  
+व्यानोदानौ᳓ वा᳓न् म᳓नः श᳓रीरेण त᳓ ईयन्ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

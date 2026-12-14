@@ -18,9 +18,9 @@ Ppp. reads *vāiśvānaras* instead of *vāiśvadevas*.
 When he is yoking he belongs to the All-Gods, when yoked he is Prajapati, when unyoked he is All.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒ज्यमा॑नो वैश्वदे॒वो यु॒क्तः प्र॒जाप॑ति॒र्विमु॑क्तः॒ सर्व॑म् ॥
+युज्य᳓मानो वैश्वदेवो᳓ युक्तः᳓ प्रजा᳓पतिर् वि᳓मुक्तः स᳓र्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

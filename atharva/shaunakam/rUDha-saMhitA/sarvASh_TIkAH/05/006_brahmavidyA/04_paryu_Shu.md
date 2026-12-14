@@ -34,10 +34,10 @@ the *pada*-mss. put the pāda division strangely after *trayodaśás*.
 Speed forward, conquering all foes, to win the spoil, Thou comest on thy haters with a surging sea. Thy name is Fragile. The thirteenth month is Indra's home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पर्यु॒ षु प्र ध॑न्वा॒ वाज॑सातये॒ परि॑ वृ॒त्राणि॑ स॒क्षणिः॑।  
-द्वि॒षस्तदध्य॑र्ण॒वेने॑यसे सनिस्र॒सो नामा॑सि त्रयोद॒शो मास॒ इन्द्र॑स्य गृ॒हः ॥
+प᳓र्य् ऊ षु᳓ प्र᳓ धन्वा वा᳓जसातये प᳓रि वृत्रा᳓णि सक्ष᳓णिः ।  
+द्विष᳓स् त᳓द् अ᳓ध्य् अर्णवे᳓नेयसे सनिस्रसो᳓ ना᳓मासि त्रयोदशो᳓ मा᳓स इ᳓न्द्रस्य गृहः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

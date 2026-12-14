@@ -8,9 +8,9 @@ title = "१५ पल्प बद्ध"
 Barley and ripened rice I seek. On rice and barley hast thou fed, (with next verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पल्प॑ बद्ध॒ वयो॒ इति॑ ॥
+प᳓ल्प बद्ध व᳓यो इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

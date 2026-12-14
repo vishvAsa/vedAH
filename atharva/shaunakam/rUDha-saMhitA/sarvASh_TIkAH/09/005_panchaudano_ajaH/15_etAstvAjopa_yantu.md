@@ -25,10 +25,10 @@ are metrically irregular, but the Anukr. does not heed it.
 Near to thee, Goat! approach these streams of Soma, divine, distilling meath, bedecked with butter! Stay thou the earth and sky and fix them firmly up on the seven- rayed pitch and height of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तास्त्वा॒जोप॑ यन्तु॒ धाराः॑ सो॒म्या दे॒वीर्घृ॒तपृ॑ष्ठा मधु॒श्चुतः॑।  
-स्त॑भान पृ॑थि॒वीमु॒त द्यां नाक॑स्य पृ॒ष्ठेऽधि॑ स॒प्तर॑श्मौ ॥
+एता᳓स् त्वाजो᳓प यन्तु धा᳓राः सोम्या᳓ देवी᳓र् घृत᳓पृष्ठा मधुश्चु᳓तः ।  
+स्तभान् पृथिवी᳓म् उत᳓ द्यां᳓ ना᳓कस्य पृष्ठे᳓ ऽधि सप्त᳓रश्मौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

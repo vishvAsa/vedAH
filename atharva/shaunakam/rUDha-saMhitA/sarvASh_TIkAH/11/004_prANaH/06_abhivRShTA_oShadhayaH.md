@@ -18,10 +18,10 @@ Ppp. reads in **b** *avāciraṁ*, and in **c** *acīcarat*.
 Watered by Prana's rain the plants have raised their voices in accord: Thou hast prolonged our life, they say, and given fragrance to us all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भिवृ॑ष्टा॒ ओष॑धयः प्रा॒णेन॒ सम॑वादिरन्।  
-आयु॒र्वै नः॒ प्राती॑तरः॒ सर्वा॑ नः सुर॒भीर॑कः ॥
+अभि᳓वृष्टा ओ᳓षधयः प्राणे᳓न स᳓म् अवादिरन् ।  
+आ᳓युर् वै᳓ नः प्रा᳓तीतरः स᳓र्वा नः सुरभी᳓र् अकः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

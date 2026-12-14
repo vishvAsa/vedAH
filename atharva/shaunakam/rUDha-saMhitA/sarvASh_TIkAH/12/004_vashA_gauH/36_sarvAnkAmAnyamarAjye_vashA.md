@@ -20,10 +20,10 @@ noted in Prāt. iii. 21; iv. 90. Ppp. reads *tathā* for *atha* in **c**.
 In Yama's realm the Cow fulfils each wish for him who gave her up; But hell, they say, is for the man who, when they beg, bestow her not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॒न्कामा॑न्यम॒राज्ये॑ व॒शा प्र॑द॒दुषे॑ दुहे।  
-अथा॑हु॒र्नार॑कं लो॒कं नि॑रुन्धा॒नस्य॑ याचि॒ताम् ॥
+स᳓र्वान् का᳓मान् यमरा᳓ज्ये वशा᳓ प्रददु᳓षे दुहे ।  
+अ᳓थाहुर् ना᳓रकं लोकं᳓ निरुन्धान᳓स्य याचिता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

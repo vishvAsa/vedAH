@@ -24,10 +24,10 @@ MS. gives *ūrjó bhāgám mádhumat pínv-*.
 Loved by the Visvedevas and the Maruts, let Sita be bedewed. with oil and honey. Turn thou to us with wealth of milk, O Sita, in vigorous strength and pouring streams of fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तेन॒ सीता॒ मधु॑ना॒ सम॑क्ता॒ विश्वै॑र्दे॒वैरनु॑मता म॒रुद्भिः॑।  
-सा नः॑ सीते॒ पय॑सा॒भ्याव॑वृ॒त्स्वोर्ज॑स्वती घृ॒तव॒त्पिन्व॑माना ॥
+घृते᳓न सी᳓ता म᳓धुना स᳓मक्ता वि᳓श्वैर् देवै᳓र् अ᳓नुमता मरु᳓द्भिः ।  
+सा᳓ नः सीते प᳓यसाभ्या᳓ववृत्स्वो᳓र्जस्वती घृत᳓वत् पि᳓न्वमाना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

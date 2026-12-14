@@ -28,10 +28,10 @@ what was made by sorcery—by brahman
 I have destroyed the white mark.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑स्थि॒जस्य॑ कि॒लास॑स्य तनू॒जस्य॑ च॒ यत्त्व॒चि।  
-दूष्या॑ कृ॒तस्य॒ ब्रह्म॑णा॒ लक्ष्म॑ श्वे॒तम॑नीनशम् ॥
+अस्थिज᳓स्य किला᳓सस्य तनूज᳓स्य च य᳓त् त्वचि᳓ ।  
+दू᳓ष्या कृत᳓स्य ब्र᳓ह्मणा ल᳓क्ष्म श्वेत᳓म् अनीनशम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

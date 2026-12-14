@@ -24,10 +24,10 @@ of the redundant syllable in **c**.
 So when the Brahmans come unto the Cow they come unto their own. For this is her withholding, to oppress these in another life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वमे॒तद॑च्छायन्ति॒ यद्व॒शां ब्रा॑ह्म॒णा अ॒भि।  
-यथै॑नान॒न्यस्मि॑ञ्जिनी॒यादे॒वास्या॑ नि॒रोध॑नम् ॥
+स्व᳓म् एत᳓द् अछायन्ति य᳓द् वशां᳓ ब्राह्मणा᳓ अभि᳓ ।  
+य᳓थैनान् अन्य᳓स्मिन् जिनीया᳓द् एवा᳓स्या निरो᳓धनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

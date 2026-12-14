@@ -31,9 +31,9 @@ triṣṭubh; 32. 2-p. prājāpatyā ’nuṣṭubh; 33. 2-p. ārcy uṣṇih.*\
 She mounted up, she came unto the Serpents. The Serpents called her, Venomous! come hither. Her calf was Takshaka, Visala's offspring: a bottlegourd suppli- ed a milking-vessel. Iravan's offspring, Dhritarashtra milked her, and from her udder drew forth only poison. That poison quickens and supports the Serpents: He who knows this becomes a meet supporter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑द्दे॒वेभ्यो॑ऽर्धमा॒से वष॑ट्कुर्वन्ति॒ प्र दे॑व॒यानं॒ पन्थां॑ जानाति॒ य ए॒वं वेद॑ ॥
+त᳓स्माद् देवे᳓भ्यो ऽर्धमासे᳓ व᳓षट् कुर्वन्ति प्र᳓ देवया᳓नं प᳓न्थां जानाति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

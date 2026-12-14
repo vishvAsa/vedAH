@@ -18,10 +18,10 @@ witchcraft-maker.
 Back on the wizard fall his craft, upon the curser light his curse! Let witchcraft, like a well-naved car, roll back upon the sorcerer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒त्याः स॑न्तु कृत्या॒कृते॑ श॒पथः॑ शपथीय॒ते।  
-सु॒खो रथ॑ इव वर्ततां कृ॒त्या कृ॑त्या॒कृतं॒ पुनः॑ ॥
+कृत्याः᳓ सन्तु कृत्याकृ᳓ते शप᳓थः शपथीयते᳓ ।  
+सुखो᳓ र᳓थ इव वर्ततां कृत्या᳓ कृत्याकृ᳓तं पु᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

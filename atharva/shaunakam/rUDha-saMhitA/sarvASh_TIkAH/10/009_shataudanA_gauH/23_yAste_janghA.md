@@ -28,10 +28,10 @@ good right to assume also at iii. 12. 4, in case of the much-discussed
 Let all thy legs, the refuse of thy feet, thy heelropes, and thy hooves. Pour for the giver mingled curd, and flowing butter milk, and mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॒ जङ्घा॒ याः कुष्ठि॑का ऋ॒च्छरा॒ ये च॑ ते श॒फाः।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+या᳓स् ते ज᳓ङ्घाः याः᳓ कु᳓ष्ठिका ऋछ᳓रा ये᳓ च ते शफाः᳓ ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

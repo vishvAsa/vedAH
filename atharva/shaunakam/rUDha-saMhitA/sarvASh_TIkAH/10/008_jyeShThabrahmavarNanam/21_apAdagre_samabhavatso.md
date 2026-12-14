@@ -19,10 +19,10 @@ Ppp. reads, for **b**, *so ‘gre asurā ’bhavat*.
 Footless at first was he produced, footless he brought celestial light. Four-footed grown, and meet for use, he seized each thing enjoyable.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पादग्रे॒ सम॑भव॒त्सो अग्रे॒ स्व१॒॑राभ॑रत्।  
-चतु॑ष्पाद्भू॒त्वा भोग्यः॒ सर्व॒माद॑त्त॒ भोज॑नम् ॥
+अपा᳓द् अ᳓ग्रे स᳓म् अभवत् सो᳓ अ᳓ग्रे स्व᳙१र् आ᳓भरत् ।  
+च᳓तुष्पाद् भूत्वा᳓ भो᳓ग्यः स᳓र्वम् आ᳓दत्त भो᳓जनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

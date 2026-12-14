@@ -25,10 +25,10 @@ regular *anuṣṭubh*, is rather harsh.
 He rises up to heaven, ascends to younder third celestial height. Whoever gives the Hundredfold Oblation with the central cake.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स स्व॒र्गमा रो॑हति॒ यत्रा॒दस्त्रि॑दि॒वं दि॒वः।  
-अ॑पू॒पना॑भिं कृ॒त्वा यो ददा॑ति श॒तौद॑नाम् ॥
+स᳓ स्वर्ग᳓म् आ᳓ रोहति य᳓त्राद᳓स् त्रिदिवं᳓ दिवः᳓ ।  
+अपूप᳓नाभिं कृत्वा᳓ यो᳓ द᳓दाति शतौ᳓दनाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

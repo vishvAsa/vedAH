@@ -26,10 +26,10 @@ reads *bahūn* in **d**.
 Agni, adored with sacred oil, lift up this man to high estate. Endow him with full store of strength and make him rich in progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदे॑नमुत्त॒रं न॒याग्ने॑ घृ॒तेना॑हुत।  
-समे॑नं॒ वर्च॑सा सृज प्र॒जया॑ च ब॒हुं कृ॑धि ॥
+उ᳓द् एनम् उत्तरं᳓ नया᳓ग्ने घृते᳓नाहुत ।  
+स᳓म् एनं व᳓र्चसा सृज प्रज᳓या च बहुं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

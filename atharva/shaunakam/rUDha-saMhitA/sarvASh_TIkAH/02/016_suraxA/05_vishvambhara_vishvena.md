@@ -25,9 +25,9 @@ last two verses should be called of two pādas.
 Preserve me with all care. O All-Sustainer! All hail to thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्व॑म्भर॒ विश्वे॑न मा॒ भर॑सा पाहि॒ स्वाहा॑ ॥
+वि᳓श्वम्भर वि᳓श्वेन मा भ᳓रसा पाहि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

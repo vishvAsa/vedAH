@@ -18,9 +18,9 @@ The *pada*-mss. have the false accent *pra॰ā́ptaḥ* (for *prá॰āptaḥ*)
 When he hath got his grass he is King Soma.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृणा॑नि॒ प्राप्तः॒ सोमो॒ राजा॑ ॥
+तृ᳓णामि प्रा᳓प्तः सो᳓मो रा᳓जा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

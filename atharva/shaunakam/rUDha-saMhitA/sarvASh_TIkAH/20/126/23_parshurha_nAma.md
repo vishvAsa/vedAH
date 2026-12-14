@@ -8,10 +8,10 @@ title = "२३ पर्शुर्ह नाम"
 Daughter of Manu, Parsu bare a score of children at a birth. Her portion verily was bliss although her burthen caused her grief.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पर्शु॑र्ह॒ नाम॑ मान॒वी सा॒कं स॑सूव विंश॒तिम्।  
-भ॒द्रं भ॑ल॒ त्यस्या॑ अभू॒द्यस्या॑ उ॒दर॒माम॑य॒द्विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+प᳓र्शुर् ह ना᳓म मानवी᳓ साकं᳓ ससूव विंशति᳓म् ।  
+भद्रं᳓ भल त्य᳓स्या अभूद् य᳓स्या उद᳓रम् आ᳓मयद् वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

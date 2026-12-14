@@ -22,10 +22,10 @@ reads *ásti* at end of **c**.
 What man acquires by plough, by war, all that he wins by toil of hand, He loses all if Agni the Carnivorous be not set aside,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्कृ॒षते॒ यद्व॑नुते॒ यच्च॑ व॒स्नेन॑ वि॒न्दते॑।  
-सर्वं॒ मर्त्य॑स्य॒ तन्नास्ति॑ क्र॒व्याच्चेदनि॑राहितः ॥
+य᳓त् कृष᳓ते य᳓द् वनुते य᳓च् च वस्ने᳓न विन्द᳓ते ।  
+स᳓र्वं म᳓र्त्यस्य त᳓न् ना᳓स्ति क्रव्या᳓च् चे᳓द् अ᳓निराहितः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

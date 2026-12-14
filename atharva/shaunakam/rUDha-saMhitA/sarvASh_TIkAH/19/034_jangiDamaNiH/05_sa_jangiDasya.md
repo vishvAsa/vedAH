@@ -29,10 +29,10 @@ comm. reads and explains in **c** *viṣkandham ojasā saha* (favoring
 Let Jangida's protecting might encompass us on every side. Wherewith he quells Vishkandha and Sanskandha, might by greater might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ज॑ङ्गि॒डस्य॑ महि॒मा परि॑ णः पातु वि॒श्वतः॑।  
-विष्क॑न्धं॒ येन॑ सा॒सह॒ संस्क॑न्ध॒मोज॒ ओज॑सा ॥
+स᳓ जङ्गिड᳓स्य महिमा᳓ प᳓रि णः पातु विश्व᳓तः ।  
+वि᳓ष्कन्धं ये᳓न सास᳓ह सं᳓स्कन्धम् ओ᳓ज ओ᳓जसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

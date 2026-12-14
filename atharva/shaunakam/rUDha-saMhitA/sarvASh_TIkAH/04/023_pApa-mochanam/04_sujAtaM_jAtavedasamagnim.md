@@ -20,10 +20,10 @@ hymn. The comm. explains *vibhu* as "pervading" (*vyāpaka*).
 We invoke the oblation-bearer, well-born Agni Jatavedas, Him, Vaisvanara, almighty. May he set us free from trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सुजा॑तं जा॒तवे॑दसम॒ग्निं वै॑श्वान॒रं वि॒भुम्।  
-ह॑व्य॒वाहं॑ हवामहे॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+सु᳓जातं जात᳓वेदसम् अग्निं᳓ वैश्वानरं᳓ विभु᳓म् ।  
+हव्यवा᳓हं हवामहे स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

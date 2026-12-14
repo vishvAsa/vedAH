@@ -17,9 +17,9 @@ The verse follows our vs. 17 in Ppp.
 Wrath is the kidneys, anger the testes, offspring the generative organ.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रोधो॑ वृ॒क्कौ म॒न्युरा॒ण्डौ प्र॒जा शेपः॑ ॥
+क्रो᳓धो वृक्कौ᳓ मन्यु᳓र् आण्डौ᳓ प्रजा᳓ शे᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

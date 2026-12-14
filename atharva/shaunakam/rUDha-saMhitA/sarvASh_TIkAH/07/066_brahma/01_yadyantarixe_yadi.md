@@ -28,10 +28,10 @@ hearing of cattle, etc.
 If it was in the wind or air's mid-region, if it was in the trees or in the bushes, To meet whose utterance forth streamed the cattle, may that. Celestial Power again approach us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्य॒न्तरि॑क्षे॒ यदि॒ वात॒ आस॒ यदि॑ वृ॒क्षेषु॒ यदि॒ वोल॑पेषु।  
-यदश्र॑वन्प॒शव॑ उ॒द्यमा॑नं॒ तद्ब्राह्म॒णं पुन॑र॒स्मानु॒पैतु॑ ॥
+य᳓द्य् अन्त᳓रिक्षे य᳓दि वा᳓त आ᳓स य᳓दि वृक्षे᳓षु य᳓दि वो᳓लपेषु ।  
+य᳓द् अ᳓श्रवन् पश᳓व उद्य᳓मानं त᳓द् ब्रा᳓ह्मण् पु᳓नर् अस्मा᳓न् उपै᳓तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

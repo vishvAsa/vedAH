@@ -22,10 +22,10 @@ the bride's lap. The verse is a pure *triṣṭubh*. ⌊W. pencils the note
 Let many babes of varied form and nature spring in succession from this fruitful mother. Wait on this fire, thou bringer of good fortune. Here with thy husband serve the Gods with worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ति॑ष्ठन्तांमा॒तुर॒स्या उ॒पस्था॒न्नाना॑रूपाः प॒शवो॒ जाय॑मानाः।  
-सु॑मङ्ग॒ल्युप॑सीदे॒मम॒ग्निं संप॑त्नी॒ प्रति॑ भूषे॒ह दे॒वान् ॥
+वि᳓ तिष्ठन्तां मातु᳓र् अस्या᳓ उप᳓स्थान् ना᳓नारूपाः पश᳓वो जा᳓यमानाः ।  
+सुमङ्गल्य् उ᳓प सीदेम᳓म् अग्निं᳓ सं᳓पत्नी प्र᳓ति भूषेह᳓ देवा᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

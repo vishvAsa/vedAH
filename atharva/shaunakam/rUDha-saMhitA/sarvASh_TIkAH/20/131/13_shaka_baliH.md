@@ -8,9 +8,9 @@ title = "१३ शक बलिः"
 the sacrifice with burning dung.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शक॑ ब॒लिः ॥
+श᳓क बलिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

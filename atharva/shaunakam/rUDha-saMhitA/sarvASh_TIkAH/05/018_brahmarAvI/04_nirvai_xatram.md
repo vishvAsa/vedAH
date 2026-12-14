@@ -24,10 +24,10 @@ is to be shortened to *’va*.
 She takes away his strength, she mars his splendour, she ruins everything like fire enkindled. That man drinks poison of the deadly serpent who counts the Brahman as mere food to feed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्वै क्ष॒त्रं नय॑ति हन्ति॒ वर्चो॒ऽग्निरि॒वार॑ब्धो॒ वि दु॑नोति॒ सर्व॑म्।  
-यो ब्रा॑ह्म॒णं मन्य॑ते॒ अन्न॑मे॒व स वि॒षस्य॑ पिबति तैमा॒तस्य॑ ॥
+नि᳓र् वै᳓ क्षत्रं᳓ न᳓यति हन्ति व᳓र्चो ऽग्नि᳓र् इवा᳓रब्धो वि᳓ दुनोति स᳓र्वम् ।  
+यो᳓ ब्राह्मणं᳓ म᳓न्यते अ᳓न्नम् एव᳓ स᳓ विष᳓स्य पिबति तैमात᳓स्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

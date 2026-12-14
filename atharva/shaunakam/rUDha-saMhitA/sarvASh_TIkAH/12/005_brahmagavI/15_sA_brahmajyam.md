@@ -21,9 +21,9 @@ accident, and might better have been printed as such.
 This, the Brahman's cow, being appropriated, holdeth bound in the fetter of Death the oppressor of the Brahman, the blas- phemer of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा ब्र॑ह्म॒ज्यं दे॑वपी॒युं ब्र॑ह्मग॒व्या᳡दी॒यमा॑ना मृ॒त्योः पड्वी॑ष॒ आ द्य॑ति ॥
+सा᳓ ब्रह्मज्यं᳓ देवपीयुं᳓ ब्रह्मगव्य् आ᳙दीय᳓माना मृत्योः᳓ प᳓द्वीष आ᳓ द्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

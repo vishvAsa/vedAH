@@ -30,10 +30,10 @@ With Indra as ally, with wrath, may we overcome those who fight [us],
 smiting the obstacles resistlessly!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रे॑ण म॒न्युना॑ व॒यम॒भि ष्या॑म पृतन्य॒तः।  
-घ्नन्तो॑ वृ॒त्राण्य॑प्र॒ति ॥
+इ᳓न्द्रेण मन्यु᳓ना वय᳓म् अभि᳓ ष्याम पृतन्यतः᳓ ।  
+घ्न᳓न्तो वृत्रा᳓ण्य् अप्रति᳓ ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

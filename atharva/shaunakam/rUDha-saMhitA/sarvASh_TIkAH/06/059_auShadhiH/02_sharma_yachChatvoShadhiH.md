@@ -23,10 +23,10 @@ implication of its etymological sense. Ppp., in **d**, reads *-mām* and
 Let the Plant give us sheltering aid, Arundhati allied with Gods; Avert Consumption from our men and make our cow-pen rich in milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शर्म॑ यच्छ॒त्वोष॑धिः स॒ह दे॒वीर॑रुन्ध॒ती।  
-कर॒त्पय॑स्वन्तं गो॒ष्ठम॑य॒क्ष्माँ उ॒त पूरु॑षान् ॥
+श᳓र्म यछत्व् ओ᳓षधिः सह᳓ देवी᳓र् अरुन्धती᳓ ।  
+क᳓रत् प᳓यस्वन्तं गोष्ठ᳓म् अयक्ष्माँ᳓ उत᳓ पू᳓रुषान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

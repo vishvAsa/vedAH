@@ -26,10 +26,10 @@ sapṛṣṭhene ’ṣṭvā ’varundhe*.
 The man who having this knowledge pours out milk and offers it wins for himself as much thereby as he gains by the perfor- mance of a very successful Agnishtoma sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वान्क्षी॒रमु॑प॒सिच्यो॑प॒हर॑ति।  
-याव॑दग्निष्टो॒मेने॒ष्ट्वा सुस॑मृद्धेनावरु॒न्द्धे ताव॑देने॒नाव॑ रुन्द्धे ॥ ।
+स᳓ य᳓ एवं᳓ विद्वा᳓न् क्षीर᳓म् उपसि᳓च्योपह᳓रति ।  
+या᳓वद् अग्निष्टोमे᳓नेष्ट्वा᳓ सु᳓समृद्धेनावरुन्द्धे᳓ ता᳓वद् एनेना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

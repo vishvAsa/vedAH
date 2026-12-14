@@ -27,10 +27,10 @@ saptamaḥ syāt*.
 Quantum estonagri membrum masculinum, elephanti, asinique, quantum est fortis equi, tantus penis tuus increscat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑द॒ङ्गीनं॒ पार॑स्वतं॒ हास्ति॑नं॒ गार्द॑भं च॒ यत्।  
-याव॒दश्व॑स्य वा॒जिन॒स्ताव॑त्ते वर्धतां॒ पसः॑ ॥
+या᳓वद् अङ्गी᳓नं पा᳓रस्वतं हा᳓स्तिनं गा᳓र्दभम् च य᳓त् ।  
+या᳓वद् अ᳓श्वस्य वजि᳓नस् ता᳓वत् ते वर्धतां प᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

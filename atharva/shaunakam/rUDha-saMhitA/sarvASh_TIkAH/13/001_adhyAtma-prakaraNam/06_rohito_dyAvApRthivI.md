@@ -21,10 +21,10 @@ with only slight variants: *tásmin* for *tátra* in **b** and **c**, and
 Rohita gave the Earth and Heavens their being. There Para- meshthin held the cord extended. Thereon reposeth Aja Ekapada. He with his might hath stab- lished Earth and Heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहि॑तो॒ द्यावा॑पृथि॒वी ज॑जान॒ तत्र॒ तन्तुं॑ परमे॒ष्ठी त॑तान।  
-तत्र॑ शिश्रिये॒ऽज एक॑पा॒दोऽदृं॑ह॒द्द्यावा॑पृथि॒वी बले॑न ॥
+रो᳓हितो द्या᳓वापृथिवी᳓ जजान त᳓त्र त᳓न्तुं परमेष्ठी᳓ ततान ।  
+त᳓त्र शिश्रिये ऽज᳓ ए᳓कपादो᳓ ऽदृंहद् द्या᳓वापृथिवी᳓ ब᳓लेन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

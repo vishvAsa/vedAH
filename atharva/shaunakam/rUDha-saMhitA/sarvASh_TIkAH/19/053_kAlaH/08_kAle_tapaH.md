@@ -24,10 +24,10 @@ accent only in books xix. and xx. and in a RV. passage, at v. 2. 1.⌋
 Kala embraces Holy Fire, the Highest, Brahma in himself. Yea, Kala, who was father of Prajapati, is Lord of All.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒ले तपः॑ का॒ले ज्येष्ठं॑ का॒ले ब्रह्म॑ स॒माहि॑तम्।  
-का॒लो ह॒ सर्व॑स्येश्व॒रो यः पि॒तासी॑त्प्र॒जाप॑तेः ॥
+काले᳓ त᳓पः काले᳓ ज्ये᳓ष्ठम् काले᳓ ब्र᳓ह्म समा᳓हितम् ।  
+कालो᳓ ह स᳓र्वस्येश्वरो᳓ यः᳓ पिता᳓सीत् प्रजा᳓पतेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -27,10 +27,10 @@ Indra's and Soma's child, thou art Atharvan's tiger-crushing
 charm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्सं॒यमो॒ न वि य॑मो॒ वि य॑मो॒ यन्न सं॒यमः॑।  
-इ॑न्द्र॒जाः सो॑म॒जा आ॑थर्व॒णम॑सि व्याघ्र॒जम्भ॑नम् ॥
+य᳓त् संय᳓मो न᳓ वि᳓ यमो वि᳓ यमो य᳓न् न᳓ संय᳓मः ।  
+इन्द्रजाः᳓ सोमजा᳓ आथर्वण᳓म् असि व्याघ्रज᳓म्भनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

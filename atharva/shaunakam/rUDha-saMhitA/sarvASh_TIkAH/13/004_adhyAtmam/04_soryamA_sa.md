@@ -16,9 +16,9 @@ title = "०४ सोर्यमा स"
 Rudra, and Mahadeva, he is Aryaman and Varuna.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो᳡र्य॒मा स वरु॑णः॒ स रु॒द्रः स म॑हादे॒वः ॥
+सो᳓ ऽर्यमा᳓ स᳓ व᳓रुणः स᳓ रुद्रः᳓ स᳓ महादेवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

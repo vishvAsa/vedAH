@@ -26,10 +26,10 @@ discoverable reason. ⌊Five of SPP's authorities (as well as W's D.) read
 The suppliant's way, filling the earth, the Mighty circleth the world with eye that none deceiveth. May he, all-seeing, well-disposed and holy, give ear and listen to the word I utter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थिवी॒प्रो म॑हि॒षो नाध॑मानस्य गा॒तुरद॑ब्धचक्षुः॒ परि॒ विश्वं॑ बभूव।  
-विश्वं॑ सं॒पश्य॑न्त्सुवि॒दत्रो॒ यज॑त्र इ॒दं शृ॑णोतु॒ यद॒हं ब्रवी॑मि ॥
+पृथिवीप्रो᳓ महिषो᳓ ना᳓धमानस्य गातु᳓र् अ᳓दब्धचक्षुः प᳓रि वि᳓श्वं बभूव ।  
+वि᳓श्वं संप᳓श्यन्त् सुविद᳓त्रो य᳓जत्र इदं᳓ शृणोतु य᳓द् अहं᳓ ब्र᳓वीमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

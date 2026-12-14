@@ -35,10 +35,10 @@ In our edition, the *e* of *manvé* at the beginning is broken off.
 You twain, O Mitra, Varuna, I honour, Lawstrengtheners, wise, who drive away oppressors. Ye who protect the truthful in his battles, deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒न्वे वां॑ मित्रावरुणावृतावृधौ॒ सचे॑तसौ॒ द्रुह्व॑णो॒ यौ नु॒देथे॑।  
-प्र स॒त्यावा॑न॒मव॑थो॒ भरे॑षु॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+मन्वे᳓ वां मित्रावरुणाव् ऋतावृधौ स᳓चेतसौ द्रु᳓ह्वणो यौ᳓ नुदे᳓थे ।  
+प्र᳓ सत्या᳓वानम् अ᳓वथो भ᳓रेषु तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

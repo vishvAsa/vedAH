@@ -23,15 +23,15 @@ The *pada*-reading of *prā́śīs* in **a** is *pra॰ā́śīḥ*.
 And thence he said to this one, Thou hast eaten this with a different head from that with which the ancient Rishis ate: thy offspring, reckoning from the eldest, will die. I have eaten it neither turned downward, nor turned away, nor turned hitherward. With Brihaspati as head: with him I have eaten, with him have I come to it. Now this Odana is complete with all members, joints, and body. Complete, verily, with all his members, joints, and body is he who possess this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्येन॑ शी॒र्ष्णा प्राशी॒र्येन॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-ज्ये॑ष्ठ॒तस्ते॑ प्र॒जा म॑रिष्य॒तीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-बृ॑ह॒स्पति॑ना शी॒र्ष्णा।  
-तेनै॑नं॒ प्राशि॑षं॒ तेनै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तस् चैनम् अन्ये᳓न शीर्ष्णा᳓ प्रा᳓शीर् ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+ज्येष्ठत᳓स् ते प्रजा᳓ मरिष्यती᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+बृहस्प᳓तिना शीर्ष्णा᳓ ।  
+ते᳓नैनं प्रा᳓शिषं ते᳓नैनम् अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>

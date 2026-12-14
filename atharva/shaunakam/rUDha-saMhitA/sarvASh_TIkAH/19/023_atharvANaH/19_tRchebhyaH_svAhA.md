@@ -18,9 +18,9 @@ Between this verse and the next, the commentator's text inserts
 Hail to the triplets!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृ॒चेभ्यः॒ स्वाहा॑ ॥
+तृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

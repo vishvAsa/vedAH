@@ -24,10 +24,10 @@ deities mentioned.
 As first of all this woman hath adored the sacred household fire. So do thou, Dame, pay homage to the Fathers and Sarasvati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒दागार्ह॑पत्य॒मस॑पर्यै॒त्पूर्व॑म॒ग्निं व॒धूरि॒यम्।  
-अधा॒ सर॑स्वत्यै नारिपि॒तृभ्य॑श्च॒ नम॑स्कुरु ॥
+यदा᳓ गा᳓र्हपत्यम् अ᳓सपर्यैत् पू᳓र्वम् अग्निं᳓ वधू᳓र् इय᳓म् ।  
+अ᳓धा स᳓रस्वत्यै नारि पितृ᳓भ्यश् च न᳓मस् कुरु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

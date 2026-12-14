@@ -15,9 +15,9 @@ quarter;
 He arose and went his way to the eastern region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उद॑तिष्ठ॒त्सप्राचीं॒ दिश॒मनु॒ व्य᳡चलत् ॥
+स᳓ उ᳓द् अतिष्ठत् स᳓ प्रा᳓चीं दि᳓शम् अ᳓नु व्य् अ᳙चलत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

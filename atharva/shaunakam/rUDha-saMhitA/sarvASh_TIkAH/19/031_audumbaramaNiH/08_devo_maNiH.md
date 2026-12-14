@@ -22,10 +22,10 @@ with ours ⌊*sphātím*⌋, the comm. having the same. Ppp. again has
 Divine, foe-quelling Amulet, wealth-winner for the gain of wealth-- May it give store of beasts and food and cause our kine to multiply.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वो म॒णिः स॑पत्न॒हा ध॑न॒सा धन॑सातये।  
-प॒शोरन्न॑स्य भू॒मानं॒ गवां॑ स्फा॒तिं नि य॑च्छतु ॥
+देवो᳓ मणिः᳓ सपत्नहा᳓ धनसा᳓ ध᳓नसातये ।  
+पशो᳓र् अ᳓न्नस्य भूमा᳓नं ग᳓वां स्फातिं᳓ नि᳓ यछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,11 +20,11 @@ Indra is regent of the South, its warder Tiraschiraji, and the shafts the Father
 Worship to these the regents, these the warders, and to the arrows, yea, to these be worship! Within your jaws we lay the man who hateth us and whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दक्षि॑णा॒ दिगिन्द्रो॑ऽधिपति॒स्तिर॑श्चिराजी रक्षि॒ता पि॒तर॒ इष॑वः।  
-तेभ्यो॒ नमो॑ऽधिपतिभ्यो॒ नमो॑ रक्षि॒तृभ्यो॒ नम॒ इषु॑भ्यो॒ नम॑ एभ्यो अस्तु।  
-यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तं वो॒ जम्भे॑ दध्मः ॥
+द᳓क्षिणा दि᳓ग् इ᳓न्द्रो ऽधिपतिस् ति᳓रश्चिराजी रक्षिता᳓ पित᳓र इ᳓षवः ।  
+ते᳓भ्यो न᳓मो ऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु ।  
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स् तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ and further *bhūtābhavyam* in **a**, and *brahmacāriṇā* at the end.
 The plants, what is and what shall be, day, night, the tall tree of the wood, The year with seasons of the year, all from the Brahmachari sprang.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑धयो भूतभ॒व्यम॑होरा॒त्रे वन॒स्पतिः॑।  
-सं॑वत्स॒रः स॒हर्तुभि॒स्ते जा॒ता ब्र॑ह्मचा॒रिणः॑ ॥
+ओ᳓षधयो भूतभव्य᳓म् अहोरात्रे᳓ व᳓नस्प᳓तिः ।  
+संवत्सरः᳓ सह᳓ र्तु᳓भिस् ते᳓ जाता᳓ ब्रह्मचारि᳓णः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

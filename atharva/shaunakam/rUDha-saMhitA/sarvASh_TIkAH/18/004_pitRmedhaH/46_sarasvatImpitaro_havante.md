@@ -18,10 +18,10 @@ free from disease.
 Approaching on the south our solemn worship, the Fathers call- Sarasvati to hear them. Sit on this holy grass and be ye joyful: give thou us strengthen- ing food that brings no sickness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर॑स्वतींपि॒तरो॑ हवन्ते दक्षि॒णा य॒ज्ञम॑भि॒नक्ष॑माणाः।  
-आ॒सद्या॒स्मिन्ब॒र्हिषि॑मादयध्वमनमी॒वा इष॒ आ धे॑ह्य॒स्मे ॥
+स᳓रस्वतीं पित᳓रो हवन्ते दक्षिणा᳓ यज्ञ᳓म् अभिन᳓क्षमाणाः ।  
+आस᳓द्यास्मि᳓न् बर्हि᳓षि मादयध्वम् अनमीवा᳓ इ᳓ष आ᳓ धेह्य् अस्मे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

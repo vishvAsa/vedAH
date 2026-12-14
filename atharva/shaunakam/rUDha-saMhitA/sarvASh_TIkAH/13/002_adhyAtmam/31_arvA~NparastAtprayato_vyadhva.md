@@ -21,10 +21,10 @@ xiii. 4. 46.⌋
 Soaring in mid-course hither from the distance, fleet and ins- pired, the Bird that flies above us, With might advancing Vishnu manifested, he conquers all that moves with radiant banner:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒र्वाङ्प॒रस्ता॒त्प्रय॑तो व्य॒ध्व आ॒शुर्वि॑प॒श्चित्प॒तय॑न्पत॒ङ्गः।  
-विष्णु॒र्विचि॑त्तः॒ शव॑साधि॒तिष्ठ॒न्प्र के॒तुना॑ सहते॒ विश्व॒मेज॑त् ॥
+अर्वा᳓ङ् पर᳓स्तात् प्र᳓यतो व्यध्व᳓ आशु᳓र् विपश्चि᳓त् पत᳓यन् पतङ्गः᳓ ।  
+वि᳓ष्णुर् वि᳓चित्तः श᳓वसाधिति᳓ष्ठन् प्र᳓ केतु᳓ना सहते वि᳓श्वम् ए᳓जत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

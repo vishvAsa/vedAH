@@ -8,10 +8,10 @@ title = "०९ महानग्न्युप ब्रूते"
 Arnica eum alloquitur: Fauste infixus est penis; arboris fructu celeriter fruamur.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑हान॒ग्न्युप॑ ब्रूते स्वसा॒वेशि॑तं॒ पसः॑।  
-इ॒त्थं फल॑स्य॒ वृक्ष॑स्य॒ शूर्पे॑ शूर्पं॒ भजे॑महि ॥
+महानग्न्यु᳓प ब्रूते स्वसावे᳓शितं प᳓सः ।  
+इत्थं᳓ फ᳓लस्य वृ᳓क्षस्य शू᳓र्पे शूर्पं भ᳓जेमहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

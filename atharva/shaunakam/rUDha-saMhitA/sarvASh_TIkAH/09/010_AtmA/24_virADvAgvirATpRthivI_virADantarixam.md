@@ -23,10 +23,10 @@ dividing after *pṛthivī*.
 Viraj is Speech, and Earth, and Air's mid-region. He is Praja- pati, and he is Mrityu. He is the Lord Imperial of the Sadhyas. He rules what is and what shall be hereafter. May he make me lord of what is and shall be.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒राड्वाग्वि॒राट्पृ॑थि॒वी वि॒राड॒न्तरि॑क्षं वि॒राट्प्र॒जाप॑तिः।  
-वि॒राण्मृ॒त्युः सा॒ध्याना॑मधिरा॒जो ब॑भूव॒ तस्य॑ भू॒तं भव्यं॒ वशे॒ स मे॑ भू॒तं भव्यं॒ वशे॑ कृणोतु ॥
+विरा᳓ड् वा᳓ग् विरा᳓ट् पृथिवी᳓ विरा᳓ड् अन्त᳓रिक्षं विरा᳓ट् प्रजा᳓पतिः ।  
+विरा᳓ण् मृत्युः᳓ साध्या᳓नाम् अधिराजो᳓ बभूव त᳓स्य भूतं᳓ भ᳓व्यं व᳓शे स᳓ मे भूतं᳓ भ᳓व्यं व᳓शे कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ read *varīvartti*.
 He set within the jaws the tongue that reaches far, and thereon placed Speech the mighty Goddess. He wanders to and fro mid living creatures, robed in the waters. Who hath understood it?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हन्वो॒र्हि जि॒ह्वामद॑धात्पुरू॒चीमधा॑ म॒हीमधि॑ शिश्राय॒ वाच॑म्।  
-स आ व॑रीवर्ति॒ भुव॑नेष्व॒न्तर॒पो वसा॑नः॒ क उ॒ तच्चि॑केत ॥
+ह᳓न्वोर् हि᳓ जिह्वा᳓म् अ᳓दधात् पुरूची᳓म् अ᳓धा मही᳓म् अ᳓धि शिश्राय वा᳓चम् ।  
+स᳓ आ᳓ वरीवर्ति भु᳓वनेष्व् अन्त᳓र् अपो᳓ व᳓सानः क᳓ उ त᳓च् चिकेत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

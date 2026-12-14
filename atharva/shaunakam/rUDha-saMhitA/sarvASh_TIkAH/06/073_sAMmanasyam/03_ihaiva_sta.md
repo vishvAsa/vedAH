@@ -21,10 +21,10 @@ for *johavītu;* in **d**, it again has *sujātās*.
 Stand even here; forsake me not. Before us may Pushan make your path unfit to travel. Vastoshpati incessantly recall you! In me be your sweet resting- place, O kinsmen!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव स्त॒ माप॑ या॒ताध्य॒स्मत्पू॒षा प॒रस्ता॒दप॑थं वः कृणोतु।  
-वास्तो॒ष्पति॒रनु॑ वो जोहवीतु॒ मयि॑ सजाता र॒मति॑र्वो अस्तु ॥
+इहै᳓व᳓ स्त मा᳓प याता᳓ध्य् अस्म᳓त् पूषा᳓ पर᳓स्ताद् अ᳓पथम् वः कृणोतु ।  
+वा᳓स्तोष् प᳓तिर् अ᳓नु वो जोहवीतु म᳓यि सजाता रम᳓तिः वो अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

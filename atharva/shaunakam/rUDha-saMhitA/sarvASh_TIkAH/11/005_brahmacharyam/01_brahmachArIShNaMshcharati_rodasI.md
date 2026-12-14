@@ -22,10 +22,10 @@ ends the verse with *bibharti*. The comm. explains *piparti* with
 Stirring both worlds the Brahmachari moveth: in him the deities are all one-minded. He hath established firmly earth and heaven: he satisfies his Master with his Fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्मचा॒रीष्णंश्च॑रति॒ रोद॑सी उ॒भे तस्मि॑न्दे॒वाः संम॑नसो भवन्ति।  
-स दा॑धार पृथि॒वीं दिवं॑ च॒ स आ॑चा॒र्यं१॒॑ तप॑सा पिपर्ति ॥
+ब्रह्मचारी᳓ष्णं᳓श् चरति रो᳓दसी उभे᳓ त᳓स्मिन् देवाः᳓ सं᳓मनसो भवन्ति ।  
+स᳓ दाधार पृथिवीं᳓ दि᳓वं च स᳓ आचार्यं᳙ त᳓पसा पिपर्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

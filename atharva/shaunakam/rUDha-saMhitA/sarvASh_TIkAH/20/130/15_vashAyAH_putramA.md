@@ -8,9 +8,9 @@ title = "१५ वशायाः पुत्रमा"
 Hither to the cow's son they come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शायाः॑ पु॒त्रमा य॑न्ति ॥
+वशा᳓याः पुत्र᳓म् आ᳓ यन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

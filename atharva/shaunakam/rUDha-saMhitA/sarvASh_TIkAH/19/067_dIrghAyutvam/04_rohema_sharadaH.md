@@ -16,9 +16,9 @@ title = "०४ रोहेम शरदः"
 A hundred autumns may we grow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहे॑म श॒रदः॑ श॒तम् ॥
+रो᳓हेम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

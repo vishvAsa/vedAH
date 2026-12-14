@@ -26,10 +26,10 @@ comm. divides **b** into *manas kam patayiṣṇu kam*.
 The thought that harbours in thy heart, the fluttering doubt that dwells therein. Yea, all thy jealousy, like heat born of the dance, I banish thence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒दो यत्ते॑ हृ॒दि श्रि॒तं म॑न॒स्कं प॑तयिष्णु॒कम्।  
-तत॑स्त ई॒र्ष्यां मु॑ञ्चामि॒ निरू॒ष्माणं॒ दृते॑रिव ॥
+अदो᳓ य᳓त् ते हृदि᳓ श्रितं᳓ मनस्कं᳓ पतयिष्णुक᳓म् ।  
+त᳓तस् त ईर्ष्यां᳓ मुञ्चामि नि᳓र् ऊष्मा᳓णं दृ᳓तेर् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

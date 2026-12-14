@@ -23,10 +23,10 @@ hir-*); cf. Caland, p. 66.⌋
 May Earth the Goddess, she who bears her treasure stored up in many a place, gold, gems, and riches, Giver of opulence, grant great possessions to us bestowing them with love and favour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि॒धिं बिभ्र॑ती बहु॒धा गुहा॒ वसु॑ म॒णिं हिर॑ण्यं पृथि॒वी द॑दातु मे।  
-वसू॑नि नो वसु॒दा रास॑माना दे॒वी द॑धातु सुमन॒स्यमा॑ना ॥
+निधिं᳓ बि᳓भ्रती बहुधा᳓ गु᳓हा व᳓सु मणिं᳓ हि᳓रण्यं पृथिवी᳓ ददातु मे ।  
+व᳓सूनि नो वसुदा᳓ रा᳓समाना देवी᳓ दधातु सुमनस्य᳓माना ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

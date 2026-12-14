@@ -19,10 +19,10 @@ Geldner discusses *kurī́ra* 'horn,' *Ved. Stud.* i. 130.
 The spell that they have cast for thee on jungle-cock, goat, horned ram, The witchcraft wrought upon thy ewe, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुः कृ॑क॒वाका॑व॒जे वा॒ यां कु॑री॒रिणि॑।  
-अव्यां॑ ते कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रुः᳓ कृकवा᳓काव् अजे᳓ वा यां᳓ कुरीरि᳓णि ।  
+अ᳓व्यां ते कृत्यां᳓ या᳓म् चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

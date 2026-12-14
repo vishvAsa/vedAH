@@ -26,10 +26,10 @@ this vs. and the root *akṣ* are discussed by Delbrück,
 Whoever twitches up her ears is separated from the Gods. He deems he makes a mark, but he diminishes his wealth thereby.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑स्याः॒ कर्णा॑वास्कु॒नोत्या स दे॒वेषु॑ वृश्चते।  
-लक्ष्म॑ कुर्व॒ इति॒ मन्य॑ते॒ कनी॑यः कृणुते॒ स्वम् ॥
+यो᳓ अस्याः क᳓र्णाव् आस्कुनो᳓त्य् आ᳓ स᳓ देवे᳓षु वृश्चते ।  
+ल᳓क्ष्म कुर्व इ᳓ति म᳓न्यते क᳓नीयः कृणुते स्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

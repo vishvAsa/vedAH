@@ -23,10 +23,10 @@ help to his descendants.
 Be here, even here, acquiring wealth, here be thou thoughts here be thou strength. Be stronger here in manly power, life-giver, never beaten back.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैवैधि॑धन॒सनि॑रि॒हचि॑त्त इ॒हक्र॑तुः।  
-इ॒हैधि॑ वी॒र्य᳡वत्तरो वयो॒धा अप॑राहतः ॥
+इहै᳓वै᳓धि धनस᳓निर् इह᳓चित्त इह᳓क्रतुः ।  
+इहै᳓धि वीर्य᳙वत्तरो वयोधा᳓ अ᳓पराहतः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

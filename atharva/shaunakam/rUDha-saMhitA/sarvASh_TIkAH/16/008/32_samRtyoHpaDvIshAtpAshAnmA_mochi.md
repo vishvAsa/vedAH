@@ -19,9 +19,9 @@ indicating omission.⌋
 Let him not be freed from the fetter and noose of Death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समृ॒त्योःपड्वी॑शा॒त्पाशा॒न्मा मो॑चि ॥
+स᳓ ग्रा᳓ह्याः पा᳓शान् मा᳓ मोचि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

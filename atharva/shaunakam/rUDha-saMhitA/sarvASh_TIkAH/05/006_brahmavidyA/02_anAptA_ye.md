@@ -19,10 +19,10 @@ This verse too has occurred already, as iv. 7. 7. Ppp. combines *ve
 None have attained to those of old, those who wrought holy acts for you, Let them not harm our heroes here. Therefore I set before you this.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अना॑प्ता॒ ये वः॑ प्रथ॒मा यानि॒ कर्मा॑णि चक्रि॒रे।  
-वी॒रान्नो॒ अत्र॒ मा द॑भ॒न्तद्व॑ ए॒तत्पु॒रो द॑धे ॥
+अ᳓नाप्ता ये᳓ वः प्रथमा᳓ या᳓नि क᳓र्माणि चक्रिरे᳓ ।  
+वीरा᳓न् नो अ᳓त्र मा᳓ दभन् त᳓द् व एत᳓त् पुरो᳓ दधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

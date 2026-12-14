@@ -22,10 +22,10 @@ gets the value 'south' by antithesis to *uttara* 'north.' The verse (11
 May air's mid-region give us peace and safety, safety may both these, Heaven and Earth, afford us. Security be ours from west, from eastward, from north and south may we be free from danger.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभ॑यं नः करत्य॒न्तरि॑क्ष॒मभ॑यं॒ द्यावा॑पृथि॒वी उ॒भे इ॒मे।  
-अभ॑यं प॒श्चादभ॑यं पु॒रस्ता॑दुत्त॒राद॑ध॒रादभ॑यं नो अस्तु ॥
+अ᳓भयं नः करत्य् अन्त᳓रिक्षम् अ᳓भयं द्या᳓वापृथिवी᳓ उभे᳓ इमे᳓ ।  
+अ᳓भयं पश्चा᳓द् अ᳓भयं पुर᳓स्ताद् उत्तरा᳓द् अधरा᳓द् अ᳓भयं नो अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

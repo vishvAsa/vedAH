@@ -35,10 +35,10 @@ With all thy three-and-thirty teams for drawing, here loose these
 teams, thou who art prompt to listen!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑या च द॒शभि॑श्च सुहुते॒ द्वाभ्या॑मि॒ष्टये॑ विंश॒त्या च॑।  
-ति॒सृभि॑श्च॒ वह॑से त्रिं॒शता॑ च वि॒युग्भि॑र्वाय इ॒ह ता वि मु॑ञ्च ॥
+ए᳓कया च दश᳓भिश् च सुहुते द्वा᳓भ्याम् इष्ट᳓ये विंशत्या᳓ च ।  
+तिसृ᳓भिश् च व᳓हसे त्रिंश᳓ता च वियु᳓ग्भिर् वाय इह᳓ ता᳓ वि᳓ मुञ्च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

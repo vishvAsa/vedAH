@@ -24,10 +24,10 @@ that their technical meaning was doubtful to him, as to us. Ppp. has for
 Verse, Song, and Sacrificial Text, chanting, the prelude, and the laud, The hum is in the Residue, the tone, the murmur of the psalm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋक्साम॒ यजु॒रुच्छि॑ष्ट उद्गी॒थः प्रस्तु॑तं स्तु॒तम्।  
-हि॑ङ्का॒र उच्छि॑ष्टे॒ स्वरः॒ साम्नो॑ मे॒डिश्च॒ तन्मयि॑ ॥
+ऋ᳓क् सा᳓म य᳓जुर् उ᳓च्छिष्ट उद्गीथः᳓ प्र᳓स्तुतम् स्तुत᳓म् ।  
+हिङ्कार᳓ उ᳓च्छिष्टे स्व᳓रः सा᳓म्नो मेदि᳓श् च त᳓न् म᳓यि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

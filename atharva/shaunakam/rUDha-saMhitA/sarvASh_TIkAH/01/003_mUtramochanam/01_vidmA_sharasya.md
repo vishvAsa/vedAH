@@ -20,10 +20,10 @@ xviii. 2. 22.
 We know the father of the shaft, Parjanya strong with hundred powers: By this may I bring health unto thy body: let the channels pour their burthen freely as of old.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्मा श॒रस्य॑ पि॒तरं॑ प॒र्जन्यं॑ श॒तवृ॑ष्ण्यम्।  
-तेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ॥
+विद्मा᳓ शर᳓स्य पित᳓रं पर्ज᳓न्यं शत᳓वृष्ण्यं ।  
+ते᳓ना ते तन्वे᳙३ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष् टे अस्तु बा᳓ल् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

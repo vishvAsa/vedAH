@@ -25,10 +25,10 @@ half-verse is given in GB. i. 2. 7. The comm. explains *pariṣūtam* as
 Piled up on high, but never yet ascended, that power of deities is brightly shining. From that sprang heavenly lore, the loftiest Brahma, and all the Gods with, life that lasts for ever.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वाना॑मे॒तत्प॑रिषू॒तमन॑भ्यारूढं चरति॒ रोच॑मानम्।  
-तस्मा॑ज्जा॒तं ब्राह्म॑णं॒ ब्रह्म॑ ज्ये॒ष्ठं दे॒वाश्च॒ सर्वे॑ अ॒मृते॑न सा॒कम् ॥
+देवा᳓नाम् एत᳓त् परिषूत᳓म् अ᳓नभ्यारूढं चरति रो᳓चमानम् ।  
+त᳓स्माज् जातं᳓ ब्रा᳓ह्मणं ब्र᳓ह्म ज्येष्ठं᳓ देवा᳓श् च स᳓र्वे अमृ᳓तेन साक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

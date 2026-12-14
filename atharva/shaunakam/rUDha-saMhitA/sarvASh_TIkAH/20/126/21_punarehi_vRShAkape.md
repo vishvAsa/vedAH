@@ -8,10 +8,10 @@ title = "२१ पुनरेहि वृषाकपे"
 Turn thee again Vrishakapi; we twain will bring thee happiness. Thou goest homeward on thy way along this path which leads to sleep. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुन॒रेहि॑ वृषाकपे सुवि॒ता क॑ल्पयावहै।  
-य ए॒ष स्व॑प्न॒नंश॒नोऽस्त॒मेषि॑ प॒था पुन॒र्विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+पु᳓नर् ए᳓हि वृषाकपे सुविता᳓ कल्पयावहै ।  
+य᳓ एष᳓ स्वप्ननं᳓शनो᳓ ऽस्तम् ए᳓षि पथा᳓ पु᳓नर् वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ mayebhyaḥ: jāne priyam iva śev-*. ⌊As to the proper names, cf. JRAS.
 We to Gandharis, Mujavans, to Angas and to Magadhas. Hand over Fever as it were a servant and a thing of price.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग॒न्धारि॑भ्यो॒ मूज॑व॒द्भ्योऽङ्गे॑भ्यो म॒गधे॑भ्यः।  
-प्रै॒ष्यन् जन॑मिव शेव॒धिं त॒क्मानं॒ परि॑ दद्मसि ॥
+गन्धा᳓रिभ्यो मू᳓जवद्भ्यो᳓ ऽङ्गेभ्यो मग᳓धेभ्यः ।  
+प्रैष्य᳓न् ज᳓नम् इव शेवधिं᳓ तक्मा᳓नं प᳓रि दद्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

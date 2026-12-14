@@ -25,10 +25,10 @@ apparently the thunder.
 Victorious in the battle, loudly roaring, seizing what may be seized, look all around thee. Utter, O Drum, thy heavenly voice with triumph. Bring, as a priest, our enemies' possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒जय॒न्पृत॑ना ऊ॒र्ध्वमा॑यु॒र्गृह्या॑ गृह्णा॒नो ब॑हु॒धा वि च॑क्ष्व।  
-दैवीं॒ वाचं॑ दुन्दुभ॒ आ गु॑रस्व वे॒धाः शत्रू॑णा॒मुप॑ भरस्व॒ वेदः॑ ॥
+संज᳓यन् पृ᳓तना ऊर्ध्व᳓मायुर् गृ᳓ह्या गृह्णानो᳓ बहुधा᳓ वि᳓ चक्ष्व ।  
+दै᳓वीं वा᳓चं दुन्दुभ आ᳓ गुरस्व वेधाः᳓ श᳓त्रूणाम् उ᳓प भरस्व वे᳓दः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ alters to *āstām*. Some of the mss. (including our Bp.P.M.E.) leave
 Fervour and Action were the two, in depths of the great billowy sea? These were the wooers of the bride; Brahma the chief who courted her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तप॑श्चै॒वास्तां॒ कर्म॑ चा॒न्तर्म॑ह॒त्य᳡र्ण॒वे।  
-त आ॑सं॒ जन्या॑स्ते व॒रा ब्रह्म॑ ज्येष्ठव॒रो᳡भ॑वत् ॥
+त᳓पश् चैवा᳓स्तां क᳓र्म चान्त᳓र् महत्य् अ᳙र्णवे᳓ ।  
+त᳓ आसं ज᳓न्यास् ते वरा᳓ ब्र᳓ह्म ज्येष्ठवरो᳓ ऽभवत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -34,10 +34,10 @@ dung.'⌋ Ppp. reads, in **c, d**, *svāṁ vidyuṁ duritagrāhy uccase*.
 Fierce fever where her droppings fall attacks the master of the kine. So have they named her Vasa, for thou art called uncontrollable.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑लोहि॒तो अ॑धि॒ष्ठाना॑च्छ॒क्नो वि॑न्दति॒ गोप॑तिम्।  
-तथा॑ व॒शायाः॒ संवि॑द्यं दुरद॒भ्ना ह्यु१॒॑च्यसे॑ ॥
+विलोहितो᳓ अधिष्ठा᳓नाच् छक्नो᳓ विन्दति गो᳓पतिम् ।  
+त᳓था वशा᳓याः सं᳓विद्यं दुरदभ्ना᳓ ह्य् उ᳙च्य᳓से ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

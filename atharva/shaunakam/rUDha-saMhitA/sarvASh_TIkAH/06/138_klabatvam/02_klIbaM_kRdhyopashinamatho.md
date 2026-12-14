@@ -24,10 +24,10 @@ lomaśaḥ puruṣaḥ smṛtaḥ*.
 Make him a eunuch with a horn, set thou the crest upon his- head. Let Indra with two pressing-stones deprive him of his manly strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्ली॒बं कृ॑ध्योप॒शिन॒मथो॑ कुरी॒रिणं॑ कृधि।  
-अथा॒स्येन्द्रो॒ ग्राव॑भ्यामु॒भे भि॑नत्त्वा॒ण्ड्यौ᳡ ॥
+क्लीबं᳓ कृध्य् ओपशि᳓नम् अ᳓थो कुरीरि᳓णं कृधि ।  
+अ᳓थास्ये᳓न्द्रो ग्रा᳓वभ्याम् उभे᳓ भिनत्त्व् आण्ड्यौ᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

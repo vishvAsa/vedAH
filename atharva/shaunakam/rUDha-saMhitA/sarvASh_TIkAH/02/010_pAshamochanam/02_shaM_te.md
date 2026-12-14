@@ -40,11 +40,11 @@ hiatus, and combining 2 **ab** with 3 **ab**, we get a perfectly regular
 Gracious to thee be Agni with the Waters, let Soma with the Plants be kind and bless thee. From family sickness, kinsmen's curse, Destruction, from Druh, from Varuna's noose I thus release thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं ते॑ अ॒ग्निः स॒हाद्भिर॑स्तु॒ शं सोमः॑ स॒हौष॑धीभिः।  
-ए॒वाहं त्वां क्षे॑त्रि॒यान्निरृ॑त्या जामिशं॒साद्द्रु॒हो मु॑ञ्चामि॒ वरु॑णस्य॒ पाशा॑त्।  
-अ॑ना॒गसं॒ ब्रह्म॑णा त्वा कृणोमि शि॒वे ते॒ द्यावा॑पृथि॒वी उ॒भे स्ता॑म् ॥
+शं᳓ ते अग्निः᳓ सहा᳓द्भि᳓र् अस्तु शं᳓ सो᳓मः सहौ᳓षधीभिः ।  
+एवा᳓हं᳓ त्वां᳓ क्षेत्रिया᳓न् नि᳓रृत्या जामिशंसा᳓द् द्रुहो᳓ मुञ्चामि व᳓रुणस्य पा᳓शात् ।  
+अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

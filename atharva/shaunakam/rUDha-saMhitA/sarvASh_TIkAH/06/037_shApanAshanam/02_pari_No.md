@@ -22,10 +22,10 @@ and *tvam* for *nas* in **c**, and *divyā* for *divás* in **d**.
 Avoid us, Imprecation! as consuming fire avoids the lake. Smite thou the man who curses us, as the sky's lightning strikes the tree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ णो वृङ्ग्धि शपथ ह्र॒दम॒ग्निरि॑वा॒ दह॑न्।  
-श॒प्तार॒मत्र॑ नो जहि दि॒वो वृ॒क्षमि॑वा॒शनिः॑ ॥
+प᳓रि णो वृङ्ग्धि शपथ ह्रद᳓म् अग्नि᳓र् इवा द᳓हन् ।  
+शप्ता᳓रम् अ᳓त्र नो जहि दिवो᳓ वृक्ष᳓म् इवाश᳓निः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

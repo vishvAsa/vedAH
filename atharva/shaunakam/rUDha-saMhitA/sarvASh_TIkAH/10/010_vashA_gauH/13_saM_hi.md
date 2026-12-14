@@ -21,10 +21,10 @@ d**. *Pada*-text in **c** *ádhi: asthāt*. ⌊As to *kali*, cf. Bergaigne,
 Come hither with the Soma, come with every footed thing; the Cow With Kalis and Gandharvas by her side hath stepped upon the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं हि सोमे॒नाग॑त॒ समु॒ सर्वे॑ण प॒द्वता॑।  
-व॒शा स॑मु॒द्रमध्य॑ष्ठाद्गन्ध॒र्वैः क॒लिभिः॑ स॒ह ॥
+सं᳓ हि᳓ सो᳓मेना᳓गत स᳓म् उ स᳓र्वेण पद्व᳓ता ।  
+वशा᳓ समुद्र᳓म् अ᳓ध्य् अष्ठद् गन्धर्वैः᳓ कलि᳓भिः सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

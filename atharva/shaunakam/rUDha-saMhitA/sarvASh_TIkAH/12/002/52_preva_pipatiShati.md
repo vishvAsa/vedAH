@@ -22,10 +22,10 @@ to refer to rebirth: cf. Praśna Upanishad, i. 9.⌋
 Forward in spirit would he fly, and often turns he back again, Whomso Carnivorous Agni from anear discovers and torments.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रेव॑ पिपतिषति॒ मन॑सा॒ मुहु॒रा व॑र्तते॒ पुनः॑।  
-क्र॒व्याद्यान॒ग्निर॑न्ति॒काद॑नुवि॒द्वान्वि॒ताव॑ति ॥
+प्रे᳓व पिपतिषति म᳓नसा मु᳓हुर् आ᳓ वर्तते पु᳓नः ।  
+क्रव्या᳓द् या᳓न् अग्नि᳓र् अन्तिका᳓द् अनुविद्वा᳓न् विता᳓वति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

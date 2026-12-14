@@ -17,9 +17,9 @@ Fathers, to that of yours which is pleasant.
 Hail, Fathers, to all that is propitious! Hail to all that is plea- sant in you!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ वः पितरो॒यच्छि॒वं तस्मै॒ नमो॑ वः पितरो॒ यत्स्यो॒नं तस्मै॑ ॥
+न᳓मो वः पितरो य᳓च् छिवं᳓ त᳓स्मै न᳓मो वः पितरो य᳓त् स्योनं᳓ त᳓स्मै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ restoration of the elided *a* of *aśītís*.
 ऋत॑जात॒ ऋता॑वरि॒ मधु॑ मे मधु॒ला क॑रः ॥८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ष्ट च॑ मेऽशी॒तिश्च॑ मेऽपव॒क्तार॑ ओषधे।  
-ऋत॑जात॒ ऋता॑वरि॒ मधु॑ मे मधु॒ला क॑रः ॥
+अष्ट᳓ च मे ऽशीति᳓श् च मे ऽपवक्ता᳓र ओषधे ।  
+ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

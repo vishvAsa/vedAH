@@ -19,10 +19,10 @@ ask for her.
 He trades and traffics with his sons, and in his cattle suffers loss. Who will not give the Cow of Gods to Rishis children when they beg.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जया॒ स वि क्री॑णीते प॒शुभि॒श्चोप॑ दस्यति।  
-य आ॑र्षे॒येभ्यो॒ याच॑द्भ्यो दे॒वानां॒ गां न दित्स॑ति ॥
+प्रज᳓या स᳓ वि᳓ क्रीणीते पशु᳓भिश् चो᳓प दस्यति ।  
+य᳓ आर्षेये᳓भ्यो या᳓चद्भ्यो देवा᳓नां गां᳓ न᳓ दि᳓त्सति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

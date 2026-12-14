@@ -23,10 +23,10 @@ expanded to *bhavantu divyā́ ā́pa óṣadhayaḥ*. ⌊Cf. also *Kaṭha-hss.
 Be kind and most auspicious, be gracious to us, Sarasvati, May we be ever in thy sight.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वा नः॒ शंत॑मा भव सुमृडी॒का स॑रस्वति।  
-मा ते॑ युयोम सं॒दृशः॑ ॥
+शिवा᳓ नः शं᳓तमा भव सुमृडीका᳓ सरस्वति ।  
+मा᳓ ते युयोम संदृ᳓शः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

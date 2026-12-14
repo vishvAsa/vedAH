@@ -8,10 +8,10 @@ title = "०२ ता अर्षन्ति"
 Swift move the bright ones while they blend the Milk with vital vigour, as A dame her infant with her heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ता अ॑र्षन्ति शु॒भ्रियः॑ पृञ्च॒तीर्वर्च॑सा॒ प्रि॒यः॑।  
-जा॒तं जा॒त्रीर्यथा॑ हृ॒दा ॥
+ता᳓ अर्षन्ति शुभ्रि᳓यः पृञ्चती᳓र् व᳓र्चसा प᳓यः ।  
+जातं᳓ ज᳓निर् य᳓था हृदा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ with the one that follows.
 Indra and Brahmanaspati! whatever foolish deed we plan, May provident Angirasa preserve us from the sin and woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑न्द्र ब्रह्मणस्प॒तेऽपि॒ मृषा॒ चरा॑मसि।  
-प्रचे॑ता न आङ्गिर॒सो दु॑रि॒तात्पा॒त्वंह॑सः ॥
+य᳓द् इन्द्र ब्रह्मणस् पते᳓ ऽपि मृ᳓षा च᳓रामसि ।  
+प्र᳓चेता न आङ्गिरसो᳓ दुरिता᳓त् पात्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

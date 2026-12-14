@@ -20,10 +20,10 @@ have, as is usual in such cases, *ácityā*.
 No lovely wife who brings her dower in hundreds rests upon his bed, Within whose kingdom is detained, through want of sense, a Brahman's dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॑ जा॒या श॑तवा॒ही क॑ल्या॒णी तल्प॒मा श॑ये।  
-यस्मि॑न्रा॒ष्ट्रे नि॑रु॒ध्यते॑ ब्रह्मजा॒याचि॑त्त्या ॥
+ना᳓स्य जाया᳓ शतवाही᳓ कल्याणी᳓ त᳓ल्पम् आ᳓ शये ।  
+य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

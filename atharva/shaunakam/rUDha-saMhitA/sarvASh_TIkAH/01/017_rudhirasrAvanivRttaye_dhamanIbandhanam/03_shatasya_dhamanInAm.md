@@ -20,10 +20,10 @@ but Ppp. also has *antās: sakam antā 'raṁsata;* its **c** is corrupt
 Among a thousand vessels charged with blood, among a thousand veins, Even these the middlemost stand still and their extremities have rest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तस्य॑ ध॒मनी॑नां स॒हस्र॑स्य हि॒राणा॑म्।  
-अस्थु॒रिन्म॑ध्य॒मा इ॒माः सा॒कमन्ता॑ अरंसत ॥
+शत᳓स्य धम᳓नीनां सह᳓स्रस्य हिरा᳓णाम् ।  
+अ᳓स्थुर् इ᳓न् मध्यमा᳓ इमाः᳓ साक᳓म् अ᳓न्ता अरंसत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

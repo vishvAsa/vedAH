@@ -26,10 +26,10 @@ Anukr. says *bhāumas tryadhikā ṣaṣṭiḥ*.
 O Earth, my Mother, set thou me happily in a place secure. Of one accord with Heaven, O Sage, set me in glory and in wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूमे॑ मात॒र्नि धे॑हि मा भ॒द्रया॒ सुप्र॑तिष्ठितम्।  
-सं॑विदा॒ना दि॒वा क॑वे श्रि॒यां मा॑ धेहि॒ भूत्या॑म् ॥
+भू᳓मे मातर् नि᳓ धेहि मा भद्र᳓या सु᳓प्रतिष्ठितम् ।  
+संविदाना᳓ दिवा᳓ कवे श्रियां᳓ मा धेहि भू᳓त्याम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

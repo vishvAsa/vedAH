@@ -24,10 +24,10 @@ The Anukr. appears to sanction the abbreviation *-kośaṁ 'va.*
 With Asita's and Kasyapa's and Gaya's incantation, thus As sisters pack within a chest, I bind and tie thy fortune up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असि॑तस्य ते॒ ब्रह्म॑णा क॒श्यप॑स्य॒ गय॑स्य च।  
-अ॑न्तःको॒शमि॑व जा॒मयो ऽपि॑ नह्यामि ते॒ भग॑म्।
+अ᳓सितस्य ते ब्र᳓ह्मणा कश्य᳓पस्य ग᳓यस्य च ।  
+अन्तःकोश᳓म् इव जाम᳓यो᳓ ऽपि नह्यामि ते भ᳓गम् ॥ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

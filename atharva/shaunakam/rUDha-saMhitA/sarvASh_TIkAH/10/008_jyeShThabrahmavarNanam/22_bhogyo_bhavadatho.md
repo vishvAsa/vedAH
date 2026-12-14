@@ -22,10 +22,10 @@ misprint for *bhógyo*.
 Useful will he become, and then will he consume great store of food The man who humbly worshippeth the eternal and victorious God.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भोग्यो॑ भव॒दथो॒ अन्न॑मदद्ब॒हु।  
-यो दे॒वमु॑त्त॒राव॑न्तमु॒पासा॑तै सना॒तन॑म् ॥
+भो᳓ग्यो भवद् अ᳓थो अ᳓न्नम् अदद् बहु᳓ ।  
+यो᳓ देव᳓म् उत्तरा᳓वन्तम् उपा᳓सातै सनात᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

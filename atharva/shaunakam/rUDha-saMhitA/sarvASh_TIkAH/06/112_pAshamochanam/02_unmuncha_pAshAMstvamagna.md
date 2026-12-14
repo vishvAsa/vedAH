@@ -23,10 +23,10 @@ wanting in Ppp. (save as **d** is found in it as 1 **d**: see above).
 Rend thou the; bonds of these asunder, Agni! the, threefold noose whereby the three were fastened. Knowing the way untie the she-fiend's nooses: free all, the son, the father, and the mother.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उन्मु॑ञ्च॒ पाशां॒स्त्वम॑ग्न ए॒षां त्रय॑स्त्रि॒भिरुत्सि॑ता॒ येभि॒रास॑न्।  
-स ग्राह्याः॒ पाशा॒न्वि चृ॑त प्रजा॒नन्पि॑तापु॒त्रौ मा॒तरं॑ मुञ्च॒ सर्वा॑न् ॥
+उ᳓न् मुञ्च पा᳓शांस् त्व᳓म् अग्न एषां᳓ त्र᳓यस् त्रिभि᳓र् उ᳓त्सिता ये᳓भिर् आ᳓सन् ।  
+स᳓ ग्रा᳓ह्याः पा᳓शान् वि᳓ चृत प्रजान᳓न् पितापुत्रौ᳓ मात᳓रं मुञ्च स᳓र्वान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

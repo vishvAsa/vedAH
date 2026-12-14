@@ -23,10 +23,10 @@ blunder over such an unusual consonant-group. Ppp. reads *uto* for
 Her shape and form she manifests when she would seek her dwelling-place; Then verily the Cow attends to Brahman priests and their request.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒विरा॒त्मानं॑ कृणुते य॒दा स्थाम॒ जिघां॑सति।  
-अथो॑ ह ब्र॒ह्मभ्यो॑ व॒शा या॒च्ञाय॑ कृणुते॒ मनः॑ ॥
+आवि᳓र् आत्मा᳓नं कृणुते यदा᳓ स्था᳓म जि᳓घांसति ।  
+अ᳓थो ह ब्रह्म᳓भ्यो वशा᳓ याञ्च्या᳓य कृणुते म᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

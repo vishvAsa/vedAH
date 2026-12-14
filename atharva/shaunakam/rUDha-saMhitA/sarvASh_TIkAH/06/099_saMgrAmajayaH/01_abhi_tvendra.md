@@ -25,10 +25,10 @@ iii. 10. 4, p. 135, 1. 4.⌋
 Indra, before affliction comes, I call thee from the wide expanse. The mighty guardian, born alone, wearer of many names, I call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वे॑न्द्र॒ वरि॑मतः पु॒रा त्वां॑हूर॒णाद्धु॑वे।  
-ह्वया॑म्यु॒ग्रं चे॒त्तारं॑ पु॒रुणा॑मानमेक॒जम् ॥
+अभि᳓ त्वेन्द्र व᳓रिमतः पुरा᳓ त्वांहूरणा᳓द् धुवे ।  
+ह्व᳓याम्य् उग्रं᳓ चेत्ता᳓रं पुरु᳓णामानम् एकज᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ Ppp. combines *tā ”san* in **a**, and reads *puraḥ* for *purā* in **b**.
 Those Gods who were of old, the Ten begotten earlier than the Gods, What world do they inhabit since they gave the world unto their sons?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त आस॒न्दश॑ जा॒ता दे॒वा दे॒वेभ्यः॑ पु॒रा।  
-पु॒त्रेभ्यो॑ लो॒कं द॒त्त्वा कस्मिं॒स्ते लो॒क आ॑सते ॥
+ये᳓ त᳓ आ᳓सन् द᳓श जाता᳓ देवा᳓ देवे᳓भ्यः पुरा᳓ ।  
+पुत्रे᳓भ्यो लोकं᳓ दत्त्वा᳓ क᳓स्मिंस् ते᳓ लोक᳓ आसते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

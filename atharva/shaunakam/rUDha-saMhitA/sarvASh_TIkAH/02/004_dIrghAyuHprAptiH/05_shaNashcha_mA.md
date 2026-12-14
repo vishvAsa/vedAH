@@ -22,10 +22,10 @@ corrupted into *araṇyād abhy ābhṛtaṣ kṛṣyā ’nyo rasebhyaḥ.*
 May Cannabis and Jangida preserve me from Vishkandha,-- that Brought to us from the forest, this sprung from the saps of husbandry.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒णश्च॑ मा जङ्गि॒डश्च॒ विष्क॑न्धाद॒भि र॑क्षताम्।  
-अर॑ण्याद॒न्य आभृ॑तः कृ॒ष्या अ॒न्यो रसे॑भ्यः ॥
+शण᳓श् च मा जङ्गिड᳓श् च वि᳓ष्कन्धाद् अभि᳓ रक्षताम् ।  
+अ᳓रण्याद् अन्य᳓ आ᳓भृतः कृष्या᳓ अन्यो᳓ र᳓सेभ्यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

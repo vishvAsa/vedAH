@@ -25,10 +25,10 @@ probably taken indefinitely, as an imposing one.
 Together with thrice-eighty Sama-singers, Angirases, and Vasus, and Adityas, May the felicity of the Fathers guard us. I seize that man with fire that Gods have kindled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑शी॒तिभि॑स्ति॒सृभिः॑ साम॒गेभि॑रादि॒त्येभि॒र्वसु॑भि॒रङ्गि॑रोभिः।  
-इ॑ष्टापू॒र्तम॑वतु नः पितॄ॒णामामुं द॑दे॒ हर॑सा॒ दैव्ये॑न ॥
+अशीति᳓भिस् तिसृ᳓भिः सामगे᳓भिर् आदित्ये᳓भिर् व᳓सुभिर् अ᳓ङ्गिरोभिः ।  
+इष्टापूर्त᳓म् अवतु नः पितॄणा᳓म् आ᳓मुं᳓ ददे ह᳓रसा दै᳓व्येन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

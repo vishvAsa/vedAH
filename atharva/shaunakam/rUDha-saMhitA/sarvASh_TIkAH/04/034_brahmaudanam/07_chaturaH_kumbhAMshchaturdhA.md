@@ -23,10 +23,10 @@ follow him) has *dadhāmi* in **a**.
 I give four pitchers, in four several places, filled to the brim with milk and curds and water. Abundant with their overflow of sweetness, these streams shall reach thee in the world of Svarga, whole lakes with lotus- blossom shall approach thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒तुरः॑ कु॒म्भांश्च॑तु॒र्धा द॑दामि क्षी॒रेण॑ पू॒र्णाँ उ॑द॒केन॑ द॒ध्ना।  
-ए॒तास्त्वा॒ धारा॒ उप॑ यन्तु॒ सर्वाः॑ स्व॒र्गे लो॒के मधु॑म॒त्पिन्व॑माना॒ उप॑ त्वा तिष्ठन्तु पुष्क॒रिणीः॒ सम॑न्ताः ॥
+चतु᳓रः कुम्भां᳓श् चतुर्धा᳓ ददामि क्षीरे᳓ण पूर्नाँ᳓ उदके᳓न दध्ना᳓ ।  
+एता᳓स् त्वा धा᳓रा उ᳓प यन्तु स᳓र्वाः स्वर्गे᳓ लोके᳓ म᳓धुमत् पि᳓न्वमाना उ᳓प त्वा तिष्ठन्तु पुष्करि᳓णीः स᳓मन्ताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

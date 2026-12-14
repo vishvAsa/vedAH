@@ -19,10 +19,10 @@ Read in **c** *‘mítrān* in our text (an accent-sign lost over *trā*).
 As the wild creatures of the wood flee in their terror from a man, Even so do thou, O Drum, roar out against our foes to frighten them, and then bewilder thou their thoughts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ मृ॒गाः सं॑वि॒जन्त॑ आर॒ण्याः पुरु॑षा॒दधि॑।  
-ए॒वा त्वं दु॑न्दुभे॒ऽमित्रा॑न॒भि क्र॑न्द॒ प्र त्रा॑स॒याथो॑ चि॒त्तानि॑ मोहय ॥
+य᳓था मृगाः᳓ संविज᳓न्त आरण्याः᳓ पु᳓रुषाद् अ᳓धि ।  
+एव᳓ त्वं᳓ दुन्दुभे ऽमि᳓त्रान् अभि᳓ क्रन्द प्र᳓ त्रासया᳓थो चित्ता᳓नि मोहय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

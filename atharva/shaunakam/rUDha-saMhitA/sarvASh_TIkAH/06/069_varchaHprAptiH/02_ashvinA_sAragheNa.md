@@ -20,10 +20,10 @@ word (*várcasvatīm* for *bhárgasv-*). The comm. reads *āvadāmi* in
 With your delicious honey balm me, Asvins, Lords of splendid light! That clear and resonant may be the voice I utter to mankind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्वि॑ना सार॒घेण॑ मा॒ मधु॑नाङ्क्तं शुभस्पती।  
-यथा॒ भर्ग॑स्वतीं॒ वाच॑मा॒वदा॑नि॒ जनाँ॒ अनु॑ ॥
+अ᳓श्विना सारघे᳓ण मा म᳓धुनाङ्क्तं शुभस् पती ।  
+य᳓था भ᳓र्गस्वतीं वा᳓चम् आव᳓दानि ज᳓नाँ अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

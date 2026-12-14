@@ -25,10 +25,10 @@ böhmischen Gesellschaft der Wiss., 1889, no. 5, p. 46.⌋
 Chose he then, death for Gods to be their portion? Why chose he not for men a life eternal? Brihaspati span sacrifice, the Rishi; and Yama yielded up his own dear body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वेभ्यः॒कम॑वृणीत मृ॒त्युं प्र॒जायै॒ किम॒मृतं॒ नावृ॑णीत।  
-बृह॒स्पति॑र्य॒ज्ञम॑तनुत॒ऋषिः॑ प्रि॒यां य॒मस्त॒न्व१॒॑मा रि॑रेच ॥
+देवे᳓भ्यः क᳓म् अवृणीत मृत्युं᳓ प्रजा᳓यै कि᳓म् अमृ᳓तं ना᳓वृणीत ।  
+बृ᳓हस्प᳓तिर् यज्ञ᳓म् अतनुत ऋ᳓षिः प्रियां᳓ यम᳓स् तन्व᳙१म् आ᳓ रिरेच ॥
 </details>
 
 <details><summary>पदपाठः</summary>

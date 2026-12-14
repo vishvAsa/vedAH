@@ -27,10 +27,10 @@ question.
 With their oblation, Purusha, the Gods performed a sacrifice. A sacrifice more potent still they paid with the invoking hymn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्पुरु॑षेण ह॒विषा॑ य॒ज्ञं दे॒वा अत॑न्वत।  
-अ॑स्ति॒ नु तस्मा॒दोजी॑यो॒ यद्वि॒हव्ये॑नेजि॒रे ॥
+य᳓त् पु᳓रुषेण हवि᳓षा यज्ञं᳓ देवा᳓ अ᳓तन्वत ।  
+अस्ति नु᳓ त᳓स्माद् ओ᳓जीयो य᳓द् विह᳓व्येनेजिरे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

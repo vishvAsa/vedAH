@@ -23,10 +23,10 @@ lehe;* and here and in the verses that follow, it varies between
 If some Pisacha in my food raw, ready, thoroughly cooked, or, spotty, hath deceived me, Let the Pisachas with their lives and offspring atone for this, and let this man be healthy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒मे सुप॑क्वे श॒बले॒ विप॑क्वे॒ यो मा॑ पिशा॒चो अश॑ने द॒दम्भ॑।  
-तदा॒त्मना॑ प्र॒जया॑ पिशा॒चा वि या॑तयन्तामग॒दो३॒॑यम॑स्तु ॥
+आमे᳓ सु᳓पक्वे शब᳓ले वि᳓पक्वे यो᳓ मा पिशाचो᳓ अ᳓शने दद᳓म्भ ।  
+त᳓द् आत्म᳓ना प्रज᳓या पिशाचा᳓ वि᳓ यातयन्ताम् अगदो᳓ ऽय᳓म् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

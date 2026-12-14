@@ -22,10 +22,10 @@ cesura-mark after *kṛtyākṛ́te*.
 Bhava and Sarva cast the flash of lightning, the weapon of the Gods, against the sinner who made the evil thing, who deals in witchcraft!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॑वाश॒र्वाव॑स्यतां पाप॒कृते॑ कृत्या॒कृते॑।  
-दु॒ष्कृते॑ वि॒द्युतं॑ देवहे॒तिम् ॥
+भवाशर्वा᳓व् अस्यतां पापकृ᳓ते कृत्याकृ᳓ते ।  
+दुष्कृ᳓ते विद्यु᳓तं देवहेति᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

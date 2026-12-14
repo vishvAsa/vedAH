@@ -17,9 +17,9 @@ against by one who understands (*vi-jñā*).\*
 Therefore the Brahmans' cow is held inviolable by the wise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒द्वै ब्रा॑ह्म॒णानां॒ गौर्दु॑रा॒धर्षा॑ विजान॒ता ॥
+त᳓स्माद् वै᳓ ब्राह्मणा᳓नां गौ᳓र् दुराध᳓र्षा विजानता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ in **d**, *bhindānās*. The latter half-verse is found again as viii. 8.
 Here, Mitra-Varuna! may we dwell safely: with splendour drive the greedy demons backward, Let them not find a surety or a refuge, but torn away go down to Death together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभ॑यं मित्रावरुणावि॒हास्तु॑ नो॒ऽर्चिषा॒त्त्रिणो॑ नुदतं प्र॒तीचः॑।  
-मा ज्ञा॒तारं॒ मा प्र॑ति॒ष्ठां वि॑दन्त मि॒थो वि॑घ्ना॒ना उप॑ यन्तु मृ॒त्युम् ॥
+अ᳓भयं मित्रावरुणाव् इहा᳓स्तु नो ऽर्चि᳓षात्त्रि᳓णो नुदतं प्रती᳓चः ।  
+मा᳓ ज्ञाता᳓रं मा᳓ प्रतिष्ठां᳓ विदन्त मिथो᳓ विघ्नाना᳓ उ᳓प यन्तु मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ plant.
 The living Plant that giveth life, that driveth malady away, Arundhatr, the rescuer, strengthening, rich a sweets I call, to free this man from scath and harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जी॑व॒लां न॑घारि॒षां जी॑व॒न्तीमोष॑धीम॒हम्।  
-अ॑रुन्ध॒तीमु॒न्नय॑न्तीं पु॒ष्पां मधु॑मतीमि॒ह हु॑वे॒ऽस्मा अ॑रि॒ष्टता॑तये ॥
+जीवलां᳓ नघारिषां᳓ जीवन्ती᳓म् ओ᳓षधीम् अह᳓म् ।  
+अरुन्धती᳓म् उन्न᳓यन्तीं पुष्पा᳓म् म᳓धुमतीम् इह᳓ हुवे ऽस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ The comm. (with two or three of SPP's authorities) reads *-adhattās* in
 By that same binding treaty which thou madest, Brihaspati! with Indra! and with Brahma, By Indra's pledge I bid the Gods come hither. Conquer on this side, not on their side yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यामिन्द्रे॑ण सं॒धां स॒मध॑त्था॒ ब्रह्म॑णा च बृहस्पते।  
-तया॒हमि॑न्द्रसं॒धया॒ सर्वा॑न्दे॒वानि॒ह हु॑व इ॒तो ज॑यत॒ मामुतः॑ ॥
+या᳓म् इ᳓न्द्रेण संधां᳓ सम᳓धत्था ब्र᳓ह्मणा च बृहस्पते ।  
+त᳓याह᳓म् इन्द्रसंध᳓या स᳓र्वान् देवा᳓न् इह᳓ हुव इतो᳓ जयत मा᳓मु᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

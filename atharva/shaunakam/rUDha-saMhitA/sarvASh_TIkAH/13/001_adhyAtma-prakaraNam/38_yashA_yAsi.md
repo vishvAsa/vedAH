@@ -22,10 +22,10 @@ resolve *ya-āsi*.
 A glorious sight to beasts and men, thou goest glorious to the regions and mid-regions. On earth's, on Aditi's bosom, bright with glory. Fain would I equal Savitar in beauty.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒शा या॑सि प्र॒दिशो॒ दिश॑श्च य॒शाः प॑शू॒नामु॒त च॑र्षणी॒नाम्।  
-य॒शाः पृ॑थि॒व्या अदि॑त्या उ॒पस्थे॒ऽहं भू॑यासं सवि॒तेव॒ चारुः॑ ॥
+यशा᳓ यासि प्रदि᳓शो दि᳓शश् च यशाः᳓ पशूना᳓म् उत᳓ चर्षणीना᳓म् ।  
+यशाः᳓ पृथिव्या᳓ अ᳓दित्या उप᳓स्थे ऽहं᳓ भूयासं सविते᳓व चा᳓रुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

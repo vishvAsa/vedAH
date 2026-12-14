@@ -19,10 +19,10 @@ above.
 Let all the congregated Plants attend and mark mine utterance, That we may rescue this man here and save him from severe distress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वाः॑ सम॒ग्रा ओष॑धी॒र्बोध॑न्तु॒ वच॑सो॒ मम॑।  
-यथे॒मं पा॒रया॑मसि॒ पुरु॑षं दुरि॒तादधि॑ ॥
+स᳓र्वाः समग्रा᳓ ओ᳓षधीर् बो᳓धन्तु व᳓चसो म᳓म ।  
+य᳓थेमं᳓ पार᳓यामसि पु᳓रुषम् दुरिता᳓द् अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

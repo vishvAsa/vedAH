@@ -38,10 +38,10 @@ debt-free may we dwell along all the paths!
 We have just now come to this better homestead;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नृ॒णा अ॒स्मिन्न॑नृ॒णाः पर॑स्मिन्तृ॒तीये॑ लो॒के अ॑नृ॒णाः स्या॑म।  
-ये दे॑व॒यानाः॑ पितृ॒याणा॑श्च लो॒काः सर्वा॑न्प॒थो अ॑नृ॒णा आ क्षि॑येम ॥
+अनृणा᳓ अस्मि᳓न्न् अनृणाः᳓ प᳓रस्मिन् तृती᳓ये लोके᳓ अनृणाः᳓ स्याम ।  
+ये᳓ देवया᳓नाः पितृया᳓णश् च लोकाः᳓ स᳓र्वान् पथो᳓ अनृणा᳓ आ᳓ क्षियेम ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

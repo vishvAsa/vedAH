@@ -21,10 +21,10 @@ misreading. Ppp. reads *cetasas* for *acittyā*. Part of our mss.
 They who seduce the owner of the Cow and say, Bestow her not. Encounter through their want of sense the missile shot by Rudra's hand.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये गोप॑तिं परा॒णीया॑था॒हुर्मा द॑दा॒ इति॑।  
-रु॒द्रस्या॑स्तां ते हे॒तिं परि॑ य॒न्त्यचि॑त्त्या ॥
+ये᳓ गो᳓पतिं पराणी᳓याथाहु᳓र् मा᳓ ददा इ᳓ति ।  
+रुद्र᳓स्यास्तां ते हेतीं᳓ प᳓रि यन्त्य् अ᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

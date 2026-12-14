@@ -20,10 +20,10 @@ end. *Adhi* in **d** is redundant in respect both to sense and to meter.
 May the Plants' Tiger-amulet, protective, guardian from the curse, Beat off the brood of demons, drive all maladies afar from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वैया॑घ्रो म॒णिर्वी॒रुधां॒ त्राय॑माणोऽभिशस्ति॒पाः।  
-अमी॑वाः॒ सर्वा॒ रक्षां॒स्यप॑ ह॒न्त्वधि॑ दू॒रम॒स्मत् ॥
+वै᳓याघ्रो मणि᳓र् वीरु᳓धां त्रा᳓यमानो ऽभिशस्तिपाः᳓ ।  
+अ᳓मीवाः स᳓र्वा र᳓क्षांस्य् अ᳓प हन्त्व् अ᳓धि दूर᳓म् अस्म᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

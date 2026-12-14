@@ -25,10 +25,10 @@ end; and it inserts *mádhye* before *śrāíṣṭye* in **d**.
 Through that most mighty prayer, O Jatavedas, wherewith thou. broughtest milk to strengthen Indra, Even therewith exalt this man, O Agni, and give him highest rank among his kinsmen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येनेन्द्रा॑य स॒मभ॑रः॒ पयां॑स्युत्त॒मेन॒ ब्रह्म॑णा जातवेदः।  
-तेन॒ त्वम॑ग्न इ॒ह व॑र्धये॒मं स॑जा॒तानां॒ श्रैष्ठ्य॒ आ धे॑ह्येनम् ॥
+ये᳓ने᳓न्द्राय सम᳓भरः प᳓यांस्य् उत्तमे᳓न ब्र᳓ह्मणा जातवेदः ।  
+ते᳓न त्व᳓म् अग्न इह᳓ वर्धयेमं᳓ सजाता᳓नां श्रै᳓ष्ठ्य आ᳓ धेह्य् एनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

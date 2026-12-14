@@ -20,10 +20,10 @@ mind \[be\] dead.
 Even as the earth is dead to sense, yea, more unconscious than the dead, Even as a corpse's spirit is the spirit of the jealous man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ भूमि॑र्मृ॒तम॑ना मृ॒तान्मृ॒तम॑नस्तरा।  
-यथो॒त म॒म्रुषो॒ मन॑ ए॒वेर्ष्योर्मृ॒तं मनः॑ ॥
+य᳓था भू᳓मिर् मृत᳓मना मृता᳓न् मृत᳓मनस्तरा ।  
+य᳓थोत᳓ मम्रु᳓षो म᳓न एवे᳓र्ष्यो᳓र् मृतं᳓ म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

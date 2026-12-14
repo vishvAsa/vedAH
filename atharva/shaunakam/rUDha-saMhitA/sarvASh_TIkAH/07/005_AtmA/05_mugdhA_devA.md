@@ -24,10 +24,10 @@ Henry emends to *mūrdhnā* ⌊cf. also *Mém. Soc. Ling.* ix. 248⌋.
 With dog the Gods, perplexed, have paid oblation, and with cow's limbs in sundry sacrifices. Invoke for us, in many a place declare him who with his mind. hath noticed this our worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॒ग्धा दे॒वा उ॒त शुनाऽय॑जन्तो॒त गोरङ्गैः॑ पुरु॒धाऽय॑जन्त।  
-य इ॒मं य॒ज्ञं मन॑सा चि॒केत॒ प्र णो॑ वोच॒स्तमि॒हेह ब्र॑वः ॥
+मुग्धा᳓ देवा᳓ उत᳓ शु᳓ना᳓ ऽयजन्तोत᳓ गो᳓र् अ᳓ङ्गैः पुरुधा᳓ ऽयजन्त ।  
+य᳓ इमं᳓ यज्ञं᳓ म᳓नसा चिके᳓त प्र᳓ णो वोचस् त᳓म् इहे᳓ह᳓ ब्रवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

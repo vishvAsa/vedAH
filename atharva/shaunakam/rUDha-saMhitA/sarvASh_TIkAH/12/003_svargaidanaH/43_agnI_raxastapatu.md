@@ -24,10 +24,10 @@ force of *pra* by defining *pra-pā* as 'sich an's Trinken machen.'⌋
 May Agni burn the God-denying demon: let no carnivorous. Pis icha drink here. We drive him off, we keep him at a distance. Adityas and Angirases pursue him!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नी रक्ष॑स्तपतु॒ यद्विदे॑वं क्र॒व्यात्पि॑शा॒च इ॒ह मा प्र पा॑स्त।  
-नु॒दाम॑ एन॒मप॑ रुध्मो अ॒स्मदा॑दि॒त्या ए॑न॒मङ्गि॑रसः सचन्ताम् ॥
+अग्नी᳓ र᳓क्षस् तपतु य᳓द् वि᳓देवं क्रव्या᳓द् पिशाच᳓ इह᳓ मा᳓ प्र᳓ पास्त ।  
+नुदा᳓म एनम् अ᳓प रुध्मो अस्म᳓द् आदित्या᳓ एनम् अ᳓ङ्गिरसः सचन्ताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

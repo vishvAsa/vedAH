@@ -21,10 +21,10 @@ The comm. paraphrases *asutṛpas* with *paraprāṇāir ātmānaṁ tarpayanta�
 With fervent heat exterminate the demons: destroy the fiends with glow and flame, O Agni. Destroy with fire the foolish gods' adorers: destroy the insatiate fiercely-burning creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑ शृणीहि॒ तप॑सा यातु॒धाना॒न्परा॑ग्ने॒ रक्षो॒ हर॑सा शृणीहि।  
-परा॒र्चिषा॒ मूर॑देवाञ्छृणीहि॒ परा॑सु॒तृपः॒ शोशु॑चतः शृणीहि ॥
+प᳓रा शृणीहि त᳓पसा यातुधा᳓नान् प᳓राग्ने र᳓क्षो ह᳓रसा शृणीहि ।  
+प᳓रार्चि᳓षा मू᳓रदेवान् छृणीहि प᳓रासुतृ᳓पः शो᳓शुचतः शृणीहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

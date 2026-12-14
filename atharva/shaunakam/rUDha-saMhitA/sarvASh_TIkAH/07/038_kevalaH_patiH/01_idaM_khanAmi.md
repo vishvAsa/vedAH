@@ -51,10 +51,10 @@ further my addition to note on vs. 5.⌋
 I dig this Healing Herb that makes my lover look on me and weep; That bids the parting friend return and kindly greets him as he comes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं ख॑नामि भेष॒जं मां॑प॒श्यम॑भिरोरु॒दम्।  
-प॑राय॒तो नि॒वर्त॑नमाय॒तः प्र॑ति॒नन्द॑नम् ॥
+इद᳓म् खनामि भेषजं᳓ मांपश्य᳓म् अभिरोरुद᳓म् ।  
+परायतो᳓ निव᳓र्तनम् आयतः᳓ प्रतिन᳓न्दनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

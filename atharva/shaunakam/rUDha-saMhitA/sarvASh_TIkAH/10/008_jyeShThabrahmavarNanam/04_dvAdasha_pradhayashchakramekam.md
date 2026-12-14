@@ -25,10 +25,10 @@ The three naves are probably seasons ⌊Hot, Wet, and Cold: cf. Bühler,
 One is the wheel, the tires are twelve in number, the naves are three What man hath understood it? Three hundred spokes have thereupon been hammered, and sixty pins set firmly in their places.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वाद॑श प्र॒धय॑श्च॒क्रमेकं॒ त्रीणि॒ नभ्या॑नि॒ क उ॒ तच्चि॑केत।  
-तत्राह॑ता॒स्त्रीणि॑ श॒तानि॑ श॒ङ्कवः॑ ष॒ष्टिश्च॒ खीला॒ अवि॑चाचला॒ ये ॥
+द्वा᳓दश प्रध᳓यश् चक्र᳓म् ए᳓कं त्री᳓णि न᳓भ्यानि क᳓ उ त᳓च् चिकेत ।  
+त᳓त्रा᳓हतास् त्री᳓णि शता᳓नि शङ्क᳓वः षष्टि᳓श् च खी᳓ला अ᳓विचाचला ये᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

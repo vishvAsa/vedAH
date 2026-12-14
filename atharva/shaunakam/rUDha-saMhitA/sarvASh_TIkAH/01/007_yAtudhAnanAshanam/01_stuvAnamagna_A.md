@@ -27,10 +27,10 @@ stuto hantā tasyo 'ta bahūvyathā*.
 Bring the Kimidin hither, bring the Yatudhana self-declared For Agni, God, thou, lauded, hast become the Dasyu's slaughterer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तु॑वा॒नम॑ग्न॒ आ व॑ह यातु॒धानं॑ किमी॒दिन॑म्।  
-त्वं हि दे॑व वन्दि॒तो ह॒न्ता दस्यो॑र्ब॒भूवि॑थ ॥
+स्तुवान᳓म् अग्न आ᳓ वह यातुधा᳓नं किमीदि᳓नम् ।  
+त्वं᳓ हि᳓ देव वन्दितो᳓ हन्ता᳓ द᳓स्योर् बभू᳓विथ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

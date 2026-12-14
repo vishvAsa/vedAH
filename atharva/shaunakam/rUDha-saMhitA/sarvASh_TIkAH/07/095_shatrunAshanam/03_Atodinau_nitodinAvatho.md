@@ -27,10 +27,10 @@ only a small minority of his mss.
 Like two that thrust, like two that pierce, like two that strike with mutual blows. I bind the conduit of the man or dame who hence hath taken aught.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑तो॒दिनौ॑ नितो॒दिना॒वथो॑ संतो॒दिना॑वु॒त।  
-अपि॑ नह्याम्यस्य॒ मेढ्रं॒ य इ॒तः स्त्री पुमा॑ञ्ज॒भार॑ ॥
+आतोदि᳓नौ नितोदि᳓नाव् अ᳓थो संतोदि᳓नाव् उत᳓ ।  
+अ᳓पि नह्याम्य् अस्य मे᳓ढ्रं य᳓ इतः᳓ स्त्री᳓ पु᳓मान् जभा᳓र ॥
 </details>
 
 <details><summary>पदपाठः</summary>

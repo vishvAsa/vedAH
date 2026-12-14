@@ -16,9 +16,9 @@ title = "०३ यदि त्रिवृषोऽसि"
 यदि॑ त्रिवृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ त्रिवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि त्रिवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

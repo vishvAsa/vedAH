@@ -18,9 +18,9 @@ Ppp. reads at the end *hvayāmahi* (without *iti*).
 Of her the Gods and men said, This she knoweth. That we may both have life let us invoke her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्त्य॑स्य स॒भां सभ्यो॑ भवति॒ य ए॒वं वेद॑ ॥
+य᳓न्त्य् अस्य सभां᳓ स᳓भ्यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

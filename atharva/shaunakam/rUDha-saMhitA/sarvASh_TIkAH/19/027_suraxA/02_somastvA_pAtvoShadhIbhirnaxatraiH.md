@@ -24,10 +24,10 @@ most unnecessarily; he reads in **d** *rakṣati*, but glosses it with
 Let Soma guard thee with the plants, Surya protect thee with the stars; With breath let Wind protect thee, and the Moon, foe-slayer, with the months.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑स्त्वा पा॒त्वोष॑धीभि॒र्नक्ष॑त्रैः पातु॒ सूर्यः॑।  
-मा॒द्भ्यस्त्वा॑ च॒न्द्रो वृ॑त्र॒हा वातः॑ प्रा॒णेन॑ रक्षतु ॥
+सो᳓मस् त्वा पात्व् ओ᳓षधीभिर् न᳓क्षत्रैः पातु सू᳓र्यः ।  
+माद्भ्य᳓स् त्वा चन्द्रो᳓ वृत्रहा᳓ वा᳓तः प्राणे᳓न रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

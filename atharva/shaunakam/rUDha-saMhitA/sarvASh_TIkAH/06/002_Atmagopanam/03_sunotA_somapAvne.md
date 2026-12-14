@@ -19,10 +19,10 @@ Ppp. reads in **a** *-pāvane*, humoring the meter.
 For Indra, thunder-armed, who drinks the Soma press the Soma out: He, youthful, conqueror, and Lord is praised by all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॒नोता॑ सोम॒पाव्ने॒ सोम॒मिन्द्रा॑य व॒ज्रिणे॑।  
-युवा॒ जेतेशा॑नः॒ स पु॑रुष्टु॒तः ॥
+सुनो᳓ता सोमपा᳓व्ने सो᳓मम् इ᳓न्द्राय वज्रि᳓णे ।  
+यु᳓वा जे᳓ते᳓शानः स᳓ पुरुष्टुतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

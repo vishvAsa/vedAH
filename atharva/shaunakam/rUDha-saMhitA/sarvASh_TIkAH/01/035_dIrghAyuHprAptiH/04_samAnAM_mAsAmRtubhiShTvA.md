@@ -34,10 +34,10 @@ Here ends also the second *prapāṭhaka*.
 With monthly and six-monthly times and seasons, with the full year's sweet essence do we fill thee, May Indra, Agni, and all Gods together, showing no anger, grant thee what thou wishest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समा॑नां मा॒सामृ॒तुभि॑ष्ट्वा व॒यं सं॑वत्स॒रस्य॒ पय॑सा पिपर्मि।  
-इ॑न्द्रा॒ग्नी विश्वे॑ दे॒वास्ते ऽनु॑ मन्यन्ता॒महृ॑णीयमानाः ॥
+स᳓मानां मासा᳓म् ऋतु᳓भिष् ट्वा वयं᳓ संवत्सर᳓स्य प᳓यसा पिपर्मि ।  
+इन्द्राग्नी᳓ वि᳓श्वे देवा᳓स् ते᳓ ऽनु मन्यन्ताम् अ᳓हृणीयमानाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

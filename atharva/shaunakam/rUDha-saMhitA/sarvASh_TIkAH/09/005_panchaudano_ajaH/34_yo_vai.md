@@ -18,12 +18,12 @@ season "fattening" by name, namely the goat etc. etc.
 The man who knows the called the Swelling takes to himself the swelling fame, his hated rival's swelling fame. The Goat Panchaudana is this Swelling season. He lives himself, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वै पि॒न्वन्तं॒ नाम॒र्तुं वेद॑।  
-पि॑न्व॒तींपि॑न्वतीमे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रिय॒मा द॑त्ते।  
-ए॒ष वै पि॒न्वन्नाम॒र्तुर्यद॒जः पञ्चौ॑दनः।  
-निरे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रियं॑ दहति॒ भव॑त्या॒त्मना॒ यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+यो᳓ वै᳓ पिन्व᳓न्तं ना᳓म र्तु᳓म् वे᳓द ।  
+पिन्वतीं᳓पिन्वतीम् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं आ᳓ दत्ते ।  
+एष᳓ वै᳓ पिन्व᳓न् ना᳓म र्तु᳓र् य᳓द् अजः᳓ प᳓ञ्चौदनः ।  
+नि᳓र् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं दहति भ᳓वत्य् आत्म᳓ना यो᳙३ ऽजं᳓ प᳓ञ्चौदनं द᳓क्षिनाज्योतिषं द᳓दाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

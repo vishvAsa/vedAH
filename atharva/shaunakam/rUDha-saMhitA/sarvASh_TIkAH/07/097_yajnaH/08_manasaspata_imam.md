@@ -25,10 +25,10 @@ vācaye dhās svāhā*. The Anukr. apparently scans this bit of prose as 8 +
 Lord of the Mind, lay this our sacrifice in heaven among the Gods. Svaha in heaven! Svaha on earth! Svaha in air! In wind have I paid offerings. Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन॑सस्पत इ॒मं नो॑ दि॒वि दे॒वेषु॑ य॒ज्ञम्।  
-स्वाहा॑ दि॒वि स्वाहा॑ पृथि॒व्यां स्वाहा॒न्तरि॑क्षे॒ स्वाहा॒ वाते॑ धां॒ स्वाहा॑ ॥
+म᳓नसस् पत इमं᳓ नो दिवि᳓ देवे᳓षु यज्ञ᳓म् ।  
+स्वा᳓हा दिवि᳓ स्वा᳓हा पृथिव्यां᳓ स्वा᳓हान्त᳓रिक्षे स्वा᳓हा वा᳓ते धां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

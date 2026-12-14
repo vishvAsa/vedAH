@@ -28,10 +28,10 @@ kṛdhi: abháyaṁ sátatam paścā́d bhadrám uttarató gṛhé*.
 Peace hath been given us from the east, and from the west security. Savitar guard me from the south, and from the north the Lord of Might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑सप॒त्नं पु॒रस्ता॑त्प॒श्चान्नो॒ अभ॑यं कृतम्।  
-स॑वि॒ता मा॑ दक्षिण॒त उ॑त्त॒रान्मा॑ शची॒पतिः॑ ॥
+असपत्नं᳓ पुर᳓स्तात् पश्चा᳓न् नो अ᳓भयं कृतम् ।  
+सविता᳓ मा दक्षिणत᳓ उत्तरा᳓न् मा शचीप᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

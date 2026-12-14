@@ -19,9 +19,9 @@ sacrifice (*ud-ava-sā*).
 When he distributes food he distributes priestly fees; what he performs he asks as favour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्स॑भा॒गय॑ति॒ दक्षि॑णाः सभागयति॒ यद॑नु॒तिष्ठ॑त उ॒दव॑स्यत्ये॒व तत् ॥
+य᳓त् सभाग᳓यति द᳓क्षिणाः सभागयति य᳓द् अनुति᳓ष्ठत उद᳓वस्यत्य् एव᳓ त᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

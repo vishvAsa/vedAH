@@ -19,10 +19,10 @@ The corresponding TS. passage has *sū́rya* instead of *ādityá*.
 The Sun in heaven hath had my homage. May he bless me. As I have bowed me down unto the Sun in heaven, so let the Favouring Graces bow them down to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒व्या॑दि॒त्याय॒ सम॑नम॒न्त्स आ॑र्ध्नोत्।  
-यथा॑ दि॒व्या॑दि॒त्याय॑ स॒मन॑मन्ने॒वा मह्यं॑ सं॒नमः॒ सं न॑मन्तु ॥
+दिव्या᳙दित्या᳓य स᳓म् अनमन्त् स᳓ आर्ध्नोत् ।  
+य᳓था दिव्या᳙दित्या᳓य सम᳓नमन्न् एवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

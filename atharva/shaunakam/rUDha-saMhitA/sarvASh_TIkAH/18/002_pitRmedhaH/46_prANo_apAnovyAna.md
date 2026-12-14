@@ -30,10 +30,10 @@ Seek by a straight unwinding path the Fathers whom King
 Yama rules,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णो अ॑पा॒नोव्या॒न आयु॒श्चक्षु॑र्दृ॒शये॒ सूर्या॑य।  
-अप॑रिपरेण प॒था य॒मरा॑ज्ञः पि॒तॄन्ग॑च्छ॥
+प्राणो᳓ अपानो᳓ व्यान᳓ आ᳓युश् च᳓क्षुर् दृश᳓ये सू᳓र्याय ।  
+अ᳓परिपरेण पथा᳓ यम᳓राज्ञः पितॄ᳓न् गछ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

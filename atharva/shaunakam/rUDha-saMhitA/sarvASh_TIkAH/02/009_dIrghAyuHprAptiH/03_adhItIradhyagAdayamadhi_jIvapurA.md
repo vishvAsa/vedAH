@@ -26,10 +26,10 @@ rogān.*
 He hath returned to consciousness, rejoined the living's firm abodes, For hundred leeches are in this, yea, and a thousand healing herbs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अधी॑ती॒रध्य॑गाद॒यमधि॑ जीवपु॒रा अ॑गन्।  
-श॒तं ह्य॑स्य भि॒षजः॑ स॒हस्र॑मु॒त वी॒रुधः॑ ॥
+अ᳓धीतीर् अ᳓ध्य् अगाद् अय᳓म् अ᳓धि जीवपुरा᳓ अगान् ।  
+शतं᳓ ह्य् अ᳙स्य भिष᳓जः सह᳓स्रम् उत᳓ वीरु᳓धः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

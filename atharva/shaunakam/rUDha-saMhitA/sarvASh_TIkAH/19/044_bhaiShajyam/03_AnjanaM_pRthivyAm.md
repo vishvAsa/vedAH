@@ -19,10 +19,10 @@ either *rathavadvegagāminam* or *rathavantam*.
 Let the Salve born upon the earth, benignant, giving life to man. Make the swift rider on the car sinless, exempt from sudden death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आञ्ज॑नं पृथि॒व्यां जा॒तं भ॒द्रं पु॑रुष॒जीव॑नम्।  
-कृ॒णोत्वप्र॑मायुकं॒ रथ॑जूति॒मना॑गसम् ॥
+आ᳓ञ्जनं पृथिव्यां᳓ जातं᳓ भद्रं᳓ पुरुषजी᳓वनम् ।  
+कृणो᳓त्व् अ᳓प्रमायुकं र᳓थजूतिम् अ᳓नागसम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

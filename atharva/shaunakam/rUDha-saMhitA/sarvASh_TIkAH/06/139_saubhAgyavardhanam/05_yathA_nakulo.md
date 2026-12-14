@@ -19,10 +19,10 @@ references to it been noted elsewhere.
 Even as the Mungoose bites and rends and then restores the wounded snake, So do thou, Mighty one, restore the fracture of our severed love.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ नकु॒लो वि॒च्छिद्य॑ सं॒दधा॒त्यहिं॒ पुनः॑।  
-ए॒वा काम॑स्य॒ विच्छि॑न्नं॒ सं धे॑हि वीर्यावति ॥
+य᳓था नकुलो᳓ विछि᳓द्य संद᳓धात्य् अ᳓हिं पु᳓नः ।  
+एवा᳓ का᳓मस्य वि᳓छिन्नं सं᳓ धेहि वीर्यावति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

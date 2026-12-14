@@ -24,10 +24,10 @@ dadhāmi.* The Anukr. notes the metrical irregularity of the second pāda.
 Vachaspati hath been invoked: may he invite us in reply. May we adhere to Sacred Lore. Never may I be reft thereof.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑हूतो वा॒चस्पति॒रुपा॒स्मान्वा॒चस्पति॑र्ह्वयताम्।  
-सं श्रु॒तेन॑ गमेमहि॒ मा श्रु॒तेन॒ वि रा॑धिषि ॥
+उ᳓पहूतो वाच᳓स् प᳓तिर् उ᳓पास्मा᳓न् वाच᳓स्प᳓तिर् ह्वयताम् ।  
+सं᳓ श्रुते᳓न गमेमहि मा᳓ श्रुते᳓न वि᳓ राधिषि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

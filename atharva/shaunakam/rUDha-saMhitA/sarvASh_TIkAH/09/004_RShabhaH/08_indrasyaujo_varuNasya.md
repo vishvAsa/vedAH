@@ -20,10 +20,10 @@ The verse has two *jagatī*-pādas, though called by the Anukr. simply
 Both arms of Varuna, and Indra's vigour, the Maruts' hump is he, the Asvins' shoulders. They who are sages, bards endowed with wisdom, call him Brihaspati compact and heightened.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒स्यौजो॒ वरु॑णस्य बा॒हू अ॒श्विनो॒रंसौ॑ म॒रुता॑मि॒यं क॒कुत्।  
-बृह॒स्पतिं॒ संभृ॑तमे॒तमा॑हु॒र्ये धीरा॑सः क॒वयो॒ ये म॑नी॒षिणः॑ ॥
+इ᳓न्द्रस्यौ᳓जो व᳓रुणस्य बाहू᳓ अश्वि᳓नोर् अं᳓सौ मरु᳓ताम् इयं᳓ ककु᳓त् ।  
+बृ᳓हस्प᳓तिं सं᳓भृतम् एत᳓म् आहुर् ये᳓ धी᳓रासः कव᳓यो ये᳓ मनीषि᳓णः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

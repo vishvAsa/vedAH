@@ -27,10 +27,10 @@ to omit *dhanena* in **b**.⌋
 The wealth wherewith I carry on my traffic, seeking, ye Gods! wealth with the wealth I offer, Herein may Indra, Savitar, and Soma, Prajapati, and Agni give me splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॒ धने॑न प्रप॒णं चरा॑मि॒ धने॑न देवा॒ धन॑मि॒च्छमा॑नः।  
-तस्मि॑न्म॒ इन्द्रो॒ रुचि॒मा द॑धातु प्र॒जाप॑तिः सवि॒ता सोमो॑ अ॒ग्निः ॥
+ये᳓न ध᳓नेन प्रपणं᳓ च᳓रामि ध᳓नेन देवा ध᳓नम् इछ᳓मानः ।  
+त᳓स्मिन् म इ᳓न्द्रो रु᳓चिम् आ᳓ दधातु प्रजा᳓पतिः सविता᳓ सो᳓मो अग्निः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

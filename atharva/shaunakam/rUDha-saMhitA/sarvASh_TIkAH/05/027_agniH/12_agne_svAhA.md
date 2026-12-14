@@ -38,10 +38,10 @@ O Agni, Jātavedas, utter 'svāhā' to the oblation for Indra;
 may all the gods enjoy this offering.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ग्ने॒ स्वाहा॑ कृणुहि जातवेदः।  
-इन्द्रा॑य य॒ज्ञं विश्वे॑ दे॒वा ह॒विरि॒दं जु॑षन्ताम् ॥
+अग्ने स्वा᳓हा कृणुहि जातवेदः ।  
+इ᳓न्द्राय यज्ञं᳓ वि᳓श्वे देवा᳓ हवि᳓र् इदं᳓ जुषन्ताम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

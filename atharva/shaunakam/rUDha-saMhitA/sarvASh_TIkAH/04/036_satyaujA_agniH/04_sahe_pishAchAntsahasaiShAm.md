@@ -25,10 +25,10 @@ little exact that the evidence is really of no value.
 I conquer the Pisachas with my power, and take their wealth away. All who would injure us I slay. Let mine intention have success.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सहे॑ पिशा॒चान्त्सह॒सैषां॒ द्रवि॑णं ददे।  
-सर्वा॑न्दुरस्य॒तो ह॑न्मि॒ सं म॒ आकू॑तिरृध्यताम् ॥
+स᳓हे पिशाचा᳓न्त् स᳓हसै᳓षां द्र᳓विणं ददे ।  
+स᳓र्वान् दुरस्यतो᳓ हन्मि सं᳓ म आ᳓कूतिर् ऋद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ without notice the deficiency of two syllables in **a**.
 Thou, Cloudy! ye who follow the Gandharva Visva-vasu, ye, Starry! Lightning-Flasher! You, O ye Goddesses, I truly worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभ्रि॑ये॒ दिद्यु॒न्नक्ष॑त्रिये॒ या वि॒श्वाव॑सुं गन्ध॒र्वं सच॑ध्वे।  
-ताभ्यो॑ वो देवी॒र्नम॒ इत्कृ॑णोमि ॥
+अ᳓भ्रिये दि᳓द्युन् न᳓क्षत्रिये या᳓ विश्वा᳓वसुं गन्धर्वं᳓ स᳓चध्वे ।  
+ता᳓भ्यो वो देवीर् न᳓म इ᳓त् कृणोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

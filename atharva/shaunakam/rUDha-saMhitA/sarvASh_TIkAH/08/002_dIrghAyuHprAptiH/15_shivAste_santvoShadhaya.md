@@ -20,10 +20,10 @@ combines *-masā ubhā* at the end.
 Auspicious be the Plants to thee! I have upraised thee, borne thee from the lower to the upper earth: Let the two Sons of Aditi, the Sun and Moon, protect thee there.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वास्ते॑ स॒न्त्वोष॑धय॒ उत्त्वा॑हार्ष॒मध॑रस्या॒ उत्त॑रां पृथि॒वीम॒भि।  
-तत्र॑ त्वादि॒त्यौ र॑क्षतां सूर्याचन्द्र॒मसा॑वु॒भा ॥
+शिवा᳓स् ते सन्त्व् ओ᳓षधय उ᳓त् त्वाहार्षम् अ᳓धरस्या उ᳓त्तरां पृथिवी᳓म् अभि᳓ ।  
+त᳓त्र त्वादित्यौ᳓ रक्षतां सूर्याचन्द्रम᳓साव् उभा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

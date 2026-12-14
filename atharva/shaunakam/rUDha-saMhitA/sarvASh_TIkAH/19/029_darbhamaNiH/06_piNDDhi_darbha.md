@@ -17,10 +17,10 @@ Ppp. reads *piṇḍi*.
 Bruise thou, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒ण्ड्ढि द॑र्भ स॒पत्ना॑न्मे पि॒ण्ड्ढि मे॑ पृतनाय॒तः।  
-पि॒ण्ड्ढि मे॒ सर्वा॑न्दु॒र्हार्दो॑ पि॒ण्ड्ढि मे॑ द्विष॒तो म॑णे ॥
+पिण्ड्ढि᳓ दर्भ सप᳓त्नान् मे पिण्ड्ढि᳓ मे पृतनायतः᳓ ।  
+पिण्ड्ढि᳓ मे स᳓र्वान् दुर्हा᳓र्दो पिण्ड्ढि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

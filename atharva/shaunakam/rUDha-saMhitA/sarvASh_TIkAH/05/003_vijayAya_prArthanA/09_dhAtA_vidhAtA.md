@@ -27,10 +27,10 @@ much too irregular to be passed simply as a *triṣṭubh*.
 Lord of the world, Creator and Disposer, may the God Savitar who quells assailants, May the Adityas, Rudras, both the Asvins, Gods, guard the sacrificer from destruction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता वि॑धा॒ता भुव॑नस्य॒ यस्पति॑र्दे॒वः स॑वि॒ताभि॑मातिषा॒हः।  
-आ॑दि॒त्या रु॒द्रा अ॒श्विनो॒भा दे॒वाः पा॑न्तु॒ यज॑मानं निरृ॒थात् ॥
+धाता᳓ विधाता᳓ भु᳓वनस्य य᳓स् प᳓तिर् देवः᳓ सविता᳓भिमातिषाहः᳓ ।  
+आदित्या᳓ रुद्रा᳓ अश्वि᳓नोभा᳓ देवाः᳓ पान्तु य᳓जमानं निरृथा᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ referred to. The *pada*-division *sādhu॰yā́* is prescribed by Prāt. iv.
 As from the salutary plants I deftly pick the fibres out, And guide them skilfully like mares, so let thy venom, Snake! depart,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑धीनाम॒हं वृ॑ण उ॒र्वरी॑रिव साधु॒या।  
-नया॒म्यर्व॑तीरि॒वाहे॑ नि॒रैतु॑ ते वि॒षम् ॥
+ओ᳓षधीनाम् अहं᳓ वृण उर्व᳓रीर् इव साधुया᳓ ।  
+न᳓याम्य् अ᳓र्वतीर् इवा᳓हे निरै᳓तु विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

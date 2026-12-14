@@ -14,10 +14,10 @@ title = "०४ य उत्तरतो"
 Jatavedas, northward sacrificers as foes assail us from the northern quarter. For harming Soma be they turned and troubled! I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य उ॑त्तर॒तो जुह्व॑ति जातवेद॒ उदी॑च्या दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-सोम॑मृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+य᳓ उत्तरतो᳓ जु᳓ह्वति जातवेद उ᳓दीच्या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+सो᳓मम् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

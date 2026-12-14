@@ -24,10 +24,10 @@ comm., the name Bhava signifies *bhavaty asmāt sarvaṁ jagad;* and śarva,
 I Reverence you--mark this--Bhava and Sarva, ye under whose control is this that shineth. Lords of this world both quadruped and biped. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भवा॑शर्वौ म॒न्वे वां॒ तस्य॑ वित्तं॒ ययो॑र्वामि॒दं प्र॒दिशि॒ यद्वि॒रोच॑ते।  
-याव॒स्येशा॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+भ᳓वाशर्वौ मन्वे᳓ वां त᳓स्य वित्तं य᳓योर् वाम् इदं᳓ प्रदि᳓शि य᳓द् विरो᳓चते ।  
+या᳓व् अस्ये᳓शाथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -16,9 +16,9 @@ title = "०१ दिवे स्वाहा"
 All hail to Heaven!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिवे॒ स्वाहा॑ ॥१॥
+दिवे᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

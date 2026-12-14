@@ -20,9 +20,9 @@ That is, doubtless, that are especially pure. In **a**, read *vidvā́n*
 A fourth night . . . . the holy realms of the Holy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑न्तरि॑क्षे॒पुण्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे ॥
+ये᳓ ऽन्त᳓रिक्षे पु᳓न्या लोका᳓स् ता᳓न् एव᳓ ते᳓ना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

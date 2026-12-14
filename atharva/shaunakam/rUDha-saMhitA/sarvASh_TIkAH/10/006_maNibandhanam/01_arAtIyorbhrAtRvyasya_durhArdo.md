@@ -22,10 +22,10 @@ cutting of a sacrificial post.
 With power I cut away the head of my malignant rival, of mine evil-hearted enemy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अराती॒योर्भ्रातृ॑व्यस्य दु॒र्हार्दो॑ द्विष॒तः शिरः॑।  
-अपि॑ वृश्चा॒म्योज॑सा ॥
+अरातीयो᳓र् भ्रा᳓तृव्यस्य दुर्हा᳓र्दो द्विषतः᳓ शि᳓रः ।  
+अ᳓पि वृश्चाम्य् ओ᳓जसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

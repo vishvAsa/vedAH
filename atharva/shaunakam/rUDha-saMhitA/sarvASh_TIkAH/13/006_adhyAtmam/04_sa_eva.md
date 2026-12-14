@@ -20,9 +20,9 @@ read *só amṛ́taṁ só abhvàm.*
 स ए॒व मृ॒त्युः सो॒३ऽमृतं॒ सो॒३ऽभ्वं॑१ स रक्षः॑ ॥२५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ए॒व मृ॒त्युः सो॒३॒॑मृतं॒ सो॒३॒॑भ्वं१॒॑ स रक्षः॑ ॥
+स᳓ एव᳓ मृत्युः᳓ सो᳙३ ऽमृ᳓तं सो᳙३ ऽभ्व᳙१ं स᳓ र᳓क्षः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

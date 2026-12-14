@@ -32,10 +32,10 @@ book xi. 7.
 Sterility, and infants' death, and weeping that announceth woe, Dear! lay them on the fiend as thou wouldst pluck a garland from a tree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प्र॒जास्त्वं॒ मार्त॑वत्स॒माद्रोद॑म॒घमा॑व॒यम्।  
-वृ॒क्षादि॑व॒ स्रजं॑ कृ॒त्वाप्रि॑ये॒ प्रति॑ मुञ्च॒ तत् ॥
+अप्रजा᳓स्त्वं मा᳓र्तवत्सम् आ᳓द् रो᳓दम् अघ᳓म् आवय᳓म् ।  
+वृक्षा᳓द् इव स्र᳓जम् कृत्वा᳓प्रिये प्र᳓ति मुञ्च त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

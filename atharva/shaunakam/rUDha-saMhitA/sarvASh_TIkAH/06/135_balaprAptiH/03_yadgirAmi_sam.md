@@ -21,10 +21,10 @@ editions.
 Whate'er I eat I swallow up, even as the sea that swallows all. Swallowing that man's vital breath, we swallow him completely up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्गिरा॑मि॒ सं गिरा॑मि समु॒द्र इ॑व संगि॒रः।  
-प्रा॒णान॒मुष्य॑ सं॒गीर्य॒ सं गि॑रामो अ॒मुं व॒यम् ॥
+य᳓द् गि᳓रामि सं᳓ गि᳓रामि समुद्र᳓ इव संगिरः᳓ ।  
+प्राणा᳓न् अमु᳓ष्य संगी᳓र्य सं᳓ गिरामो अमु᳓म् वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

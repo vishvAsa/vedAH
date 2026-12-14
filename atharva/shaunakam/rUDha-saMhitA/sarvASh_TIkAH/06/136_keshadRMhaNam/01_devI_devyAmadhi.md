@@ -20,10 +20,10 @@ far down" (*nyakprasaraṇaśīlā*, comm.).
 Born from the bosom of wide Earth the Goddess, godlike Plant, art thou: So we, Nitatni! dig thee up to strengthen and fix fast the hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वी दे॒व्यामधि॑ जा॒ता पृ॑थि॒व्याम॑स्योषधे।  
-तां त्वा॑ नितत्नि॒ केशे॑भ्यो॒ दृंह॑णाय खनामसि ॥
+देवी᳓ देव्या᳓म् अ᳓धि जाता᳓ पृथिव्या᳓म् अस्य् ओषधे ।  
+तां᳓ त्वा नितत्नि के᳓शेभ्यो दृं᳓हणाय खनामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

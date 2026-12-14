@@ -21,10 +21,10 @@ no hymns in our collection receive any such title in the Kāuśika.
 To sacrifice, to worshipper, hymns, songs, and healing charms, we speak, To priestly acts and Yajus texts: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञं ब्रू॑मो॒ यज॑मान॒मृचः॒ सामा॑नि भेष॒जा।  
-यजूं॑षि॒ होत्रा॑ ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+यज्ञं᳓ ब्रूमो य᳓जमानम् ऋ᳓चः सा᳓मानि भेषजा᳓ ।  
+य᳓जूंषि हो᳓त्रा ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

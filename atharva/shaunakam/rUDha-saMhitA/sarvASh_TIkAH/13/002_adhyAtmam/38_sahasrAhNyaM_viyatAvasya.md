@@ -20,10 +20,10 @@ We had the verse above as x. 8. 18, and it is repeated again below as 3.
 This gold-hued Hansa's wings, soaring to heaven, spread o'er a thousand days' continued journey Supporting all the Gods upon his bosom, he goes his way behold- ing every creature.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑हस्रा॒ह्ण्यं विय॑तावस्य प॒क्षौ हरे॑र्हं॒सस्य॒ पत॑तः स्व॒र्गम्।  
-स दे॒वान्त्सर्वा॒नुर॑स्युप॒दद्य॑ सं॒पश्य॑न्याति॒ भुव॑नानि॒ विश्वा॑ ॥
+सहस्राह्ण्यं᳓ वि᳓यताव् अस्य पक्षौ᳓ ह᳓रेर् हंस᳓स्य प᳓ततः स्वर्ग᳓म् ।  
+स᳓ देवा᳓न्त् स᳓र्वान् उ᳓रस्य् उपद᳓द्य संप᳓श्यन् याति भु᳓वनानि वि᳓श्वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

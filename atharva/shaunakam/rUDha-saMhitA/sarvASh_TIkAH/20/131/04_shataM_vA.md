@@ -8,9 +8,9 @@ title = "०४ शतं वा"
 the Wind God hath a hundred reins.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं वा॒ भार॑ती॒ शवः॑ ॥
+शतं᳓ वा भा᳓रती श᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

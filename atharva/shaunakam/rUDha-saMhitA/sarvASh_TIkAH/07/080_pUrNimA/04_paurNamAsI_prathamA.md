@@ -28,10 +28,10 @@ find no note of P.M.⌋
 First was the Full Moon meet for adoration among the days and in the nights' deep darkness. Into thy heaven, O Holy One, have entered those pious men who honour thee with worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पौ॑र्णमा॒सी प्र॑थ॒मा य॒ज्ञिया॑सी॒दह्नां॒ रात्री॑णामतिशर्व॒रेषु॑।  
-ये त्वां य॒ज्ञैर्य॑ज्ञिये अ॒र्धय॑न्त्य॒मी ते॒ नाके॑ सु॒कृतः॒ प्रवि॑ष्टाः ॥
+पौर्णमासी᳓ प्रथमा᳓ यज्ञि᳓यासीद् अ᳓ह्नां रा᳓त्रीणाम् अतिशर्वरे᳓षु ।  
+ये᳓ त्वा᳓म् यज्ञै᳓र् यज्ञिये अर्ध᳓यन्त्य् अमी᳓ ते ना᳓के सुकृ᳓तः प्र᳓विष्टाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

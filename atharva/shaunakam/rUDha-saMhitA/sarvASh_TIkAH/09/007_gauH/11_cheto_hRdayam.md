@@ -19,9 +19,9 @@ The *pada*-text divides *puri॰tát*, but one can only wonder why. After
 Thought is the heart, intelligence is the liver, law the pericar- dium.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चेतो॒ हृद॑यं॒ यकृ॑न्मे॒धा व्र॒तं पु॑री॒तत् ॥
+चे᳓तो हृ᳓दयं य᳓कृन् मेधा᳓ व्रतं᳓ पुरीत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

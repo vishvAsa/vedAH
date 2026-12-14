@@ -24,10 +24,10 @@ Zimmer (who translates vss. 10-12, at pp. 381-5) understands *udyugá* in
 Take none of these to be thy friends, Cough, or Consumption or Decline: Never come thence again to us! O Fever, thus I counsel thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा स्मै॒तान्त्सखी॑न्कुरुथा ब॒लासं॑ का॒समु॑द्यु॒गम्।  
-मा स्मातो॒ऽर्वाङैः पुन॒स्तत्त्वा॑ तक्म॒न्नुप॑ ब्रुवे ॥
+मा᳓ स्मैता᳓न्त् स᳓खीन् कुरुथा बला᳓सं कास᳓म् उद्युग᳓म् ।  
+मा᳓ स्मा᳓तोऽर्वा᳓ङ् ऐः᳓ पु᳓नस् त᳓त् त्वा तक्मन्न् उ᳓प ब्रुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

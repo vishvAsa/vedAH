@@ -19,10 +19,10 @@ Again two unnoticed redundant syllables.
 Whitheward go the half-months, and, accordant with the full year, the months in their procession? Who out of many, tell me, is that Skambha to whom go seasons and the groups of seasons?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्वा᳡र्धमा॒साः क्व᳡ यन्ति॒ मासाः॑ संवत्स॒रेण॑ स॒ह सं॑विदा॒नाः।  
-यत्र॒ यन्त्यृ॒तवो॒ यत्रा॑र्त॒वाः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+क्वा᳙र्धमासाः᳓ क्व᳙ यन्ति मा᳓साः संवत्सरे᳓ण सह᳓ संविदानाः᳓ ।  
+य᳓त्र य᳓न्त्य् ऋत᳓वो य᳓त्रार्तवाः᳓ स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

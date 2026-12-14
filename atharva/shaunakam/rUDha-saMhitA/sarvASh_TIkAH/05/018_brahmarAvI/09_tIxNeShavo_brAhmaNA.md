@@ -20,10 +20,10 @@ course *jagatī*.⌋
 Keen arrows have the Brahmans, armed with missiles: the shaft, when they discharge it, never faileth. Pursuing him with fiery zeal and anger, they pierce the foeman even from a distance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ती॒क्ष्णेष॑वो ब्राह्म॒णा हे॑ति॒मन्तो॒ यामस्य॑न्ति शर॒व्यां॒३॒॑ न सा मृषा॑।  
-अ॑नु॒हाय॒ तप॑सा म॒न्युना॑ चो॒त दु॒रादव॑ भिन्दन्त्येनम् ॥
+तीक्ष्णे᳓षवो ब्राह्मणा᳓ हेतिम᳓न्तो या᳓म् अ᳓स्यन्ति शरव्या᳙३ं न᳓ सा᳓ मृ᳓षा ।  
+अनुहा᳓य त᳓पसा मन्यु᳓ना चोत᳓ दुरा᳓द् अ᳓व भिन्दन्त्य् एनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

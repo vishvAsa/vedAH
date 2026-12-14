@@ -33,10 +33,10 @@ prámuktaḥ*, VS. *áthāi ’tám pitúm addhi prásūtaḥ*. The verse has no
 That collar round thy neck, not to be loosened, which Nirriti the Goddess bound and fastened, I loose for thy long life and strength and vigour. Eat, liberated, food that brings no sorrow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ दे॒वी निरृ॑तिराब॒बन्ध॒ दाम॑ ग्री॒वास्व॑विमो॒क्यं यत्।  
-तत्ते॒ वि ष्या॒म्यायु॑षे॒ वर्च॑से॒ बला॑यादोम॒दमन्न॑मद्धि॒ प्रसू॑तः ॥
+य᳓त् ते देवी᳓ नि᳓रृतिर् आबब᳓न्ध दा᳓म ग्रीवा᳓स्व् अविमोक्यं᳓ य᳓त् ।  
+त᳓त् ते वि᳓ ष्याम्य् आ᳓युषे व᳓र्चसे ब᳓लायादोमद᳓म् अ᳓न्नम् अद्धि प्र᳓सूतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -27,10 +27,10 @@ has **c, d** of this verse as 2 **c, d**, reading *-dāno ’ttame nāke*
 Compassed by death which comes in thousand manners, here art thou fastened to the iron pillar. Unanimous with Yama and the Fathers, make this man rise and reach the loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑य॒स्मये॑ द्रुप॒दे बे॑धिष इ॒हाभिहि॑तो मृ॒त्युभि॒र्ये स॒हस्र॑म्।  
-य॒मेन॒ त्वं पि॒तृभिः॑ संविदा॒न उ॑त्त॒मं नाक॒मधि॑ रोहये॒मम् ॥
+अयस्म᳓ये द्रुपदे᳓ बेधिषे इहा᳓भि᳓हितो मृत्यु᳓भिर् ये᳓ सह᳓स्रम् ।  
+यमे᳓न त्वं᳓ पितृ᳓भिः संविदान᳓ उत्तमं᳓ ना᳓कम् अ᳓धि रोहयेम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

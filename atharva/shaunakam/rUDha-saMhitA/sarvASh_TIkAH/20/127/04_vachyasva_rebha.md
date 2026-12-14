@@ -8,10 +8,10 @@ title = "०४ वच्यस्व रेभ"
 Glut thee, O Singer, glut thee like a bird on a ripe-fruited tree. Thy lips and tongue move swiftly like the sharp blades of a pair of shears.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वच्य॑स्व॒ रेभ॑ वच्यस्व वृ॒क्षे न॑ प॒क्वे श॒कुनः॑।  
-नष्टे॑ जि॒ह्वा च॑र्चरीति क्षु॒रो न भु॒रिजो॑रिव ॥
+व᳓च्यस्व रे᳓भ वच्यस्व वृक्षे᳓ न पक्वे᳓ शकु᳓नः ।  
+न᳓ष्टे जिह्वा᳓ चर्चरीति क्षुरो᳓ न᳓ भुरि᳓जोरिव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

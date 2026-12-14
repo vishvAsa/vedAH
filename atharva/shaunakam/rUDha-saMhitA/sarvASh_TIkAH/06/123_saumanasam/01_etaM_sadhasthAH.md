@@ -29,10 +29,10 @@ O companions of the assembly, I deliver this one over to you, a treasure whom J�
 The sacrificer will follow after safely; recognise him in the highest firmament!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तं स॑धस्थाः॒ परि॑ वो ददामि॒ यं शे॑व॒धिमा॒वहा॑ज्जा॒तवे॑दाः।  
-अ॑न्वाग॒न्ता यज॑मानः स्व॒स्ति तं स्म॑ जानीत पर॒मे व्यो᳡मन् ॥
+एतं᳓ सधस्थाः प᳓रि वो ददामि यं᳓ शेवधि᳓म् आव᳓हाज् जात᳓वेदः ।  
+अन्वागन्ता᳓ य᳓जमानः स्वस्ति᳓ तं᳓ स्म जानीत परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

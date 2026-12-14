@@ -19,10 +19,10 @@ in **c**; our text follows the two.
 If hundred other Brahmans beg the Cow of him who owneth her, The Gods have said, She, verily, belongs to him who knows the truth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒न्ये श॒तं याचे॑युर्ब्राह्म॒णा गोप॑तिं व॒शाम्।  
-अथै॑नां दे॒वा अ॑ब्रुवन्ने॒वं ह॑ वि॒दुषो॑ व॒शा ॥
+य᳓द् अन्ये᳓ शतं᳓ या᳓चेयुर् ब्राह्मणा᳓ गो᳓पतिं वशा᳓म् ।  
+अ᳓थैनां देवा᳓ अब्रुवन्न् एवं᳓ ह विदु᳓षो वशा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

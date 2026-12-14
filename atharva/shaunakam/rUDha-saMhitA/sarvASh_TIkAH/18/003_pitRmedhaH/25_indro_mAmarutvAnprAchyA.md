@@ -57,10 +57,10 @@ Caland.⌋
 From eastward Indra, Lord or Maruts, guard me, as in her arms Earth guards the heaven above us! Those who give room, who made the paths, we worship, you, mid the Gods, who share the gifts we offer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ माम॒रुत्वा॒न्प्राच्या॑ दि॒शः पा॑तु बाहु॒च्युता॑ पृथि॒वी द्यामि॑वो॒परि॑।  
-लो॑क॒कृतः॑ पथि॒कृतो॑ यजामहे॒ ये दे॒वानां॑ हु॒तभा॑गा इ॒ह स्थ ॥
+इ᳓न्द्रो मा मरु᳓त्वान् प्रा᳓च्या दिशः᳓ पातु बाहुच्यु᳓ता पृथिवी᳓ द्या᳓म् इवोप᳓रि ।  
+लोककृ᳓तः पथिकृ᳓तो यजामहे ये᳓ देवा᳓नां हुत᳓भागा इह᳓ स्थ᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -27,10 +27,10 @@ mortar, pestle, and winnowing basket, after sprinkling, upon the hide.
 This pressing-stone, broad-based and strength-bestowing, made pure by cleansing means, shall chase the demon. Mount on the skin: afford us great protection, Let not the sons' sin fall on wife and husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं ग्रावा॑ पृ॒थुबु॑ध्नो वयो॒धाः पू॒तः प॒वित्रै॒रप॑ हन्तु॒ रक्षः॑।  
-आ रो॑ह॒ चर्म॒ महि॒ शर्म॑ यच्छ॒ मा दंप॑ती॒ पौत्र॑म॒घं नि गा॑ताम् ॥
+अयं᳓ ग्रा᳓वा पृथु᳓बुध्नो वयोधाः᳓ पूतः᳓ पवि᳓त्रैर् अ᳓प हन्तु र᳓क्षः ।  
+आ᳓ रोह च᳓र्म म᳓हि श᳓र्म यछ मा᳓ दं᳓पती पौ᳓त्रम् अघं᳓ नि᳓ गाताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

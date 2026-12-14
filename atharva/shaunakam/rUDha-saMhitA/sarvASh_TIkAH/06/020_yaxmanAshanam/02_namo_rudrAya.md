@@ -19,10 +19,10 @@ The Anukr. scans the verse as 12 + 12: 9 + 6 = 39 syllables.
 To Rudra and to Fever be our worship paid: worship be paid to Varuna the splendid King! Worship to Dyaus, to Earth, worship be paid to Plants!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ रु॒द्राय॒ नमो॑ अस्तु त॒क्मने॒ नमो॒ राज्ञे॒ वरु॑णाय॒ त्विषी॑मते।  
-नमो॑ दि॒वे नमः॑ पृथि॒व्यै नम॒ ओष॑धीभ्यः ॥
+न᳓मो रुद्रा᳓य न᳓मो अस्तु तक्म᳓ने न᳓मो रा᳓ज्ञे व᳓रुणाय त्वि᳓षीमते ।  
+न᳓मो दिवे᳓ न᳓मः पृथिव्यै᳓ न᳓म ओ᳓षधीभ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

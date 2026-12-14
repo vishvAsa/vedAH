@@ -17,9 +17,9 @@ title = "०३ वैश्वानरस्यैनं दंष्ट्र
 I place him between Vaisvanara's jaws.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रस्यै॑नं॒ दंष्ट्र॑यो॒रपि॑ दधामि ॥
+वैश्वानर᳓स्यैनं द᳓म्ष्ट्रयोर् अ᳓पि दधामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

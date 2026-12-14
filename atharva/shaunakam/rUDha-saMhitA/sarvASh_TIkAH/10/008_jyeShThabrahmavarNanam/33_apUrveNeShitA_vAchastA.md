@@ -18,10 +18,10 @@ great *brā́hmaṇa* ⌊n.⌋.
 Voices that never were before emitted speak as fitteth them. Whither they go and speak, they say there is the mighty Brah- mana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पू॒र्वेणे॑षि॒ता वाच॒स्ता व॑दन्ति यथाय॒थम्।  
-वद॑न्ती॒र्यत्र॒ गच्छ॑न्ति॒ तदा॑हु॒र्ब्राह्म॑णं म॒हत् ॥
+अपूर्वे᳓णेषिता᳓ वा᳓चस् ता᳓ वदन्ति यथायथ᳓म् ।  
+व᳓दन्तीर् य᳓त्र ग᳓छन्ति त᳓द् आहुर् ब्रा᳓ह्मणं मह᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

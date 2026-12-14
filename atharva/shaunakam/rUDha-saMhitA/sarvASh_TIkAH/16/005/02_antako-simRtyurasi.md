@@ -17,9 +17,9 @@ agent etc. etc.
 We know thine origin, O Sleep. Thou art the son of Destruction, the minister of Yama, etc. (as in verse 1).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्त॑कोऽसिमृ॒त्युर॑सि ॥
+अ᳓न्तको ऽसि मृत्यु᳓र् असि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

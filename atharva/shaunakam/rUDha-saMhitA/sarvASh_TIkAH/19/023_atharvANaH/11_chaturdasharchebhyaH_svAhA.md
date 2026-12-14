@@ -16,9 +16,9 @@ title = "११ चतुर्दशर्चेभ्यः स्वाहा
 Hail to the fourteen-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॑तुर्दश॒र्चेभ्यः॒ स्वाहा॑ ॥
+चतुर्दशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

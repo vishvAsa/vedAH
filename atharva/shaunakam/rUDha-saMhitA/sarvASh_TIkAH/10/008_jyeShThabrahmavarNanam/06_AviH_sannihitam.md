@@ -18,10 +18,10 @@ all, \[there is\] established what stirs, what breathes.
 Though manifest, it lies concealed in the vast place they call the old: Therein is firmly stationed all the moving, breathing universe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒विः सन्निहि॑तं॒ गुहा॒ जर॒न्नाम॑ म॒हत्प॒दम्।  
-तत्रे॒दं सर्व॒मार्पि॑त॒मेज॑त्प्रा॒णत्प्रति॑ष्ठितम् ॥
+आविः᳓ स᳓न् नि᳓हितं गु᳓हा ज᳓रन् ना᳓म मह᳓त् पद᳓म् ।  
+त᳓त्रेदं᳓ स᳓र्वम् आ᳓र्पितम् ए᳓जत् प्राण᳓त् प्र᳓तिष्ठितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

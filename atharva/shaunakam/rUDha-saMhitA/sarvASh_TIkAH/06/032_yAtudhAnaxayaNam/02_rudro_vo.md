@@ -27,10 +27,10 @@ ibidem, liv. 510 ff. Cf. also note to xviii. 3. 40.⌋
 Let Rudra break your necks, O ye Pisachas, and split your ribs asunder, Yatudhanas! Your herb of universal power with Yama hath allied itself.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒द्रो वो॑ ग्री॒वा अश॑रैत्पिशाचाः पृ॑ष्टीर्वोऽपि॑ शृणातु यातुधानाः।  
-वी॒रुद्वो॑ वि॒श्वतो॑वीर्या य॒मेन॒ सम॑जीगमत् ॥
+रुद्रो᳓ वो ग्रीवा᳓ अ᳓शरैत् पिशाचाः पृष्टी᳓र् वो᳓ ऽपि शृणातु यातुधानाः ।  
+वीरु᳓द् वो विश्व᳓तोवीर्या यमे᳓न स᳓म् अजीगमत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

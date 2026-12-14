@@ -21,10 +21,10 @@ He explains *nivāśās* as *nīcīnaṁ vāśyamānā ābhāṣyamāṇāḥ*.
 Attack them, both of you; bear off their vital breath O Nyar- budi. Let mingled shouts and echoing cries of woe amid our foemen show where thou, O Arbudi, hast pierced
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ गृ॑ह्णीतं॒ सं बृ॑हतं प्राणापा॒नान्न्य॑र्बुदे।  
-नि॑वा॒शा घोषाः॒ सं य॑न्त्व॒मित्रे॑षु समी॒क्षय॑न्रदि॒ते अ॑र्बुदे॒ तव॑ ॥
+आ᳓ गृह्णीतं सं᳓ बृहतं प्रानापाना᳓न् न्यर्बुदे ।  
+निवाशा᳓ घो᳓षाः सं᳓ यन्त्व् अमि᳓त्रेषु समीक्ष᳓यन् रदिते᳓ अर्बुदे त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

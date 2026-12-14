@@ -29,10 +29,10 @@ see above, p. 739, ¶'s 4, 5, 7.⌋
 May we be happy with abundant riches. We from this place have banished the Gandharva. The God is gone to the remotest region, and we have come where men prolong existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रा॒या व॒यंसु॒मन॑सः स्या॒मोदि॒तो ग॑न्ध॒र्वमावी॑वृताम्।  
-अग॒न्त्स दे॒वः प॑र॒मंस॒धस्थ॒मग॑न्म॒ यत्र॑ प्रति॒रन्त॒ आयुः॑ ॥
+राया᳓ वयं᳓ सुम᳓नसः स्यामो᳓द् इतो᳓ गन्धर्व᳓म् आ᳓वीवृताम ।  
+अ᳓गन्त् स᳓ देवः᳓ परमं᳓ सध᳓स्थम् अ᳓गन्म य᳓त्र प्रतिर᳓न्त आ᳓युः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

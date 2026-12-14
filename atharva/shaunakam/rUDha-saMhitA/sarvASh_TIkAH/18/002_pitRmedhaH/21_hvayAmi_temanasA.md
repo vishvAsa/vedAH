@@ -22,10 +22,10 @@ The Anukr. does not heed the redundant syllable in **b**.
 Hither I call thy spirit with my spirit. Come thou; delighted, to these dwelling-places. Unite thee with the Fathers and with Yama: strong and delicious be the winds that fan thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह्वया॑मि ते॒मन॑सा॒ मन॑ इ॒हेमान्गृ॒हाँ उप॑ जुजुषा॒ण एहि॑।  
-सं ग॑च्छस्व पि॒तृभिः॒ सं य॒मेन॑स्यो॒नास्त्वा॒ वाता॒ उप॑ वान्तु श॒ग्माः ॥
+ह्व᳓यामि ते म᳓नसा म᳓न इहे᳓मा᳓न् गृहा᳓म् उ᳓प जुजुषाण᳓ ए᳓हि ।  
+सं᳓ गछस्व पितृ᳓भिः सं᳓ यमे᳓न स्योना᳓स् त्वा वा᳓ता उ᳓प वान्तु शग्माः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

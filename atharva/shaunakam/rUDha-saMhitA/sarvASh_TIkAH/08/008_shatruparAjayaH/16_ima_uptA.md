@@ -22,10 +22,10 @@ p. 585), "hammer."⌋
 Here spread are snares of Death wherefrom thou, once within them, ne'er art freed: Full many a thousand of the host yonder this horn shall smite and slay.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒म उ॒प्ता मृ॑त्युपा॒शा याना॒क्रम्य॒ न मु॒च्यसे॑।  
-अ॒मुष्या॑ हन्तु॒ सेना॑या इ॒दं कूटं॑ सहस्र॒शः ॥
+इम᳓ उप्ता᳓ मृत्युपाशा᳓ या᳓न् आक्र᳓म्य न᳓ मुच्य᳓से ।  
+अमु᳓ष्या हन्तु से᳓नाया इदं᳓ कू᳓तं सहस्रशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

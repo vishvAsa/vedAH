@@ -20,10 +20,10 @@ reads *senām* in **c**.
 Rise both of you: begin your work with fettering and binding. fast, Assail, both of you, Arbudi, the armies of our enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठत॒मा र॑भेथामादानसंदा॒नाभ्या॑म्।  
-अ॒मित्रा॑णां॒ सेना॑ अ॒भि ध॑त्तमर्बुदे ॥
+उ᳓त् तिष्ठतम् आ᳓ रभेताम् आदानसंदाना᳓भ्याम् ।  
+अमि᳓त्राणां से᳓ना अभि᳓ धत्तम् अर्बुदे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

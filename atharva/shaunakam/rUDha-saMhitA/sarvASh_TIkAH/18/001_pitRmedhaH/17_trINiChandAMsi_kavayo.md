@@ -26,10 +26,10 @@ p. 828.⌋
 Three hymns the Sages have disposed in order, the many-formed, the fair, the all-beholding. These in one single world are placed and settled--the growing plants, the breezes, and the waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीणि॒छन्दां॑सि क॒वयो॒ वि ये॑तिरे पुरु॒रूपं॑ दर्श॒तं वि॒श्वच॑क्षणम्।  
-आपो॒ वाता॒ओष॑धय॒स्तान्येक॑स्मि॒न्भुव॑न॒ आर्पि॑तानि ॥
+त्री᳓णि छ᳓न्दांसि कव᳓यो वि᳓ येतिरे पुरुरू᳓पं दर्शतं᳓ विश्व᳓चक्षणम् ।  
+आ᳓पो वा᳓ता ओ᳓षधयस् ता᳓न्य् ए᳓कस्मिन् भु᳓वन आ᳓र्पितानि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

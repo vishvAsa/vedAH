@@ -22,10 +22,10 @@ bhūṣati* as = *vyāpnoti*. Some mss., as usual, retain the *ḥ* of
 That far-spread thunder, sent from thee, which cometh on all this world, a high celestial signal Strike not, O God, our growing corn with lightning, not kill it with the burning rays of Surya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ पृ॒थु स्त॑नयि॒त्नुर्य ऋ॒ष्वो दैवः॑ के॒तुर्विश्व॑मा॒भूष॑ती॒दम्।  
-मा नो॑ वधीर्वि॒द्युता॑ देव स॒स्यं मोत व॑धी र॒श्मिभिः॒ सूर्य॑स्य ॥
+य᳓स् ते पृथु᳓ स्तनयित्नु᳓र् य᳓ ऋष्वो᳓ दै᳓वः केतु᳓र् वि᳓श्वम् आभू᳓षतीद᳓म् ।  
+मा᳓ नो वधीर् विद्यु᳓ता देव सस्यं᳓ मो᳓त᳓ वधी रश्मि᳓भिः सू᳓र्यस्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

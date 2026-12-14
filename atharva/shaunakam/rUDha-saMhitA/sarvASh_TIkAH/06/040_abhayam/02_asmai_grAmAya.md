@@ -21,10 +21,10 @@ has *madhye ca viṣāṁ sukṛte syāma*. The comm. reads *aśatrus* in **c**.
 May the Four Quarters give this hamlet power: Savitar favour us and make us happy! May Indra make us free from foes and danger: may wrath of Kings be turned to other places.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै ग्रामा॑य प्र॒दिश॒श्चत॑स्र॒ ऊर्जं॑ सुभू॒तं स्व॒स्ति स॑वि॒ता नः॑ कृणोतु।  
-अ॑श॒त्र्विन्द्रो॒ अभ॑यं नः कृणोत्व॒न्यत्र॒ राज्ञा॑म॒भि या॑तु म॒न्युः ॥
+अस्मै᳓ ग्रा᳓माय प्रदि᳓शश् च᳓तस्र ऊ᳓र्जं सुभूतं᳓ स्वस्ति᳓ सविता᳓ नः कृणोतु ।  
+अशत्र्व् इ᳓न्द्रो अ᳓भयं नः कृणोत्व् अन्य᳓त्र रा᳓ज्ञाम् अभि᳓ यातु मन्युः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

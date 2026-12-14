@@ -16,9 +16,9 @@ title = "०२ रुजन्परिरुजन्मृणन्प्र�
 Breaking, breaking down, crushing, crushing to pieces,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒जन्प॑रिरु॒जन्मृ॒णन्प्र॑मृ॒णन् ॥
+रुज᳓न् परिरुज᳓न् मृण᳓न् प्रमृण᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

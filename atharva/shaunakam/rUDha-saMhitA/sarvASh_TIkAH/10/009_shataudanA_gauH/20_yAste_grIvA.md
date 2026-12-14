@@ -19,10 +19,10 @@ The Anukr. does not notice the lacking syllable in **a**.
 Let neck and nape and shoulder-joints, thy ribs and inter-costal parts, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॑ ग्री॒वा ये स्क॒न्धा याः पृ॒ष्टीर्याश्च॒ पर्श॑वः।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+या᳓स् ते ग्रीवा᳓ ये᳓ स्कन्धा᳓ याः᳓ पृष्टी᳓र् या᳓श् च प᳓र्शवः ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

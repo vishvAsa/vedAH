@@ -21,10 +21,10 @@ The *āindrāgna* and *pāvamāna* are explained by the comm. as two
 Within the Residue, like babes unborn, the parts of sacrifice, Aindragne Pavamana lie. Mahanamni, Mahavrata.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐ॒न्द्रा॒ग्नं पा॑वमा॒नं म॒हाना॑म्नीर्महाव्र॒तम्।  
-उच्छि॑ष्टे य॒ज्ञस्याङ्गा॑न्य॒न्तर्गर्भ॑ इव मा॒तरि॑ ॥
+ऐन्द्राग्नं᳓ पावमानं᳓ महा᳓नाम्नीर् महाव्रत᳓म् ।  
+उ᳓च्छिष्टे यज्ञ᳓स्या᳓ङ्गान्य् अन्त᳓र् ग᳓र्भ इव मात᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

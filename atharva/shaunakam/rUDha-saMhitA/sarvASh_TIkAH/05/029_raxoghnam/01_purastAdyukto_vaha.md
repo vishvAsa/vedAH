@@ -24,10 +24,10 @@ ceremonies.
 Made ready in the east drive forth, take notice of what is hap- pening here, omniscient Agni! Thou bringest medicine and healest sickness: through thee may we win horses, kine, and people.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒रस्ता॑द्यु॒क्तो व॑ह जातवे॒दोऽग्ने॑ वि॒द्धि क्रि॒यमा॑णं॒ यथे॒दम्।  
-त्वं भि॒षग्भे॑ष॒जस्या॑सि क॒र्ता त्वया॒ गामश्वं॒ पुरु॑षं सनेम ॥
+पुर᳓स्ताद् युक्तो᳓ वह जातवेदो᳓ ऽग्ने विद्धि᳓ क्रिय᳓माणम् य᳓थेद᳓म् ।  
+त्वं᳓ भिष᳓ग् भेषज᳓स्यासि कर्ता᳓ त्व᳓या गा᳓म् अ᳓श्वं पु᳓रुषं सनेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

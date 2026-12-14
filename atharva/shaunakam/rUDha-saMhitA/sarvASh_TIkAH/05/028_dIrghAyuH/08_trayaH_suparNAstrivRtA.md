@@ -22,10 +22,10 @@ syllable *om* is intended.
 When with the three-stringed charm came three strong eagles, sharing the Sacred Syllable and mighty, With immortality they drove off Mrityu, obscuring and conceal- ing all distresses.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रयः॑ सुप॒र्णास्त्रि॒वृता॒ यदाय॑न्नेकाक्ष॒रम॑भिसं॒भूय॑ श॒क्राः।  
-प्रत्यौ॑हन्मृ॒त्युम॒मृते॑न सा॒कम॑न्त॒र्दधा॑ना दुरि॒तानि॒ विश्वा॑ ॥
+त्र᳓यः सुपर्णा᳓स् त्रिवृ᳓ता य᳓द् आ᳓यन्न् एकाक्षर᳓म् अभिसंभू᳓य शक्राः᳓ ।  
+प्र᳓त्य् औहन् मृत्यु᳓म् अमृ᳓तेन साक᳓म् अन्तर्द᳓धाना दुरिता᳓नि वि᳓श्वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

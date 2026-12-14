@@ -53,10 +53,10 @@ Those three times seven who go about bearing all forms,
 may the lord of speech place their strength of bodies in me today.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त्रि॑ष॒प्ताः प॑रि॒यन्ति॒ विश्वा॑ रू॒पाणि॒ बिभ्र॑तः।  
-वा॒चस्पति॒र्बला॒ तेषां॑ त॒न्वो॑ अ॒द्य द॑धातु मे ॥
+ये᳓ त्रिषप्ताः᳓ परिय᳓न्ति वि᳓श्वा रूपा᳓णि बि᳓भ्रतः ।  
+वाच᳓स् प᳓तिर् ब᳓ला ते᳓षां तन्वो᳙ अद्य᳓ दधातु मे ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

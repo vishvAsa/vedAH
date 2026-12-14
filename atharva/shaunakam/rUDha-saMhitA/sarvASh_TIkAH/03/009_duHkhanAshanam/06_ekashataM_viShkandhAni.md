@@ -27,10 +27,10 @@ different connection, as MB. ii. 8. 4 **b**. The comment on Prāt. ii.
 One and one hundred over earth are the Vishkandhas spread abroad. Before these have they fetched thee forth. Vishkandha quelling Amulet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑शतं॒ विष्क॑न्धानि॒ विष्ठि॑ता पृथि॒वीमनु॑।  
-तेषां॒ त्वामग्र॒ उज्ज॑हरुर्म॒णिं वि॑ष्कन्ध॒दूष॑णम् ॥
+ए᳓कशतं वि᳓ष्कन्धानि वि᳓ष्ठिता पृथिवी᳓म् अ᳓नु ।  
+ते᳓षां त्वा᳓म् अ᳓ग्रे उ᳓ज् जहरुर् मणिं᳓ विष्कन्धदू᳓षणम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

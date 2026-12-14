@@ -25,10 +25,10 @@ comm. to vii. 55 declares the latter to be intended.
 Thy many ways on which the people travel, the road for car and wain to journey over, Thereon meet both the good and bad, that pathway may we attain without a foe or robber. With all things gracious bless thou us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॒ पन्था॑नो ब॒हवो॑ ज॒नाय॑ना॒ रथ॑स्य॒ वर्त्मान॑सश्च॒ यात॑वे।  
-यैः सं॒चर॑न्त्यु॒भये॑ भद्रपा॒पास्तं पन्था॑नं जयेमानमि॒त्रम॑तस्क॒रं यच्छि॒वं तेन॑ नो मृड ॥
+ये᳓ ते प᳓न्थानो बह᳓वो जना᳓यना र᳓थस्य व᳓र्त्मा᳓नसश् च या᳓तवे ।  
+यैः᳓ संच᳓रन्त्य् उभ᳓ये भद्रपापा᳓स् तं᳓ प᳓न्थानं जयेमानमित्र᳓म् अतस्करं᳓ य᳓च् छिवं᳓ ते᳓न नो मृड ॥
 </details>
 
 <details><summary>पदपाठः</summary>

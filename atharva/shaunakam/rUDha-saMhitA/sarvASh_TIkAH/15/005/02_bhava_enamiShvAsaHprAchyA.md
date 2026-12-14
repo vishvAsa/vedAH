@@ -15,9 +15,9 @@ eastern quarter; not śarva, not Bhava, not Īśāna ('the lord')
 Bhava the Archer, a deliverer, delivers him from the intermediate space of the eastern region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भव॑ एनमिष्वा॒सःप्राच्या॑ दि॒शो अ॑न्तर्दे॒शाद॑नुष्ठा॒तानु॑ तिष्ठति नैनं॑ श॒र्वो नभ॒वो नेशा॑नः ॥
+भ᳓व एनम् इष्वासः᳓ प्रा᳓च्या दिशो᳓ अन्तर्देशा᳓द् अनुष्ठाता᳓नु तिष्ठति । नै᳓नं शर्वो᳓ न᳓ भवो᳓ ने᳓शानो ॥
 </details>
 
 <details><summary>पदपाठः</summary>

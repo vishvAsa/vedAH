@@ -19,10 +19,10 @@ sarvān*.
 This word of ours to Day and Night, and to the Sun and Moon we speak, All the Adityas we address: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑होरा॒त्रे इ॒दं ब्रू॑मः सूर्याचन्द्र॒मसा॑वु॒भा।  
-विश्वा॑नादि॒त्यान्ब्रू॑म॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+अहोरात्रे᳓ इदं᳓ ब्रूमः सूर्याचन्द्रम᳓साव् उभा᳓ ।  
+वि᳓श्वान् आदित्या᳓न् ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

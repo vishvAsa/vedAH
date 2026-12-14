@@ -28,10 +28,10 @@ idám práti paprathe*.
 He hath directed all things; he sends forth the Seasons in his might, furthering sacrifice's power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स विश्वा॒ प्रति॑ चाक्लृप ऋ॒तूंरुत्सृ॑जते व॒शी।  
-य॒ज्ञस्य॒ वय॑ उत्ति॒रन् ॥
+स᳓ वि᳓श्वा प्र᳓ति चाक्ळ्प ऋतूं᳓र् उ᳓त् सृजते वशी᳓ ।  
+यज्ञ᳓स्य व᳓य उत्तिर᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

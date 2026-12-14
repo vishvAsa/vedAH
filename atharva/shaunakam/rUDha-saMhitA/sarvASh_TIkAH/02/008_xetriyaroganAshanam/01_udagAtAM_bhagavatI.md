@@ -37,10 +37,10 @@ l.c., p. 337.⌋
 Twin Stars of happy omen, named Releasers, have gone up. May they Loose, of inherited disease, the uppermost and lowest bond.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑गातां॒ भग॑वती वि॒चृतौ॒ नाम॒ तार॑के।  
-वि क्षे॑त्रि॒यस्य॑ मुञ्चतामध॒मं पाश॑मुत्त॒मम् ॥
+उ᳓द् अगातां भ᳓गवती विचृ᳓तौ ना᳓म ता᳓रके ।  
+वि᳓ क्षेत्रिय᳓स्य मुञ्चताम् अधमं᳓ पा᳓शम् उत्तम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

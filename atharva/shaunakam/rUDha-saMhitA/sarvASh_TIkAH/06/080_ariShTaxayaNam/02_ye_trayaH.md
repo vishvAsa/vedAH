@@ -26,10 +26,10 @@ the deficiency of a syllable in **a**.
 The three, the Kalakanjas, set aloft in heaven as they were Gods All these I call to be our help and keep this man secure from harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त्रयः॑ कालका॒ञ्जा दि॒वि दे॒वा इ॑व श्रि॒ताः।  
-तान्सर्वा॑नह्व ऊ॒तये॒ऽस्मा अ॑रि॒ष्टता॑तये ॥
+ये᳓ त्र᳓यः कालकाञ्जा᳓ दिवि᳓ देवा᳓ इव श्रिताः᳓ ।  
+ता᳓न्त् स᳓र्वान् अह्व ऊत᳓ये ऽस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

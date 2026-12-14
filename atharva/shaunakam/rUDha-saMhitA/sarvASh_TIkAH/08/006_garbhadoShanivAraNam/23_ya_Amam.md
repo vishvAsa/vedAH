@@ -21,10 +21,10 @@ Ppp. combines at the beginning *yā ”mam*, and has in place of our **d**
 Those who eat flesh uncooked, and those who eat the bleeding flesh of men, Feeders on babes unborn, long-haired, far from this place we banish these.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॒मं मां॒समदन्ति॒ पौरु॑षेयं च॒ ये क्र॒विः।  
-गर्भा॒न्खाद॑न्ति केश॒वास्तानि॒तो ना॑शयामसि ॥
+य᳓ आमं᳓ मा᳓म्सम् अदन्ति पौ᳓रुषेयं च ये᳓ क्रविः᳓ ।  
+ग᳓र्भान् खा᳓दन्ति केशवा᳓स् ता᳓न् इतो᳓ नाशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ Ppp. omits *tava pṛthivī*, thus rectifying the meter; and it has for
 Thine the four regions, thine are earth and heaven, thine, Mighty One, this firmament between them; Thine everything with soul and breath here on the surface of the land.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तव॒ चत॑स्रः प्र॒दिश॒स्तव॒ द्यौस्तव॑ पृथि॒वी तवे॒दमु॑ग्रो॒र्व१॒॑न्तरि॑क्षम्।  
-तवे॒दं सर्व॑मात्म॒न्वद्यत्प्रा॒णत्पृ॑थि॒वीमनु॑ ॥
+त᳓व च᳓तस्रः प्रदि᳓शस् त᳓व द्यौ᳓स् त᳓व पृथिवी᳓ त᳓वेद᳓म् उग्रोर्व् अ᳙न्त᳓रिक्षम् ।  
+त᳓वेदं᳓ स᳓र्वम् आत्मन्व᳓द् य᳓त् प्राण᳓त् पृथिवी᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

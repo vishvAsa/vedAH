@@ -28,10 +28,10 @@ either wind or soma.
 Let the Gods purify me, let men purify me with a prayer. Cleanse me all creatures that exist! may Pavamana make me pure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒नन्तु॑ मा देवज॒नाः पु॒नन्तु॒ मन॑वो धि॒या।  
-पु॒नन्तु॒ विश्वा॑ भू॒तानि॒ पव॑मानः पुनातु मा ॥
+पुन᳓न्तु मा देवजनाः᳓ पुन᳓न्तु म᳓नवो धिया᳓ ।  
+पुन᳓न्तु वि᳓श्वा भूता᳓नि प᳓वमानः पुनातु मा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

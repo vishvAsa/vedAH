@@ -28,10 +28,10 @@ Henry renders *upa-śikṣ* by "pay homage," and emends *pitaras* to
 In concord may Prajapati's two daughters, Gathering and As- sembly, both protect me. May every man I meet respect and aid me. Fair be my words, O Fathers, at the meetings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒भा च॑ मा॒ समि॑तिश्चावतां प्र॒जाप॑तेर्दुहि॒तरौ॑ संविदा॒ने।  
-येना॑ सं॒गच्छा॒ उप॑ मा॒ स शि॑क्षा॒च्चारु॑ वदानि पितरः॒ संग॑तेषु ॥
+सभा᳓ च मा स᳓मितिश् चावतां प्रजा᳓पतेर् दुहित᳓रौ संविदाने᳓ ।  
+ये᳓ना संग᳓छा उ᳓प मा स᳓ शिक्षाच् चा᳓रु वदानि पितरः सं᳓गतेषु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

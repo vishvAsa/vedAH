@@ -24,10 +24,10 @@ used in Kāuś. 41. 15 in a ceremony for good luck. Ppp. reads at the end
 To us, Vachaspati, may Earth be pleasant, pleasant our dwelling, pleasant be our couches. Even here may Prana be our friend: may Agni, O Parameshthin give thee life and splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाच॑स्पते पृथि॒वी नः॑ स्यो॒ना स्यो॒ना योनि॒स्तल्पा॑ नः सु॒शेवा॑।  
-इ॒हैव प्रा॒णः स॒ख्ये नो॑ अस्तु॒ तं त्वा॑ परमेष्ठि॒न्पर्य॒ग्निरायु॑षा॒ वर्च॑सा दधातु ॥
+वा᳓चस् पते पृथिवी᳓ नः स्योना᳓ स्योना᳓ यो᳓निस् त᳓ल्पा नः सुशे᳓वा ।  
+इहै᳓व᳓ प्राणः᳓ सख्ये᳓ नो अस्तु तं᳓ त्वा परमेष्ठिन् प᳓र्य् अग्नि᳓र् आ᳓युषा व᳓र्चसा दधातु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

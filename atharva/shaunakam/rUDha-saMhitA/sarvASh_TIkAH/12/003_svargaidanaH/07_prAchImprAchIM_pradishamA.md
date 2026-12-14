@@ -27,10 +27,10 @@ pakvaṣ pitryāyaṇ ‘ty* (*‘bhy?*) *āmayat*.
 Approach the eastern, yea: the eastern region, this is the sphere to which the faithful turn them, Your cooked oblation that in fire was offered, together, wife and husband, meet to guard it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राचीं॑प्राचीं प्र॒दिश॒मा र॑भेथामे॒तं लो॒कं श्र॒द्दधा॑नाः सचन्ते।  
-यद्वां॑ प॒क्वं परि॑विष्टम॒ग्नौ तस्य॒ गुप्त॑ये दंपती॒ सं श्र॑येथाम् ॥
+प्रा᳓चींप्राचीं प्रदि᳓शम् आ᳓ रभेथाम् एतं᳓ लोकं᳓ श्रद्द᳓धानाः सचन्ते ।  
+य᳓द् वां पक्वं᳓ प᳓रिविष्टम् अग्नौ᳓ त᳓स्य गु᳓प्तये दंपती सं᳓ श्रयेथाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -34,10 +34,10 @@ solely in virtue of the ⌊aggregate⌋ number of its syllables.
 Vashat to thee. O Pushan At this birth let Aryaman the Sage perform as Hotar-priest, As one who bears in season let this dame be ready to bring forth her child.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वष॑ट्ते पूषन्न॒स्मिन्त्सूता॑वर्य॒मा होता॑ कृणोतु वे॒धाः।  
-सिस्र॑तां॒ नार्यृ॒तप्र॑जाता॒ वि पर्वा॑णि जिहतां सूत॒वा उ॑ ॥
+व᳓षट् ते पूषन्न् अस्मि᳓न्त् सू᳓ताव् अर्यमा᳓ हो᳓ता कृणोतु वेधाः᳓ ।  
+सि᳓स्रतां ना᳓र्य् ऋत᳓प्रजाता वि᳓ प᳓र्वाणि जिहतां सूतवा᳓ उ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

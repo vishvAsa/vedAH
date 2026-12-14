@@ -27,10 +27,10 @@ correct *kam* to *kám*.⌋
 Saying thy prayer for cheerfulness, children, prosperity, and wealth, Devoted to thy husband, gird thyself for immortality.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒शास॑मानासौमन॒सं प्र॒जां सौभा॑ग्यं र॒यिम्।  
-पत्यु॒रनु॑व्रता भू॒त्वा संन॑ह्यस्वा॒मृता॑य॒ कम् ॥
+आशा᳓साना सौमनसं᳓ प्रजां᳓ सौ᳓भाग्यं रयि᳓म् ।  
+प᳓त्युर् अ᳓नुव्रता भूत्वा᳓ सं᳓ नह्यस्वामृ᳓ताय क᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

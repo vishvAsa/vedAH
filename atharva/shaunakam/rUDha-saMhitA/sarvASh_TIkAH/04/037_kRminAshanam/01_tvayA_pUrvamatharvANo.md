@@ -19,10 +19,10 @@ The comm. explains that one or other of the specified plants, the
 With thee, O Plant, in olden time Atharvans smote and slew the fiends. Kasyapa smote with thee, with thee did Kanava and Agastya smite.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वया॒ पूर्व॒मथ॑र्वाणो ज॒घ्नू रक्षां॑स्योषधे।  
-त्वया॑ जघान क॒श्यप॒स्त्वया॒ कण्वो॑ अ॒गस्त्यः॑ ॥
+त्व᳓या पू᳓र्वम् अ᳓थर्वाणो जघ्नू᳓ र᳓क्षांस्य् ओषधे ।  
+त्व᳓या जघान कश्य᳓पस् त्व᳓या क᳓ण्वो अग᳓स्त्यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

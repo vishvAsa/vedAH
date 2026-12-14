@@ -29,10 +29,10 @@ note to xv. 5. 7.⌋
 All sylvan beasts of thine that love the woodlands, man-eaters,. forest-haunting, lions, tigers, Hyena, wolf, Misfortune, evil spirit, drive from us, chase the demons to a distance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त॑ आर॒ण्याः प॒शवो॑ मृ॒गा वने॑ हि॒ताः सिं॒हा व्या॒घ्राः पु॑रु॒षाद॒श्चर॑न्ति।  
-उ॒लं वृकं॑ पृथिवि दु॒च्छुना॑मि॒त ऋ॒क्षीकां॒ रक्षो॒ अप॑ बाधया॒स्मत् ॥
+ये᳓ त आरण्याः᳓ पश᳓वो मृगा᳓ व᳓ने हिताः᳓ सिंहा᳓ व्याघ्राः᳓ पुरुषा᳓दश् च᳓रन्ति ।  
+उलं᳓ वृ᳓कं पृथिवि दुछु᳓नाम् इत᳓ ऋक्षी᳓कां र᳓क्षो अ᳓प बाधयास्म᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

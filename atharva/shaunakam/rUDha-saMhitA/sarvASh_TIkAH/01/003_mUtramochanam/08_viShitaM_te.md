@@ -18,10 +18,10 @@ Ppp. gives, for **b**, *samudrasyo 'tadhir eva.*
 Now hath the portal been unclosed as, of the sea that holds the flood: Thus let, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विषि॑तं ते वस्तिबि॒लं स॑मु॒द्रस्यो॑द॒धेरि॑व।  
-ए॒वा ते॒ मूत्रं॑ मुच्यतां ब॒हिर्बालिति॑ सर्व॒कम् ॥
+वि᳓षितं ते वस्तिबिलं᳓ समुद्र᳓स्योदधे᳓र् इव ।  
+एवा᳓ ते मू᳓त्रं मुच्यतां बहि᳓र् बा᳓ल् इ᳓ति सर्वक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

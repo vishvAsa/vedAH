@@ -19,10 +19,10 @@ title = "०९ वरणेन प्रव्यथिता"
 Affrighted by the Varana let my rivals near akin to me Pass to the region void of light: to deepest darkness let them go.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॑र॒णेन॒ प्रव्य॑थिता॒ भ्रातृ॑व्या मे॒ सब॑न्धवः।  
-अ॒सूर्तं॒ रजो॒ अप्य॑गु॒स्ते य॑न्त्वध॒मं तमः॑ ॥
+वरणे᳓न प्र᳓व्यथिता भ्रा᳓तृव्या मे स᳓बन्धवः ।  
+असू᳓र्तं र᳓जो अ᳓प्य् अगुस् ते᳓ यन्त्व् अधमं᳓ त᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

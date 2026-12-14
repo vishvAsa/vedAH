@@ -8,10 +8,10 @@ title = "१६ यः कुमारी"
 Quem macrum factum puella flava pinguisque capiat sicut pollicem ex olei cado fossorem ilium extrahat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कु॑मा॒री पि॑ङ्गलि॒का वस॑न्तं पीव॒री ल॑भेत्।  
-तैल॑कुण्ड॒मिमा॑ङ्गु॒ष्ठं रोद॑न्तं शुद॒मुद्ध॑रेत् ॥
+यः᳓ कुमारी᳓ पिङ्गलिका᳓ व᳓सन्तं पीवरी᳓ लभेत् ।  
+तै᳓लकुण्दमि᳓माङ्गुष्ठं᳓ रो᳓दन्तं शुदम् उ᳓द्धरेत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

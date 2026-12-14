@@ -25,10 +25,10 @@ having something about it that resembles or suggests eyes. Ppp. reads
 It sees in front, it sees behind, it sees afar away, it sees The sky, the firmament, and earth: all this, O Goddess, it beholds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ प॑श्यति॒ प्रति॑ पश्यति॒ परा॑ पश्यति॒ पश्य॑ति।  
-दिव॑म॒न्तरि॑क्ष॒माद्भूमिं॒ सर्वं॒ तद्दे॑वि पश्यति ॥
+आ᳓ पश्यति प्र᳓ति पश्यति प᳓रा पश्यति प᳓श्यति ।  
+दि᳓वम् अन्त᳓रिक्षम् आ᳓द् भू᳓मिं स᳓र्वं त᳓द् देवि पश्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

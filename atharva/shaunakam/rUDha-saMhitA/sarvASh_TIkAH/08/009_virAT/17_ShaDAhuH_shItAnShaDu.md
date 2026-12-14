@@ -25,10 +25,10 @@ In **d** the construction of the two nouns is reversible.
 They call the cold months six, and six the hot ones. Which, tell us, of the seasons is redundant? Seven sages, eagles, have sat down together: seven metres match the seven Consecrations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-षडा॑हुः शी॒तान्षडु॑ मा॒स उ॒ष्णानृ॒तुं नो॒ ब्रूत॑ यत॒मोऽति॑रिक्तः।  
-स॒प्त सु॑प॒र्णाः क॒वयो॒ नि षे॑दुः स॒प्त च्छन्दां॒स्यनु॑ स॒प्त दी॒क्षाः ॥
+ष᳓ड् आहुः शीता᳓न् ष᳓ड् उ मास᳓ उष्णा᳓न् ऋतुं᳓ नो ब्रू᳓त यतमो᳓ ऽतिरिक्तः ।  
+सप्त᳓ सुपर्णाः᳓ कव᳓यो नि᳓ षेदुः सप्त᳓ छ᳓न्दांस्य् अ᳓नु सप्त᳓ दीक्षाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

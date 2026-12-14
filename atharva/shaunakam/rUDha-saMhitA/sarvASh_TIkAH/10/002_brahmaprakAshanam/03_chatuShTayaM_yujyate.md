@@ -20,10 +20,10 @@ Ppp. reads *saṁhatantaṁ* in **a**, and *sudhṛtam* in **d**.
 A fourfold frame is fixt with ends connected, and up above the knees a yielding belly. The hips and thighs, who was their generator, those props where- by the trunk grew firmly stablished?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चतु॑ष्टयं युज्यते॒ संहि॑तान्तं॒ जानु॑भ्यामू॒र्ध्वं शि॑थि॒रं कब॑न्धम्।  
-श्रोणी॒ यदू॒रू क उ॒ तज्ज॑जान॒ याभ्यां॒ कुसि॑न्धं॒ सुदृ॑ढं ब॒भूव॑ ॥
+च᳓तुष्टयं युजते सं᳓हितान्तं जा᳓नुभ्याम् ऊर्ध्वं᳓ शिथिरं᳓ क᳓बन्धम् ।  
+श्रो᳓णी य᳓द् ऊरू᳓ क᳓ उ त᳓ज् जजान या᳓भ्यां कु᳓सिन्धं सु᳓दृढं बभू᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ below as vi. 100. 3 **b**; and cf. vii. 46. 1 **b**.
 Aryaman is thy grandsire, Night thy mother, and the Cloud thy sire. Thy name is called Silachi. Thou, thyself, art sister of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रात्री॑ मा॒ता नभः॑ पि॒तार्य॒मा ते॑ पिताम॒हः।  
-सि॑ला॒ची नाम॒ वा अ॑सि॒ सा दे॒वाना॑मसि॒ स्वसा॑ ॥
+रा᳓त्री माता᳓ न᳓भः पिता᳓र्यमा᳓ ते पितामहः᳓ ।  
+सिलाची᳓ ना᳓म वा᳓ असि सा᳓ देवा᳓नाम् असि स्व᳓सा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

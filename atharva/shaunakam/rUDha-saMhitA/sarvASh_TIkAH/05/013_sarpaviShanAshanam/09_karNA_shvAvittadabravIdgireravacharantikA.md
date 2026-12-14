@@ -22,10 +22,10 @@ cf. iv. 37. 10 and xiv. 2. 63.⌋
 Dwelling beside the mountain's slope, the quick-eared porcupine exclaimed: Of all these she-snakes homed in earth the poison is most powerless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒र्णा श्वा॒वित्तद॑ब्रवीद्गि॒रेर॑वचरन्ति॒का।  
-याः काश्चे॒माः ख॑नि॒त्रिमा॒स्तासा॑मर॒सत॑मं वि॒षम् ॥
+कर्णा᳓ श्वावि᳓त् त᳓द् अब्रवीद् गिरे᳓र् अवचरन्तिका᳓ ।  
+याः᳓ का᳓श् चेमाः᳓ खनित्रि᳓मास् ता᳓साम् अरस᳓तमं विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

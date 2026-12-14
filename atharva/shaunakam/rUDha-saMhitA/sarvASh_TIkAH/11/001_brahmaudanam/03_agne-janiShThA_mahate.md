@@ -21,10 +21,10 @@ Ppp. reads *paktaye* in **b**, combines *saptarṣ-* in **c**, and has in
 Thou, Agni, wart produced for mighty valour, to cook Brahmau- dana, O Jatavedas. Seven Rishis, makers of the world, begat thee, Grant to this woman wealth with store of heroes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्नेऽज॑निष्ठा मह॒ते वी॒र्या᳡य ब्रह्मौद॒नाय॒ पक्त॑वे जातवेदः।  
-स॑प्तऋ॒षयो॑ भूत॒कृत॒स्ते त्वा॑जीजनन्न॒स्यै र॒यिं सर्व॑वीरं॒ नि य॑च्छ ॥
+अ᳓ग्ने᳓ ऽजनिष्ठा महते᳓ वीर्या᳙य ब्रह्मौदना᳓य प᳓क्तवे जातवेदः ।  
+सप्तऋष᳓यो भूतकृ᳓तस् ते᳓ त्वाजीजनन्न् अस्यै᳓ रयिं᳓ स᳓र्ववीरं नि᳓ यछ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

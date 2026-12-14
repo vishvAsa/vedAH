@@ -22,10 +22,10 @@ refers to the flesh-eating Agni.
 Pierce through the Yatudhana's skin, O Agni; let the destroying dart with fire consume him. Rend his joints, Jatavedas! let the eater of raw flesh, seeking flesh, tear and destroy him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ त्वचं॑ यातु॒धान॑स्य भिन्धि हिं॒स्राशनि॒र्हर॑सा हन्त्वेनम्।  
-प्र पर्वा॑णि जातवेदः शृणीहि क्र॒व्यात्क्र॑वि॒ष्णुर्वि चि॑नोत्वेनम् ॥
+अ᳓ग्ने त्व᳓चं यातुधा᳓नस्य भिन्धि हिंस्रा᳓श᳓निर् ह᳓रसा हन्त्व् एनम् ।  
+प्र᳓ प᳓र्वाणि जातवेदः शृणीहि क्रव्या᳓त् क्रविष्णु᳓र् वि᳓ चिनोत्व् एनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -27,10 +27,10 @@ give *áva॰sṛṣṭā* instead of *-ṭāḥ* in **d**. The comm. adds the
 Compassed am I with prayer, my shield and armour; compassed with Kasyapa's bright light and splendour. Let not shafts reach me shot from heaven against me, nor those sent forth by men for my destruction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑वृतो॒ब्रह्म॑णा॒ वर्म॑णा॒हं क॑श्यपस्य॒ ज्योति॑षा॒ वर्च॑सा च।  
-मा मा॒प्राप॒न्निष॑वो॒ दैव्या॒ या मा मानु॑षी॒रव॑सृष्टाः व॒धाय॑ ॥
+प᳓रिवृतो ब्र᳓ह्मणा व᳓र्मणाह᳓म् कश्य᳓पस्य ज्यो᳓तिषा व᳓र्चसा च ।  
+मा᳓ मा प्रा᳓पन्न् इ᳓षवो दै᳓व्या या᳓ मा᳓ मा᳓नुषीर् अ᳓वसृष्टाः वधा᳓य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

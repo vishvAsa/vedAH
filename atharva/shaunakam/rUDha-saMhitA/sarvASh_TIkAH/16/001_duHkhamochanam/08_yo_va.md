@@ -17,9 +17,9 @@ is terrible, this is that.
 Your Agni who entered into the waters, even he here is that very dread of yours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो व॑ आपो॒ऽग्निरा॑वि॒वेश॒ स ए॒ष यद्वो॑ घो॒रं तदे॒तत् ॥
+यो᳓ व आपो ऽग्नि᳓र् आविवे᳓श स᳓ एष᳓ य᳓द् वो घोरं᳓ त᳓द् एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

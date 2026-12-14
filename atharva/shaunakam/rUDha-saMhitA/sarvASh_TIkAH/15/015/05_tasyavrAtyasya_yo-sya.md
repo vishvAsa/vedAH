@@ -20,10 +20,10 @@ necessary correction to *abhyù-*; ⌊and so SPP.⌋.
 His third vital breath, called Approached, is that Moon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ तृ॒तीयः॑ प्रा॒णो॒३॒॑ऽभ्यू॑ढो॒ नामा॒सौ स च॒न्द्रमाः॑॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य तृती᳓यः प्राणो᳙३ ऽभ्यू᳙ढो ना᳓मासौ᳓ स᳓ चन्द्र᳓माः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -30,10 +30,10 @@ ed., correct *nadyò3* to *nadyà1ḥ*.⌋
 With mead I mingle flowing streams: the hills and mountains shall be mead. Parushni and Sipala mead. May it be well with mouth and heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मध्वा॑ पृञ्चे न॒द्यः१॒॑ पर्व॑ता गि॒रयो॒ मधु॑।  
-मधु॒ परु॑ष्णी॒ शीपा॑ला॒ शमा॒स्ने अ॑स्तु॒ शं हृ॒दे ॥
+म᳓ध्वा पृञ्चे नद्य᳙१ः प᳓र्वता गिर᳓यो म᳓धु ।  
+म᳓धु प᳓रुष्णी शी᳓पाला श᳓म् आस्ने᳓ अस्तु शं᳓ हृदे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

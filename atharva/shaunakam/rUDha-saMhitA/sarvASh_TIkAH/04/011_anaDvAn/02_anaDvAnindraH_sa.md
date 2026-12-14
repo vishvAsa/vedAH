@@ -29,10 +29,10 @@ vs. loses its *bhurij* quality. The cadence of **b** is bad.⌋
 The Bull is Indra o'er the beasts he watches. He, Sakra measures out three several pathways. He, milking out the worlds, the past, the future, discharges all the Gods' eternal duties.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒ड्वानिन्द्रः॒ स प॒शुभ्यो॒ वि च॑ष्टे त्र॒यां छ॒क्रो वि मि॑मीते॒ अध्व॑नः।  
-भू॒तं भ॑वि॒ष्यद्भुव॑ना॒ दुहा॑नः॒ सर्वा॑ दे॒वानां॑ चरति व्र॒तानि॑ ॥
+अनड्वा᳓न् इ᳓न्द्रः स᳓ पशु᳓भ्यो वि᳓ चष्टे त्रयां᳓ छक्रो᳓ वि᳓ मिमीते अ᳓ध्वनः ।  
+भूतं᳓ भविष्य᳓द् भु᳓वना दु᳓हानः स᳓र्वा देवा᳓नाम् चरति व्रता᳓नि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

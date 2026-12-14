@@ -32,10 +32,10 @@ winks at it. Ppp. has the corrupt reading *sa vāi chāyad ag-* ⌊intending
 With forelock loosened o'er his brow here comes the wooer of the bride, Seeking a husband for this maid, a wife for this unmarried man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यमा या॑त्यर्य॒मा पु॒रस्ता॒द्विषि॑तस्तुपः।  
-अ॒स्या इ॒च्छन्न॒ग्रुवै॒ पति॑मु॒त जा॒याम॒जान॑ये ॥
+अय᳓म् आ᳓ यात्य् अर्यमा᳓ पुर᳓स्ताद् वि᳓षितस्तुपः ।  
+अस्या᳓ इछ᳓न्न् अग्रु᳓वै प᳓तिम् उत᳓ जाया᳓म् अजा᳓नये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

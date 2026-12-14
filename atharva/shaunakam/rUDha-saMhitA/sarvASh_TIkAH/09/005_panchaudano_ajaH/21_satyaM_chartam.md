@@ -27,10 +27,10 @@ the metrical definition of vss. 20-22 and vs. 25.
 His eyes were Truth and Right. The whole together was Truth: Viraj his head and Faith his breathing. This Goat Panchaudana was indeed a sacrifice unlimited.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒त्यं च॒र्तं च॒ चक्षु॑षी॒ विश्वं॑ स॒त्यं श्र॒द्धा प्रा॒णो वि॒राट्शिरः॑।  
-ए॒ष वा अप॑रिमितो य॒ज्ञो यद॒जः पञ्चौ॑दनः ॥
+सत्यं᳓ च र्तं᳓ च च᳓क्षुषी वि᳓श्वं सत्यं᳓ श्रद्धा᳓ प्राणो᳓ विरा᳓ट् शि᳓रः ।  
+एष᳓ वा᳓ अ᳓परिमितो यज्ञो᳓ य᳓द् अजः᳓ प᳓ञ्चौदनः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

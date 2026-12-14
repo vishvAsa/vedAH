@@ -21,10 +21,10 @@ Most of our mss. (not B.I.T.K.) appear to read *tú* instead of *nú* in
 Provide this man with breath and sight, O Agni, and with his body and his strength unite him. Thou knowest Amrit: let him not go hence, nor dwell in house of clay.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णेना॑ग्ने॒ चक्षु॑षा॒ सं सृ॑जे॒मं समी॑रय त॒न्वा॒३॒॑ सं बले॑न।  
-वेत्था॒मृत॑स्य॒ मा नु गा॒न्मा नु भूमि॑गृहो भुवत् ॥
+प्राणे᳓नाग्ने च᳓क्षुषा सं᳓ सृजेमं᳓ स᳓म् ईरय तन्वा᳙३ सं᳓ ब᳓लेन ।  
+वे᳓त्थामृ᳓तस्य मा᳓ नु᳓ गान् मा᳓ नु᳓ भू᳓मिगृहो भुवत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

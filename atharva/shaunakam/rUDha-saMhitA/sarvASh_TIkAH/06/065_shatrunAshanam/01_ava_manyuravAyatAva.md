@@ -24,10 +24,10 @@ as antithesis to *parāñcam;* the comm. has *atha* instead of *adha*.
 The angry spirit hath relaxed: loose are the arms that act with mind. Do thou, destroyer, overcome and drive these foemen's might away, and then bring opulence to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ म॒न्युरवाय॒ताव॑ बा॒हू म॑नो॒युजा॑।  
-परा॑शर॒ त्वं तेषां॒ परा॑ञ्चं॒ शुष्म॑मर्द॒याधा॑ नो र॒यिमा कृ॑धि ॥
+अ᳓व मन्यु᳓र् अ᳓वा᳓यता᳓व बाहू᳓ मनोयु᳓जा ।  
+प᳓राशर त्वं᳓ ते᳓षाम् प᳓राञ्चं शु᳓ष्मम् अर्दया᳓धा नो रयि᳓म् आ᳓ कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

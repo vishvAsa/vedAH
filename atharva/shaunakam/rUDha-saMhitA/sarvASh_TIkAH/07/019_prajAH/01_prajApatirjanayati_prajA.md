@@ -31,10 +31,10 @@ like MS.Āp.⌋
 Prajapati engenders earthly creatures: may the benevolent Ordainer form them, Having one common womb, and mind, and spirit. He who is. Lord of Plenty give me plenty!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिर्जनयति प्र॒जा इ॒मा धा॒ता द॑धातु सुमन॒स्यमा॑नः।  
-सं॑जाना॒नाः संम॑नसः॒ सयो॑नयो॒ मयि॑ पु॒ष्टं पु॑ष्ट॒पति॑र्दधातु ॥
+प्रजा᳓पतिर् जनयति प्रजा᳓ इमा᳓ धाता᳓ दधातु सुमनस्य᳓मानः ।  
+संजानानाः᳓ सं᳓मनसः स᳓योनयो म᳓यि पुष्टं᳓ पुष्टप᳓तिर् दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

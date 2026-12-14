@@ -19,10 +19,10 @@ This verse is wanting in Ppp.
 Brahma inhabits with the Gods, Brahma among the Heavenly Tribes. Brahma this other star is called. Brahma is called the Real Power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ दे॒वाँ अनु॑ क्षियति॒ ब्रह्म॒ दैव॑जनी॒र्विशः॑।  
-ब्रह्मे॒दम॒न्यन्नक्ष॑त्रं॒ ब्रह्म॒ सत्क्ष॒त्रमु॑च्यते ॥
+ब्र᳓ह्म देवाँ᳓ अ᳓नु क्षियति ब्र᳓ह्म दै᳓वजनीर् वि᳓शः ।  
+ब्र᳓ह्मेद᳓म् अन्य᳓न् न᳓क्षत्रं ब्र᳓ह्म स᳓त् क्षत्र᳓म् उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

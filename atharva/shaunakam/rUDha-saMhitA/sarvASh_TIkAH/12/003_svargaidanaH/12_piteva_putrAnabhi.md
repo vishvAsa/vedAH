@@ -23,10 +23,10 @@ at Kāuś. 61. 4.⌋
 Embrace us as a father clasps his children. Here on the Earth let kindly breezes fan us. Let the rice-mess these two cook here, O Goddess, know this our truthfulness and zealous fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒तेव॑ पु॒त्रान॒भि सं स्व॑जस्व नः शि॒वा नो॒ वाता॑ इ॒ह वा॑न्तु॒ भूमौ॑।  
-यमो॑द॒नं पच॑तो दे॒वते॑ इ॒ह तं न॒स्तप॑ उ॒त स॒त्यं च॑ वेत्तु ॥
+पिते᳓व पुत्रा᳓न् अभि᳓ सं᳓ स्वजस्व नः शिवा᳓ नो वा᳓ता इह᳓ वान्तु भू᳓मौ ।  
+य᳓म् ओदनं᳓ प᳓चतो देव᳓ते इह᳓ तं᳓ नस् त᳓प उत᳓ सत्यं᳓ च वेत्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

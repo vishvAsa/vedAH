@@ -21,9 +21,10 @@ abhavat*.
 That became unique, that became distinguished, that became great, that became excellent, that became Devotion, that be- came holy Fervour, that became Truth: through that he was born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तदेक॑मभव॒त्तल्ल॒लाम॑मभव॒त्तन्म॒हद॑भव॒त्तज्ज्ये॒ष्ठम॑भव॒त्तद्ब्रह्मा॑भव॒त्तत्तपो॑ऽभव॒त्तत्स॒त्यम॑भव॒त्तेन॒ प्राजा॑यत ॥
+त᳓द् ए᳓कम् अभवत् त᳓ल् लला᳓मम् अभवत् त᳓न् मह᳓द् अभवत् त᳓ज् ज्येष्ठ᳓म् अभवत् त᳓द् ।  
+ब्र᳓ह्माभवत् त᳓त् त᳓पो ऽभवत् त᳓त् सत्य᳓म् अभवत् ते᳓न प्रा᳓जायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

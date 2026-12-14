@@ -20,10 +20,10 @@ Ppp. has, for **d**, *somaḥ saṁ sparśayātu mām*. The comm. renders
 Close gathered be your bodies: be your minds and vows in. unison! Here present Brahmanaspati and Bhaga have assembled you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वः॑ पृच्यन्तां त॒न्वः१॒॑ सं मनां॑सि॒ समु॑ व्र॒ता।  
-सं वो॒ऽयं ब्रह्म॑ण॒स्पति॒र्भगः॒ सं वो॑ अजीगमत् ॥
+सं᳓ वः पृच्यन्तां तन्व᳙१ः सं᳓ म᳓नांसि स᳓म् उ व्रता᳓ ।  
+स᳓म् वो ऽय᳓म् ब्र᳓ह्मणस् प᳓तिर् भ᳓गः सं᳓ वो अजीगमत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

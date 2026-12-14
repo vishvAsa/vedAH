@@ -50,10 +50,10 @@ the reading is admitted.
 Thou like a well-wrought cup, O Night, art lovely: thou, a. young maid, art formed in perfect beauty. Thou lovingly, for me with eyes to se: them, hast bound on thee heaven's stars as thine adornment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒द्रासि॑ रात्रि चम॒सो न वि॒ष्टो विष्व॒ङ्गोरू॑पं युव॒तिर्बि॑भर्षि।  
-चक्षु॑ष्मती मे उश॒ती वपूं॑षि॒ प्रति॒ त्वं दि॒व्या न क्षा॑ममुक्थाः ॥
+भद्रा᳓सि रात्रि चमसो᳓ न᳓ विष्टो᳓ वि᳓ष्वङ् गो᳓रूपं युवति᳓र् बिभर्षि ।  
+च᳓क्षुष्मती मे उशती᳓ व᳓पूम्षि प्र᳓ति त्वं᳓ दिव्या᳓ न᳓ क्षाम् अमुक्थाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

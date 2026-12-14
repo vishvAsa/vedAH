@@ -17,9 +17,9 @@ a thus-knowing Vrātya;
 The man who reviles the Vratya possessing this knowledge is alienated from Yajnayajniya and Vamadevya, Sacrifice, Sacrificer and sacrificial victims.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॑ज्ञाय॒ज्ञिया॑यच॒ वै स वा॑मदे॒व्याय॑ च य॒ज्ञाय॑ च॒ यज॑मानाय च प॒शुभ्य॒श्चा वृ॑श्चते॒ य ए॒वंवि॒द्वांसं॒ व्रात्य॑मुप॒वद॑ति ॥
+यज्ञायज्ञि᳓याय च वै᳓ स᳓ वामदेव्या᳓य च यज्ञा᳓य च य᳓जमानाय च पशु᳓भ्यश् चा᳓ वृश्चते य᳓ एवं᳓ विद्वां᳓सं व्रा᳓त्यम् उपव᳓दति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

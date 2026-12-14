@@ -22,11 +22,11 @@ last. The comm. has in **a** ⌊for *váyo dhāt*⌋ the better reading
 May kind Wind strengthen thee in air's mid-region, to thee may heaven's four quarters be auspicious. From family sickness, kinsmen's curse, Destruction, from Druh, from Varuna's curse I thus release thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं ते॒ वातो॑ अ॒न्तरि॑क्षे॒ वयो॑ धा॒च्छं ते॑ भ॒वन्तु॑ प्र॒दिश॒श्चत॑स्रः।  
-ए॒वाहं त्वां क्षे॑त्रि॒यान्निरृ॑त्या जामिशं॒साद्द्रु॒हो मु॑ञ्चामि॒ वरु॑णस्य॒ पाशा॑त्।  
-अ॑ना॒गसं॒ ब्रह्म॑णा त्वा कृणोमि शि॒वे ते॒ द्यावा॑पृथि॒वी उ॒भे स्ता॑म् ॥
+श᳓म् ते वा᳓तो अन्त᳓रिक्षे व᳓यो धाच् छं᳓ ते भव᳓न्तु प्रदि᳓शश् च᳓तस्रः ।  
+एवा᳓हं᳓ त्वां᳓ क्षेत्रिया᳓न् नि᳓रृत्या जामिशंसा᳓द् द्रुहो᳓ मुञ्चामि व᳓रुणस्य पा᳓शात् ।  
+अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

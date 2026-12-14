@@ -30,10 +30,10 @@ with this one; and this verse is used again, with the preceding verse
 Prepare thy body: speed thou on thy journey: let not thy limbs,. thy frame be left behind thee. Follow to its repose thy resting spirit: go to whatever spot of earth thou lovest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र च्य॑वस्वत॒न्वं१॒॑ सं भ॑रस्व॒ मा ते॒ गात्रा॒ वि हा॑यि॒ मो शरी॑रम्।  
-मनो॒निवि॑ष्टमनु॒संवि॑शस्व॒ यत्र॒ भूमे॑र्जु॒षसे॒ तत्र॑ गच्छ ॥
+प्र᳓ च्यवस्व तन्व᳙१ं सं᳓ भरस्व मा᳓ ते गा᳓त्रा वि᳓ हायि मो᳓ श᳓रीरम् ।  
+म᳓नो नि᳓विष्टम् अनुसं᳓विशस्व य᳓त्र भू᳓मेर् जुष᳓से त᳓त्र गछ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

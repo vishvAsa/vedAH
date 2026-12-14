@@ -22,10 +22,10 @@ bhūtā viśākaśat* ⌊so Roth: perhaps a slip for *vicāk-*⌋.
 Atri established thee in heaven. O Surya, to create the month. So on thou goest, firmly held, heating, beholding all that is.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वि त्वात्त्रि॑रधारय॒त्सूर्या॒ मासा॑य॒ कर्त॑वे।  
-स ए॑षि॒ सुधृ॑त॒स्तप॒न्विश्वा॑ भू॒ताव॒चाक॑शत् ॥
+दिवि᳓ त्वा᳓त्त्रिर् अधारयत् सू᳓र्या मा᳓साय क᳓र्तवे ।  
+स᳓ एषि सु᳓धृतस् त᳓पन् वि᳓श्वा भूता᳓वचा᳓कशत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

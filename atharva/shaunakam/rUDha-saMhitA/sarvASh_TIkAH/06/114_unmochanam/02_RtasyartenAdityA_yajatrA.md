@@ -27,10 +27,10 @@ collations seem clearly to give Bp.²p.m.I.H.D. as reading *-śekimá.⌋*
 Here set us free, O holy ones, Adityas, by the right of Law. When striving, bringing sacrifice, we failed to offer it aright.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तस्य॒र्तेना॑दित्या॒ यज॑त्रा मु॒ञ्चते॒ह नः॑।  
-य॒ज्ञं यद्य॑ज्ञवाहसः शिक्षन्तो॒ नोप॑शेकि॒म ॥
+ऋत᳓स्य ऋते᳓नादित्या य᳓जत्रा मुञ्च᳓तेह᳓ नः ।  
+यज्ञं᳓ य᳓द् यज्ञवाहसः शिक्षन्तो नो᳓पशेकिम᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

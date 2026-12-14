@@ -19,10 +19,10 @@ Ppp. reads in **a** *anusarpanti* for *nirdhayanti*. We are to resolve
 The pains that suck the marrow out, and rend and tear the bones apart, May they speed forth and pass away, free from disease and harming not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या म॒ज्ज्ञो नि॒र्धय॑न्ति॒ परूं॑षि विरु॒जन्ति॑ च।  
-अहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ॥
+या᳓ मज्ज्ञो᳓ निर्ध᳓यन्ति प᳓रूंषि विरुज᳓न्ति च ।  
+अ᳓हिंसन्तीर् अनामया᳓ नि᳓र् द्रवन्तु बहि᳓र् बि᳓लम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

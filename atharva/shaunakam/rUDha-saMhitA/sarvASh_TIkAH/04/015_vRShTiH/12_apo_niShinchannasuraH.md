@@ -37,10 +37,10 @@ ii. 223.⌋
 Our father, Lord divine pouring the torrents. Let the streams breathe, O Varuna, of the waters. Pour the floods down: along the brooks and channels let frogs with speckled arms send out their voices.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो नि॑षि॒ञ्चन्नसु॑रः पि॒ता नः॒ श्वस॑न्तु॒ गर्ग॑रा अ॒पां व॑रु॒णाव॒ नीची॑र॒पः सृ॑ज।  
-वद॑न्तु॒ पृश्नि॑बाहवो म॒ण्डूका॒ इरि॒णानु॑ ॥
+अपो᳓ निषिञ्च᳓न्न् अ᳓सुरः पिता᳓ नः श्व᳓सन्तु ग᳓र्गरा अपां᳓ वरुणा᳓व नी᳓चीर् अपः᳓ सृज ।  
+व᳓दन्तु पृ᳓श्निबाहवो मण्डू᳓का इ᳓रिणा᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

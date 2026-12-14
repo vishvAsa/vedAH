@@ -19,9 +19,9 @@ required by the Anukr. ⌊It reads naturally as 9 + 8.⌋
 तावां॑स्ते मघवन् महि॒मोपो॑ ते त॒न्वः श॒तम्॥४४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तावां॑स्ते मघवन्महि॒मोपो॑ ते त॒न्वः᳡ श॒तम् ॥
+ता᳓वांस् ते मघवन् महिमो᳓पो ते तन्वः᳙ शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,9 +19,9 @@ Ppp. reads at the end *prāśa*, for *plāśayaḥ*, and adds next vss. 16,
 Hunger is the belly, refreshing drink is the rectum, mountains. are the inward parts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षुत्कु॒क्षिरिरा॑ वनि॒ष्ठुः पर्व॑ताः प्ला॒शयः॑ ॥
+क्षु᳓त् कुक्षि᳓र् इ᳓रा वनिष्ठुः᳓ प᳓र्वताः प्लाश᳓यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

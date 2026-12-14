@@ -16,9 +16,9 @@ title = "७० अस्थीन्यस्य पीडय"
 Crush thou his bones together, strike and beat the marrow out of him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्थी॑न्यस्य पीडय म॒ज्जान॑मस्य॒ निर्ज॑हि ॥
+अ᳓स्थीन्य् अस्य पीडय मज्जा᳓नम् अस्य नि᳓र् जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

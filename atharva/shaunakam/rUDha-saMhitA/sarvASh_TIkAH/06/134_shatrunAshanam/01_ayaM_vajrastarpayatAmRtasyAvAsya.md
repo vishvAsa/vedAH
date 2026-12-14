@@ -31,10 +31,10 @@ and **c**.⌋
 This Thunderbolt shall take its fill of Order, scare life away and overthrow the kingdom. Tear necks in pieces. rend napes asunder, even as the Lord of Might the neck of Vritra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं वज्र॑स्तर्पयतामृ॒तस्या॑वास्य रा॒ष्ट्रमप॑ हन्तु जीवि॒तम्।  
-शृ॒णातु॑ ग्री॒वाः प्र शृ॑णातू॒ष्णिहा॑ वृ॒त्रस्ये॑व॒ शची॒पतिः॑ ॥
+अयं᳓ व᳓ज्रस् तर्पयताम् ऋत᳓स्यावास्य ऋआष्ट्र᳓म् अ᳓प हन्तु जीवित᳓म् ।  
+शृणा᳓तु ग्रीवाः᳓ प्र᳓ शृणातूष्णि᳓हा वृत्र᳓स्येव श᳓चीप᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

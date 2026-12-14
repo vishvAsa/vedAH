@@ -25,10 +25,10 @@ good reason for its alteration in our text to *drúhas.*
 We call on Indra, on the liberal giver: we will be prosperous in men and cattle. Let not the hosts of cruel fiends approach us. Drive of the Druhs to every side, O Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रं॑ व॒यम॑नूरा॒धं ह॑वाम॒हेऽनु॑ राध्यास्म द्वि॒पदा॒ चतु॑ष्पदा।  
-मा नः॒ सेना॒ अर॑रुषी॒रुप॑ गु॒र्विषू॑चीरिन्द्र द्रु॒हो वि ना॑शय ॥
+इ᳓न्द्रं वय᳓म् अनूराधं᳓ हवामहे᳓ ऽनु राध्यास्म द्विप᳓दा च᳓तुष्पदा ।  
+मा᳓ नः से᳓ना अ᳓ररुषीर् उ᳓प गुर् वि᳓षूचिर् इन्द्र द्रुहो᳓ वि᳓ नाशय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

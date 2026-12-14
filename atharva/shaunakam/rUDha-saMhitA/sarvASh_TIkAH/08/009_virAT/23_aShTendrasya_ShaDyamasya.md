@@ -20,10 +20,10 @@ in **a-b**. Ppp. puts the verse after our 24.
 To Indra eight, to Yama six, seven to the Rishis, seven to each: The number five accompanies waters and men and healing herbs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ष्टेन्द्र॑स्य॒ षड्य॒मस्य॒ ऋषी॑णां स॒प्त स॑प्त॒धा।  
-अ॒पो म॑नु॒ष्या॒३॒॑नोष॑धी॒स्ताँ उ॒ पञ्चानु॑ सेचिरे ॥
+अष्टे᳓न्द्रस्य ष᳓ड् यम᳓स्य ऋ᳓षीणां सप्त᳓ सप्तधा᳓ ।  
+अपो᳓ मनुष्या᳙३न् ओ᳓षधीस् ताँ᳓ उ प᳓ञ्चा᳓नु सेचिरे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

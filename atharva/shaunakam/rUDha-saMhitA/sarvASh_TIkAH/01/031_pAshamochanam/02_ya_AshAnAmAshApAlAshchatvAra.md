@@ -21,10 +21,10 @@ The comm. reads *stana* for *sthana* in **b**. The Anukr. does not note
 Ye, Guardians of the regions, Gods who keep the quarters of the heavens, Rescue and free us from the bonds of Nirriti, from grief and woe!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आशा॑नामाशापा॒लाश्च॒त्वार॒ स्थन॑ देवाः।  
-ते नो॒ निरृ॑त्याः॒ पाशे॑भ्यो मु॒ञ्चतांह॑सोअंहसः ॥
+य᳓ आ᳓शानाम् आशापाला᳓श् चत्वा᳓र स्थ᳓न देवाः ।  
+ते᳓ नो नि᳓रृत्याः पा᳓शेभ्यो मुञ्च᳓तां᳓हसोअंहसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -31,10 +31,10 @@ The long *ī* in *óṣadhīm* is expressly taught by Prāt. iii. 6;
 Here for sound health I invocate a living animating plant, Preserving, queller of disease, victorious, full of power and might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जी॑व॒लां न॑घारि॒षां जी॑व॒न्तीमोष॑धीम॒हम्।  
-त्रा॑यमा॒णां सह॑मानां॒ सह॑स्वतीमि॒ह हु॑वे॒ऽस्मा अ॑रि॒ष्टता॑तये ॥
+जीवलां᳓ नघारिषां᳓ जीवन्ती᳓म् ओ᳓षधीम् अह᳓म् ।  
+त्रायमाणां᳓ स᳓हमानां स᳓हस्वतीम् इह᳓ हुवे ऽस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

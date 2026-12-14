@@ -22,10 +22,10 @@ rewarding⌋, increasing."
 He satisfies each hope and want, prevailing, present and pre- pared. The wish-fulfilling ram, bestowed, white-footed is exhaustless still.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॒न्कामा॑न्पूरयत्या॒भव॑न्प्र॒भव॒न्भव॑न्।  
-आ॑कूति॒प्रोऽवि॑र्द॒त्तः शि॑ति॒पान्नोप॑ दस्यति ॥
+स᳓र्वान् का᳓मान् पूरयत्य् आभ᳓वन् प्रभ᳓वन् भ᳓वन् ।  
+आकूतिप्रो᳓ ऽविर् दत्तः᳓ शितिपा᳓न्न् नो᳓प दस्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -28,10 +28,10 @@ R.). In our edition, dele the accent-mark under *tā-* of *tā́ni* in
 We drive away the Spotted Hag, Misfortune, and Malignity: All blessings to our children then! We chase Malignity away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्ल॒क्ष्म्यं॑ लला॒म्यं॑१॒ निररा॑तिं सुवामसि।  
-अथ॒ या भ॒द्रा तानि॑ नः प्र॒जाया॒ अरा॑तिं नयामसि ॥
+नि᳓र् लक्ष्म्यं᳙ ललाम्य᳙१ं नि᳓र् अ᳓रातिं सुवामसि ।  
+अ᳓थ या᳓ भद्रा᳓ ता᳓नि नः प्रजा᳓या अ᳓रातिं नयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

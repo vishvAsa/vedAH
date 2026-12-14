@@ -25,10 +25,10 @@ comm. quotes AB. viii. 21. 5 for śatānīka.
 This Ornament of Gold which Daksha's children bound, with benevolent thoughts, on Satanika, This do I bind on thee for life, for glory, for long life lasting through a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदाब॑ध्नन्दाक्षाय॒णा हिर॑ण्यं श॒तानी॑काय सुमन॒स्यमा॑नाः।  
-तत्ते॑ बध्ना॒म्यायु॑षे॒ वर्च॑से॒ बला॑य दीर्घायु॒त्वाय॑ श॒तशा॑रदाय ॥
+य᳓द् आ᳓बध्नन् दाक्षायणा᳓ हि᳓रण्यं शता᳓नीकाय सुमनस्य᳓मानाः ।  
+त᳓त् ते बद्नाम्य् आ᳓युषे व᳓र्चसे ब᳓लाय दीर्घायुत्वा᳓य शत᳓शारदाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

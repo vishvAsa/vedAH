@@ -19,10 +19,10 @@ vikreṣv arujat: bahu rodhena kṛṇvaty agham*.
 If in thy house thy daughter here have wept, with wild dishevel- led locks, committing sin with her lament. May Agni, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदी॒यं दु॑हि॒तातव॑ विके॒श्यरु॑दद्गृ॒हे रोदे॑न कृण्वत्य१॒॑घम्।  
-अ॒ग्निष्ट्वा॒ तस्मा॒देन॑सःसवि॒ता च॒ प्र मु॑ञ्चताम् ॥
+य᳓दीयं᳓ दुहिता᳓ त᳓व विकेश्य् अ᳓रुदद् गृहे᳓ रो᳓देन कृण्वत्य् अघ᳓म् ।  
+अग्नि᳓ष् ट्वा त᳓स्माद् ए᳓नसः सविता᳓ च प्र᳓ मुञ्चताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

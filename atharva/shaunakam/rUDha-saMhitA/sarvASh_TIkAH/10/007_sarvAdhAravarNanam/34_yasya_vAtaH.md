@@ -20,10 +20,10 @@ cakre mūrdhānaṁ*. The Anukr. describes correctly vss. 34 and 36.
 Homage to highest Brahma, him whose two life-breathings were the Wind, The Angirases his sight: who made the regions be his means of sense.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ वातः॑ प्राणापा॒नौ चक्षु॒रङ्गि॑र॒सोऽभ॑वन्।  
-दिशो॒ यश्च॒क्रे प्र॒ज्ञानी॒स्तस्मै॑ ज्ये॒ष्ठाय॒ ब्रह्म॑णे॒ नमः॑ ॥
+य᳓स्य वा᳓तः प्राणापानौ᳓ च᳓क्षुर् अ᳓ङ्गिरसो᳓ ऽभवन् ।  
+दि᳓शो य᳓श् चक्रे᳓ प्रज्ञा᳓नीस् त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

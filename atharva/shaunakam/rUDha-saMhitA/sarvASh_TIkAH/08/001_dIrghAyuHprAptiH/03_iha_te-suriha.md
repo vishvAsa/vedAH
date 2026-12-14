@@ -17,10 +17,10 @@ bear thee up from the fetters of perdition with divine speech.
 Here is thy spirit, here thy breath, here is thy life, here is thy soul: By a celestial utterance we raise thee from Destruction's bonds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ह तेऽसु॑रि॒ह प्रा॒ण इ॒हायु॑रि॒ह ते॒ मनः॑।  
-उत्त्वा॒ निरृ॑त्याः॒ पाशे॑भ्यो॒ दैव्या॑ व॒चा भ॑रामसि ॥
+इह᳓ ते᳓ ऽसुर् इह᳓ प्राण᳓ इहा᳓युर् इह᳓ ते म᳓नः ।  
+उ᳓त् त्वा नि᳓रृत्याः पा᳓शेभ्यो दै᳓व्या वचा᳓ भरामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ Mythol.* i. 179, cites śB. i. 2. 5⁷.⌋
 He stablished heat and cold, he made the mountains sacrificial posts. Then both the Agnis, Rohita's who found celestial light, with rain for molten butter, sacrificed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॒मं घ्रं॒सं चा॒धाय॒ यूपा॑न्कृ॒त्वा पर्व॑तान्।  
-व॒र्षाज्या॑व॒ग्नी ई॑जाते॒ रोहि॑तस्य स्व॒र्विदः॑ ॥
+हिमं᳓ घ्रंसं᳓ चाधा᳓य यू᳓पान् कृत्वा᳓ प᳓र्वतान् ।  
+वर्षा᳓ज्याव् अग्नी᳓ ईजाते रो᳓हितस्य स्वर्वि᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

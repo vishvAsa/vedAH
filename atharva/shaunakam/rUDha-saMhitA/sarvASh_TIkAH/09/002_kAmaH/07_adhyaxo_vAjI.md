@@ -28,10 +28,10 @@ at ix. 3. 15⌋.
 May Kama, mighty one, my potent warder, give me full free- dom from mine adversaries. May all the Deities be my protection, all Gods come nigh to this mine invocation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अध्य॑क्षो वा॒जी मम॒ काम॑ उ॒ग्रः कृ॒णोतु॒ मह्य॑मसप॒त्नमे॒व।  
-विश्वे॑ दे॒वा मम॑ ना॒थं भ॑वन्तु॒ सर्वे॑ दे॒वा हव॒मा य॑न्तु म इ॒मम् ॥
+अ᳓ध्यक्षो वाजी᳓ म᳓म का᳓म उग्रः᳓ कृणो᳓तु म᳓ह्यम् असपत्न᳓म् एव᳓ ।  
+वि᳓श्वे देवा᳓ म᳓म नाथं᳓ भवन्तु स᳓र्वे देवा᳓ ह᳓वम् आ᳓ यन्तु म इम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

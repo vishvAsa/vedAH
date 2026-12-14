@@ -33,10 +33,10 @@ is most instructive.⌋
 Safety be ours from friend and from the unfriendly, safety from what we know and what we know not. Safety be ours by night and in the day-time! friendly to me be all my hopes and wishes!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभ॑यं मि॒त्रादभ॑यम॒मित्रा॒दभ॑यं ज्ञा॒तादभ॑यं पु॒रो यः।  
-अभ॑यं॒ नक्त॒मभ॑यं दिवा नः॒ सर्वा॒ आशा॒ मम॑ मि॒त्रं भ॑वन्तु ॥
+अ᳓भयं मित्रा᳓द् अ᳓भयम् अमि᳓त्राद् अ᳓भयं ज्ञाता᳓द् अ᳓भयं पुरो᳓ यः᳓ ।  
+अ᳓भयं न᳓क्तम् अ᳓भयं दिवा नः स᳓र्वा आ᳓शा म᳓म मित्रं᳓ भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

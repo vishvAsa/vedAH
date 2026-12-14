@@ -21,9 +21,9 @@ syllables, which may be obtained in more than one way (most probably
 The ointment that they bring for injunction is just clarified liquid butter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑ञ्जनाभ्यञ्ज॒नमा॒हर॒न्त्याज्य॑मे॒व तत् ॥
+य᳓द् आञ्जनाभ्यञ्जन᳓म् आह᳓रन्त्य् आ᳓ज्यम् एव᳓ त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

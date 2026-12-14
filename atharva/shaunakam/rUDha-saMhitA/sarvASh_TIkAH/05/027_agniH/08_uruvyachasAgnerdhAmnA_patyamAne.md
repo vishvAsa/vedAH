@@ -14,10 +14,10 @@ title = "०८ उरुव्यचसाग्नेर्धाम्ना 
 Far-reaching, ruling by the Law of Agni, May Dawn and Night, the holy, speeding near us, aid this our sacrificial ceremony.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑रु॒व्यच॑सा॒ग्नेर्धाम्ना॒ पत्य॑माने।  
-आ सु॒ष्वय॑न्ती यज॒ते उ॒पाके॑ उ॒षासा॒नक्तेमं य॒ज्ञम॑वतामध्व॒रं नः॑ ॥
+उरुव्य᳓चसाग्ने᳓र् धा᳓म्ना प᳓त्यमाने ।  
+आ᳓ सुष्व᳓यन्ती यजते᳓ उपा᳓के उषा᳓सान᳓क्ते᳓मं᳓ यज्ञ᳓म् अवताम् अध्वर᳓म् नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

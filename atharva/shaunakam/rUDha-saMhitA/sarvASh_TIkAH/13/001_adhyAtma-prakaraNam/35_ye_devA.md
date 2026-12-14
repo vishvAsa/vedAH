@@ -22,10 +22,10 @@ verse (7 + 8: 9 + 11: or 8 in **a**, if we resolve *deva-ā́* or
 With all the Gods who circle round the Sun, upholding royal sway, With all of these may Rohita accordant, give sovranty to thee with friendly spirit.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॒वा रा॑ष्ट्र॒भृतो॒ऽभितो॒ यन्ति॒ सूर्य॑म्।  
-तैष्टे॒ रोहि॑तः संविदा॒नो रा॒ष्ट्रं द॑धातु सुमन॒स्यमा॑नः ॥
+ये᳓ देवा᳓ राष्ट्रभृ᳓तो ऽभि᳓तो य᳓न्ति सू᳓र्यम् ।  
+तै᳓ष् टे रो᳓हितः सम्विदानो᳓ राष्ट्रं᳓ दधातु सुमनस्य᳓मानः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

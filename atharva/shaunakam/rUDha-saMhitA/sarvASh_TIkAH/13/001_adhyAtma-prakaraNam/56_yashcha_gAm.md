@@ -33,10 +33,10 @@ ceremonies. ⌊For the theoretical *k* of *pratyán̄k*, see note to vi. 51.
 If thou should kick a cow, or by indecent act offend the Sun, Thy root I sever; nevermore mayst thou cast shadow on the ground.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॒ गां प॒दा स्फु॒रति॑ प्र॒त्यङ्सूर्यं॑ च॒ मेह॑ति।  
-तस्य॑ वृश्चामि ते॒ मूलं॒ न च्छा॒यां क॑र॒वोऽप॑रम् ॥
+य᳓श् च गां᳓ पदा᳓ स्फुर᳓ति प्रत्य᳓ङ् सू᳓र्यं च मे᳓हति ।  
+त᳓स्य वृश्चामि ते मू᳓लं न᳓ छायां᳓ करवो᳓ ऽपरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

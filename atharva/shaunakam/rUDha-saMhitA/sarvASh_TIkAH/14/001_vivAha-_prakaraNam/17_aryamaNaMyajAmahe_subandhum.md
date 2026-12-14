@@ -29,10 +29,10 @@ redundant syllable in **c** (read *-kám ’va*). ⌊For 17, 18, cf. MP. i.
 Worship we pay to Aryaman, finder of husbands, kindly friend. As from its stalk a cucumber, from here I loose thee, not from there
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र्य॒मणं॑यजामहे सुब॒न्धुं प॑ति॒वेद॑नम्।  
-उ॑र्वारु॒कमि॑व॒ बन्ध॑ना॒त्प्रेतो मु॑ञ्चामि॒नामुतः॑ ॥
+अर्यम᳓णं यजामहे सुबन्धुं᳓ पतिवे᳓दनम् ।  
+उर्वारुक᳓म् इव ब᳓न्धनात् प्रे᳓तो᳓ मुञ्चामि ना᳓मु᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

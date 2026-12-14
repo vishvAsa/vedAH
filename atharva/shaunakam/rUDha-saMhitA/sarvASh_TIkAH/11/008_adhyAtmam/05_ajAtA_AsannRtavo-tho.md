@@ -19,10 +19,10 @@ The comm. reads at the end *āsate*.
 As yet the Seasons were unborn, and Dilator and Prajapati, Both Asvins, Indra, Agni. Whom then did they worship as supreme?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अजा॑ता आसन्नृ॒तवोऽथो॑ धा॒ता बृह॒स्पतिः॑।  
-इ॑न्द्रा॒ग्नी अ॒श्विना॒ तर्हि॒ कं ते ज्ये॒ष्ठमुपा॑सत ॥
+अ᳓जाता आसन्न् ऋत᳓वो᳓ ऽथो धाता᳓ बृ᳓हस्प᳓तिः ।  
+इन्द्राग्नी᳓ अश्वि᳓ना त᳓र्हि कं᳓ ते᳓ ज्येष्ठ᳓म् उ᳓पासत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

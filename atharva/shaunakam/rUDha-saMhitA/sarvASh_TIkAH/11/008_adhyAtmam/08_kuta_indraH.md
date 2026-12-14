@@ -18,10 +18,10 @@ Ppp. has for **d** *dhātā sam abhavat kutaḥ*.
 From whom did Indra spring? from whom sprang Soma? whence was Agni born? From whom did Tvashtar spring to life? and whence is Dilator's origin?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कुत॒ इन्द्रः॒ कुतः॒ सोमः॒ कुतो॑ अ॒ग्निर॑जायत।  
-कुत॒स्त्वष्टा॒ सम॑भव॒त्कुतो॑ धा॒ताजा॑यत ॥
+कु᳓त इ᳓न्द्रः कु᳓तः सो᳓मः कु᳓तो अग्नि᳓र् अजायत ।  
+कु᳓तस् त्व᳓ष्टा स᳓म् अभवत् कु᳓तो धाता᳓जायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

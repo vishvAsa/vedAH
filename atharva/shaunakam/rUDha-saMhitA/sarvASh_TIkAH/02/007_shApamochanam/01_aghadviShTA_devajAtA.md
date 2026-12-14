@@ -25,10 +25,10 @@ infrequent contraction *málam ’va* in **c**.
 Hated by sinners, sprung from Gods, this Plant that turns the curse away Hath washed from me all curses, as water makes clean from spot and stain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒घद्वि॑ष्टा दे॒वजा॑ता वी॒रुच्छ॑पथ॒योप॑नी।  
-आपो॒ मल॑मिव॒ प्राणै॑क्षी॒त्सर्वा॒न्मच्छ॒पथाँ॒ अधि॑ ॥
+अघ᳓द्विष्टा देव᳓जाता वीरु᳓च् छपथयो᳓पनी ।  
+आ᳓पो म᳓लम् इव प्रा᳓णैक्षीत् स᳓र्वान् म᳓च् छप᳓थाँ अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

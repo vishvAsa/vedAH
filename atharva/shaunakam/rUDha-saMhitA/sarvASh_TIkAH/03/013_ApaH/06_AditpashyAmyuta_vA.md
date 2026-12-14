@@ -41,10 +41,10 @@ Now indeed I see, or rather I hear; the noise, the voice of these [waters] comes
 I considered myself a partaker of nectar then, when I satisfied you, the golden-hued.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदित्प॑श्याम्यु॒त वा॑ शृणो॒म्या मा॒ घोषो॑ गच्छति॒ वाङ्मा॑साम्।  
-मन्ये॑ भेजा॒नो अ॒मृत॑स्य॒ तर्हि॒ हिर॑ण्यवर्णा॒ अतृ॑पं य॒दा वः॑ ॥
+आ᳓द् इ᳓त् पश्याम्य् उत᳓ वा शृणोम्य् आ᳓ मा घो᳓षो गछति वा᳓ङ् मासाम् ।  
+म᳓न्ये भेजानो᳓ अमृ᳓तस्य त᳓र्हि हि᳓रण्यवर्णा अ᳓तृपं यदा᳓ वः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

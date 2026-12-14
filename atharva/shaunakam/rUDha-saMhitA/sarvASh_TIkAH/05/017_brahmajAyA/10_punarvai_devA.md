@@ -20,10 +20,10 @@ with it ⌊but with *-no* for *-nās*⌋.
 So then the Gods restored her, so men gave the woman back again. Princes who kept their promises restored the Brahman's wedded wife.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुन॒र्वै दे॒वा अ॑ददुः॒ पुन॑र्मनु॒ष्या॑ अददुः।  
-राजा॑नः स॒त्यं गृ॑ह्णा॒ना ब्र॑ह्मजा॒यां पुन॑र्ददुः ॥
+पु᳓नर् वै᳓ देवा᳓ अददुः पु᳓नर् मनुष्या᳙ अददुः ।  
+रा᳓जानः सत्यं᳓ गृह्णाना᳓ ब्रह्मजायां᳓ पु᳓नर् ददुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ means the same. Metrically the verse is as much *virāj* as vs. 14.
 Twin Lords of Lustre, at the time when ye to Surya's wooing came, Then all the Gods agreed to your proposal Pushan as son elected you as father.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदया॑तं शुभस्पतीवरे॒यं सू॒र्यामुप॑।  
-विश्वे॑ दे॒वा अनु॒ तद्वा॑मजानन्पु॒त्रः पि॒तर॑मवृणीतपू॒षा ॥
+य᳓द् अ᳓यातं शुभस् पती वरेयं᳓ सूर्या᳓म् उ᳓प ।  
+वि᳓श्वे देवा᳓ अ᳓नु त᳓द् वाम् अजानन् पुत्रः᳓ पित᳓रम् अवृणीत पूषा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

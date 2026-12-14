@@ -24,10 +24,10 @@ artificially, as 7 × 4 = 28.
 Thou art the peer of Soma, yea, thou art the equal of the Sun, The peer of all the Gods art thou: therefore we call thee hither-- ward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒तीची॒ सोम॑मसि प्र॒तीच्यु॒त सूर्य॑म्।  
-प्र॒तीची॒ विश्वा॑न्दे॒वान्तां त्वा॒च्छाव॑दामसि ॥
+प्रती᳓ची सो᳓मम् असि प्रती᳓ची उत᳓ सू᳓र्यम् ।  
+प्रती᳓ची वि᳓श्वान् देवा᳓न् तां᳓ त्वाछा᳓वदामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

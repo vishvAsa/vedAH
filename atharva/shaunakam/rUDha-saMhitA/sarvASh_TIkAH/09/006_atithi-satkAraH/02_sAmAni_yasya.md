@@ -23,9 +23,9 @@ hymn proceeds to glorify by identifying them with sacred acts.
 Whose hairs are psalms, whose heart is called the Yajus, whose coverlet is verily oblation--
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सामा॑नि॒ यस्य॒ लोमा॑नि॒ यजु॒र्हृद॑यमु॒च्यते॑ परि॒स्तर॑ण॒मिद्ध॒विः ॥
+सा᳓मानि य᳓स्य लो᳓मानि य᳓जुर् हृ᳓दयम् उच्य᳓ते परिस्त᳓रणम् इ᳓द् धविः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ instead of a *jagatī*-pāda at the end.
 Store-house of Soma, Agni's hall, the ladies' bower, the resi- dence, The seat of Gods art thou, O Goddess House.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॑वि॒र्धान॑मग्नि॒शालं॒ पत्नी॑नां॒ सद॑नं॒ सदः॑।  
-सदो॑ दे॒वाना॑मसि देवि शाले ॥
+हविर्धा᳓नम् अग्निशा᳓लं प᳓त्नीनां स᳓दनं स᳓दः ।  
+स᳓दो देवा᳓नाम् असि देवि शाले ॥
 </details>
 
 <details><summary>पदपाठः</summary>

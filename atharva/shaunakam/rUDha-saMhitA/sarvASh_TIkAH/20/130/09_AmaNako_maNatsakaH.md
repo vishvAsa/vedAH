@@ -8,9 +8,9 @@ title = "०९ आमणको मणत्सकः"
 Undecked with gems, and decked with gems:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आम॑णको॒ मण॑त्सकः ॥
+आ᳓मणको म᳓णत्सकः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

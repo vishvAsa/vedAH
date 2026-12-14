@@ -18,10 +18,10 @@ what witchcraft they have made—I take that back again.
 The spell that wicked men have cast on thine original household- fire, And on thy sacrificial hall, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुर्गार्ह॑पत्ये पूर्वा॒ग्नावु॒त दु॒श्चितः॑।  
-शाला॑यां कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रु᳓र् गा᳓र्हपत्ये पूर्वाग्ना᳓व् उत᳓ दुश्चि᳓तः ।  
+शा᳓लायां कृत्यां᳓ या᳓म् चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

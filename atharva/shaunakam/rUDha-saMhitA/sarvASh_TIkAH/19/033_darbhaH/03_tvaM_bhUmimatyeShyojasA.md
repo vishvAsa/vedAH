@@ -31,10 +31,10 @@ see Bloomfield's notes to the passages of Kāuś.⌋
 Thou movest o'er the earth with vigour: lovely in sacrifice thou sittest on the altar. The Rishis bear thee as a purifier: cleanse thou us from all evil deeds' defilement.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं भू॑मि॒मत्ये॒ष्योज॑सा॒ त्वं वेद्यां॑ सीदसि॒ चारु॑रध्व॒रे।  
-त्वां प॒वित्र॒मृष॑योऽभरन्त॒ त्वं पु॑नीहि दुरि॒तान्य॒स्मत् ॥
+त्वं᳓ भूमिम् अ᳓त्य् एष्य् ओ᳓जसा त्वं᳓ वे᳓द्यां सीदसि चा᳓रुर् अध्वरे᳓ ।  
+त्वां᳓ पवि᳓त्रम् ऋ᳓षयो ऽभरन्त त्वं᳓ पुनीहि दुरिता᳓न्य् अस्म᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

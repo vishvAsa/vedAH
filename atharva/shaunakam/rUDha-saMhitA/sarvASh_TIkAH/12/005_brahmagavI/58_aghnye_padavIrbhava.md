@@ -19,9 +19,9 @@ is wanting in Ppp.
 O Cow, become a tracker through the curse the Brahman hath pronounced,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अघ्न्ये॑ पद॒वीर्भ॑व ब्राह्म॒णस्या॒भिश॑स्त्या ॥
+अ᳓घ्न्ये पदवी᳓र् भव ब्राह्मण᳓स्याभि᳓शस्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

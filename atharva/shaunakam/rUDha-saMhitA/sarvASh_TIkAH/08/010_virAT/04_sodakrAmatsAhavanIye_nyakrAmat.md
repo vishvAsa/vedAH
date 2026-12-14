@@ -23,9 +23,9 @@ true accent. Ppp. reads instead *yajñāntas*, and omits after it
 She mounted up, the Southward fire she entered. He who knows this becomes a fit performer of sacrifice, meet for honour, shelter-giver.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्साह॑व॒नीये॒ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓हवनी᳓ये न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

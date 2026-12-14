@@ -24,9 +24,9 @@ it puts the paragraph after our 24.
 She mounted up, she came unto the Fathers. The Fathers called. to her, O Food, come hither. King Yama was her calf, her pail was silvern. Antaka, Mrityu's. son, milked her, this Svadha. This Food the Fathers make their lives' sustainer. He who* knows this becomes a meet supporter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो वा॑मदे॒व्यं य॒ज्ञं य॑ज्ञाय॒ज्ञियं॒ य वेद॑ ॥
+अपो᳓ वामदेव्यं᳓ यज्ञं᳓ यज्ञायज्ञि᳓यं य᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

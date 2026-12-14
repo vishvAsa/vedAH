@@ -36,10 +36,10 @@ Maruts, the man who filled with rage against us beyond our thoughts would harm u
 may he fasten upon himself the bond of deceit;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॒ मर्तो॑ मरुतो दुर्हृणा॒युस्ति॒रश्चि॒त्तानि॑ वसवो॒ जिघां॑सति।  
-द्रु॒हः पाशा॒न्प्रति॑ मुञ्चतां॒ स तपि॑ष्ठेन॒ तप॑सा हन्तना॒ तम् ॥
+यो᳓ नो म᳓र्तो मरुतो दुर्हृणायु᳓स् तिर᳓श् चित्ता᳓नि वसवो जि᳓घांसति ।  
+द्रुहः᳓ पा᳓शान् प्र᳓ति मुञ्चतां स᳓स् त᳓पिष्ठेन त᳓पसा हन्तना त᳓म् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

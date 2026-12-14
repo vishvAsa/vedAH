@@ -33,9 +33,9 @@ and that the AV. order and readings are secondary.
 Who purifiest wind and mead and water.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑द॒पूर॑सिमधु॒पूर॑सि वात॒पूर॑सि ॥
+उदपू᳓र् असि मधुपू᳓र् असि वातपू᳓र् असि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

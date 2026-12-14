@@ -43,11 +43,11 @@ title, appears to fit our Anukr.; this scans as 8 + 10; 8 + 8: 8 + 8 =
 Come thou to nourish me and make me prosper. Night! may the favour of the Gods attend us. Filled full, O Ladle, fly thou forth. Completely filled fly back again. Serving at every sacrifice bring to us food and energy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ मा॑ पु॒ष्टे च॒ पोषे॑ च॒ रात्रि॑ दे॒वानां॑ सुम॒तौ स्या॑म।  
-पू॒र्णा द॑र्वे॒ परा॑ पत॒ सुपू॑र्णा॒ पुन॒रा प॑त।  
-सर्वा॑न्य॒ज्ञान्त्सं॑भुञ्ज॒तीष॒मूर्जं॑ न॒ आ भ॑र ॥
+आ᳓ मा पुष्टे᳓ च पो᳓षे च रा᳓त्रि देवा᳓नां सुमतौ᳓ स्याम ।  
+पूर्णा᳓ दर्वे प᳓रा पत सु᳓पूर्णा पु᳓नर् आ᳓ पत ।  
+स᳓र्वान् यज्ञा᳓न्त् संभुञ्जती᳓षम् ऊ᳓र्जं न आ᳓ भर ॥
 </details>
 
 <details><summary>पदपाठः</summary>

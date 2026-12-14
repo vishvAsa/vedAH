@@ -36,10 +36,10 @@ With **c, d** cf. PGS. ii. 6. 20.⌋ The first pāda is properly *jagatī*
 Thou for our w eal hast clothed thee in the mantle: thou hast become our heifers' guard from witchcraft. Live thou a hundred full and plenteous autumns, and wrap thee in prosperity of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परी॒दं वासो॑ अधिथाः स्व॒स्तयेऽभू॑र्गृष्टी॒नाम॑भिशस्ति॒पा उ॑।  
-श॒तं च॒ जीव॑ श॒रदः॑ पुरू॒ची रा॒यश्च॒ पोष॑मुप॒संव्य॑यस्व ॥
+प᳓रीदं᳓ वा᳓सो अधिथाः स्वस्त᳓ये᳓ ऽभूर् गृष्टीना᳓म् अभिशस्तिपा᳓ उ ।  
+शतं᳓ च जी᳓व शर᳓दः पुरूची᳓ राय᳓श् च पो᳓षम् उपसं᳓व्ययस्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

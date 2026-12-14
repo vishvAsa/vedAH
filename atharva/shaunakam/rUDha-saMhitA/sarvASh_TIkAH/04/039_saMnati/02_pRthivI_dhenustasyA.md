@@ -21,11 +21,11 @@ mss., except one of SPP's, have *ā́yuḥ pr-*, which SPP. retains.
 Earth is the Cow, her calf is Agni. May she with her calf Agni yield me food, strength, all my wish, life first of all, and off- spring, plenty, wealth. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒वी धे॒नुस्तस्या॑ अ॒ग्निर्व॒त्सः।  
-सा मे॒ऽग्निना॑ व॒त्सेनेष॒मूर्जं॒ कामं॑ दुहाम्।  
-आयुः॑ प्रथ॒मं प्र॒जां पोषं॑ र॒यिं स्वाहा॑ ॥
+पृथिवी᳓ धेनु᳓स् त᳓स्या अग्नि᳓र् वत्सः᳓ ।  
+सा᳓ मे ऽग्नि᳓ना वत्से᳓ने᳓षम् ऊ᳓र्जं का᳓मं दुहाम् ।  
+आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓षं रयिं᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

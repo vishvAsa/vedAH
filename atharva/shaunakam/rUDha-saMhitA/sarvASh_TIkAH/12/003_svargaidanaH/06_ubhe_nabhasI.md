@@ -21,10 +21,10 @@ the same.
 Live with your sons, when life on earth is ended, live in the sphere most rich in light and sweetness. In skies that have been won by sacrificers make both the worlds, earth, heaven, your habitation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒भे नभ॑सी उ॒भयां॑श्च लो॒कान्ये यज्व॑नाम॒भिजि॑ताः स्व॒र्गाः।  
-तेषां॒ ज्योति॑ष्मा॒न्मधु॑मा॒न्यो अग्रे॒ तस्मि॑न्पु॒त्रैर्ज॒रसि॒ सं श्र॑येथाम् ॥
+उभे᳓ न᳓भसी उभ᳓यांश् च लोका᳓न् ये᳓ य᳓ज्वनाम् अभि᳓जिताः स्वर्गाः᳓ ।  
+ते᳓षां ज्यो᳓तिष्मान् म᳓धुमान् यो᳓ अ᳓ग्रे त᳓स्मिन् पुत्रै᳓र् जर᳓सि सं᳓ श्रयेथाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

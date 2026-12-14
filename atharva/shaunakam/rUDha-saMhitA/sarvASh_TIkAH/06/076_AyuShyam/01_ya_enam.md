@@ -22,10 +22,10 @@ become conspicuous'; the comm. very strangely renders it 'for injury'
 Those who are sitting round this babe prepare him to be looked upon. Let Agni thoroughly inflamed with all his tongues rise from his- heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॑नं परि॒षीद॑न्ति समा॒दध॑ति॒ चक्ष॑से।  
-सं॒प्रेद्धो॑ अ॒ग्निर्जि॒ह्वाभि॒रुदे॑तु॒ हृद॑या॒दधि॑ ॥
+य᳓ एनं परिषी᳓दन्ति समाद᳓धति च᳓क्षसे ।  
+संप्रे᳓द्धो अग्नि᳓र् जिह्वा᳓भिर् उ᳓द् एतु हृ᳓दयाद् अ᳓धि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -8,9 +8,9 @@ title = "१९ अथो श्वा"
 Then not defective be our steeds!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथो॒ श्वा अस्थि॑रो भवन् ॥
+अ᳓थो श्वा᳓ अ᳓स्थिरो भवन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

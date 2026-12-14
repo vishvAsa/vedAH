@@ -23,9 +23,9 @@ Ppp. puts this paragraph after our 26, and omits *rājā* after *somas* in
 She rose, she came unto the Seven Rishis. They called her,. Come, Rich in Devotion! hither. King Soma was her calf. the Moon her milk-pail. Brihaspati. Angirasa, her milker, Drew from her udder Prayer and Holy Fervour. Fervour and Prayer maintain the Seven Rishis. He who knows this becomes a meet supporter, a priest illustri- ous for his sacred knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒द्वन॒स्पती॑नां संवत्स॒रे वृ॒क्णमपि॑ रोहति वृ॒श्चते॒ऽस्याप्रि॑यो॒ भ्रातृ॑व्यो॒ य ए॒वं वेद॑ ॥
+त᳓स्माद् व᳓नस्प᳓तीनां संवत्सरे᳓ वृक्ण᳓म् अ᳓पि रोहति वृश्च᳓ते ऽस्या᳓प्रियो भ्रा᳓तृव्यो य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ and SPP. with good reason adopts that in his text.
 Those seventy-and-seven which meet round the upper vertebrae, Let them all vanish hence away like plaguing insects' buzz and hum!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त च॒ याः स॑प्त॒तिश्च॑ सं॒यन्ति॒ ग्रैव्या॑ अ॒भि।  
-इ॒तस्ताः सर्वा॑ नश्यन्तु वा॒का अ॑प॒चिता॑मिव ॥
+सप्त᳓ च याः᳓ सप्तति᳓श् च संय᳓न्ति ग्रै᳓व्या अभि᳓ ।  
+इत᳓स् ताः᳓ स᳓र्वा नश्यन्तु वाका᳓ अपचि᳓ताम् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

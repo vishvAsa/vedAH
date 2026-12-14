@@ -21,9 +21,9 @@ and defines them as if the text read *pū́rvo átither*.
 Now that man who eats before the guest eats up the sacrifice and the merit of the house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ष्टं च॒ वा ए॒ष पू॒र्तं च॑ गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+इष्टं᳓ च वा᳓ एष᳓ पूर्तं᳓ च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

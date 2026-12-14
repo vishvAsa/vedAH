@@ -18,10 +18,10 @@ oblation.
 For expiration, vital air, and breath that amply nourishes, Let us with sacrifice adore Sarasvati whose reach is wide.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पा॒नाय॑ व्या॒नाय॑ प्रा॒णाय॒ भूरि॑धायसे।  
-सर॑स्वत्या उरु॒व्यचे॑ वि॒धेम॑ ह॒विषा॑ व॒यम् ॥
+अपाना᳓य व्याना᳓य प्राणा᳓य भू᳓रिधायसे ।  
+स᳓रस्वत्या उरुव्य᳓चे विधे᳓म हवि᳓षा वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

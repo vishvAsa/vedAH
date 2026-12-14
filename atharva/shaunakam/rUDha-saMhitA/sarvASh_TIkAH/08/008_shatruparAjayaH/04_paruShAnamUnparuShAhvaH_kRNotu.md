@@ -24,10 +24,10 @@ it?⌋
 Let Parushahva make them reeds, and let the bulrush strike them down: Bound in a mighty net let them break quickly like an arrow's shaft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑रु॒षान॒मून्प॑रुषा॒ह्वः कृ॑णोतु॒ हन्त्वे॑ना॒न्वध॑को व॒धैः।  
-क्षि॒प्रं श॒र इ॑व भज्यन्तां बृहज्जा॒लेन॒ संदि॑ताः ॥
+परुषा᳓न् अमू᳓न् परुषाह्वः᳓ कृणोतु ह᳓न्त्व् एनान् व᳓धको वधैः᳓ ।  
+क्षिप्रं᳓ शर᳓ इव भजन्तां बृहज्जाले᳓न सं᳓दिताः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

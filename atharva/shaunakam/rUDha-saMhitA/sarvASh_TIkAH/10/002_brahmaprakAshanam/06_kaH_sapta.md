@@ -21,10 +21,10 @@ does not heed that **d** is a *triṣṭubh* pāda.
 Who pierced the seven openings in the head? Who made these ears, these nostrils, eyes, and mouth, Through whose surpassing might in all directions bipeds and quadrupeds have power of motion?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कः स॒प्त खानि॒ वि त॑तर्द शी॒र्षणि॒ कर्णा॑वि॒मौ नासि॑के॒ चक्ष॑णी॒ मुख॑म्।  
-येषां॑ पुरु॒त्रा वि॑ज॒यस्य॑ म॒ह्मनि॒ चतु॑ष्पादो द्वि॒पदो॑ यन्ति॒ याम॑म् ॥
+कः᳓ सप्त᳓ खा᳓नि वि᳓ ततर्द शीर्ष᳓णि क᳓र्णाव् इमौ᳓ ना᳓सिके च᳓क्षणी मु᳓खम् ।  
+ये᳓षां पुरुत्रा᳓ विजय᳓स्य मह्न᳓नि च᳓तुष्पादो द्विप᳓दो यन्ति या᳓मम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

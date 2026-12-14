@@ -19,10 +19,10 @@ redundant pāda, unnoticed by the Anukr.
 The Sea is regent of the floods, Agni is ruler of the land, The Moon is regent of the stars: the one and only Lord be thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मु॒द्र ई॑शे स्र॒वता॑म॒ग्निः पृ॑थि॒व्या व॒शी।  
-च॒न्द्रमा॒ नक्ष॑त्राणामीशे॒ त्वमे॑कवृ॒षो भ॑व ॥
+समुद्र᳓ ईशे स्रव᳓ताम् अग्निः᳓ पृथिव्या᳓ वशी᳓ ।  
+चन्द्र᳓मा न᳓क्षत्राणाम् ईशे त्व᳓म् एकवृषो᳓ भव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

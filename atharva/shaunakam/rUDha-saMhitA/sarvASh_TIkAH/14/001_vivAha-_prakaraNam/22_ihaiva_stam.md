@@ -20,10 +20,10 @@ the same. Ppp. also has *dīrgham* for *viśvam* in **b**. ⌊Cf. MP. 1. 8.
 Be not divided; dwell ye here; reach the full time of human life. With sons and grandsons sport and play, rejoicing in your happy home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव स्तं॒ मावि यौ॑ष्टं॒ विश्व॒मायु॒र्व्य᳡श्नुतम्।  
-क्रीड॑न्तौपु॒त्रैर्नप्तृ॑भि॒र्मोद॑मानौ स्वस्त॒कौ ॥
+इहै᳓व᳓ स्तं मा᳓ वि᳓ यौष्टं वि᳓श्वम् आ᳓युर् व्य् अ᳙श्नुतम् ।  
+क्री᳓डन्तौ पुत्रै᳓र् न᳓प्तृभिर् मो᳓दमानौ स्वस्तकौ᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

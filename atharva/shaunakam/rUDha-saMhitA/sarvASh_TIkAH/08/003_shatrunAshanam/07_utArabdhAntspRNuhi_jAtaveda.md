@@ -34,10 +34,10 @@ take it from root *ribh:* cf. note to vs. 21.⌋ Ppp. has our version of
 Rescue the captives also, Jatavedas! yea, those whom Yatudha- nas' spears have captured. Strike down that fiend, blazing before him, Agni! Let spotted carrion-eating kites devour him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तार॑ब्धान्त्स्पृणुहि जातवेद उ॒तारे॑भा॒णाँ ऋ॒ष्टिभि॑र्यातु॒धाना॑न्।  
-अग्ने॒ पूर्वो॒ नि ज॑हि॒ शोशु॑चान आ॒मादः॒ क्ष्विङ्का॒स्तम॑द॒न्त्वेनीः॑ ॥
+उता᳓रब्धान्त् स्पृनुहि जातवेद उता᳓रेभाणाँ᳓ ऋष्टि᳓भिर् यातुधा᳓नान् ।  
+अ᳓ग्ने पू᳓र्वो नि᳓ जहि शो᳓शुचान आमा᳓दः क्ष्वि᳓ङ्कास् त᳓म् अदन्त्व् ए᳓नीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -38,10 +38,10 @@ perhaps *níd ṛṇám*.⌋
 Stern viewers of their sins who rule the people, forgive us what hash happened as we gambled. Not urging us to pay the debt we owed him, he with a cord hath gone to Yama's kingdom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उग्रं॑पश्ये॒ राष्ट्र॑भृ॒त्किल्बि॑षाणि॒ यद॒क्षवृ॑त्त॒मनु॑ दत्तं न ए॒तत्।  
-ऋ॒णान्नो॒ नर्णमेर्त्स॑मानो य॒मस्य॑ लो॒के अधि॑रज्जु॒राय॑त् ॥
+उ᳓ग्रंपश्ये रा᳓ष्ट्रभृत् कि᳓ल्बिषाणि य᳓द् अक्ष᳓वृत्तम् अ᳓नु दत्तम् न एत᳓त् ।  
+ऋणा᳓न् नो न᳓ ऋण᳓म् ए᳓र्त्समानो यम᳓स्य लोके᳓ अ᳓धिरज्जुर् आ᳓यत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

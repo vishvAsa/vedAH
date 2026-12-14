@@ -19,10 +19,10 @@ again our 14 **a, b** and 15 **c, d**, without other variant.
 Come hither with the Wind, yea, come with every creature borne on wings. Laden with holy verse and song the Cow hath leapt into the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं हि वाते॒नाग॑त॒ समु॒ सर्वैः॑ पत॒त्रिभिः॑।  
-व॒शा स॑मु॒द्रे प्रानृ॑त्य॒दृचः॒ सामा॑नि॒ बिभ्र॑ती ॥
+सं᳓ हि᳓ वा᳓तेना᳓गत स᳓म् उ स᳓र्वैः पतत्रि᳓भिः ।  
+वशा᳓ समुद्रे᳓ प्रा᳓नृत्यद् ऋ᳓चः सा᳓मानि बि᳓भ्रती ॥
 </details>
 
 <details><summary>पदपाठः</summary>

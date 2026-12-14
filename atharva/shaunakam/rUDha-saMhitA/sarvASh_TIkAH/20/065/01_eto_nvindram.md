@@ -8,10 +8,10 @@ title = "०१ एतो न्विन्द्रम्"
 Come, sing we praise to Indra, friends! the Hero who deserves the laud, Him who with none to aid o'ercomes all tribes of men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एतो॒ न्विन्द्रं॒ स्तवा॑म॒ सखा॑यः॒ स्तोम्यं॒ नर॑म्।  
-कृ॒ष्टीर्यो विश्वा॑ अ॒भ्य॒स्त्येक॒ इत् ॥
+ए᳓तो न्व् इ᳓न्द्रं स्त᳓वाम स᳓खाय स्तो᳓म्यं न᳓रम् ।  
+कुष्टी᳓र् यो᳓ वि᳓श्वा अभ्य् अ᳙स्त्य् ए᳓क इ᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

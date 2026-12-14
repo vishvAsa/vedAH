@@ -20,10 +20,10 @@ abrav*-. Ppp. reads at the beginning *pārśvay āstām*.
 The sides must be Anumati's, and both rib-pieces Bhaga's share, Of the knee-bones hath Mitra said, Both these are mine, and only mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒र्श्वे आ॑स्ता॒मनु॑मत्या॒ भग॑स्यास्तामनू॒वृजौ॑।  
-अ॑ष्ठी॒वन्ता॑वब्रवीन्मि॒त्रो ममै॒तौ केव॑ला॒विति॑ ॥
+पार्श्वे᳓ आस्ताम् अ᳓नुमत्या भ᳓गस्यास्ताम् अनूवृ᳓जौ ।  
+अष्ठीव᳓न्ताव् अब्रवीन् मित्रो᳓ म᳓मैतौ᳓ के᳓वलाव् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

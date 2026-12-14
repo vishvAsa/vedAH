@@ -23,10 +23,10 @@ in **c**.
 Thou for thy son shalt yearn as yearns a mother. I lay thee down and with the earth unite thee. Conjoined with sacrificial gear and butter may pot and jar stand firmly on the altar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जनि॑त्रीव॒ प्रति॑ हर्यासि सू॒नुं सं त्वा॑ दधामि पृथि॒वीं पृ॑थि॒व्या।  
-उ॒खा कु॒म्भी वेद्यां॒ मा व्य॑थिष्ठा यज्ञायु॒धैराज्ये॒नाति॑षक्ता ॥
+ज᳓नित्रीव प्र᳓ति हर्यासि सूनुं᳓ सं᳓ त्वा दधामि पृथिवीं᳓ पृथिव्या᳓ ।  
+उखा᳓ कुम्भी᳓ वे᳓द्यां मा᳓ व्यथिष्ठा यज्ञायुधै᳓र् आ᳓ज्येना᳓तिषक्ता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

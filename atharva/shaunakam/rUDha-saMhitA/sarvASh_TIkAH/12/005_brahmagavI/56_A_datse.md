@@ -20,9 +20,9 @@ and reckon the verse as 16 syllables.
 Thou bearest off the tyrants' strength, their store of merit, and their prayers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ द॑त्से जिन॒तां वर्च॑ इ॒ष्टं पू॒र्तं चा॒शिषः॑ ॥
+आ᳓ दत्से जिनतां᳓ व᳓र्च इष्टं᳓ पूर्तं᳓ चाशि᳓षः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

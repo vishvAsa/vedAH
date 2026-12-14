@@ -27,10 +27,10 @@ are the houses of Gandharvas and Apsarases.
 Where great trees are, Asvatthas and Nyagrodhas with their leafy crests, There where your swings are green and bright, and lutes and cymbals sound in tune, 'Ye have become attentive since the Apsarases have past away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रा॑श्व॒त्था न्य॒ग्रोधा॑ महावृ॒क्षाः शि॑ख॒ण्डिनः॑।  
-तत्परे॑ताप्सरसः॒ प्रति॑बुद्धा अभूतन ॥
+य᳓त्राश्वत्था᳓ न्यग्रो᳓धा महावृक्षाः᳓ शिखण्डि᳓नः ।  
+त᳓त् प᳓रेताप्सरसः प्र᳓तिबुद्धा अभूतन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

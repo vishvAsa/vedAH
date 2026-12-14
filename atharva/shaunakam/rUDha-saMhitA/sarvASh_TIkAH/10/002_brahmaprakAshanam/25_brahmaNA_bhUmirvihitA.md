@@ -21,10 +21,10 @@ of *brahma*. ⌊Ci. note to vs. 21.⌋
 By Brahma was this earth disposed: Brahma is sky arranged above. Brahma is this expanse of air lifted on high and stretched across.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णा॒ भूमि॒र्विहि॑ता॒ ब्रह्म॒ द्यौरुत्त॑रा हि॒ता।  
-ब्रह्मे॒दमू॒र्ध्वं ति॒र्यक्चा॒न्तरि॑क्षं॒ व्यचो॑ हि॒तम् ॥
+ब्र᳓ह्मणा भू᳓मिर् वि᳓हिता ब्र᳓ह्म द्यौ᳓र् उ᳓त्तरा हिता᳓ ।  
+ब्र᳓ह्मेद᳓म् ऊर्ध्वं᳓ तिर्य᳓क् चान्त᳓रिक्षं व्य᳓चो हित᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

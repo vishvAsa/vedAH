@@ -19,10 +19,10 @@ regular, thus sanctioning the resolution *-dhā-ma-naḥ*.
 We fix our thoughts on Pedu's horse, strong, off-spring of a stedfast line. Behind our backs the vipers here crouch down and lie in wait for us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पै॒द्वस्य॑ मन्महे व॒यं स्थि॒रस्य॑ स्थि॒रधा॑म्नः।  
-इ॒मे प॒श्चा पृदा॑कवः प्र॒दीध्य॑त आसते ॥
+पैद्व᳓स्य मन्महे वयं᳓ स्थिर᳓स्य स्थिर᳓धाम्नः ।  
+इमे᳓ पश्चा᳓ पृ᳓दाकवः प्रदी᳓ध्यत आसते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

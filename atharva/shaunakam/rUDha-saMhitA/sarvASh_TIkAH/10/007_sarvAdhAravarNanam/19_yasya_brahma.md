@@ -18,10 +18,10 @@ Ppp. reads for **c** *virājaṁ yasyo ”dhā ”hus*.
 Who out of many, tell me, is that Skambha Whose mouth they say is Holy Lore, his tongue the Honey- sweetened Whip, his udder is Viraj, they say?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ ब्रह्म॒ मुख॑मा॒हुर्जि॒ह्वां म॑धुक॒शामु॒त।  
-वि॒राज॒मूधो॒ यस्या॒हुः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्य ब्र᳓ह्म मु᳓खम् आहु᳓र् जिह्वां᳓ मधुकशा᳓म् उत᳓ ।  
+विरा᳓जम् ऊ᳓धो य᳓स्याहुः᳓ स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

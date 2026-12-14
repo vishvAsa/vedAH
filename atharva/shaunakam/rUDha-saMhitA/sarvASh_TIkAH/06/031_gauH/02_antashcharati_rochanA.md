@@ -33,10 +33,10 @@ Prāt. iii. 34. ⌊Ppp. also has *vyākhyan*.⌋
 As expiration from his breath his radiance penetrates within. The Bull shines out through all the sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तश्च॑रति रोच॒ना अ॒स्य प्रा॒णाद॑पान॒तः।  
-व्य᳡ख्यन्महि॒षः स्वः᳡ ॥
+अन्त᳓श् चरति रोचना᳓ अस्य᳓ प्राणा᳓द् अपानतः᳓ ।  
+व्य् अ᳙ख्यन् महिषः᳓ स्वः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

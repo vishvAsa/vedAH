@@ -21,10 +21,10 @@ initiate.' ⌊Prescribed in the schol. to Kāuś. 55. 18, as noted above.⌋
 The Master, welcoming his new disciple, into his bowels takes the Brahmachari. Three nights he holds and bears him in this belly. When he is born, the Gods convene to see him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑चा॒र्य᳡ उप॒नय॑मानो ब्रह्मचा॒रिणं॑ कृणुते॒ गर्भ॑म॒न्तः।  
-तं रात्री॑स्ति॒स्र उ॒दरे॑ बिभर्ति॒ तं जा॒तं द्रष्टु॑मभि॒संय॑न्ति दे॒वाः ॥
+आचार्य᳙ उपन᳓यमानो ब्रह्मचारि᳓णं कृणुते ग᳓र्भम् अन्तः᳓ ।  
+त᳓म् रा᳓त्रीस् तिस्र᳓ उद᳓रे बिभर्ति तं᳓ जातं᳓ द्र᳓ष्टुम् अभिसं᳓यन्ति देवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

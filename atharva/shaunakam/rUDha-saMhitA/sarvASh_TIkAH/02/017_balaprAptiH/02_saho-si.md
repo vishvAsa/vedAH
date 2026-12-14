@@ -17,9 +17,9 @@ Ppp. has *sahodā agnes saho me dhā svāhā.*
 Might art thou, give me might. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सहो॑ ऽसि॒ सहो॑ मे दाः॒ स्वाहा॑ ॥
+स᳓हो ऽसि स᳓हो मे दाः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

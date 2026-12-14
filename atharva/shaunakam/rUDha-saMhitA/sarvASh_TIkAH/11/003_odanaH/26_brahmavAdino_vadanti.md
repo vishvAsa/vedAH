@@ -35,9 +35,9 @@ should be accented.⌋
 The theologians say, Thou hast eaten the averted Odana and the Odana turned hither- ward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मवा॒दिनो॑ वदन्ति॒ परा॑ञ्चमोद॒नं प्राशीः३ प्र॒त्यञ्चा३मिति॑ ॥
+ब्रह्मवादि᳓नो वदन्ति प᳓राञ्चम् ओदनं᳓ प्रा᳓शी᳓३ः प्रत्य᳓ञ्चा३म् इ᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>

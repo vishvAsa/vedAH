@@ -33,9 +33,9 @@ syllables (a number for which the system affords no separate name), and
 He having been invited on earth, regales, invited in that, which wears all various forms on earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूतः पृथि॒व्यां भ॑क्षय॒त्युप॑हूत॒स्तस्मि॒न्यत्पृ॑थि॒व्यां वि॒श्वरू॑पम् ॥
+स᳓ उ᳓पहूतः पृथिव्यां᳓ भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓त् पृथिव्यां᳓ विश्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

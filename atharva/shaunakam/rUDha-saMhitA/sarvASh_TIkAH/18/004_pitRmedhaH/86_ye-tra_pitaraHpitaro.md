@@ -17,9 +17,9 @@ you; may ye be the best of them.
 All Fathers who are here, the Fathers here are you: let then- follow you. May ye be the most excellent of these.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येऽत्र॑ पि॒तरः॑पि॒तरो॒ येऽत्र॑ यू॒यं स्थ यु॒ष्मांस्तेऽनु॑ यू॒यं तेषां॒ श्रेष्ठा॑ भूयास्थ॥
+ये᳓ ऽत्र पित᳓रः पित᳓रो ये᳓ ऽत्र यूयं᳓ स्थ᳓ युष्मां᳓स् ते᳓ ऽनु यूयं᳓ ते᳓षां श्रे᳓ष्ठा भूयास्थ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

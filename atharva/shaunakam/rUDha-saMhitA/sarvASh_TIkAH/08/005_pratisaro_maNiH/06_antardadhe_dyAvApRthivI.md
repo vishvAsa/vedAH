@@ -21,10 +21,10 @@ at beginning of **c**, *te te devāṣ pu-*.
 I have obscured the heaven and earth, yea, and the daylight and the sun. So may these Gods whom I have set before me oppose with saving charms and banish witchcraft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तर्द॑धे॒ द्यावा॑पृथि॒वी उ॒ताह॑रु॒त सूर्य॑म्।  
-ते मे॑ दे॒वाः पु॒रोहि॑ताः प्र॒तीचीः॑ कृ॒त्याः प्र॑तिस॒रैर॑जन्तु ॥
+अन्त᳓र् दधे द्या᳓वापृथिवी᳓ उता᳓हर् उत᳓ सू᳓र्यम् ।  
+ते᳓ मे देवाः᳓ पुरो᳓हिताः प्रती᳓चीः कृत्याः᳓ प्रतिसरै᳓र् अजन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

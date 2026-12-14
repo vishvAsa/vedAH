@@ -20,10 +20,10 @@ etymologies of the various names through the hymn.
 Mitra and Varuna who help Agasti, Atri, and Angiras, and Jamadagni, Ye who help Kasyapa, who help Vasishtha, deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यावङ्गि॑रस॒मव॑थो॒ याव॒गस्तिं॒ मित्रा॑वरुणा ज॒मद॑ग्नि॒मत्त्रि॑म्।  
-यौ क॒श्यप॒मव॑थो॒ यौ वसि॑ष्ठं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+या᳓व् अ᳓ङ्गिरसम् अ᳓वथो या᳓व् अग᳓स्तिं मि᳓त्रावरुणा जम᳓दग्निम् अ᳓त्त्रिम् ।  
+यौ᳓ कश्य᳓पम् अ᳓वथो यौ᳓ व᳓सिष्ठं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

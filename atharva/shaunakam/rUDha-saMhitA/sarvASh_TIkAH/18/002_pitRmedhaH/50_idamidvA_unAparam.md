@@ -27,10 +27,10 @@ epilogue to the Iśā Upanishad, especially vss. 15, 16.⌋
 Thou seest now, and ne'er again shalt look upon, the Sun in heaven. Cover him as a mother draws her skirt about her son, O Earth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमिद्वा उ॒नाप॑रं दि॒वि प॑श्यसि॒ सूर्य॑म्।  
-मा॒ता पु॒त्रं यथा॑ सि॒चाभ्ये᳡नं भूम ऊर्णुहि॥
+इद᳓म् इ᳓द् वा᳓ उ ना᳓परं दिवि᳓ पश्यसि सू᳓र्यम् ।  
+माता᳓ पुत्रं᳓ य᳓था सिचा᳓भ्य् ए᳙नं भूम ऊर्णुहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

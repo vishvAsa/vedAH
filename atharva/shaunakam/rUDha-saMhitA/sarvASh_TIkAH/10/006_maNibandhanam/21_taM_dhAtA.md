@@ -18,10 +18,10 @@ Ppp. reads in **b** *subhūtāny akalpayat*.
 Dhatar bound on this Amulet: he ranged and ordered all that is. With this do thou subdue thy foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं धा॒ता प्रत्य॑मुञ्चत॒ स भू॒तं व्य᳡कल्पयत्।  
-तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+तं᳓ धाता᳓ प्र᳓त्य् अमुञ्चत स᳓ भूतं᳓ व्य् अ᳙कल्पयत् ।  
+ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

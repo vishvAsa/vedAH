@@ -20,10 +20,10 @@ is, "green "⌋.
 Be worship paid unto the black, worship to that with stripes across! To the brown viper reverence, reverence to the demon brood!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ऽस्त्वसि॒ताय॒ नम॒स्तिर॑श्चिराजये।  
-स्व॒जाय॑ ब॒भ्रवे॒ नमो॒ नमो॑ देवज॒नेभ्यः॑ ॥
+न᳓मो ऽस्त्व् असिता᳓य न᳓मस् ति᳓रश्चिराजये ।  
+स्वजा᳓य बभ्र᳓वे न᳓मो न᳓मो देवजने᳓भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

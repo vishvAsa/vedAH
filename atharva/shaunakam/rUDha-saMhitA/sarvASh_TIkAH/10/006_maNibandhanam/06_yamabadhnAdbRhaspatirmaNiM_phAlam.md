@@ -24,10 +24,10 @@ the Anukr. should call the verse *virāj*.
 The Charm Brihaspati hath bound, the fatness-dropping citron- wood, the potent Khadira for strength, This Agni hath put on: it yields clarified butter for this man. Again, again, from morn to morn. With this subdue thine enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्म॒णिं फालं॑ घृत॒श्चुत॑मु॒ग्रं ख॑दि॒रमोज॑से।  
-तम॒ग्निः प्रत्य॑मुञ्चत॒ सो अ॑स्मै दुह॒ आज्यं॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् मणिं᳓ फा᳓लं घृतश्चु᳓तम् उग्रं᳓ कधिर᳓म् ओ᳓जसे ।  
+त᳓म् अग्निः᳓ प्र᳓त्य् अमुञ्चत सो᳓ अस्मै दुह आ᳓ज्यं भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

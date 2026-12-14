@@ -16,9 +16,9 @@ title = "३७ अवर्तिरश्यमाना निरृतिर
 Poverty while she is being eaten. Destruction when eaten.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑र्तिर॒श्यमा॑ना॒ निरृ॑तिरशि॒ता ॥
+अ᳓वर्तिर् अश्य᳓माना नि᳓रृतिर् अशिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -28,10 +28,10 @@ Down, verily, the rivers flow, down-goeth the celestial Tree,.
 down let our foemen bend and bow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदि॒तस्त्रयो॑ अक्रमन्व्या॒घ्रः पुरु॑षो॒ वृकः॑।  
-हिरु॒ग्घि यन्ति॒ सिन्ध॑वो॒ हिरु॑ग्दे॒वो वन॒स्पति॒र्हिरु॑ङ्नमन्तु॒ शत्र॑वः ॥
+उ᳓द् इत᳓स् त्र᳓यो अक्रमन् व्याघ्रः᳓ पु᳓रुषो वृ᳓कः ।  
+हि᳓रुग् घि᳓ य᳓न्ति सि᳓न्धवो हि᳓रुग् देवो᳓ व᳓नस्प᳓तिर् हि᳓रुङ् नमन्तु श᳓त्रवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

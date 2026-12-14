@@ -28,10 +28,10 @@ Thou hast won all, far as the rivers wander. Bull, called to
 help, on our right hand thou goest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राच्या॑ दि॒शस्त्वमि॑न्द्रासि॒ राजो॒तोदी॑च्या दि॒शो वृ॑त्रहञ्छत्रु॒हो᳡सि॑।  
-यत्र॒ यन्ति॑ स्रो॒त्यास्तज्जि॒तं ते॑ दक्षिण॒तो वृ॑ष॒भ ए॑षि॒ हव्यः॑ ॥
+प्रा᳓च्या दिश᳓स् त्व᳓म् इन्द्रासि रा᳓जोतो᳓दीच्या दिशो᳓ वृत्रहन् छत्रुहो᳓ ऽसि ।  
+य᳓त्र य᳓न्ति स्रोत्या᳓स् त᳓ज् जितं᳓ ते दक्षिणतो᳓ वृषभ᳓ एषि ह᳓व्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

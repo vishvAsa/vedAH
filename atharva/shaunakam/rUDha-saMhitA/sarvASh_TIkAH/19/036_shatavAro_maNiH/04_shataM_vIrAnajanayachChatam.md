@@ -23,10 +23,10 @@ read *-nayan*, which also makes a possible text (*śatáṁ vīrā́ ajanayan*).
 A hundred men hath it produced, hundred Consumptions chased away, All fiends of evil-name it hath smitten, and shakes the Rakshasas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं वी॒रान॑जनयच्छ॒तं यक्ष्मा॒नपा॑वपत्।  
-दु॒र्णाम्नः॒ सर्वा॑न्ह॒त्वाव॒ रक्षां॑सि धूनुते ॥
+शतं᳓ वीरा᳓न् अजनयच् छतं᳓ य᳓क्ष्मान् अ᳓पावपत् ।  
+दुर्णा᳓म्नः स᳓र्वान् हत्वा᳓व र᳓क्षांसि धूनुते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,9 +23,9 @@ to that rule); but one may also conjecture that the true reading is
 Let Tvashtar in this rite in varied manner--All hail!--use forms, his well-yoked coursers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वष्टा॑ युनक्तु बहु॒धा नु रू॒पा अ॒स्मिन्य॒ज्ञे यु॑नक्तु सु॒युजः॒ स्वाहा॑ ॥
+त्व᳓ष्टा युनक्तु बहुधा᳓ नु᳓ रूपा᳓ अस्मि᳓न् यज्ञे᳓ युनक्तु सुयु᳓जः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

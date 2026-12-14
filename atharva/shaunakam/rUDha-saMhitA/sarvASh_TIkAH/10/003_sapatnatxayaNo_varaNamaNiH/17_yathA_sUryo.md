@@ -22,11 +22,11 @@ else his 'in me' is an inadvertence for 'for me.'⌋
 As Surya shines with brightest sheen, as splendour hath been stored in him, So may the Charm, the Varana, give me prosperity and fame. With lustre let it sprinkle me, and balm me with magni- ficence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सूर्यो॑ अति॒भाति॒ यथा॑स्मि॒न्तेज॒ आहि॑तम्।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था सू᳓र्यो अतिभा᳓ति य᳓थास्मिन् ते᳓ज आ᳓हितम् ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

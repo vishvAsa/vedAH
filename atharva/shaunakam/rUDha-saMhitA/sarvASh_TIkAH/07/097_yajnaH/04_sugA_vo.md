@@ -38,10 +38,10 @@ notice the redundancy of **c**, due to the apparently intruded *svā*.
 Gods, we have made your seats of easy access, who, pleased with me, have come to my libation. Bearing and bringing hitherward your treasures, after the rich warm beverage mount to heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॒गा वो॑ देवाः॒ सद॑ना अकर्म॒ य आ॑ज॒ग्म सव॑ने मा जुषा॒णाः।  
-वह॑माना॒ भर॑माणाः॒ स्वा वसू॑नि॒ वसुं॑ घ॒र्मं दिव॒मा रो॑ह॒तानु॑ ॥
+सुगा᳓ वो देवाः स᳓दना अकर्म य᳓ आजग्म᳓ स᳓वने मा जुषाणाः᳓ ।  
+व᳓हमाना भ᳓रमाणाः स्वा᳓ व᳓सूनि व᳓सुं घर्मं᳓ दि᳓वम् आ᳓ रोहता᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

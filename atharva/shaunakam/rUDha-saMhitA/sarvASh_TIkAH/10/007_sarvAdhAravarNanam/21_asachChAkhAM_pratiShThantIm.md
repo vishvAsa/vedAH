@@ -23,10 +23,10 @@ regular *anuṣṭubh*).
 Men count as 'twere a thing supreme nonentity's conspicuous branch; And lower man who serve thy branch regard it as an entity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असच्छा॒खां प्र॒तिष्ठ॑न्तीं पर॒ममि॑व॒ जना॑ विदुः।  
-उ॒तो सन्म॑न्य॒न्तेऽव॑रे॒ ये ते॒ शाखा॑मु॒पास॑ते ॥
+असच्चाखां᳓ प्रति᳓ष्ठन्तीं परम᳓म् इव ज᳓ना विदुः ।  
+उतो᳓ स᳓न् मन्यन्ते᳓ ऽवरे ये᳓ ते शा᳓खाम् उपा᳓सते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ poison-receptacle (*apakṛṣṭāvasthād etatsaṁjñād viṣopādānāt*).
 The poison have I charmed away from shaft, cement, and feather- ed end; Yea, from the barb, the neck, the horn, the poison have I charmed away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒ल्याद्वि॒षं निर॑वोचं॒ प्राञ्ज॑नादु॒त प॑र्ण॒धेः।  
-अ॑पा॒ष्ठाच्छृङ्गा॒त्कुल्म॑ला॒न्निर॑वोचम॒हं वि॒षम् ॥
+शल्या᳓द् विषं᳓ नि᳓र् अवोचम् प्रा᳓ञ्जनाद् उत᳓ पर्णधेः᳓ ।  
+अपाष्ठा᳓च् छृ᳓ङ्गात् कु᳓ल्मलान् नि᳓र् अवोचम् अह᳓म् विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

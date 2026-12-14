@@ -30,10 +30,10 @@ the like": which is doubtless the general meaning.
 The spacious Firmament, and Earth and Heaven, the Field's Queen, and the wonderful Wide-Strider, Yea, the broad middle air which Vata guardeth, may these now burn with heat while I am burning.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यावा॑पृथि॒वी उ॒र्व॑१न्तरि॑क्षं॒ क्षेत्र॑स्य॒ पत्न्यु॑रुगा॒योऽद्भु॑तः।  
-उ॑ता॒न्तरि॑क्षमु॒रु वात॑गोपं॒ त इ॒ह त॑प्यन्तां॒ मयि॑ त॒प्यमा॑ने ॥
+द्या᳓वापृथिवी᳓ उर्व् अ᳙१न्त᳓रिक्षं क्षे᳓त्रस्य प᳓त्न्य् उरुगायो᳓ ऽद्भुतः ।  
+उतान्त᳓रिक्षम् उरु᳓ वा᳓तगोपं त᳓ इह᳓ तप्यन्तां म᳓यि तप्य᳓माने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

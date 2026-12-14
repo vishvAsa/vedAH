@@ -29,10 +29,10 @@ measure."⌋
 May this our Lord of Cloudy Sky, bedewed with liquid drops preserve unequalled riches in our homes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं नो॒ नभ॑स॒स्पतिः॑ सं॒स्फानो॑ अ॒भि र॑क्षतु।  
-अस॑मातिं गृ॒हेषु॑ नः ॥
+अयं᳓ नो न᳓भसस् प᳓तिः संस्फा᳓नो अभि᳓ रक्षतु ।  
+अ᳓समातिम् गृहे᳓षु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

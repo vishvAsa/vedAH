@@ -23,10 +23,10 @@ bow-string'?⌋.
 His voice an arrow's neck, his tongue a bowstring, his windpipes fire-enveloped heads of arrows, With these the Brahman pierces through blasphemers, with God-sped bows that quell the hearts within them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जि॒ह्वा ज्या भव॑ति॒ कुल्म॑लं॒ वाङ्ना॑डी॒का दन्ता॒स्तप॑सा॒भिदि॑ग्धाः।  
-तेभि॑र्ब्र॒ह्मा वि॑ध्यति देवपी॒यून् हृ॑द्ब॒लैर्धनु॑र्भिर्दे॒वजू॑तैः ॥
+जिह्वा᳓ ज्या᳓ भ᳓वति कु᳓ल्मलं वा᳓ङ् नाडीका᳓ द᳓न्तास् त᳓पसाभि᳓दिग्धाः ।  
+ते᳓भिर् ब्रह्मा᳓ विध्यति देवपीयू᳓न् हृद्बलै᳓र् ध᳓नुर्भिर् देव᳓जूतैः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

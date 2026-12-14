@@ -28,11 +28,11 @@ catur-uttarāḥ* (referring to a plus of 4 over the normal 20).⌋
 The thundering of Prajapati in heaven is verily manifest to living creatures. Therefore I stand from right to left invested, and, O Prajapati, I cry, regard me! The man who hath this knowledge is regarded by living beings and the Lord of Creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वी॒ध्रे स्त॒नय॑ति प्र॒जाप॑तिरे॒व तत्प्र॒जाभ्यः॑ प्रा॒दुर्भ॑वति।  
-तस्मा॑त्प्राचीनोपवी॒तस्ति॑ष्ठे॒ प्रजा॑प॒तेऽनु॑ मा बुध्य॒स्वेति॑।  
-अन्वे॑नं प्र॒जा अनु॑ प्र॒जाप॑तिर्बुध्यते॒ य ए॒वं वेद॑ ॥
+य᳓द् वीध्रे᳓ स्तन᳓यति प्रजा᳓पतिर् एव᳓ त᳓त् प्रजा᳓भ्यः प्रादु᳓र् भवति ।  
+त᳓स्मात् प्राचीनोपवीत᳓स् तिष्ठे प्र᳓जापते᳓ ऽनु मा बुध्यस्वे᳓ति ।  
+अ᳓न्व् एनं प्रजा᳓ अ᳓नु प्रजा᳓पतिर् बुध्यते य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

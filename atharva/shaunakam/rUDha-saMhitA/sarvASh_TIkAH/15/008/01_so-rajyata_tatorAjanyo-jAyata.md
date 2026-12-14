@@ -18,9 +18,9 @@ metrical description of the Anukr.
 He was filled with passion: from him sprang the Rajanya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो᳡ऽर॑ज्यत॒ ततो॑राज॒न्यो᳡ऽजायत ॥
+सो᳓ ऽरज्यत त᳓तो राजन्यो᳙ ऽजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

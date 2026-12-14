@@ -19,10 +19,10 @@ adh-*; in **c** it has again *bhūmyaṁ;* in **d**, *sarvalokān vi*.
 To all the regions Rohita came, the imperial Lord of heaven. He watches over ocean, heaven, and earth and all existing things.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॒ दिशः॒ सम॑चर॒द्रोहि॒तोऽधि॑पतिर्दि॒वः।  
-दिवं॑ समु॒द्रमाद्भूमिं॒ सर्वं॑ भू॒तं वि र॑क्षति ॥
+स᳓र्वा दि᳓शः स᳓म् अचरद् रो᳓हितो᳓ ऽधिपतिर् दिवः᳓ ।  
+दि᳓वं समुद्र᳓म् आ᳓द् भू᳓मिं स᳓र्वं भूतं᳓ वि᳓ रक्षति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

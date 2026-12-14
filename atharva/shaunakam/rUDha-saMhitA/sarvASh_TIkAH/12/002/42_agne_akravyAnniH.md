@@ -23,9 +23,9 @@ defaced in Ppp.⌋
 Drive off Carnivorous Agni, thou Agni who eatest not the flesh;. carry oblation paid to Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ अक्रव्या॒न्निः क्र॒व्यादं॑ नु॒दा दे॑व॒यज॑नं वह ॥
+अ᳓ग्ने अक्रव्यान् निः᳓ क्रव्या᳓दं नुदा᳓ देवय᳓जनं वह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

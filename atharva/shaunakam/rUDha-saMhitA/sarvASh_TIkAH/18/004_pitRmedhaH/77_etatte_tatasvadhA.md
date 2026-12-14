@@ -34,9 +34,9 @@ beautiful
 To thee, O Fathers, be this cry of Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तत्ते॑ ततस्व॒धा ॥
+एत᳓त् ते तत स्वधा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

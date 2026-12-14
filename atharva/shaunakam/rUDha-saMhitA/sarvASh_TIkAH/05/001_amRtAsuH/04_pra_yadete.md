@@ -21,10 +21,10 @@ combines *-nto ‘juryám* in **b**.
 As these have gone to their primeval station, each gaining an imperishable dwelling, May kissing mothers of the bards' beloved bring the pole-draw- ing husband to the sister.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र यदे॒ते प्र॑त॒रं पू॒र्व्यं गुः सदः॑सद आ॒तिष्ठ॑न्तो अजु॒र्यम्।  
-क॒विः शु॒षस्य॑ मा॒तरा॑ रिहा॒णे जा॒म्यै धुर्यं॒ पति॑मेरयेथाम् ॥
+प्र᳓ य᳓द् एते᳓ प्रतरं᳓ पूर्व्यं᳓ गुः᳓ स᳓दःसद आति᳓ष्ठन्तो अजुर्य᳓म् ।  
+कविः᳓ शुष᳓स्य मात᳓रा रिहाणे᳓ जाम्यै᳓ धु᳓र्यं प᳓तिम् एरयेथाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

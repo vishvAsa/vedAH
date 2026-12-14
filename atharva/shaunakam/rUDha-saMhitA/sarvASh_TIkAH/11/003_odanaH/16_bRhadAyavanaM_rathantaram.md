@@ -13,9 +13,9 @@ title = "१६ बृहदायवनं रथन्तरम्"
 The Brihat is, the stirring-spoon, the Rathantara the ladle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हदा॒यव॑नं रथन्त॒रं दर्विः॑ ॥
+बृह᳓द् आय᳓वनं रथन्तरं᳓ द᳓र्विः ।
 </details>
 
 <details><summary>पदपाठः</summary>

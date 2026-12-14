@@ -19,10 +19,10 @@ The *pada*-text reads *anyáḥ:* *anyásya* in **d**, although the masc.
 Him too they call eternal; he may become new again to-day. Day and Night reproduce themselves, each from the form the other wears.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑ना॒तन॑मेनमाहुरु॒ताद्य स्या॒त्पुन॑र्णवः।  
-अ॑होरा॒त्रे प्र जा॑येते अ॒न्यो अ॒न्यस्य॑ रू॒पयोः॑ ॥
+सनात᳓नम् एनम् आहुर् उता᳓द्य᳓ स्यात् पु᳓नर्णवः ।  
+अहोरात्रे᳓ प्र᳓ जायेते अन्यो᳓ अन्य᳓स्य रूप᳓योः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

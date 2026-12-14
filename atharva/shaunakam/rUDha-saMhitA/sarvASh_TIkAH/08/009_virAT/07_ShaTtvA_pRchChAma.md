@@ -20,10 +20,10 @@ Ppp. reads *pṛchāmi ṛṣ-* in **a**.
 We, Kagyapa! six present Rishis, ask thee--for thou hast prov- ed things tried and meet for trial They call Viraj the Father of Devotion: tell her to us thy friends in all her figures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-षट्त्वा॑ पृच्छाम॒ ऋष॑यः कश्यपे॒मे त्वं हि यु॒क्तं यु॑यु॒क्षे योग्यं॑ च।  
-वि॒राज॑माहु॒र्ब्रह्म॑णः पि॒तरं॒ तां नो॒ वि धे॑हि यति॒धा सखि॑भ्यः ॥
+ष᳓ट् त्वा पृछाम ऋ᳓षयः कश्यपेमे᳓ त्वं᳓ हि᳓ युक्तं᳓ युयुक्षे᳓ यो᳓ग्यं च ।  
+विरा᳓जम् आहुर् ब्र᳓ह्मणः पित᳓रं तां᳓ नो वि᳓ धेहि यतिधा᳓ स᳓खिभ्यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

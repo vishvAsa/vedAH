@@ -24,10 +24,10 @@ which they put in place of ours. Ppp. agrees with some of them, reading
 If we have injured Air, or Earth, or Heaven, if we have wronged our Mother or our Father, May Agni Garhapatya here absolve us, and bear us up into the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒न्तरि॑क्षं पृथि॒वीमु॒त द्यां यन्मा॒तरं॑ पि॒तरं॑ वा जिहिंसि॒म।  
-अ॒यं तस्मा॒द्गार्ह॑पत्यो नो अ॒ग्निरुदिन्न॑याति सुकृ॒तस्य॑ लो॒कम् ॥
+य᳓द् अन्त᳓रिक्षं पृथिवी᳓म् उत᳓ द्या᳓म् य᳓न् मात᳓रं पित᳓रं वा जिहिंसिम᳓ ।  
+अयं᳓ त᳓स्माद् गा᳓र्हपत्यो नो अग्नि᳓र् उ᳓द् इ᳓न् नयाति सुकृत᳓स्य लोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

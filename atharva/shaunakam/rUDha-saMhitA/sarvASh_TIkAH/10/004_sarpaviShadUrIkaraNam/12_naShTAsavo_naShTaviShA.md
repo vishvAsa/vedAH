@@ -17,10 +17,10 @@ thunderbolt-bearing Indra; Indra hath slain, we have slain.
 Bereft of life and poison they lie slain by bolt-armed Indra's hand. Indra and we have slaughtered them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒ष्टास॑वो न॒ष्टवि॑षा ह॒ता इ॑न्द्रेण व॒ज्रिणा॑।  
-ज॒घानेन्द्रो॑ जघ्नि॒मा व॒यम् ॥
+नष्टा᳓सवो नष्ट᳓विषा हता᳓ इन्द्रेण वज्रि᳓णा ।  
+जघा᳓ने᳓न्द्रो जघ्निमा᳓ वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

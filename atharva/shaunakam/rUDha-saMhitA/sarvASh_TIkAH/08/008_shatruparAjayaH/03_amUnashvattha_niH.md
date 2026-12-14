@@ -31,10 +31,10 @@ badhaka* (cf. *bādhaka* and root *bādh*), are evident. See also introd.⌋
 Asvattha, rend those men; do thou devour them quickly, Khadira! Like reeds let them be broken through, down-smitten by a lifted rush.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मून॑श्वत्थ॒ निः शृ॑णीहि॒ खादा॒मून्ख॑दिराजि॒रम्।  
-ता॒जद्भङ्ग॑ इव भज्यन्तां॒ हन्त्वे॑ना॒न्वध॑को व॒धैः ॥
+अमू᳓न् अश्वत्थ निः᳓ शृणीहि खा᳓दामू᳓न् खदिराजिर᳓म् ।  
+ताज᳓द्भ᳓ङ्ग इव भजन्तां ह᳓न्त्व् एनान् व᳓धको वधैः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

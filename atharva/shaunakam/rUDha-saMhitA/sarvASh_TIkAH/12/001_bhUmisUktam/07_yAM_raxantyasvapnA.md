@@ -20,10 +20,10 @@ The verse is found also in MS. (iv. 14. 11), which reads in **c**
 May Earth, may Prithivi, always protected with ceaseless care by Gods who never slumber, May she pour out for us delicious nectar, may she bedew us with a flood of splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां रक्ष॑न्त्यस्व॒प्ना वि॑श्व॒दानीं॑ दे॒वा भूमिं॑ पृथि॒वीमप्र॑मादम्।  
-सा नो॒ मधु॑ प्रि॒यं दु॑हा॒मथो॑ उक्षतु॒ वर्च॑सा ॥
+यां᳓ र᳓क्षन्त्य् अस्वप्ना᳓ विश्वदा᳓नीं देवा᳓ भू᳓मिं पृथिवी᳓म् अ᳓प्रमादम् ।  
+सा᳓ नो म᳓धु प्रियं᳓ दुहाम् अ᳓थो उक्षतु व᳓र्चसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,9 +8,9 @@ title = "१० देव त्वप्रतिसूर्य"
 deity rivalling the Sun.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देव॑ त्वप्रतिसूर्य ॥
+दे᳓व त्वप्रतिसूर्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

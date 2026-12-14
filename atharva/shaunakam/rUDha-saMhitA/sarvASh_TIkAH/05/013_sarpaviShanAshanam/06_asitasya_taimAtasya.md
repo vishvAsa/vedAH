@@ -29,10 +29,10 @@ etc.—Bloomfield. 'Des Asita...des Manyu Streitwagen gleichsam spanne
 Even as the cord that strings the bow, I slacken, as it were, the cars. Of the All-conquering serpent's wrath, of the fierce rage of Black, and Brown, Taimata, and Apodaka.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑सि॒तस्य॑ तैमा॒तस्य॑ ब॒भ्रोरपो॑दकस्य च।  
-सा॑त्रासा॒हस्या॒हं म॒न्योरव॒ ज्यामि॑व॒ धन्व॑नो॒ वि मु॑ञ्चामि॒ रथाँ॑ इव ॥
+असित᳓स्य तैमात᳓स्य बभ्रो᳓र् अ᳓पोदकस्य च ।  
+सात्रासाह᳓स्याहं᳓ मन्यो᳓र् अ᳓व ज्या᳓म् इव ध᳓न्वनो वि᳓ मुञ्चामि र᳓थाँ इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

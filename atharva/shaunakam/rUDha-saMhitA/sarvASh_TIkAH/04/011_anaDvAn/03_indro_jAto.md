@@ -38,10 +38,10 @@ coördinate⌋; so that the reading is very suspicious. A few of our mss.
 Being produced among mankind as Indra, the Caldron works heated and brightly glowing. Let him not, with good sons, pass off in vapour who hath not eaten of the Ox with knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ जा॒तो म॑नु॒ष्ये॑ष्व॒न्तर्घ॒र्मस्त॒प्तश्च॑रति॒ शोशु॑चानः।  
-सु॑प्र॒जाः सन्त्स उ॑दा॒रे न स॑र्ष॒द्यो नाश्नी॒याद॑न॒डुहो॑ विजा॒नन् ॥
+इ᳓न्द्रो जातो᳓ मनुष्ये᳙ष्व् अन्त᳓र् घर्म᳓स् तप्त᳓श् चरति शो᳓शुचानः ।  
+सुप्रजाः᳓ स᳓न्त् स᳓ उदारे᳓ न᳓ सर्षद् यो᳓ ना᳓श्नीया᳓द् अनडु᳓हो विजान᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

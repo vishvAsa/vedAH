@@ -32,10 +32,10 @@ appears to ratify the contraction *-ṭram ’va* in **c**. ⌊Pada **d** = v.
 Who curses us, himself uncursed, or, cursed, who curses us again, Him cast I as a sop to Death, as to a dog one throws a bone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॒ शपा॒दश॑पतः॒ शप॑तो॒ यश्च॑ नः॒ शपा॑त्।  
-शुने॒ पेष्ट्र॑मि॒वाव॑क्षामं॒ तं प्रत्य॑स्यामि मृ॒त्यवे॑ ॥
+यो᳓ नः श᳓पाद् अ᳓शपतः श᳓पतो य᳓श् च नः श᳓पात् ।  
+शु᳓ने पे᳓ष्ट्रम् इवा᳓वक्षामं तं᳓ प्र᳓त्य् अस्यामि मृत्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

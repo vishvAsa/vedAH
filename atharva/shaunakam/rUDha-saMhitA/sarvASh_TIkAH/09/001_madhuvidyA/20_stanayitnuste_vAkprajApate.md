@@ -29,10 +29,10 @@ sarve tena vo śeṣam ūrjaṁ bibharti*.
 The thunder is thy voice, O Lord of Creatures: a Bull, thou castest strength on earth and heaven. To that all cattle look for their existence: with this she nourishes their force and vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्त॑नयि॒त्नुस्ते॒ वाक्प्र॑जापते॒ वृषा॒ शुष्मं॑ क्षिपसि॒ भूम्यां॑ दि॒वि।  
-तां प॒शव॒ उप॑ जीवन्ति॒ सर्वे॒ तेनो॒ सेष॒मूर्जं॑ पिपर्ति ॥
+स्तनयित्नु᳓स् ते वा᳓क् प्रजापते वृ᳓षा शु᳓ष्मं क्षिपसि भू᳓म्यां दिवि᳓ ।  
+तां᳓ पश᳓व उ᳓प जीवन्ति स᳓र्वे ते᳓नो से᳓षम् ऊ᳓र्जं पिपर्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ incomplete simile: "thy messenger, unassailable like fire, shall" etc.
 Kinsmen, inviting thee, shall go to meet thee, with thee go Agni as an active herald. Let women and their sons be friendly-minded. Thou mighty one, shalt see abundant tribute.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अच्छ॑ त्वा यन्तु ह॒विनः॑ सजा॒ता अ॒ग्निर्दू॒तो अ॑जि॒रः सं च॑रातै।  
-जा॒याः पु॒त्राः सु॒मन॑सो भवन्तु ब॒हुं ब॒लिं प्रति॑ पश्यासा उ॒ग्रः ॥
+अ᳓छ त्वा यन्तु हवि᳓नः सजाता᳓ अग्नि᳓र् दूतो᳓ अजिरः᳓ सं᳓ चरातै ।  
+जायाः᳓ पुत्राः᳓ सुम᳓नसो भवन्तु बहुं᳓ बलिं᳓ प्र᳓ति पश्यासा उग्रः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

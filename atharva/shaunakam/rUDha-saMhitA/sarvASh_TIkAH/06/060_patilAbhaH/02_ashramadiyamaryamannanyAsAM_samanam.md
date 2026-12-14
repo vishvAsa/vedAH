@@ -24,10 +24,10 @@ Comm. renders *an̄gá* by *he;* Bloomfield, "without fail."⌋
 Wooer! this girl hath toiled in vain, going to others' marriages. Now to her wedding, verily, wooer! another maid shall come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्र॑मदि॒यम॑र्यमन्न॒न्यासां॒ सम॑नं य॒ती।  
-अ॒ङ्गो न्व᳡र्यमन्न॒स्या अ॒न्याः सम॑न॒माय॑ति ॥
+अ᳓श्रमद् इय᳓म् अर्यमन्न् अन्या᳓सां स᳓मनं यती᳓ ।  
+अङ्गो᳓ न्व् अ᳙र्यमन्न् अस्या᳓ अन्याः᳓ स᳓मनम् आ᳓यति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

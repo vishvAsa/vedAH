@@ -24,11 +24,11 @@ The comm. reads *saṁkusukāt* in **b**.
 Let not the Flesh-Consumer plot against thee: depart thou far away from the Destroyer. Be Heaven and Earth and Sun and Moon thy keepers, and from the dart of Gods may Air protect thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा त्वा॑ क्र॒व्याद॒भि मं॑स्ता॒रात्संक॑सुकाच्चर॒।  
-रक्ष॑तु त्वा॒ द्यौ रक्ष॑तु पृ॑थि॒वी सूर्य॑श्च त्वा॒ रक्ष॑तां च॒न्द्रमा॑श्च।  
-अ॒न्तरि॑क्षं रक्षतु देवहे॒त्याः ॥
+मा᳓ त्वा क्रव्या᳓द् अभि᳓ मंस्तारा᳓त् सं᳓कसुकाच् चर र᳓क्षतु त्वा द्यौ᳓ र᳓क्षतु ।  
+पृथिवी᳓ सू᳓र्यश् च त्वा र᳓क्षतां चन्द्र᳓माश् च ।  
+अन्त᳓रिक्षं रक्षतु देवहेत्याः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

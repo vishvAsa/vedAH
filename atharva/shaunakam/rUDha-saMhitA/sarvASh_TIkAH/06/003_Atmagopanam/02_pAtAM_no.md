@@ -28,10 +28,10 @@ for *devī́*.
 May Heaven and Earth take care of us for victory, may Pressing- Stone and Soma save us from distress. Sarasvati, auspicious Goddess, guard us well: preserve us Agni and his kind protecting powers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒तां नो॒ द्यावा॑पृथि॒वी अ॒भिष्ट॑ये॒ पातु॒ ग्रावा॒ पातु॒ सोमो॑ नो॒ अंह॑सः।  
-पातु॑ नो दे॒वी सु॒भगा॒ सर॑स्वती॒ पात्व॒ग्निः शि॒वा ये अ॑स्य पा॒यवः॑ ॥
+पातां᳓ नो द्या᳓वापृथिवी᳓ अभि᳓ष्टये पा᳓तु ग्रा᳓वा पा᳓तु सो᳓मो नो अं᳓हसः ।  
+पा᳓तु नो देवी᳓ सुभ᳓गा स᳓रस्वती पा᳓त्व् अग्निः᳓ शिवा᳓ ये᳓ अस्य पाय᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,10 +17,10 @@ missile, ye she-*kimīdíns;* whose ye are etc. etc.
 Back fall your witcheries, Jurni! back your weapon, ye Kimidinis, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जूर्णि॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनीः।  
-यस्य॒ स्थ तम॑त्त॒ यो वः॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ॥
+जू᳓र्णि पु᳓नर् वो यन्तु यात᳓वः पु᳓नर् हेतिः᳓ किमीदिनः ।  
+य᳓स्य स्थ᳓ त᳓म् अत्त यो᳓ वो प्रा᳓हैत् त᳓म् अत्त स्वा᳓ मांसा᳓न्य् अत्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ either in **a** or in **b**. It is used in Vāit. 14. 2, in the
 Lustre art thou, illuming: as thou glowest with lustre so I too would shine with cattle, with all the lustre of a Brahman's station.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रुचि॑रसि रो॒चोऽसि॑।  
-स यथा॒ त्वं रुच्या॑ रो॒चोऽस्ये॒वाहं प॒शुभि॑श्च ब्राह्मणवर्च॒सेन॑ चरुचिषीय ॥
+रु᳓चिर् असि रोचो᳓ ऽसि ।  
+स᳓ य᳓था त्वं᳓ रु᳓च्या रोचो᳓ ऽस्य् एवा᳓हं᳓ पशु᳓भिश् च ब्राह्मणवर्चसे᳓न च रुचिषीय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -8,10 +8,10 @@ title = "१८ अयमिन्द्र वृषाकपिः"
 O Indra, this Vrishakapi hath found a slain wild animal, Dresser, and new-made pan, and knife, and wagon with a load of wood. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यमि॑न्द्र वृ॒षाक॑पिः॒ पर॑स्वन्तं ह॒तं वि॑दत्।  
-अ॒सिं सू॒नां नवं॑ च॒रुमादे॑ध॒स्यान॒ आचि॑तं॒ विश्व॑स्मादिन्द्र॒ उत्त॑रः ॥
+अय᳓म् इन्द्र वृषा᳓कपिः प᳓रस्वन्तं हतं᳓ विदत् ।  
+असिं᳓ सूनां᳓ न᳓वं चरु᳓म् आ᳓द् एधस्या᳓न आ᳓चितं वि᳓श्वस्माद् इन्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

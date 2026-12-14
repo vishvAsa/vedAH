@@ -14,9 +14,9 @@ out both the verses and the chants and the sacrificial formulas and the *bráhma
 Richas, Samans Yajus formulas and Devotion followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमृच॑श्च॒सामा॑नि च॒ यजूं॑षि च॒ ब्रह्म॑ चानु॒व्य᳡चलन् ॥
+त᳓म् ऋ᳓चश् च सा᳓मानि च य᳓जूंषि च ब्र᳓ह्म चानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

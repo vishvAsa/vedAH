@@ -24,10 +24,10 @@ regular *pan̄kti*, with the easy resolution *muñca imam* in **a**.
 Free this man, Dasavriksha! from the demon, from Grahi who hath seized his joints and members, And raise him up again, O Tree, into the world of living men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दश॑वृक्ष मु॒ञ्चेमं रक्ष॑सो॒ ग्राह्या॒ अधि॒ यैनं॑ ज॒ग्राह॒ पर्व॑सु।  
-अथो॑ एनं वनस्पते जी॒वानां॑ लो॒कमुन्न॑य ॥
+द᳓शवृक्ष मुञ्चे᳓मं᳓ र᳓क्षसो ग्रा᳓ह्या अ᳓धि यै᳓नं जग्रा᳓ह प᳓र्वसु ।  
+अ᳓थो एनम् वनस्पते जीवा᳓नां लोक᳓म् उ᳓न् नय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

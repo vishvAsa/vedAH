@@ -3,9 +3,9 @@ title = "१५ मातरिश्वा च"
 
 +++
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा॑त॒रिश्वा॑ च॒ पव॑मानश्च विपथवा॒हौ वा॒तः सार॑थी रे॒ष्मा प्र॑तो॒दः।
+मातरि᳓श्वा च प᳓वमानश् च विपथवाहौ᳓ वातः᳓ सा᳓रथी रेष्मा᳓ प्रतोदः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>

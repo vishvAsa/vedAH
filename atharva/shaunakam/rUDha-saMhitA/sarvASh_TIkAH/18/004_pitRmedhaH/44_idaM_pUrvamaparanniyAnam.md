@@ -28,10 +28,10 @@ full *triṣṭubh*. Its second pāda is identical with 1. 54 **b**.
 This is the ancient, this the recent pathway, by which thy sires of olden time departed. They who first travelled it, and they who followed, convey thee to the world where dwell the righteous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं पूर्व॒मप॑रंनि॒यानं॒ येना॑ ते॒ पूर्वे॑ पि॒तरः॒ परे॑ताः।  
-पु॑रोग॒वा ये अ॑भि॒शाचो॑ अस्य॒ तेत्वा॑ वहन्ति सु॒कृता॑मु लो॒कम् ॥
+इदं᳓ पू᳓र्वम् अ᳓परं निया᳓नं ये᳓ना ते पू᳓र्वे पित᳓रः प᳓रेताः ।  
+पुरोगवा᳓ ये᳓ अभिसा᳓चो अस्य ते᳓ त्वा वहन्ति सुकृ᳓ताम् उ लोक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

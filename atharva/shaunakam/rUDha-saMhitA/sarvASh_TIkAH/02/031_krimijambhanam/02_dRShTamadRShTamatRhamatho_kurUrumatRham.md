@@ -32,10 +32,10 @@ to *sarvāṅ ch-*, cf. iii. 11. 5, iv. 8. 3, and Prāt. ii. 17, note.⌋
 The Seen and the Invisible, and the Kururu have I crushed: Alandus, and all Chhalunas, we bruise to pieces with our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दृ॒ष्टम॒दृष्ट॑मतृह॒मथो॑ कु॒रूरु॑मतृहम्।  
-अ॒ल्गण्डू॒न्त्सर्वा॑न्छ॒लुना॒न्क्रिमी॒न्वच॑सा जम्भयामसि ॥
+दृष्ट᳓म् अदृ᳓ष्टम् अतृहम् अ᳓थो कुरू᳓रुम् अतृहम् ।  
+अल्ग᳓ण्डून्त् स᳓र्वान् छलु᳓नान् क्रि᳓मीन् व᳓चसा जम्भयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

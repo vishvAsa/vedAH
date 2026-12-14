@@ -34,10 +34,10 @@ Comm. and all five translators take *sani-* as a possessive compound
 Homage to men with blinking eyes, homage to those who hear and act! To the Field's Lord be homage paid. So let the plague-destroying Plant remove inherited disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमः॑ सनिस्रसा॒क्षेभ्यो॒ नमः॑ संदे॒श्ये॑भ्यः।  
-नमः॒ क्षेत्र॑स्य॒ पत॑ये वी॒रुत्क्षे॑त्रिय॒नाश॒न्यप॑ क्षेत्रि॒यमु॑च्छतु ॥
+न᳓मः सनिस्रसाक्षे᳓भ्यो न᳓मः संदेश्ये᳙भ्यः ।  
+न᳓मः क्षे᳓त्रस्य प᳓तये वीरु᳓त् क्षेत्रियना᳓शन्य् अ᳓प क्षेत्रिय᳓म् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

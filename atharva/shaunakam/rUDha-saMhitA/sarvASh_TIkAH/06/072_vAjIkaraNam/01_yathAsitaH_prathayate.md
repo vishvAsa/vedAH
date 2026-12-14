@@ -25,10 +25,10 @@ going' (*samānagamana*). The Petersburg Lexicon conjectures for
 Sicut anguis niger ad voluntatem se extendit, Asurarum arte magica formas novas efficiens, sic fascinum tuum, partem cum parte, conjunctum, hic hymnus efficiat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑सि॒तः प्र॒थय॑ते॒ वशाँ॒ अनु॒ वपूं॑षि कृ॒ण्वन्नसु॑रस्य मा॒यया॑।  
-ए॒वा ते॒ शेपः॒ सह॑सा॒यम॒र्कोऽङ्गे॒नाङ्गं॒ संस॑मकं कृणोतु ॥
+य᳓थासितः᳓ प्रथ᳓यते व᳓शाम् अ᳓नु व᳓पूंषि कृण्व᳓न्न् अ᳓सुरस्य माय᳓या ।  
+एवा᳓ ते शे᳓पः स᳓हसाय᳓म् अर्को᳓ ऽङ्गेना᳓ङ्गं सं᳓समकं कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -28,10 +28,10 @@ wanting.
 For us surround him, cover him with splendour, give him long life, and death when age removes him. The garment hath Brihaspati presented to Soma, to the King, to w rap about him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ धत्त ध॒त्त नो॒ वर्च॑से॒मं ज॒रामृ॑त्युं कृणुत दी॒र्घमायुः॑।  
-बृह॒स्पतिः॒ प्राय॑छ॒द्वास॑ ए॒तत्सोमा॑य॒ राज्ञे॒ परि॑धात॒वा उ॑ ॥
+प᳓रि धत्त धत्त᳓ नो व᳓र्चसेम᳓म् जरा᳓मृत्युं कृणुत दीर्घ᳓म् आ᳓युः ।  
+बृ᳓हस्प᳓तिः प्रा᳓यछद् वा᳓स एत᳓त् सो᳓माय रा᳓ज्ञे प᳓रिधातवा᳓ उ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

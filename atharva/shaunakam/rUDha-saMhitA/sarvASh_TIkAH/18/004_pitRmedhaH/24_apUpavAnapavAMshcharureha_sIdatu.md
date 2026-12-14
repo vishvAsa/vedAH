@@ -23,10 +23,10 @@ cf. ¶3 of the notes to vs. 16.⌋
 Here, mixt with cake and water rest the Charu! World-makers, makers of the path, we worship those Gods of you who here partake oblations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पू॒पवा॒नप॑वांश्च॒रुरेह सी॑दतु।  
-लो॑क॒कृतः॑ पथि॒कृतो॑ यजामहे॒ ये दे॒वानां॑हु॒तभा॑गा इ॒ह स्थ ॥
+अपूप᳓वान् अ᳓पवांश् चरु᳓र् ए᳓ह᳓ सीदतु ।  
+लोककृ᳓तः पथिकृ᳓तो यजामहे ये᳓ देवा᳓नां हुत᳓भागा इह᳓ स्थ᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

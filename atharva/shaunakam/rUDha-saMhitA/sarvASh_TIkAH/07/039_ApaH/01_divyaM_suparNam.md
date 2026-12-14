@@ -31,10 +31,10 @@ invoke him."
 May he establish in our home the master of riches, gladdening with rain in season, Mighty, strong-winged, celestial, dropping moisture, Bull of the plants and embryo of waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒व्यं सु॑प॒र्णं प॑य॒सं बृ॒हन्त॑म॒पां गर्भं॑ वृष॒भमोष॑धीनाम्।  
-अ॑भीप॒तो वृ॒ष्ट्या त॒र्पय॑न्त॒मा नो॑ गो॒ष्ठे र॑यि॒ष्ठां स्था॑पयाति ॥
+दिव्यं᳓ सुपर्णं᳓ पयसं᳓ बृह᳓न्तम् अपां᳓ ग᳓र्भं वृषभ᳓म् ओ᳓षधीनाम् ।  
+अभीपतो᳓ वृष्ट्या᳓ तर्प᳓यन्तम् आ᳓ नो गोष्ठे᳓ रयिष्ठां᳓ स्थापयाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

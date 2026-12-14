@@ -16,9 +16,9 @@ title = "६० स उपहूत"
 He, having been invited hath been invited.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूत॒ उप॑हूतः ॥
+स᳓ उ᳓पहूत उ᳓पहूतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ located in the two sides, affording access to the receptacles of urine."
 Whate'er hath gathered, as it flowed, in bowels, bladder, or in groins, Thus let the conduit, free from check, pour all its burthen as of old.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॒न्त्रेषु॑ गवी॒न्योर्यद्व॒स्तावधि॒ संश्रु॑तम्।  
-ए॒वा ते॒ मूत्रं॑ मुच्यतां ब॒हिर्बालिति॑ सर्व॒कम् ॥
+य᳓द् आन्त्रे᳓षु गवीन्यो᳓र् य᳓द् वस्ता᳓व् अ᳓धि सं᳓श्रितम् ।  
+एवा᳓ ते मू᳓त्रं मुच्यतां बहि᳓र् बा᳓ल् इ᳓ति सर्वक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

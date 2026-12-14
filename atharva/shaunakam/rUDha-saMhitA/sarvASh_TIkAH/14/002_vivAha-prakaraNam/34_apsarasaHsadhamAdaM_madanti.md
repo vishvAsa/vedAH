@@ -24,10 +24,10 @@ with *yā ’psarasas s-* (for *yā́ aps-*), and in **b** puts *antara* (for
 Apsarases rejoice and feast together between the sun and place of sacrificing. These are thy kith and kin: go thou and join them: I in due season worship thee Gandharva.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प्स॒रसः॑सधमादं मदन्ति हवि॒र्धान॑मन्त॒रा सूर्यं॑ च।  
-तास्ते॑ ज॒नित्र॑म॒भि ताः परे॑हि॒नम॑स्ते गन्धर्व॒र्तुना॑ कृणोमि ॥
+अप्सर᳓सः सधमादं मदन्ति हविर्धा᳓नम् अन्तरा᳓ सू᳓र्यं च ।  
+ता᳓स् ते जनि᳓त्रम् अभि᳓ ताः᳓ प᳓रेहि न᳓मस् ते गन्धर्वर्तु᳓ना कृणोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

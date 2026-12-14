@@ -28,10 +28,10 @@ Here ends also the sixteenth *prapāṭhaka*.
 Like a tree struck by lightning may the man be withered from the root. Who curseth us who curse not him, or, when we curse him. curseth us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॑ शपा॒दश॑पतः॒ शप॑तो॒ यश्च॑ नः॒ शपा॑त्।  
-वृ॒क्ष इ॑व वि॒द्युता॑ ह॒त आ मूला॒दनु॑ शुष्यतु ॥
+यो᳓ नः शपाद् अ᳓शपतः श᳓पतो य᳓श् च नः श᳓पात् ।  
+वृक्ष᳓ इव विद्यु᳓ता हत᳓ आ᳓ मू᳓लाद् अ᳓नु शुष्यतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

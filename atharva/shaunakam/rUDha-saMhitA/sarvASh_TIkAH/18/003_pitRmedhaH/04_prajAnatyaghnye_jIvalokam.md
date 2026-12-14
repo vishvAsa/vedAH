@@ -30,10 +30,10 @@ The verse lacks only one syllable of being a regular *triṣṭubh* (11 +
 Knowing the world of living beings, Aghnya! treading the path. of Gods which lies before thee, This is thy husband: joyfully receive him and let him mount into the world of Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑जान॒त्य᳡घ्न्ये जीवलो॒कं दे॒वानां॒ पन्था॑मनुसं॒चर॑न्ती।  
-अ॒यं ते॒गोप॑ति॒स्तं जु॑षस्व स्व॒र्गं लो॒कमधि॑ रोहयैनम् ॥
+प्रजानत्य् अ᳙घ्न्ये जीवलोकं᳓ देवा᳓नां प᳓न्थाम् अनुसंच᳓रन्ती ।  
+अयं᳓ ते गो᳓पतिस् तं᳓ जुषस्व स्वर्गं᳓ लोक᳓म् अ᳓धि रोहयैनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

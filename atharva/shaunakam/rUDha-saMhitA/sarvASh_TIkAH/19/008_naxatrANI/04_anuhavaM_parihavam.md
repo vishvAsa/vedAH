@@ -63,10 +63,10 @@ etc., and Whitney adds JB. ii. 155.⌋
 Excitement and invoking cry, ill-omened sneezing and reproof, All sounds of empty pitchers send into the distance, Savitar!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नुह॒वं प॑रिह॒वं प॑रिवा॒दं प॑रिक्ष॒वम्।  
-सर्वै॑र्मे रिक्तकु॒म्भान्परा॒ तान्त्सवि॑तः सुव ॥
+अनुहवं᳓ परिहवं᳓ परिवादं᳓ परिक्षव᳓म् ।  
+स᳓र्वैर् मे रिक्तकुम्भा᳓न् प᳓रा ता᳓न्त् स᳓वितः सुव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

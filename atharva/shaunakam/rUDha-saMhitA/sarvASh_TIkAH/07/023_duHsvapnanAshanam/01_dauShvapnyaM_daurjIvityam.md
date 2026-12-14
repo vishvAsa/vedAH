@@ -17,10 +17,10 @@ title = "०१ दौष्वप्न्यं दौर्जीवित्
 The fearful dream, and indigence, the monster, the malignant hags. All female fiends of evil name and wicked tongue we drive afar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दौष्व॑प्न्यं॒ दौर्जी॑वित्यं॒ रक्षो॑ अ॒भ्व॑मरा॒य्यः॑।  
-दु॒र्णाम्नीः॒ सर्वा॑ दु॒र्वाच॒स्ता अ॒स्मन्ना॑शयामसि ॥
+दौ᳓ष्वप्न्यम् दौ᳓र्जीवित्यं र᳓क्षो अभ्व᳙म् अराय्यः᳙ ।  
+दुर्णा᳓म्नीः स᳓र्वा दुर्वा᳓चस् ता᳓ अस्म᳓न् नाशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

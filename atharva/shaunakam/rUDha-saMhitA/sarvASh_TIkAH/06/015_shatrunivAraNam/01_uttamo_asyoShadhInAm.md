@@ -22,10 +22,10 @@ as addressed.
 Most excellent of all the plants art thou: thy vassals are the trees. Let him be subject to our power, the man who seeks to injure us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑त्त॒मो अ॒स्योष॑धीनां॒ तव॑ वृ॒क्षा उ॑प॒स्तयः॑।  
-उ॑प॒स्तिर॑स्तु॒ सो॒३॒॑स्माकं॒ यो अ॒स्माँ अ॑भि॒दास॑ति ॥
+उत्तमो᳓ अस्य् ओ᳓षधीनां त᳓व वृक्षा᳓ उपस्त᳓यः ।  
+उपस्ति᳓र् अस्तु सो᳓ ऽस्मा᳓कं यो᳓ अस्माँ᳓ अभिदा᳓सति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

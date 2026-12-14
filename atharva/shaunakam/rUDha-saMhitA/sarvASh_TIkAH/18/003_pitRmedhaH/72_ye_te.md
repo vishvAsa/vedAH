@@ -27,10 +27,10 @@ on smearing the *piṇḍas* with sacrificial butter.
 To these, thy Fathers who have passed away at first and after- ward, Let the full brook of butter run, o'erflowing with a hundred streams.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॒ पूर्वे॒परा॑गता॒ अप॑रे पि॒तर॑श्च॒ ये।  
-तेभ्यो॑ घृ॒तस्य॑ कु॒ल्यै᳡तु श॒तधा॑राव्युन्द॒ती ॥
+ये᳓ ते पू᳓र्वे प᳓रागता अ᳓परे पित᳓रश् च ये᳓ ।  
+ते᳓भ्यो घृत᳓स्य कुल्यै᳓तु शत᳓धारा व्युन्दती᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ very irregular '"*jagatī*."
 One form comes on, the other is reverted: to day and night the Strong One shapes and fits him. With humble prayer for aid we call on Surya, who knows the way, whose home is in the region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भ्य१॒॑न्यदे॑ति॒ पर्य॒न्यद॑स्यतेऽहोरा॒त्राभ्यां॑ महि॒षः कल्प॑मानः।  
-सूर्यं॑ व॒यं रज॑सि क्षि॒यन्तं॑ गातु॒विदं॑ हवामहे॒ नाध॑मानाः ॥
+अभ्य् अ᳙१न्य᳓द् एति प᳓र्य् अन्य᳓द् अस्यते ऽहोरात्रा᳓भ्यां महिषः᳓ क᳓ल्पमानः ।  
+सू᳓र्यं वयं᳓ र᳓जसि क्षिय᳓न्तं गातुवि᳓दं हवामहे ना᳓धमानाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ the comm., with one of SPP's mss. The comm. explains *kṣattā́rāu* by
 Adding and Gathering are thy two attendants, O Prajapati. May they bring hither increase, wealth abundant, inexhaustible.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑पो॒हश्च॑ समू॒हश्च॑ क्ष॒त्तारौ॑ ते प्रजापते।  
-तावि॒हा व॑हतां स्फा॒तिं ब॒हुं भू॒मान॒मक्षि॑तम् ॥
+उपोह᳓श् च समूह᳓श् च क्षत्ता᳓रौ ते प्रजापते ।  
+ता᳓व् इहा᳓ वहतां स्फातिं᳓ बहुं᳓ भूमा᳓नम् अ᳓क्षितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

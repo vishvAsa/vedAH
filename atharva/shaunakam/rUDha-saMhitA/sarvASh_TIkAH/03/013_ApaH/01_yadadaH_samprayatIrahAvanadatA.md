@@ -40,10 +40,10 @@ When yonder, streaming forth together, you sounded when the dragon was slain,
 therefore you are indeed named "rivers" (nadyàḥ); those are your names, O streams.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒दः सं॑प्रय॒तीरहा॒वन॑दता ह॒ते।  
-तस्मा॒दा न॒द्यो॒३॒॑ नाम॑ स्थ॒ ता वो॒ नामा॑नि सिन्धवः ॥
+य᳓द् अदः᳓ संप्रयती᳓र् अ᳓हाव् अ᳓नदता हते᳓ ।  
+त᳓स्माद् आ᳓ नद्यो᳙३ ना᳓म स्थ ता᳓ वो ना᳓मानि सिन्धवः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

@@ -24,10 +24,10 @@ to signify 'smeared over') is altogether obscure. Ppp. reads instead
 Narada chose the terrible Vilipti out of all the cows Which the Gods formed and framed when they had risen up from sacri- fice
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या व॒शा उ॒दक॑ल्पयन्दे॒वा य॒ज्ञादु॒देत्य॑।  
-तासां॑ विलि॒प्त्यं भी॒मामु॒दाकु॑रुत नार॒दः ॥
+या᳓ वशा᳓ उद᳓कल्पयन् देवा᳓ यज्ञा᳓द् उदे᳓त्य ।  
+ता᳓सां विलिप्त्यं᳓ भीमा᳓म् उदा᳓कुरुत नारदः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

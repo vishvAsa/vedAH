@@ -39,10 +39,10 @@ SPP's reciters gives *áva dīryatī́*⌋.
 Gracious to us be trembling earth, gracious the flaming meteor stroke! Gracious be kine who yield red milk, gracious be earth when sinking down!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॒ भूमि॑र्वेप्यमा॒ना शमु॒ल्का निर्ह॑तं च॒ यत्।  
-शं गावो॒ लोहि॑तक्षीराः॒ शं भूमि॒रव॑ तीर्य॒तीः ॥
+शं᳓ नो भू᳓मिर् वेप्यमाना᳓ श᳓म् उल्का᳓ नि᳓र्हतं च य᳓त् ।  
+शं᳓ गा᳓वो लो᳓हितक्षीराः शं᳓ भू᳓मिर् अ᳓व तीर्यतीः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ the Nakṣatra-kalpa just cited).
 May we have weather fair at noon, May we have weather fair at eve, Fair weather when the morning breaks, fair weather when the night is come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॑द्रा॒हं नो॑ म॒ध्यन्दि॑ने भद्रा॒हं सा॒यम॑स्तु नः।  
-भ॑द्रा॒हं नो॒ अह्नां॑ प्रा॒ता रात्री॑ भद्रा॒हम॑स्तु नः ॥
+भद्राहं᳓ नो मध्यं᳓दिने भद्राहं᳓ साय᳓म् अस्तु नः ।  
+भद्राहं᳓ नो अ᳓ह्नां प्राता᳓ रा᳓त्री भद्राह᳓म् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

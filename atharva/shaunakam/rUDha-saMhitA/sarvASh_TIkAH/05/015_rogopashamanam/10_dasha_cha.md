@@ -17,10 +17,10 @@ title = "१० दश च"
 ऋत॑जात॒ ऋता॑वरि॒ मधु॑ मे मधु॒ला क॑रः ॥१०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दश॑ च मे श॒तं च॑ मेऽपव॒क्तार॑ ओषधे।  
-ऋत॑जात॒ ऋता॑वरि॒ मधु॑ मे मधु॒ला क॑रः ॥
+द᳓श च मे शतं᳓ च मे ऽपवक्ता᳓र ओषधे ।  
+ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ Ppp. has at the end *nayātha.* The comm. reads in **b** *uttham.*
 Listen, one-minded, to the word I, utter, the sons, O Gods, among you, and the fathers! I trust this man to all of you: preserve him happily, and to length of days conduct him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये वो॑ देवाः पि॒तरो॒ ये च॑ पु॒त्राः सचे॑तसो मे शृणुते॒दमु॒क्तम्।  
-सर्वे॑भ्यो वः॒ परि॑ ददाम्ये॒तं स्व॒स्त्ये॑नं ज॒रसे॑ वहाथ ॥
+ये᳓ वो देवाः पित᳓रो ये᳓ च पुत्राः᳓ स᳓चेतसो मे शृणुतेद᳓म् उक्त᳓म् ।  
+स᳓र्वेभ्यो वः प᳓रि ददाम्य् एतं᳓ स्वस्त्य् ए᳙नं जर᳓से वहाथ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ front of shining things, such as stars."
 Shell that wast born from out the sea, set at the head of things that shine! With thee we slay the Rakshasas and overcome voracious fiends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑ग्र॒तो रो॑च॒नानां॑ समु॒द्रादधि॑ जज्ञि॒षे।  
-श॒ङ्खेन॑ ह॒त्वा रक्षां॑स्य॒त्त्रिणो॒ वि ष॑हामहे ॥
+यो᳓ अग्रतो᳓ रोचना᳓नां समुद्रा᳓द् अ᳓धि जज्ञिषे᳓ ।  
+शङ्खे᳓न हत्वा᳓ र᳓क्षांस्य् अत्त्रि᳓णो वि᳓ षहामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

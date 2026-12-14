@@ -34,10 +34,10 @@ it to a following initial sibilant. The comm. reads *stana* instead of
 We bend together all your minds, your vows and purposes we bend. We bend together you who stand apart with hopes opposed to ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वो॒ मनां॑सि॒ सं व्र॒ता समाकू॑तीर्नमामसि।  
-अ॒मी ये विव्र॑ता॒ स्थन॒ तान्वः॒ सं न॑मयामसि ॥
+सं᳓ वो म᳓नांसि सं᳓ व्रता᳓ स᳓म् आ᳓कूतीर् नमामसि ।  
+अमी᳓ ये᳓ वि᳓व्रता स्थ᳓न ता᳓न् वः सं᳓ नमयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

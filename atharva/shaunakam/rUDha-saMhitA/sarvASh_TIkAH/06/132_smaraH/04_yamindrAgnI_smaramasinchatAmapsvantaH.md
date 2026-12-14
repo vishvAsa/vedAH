@@ -16,10 +16,10 @@ title = "०४ यमिन्द्राग्नी स्मरमसिञ
 The charm, aglow with longing, which Indra and Agni have effused within the bosom of the floods, That spell for thee I heat by Varuna's decree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमि॑न्द्रा॒ग्नी स्म॒रमसि॑ञ्चताम॒प्स्व१॒॑न्तः शोशु॑चानं स॒हाध्या।  
-तं ते॑ तपामि॒ वरु॑णस्य॒ धर्म॑णा ॥
+य᳓म् इन्द्राग्नी᳓ स्मर᳓म् अ᳓सिञ्चताम् अप्स्व् अ᳙न्तः᳓ शो᳓शुचानं सहा᳓ध्या᳓ ।  
+तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

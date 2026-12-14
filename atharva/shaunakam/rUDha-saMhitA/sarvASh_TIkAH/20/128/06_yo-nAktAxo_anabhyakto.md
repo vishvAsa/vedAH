@@ -8,10 +8,10 @@ title = "०६ योऽनाक्ताक्षो अनभ्यक्त
 With unanointed eyes and limbs, wearing no gem or ring of gold. No priest, no Brahman's son is he: these things are ordered in the rules.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-योऽना॒क्ताक्षो॑ अनभ्य॒क्तो अम॑णि॒वो अहि॑र॒ण्यवः॑।  
-अब्र॑ह्मा॒ ब्रह्म॑णः पु॒त्रस्तो॒ता कल्पे॑षु सं॒मिता॑ ॥
+यो᳓ऽनाक्ता᳓क्षो अनभ्यक्तो᳓ अ᳓मणिवो᳓ अ᳓हिरण्य᳓वः ।  
+अ᳓ब्रह्मा ब्र᳓ह्मणः पुत्र᳓स्तोता᳓ क᳓ल्पेषु संमि᳓ता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

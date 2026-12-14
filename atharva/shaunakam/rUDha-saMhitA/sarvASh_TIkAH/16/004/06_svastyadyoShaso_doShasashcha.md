@@ -18,9 +18,9 @@ The verse is really composed of two *triṣṭubh* pādas.
 Propitious to-day be dawns and evenings. May I drink water with all my people safe around me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒स्त्य१॒॑द्योषसो॑ दो॒षस॑श्च॒ सर्व॑ आपः॒ सर्व॑गणो अशीय ॥
+स्वस्त्य् अ᳙द्यो᳓ष᳓सो दोष᳓सश् च स᳓र्व आपः स᳓र्वगणो अशीय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

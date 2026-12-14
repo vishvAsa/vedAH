@@ -37,10 +37,10 @@ made in our text; and SPP. also follows them.
 Loud boast doth Vishnu make of this achievement, like some wild beast, dread, prowling, mountain-roaming. May he approach us from the farthest distance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र तद्विष्णु॑ स्तवते वी॒र्या᳡णि मृ॒गो न भी॒मः कु॑च॒रो गि॑रि॒ष्ठाः।  
-प॑रा॒वत॒ आ ज॑गम्या॒त्पर॑स्याः ॥
+प्र᳓ त᳓द् वि᳓ष्णु स्तवते वीर्या᳙णि मृगो᳓ न᳓ भीमः᳓ कुचरो᳓ गिरिष्ठाः᳓ ।  
+पराव᳓त आ᳓ जगम्यात् प᳓रस्याः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

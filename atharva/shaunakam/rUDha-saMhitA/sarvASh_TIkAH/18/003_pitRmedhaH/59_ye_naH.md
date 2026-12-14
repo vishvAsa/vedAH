@@ -25,10 +25,10 @@ identical with vii. 104. 1 **d** above.
 Our Father's Fathers and their sires before them, they who have entered into air's wide region, For them shall self-resplendent Asuniti form bodies now accord- ing to her pleasure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये नः॑ पि॒तुःपि॒तरो॒ ये पि॑ताम॒हा य आ॑विवि॒शुरु॒र्व॑१॒॑न्तरि॑क्षम्।  
-तेभ्यः॑स्व॒राडसु॑नीतिर्नो अ॒द्य व॑थाव॒शं त॒न्वः᳡ कल्पयाति ॥
+ये᳓ नः पितुः᳓ पित᳓रो ये᳓ पितामहा᳓ य᳓ आविविशु᳓र् उर्व् अ᳙१न्त᳓रिक्षम् ।  
+ते᳓भ्यः स्वरा᳓द् अ᳓सुनीतिर् नो अद्य᳓ वथावशं᳓ तन्वः᳙ कल्पयाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

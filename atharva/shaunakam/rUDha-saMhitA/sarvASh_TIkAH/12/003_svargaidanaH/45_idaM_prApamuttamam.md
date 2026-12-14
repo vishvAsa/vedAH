@@ -22,10 +22,10 @@ in connection with anointing the vessel with butter.
 Of this have I obtained the noblest portion from that same world whence Parmeshthin gained it. Pour forth, besprinkle butter rich in fatness: the share of Angiras is here before us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं प्राप॑मुत्त॒मं काण्ड॑मस्य॒ यस्मा॑ल्लो॒कात्प॑रमे॒ष्ठी स॒माप॑।  
-आ सि॑ञ्च स॒र्पिर्घृ॒तव॒त्सम॑ङ्ग्ध्ये॒ष भा॒गो अङ्गि॑रसो नो॒ अत्र॑ ॥
+इदं᳓ प्रा᳓पम् उत्तमं᳓ का᳓ण्डम् अस्य य᳓स्माल् लोका᳓त् परमेष्ठी᳓ समा᳓प ।  
+आ᳓ सिञ्च सर्पि᳓र् घृत᳓वत् स᳓म् अङ्ग्ध्य् एष᳓ भागो᳓ अ᳓ङ्गिरसो नो अ᳓त्र ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -8,9 +8,9 @@ title = "१० इदं मह्यम्"
 This O Mandurika, is mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं मह्यं॒ मदू॒रिति॑ ॥
+इदं᳓ म᳓ह्यं म᳓दूरि᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

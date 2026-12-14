@@ -22,10 +22,10 @@ in connection with setting down the light (*dīpa*).
 Among tame beasts the black ewe is thy portion, and the bright lead is thine, they say, Flesh-eater! Mashed beans have been assigned thee for oblation go seek the dark wood and the wildernesses.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अविः॑ कृ॒ष्णा भा॑ग॒धेयं॑ पशू॒नां सीसं॑ क्र॒व्यादपि॑ च॒न्द्रं त॑ आहुः।  
-माषाः॑ पि॒ष्टा भा॑ग॒धेयं॑ ते ह॒व्यम॑रण्या॒न्या गह्व॑रं सचस्व ॥
+अ᳓विः कृष्णा᳓ भागधे᳓यं पशूनां᳓ सी᳓सं क्रव्या᳓द् अ᳓पि चन्द्रं᳓ त आहुः ।  
+मा᳓षाः पिष्टा᳓ भागधे᳓यं ते हव्य᳓म् अरण्यान्या᳓ ग᳓ह्वरं सचस्व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

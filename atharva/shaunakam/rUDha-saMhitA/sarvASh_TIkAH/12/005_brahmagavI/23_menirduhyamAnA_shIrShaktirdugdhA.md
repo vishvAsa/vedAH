@@ -16,9 +16,9 @@ title = "२३ मेनिर्दुह्यमाना शीर्षक
 A missile when milking, pain in the head when milked;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒निर्दु॒ह्यमा॑ना शीर्ष॒क्तिर्दु॒ग्धा ॥
+मेनि᳓र् दुह्य᳓माना शीर्षक्ति᳓र् दुग्धा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

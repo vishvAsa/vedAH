@@ -18,10 +18,10 @@ Ppp. reads *suvāt* in **d**. For Aditi desiring a son, compare xi. 1. 1.
 The Amulet which Aditi wore when desirous of a son, Tvashtar hath bound upon this dame and said, Be mother of a boy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं प॑रिह॒स्तमबि॑भ॒रदि॑तिः पुत्रका॒म्या।  
-त्वष्टा॒ तम॑स्या॒ आ ब॑ध्ना॒द्यथा॑ पु॒त्रं जना॑दिति॑ ॥
+यं᳓ परिहस्त᳓म् अ᳓बिभर् अ᳓दितिः पुत्रकाम्या᳓ ।  
+त्व᳓ष्टा त᳓म् अस्या आ᳓ बध्नाद् य᳓था पुत्रं᳓ ज᳓नाद् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

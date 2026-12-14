@@ -26,10 +26,10 @@ xxxix. 26.⌋
 त॒स्तुवे॑नार॒सं वि॒षम्॥११॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒स्तुवं॒ न त॒स्तुवं॒ न घेत्त्वम॑सि त॒स्तुव॑म्।  
-त॒स्तुवे॑नार॒सं वि॒षम् ॥
+तस्तु᳓वं न᳓ तस्तु᳓वं न᳓ घे᳓त् त्व᳓म् असि तस्तु᳓वम् ।  
+तस्तु᳓वेनारसं᳓ विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

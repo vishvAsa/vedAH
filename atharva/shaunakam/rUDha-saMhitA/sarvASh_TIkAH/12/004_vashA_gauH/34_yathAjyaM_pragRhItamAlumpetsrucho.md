@@ -25,10 +25,10 @@ note to vs. 6 **b**.⌋
 As molten butter, held at length, drops down to Agni from the scoop, So falls away from Agni he who gives no Cow to Brahman priests.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथाज्यं॒ प्रगृ॑हीतमालु॒म्पेत्स्रु॒चो अ॒ग्नये॑।  
-ए॒वा ह॑ ब्र॒ह्मभ्यो॑ व॒शाम॒ग्नय॒ आ वृ॑श्च॒तेऽद॑दत् ॥
+य᳓था᳓ज्यं प्र᳓गृहीतम् आलुम्पे᳓त् स्रुचो᳓ अग्न᳓ये ।  
+एवा᳓ ह ब्रह्म᳓भ्यो वशा᳓म् अग्न᳓य आ᳓ वृश्चते᳓ ऽददत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

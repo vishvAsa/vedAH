@@ -31,10 +31,10 @@ or to the next.
 Bright presence of the Gods, the luminous herald Surya hath mounted the celestial regions. Day's maker, he hath shone away the darkness, and radiant, passed o'er places hard to traverse.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चि॒त्रं दे॒वानां॑ के॒तुरनी॑कं॒ ज्योति॑ष्मान्प्र॒दिशः॒ सूर्य॑ उ॒द्यन्।  
-दि॑वाक॒रोऽति॑ द्यु॒म्नैस्तमां॑सि॒ विश्वा॑तारीद्दुरि॒तानि॑ शु॒क्रः ॥
+चित्रं᳓ देवा᳓नाम् केतु᳓र् अ᳓नीकं ज्यो᳓तिष्मान् प्रदि᳓शः सू᳓र्य उद्य᳓न् ।  
+दिवाकरो᳓ ऽति द्युम्नै᳓स् त᳓मांसि वि᳓श्वातारीद् दुरिता᳓नि शुक्रः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

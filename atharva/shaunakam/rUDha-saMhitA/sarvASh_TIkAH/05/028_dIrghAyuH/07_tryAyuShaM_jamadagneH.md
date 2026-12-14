@@ -24,10 +24,10 @@ different ending; ⌊also VS. iii. 62. GGS. ii. 9. 21 gives the
 Three lives of Jamadagni, thrice the vital force of Kasyapa, Three sights of immortality, three lives have I prepared for thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्र्या॑यु॒षं ज॒मद॑ग्नेः क॒श्यप॑स्य त्र्यायु॒षम्।  
-त्रे॒धामृत॑स्य॒ चक्ष॑णं॒ त्रीण्यायूं॑षि तेऽकरम् ॥
+त्र्यायुषं᳓ जम᳓दग्नेः कश्य᳓पस्य त्र्यायुष᳓म् ।  
+त्रेधा᳓मृ᳓तस्य च᳓क्षणं त्री᳓ण्य् आ᳓यूंषि ते ऽकरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

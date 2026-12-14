@@ -25,9 +25,9 @@ see p. 792, ¶ 2.⌋
 We have come to the light of heaven; to the light of heaven have we come: we have united with the light of Surya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग॑न्म॒ स्वः१॒॑स्व᳡रगन्म॒ सं सूर्य॑स्य॒ ज्योति॑षागन्म ॥
+अ᳓गन्म स्व᳙१ः स्व᳙र् अगन्म सं᳓ सू᳓र्यस्य ज्यो᳓तिषागन्म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

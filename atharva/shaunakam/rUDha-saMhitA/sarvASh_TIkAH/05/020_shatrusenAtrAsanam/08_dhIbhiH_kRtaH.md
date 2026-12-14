@@ -22,10 +22,10 @@ second half-verse. There is a syllable lacking in **a**.
 He shall send forth his voice whom art hath fashioned. Make thou the weapons of our warriors bristle. With Indra for ally call out our heroes, and with thy friends scatter and chase the foemen
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धी॒भिः कृ॒तः प्र व॑दाति॒ वाच॒मुद्ध॑र्षय॒ सत्व॑ना॒मायु॑धानि।  
-इन्द्र॑मेदी॒ सत्व॑नो॒ नि ह्व॑यस्व मि॒त्रैर॒मित्राँ॒ अव॑ जङ्घनीहि ॥
+धीभिः᳓ कृतः᳓ प्र᳓ वदाति वा᳓चम् उ᳓द् धर्षय स᳓त्वनाम् आ᳓युधानि ।  
+इ᳓न्द्रमेदी स᳓त्वनो नि᳓ ह्वयस्व मित्रै᳓र् अमि᳓त्राँ अ᳓व जङ्घनीहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

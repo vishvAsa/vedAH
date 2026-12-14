@@ -23,10 +23,10 @@ has), unless the word were understood as feminine.
 Mitra and Varuna, ye twain, turn carefully away from us The deadly dart that flies to-day, the missile of the wicked ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒द्य सेन्यो॑ व॒धो ऽघा॒यूना॑मु॒दीर॑ते।  
-यु॒वं तं मि॑त्रावरुणाव॒स्मद्या॑वयतं॒ परि॑ ॥
+यो᳓ अद्य᳓ से᳓न्यो वधो᳓ ऽघायू᳓नाम् उदी᳓रते ।  
+युवं᳓ तं᳓ मित्रावरुणाव् अस्म᳓द् यावयतं प᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

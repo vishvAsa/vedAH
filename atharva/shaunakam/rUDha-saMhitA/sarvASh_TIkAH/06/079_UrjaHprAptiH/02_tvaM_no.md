@@ -20,10 +20,10 @@ regards Vāyu as addressed.
 Lord of the Cloudy Sky, bestow vigour and strength on our abodes. Let wealth and treasure come to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं नो॒ नभ॑सस्पत॒ ऊर्जं॑ गृ॒हेषु॑ धारय।  
-आ पु॒ष्टमे॒त्वा वसु॑ ॥
+त्वं᳓ नो न᳓भसस् पते ऊ᳓र्जं गृहे᳓सु धारय ।  
+आ᳓ पुष्ट᳓म् एत्व् आ᳓ व᳓सु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

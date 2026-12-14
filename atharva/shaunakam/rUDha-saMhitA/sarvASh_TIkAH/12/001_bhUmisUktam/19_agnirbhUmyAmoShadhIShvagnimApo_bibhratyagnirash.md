@@ -24,10 +24,10 @@ The first part of the verse (as noted above) is wanting in Ppp.
 Agni is in the earth, in plants; the waters hold Agni in them, in the stones is Agni. Agni abideth deep in men: Agnis abide in cows and steeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्भूम्या॒मोष॑धीष्व॒ग्निमापो॑ बिभ्रत्य॒ग्निरश्म॑सु।  
-अ॒ग्निर॒न्तः पुरु॑षेषु॒ गोष्वश्वे॑ष्व॒ग्नयः॑ ॥
+अग्नि᳓र् भू᳓म्याम् ओ᳓षधीष्व् अग्नि᳓म् आ᳓पो बिभ्रत्य् अग्नि᳓र् अ᳓श्मसु ।  
+अग्नि᳓र् अन्तः᳓ पु᳓रुषेषु गो᳓ष्व् अ᳓श्वेष्व् अग्न᳓यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

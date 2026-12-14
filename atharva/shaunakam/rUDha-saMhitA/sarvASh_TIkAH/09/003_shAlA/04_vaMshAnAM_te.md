@@ -22,10 +22,10 @@ call for a descriptive epithet. Ppp. reads *naddhān vi* in **d**.
 We loose the bands of thy bamboos, of bolts, of fastening, of thatch, We loose the ties of thy side-posts, O House that holdest all we prize.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वं॒शानां॑ ते॒ नह॑नानां प्राणा॒हस्य॒ तृण॑स्य च।  
-प॒क्षाणां॑ विश्ववारे ते न॒द्धानि॒ वि चृ॑तामसि ॥
+वंशा᳓नां ते न᳓हनानां प्राणाह᳓स्य तृ᳓णस्य च ।  
+पक्षा᳓णां विश्ववारे ते नद्धा᳓नि वि᳓ चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,9 +17,9 @@ are after (*ánu*) thee.
 To thee, O Great-grandfather, and those with thee be this cry of Hail
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तत्ते॑प्रततामह स्व॒धा ये च॒ त्वामनु॑ ॥
+एत᳓त् ते प्रततामह स्वधा᳓ ये᳓ च त्वा᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

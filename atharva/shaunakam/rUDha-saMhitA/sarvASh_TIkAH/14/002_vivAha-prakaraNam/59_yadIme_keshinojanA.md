@@ -41,10 +41,10 @@ those men \[for whom they're shed\]."⌋ ⌊See Lüders, ZDMG. lviii. 507.⌋
 If, wearing long loose hair, these men have danced together in thy house, committing sin with shout and cry, May Agni free thee from that guilt, may Savitar deliver thee,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदी॒मे के॒शिनो॒जना॑ गृ॒हे ते॑ स॒मन॑र्तिषू॒ रोदे॑न कृ॒ण्वन्तो॒३॒॑घम्।  
-अ॒ग्निष्ट्वा॒तस्मा॒देन॑सः सवि॒ता च॒ प्र मु॑ञ्चताम् ॥
+य᳓दीमे᳓ केशि᳓नो ज᳓ना गृहे᳓ ते सम᳓नर्तिषू रो᳓देन कृण्व᳓न्तो ऽघ᳓म् ।  
+अग्नि᳓ष् ट्वा त᳓स्माद् ए᳓नसः सविता᳓ च प्र᳓ मुञ्चताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,10 +20,10 @@ sort of opposite of one found in Ppp., and quoted by Kāuś. (at 40. 14).
 Thy diggers are emasculate, emasculate, O, Plant art thou. The rugged mountain that produced this poison is emasculate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वध्र॑यस्ते खनि॒तारो॒ वध्रि॒स्त्वम॑स्योषधे।  
-वध्रिः॒ स पर्व॑तो गि॒रिर्यतो॑ जा॒तमि॒दं वि॒षम् ॥
+व᳓ध्रयस् ते खनिता᳓रो व᳓ध्रिस् त्व᳓म् अस्य् ओषधे ।  
+व᳓ध्रिः स᳓ प᳓र्वतो गिरि᳓र् य᳓तो जात᳓म् इदं᳓ विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

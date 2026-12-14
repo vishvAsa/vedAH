@@ -23,10 +23,10 @@ reading *pādáyāthas*, would make everything right.
 Ye, Indra, Agni, Kama! come together and cast mine adver- saries down beneath me. When they have sunk into the deepest darkness, O Agni, with thy fire consume their dwellings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑न्द्रा॒ग्नी का॑म स॒रथं॒ हि भू॒त्वा नी॒चैः स॒पत्ना॒न्मम॑ पादयाथः।  
-तेषां॑ प॒न्नाना॑मध॒मा तमां॒स्यग्ने॒ वास्तू॑न्यनु॒निर्द॑ह॒ त्वम् ॥
+इन्द्राग्नी᳓ काम सर᳓थं हि᳓ भूत्वा᳓ नीचैः᳓ सप᳓त्नान् म᳓म पादयाथः ।  
+ते᳓षां पन्ना᳓नाम् अधमा᳓ त᳓मांस्य् अ᳓ग्ने वा᳓स्तून्य् अनुनि᳓र्दह त्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

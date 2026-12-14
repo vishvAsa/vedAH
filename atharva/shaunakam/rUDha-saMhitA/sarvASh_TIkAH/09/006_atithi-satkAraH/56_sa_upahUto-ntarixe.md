@@ -18,9 +18,9 @@ Ppp. adds *antarikṣe patanty antarikṣā ”bhāti* ⌊*svargo* etc.⌋.
 He, having been invited in air, regales, invited, in that which wears all various forms in air.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूतो॒ऽन्तरि॑क्षे भक्षय॒त्युप॑हूत॒स्तस्मि॒न्यद॒न्तरि॑क्षे वि॒श्वरू॑पम् ॥
+स᳓ उ᳓पहूतो ऽन्त᳓रिक्षे भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓द् दिवि᳓ विश्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,12 +24,12 @@ verse reads most naturally as a *bhurig ākṛti* (12 + ll: l1 + 11: 44 =
 With flying feet his tawny coursers carry the bright God through, the sky, aglow with splendour. Whose limbs uplifted fire and heat the heavens: hither he shines- with beams of golden colour. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒क्रं व॑हन्ति॒ हर॑यो रघु॒ष्यदो॑ दे॒वं दि॒वि वर्च॑सा॒ भ्राज॑मानम्।  
-यस्यो॒र्ध्वा दिवं॑ त॒न्व१॒॑स्तप॑न्त्य॒र्वाङ्सु॒वर्णैः॑ पट॒रैर्वि भाति॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+शुक्रं᳓ वहन्ति ह᳓रयो रघुष्य᳓दो देवं᳓ दिवि᳓ व᳓र्चसा भ्रा᳓जमानम् ।  
+य᳓स्योर्ध्वा᳓ दि᳓वं तन्व᳙१स् त᳓पन्त्य् अर्वा᳓ङ् सुव᳓र्णैः पटरै᳓र् वि᳓ भा᳓ति ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

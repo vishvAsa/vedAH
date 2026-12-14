@@ -8,9 +8,9 @@ title = "११ देवी हनत्कुहनत्"
 Where beating will the Goddess
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वी ह॑न॒त्कुह॑नत् ॥
+देवी᳓ हनत् कु᳓हनत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

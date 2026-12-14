@@ -28,10 +28,10 @@ verse (8 + 8: 12 + 10 = 38) is poorly described by the Anukr.
 Best, making household wealth increase. Indra our saviour, kills the foe. May he from outmost point be our potector, and from the centre and from west and eastward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्त्रा॒तोत वृ॑त्र॒हा प॑र॒स्फानो॒ वरे॑ण्यः।  
-स र॑क्षि॒ता च॑रम॒तः स म॑ध्य॒तः स प॒श्चात्स पु॒रस्ता॑न्नो अस्तु ॥
+इ᳓न्द्रस् त्रातो᳓त᳓ वृत्रहा᳓ परस्फा᳓नो व᳓रेण्यः ।  
+स᳓ रक्षिता᳓ चरमतः᳓ स᳓ मध्यतः᳓ स᳓ पश्चा᳓त् स᳓ पुर᳓स्तान् नो अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,10 +22,10 @@ castes are addressed.
 Prince! like a poisoned arrow, like a deadly snake, O lord of kine! Dire is the Brahman's arrow: he pierces his enemies therewith.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इषु॑रिव दि॒ग्धा नृ॑पते पृदा॒कूरि॑व गोपते।  
-सा ब्रा॑ह्म॒णस्येषु॑र्घो॒रा तया॑ विध्यति॒ पीय॑तः ॥
+इ᳓षुर् इव दिग्धा᳓ नृपते पृदाकू᳓र् इव गोपते ।  
+सा᳓ ब्राह्मण᳓स्ये᳓षुर् घोरा᳓ त᳓या विध्यति पी᳓यतः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

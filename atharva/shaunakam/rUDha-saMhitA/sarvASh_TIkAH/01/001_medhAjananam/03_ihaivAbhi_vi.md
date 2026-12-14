@@ -23,10 +23,10 @@ sacred learning, as also in **c**.⌋
 Here, even here, spread sheltering arms like the two bow-ends strained with cord. This let Vachaspati confirm. In me be Knowledge, yea, in me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैवाभि वि त॑नू॒भे आर्त्नी॑ इव॒ ज्यया॑।  
-वा॒चस्पति॒र्नि य॑च्छतु॒ मय्ये॒वास्तु॒ मयि॑ श्रु॒तम् ॥
+इहै᳓वा᳓भि᳓ वि᳓ तनूभे᳓ आ᳓र्त्नी इव ज्य᳓या ।  
+वाच᳓स् प᳓तिर् नि᳓ यछतु म᳓य्य् एवा᳓स्तु म᳓यि श्रुत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

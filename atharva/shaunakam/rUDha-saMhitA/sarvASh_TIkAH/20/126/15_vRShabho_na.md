@@ -8,10 +8,10 @@ title = "१५ वृषभो न"
 Like as a bull with pointed horn, loud bellowing amid the herds, Sweet to thine heart, O Indra, is the brew which she who tends thee pours. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृ॑ष॒भो न ति॒ग्मशृ॑ङ्गो॒ऽन्तर्यू॒थेषु॒ रोरु॑वत्।  
-म॒न्थस्त॑ इन्द्र॒ शं हृ॒दे यं ते॑ सु॒नोति॑ भाव॒युर्विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+वृषभो᳓ न᳓ तिग्म᳓शृङ्गो ऽन्त᳓र् यूथे᳓षु रो᳓रुवत् ।  
+मन्थ᳓स् त इन्द्र शं᳓ हृदे᳓ यं᳓ ते सुनो᳓ति भावयु᳓र् वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

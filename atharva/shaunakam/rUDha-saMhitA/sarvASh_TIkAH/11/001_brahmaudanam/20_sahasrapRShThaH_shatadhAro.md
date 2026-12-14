@@ -32,10 +32,10 @@ rule, iii. 93.⌋
 With thousand streams and Prishthas, undecaying, Brahmaudana is celestial, God-reaching. Those I give up to thee with all their children. Force them to tribute, but to me be gracious.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑पृष्ठः श॒तधा॑रो॒ अक्षि॑तो ब्रह्मौद॒नो दे॑व॒यानः॑ स्व॒र्गः।  
-अ॒मूंस्त॒ आ द॑धामि प्र॒जया॑ रेषयैनान्बलिहा॒राय॑ मृडता॒न्मह्य॑मे॒व ॥
+सह᳓स्रपृष्ठः शत᳓धारो अ᳓क्षितो ब्रह्मौदनो᳓ देवया᳓नः स्वर्गः᳓ ।  
+अमूं᳓स् त आ᳓ दधामि प्रज᳓या रेषयैनान् बलिहारा᳓य मृडतान् म᳓ह्यम् एव᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

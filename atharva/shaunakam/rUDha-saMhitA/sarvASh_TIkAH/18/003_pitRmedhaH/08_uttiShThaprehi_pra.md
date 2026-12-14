@@ -31,10 +31,10 @@ yet later (82. 31) the gathering up and carrying away the bone-relics.
 Rise up, advance, run forward: make thy dwelling in water that shall be thy place to rest in There dwelling in accordance with the Fathers delight thyself with Soma and libations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठ॒प्रेहि॒ प्र द्र॒वौकः॑ कृणुष्व सलि॒ले स॒धस्थे॑।  
-तत्र॒ त्वं पि॒तृभिः॑संविदा॒नः सं सोमे॑न॒ मद॑स्व॒ सं स्व॒धाभिः॑ ॥
+उ᳓त् तिष्ठ प्रे᳓हि प्र᳓ द्रवौ᳓कः कृणुष्व सलिले᳓ सध᳓स्थे ।  
+त᳓त्र त्वं᳓ पितृ᳓भिः संविदानः᳓ सं᳓ सो᳓मेन म᳓दस्व सं᳓ स्वधा᳓भिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

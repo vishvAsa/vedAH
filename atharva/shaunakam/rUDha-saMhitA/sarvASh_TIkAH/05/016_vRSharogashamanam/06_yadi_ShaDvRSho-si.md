@@ -16,9 +16,9 @@ title = "०६ यदि षड्वृषोऽसि"
 यदि॑ षड्-वृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ षड्वृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि षड्वृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

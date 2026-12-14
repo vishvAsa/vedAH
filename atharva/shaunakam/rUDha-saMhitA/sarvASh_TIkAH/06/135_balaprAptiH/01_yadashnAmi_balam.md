@@ -21,10 +21,10 @@ anupātayati*. Pāda **b** is deficient unless we read *va-jṛ-am*.
 Whate'er I eat I turn to strength, and thus I grasp the Thunder- bolt, Rending the shoulders of that man as Indra shattered Vritra's neck.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒श्नामि॒ बलं॑ कुर्व इ॒त्थं वज्र॒मा द॑दे।  
-स्क॒न्धान॒मुष्य॑ शा॒तय॑न्वृ॒त्रस्ये॑व॒ शची॒पतिः॑ ॥
+य᳓द् अश्ना᳓मि ब᳓लं कुर्व इत्थं᳓ व᳓ज्रम् आ᳓ ददे ।  
+स्कन्धा᳓न् अमु᳓ष्य शात᳓यन् वृत्र᳓स्येव श᳓चीप᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

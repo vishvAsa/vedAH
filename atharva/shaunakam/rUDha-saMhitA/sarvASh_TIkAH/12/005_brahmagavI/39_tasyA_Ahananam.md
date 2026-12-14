@@ -19,9 +19,9 @@ Ppp. combines *tasyā ”han-*.
 Her slaughter is the sin of witchcraft, her cutting-up is a thunder- bolt, her undigested grass is a secret spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॑ आ॒हन॑नं कृ॒त्या मे॒निरा॒शस॑नं वल॒ग ऊब॑ध्यम् ॥
+त᳓स्या आह᳓ननं कृत्या᳓ मेनि᳓र् आश᳓सनं वलग᳓ ऊ᳓बध्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

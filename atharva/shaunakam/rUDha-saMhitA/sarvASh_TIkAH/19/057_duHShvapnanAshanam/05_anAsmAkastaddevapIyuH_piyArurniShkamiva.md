@@ -38,11 +38,11 @@ mss., after *pári*, as does SPP.⌋
 The evil dream that threatens us, threatens our cattle or our home. That let the scorner of the Gods, the alien mischief-maker bind as a gold jewel round his neck.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नास्मा॒कस्तद्दे॑वपी॒युः पिया॑रुर्नि॒ष्कमि॑व॒ प्रति॑ मुञ्चताम्।  
-नवा॑र॒त्नीनप॑मया अ॒स्माकं॒ ततः॒ परि॑।  
-दुः॒ष्वप्न्यं॒ सर्वं॑ द्विष॒ते निर्द॑यामसि ॥
+अनास्माक᳓स् त᳓द् देवपीयुः᳓ पि᳓यारुर् निष्क᳓म् इव प्र᳓ति मुञ्चताम् ।  
+न᳓वारत्नी᳓न् अ᳓पमया अस्मा᳓कं त᳓तः प᳓रि ।  
+दुष्व᳓प्न्यं स᳓र्वं द्विषते᳓ नि᳓र् दयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

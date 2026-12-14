@@ -22,10 +22,10 @@ grains"; the Kāuś. makes no mention of it.
 Let these which Gods have held for thee, these beakers covered o'er with cake, Be full of sacred food for thee, distilling fatness, rich in mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पू॒पापि॑हितान्कु॒म्भान्यांस्ते॑ दे॒वा अधा॑रयन्।  
-ते ते॑ सन्तु स्व॒धाव॑न्तो॒मधु॑मन्तो घृत॒श्चुतः॑ ॥
+अपूपा᳓पिहितान् कुम्भा᳓न् यां᳓स् ते देवा᳓ अ᳓धारयन् ।  
+ते᳓ ते सन्तु स्वधा᳓वन्तो म᳓धुमन्तो घृतश्चु᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

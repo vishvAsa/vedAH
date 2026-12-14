@@ -15,11 +15,11 @@ title = "०५ कालेऽयमङ्गिरा देवोऽथर्
 Atharvan and this Angiras in Kala are supreme o'er heaven. Both this world and the world that is most lofty, the pure worlds and pure intermediate spaces,--
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लेऽयमङ्गि॑रा दे॒वोऽथ॑र्वा॒ चाधि॑ तिष्ठतः।  
-इ॒मं च॑ लो॒कं प॑र॒मं च॑ लो॒कं पुण्यां॑श्च लो॒कान्विधृ॑तीश्च॒ पुण्याः॑।  
-सर्वां॑ल्लो॒कान॑भि॒जित्य॒ ब्रह्म॑णा का॒लः स ई॑यते पर॒मो नु दे॒वः ॥
+काले᳓ ऽय᳓म् अ᳓ङ्गिरा देवो᳓ ऽथर्वा चा᳓धि तिष्ठतः ।  
+इमं᳓ च लोकं᳓ परमं᳓ च लोकं᳓ पु᳓ण्यांश् च लोका᳓न् वि᳓धृतीश् च पु᳓ण्याः ।  
+स᳓र्वांल् लोका᳓न् अभिजि᳓त्य ब्र᳓ह्मणा कालः᳓ स᳓ ईयते परमो᳓ नु᳓ देवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ RV. ⌊vs. 23⌋ and Ppp. read in **b** *trāíṣṭubhād vā trāíṣṭubha
 How on the Gayatri the Gayatri was based; how from the Trishtup they fashioned the Trishtup forth: How on the Jagati was based the Jagati--they who know this have won themselves immortal life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्गा॑य॒त्रे अधि॑ गाय॒त्रमाहि॑तं॒ त्रैष्टु॑भं वा॒ त्रैष्टु॑भान्नि॒रत॑क्षत।  
-यद्वा॒ जग॒ज्जग॒त्याहि॑तं प॒दं य इत्तद्वि॒दुस्ते अ॑मृत॒त्वमा॑नशुः ॥
+य᳓द् गायत्रे᳓ अ᳓धि गायत्र᳓म् आ᳓हितं त्रै᳓ष्टुभं वा त्रै᳓ष्टुभान् निर᳓तक्षत ।  
+य᳓द् वा ज᳓गज् ज᳓गत्य् आ᳓हितं पदं᳓ य᳓ इ᳓त् त᳓द् विदु᳓स् ते᳓ अमृतत्व᳓म् आनुशुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -49,10 +49,10 @@ what black magic this is.⌋
 Ye are the power of Indra, ye the force and strength of Indra, ye his hero might and manliness. I join you with the bonds of Prayer to the victorious enterprise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒स्यौज॒ स्थेन्द्र॑स्य॒ सह॒ स्थेन्द्र॑स्य॒ बलं॒ स्थेन्द्र॑स्य वी॒र्यं१॒॑ स्थेन्द्र॑स्य नृ॒म्णं स्थ॑।  
-जि॒ष्णवे॒ योगा॑य ब्रह्मयो॒गैर्वो॑ युनज्मि ॥
+इ᳓न्द्रस्यौ᳓ज स्थे᳓न्द्रस्य स᳓ह स्थे᳓न्द्रस्य ब᳓लं स्थे᳓न्द्रस्य वीर्य᳙१ं स्थे᳓न्द्रस्य नृम्णं᳓ स्थ ।  
+जिष्ण᳓वे यो᳓गाय ब्रह्मयोगै᳓र् वो युनज्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

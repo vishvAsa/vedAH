@@ -16,9 +16,9 @@ title = "१४ सर्वाण्यस्यां क्रूराणि
 In her are all dreadful, deeds, all slaughters of mankind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॑ण्यस्यां क्रू॒राणि॒ सर्वे॑ पुरुषव॒धाः ॥
+स᳓र्वाण्य् अस्यां क्रूरा᳓णि स᳓र्वे पुरुषवधाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

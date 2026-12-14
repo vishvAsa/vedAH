@@ -25,10 +25,10 @@ Pāṇini viii. 2. 19⌋.
 May waters, lightning, cloud, and rain, boon springs and serpents tend you well. Urged by the Maruts let the clouds pour down their rain upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॑ वि॒द्युद॒भ्रं व॒र्षं सं वो॑ऽवन्तु सु॒दान॑व॒ उत्सा॑ अजग॒रा उ॒त।  
-म॒रुद्भिः॒ प्रच्यु॑ता मे॒घाः प्राव॑न्तु पृथि॒वीमनु॑ ॥
+आ᳓पो विद्यु᳓द् अभ्रं᳓ वर्षं᳓ सं᳓ वो ऽवन्तु सुदा᳓नव उ᳓त्सा अजगरा᳓ उत᳓ ।  
+मरु᳓द्भिः प्र᳓च्युता मेघाः᳓ प्रा᳓वन्तु पृथिवी᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

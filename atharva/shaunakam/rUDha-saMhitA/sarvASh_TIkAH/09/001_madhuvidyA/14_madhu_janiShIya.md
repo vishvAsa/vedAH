@@ -23,10 +23,10 @@ it is not) the Anukr. counts out a good *purauṣṇih*.
 Fain would I bring forth sweetness, fain would make it mine. Bringing milk, Agni! have I come: splendour and strength bestow on me!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मधु॑ जनिषीय॒ मधु॑ वंशिषीय।  
-पय॑स्वानग्न॒ आग॑मं॒ तं मा॒ सं सृ॑ज॒ वर्च॑सा ॥
+म᳓धु जनिषीय म᳓धु वंसिषीय ।  
+प᳓यस्वान् अग्न आ᳓गमं तं᳓ मा सं᳓ सृज व᳓र्चसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,10 +17,10 @@ a quarter, the sacrifice a quarter, the domestic animals a quarter.
 Four-parted was the Cow's prolific humour. One-fourth is Water, one-fourth life eternal, one-fourth is sacri- fice, one-fourth are cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॑तु॒र्धा रेतो॑ अभवद्व॒शायाः॑।  
-आप॒स्तुरी॑यम॒मृतं॒ तुरी॑यं य॒ज्ञस्तुरी॑यं प॒शव॒स्तुरी॑यम् ॥
+चतुर्धा᳓ रे᳓तो अभवद् वशा᳓याः ।  
+आ᳓पस् तु᳓रीयम् अमृ᳓तं तु᳓रीयं यज्ञ᳓स् तु᳓रीयं पश᳓वस् तु᳓रीयम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ The verse occurred above, as iv. 1. 1 ⌊where *viṣṭhā́s* is rendered
 Eastward at first the prayer was generated: Vena disclosed bright flashes from the summit, Disclosed his deepest nearest revelations, womb of the non- existent and existent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ जज्ञा॒नं प्र॑थ॒मं पु॒रस्ता॒द्वि सी॑म॒तः सु॒रुचो॑ वे॒न आ॑वः।  
-स बु॒ध्न्या॑ उप॒मा अ॑स्य वि॒ष्ठाः स॒तश्च॒ योनि॒मस॑तश्च॒ वि वः॑ ॥
+ब्र᳓ह्म जज्ञानं᳓ प्रथमं᳓ पुर᳓स्ताद् वि᳓ सीमतः᳓ सुरु᳓चो वेन᳓ आवः ।  
+स᳓ बुध्न्या᳙ उपमा᳓ अस्य विष्ठाः᳓ सत᳓श् च यो᳓निम् अ᳓सतश् च वि᳓ वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,11 +19,11 @@ part of the text of verse 4 and of this.
 Whither, etc. Thither let Soma lead me, let Soma vouchsafe me vital sap. All hail to Soma!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ ब्रह्म॒विदो॒ यान्ति॑ दी॒क्षया॒ तप॑सा स॒ह।  
-सोमो॑ मा॒ तत्र॑ नयतु॒ पयः॒ सोमो॑ दधातु मे।  
-सोमा॑य॒ स्वाहा॑ ॥
+य᳓त्र ब्रह्मवि᳓दो या᳓न्ति दीक्ष᳓या त᳓पसा सह᳓ ।  
+सो᳓मो मा त᳓त्र नयतु प᳓यः सो᳓मो दधातु मे ।  
+सो᳓माय स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

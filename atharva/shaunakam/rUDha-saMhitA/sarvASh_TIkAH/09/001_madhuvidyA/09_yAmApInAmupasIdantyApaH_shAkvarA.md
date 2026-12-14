@@ -21,10 +21,10 @@ and the following one are lost in Ppp. The Anukr. ⌊seems to scan as 11 +
 On whom, well-fed, the Waters wait in worship, and steers and self-refulgent bulls attend her. For thee, for one like thee down pour the Waters, and cause desire and strength to rain upon thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यामापी॑नामुप॒सीद॒न्त्यापः॑ शाक्व॒रा वृ॑ष॒भा ये स्व॒राजः॑।  
-ते व॑र्षन्ति॒ ते व॑र्षयन्ति त॒द्विदे॒ काम॒मूर्ज॒मापः॑ ॥
+या᳓म् आ᳓पीनाम् उपसी᳓दन्त्य् आ᳓पः शाक्वरा᳓ वृषभा᳓ ये᳓ स्वरा᳓जः ।  
+ते᳓ वर्षन्ति ते᳓ वर्षयन्ति तद्वि᳓दे का᳓मम् ऊ᳓र्जम् आ᳓पः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

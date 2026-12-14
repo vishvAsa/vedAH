@@ -28,10 +28,10 @@ mss. accent *bharadvājás*. In our text, the accent-sign printed over
 Verily, Night, I know thy name, Dropper of Fatness art thou called. Thee Bharadvaja knew as such: as such be watchful o'er our wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेद॒ वै रा॑त्रि ते॒ नाम॑ घृ॒ताची॒ नाम॒ वा अ॑सि।  
-तां त्वां भ॒रद्वा॑जो वेद॒ सा नो॑ वि॒त्तेऽधि॑ जाग्रति ॥
+वे᳓द वै᳓ रात्रि ते ना᳓म घृता᳓ची ना᳓म वा᳓ असि ।  
+तां᳓ त्वां᳓ भर᳓द्वाजो वेद सा᳓ नो वित्ते᳓ ऽधि जाग्रति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,9 +25,9 @@ kāmaṁkāmaṁ yajamānan maha yaḥ*.
 Waters from Vamdevya come, from Yajnayajniya sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊर्ज॒ एहि॒ स्वध॑ एहि॒ सूनृ॑त॒ एहीरा॑व॒त्येहीति॑ ॥
+ऊ᳓र्ज ए᳓हि स्व᳓ध एहि सू᳓नृत ए᳓ही᳓रावत्य् ए᳓ही᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ Ppp. reads *kṛṇvanti* in **b**. Here, to preserve the balance of forms,
 Let all the people celebrate the rite of Savitar the God. Sweet unto us be Waters, Plants propitious!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वस्य॑ सवि॒तुः स॒वे कर्म॑ कृण्वन्तु॒ मानु॑षाः।  
-शं नो॑ भवन्त्व॒प ओष॑धीः शि॒वाः ॥
+देव᳓स्य सवितुः᳓ सवे᳓ क᳓र्म कृण्वन्तु मा᳓नुषाः ।  
+शं᳓ नो भवन्त्व् अप᳓ ओ᳓षधीः शिवाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

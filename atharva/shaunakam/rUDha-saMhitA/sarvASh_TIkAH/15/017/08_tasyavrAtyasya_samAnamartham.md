@@ -21,10 +21,10 @@ three is obscure; Aufrecht leaves them untranslated.
 With one and the same object the Gods go round the Year and the Seasons follow round the Vratya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-स॑मा॒नमर्थं॒ परि॑ यन्ति दे॒वाः सं॑वत्स॒रं वा ए॒तदृ॒तवो॑ऽनु॒परि॑यन्ति॒ व्रात्यं॑ च ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+समान᳓म् अ᳓र्थं प᳓रि यन्ति देवाः᳓ संवत्सरं᳓ वा᳓ एत᳓द् ऋत᳓वो ऽनुप᳓रियन्ति व्रा᳓त्यं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

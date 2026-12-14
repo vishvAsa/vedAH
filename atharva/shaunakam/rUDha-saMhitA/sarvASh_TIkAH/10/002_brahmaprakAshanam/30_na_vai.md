@@ -20,10 +20,10 @@ at end of **b**, and *yasmāt* in **d**.
 Sight leaves him not, breath quits not him before life's natural decay, Who knows the fort of Brahma, yea, the fort whence Purusha is named.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न वै तं चक्षु॑र्जहाति॒ न प्रा॒णो ज॒रसः॑ पु॒रा।  
-पुरं॒ यो ब्रह्म॑णो॒ वेद॒ यस्याः॒ पुरु॑ष उ॒च्यते॑ ॥
+न᳓ वै᳓ त᳓म् च᳓क्षुर् जहाति न᳓ प्राणो᳓ जर᳓सः पुरा᳓ ।  
+पु᳓रं यो᳓ ब्र᳓ह्मणो वे᳓द य᳓स्याः पु᳓रुष उच्य᳓ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

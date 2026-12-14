@@ -35,10 +35,10 @@ To those most mighty hath it gone, most manly in vigour, by whose strength the w
 To those most mighty hath it gone, most manly in vigour, by whose strength the worlds were stablished, Who rule as Lords resistless in their grandeur, Vishnu and Varuna, at the prayer of morning.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ययो॒रोज॑सा स्कभि॒ता रजां॑सि॒ यौ वी॒र्यै᳡र्वी॒रत॑मा॒ शवि॑ष्ठा।  
-यौ पत्ये॑ते॒ अप्र॑तीतौ॒ सहो॑भि॒र्विष्णु॑मग॒न्वरु॑णं पू॒र्वहू॑तिः ॥
+य᳓योर् ओ᳓जसा स्कभिता᳓ र᳓जांसि यौ᳓ वीर्यै᳓र् वीर᳓तमा श᳓विष्ठा ।  
+यौ᳓ प᳓त्येते अ᳓प्रतीतौ स᳓होभिर् वि᳓ष्णुम् अगन् व᳓रुणं पूर्व᳓हूतिः ॥
 </details>
 
 <details><summary>मूलम् - काण्वम्</summary>

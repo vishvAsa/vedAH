@@ -13,9 +13,10 @@ title = "०७ इन्द्रो मेन्द्रियेणावत
 May Indra protect me with his Indra-power for inspiration, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ मेन्द्रि॒येणा॑वतु प्रा॒णाया॑पा॒नायायु॑षे॒ वर्च॑स॒ ओज॑से तेज॑से स्व॒स्तये॑ सुभू॒तये॒ स्वाहा॑ ॥
+इ᳓न्द्रो मेन्द्रिये᳓णावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ।  
+ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

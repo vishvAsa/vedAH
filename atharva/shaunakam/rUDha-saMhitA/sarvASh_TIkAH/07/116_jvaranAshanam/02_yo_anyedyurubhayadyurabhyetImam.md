@@ -19,9 +19,10 @@ The comm. reads *ubhayedyus*. The verse, though really metrical (11 +
 May he, the lawless one, who comes alternate or two following days, pass over and possess the frog.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑न्ये॒द्युरु॑भय॒द्युर॒भ्येती॒मं म॒ण्डूक॑म॒भ्ये᳡त्वव्र॒तः ॥
+यो᳓ अन्येद्यु᳓र् उभयद्यु᳓र् अभ्ये᳓तीमं᳓ मण्डू᳓कम् ।  
+अभ्य् ए᳙त्व् अव्रतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

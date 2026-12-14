@@ -19,10 +19,10 @@ The last pāda is wanting in Ppp.
 The conquering strength, the power and might which ye, victo- rious Plants, possess, Therewith deliver this man here from this Consumption, O ye Plants: so I prepare the remedy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वः॒ सहः॑ सहमाना वी॒र्यं१॒॑ यच्च॑ वो॒ बल॑म्।  
-तेने॒मम॒स्माद्यक्ष्मा॒त्पुरु॑षं मुञ्चतौषधी॒रथो॑ कृणोमि भेष॒जम् ॥
+य᳓द् वः स᳓हः सहमाना वीर्यं᳙१ य᳓च् च वो ब᳓लम् ।  
+ते᳓नेम᳓म् अस्मा᳓द् य᳓क्ष्मात् पु᳓रुषं मुञ्चतौषधीर् अ᳓थो कृणोमि भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

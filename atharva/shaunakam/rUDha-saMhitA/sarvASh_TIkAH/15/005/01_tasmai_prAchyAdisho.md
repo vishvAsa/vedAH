@@ -21,9 +21,9 @@ in **b** to make the meter *bhurij*. ⌊This paragraph is reckoned to the
 For him they made the Archer Bhava a deliverer from the inter- mediate space of the eastern region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॒ प्राच्या॑दि॒शो अ॑न्तर्दे॒शाद्भ॒वमि॑ष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ॥
+त᳓स्मै प्रा᳓च्या दिशो᳓ अन्तर्देशा᳓द् भव᳓म् इष्वास᳓म् अनुष्ठाता᳓रम् अकुर्वन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

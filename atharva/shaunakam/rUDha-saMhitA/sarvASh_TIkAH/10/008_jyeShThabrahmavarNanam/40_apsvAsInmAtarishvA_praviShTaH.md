@@ -20,10 +20,10 @@ viii. 90 (101). 14 **d**. 'The purifying one' is probably here the wind.
 Into the floods had Matarisvan entered, the deities had past in- to the waters. There stood the mighty measurer of the region: into the ver- dant plants went Pavamana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒प्स्वा᳡सीन्मात॒रिश्वा॒ प्रवि॑ष्टः॒ प्रवि॑ष्टा दे॒वाः स॑लि॒लान्या॑सन्।  
-बृ॒हन्ह॑ तस्थौ॒ रज॑सो वि॒मानः॒ पव॑मानो ह॒रित॒ आ वि॑वेश ॥
+अप्स्व् आ᳙सीन् मातरि᳓श्वा प्र᳓विष्टः प्र᳓विष्टा देवाः᳓ सलिला᳓न्य् आसन्॥  
+बृह᳓न् ह तस्थौ र᳓जसो विमा᳓नः प᳓वमानो हरि᳓त आ᳓ विवेश ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,11 +17,11 @@ to me strength: to Indra hail!
 Whither, etc. Thither let Indra lead me, let Indra bestow upon me power. All hail to Indra!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ ब्रह्म॒विदो॑ यान्ति दी॒क्षया॒ तप॑सा स॒ह।  
-इन्द्रो॑ मा॒ तत्र॑ नयतु॒ बल॒मिन्द्रो॑ दधातु मे।  
-इन्द्रा॑य॒ स्वाहा॑ ॥
+य᳓त्र ब्रह्मवि᳓दो यान्ति दीक्ष᳓या त᳓पसा सह᳓ ।  
+इ᳓न्द्रो मा त᳓त्र नयतु ब᳓लम् इ᳓न्द्रो दधातु मे ।  
+इ᳓न्द्राय स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

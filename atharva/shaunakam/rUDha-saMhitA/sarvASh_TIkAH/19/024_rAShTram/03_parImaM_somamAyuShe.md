@@ -24,10 +24,10 @@ as appears under vs. 2, which see.⌋
 Invest this Soma for long life, invest him for great hearing power. That I may lead him on to eld, that he may watch o'er hearing long.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परी॒मं सोम॒मायु॑षे म॒हे श्रोत्रा॑य धत्तन।  
-यथै॑नं ज॒रसे॑ न॒यां ज्योक्श्रोत्रेऽधि॑ जागरत्॥
+प᳓रीम᳓म् इ᳓न्द्रम् आ᳓युषे महे᳓ श्रो᳓त्राय धत्तन ।  
+य᳓थैनं जर᳓से न᳓याज् ज्यो᳓क् श्रो᳓त्रे᳓ ऽधि जागरत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

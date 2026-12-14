@@ -20,10 +20,10 @@ Ppp. combines *prajā ’nu* in **a**, and in **d** reads twice *yas* for
 Prana robes living creatures as a father his beloved son. Prana is sovran Lord of all, of all that breathes not, all that breathes
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णः प्र॒जा अनु॑ वस्ते पि॒ता पु॒त्रमि॑व प्रि॒यम्।  
-प्रा॒णो ह॒ सर्व॑स्येश्व॒रो यच्च॑ प्रा॒णति॒ यच्च॒ न ॥
+प्राणः᳓ प्रजा᳓ अ᳓नु वस्ते पिता᳓ पुत्र᳓म् इव प्रिय᳓म् ।  
+प्राणो᳓ ह स᳓र्वस्येश्वरो᳓ य᳓च् च प्राण᳓ति य᳓च् च न᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

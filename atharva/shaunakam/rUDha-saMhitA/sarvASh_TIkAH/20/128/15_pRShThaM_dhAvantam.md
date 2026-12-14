@@ -8,10 +8,10 @@ title = "१५ पृष्ठं धावन्तम्"
 They said to Auchchaihsravasa running as side-horse of the Bays, Safely to victory, O Steed, bear Indra with the beauteous wreath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॒ष्ठं धाव॑न्तं ह॒र्योरौच्चैः॑ श्रव॒सम॑ब्रुवन्।  
-स्व॒स्त्यश्व॒ जैत्रा॒येन्द्र॒मा व॑ह सु॒स्रज॑म् ॥
+पृष्ठं᳓ धा᳓वन्तं हर्यो᳓र् औ᳓च्चैः श्रवस᳓म् अब्रुवन् ।  
+स्वस्त्य᳓श्व जै᳓त्राये᳓न्द्रम् आ᳓ वह सुस्र᳓जम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

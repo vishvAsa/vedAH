@@ -21,10 +21,10 @@ very little in place in our hymn. ⌊With **d** cf. 3. 2 **b**, below.⌋
 She hath become one-footed or two-footed, four-footed, or eight-footed or nine-footed, This universe's thousand-syllabled Pankti Oceans flow forth from her in all directions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑पदी द्वि॒पदी॒ सा चतु॑ष्पद्य॒ष्टाप॑दी॒ नव॑पदी बभू॒वुषी॑।  
-स॒हस्रा॑क्षरा॒ भुव॑नस्य प॒ङ्क्तिस्तस्याः॑ समु॒द्रा अधि॒ वि क्ष॑रन्ति ॥
+ए᳓कपदी द्विप᳓दी सा᳓ च᳓तुष्पद्य् अष्टा᳓पदी न᳓वपदी बभूवु᳓षी ।  
+सह᳓स्राक्षरा भु᳓वनस्य पङ्क्ति᳓स् त᳓स्याः समुद्रा᳓ अ᳓धि वि᳓ क्षरन्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

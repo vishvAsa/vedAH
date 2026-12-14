@@ -16,9 +16,9 @@ title = "१० यज्जाग्रद्यत्सुप्तो यद
 Whether waking or sleeping, whether by day or by night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यज्जाग्र॒द्यत्सु॒प्तो यद्दिवा॒ यन्नक्त॑म् ॥
+य᳓ज् जा᳓ग्रद् य᳓त् सुप्तो᳓ य᳓द् दि᳓वा य᳓न् न᳓क्तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

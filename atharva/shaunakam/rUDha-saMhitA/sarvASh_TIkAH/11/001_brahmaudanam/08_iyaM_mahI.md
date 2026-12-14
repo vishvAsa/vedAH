@@ -21,10 +21,10 @@ vii. 83. 4 **d**.
 May this great Earth receive the skin, this Goddess Prithivi, showing us her love and favour. Then may we go unto the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं म॒ही प्रति॑ गृह्णातु॒ चर्म॑ पृथि॒वी दे॒वी सु॑मन॒स्यमा॑ना।  
-अथ॑ गच्छेम सुकृ॒तस्य॑ लो॒कम् ॥
+इयं᳓ मही᳓ प्र᳓ति गृह्णातु च᳓र्म पृथिवी᳓ देवी᳓ सुमनस्य᳓माना ।  
+अ᳓थ गछेम सुकृत᳓स्य लोक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

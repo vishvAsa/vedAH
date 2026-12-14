@@ -29,10 +29,10 @@ precisely, our 4 **a-c** with 3 **d** before our 3 **a-c** with 4
 The willing Gods whom, God, thou hast brought hither, send thou to their own dwelling-place, O Agni. When ye have eaten and have drunk sweet juices, endow this man with precious wealth, ye Vasus.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानाव॑ह उश॒तो दे॑व दे॒वांस्तान्प्रेर॑य॒ स्वे अ॑ग्ने स॒धस्थे॑।  
-ज॑क्षि॒वांसः॑ पपि॒वांसो॒ मधू॑न्य॒स्मै ध॑त्त वसवो॒ वसू॑नि ॥
+या᳓न् आ᳓वह उशतो᳓ देव देवां᳓स् ता᳓न् प्रे᳓रय स्वे᳓ अग्ने सध᳓स्थे ।  
+जक्षिवां᳓सः पपिवां᳓सो म᳓धून्य् अस्मै᳓ धत्त वसवो व᳓सूनि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

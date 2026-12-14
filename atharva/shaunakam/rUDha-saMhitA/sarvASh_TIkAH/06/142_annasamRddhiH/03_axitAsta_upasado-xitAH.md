@@ -29,10 +29,10 @@ Some of the mss. sum up the book correctly as containing 142 hymns and
 Exhaustless let thine out-turns be, exhaustless be thy gathered heaps, Exhaustless be thy givers, and exhaustless those who eat of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अक्षि॑तास्त उप॒सदोऽक्षि॑ताः सन्तु रा॒शयः॑।  
-पृ॒णन्तो॒ अक्षि॑ताः सन्त्व॒त्तारः॑ स॒न्त्वक्षि॑ताः ॥
+अ᳓क्षितास् त उपस᳓दो᳓ ऽक्षिताः सन्तु राश᳓यः ।  
+पृण᳓न्तो अ᳓क्षिताः सन्त्व् अत्ता᳓रः सन्त्व् अ᳓क्षिताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

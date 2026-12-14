@@ -21,10 +21,10 @@ paśyako bhavati* of TA. i. 8. 8.⌋ Ppp. combines in **b** *kālo ‘gre*.
 स्व॒यं॒भूः क॒श्यपः॑ का॒लात् तपः॑ का॒लाद॑जायत ॥१०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लः प्र॒जा अ॑सृजत का॒लो अग्रे॑ प्र॒जाप॑तिम्।  
-स्व॑यं॒भूः क॒श्यपः॑ का॒लात्तपः॑ का॒लाद॑जायत ॥
+कालः᳓ प्रजा᳓ असृजत कालो᳓ अ᳓ग्रे प्रजा᳓पतिम् ।  
+स्वयंभूः᳓ कश्य᳓पः काला᳓त् त᳓पः काला᳓द् अजायत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

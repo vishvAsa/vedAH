@@ -19,10 +19,10 @@ The second half-verse is identical with 12 **c, d** above. Ppp. reads in
 Then came and met the Blessed Ones, Deshtri, the Cow, and Svadha, where Atharvan, consecrated. sate upon the Sacred Grass of gold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्भ॒द्राः सम॑गच्छन्त व॒शा देष्ट्र्यथो॑ स्व॒धा।  
-अथ॑र्वा॒ यत्र॑ दीक्षि॒तो ब॒र्हिष्यास्त॑ हिर॒ण्यये॑ ॥
+त᳓द् भद्राः᳓ स᳓म् अगछन्त वशा᳓ दे᳓ष्ट्र्य् अ᳓थो स्वधा᳓ ।  
+अ᳓थर्वा य᳓त्र दीक्षितो᳓ बर्हि᳓ष्य् आ᳓स्त हिरण्य᳓ये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

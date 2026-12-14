@@ -26,10 +26,10 @@ in Kāuś. 61. 22 the pounding with the pestle.
 We have subdued that sinful-hearted Grahi. Thou shalt speak sweetly having chased the darkness. Let not the wooden gear made ready fail us, nor harm the grain of rice that pays due worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्राहिं॑ पा॒प्मान॒मति॒ ताँ अ॑याम॒ तमो॒ व्य᳡स्य॒ प्र व॑दासि व॒ल्गु।  
-वा॑नस्प॒त्य उद्य॑तो॒ मा जि॑हिंसी॒र्मा त॑ण्डु॒लं वि श॑रीर्देव॒यन्त॑म् ॥
+ग्रा᳓हिं पाप्मा᳓नम् अ᳓ति ताँ᳓ अयाम त᳓मो व्य् अ᳙स्य प्र᳓ वदासि वल्गु᳓ ।  
+वानस्पत्य᳓ उ᳓द्यतो मा᳓ जिहिंसीर् मा᳓ तण्डुलं᳓ वि᳓ शरीर् देवय᳓न्तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

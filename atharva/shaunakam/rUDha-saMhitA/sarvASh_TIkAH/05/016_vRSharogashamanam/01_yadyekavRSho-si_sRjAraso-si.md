@@ -23,9 +23,9 @@ as *yádi ekavṛṣó ási sṛjá arasò ‘si* (or *sṛjā́ ’rasó asi*).
 Bull! if thou art the single bull, beget. Thou hast no vital sap.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्ये॑कवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓द्य् एकवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

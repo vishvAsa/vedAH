@@ -26,10 +26,10 @@ kṛṣṇa ity āthā*).
 If the dark bird hath come to us and, stealing the hanging. . morsel, settled in his dwelling, Or if the slave-girl hath, wet-handed, smearing the pestle and the mortar, cleansed the waters,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्य॑त्कृ॒ष्णः श॑कु॒न एह ग॒त्वा त्सर॒न्विष॑क्तं॒ बिल॑ आस॒साद॑।  
-यद्वा॑ दा॒स्या॒३॒॑र्द्रह॑स्ता सम॒ङ्क्त उ॒लूख॑लं॒ मुस॑लं शुम्भतापः ॥
+य᳓द्यद् कृष्णः᳓ शकुन᳓ ए᳓ह᳓ गत्वा᳓ त्स᳓रन् वि᳓षक्तं बि᳓ल आससा᳓द ।  
+य᳓द् वा दास्य् आ᳙र्द्र᳓हस्ता समङ्क्त᳓ उलू᳓खलं मु᳓सलं शुम्भतापः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

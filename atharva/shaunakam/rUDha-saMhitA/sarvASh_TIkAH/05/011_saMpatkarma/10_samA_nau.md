@@ -35,10 +35,10 @@ tubhyaṁ yadi tatvam asti;* and it omits **d**. ⌊The translation implies
 One origin, Varuna! one bond unites us I know the nature of that common kinship. I give thee now the gift that I retracted. I am thy friend for ever firm and faithful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒मा नौ॒ बन्धु॑र्वरुण स॒मा जा वेदा॒हं तद्यन्ना॑वे॒षा स॒मा जा।  
-ददा॑मि॒ तद्यत्ते॒ अद॑त्तो॒ अस्मि॒ युज्य॑स्ते स॒प्तप॑दः॒ सखा॑स्मि ॥
+समा᳓ नौ ब᳓न्धुर् वरुण समा᳓ जा᳓ वे᳓दाहं᳓ त᳓द् य᳓न् नाव् एषा᳓ समा᳓ जा᳓ ।  
+द᳓दामि त᳓द् य᳓त् ते अ᳓दत्तो अ᳓स्मि यु᳓ज्यस् ते सप्त᳓पदः स᳓खास्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

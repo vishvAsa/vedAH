@@ -25,10 +25,10 @@ separately.
 Rudras and Vasus favour us, Adityas, Agnis favour us! Favour us mighty Rishis, Gods, Goddesses, and Brihaspati!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं रु॒द्राः शं वस॑वः॒ शमा॑दि॒त्याः शम॒ग्नयः॑।  
-शं नो॑ मह॒र्षयो॑ दे॒वाः शं दे॒वाः शं बृह॒स्पतिः॑ ॥
+शं᳓ रुद्राः᳓ शं᳓ व᳓सवः श᳓म् आदित्याः᳓ श᳓म् अग्न᳓यः ।  
+शं᳓ नो महर्ष᳓यो देवाः᳓ शं᳓ देवाः᳓ शं᳓ बृ᳓हस्प᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,9 +17,9 @@ to the summit of the ruddy one, who knoweth thus.
 ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्वपरुः॒ सर्व॑तनूः ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॒ध्नलो॑को भवति ब्र॒ध्नस्य॑ वि॒ष्टपि॑ श्रयते॒ य ए॒वं वेद॑ ॥
+ब्रध्न᳓लोको भवति ब्रध्न᳓स्य विष्ट᳓पि श्रयते य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>

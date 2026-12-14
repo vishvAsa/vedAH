@@ -25,10 +25,10 @@ come to claim their rightful property.
 Long as her owner hath not heard, himself, the verses, let her move Among his kine: when he hath heard, let her not make her home with him;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑दस्या॒ गोप॑ति॒र्नोप॑शृणु॒यादृचः॑ स्व॒यम्।  
-चरे॑दस्य॒ ताव॒द्गोषु॒ नास्य॑ श्रु॒त्वा गृ॒हे व॑सेत् ॥
+या᳓वद् अस्या गो᳓पतिर् नो᳓पशृणुया᳓द् ऋ᳓चः स्वय᳓म् ।  
+च᳓रेद् अस्य ता᳓वद् गो᳓षु ना᳓स्य श्रुत्वा᳓ गृहे᳓ वसेत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

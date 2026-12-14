@@ -21,11 +21,11 @@ etc. etc.
 Thou art the best amid the plants, even as the ox is best of tame, the tiger of rapacious beasts: let not mishap, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑त्त॒मो अ॒स्योष॑धीनामन॒ड्वाञ्जग॑तामिव व्या॒घ्रः श्वप॑दामिव।  
-नद्या॒यं पुरु॑षो रिषत्।  
-यस्मै॑ परि॒ब्रवी॑मि त्वा सा॒यंप्रा॑त॒रथो॑ दिवा ॥
+उत्तमो᳓ अस्य् ओ᳓षधीनाम् अनड्वा᳓न् ज᳓गताम् इव व्याघ्रः᳓ श्व᳓पदाम् इव ।  
+न᳓द्यायं᳓ पु᳓रुषो रिषत् ।  
+य᳓स्मै परिब्र᳓वीमि त्वा सायं᳓प्रातर् अ᳓थो दिवा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

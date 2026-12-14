@@ -20,10 +20,10 @@ That is, doubtless, 'has extended or performed the sacrifice.'
 The Bull, fierce, thousandfold, filled full of vigour, bearing within his flanks all forms and natures, Brihaspati's Steer, hath stretched the thread, bestowing bliss on the worshipper, the liberal giver.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-साह॒स्रस्त्वे॒ष ऋ॑ष॒भः पय॑स्वा॒न्विश्वा॑ रू॒पाणि॑ व॒क्षणा॑सु॒ बिभ्र॑त्।  
-भ॒द्रं दा॒त्रे यज॑मानाय शिक्षन्बार्हस्प॒त्य उ॒स्रिय॒स्तन्तु॒माता॑न् ॥
+साहस्र᳓स् त्वेष᳓ ऋषभः᳓ प᳓यस्वान् वि᳓श्वा रूपा᳓णि वक्ष᳓णासु बि᳓भ्रत् ।  
+भद्रं᳓ दात्रे᳓ य᳓जमानाय शीक्षन् बार्हस्पत्य᳓ उस्रि᳓यस् त᳓न्तुम् आ᳓तान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

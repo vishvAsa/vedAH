@@ -18,10 +18,10 @@ that!
 Over to us come all the Gods who eat the hallowed sacrifice With this oblation be ye pleased: conquer on this side, not on that.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वे॑ दे॒वा अ॒त्याय॑न्ति॒ ये अ॒श्नन्ति॒ वष॑ट्कृतम्।  
-इ॒मां जु॑षध्व॒माहु॑तिमि॒तो ज॑यत॒ मामुतः॑ ॥
+स᳓र्वे देवा᳓ अत्या᳓यन्ति ये᳓ अश्न᳓न्ति व᳓षट्कृतम् ।  
+इमां᳓ जुषध्वम् आ᳓हुतिम् इतो᳓ जयत मा᳓मु᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

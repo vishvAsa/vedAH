@@ -8,10 +8,10 @@ title = "०१ इमा नु"
 We will, with Indra, and all Gods to aid us, bring these existing. worlds into subjection. Our sacrifice, our bodies, and our offspring, let Indra form to- gether with the Adityas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा नु कं॒ भुव॑ना सीषधा॒मेन्द्र॑श्च॒ विश्वे॑ च दे॒वाः।  
-य॒ज्ञं च॑ नस्त॒न्वं᳡ च प्र॒जां चा॑दि॒त्यैरि॑न्द्रः स॒ह ची॑क्लृपाति ॥
+इमा᳓ नु᳓ कं भु᳓वना सीषधामे᳓न्द्रश् च वि᳓श्वे च देवाः᳓ ।  
+यज्ञं᳓ च नस् तन्वं᳙ च प्रजां᳓ चादित्यै᳓र् इन्द्रः सह᳓ चीक्ळ्पाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

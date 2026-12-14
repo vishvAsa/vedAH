@@ -22,10 +22,10 @@ above (see note there).
 Bhaga and Savitar the God have clasped that hand of thine in theirs, By rule and law thou art my wife: the master of thy house am I.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॑स्ते॒हस्त॑मग्रहीत्सवि॒ता हस्त॑मग्रहीत्।  
-पत्नी॒ त्वम॑सि॒ धर्म॑णा॒हं गृ॒हप॑ति॒स्तव॑॥
+भ᳓गस् ते ह᳓स्तम् अग्रहीत् सविता᳓ ह᳓स्तम् अग्रहीत् ।  
+प᳓त्नी त्व᳓म् असि ध᳓र्मणाहं᳓ गृह᳓पतिस् त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

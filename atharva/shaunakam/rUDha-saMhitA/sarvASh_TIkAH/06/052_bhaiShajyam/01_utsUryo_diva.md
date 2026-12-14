@@ -24,10 +24,10 @@ demons and *piśācas* and the like. ⌊Whitney's M. reads *-jū́rvan.*⌋
 Slaying the Rakshasas, the Sun mounts upward in the front of heaven, Aditya, from the mountains, seen of all, destroying things unseen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्सूर्यो॑ दि॒व ए॑ति पु॒रो रक्षां॑सि नि॒जूर्व॑न्।  
-आ॑दि॒त्यः पर्व॑तेभ्यो वि॒श्वदृ॑ष्टो अदृष्ट॒हा ॥
+उ᳓त् सू᳓र्यो दिव᳓ एति पुरो᳓ र᳓क्षांसि निजू᳓र्वन् ।  
+आदित्यः᳓ प᳓र्वतेभ्यो विश्व᳓दृष्टो अदृष्टहा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

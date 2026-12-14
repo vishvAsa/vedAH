@@ -22,10 +22,10 @@ ucyatu* by *nitarāṁ gacchatu*.
 May the immortal, thousand eyed, dwell otherwhere apart from us. Let him afflict the man we hate: smite only him who is our foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्यत्रा॒स्मन्न्यु᳡च्यतु सहस्रा॒क्षो अम॑र्त्यः।  
-यं द्वेषा॑म॒ तमृ॑च्छतु॒ यमु॑ द्वि॒ष्मस्तमिज्ज॑हि ॥
+अन्य᳓त्रास्म᳓न् न्य् उ᳙च्यतु सहस्राक्षो᳓ अ᳓मर्त्यः ।  
+यं᳓ द्वे᳓षाम त᳓म् ऋछतु य᳓म् उ द्विष्म᳓स् त᳓म् इ᳓ज् जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

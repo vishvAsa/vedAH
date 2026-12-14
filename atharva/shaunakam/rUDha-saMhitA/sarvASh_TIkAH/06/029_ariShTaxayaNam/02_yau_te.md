@@ -19,10 +19,10 @@ The comm. reads *etāu* for *etás* in **a**; he renders *ápadam* by
 Thine envoys who came hither, O Destruction, sent or not sent by thee unto our dwelling, The Dove and Owl, effectless be their visit!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ ते॑ दू॒तौ नि॑रृत इ॒दमे॒तोऽप्र॑हितौ॒ प्रहि॑तौ वा गृ॒हं नः॑।  
-क॑पोतोलू॒काभ्या॒मप॑दं॒ तद॑स्तु ॥
+यौ᳓ ते दूतौ᳓ निरृत इद᳓म् एतो᳓ ऽप्रहितौ प्र᳓हितौ वा गृहं᳓ नः ।  
+कपोतोलूका᳓भ्याम् अ᳓पदं त᳓द् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

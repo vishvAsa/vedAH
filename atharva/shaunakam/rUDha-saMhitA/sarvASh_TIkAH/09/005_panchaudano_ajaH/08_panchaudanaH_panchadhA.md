@@ -22,10 +22,10 @@ Oldenberg, ZDMG. l. 449.⌋
 Let the Panchaudana Goat, about to visit the three lights, pass away in five divisions. Go midst the pious who have paid their worship, and parted, dwell on the third cope of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्चौ॑दनः पञ्च॒धा वि क्र॑मतामाक्रं॒स्यमा॑न॒स्त्रीणि॒ ज्योतीं॑षि।  
-ई॑जा॒नानां॑ सु॒कृतां॒ प्रेहि॒ मध्यं॑ तृ॒तीये॒ नाके॒ अधि॒ वि श्र॑यस्व ॥
+प᳓ञ्चौदनः पञ्चधा᳓ वि᳓ क्रमताम् आक्रंस्य᳓मानस् त्री᳓णि ज्यो᳓तींषि ।  
+ईजाना᳓नां सुकृ᳓तां प्रे᳓हि म᳓ध्यं तृती᳓ये ना᳓के अ᳓धि वि᳓ श्रयस्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

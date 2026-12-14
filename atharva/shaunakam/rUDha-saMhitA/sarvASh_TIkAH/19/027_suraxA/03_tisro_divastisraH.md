@@ -30,10 +30,10 @@ antárikṣā* in **b**. Thus the verse scans as 8 + 11: 11 + 11.⌋
 Three are the earths, they say, and three the heavens, three are the atmospheres, and four the oceans. Threefold the hymn of praise, threefold the Waters. Let these with triple song and triplets guard thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो दिव॑स्ति॒स्रः पृ॑थि॒वीस्त्रीण्य॒न्तरि॑क्षाणि च॒तुरः॑ समु॒द्रान्।  
-त्रि॒वृतं॒ स्तोमं॑ त्रि॒वृत॒ आप॑ आहु॒स्तास्त्वा॑ रक्षन्तु त्रि॒वृता॑ त्रि॒वृद्भिः॑ ॥
+तिस्रो᳓ दि᳓वस् तिस्रः᳓ पृथिवी᳓स् त्री᳓ण्य् अन्त᳓रिक्षाणि चतु᳓रः समुद्रा᳓न् ।  
+त्रिवृ᳓तं स्तो᳓मं त्रिवृ᳓त आ᳓प आहुस् ता᳓स् त्वा रक्षन्तु त्रिवृ᳓ता त्रिवृ᳓द्भिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ the only one' for *ékapatnīs* is against the accent.
 When Agni passed between the earth and heaven devouring with his flame the all-consumer, Where dwelt afar the spouses of one husband, where at that moment, where was Matarisvan?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑न्त॒रा द्यावा॑पृथि॒वी अ॒ग्निरैत्प्र॒दह॑न्विश्वदा॒व्यः᳡।  
-यत्राति॑ष्ठ॒न्नेक॑पत्नीः प॒रस्ता॒त्क्वे᳡वासीन्मात॒रिश्वा॑ त॒दानी॑म् ॥
+य᳓द् अन्तरा᳓ द्या᳓वापृथिवी᳓ अग्नि᳓र् ऐ᳓त् प्रद᳓हन् विश्वदाव्यः᳙ ।  
+य᳓त्रा᳓तिष्ठन्न् ए᳓कपत्नीः पर᳓स्तात् क्वे᳙वासीन् मातरि᳓श्वा तदा᳓नीम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

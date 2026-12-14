@@ -19,9 +19,9 @@ Do thou, O Sūrya, with thine eye protect me! All hail to
 thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒ चक्षु॑षा मा पाहि॒ स्वाहा॑ ॥
+सू᳓र्य च᳓क्षुषा मा पाहि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

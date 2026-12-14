@@ -22,12 +22,12 @@ Ludwig). The verse is very irregular, but can be made to count a
 At evening he is Varuna and Agni, ascending in the morning he is Mitra. As Savitar, he moves through air's mid region, as Indra warms- the heavens from the centre. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वरु॑णः सा॒यम॒ग्निर्भ॑वति॒ स मि॒त्रो भ॑वति प्रा॒तरु॒द्यन्।  
-स स॑वि॒ता भू॒त्वान्तरि॑क्षेण याति॒ स इन्द्रो॑ भू॒त्वा त॑पति मध्य॒तो दिव॑म्।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+स᳓ व᳓रुणः साय᳓म् अग्नि᳓र् भवति स᳓ मित्रो᳓ भवति प्रात᳓र् उद्य᳓न् ।  
+स᳓ सविता᳓ भूत्वा᳓न्त᳓रिक्षेण याति स᳓ इ᳓न्द्रो भूत्वा᳓ तपति मध्यतो᳓ दि᳓वम् ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पाशान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

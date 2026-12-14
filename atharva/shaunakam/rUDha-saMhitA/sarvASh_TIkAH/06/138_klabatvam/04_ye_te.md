@@ -21,10 +21,10 @@ stands.⌋
 Duas tuas venas, a Diis factas, in quibus stat vigor virilis, paxillo ligneo in testiculis ob istam mulierem tibi findo.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॑ ना॒ड्यौ᳡ दे॒वकृ॑ते॒ ययो॒स्तिष्ठ॑ति॒ वृष्ण्य॑म्।  
-ते ते॑ भिनद्मि॒ शम्य॑या॒मुष्या॒ अधि॑ मु॒ष्कयोः॑ ॥
+ये᳓ ते नाद्यौ᳙ देव᳓कृते य᳓योस् ति᳓ष्ठति वृ᳓ष्ण्यम् ।  
+ते᳓ ते भिनद्मि श᳓म्ययामु᳓ष्या अ᳓धि मुष्क᳓योः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

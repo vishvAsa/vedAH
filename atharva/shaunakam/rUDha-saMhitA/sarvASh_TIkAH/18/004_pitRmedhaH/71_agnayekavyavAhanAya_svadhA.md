@@ -16,9 +16,9 @@ title = "७१ अग्नयेकव्यवाहनाय स्वधा
 To Agni, bearer of oblation to the Manes, be Hail! and homage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नये॑कव्य॒वाह॑नाय स्व॒धा नमः॑ ॥
+अग्न᳓ये कव्यवा᳓हनाय स्वधा᳓ न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

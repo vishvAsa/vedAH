@@ -20,9 +20,9 @@ implies reading *karoti ap-*.
 She makes him houseless, homeless, childless: he is extinguished without posterity to succeed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑वा॒स्तुमे॑न॒मस्व॑ग॒मप्र॑जसं करोत्यपरापर॒णो भ॑वति क्षी॒यते॑ ॥
+अवास्तु᳓म् एनम् अ᳓स्वगम् अ᳓प्रजसं करोत्य् अपरापरणो᳓ भवति क्षीय᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

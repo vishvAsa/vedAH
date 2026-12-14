@@ -16,9 +16,9 @@ title = "०४ यदि चतुर्वृषोऽसि"
 यदि॑ चतुर्वृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ चतुर्वृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि चतुर्वृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

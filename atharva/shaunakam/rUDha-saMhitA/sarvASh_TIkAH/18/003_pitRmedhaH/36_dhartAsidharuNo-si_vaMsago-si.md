@@ -17,9 +17,9 @@ title = "३६ धर्तासिधरुणोऽसि वंसगोऽ
 Thou art the Bull, Supporter, and Upholder,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध॒र्तासि॑ध॒रुणो॑ऽसि॒ वंस॑गोऽसि ॥
+धर्ता᳓सि धरु᳓नो ऽसि वं᳓सगो ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -27,10 +27,10 @@ navā ’paraḥ* (Bp. *-raṁ ca cā ’nuvākaḥ*).
 Hitherward come ye with the prayer, O Asvins, exalting sacrifice with cry of Vashat! Brihaspati!--All hail!--with prayer come hither. Here is the rite, here heaven for him who worships.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्वि॑ना॒ ब्रह्म॒णा या॑तम॒र्वाञ्चौ॑ वषट्का॒रेण॑ य॒ज्ञं व॒र्धय॑न्तौ।  
-बृह॑स्पते॒ ब्रह्म॒णा या॑ह्य॒र्वाङ् य॒ज्ञो अ॒यं स्व॑रि॒दं यज॑मानाय॒ स्वाहा॑ ॥
+अ᳓श्विना ब्र᳓ह्मणा᳓ यातम् अर्वा᳓ञ्चौ वषट्कारे᳓ण यज्ञं᳓ वर्ध᳓यन्तौ ।  
+बृ᳓हस्पते ब्र᳓ह्मणा᳓ याह्य् अर्वा᳓ङ् यज्ञो᳓ अयं᳓ स्व᳙र् इदं᳓ य᳓जमानाय स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

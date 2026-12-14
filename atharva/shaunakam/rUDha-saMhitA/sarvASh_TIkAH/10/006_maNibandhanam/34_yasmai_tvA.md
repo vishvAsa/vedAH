@@ -19,10 +19,10 @@ sacrificial gifts.
 Charm, forwarder of sacrifice, who hast a hundred priestly fees. Speed to preeminence him to whom I have attached thy happy fate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मै॑ त्वा यज्ञवर्धन॒ मणे॑ प्र॒त्यमु॑चं शि॒वम्।  
-तं त्वं श॑तदक्षिण॒ मणे॑ श्रैष्ठ्याय जिन्वतात् ॥
+य᳓स्मै त्वा यज्ञवर्धन म᳓णे प्रत्य᳓मुचं शिव᳓म् ।  
+तं᳓ त्वं᳓ शतदक्षिण म᳓णे श्रैष्ठ्याय जिन्वतात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,9 +25,9 @@ seem to be mere repetition.⌋
 These pegs have buttressed up the sky. The Samans have turned them into shuttles for the weaving.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मे म॒यूखा॒ उप॑ तस्तभु॒र्दिवं॒ सामा॑नि चक्रु॒स्तस॑राणि॒ वात॑वे ॥
+इमे᳓ मयू᳓खा उ᳓प तस्तभुर् दि᳓वं सा᳓मानि चक्रुस् त᳓सराणि वा᳓तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

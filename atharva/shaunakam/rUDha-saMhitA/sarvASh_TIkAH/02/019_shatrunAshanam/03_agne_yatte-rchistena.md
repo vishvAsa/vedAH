@@ -17,9 +17,9 @@ hates us, whom we hate.
 Shine out, O Agni, with that sheen of thine against the man who hates us, whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ यत्ते॒ऽर्चिस्तेन॒ तं प्रत्य॑र्च॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+अ᳓ग्ने य᳓त् ते ऽर्चि᳓स् ते᳓न तं᳓ प्र᳓त्य् अर्च यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

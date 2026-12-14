@@ -21,10 +21,10 @@ following are quoted with others (see note to vs. 1) in Kāuś. 71. 8.
 Corpse-eating Agni we expel, the Agni who bewilders men, Him who is in our horses, in our heroes, cows, and goats, and sheep:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॒ अश्वे॑षु वी॒रेषु॒ यो नो॒ गोष्व॑जा॒विषु॑।  
-क्र॒व्यादं॒ निर्णु॑दामसि॒ यो अ॒ग्निर्ज॑न॒योप॑नः ॥
+यो᳓ नो अ᳓श्वेषु वीरे᳓षु यो᳓ नो गो᳓ष्व् अजावि᳓षु ।  
+क्रव्या᳓दं नि᳓र् नुदामसि यो᳓ अग्नि᳓र् जनयो᳓पनः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

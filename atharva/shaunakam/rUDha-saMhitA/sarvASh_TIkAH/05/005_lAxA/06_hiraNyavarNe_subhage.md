@@ -23,10 +23,10 @@ beginning *hiraṇyabāhū*, and, for **d**, *se ’maṁ niṣkṛdhi pāuruṣ
 Gold-coloured, bringing happy fate, most lovely, brilliant as the Sun, Mayst thou, O Healing! come unto the fracture: Healing is thy name.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यवर्णे॒ सुभ॑गे॒ सूर्य॑वर्णे॒ वपु॑ष्टमे।  
-रु॒तं ग॑च्छासि निष्कृते॒ निष्कृ॑ति॒र्नाम॒ वा अ॑सि ॥
+हि᳓रण्यवर्णे सु᳓भगे सू᳓र्यवर्णे व᳓पुष्टमे ।  
+रुतं᳓ गछासि निष्कृते नि᳓ष्कृतिर् ना᳓म वा᳓ असि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

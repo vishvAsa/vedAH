@@ -31,10 +31,10 @@ which the Anukr. takes no notice.
 On thee is laid the Chaturvira Ointment: let all the regions give thee peace and safety. Secure like precious Savitar thou standest: to thee let all these regions bring their tribute.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चतु॑र्वीरं बध्यत॒ आञ्ज॑नं ते॒ सर्वा॒ दिशो॒ अभ॑यास्ते भवन्तु।  
-ध्रु॒वस्ति॑ष्ठासि सवि॒तेव॒ चार्य॑ इ॒मा विशो॑ अ॒भि ह॑रन्तु ते ब॒लिम् ॥
+च᳓तुर्वीरं बध्यत आ᳓ञ्जनं ते स᳓र्वा दि᳓शो अ᳓भयास् ते भवन्तु ।  
+ध्रुव᳓स् तिष्ठासि सविते᳓व चा᳓र्य इमा᳓ वि᳓शो अभि᳓ हरन्तु ते बलि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

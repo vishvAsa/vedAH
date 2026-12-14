@@ -18,9 +18,9 @@ A syllable is lacking, unless we make harsh resolution, in **a**.
 Creator and Ordainer, he is Vayu, he is lifted cloud.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स धा॒ता स वि॑ध॒र्ता स वा॒युर्नभ॒ उच्छ्रि॑तम् ॥
+स᳓ धाता᳓ स᳓ विधर्ता᳓ स᳓ वायु᳓र् न᳓भ उ᳓च्छ्रितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ Ppp. puts the verse after our 31, and reads at the end *ā dadhe*. ⌊Or
 Beat them down, Indra, with thy bolt, beat them down, mighty with thine arm. I through the energy and force of Agni have secured my foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑वा॒चीना॒नव॑ ज॒हीन्द्र॒ वज्रे॑ण बाहु॒मान्।  
-अधा॑ स॒पत्ना॑न्माम॒कान॒ग्नेस्तेजो॑भि॒रादि॑षि ॥
+अवाची᳓नान् अ᳓व जही᳓न्द्र व᳓ज्रेण बाहुमा᳓न् ।  
+अ᳓धा सप᳓त्नान् मामका᳓न् अग्ने᳓स् ते᳓जोभिर् आ᳓दिषि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

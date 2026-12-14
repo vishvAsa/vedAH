@@ -21,10 +21,10 @@ we make a harsh and unusual resolution.
 If one, flesh-eater, in the day or night-time have wronged me lying in the bed of goblins, Let the Pisachas, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिवा॑ मा॒ नक्तं॑ यत॒मो द॒दम्भ॑ क्र॒व्याद्या॑तू॒नां शय॑ने॒ शया॑नम्।  
-तदा॒त्मना॑ प्र॒जया॑ पिशा॒चा वि या॑तयन्तामग॒दो॒३॒॑यम॑स्तु ॥
+दि᳓वा मा न᳓क्तं यतमो᳓ दद᳓म्भ क्रव्या᳓द् यातूना᳓म् श᳓यने श᳓यानम् ।  
+त᳓द् आत्म᳓ना प्रज᳓या पिशाचा᳓ वि᳓ यातयन्ताम् अगदो᳓ ऽय᳓म् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

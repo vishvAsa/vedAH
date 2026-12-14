@@ -8,10 +8,10 @@ title = "०७ राज्ञो विश्वजनीनस्य"
 List to Parikshit's eulogy, the sovran whom all people love, The King who ruleth over all, excelling mortals as a God.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-राज्ञो॑ विश्व॒जनी॑नस्य॒ यो दे॒वोऽमर्त्याँ॒ अति॑।  
-वै॑श्वान॒रस्य॒ सुष्टु॑ति॒मा सु॒नोता॑ परि॒क्षितः॑ ॥
+रा᳓ज्ञो विश्वज᳓नीनस्य यो᳓ देवो᳓म᳓र्त्याँ अ᳓ति ।  
+वैश्वानर᳓स्य सु᳓ष्टुतिमा᳓ सुनो᳓ता परिक्षि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

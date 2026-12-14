@@ -19,9 +19,9 @@ The phrase 'she ascended' is prefixed by only one or two of the mss.
 She mounted up, and, into four divided, she took her station in the air's mid-region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा स॒भायां॒ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓ सभा᳓यां न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

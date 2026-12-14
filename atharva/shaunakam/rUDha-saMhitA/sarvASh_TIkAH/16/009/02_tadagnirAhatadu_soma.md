@@ -23,9 +23,9 @@ sanctions only 21 syllables. The first pāda is also found as viii. 5. 5
 This word hath Agni, this hath Soma spoken. May Pushan set me in the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद॒ग्निरा॑ह॒तदु॒ सोम॑ आह पू॒षा मा॑ धात्सुकृ॒तस्य॑ लो॒के ॥
+त᳓द् अग्नि᳓र् आह त᳓द् उ सो᳓म आह पूषा᳓ मा धात् सुकृत᳓स्य लोके᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

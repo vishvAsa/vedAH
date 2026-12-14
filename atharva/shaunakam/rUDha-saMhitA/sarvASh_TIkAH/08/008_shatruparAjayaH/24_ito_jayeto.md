@@ -32,11 +32,11 @@ quoted Anukr. says *indro manthatu*.⌋
 Hence conquer, conquer, Hail! be thou the victor! Let these be conquerors and those be conquered. Good luck to these, ill luck to those men yonder! With the dark-blue-and-red our foes I cover.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒तो ज॑ये॒तो वि ज॑य॒ सं ज॑य॒ जय॒ स्वाहा॑।  
-इ॒मे ज॑यन्तु॒ परा॒मी ज॑यन्तां॒ स्वाहै॒भ्यो दु॒राहा॒मीभ्यः॑।  
-नी॑ललोहि॒तेना॒मून॒भ्यव॑तनोमि ॥
+इतो᳓ जयेतो᳓ वि᳓ जय सं᳓ जय ज᳓य स्वा᳓हा ।  
+इमे᳓ जयन्तु प᳓रामी᳓ जयन्तां स्वा᳓हैभ्यो᳓ दुरा᳓हामी᳓भ्यः ।  
+नीललोहिते᳓नामू᳓न् अभ्य᳓वतनोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

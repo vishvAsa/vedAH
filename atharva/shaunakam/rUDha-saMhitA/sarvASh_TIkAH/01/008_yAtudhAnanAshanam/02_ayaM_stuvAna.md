@@ -21,10 +21,10 @@ insisting on rendering *stu* by "praise"; here it is *yuṣmān stuvan.*
 This one hath come confessing all: do ye receive him eagerly. Master him thou, Brihaspati; Agni and Soma, pierce him through.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं स्तु॑वा॒न आग॑मदि॒मं स्म॒ प्रति॑ हर्यत।  
-बृह॑स्पते॒ वशे॑ ल॒ब्ध्वाग्नी॑षोमा॒ वि वि॑ध्यतम् ॥
+अयं᳓ स्तुवान᳓ आ᳓गमद् इमं᳓ स्म प्र᳓ति हर्यत ।  
+बृ᳓हस्पते व᳓शे लब्ध्वा᳓ग्नीषोमा वि᳓ विध्यतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

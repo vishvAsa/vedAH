@@ -22,10 +22,10 @@ rather 'the points of thine arrows': cf. VS. xvi. 53.
 This is the place where waters meet, here is the gathering of the flood. Our home is set amid the lake: turn thou thy jaws away from it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पामि॒दं न्यय॑नं समु॒द्रस्य॑ नि॒वेश॑नम्।  
-मध्ये॑ ह्र॒दस्य॑ नो गृ॒हाः प॑रा॒चीना॒ मुखा॑ कृधि ॥
+अपा᳓म् इदं᳓ न्य᳓यनं समुद्र᳓स्य निवे᳓शनम् ।  
+म᳓ध्ये ह्रद᳓स्य नो गृहाः᳓ पराची᳓ना मु᳓खा कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -16,9 +16,9 @@ title = "६४ यथायाद्यमसादनात्पापलो�
 That he may go from Yama's home afar into the worlds of sin. its
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथाया॑द्यमसाद॒नात्पा॑पलो॒कान्प॑रा॒वतः॑ ॥
+य᳓था᳓याद् यमसादना᳓त् पापलोका᳓न् पराव᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

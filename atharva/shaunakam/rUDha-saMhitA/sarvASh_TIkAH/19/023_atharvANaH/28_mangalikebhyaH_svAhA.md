@@ -29,9 +29,9 @@ correction, I suppose, to *ān̄girasa-* and *saṁhitā-*.⌋
 Hail to the hymns for happiness!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑ङ्गलि॒केभ्यः॒ स्वाहा॑ ॥
+मङ्गलिके᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

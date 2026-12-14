@@ -19,9 +19,9 @@ For *prā́viśat* the *pada*-text has *prá: aviśat;* doubtless it should be
 Hence Priesthood entered into Brihaspati and Royalty into Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अतो॒ वैबृह॒स्पति॑मे॒व ब्र॑ह्म॒ प्रावि॑श॒दिन्द्रं॑ क्ष॒त्रं ॥
+अ᳓तो वै᳓ बृ᳓हस्प᳓तिम् एव᳓ ब्रह्म प्रा᳓विशद् इ᳓न्द्रं क्षत्रं᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

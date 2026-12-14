@@ -20,10 +20,10 @@ vs. 25.
 All poison that the sun and fire, all that the earth and plants contain, Poison of most effectual power--let all thy venom pass away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒ग्नौ सूर्ये॑ वि॒षं पृ॑थि॒व्यामोष॑धीषु॒ यत्।  
-का॑न्दावि॒षं क॒नक्न॑कं नि॒रैत्वैतु॑ ते वि॒षम् ॥
+य᳓द् अग्नौ᳓ सू᳓र्ये विषं᳓ पृथिव्या᳓म् ओ᳓षधीषु य᳓त् ।  
+कान्दाविषं᳓ कन᳓क्नकं निरै᳓त्व् ऐ᳓तु ते विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

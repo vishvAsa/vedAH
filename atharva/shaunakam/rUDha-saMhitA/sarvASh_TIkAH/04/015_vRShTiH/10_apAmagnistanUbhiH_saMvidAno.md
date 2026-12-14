@@ -20,10 +20,10 @@ notes the redundant syllable in **d**.
 May he who hath become the plants' high regent, suiting our bodies, Agni of the Waters, May Jatavedas send us rain from heaven, Amrit and vital breath to earthly creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पाम॒ग्निस्त॒नूभिः॑ संविदा॒नो य ओष॑धीनामधि॒पा ब॒भूव॑।  
-स नो॑ व॒र्षं व॑नुतां जा॒तवे॑दाः प्रा॒णं प्र॒जाभ्यो॑ अ॒मृतं॑ दि॒वस्परि॑ ॥
+अपा᳓म् अग्नि᳓स् तनू᳓भिः संविदानो᳓ य᳓ ओ᳓षधीनाम् अधिपा᳓ बभू᳓व ।  
+स᳓ नो वर्षं᳓ वनुतां जात᳓वेदाः प्राणं᳓ प्रजा᳓भ्यो अमृ᳓तं दिव᳓स् प᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

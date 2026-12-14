@@ -53,10 +53,10 @@ seem as if our *kasyé* might well mean the same thing as the *kumbha* or
 They, making for themselves a new existence, wash off defilement in the brazen vessel. May we be fragrant in our houses, ever increasing in our children and our riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒स्ये मृ॑जाना॒अति॑ यन्ति रि॒प्रमायु॒र्दधा॑नाः प्रत॒रं नवी॑यः।  
-आ॒प्याय॑मानाः प्र॒जया॒धने॒नाध॑ स्याम सुर॒भयो॑ गृ॒हेषु॑ ॥
+कस्ये᳓ मृजाना अ᳓ति यन्ति रिप्र᳓म् आ᳓युर् द᳓धानाः प्रतरं᳓ न᳓वीयः ।  
+आप्या᳓यमानाः प्रज᳓या ध᳓नेना᳓ध स्याम सुरभ᳓यो गृहे᳓षु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

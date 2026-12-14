@@ -20,10 +20,10 @@ in **a** *yācanti*, which does not rectify the meter. ⌊Read *devā́so?*⌋
 The Deities have begged the Cow, using the Brahman as their mouth: The man who gives her not incurs the enmity of all the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा व॒शाम॑याच॒न्मुखं॑ कृ॒त्वा ब्राह्म॑णम्।  
-तेषां॒ सर्वे॑षा॒मद॑द॒द्धेडं॒ न्ये᳡ति॒ मानु॑षः ॥
+देवा᳓ वशा᳓म् अयाचन् मु᳓खं कृत्वा᳓ ब्रा᳓ह्मणम् ।  
+ते᳓षां स᳓र्वेषाम् अ᳓ददद् धे᳓डं न्य् ए᳙ति मा᳓नुषः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

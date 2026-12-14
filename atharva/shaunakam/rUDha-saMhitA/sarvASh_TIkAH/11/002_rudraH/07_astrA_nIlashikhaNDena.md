@@ -25,10 +25,10 @@ now be taken into account; and that has in fact *adhvaga-*: see
 Never may we contend with him, the mighty archer, thousand- eyed. Rudra who wears black tufts of hair, the slaughterer of Ardhaka.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्त्रा॒ नील॑शिखण्डेन सहस्रा॒क्षेण॑ वा॒जिना॑।  
-रु॒द्रेणा॑र्धकघा॒तिना॒ तेन॒ मा सम॑रामहि ॥
+अ᳓स्त्रा नी᳓लशिखण्डेन सहस्राक्षे᳓ण वाजि᳓ना ।  
+रुद्रे᳓णार्धकघाति᳓ना ते᳓न मा᳓ स᳓म् अरामहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

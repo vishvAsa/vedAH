@@ -29,10 +29,10 @@ verse ⌊in the preparation of the *vedi*⌋.
 Not over awded by the crowd of Manu's sons, she who hath many heights and floods and level plains; She who bears plants endowed with many varied powers, may Prithivi for us spread wide and favour us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑संबा॒धं ब॑ध्य॒तो मा॑न॒वानां॒ यस्या॑ उ॒द्वतः॑ प्र॒वतः॑ स॒मं ब॒हु।  
-नाना॑वीर्या॒ ओष॑धी॒र्या बिभ॑र्ति पृथि॒वी नः॑ प्रथतां॒ राध्य॑तां नः ॥
+असंबाधं᳓ मध्यतो᳓ मानवा᳓नां य᳓स्या उद्व᳓तः प्रव᳓तः समं᳓ बहु᳓ ।  
+ना᳓नावीर्या ओ᳓षधीर् या᳓ बि᳓भर्ति पृथिवी᳓ नः प्रथतां रा᳓ध्यतां नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

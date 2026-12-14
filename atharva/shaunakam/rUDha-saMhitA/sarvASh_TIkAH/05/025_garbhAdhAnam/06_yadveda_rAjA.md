@@ -20,10 +20,10 @@ One or two of our mss. (P.W.) read *-bhaṁkár-* in **d**. Ppp. has for
 Drink thou the procreative draught well-known to Varuna the King, Known to divine Sarasvati, and Indra slayer of the foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वेद॒ राजा॒ वरु॑णो॒ यद्वा॑ दे॒वी सर॑स्वती।  
-यदिन्द्रो॑ वृत्र॒हा वेद॒ तद्ग॑र्भ॒कर॑णं पिब ॥
+य᳓द् वे᳓द रा᳓जा व᳓रुणो य᳓द् वा देवी᳓ स᳓रस्वती ।  
+य᳓द् इ᳓न्द्रो वृत्रहा᳓ वे᳓द त᳓द् गर्भक᳓रणं पिब ॥
 </details>
 
 <details><summary>पदपाठः</summary>

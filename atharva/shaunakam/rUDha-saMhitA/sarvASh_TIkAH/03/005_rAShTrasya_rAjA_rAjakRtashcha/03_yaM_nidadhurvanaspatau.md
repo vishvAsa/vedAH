@@ -20,10 +20,10 @@ half-verse is *taṁ ma indras sahā ”yuṣā maṇiṁ dadātu bhartave.*
 That dear mysterious Amulet which Gods have set within the tree, May the Gods grant to me to wear together with extended life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं नि॑द॒धुर्वन॒स्पतौ॒ गुह्यं॑ दे॒वाः प्रि॒यं म॒णिम्।  
-तम॒स्मभ्यं॑ स॒हायु॑षा दे॒वा द॑दतु॒ भर्त॑वे ॥
+यं᳓ निदधु᳓र् व᳓नस्प᳓तौ गु᳓ह्यं देवाः᳓ प्रियं᳓ मणि᳓म् ।  
+त᳓म् अस्म᳓भ्यं सहा᳓युषा देवा᳓ ददतु भ᳓र्तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

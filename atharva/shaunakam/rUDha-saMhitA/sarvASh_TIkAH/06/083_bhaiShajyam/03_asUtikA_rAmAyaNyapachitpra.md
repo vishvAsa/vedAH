@@ -25,10 +25,10 @@ up.' For *rāmāyaṇī*, compare vii. 74. 1.
 Hence, childless, shall the Pustule flee, grand-daughter of the dusky one. The Boil shall fly away from us, the morbid growth shall vanish hence. Taste, happy in thy mind, thine own oblation, as I with Svaha with my heart present it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒सूति॑का रामाय॒ण्य᳡प॒चित्प्र प॑तिष्यति।  
-ग्लौरि॒तः प्र प॑तिष्यति॒ स ग॑लु॒न्तो न॑शिष्यति ॥
+असू᳓तिका रामायण्य् अ᳙पचि᳓त् प्र᳓ पतिष्यति ।  
+ग्लौ᳓र् इतः᳓ प्र᳓ पतिष्यति स᳓ गलुन्तो᳓ नशिष्यति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

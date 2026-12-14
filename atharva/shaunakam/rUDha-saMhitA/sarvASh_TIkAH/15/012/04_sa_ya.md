@@ -24,9 +24,9 @@ awkwardly by writing (instead of the last two clauses) *pūrvā bhurik*.⌋
 He who sacrifices when permitted by the Vratya who possesses this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वंवि॒दुषा॒ व्रात्ये॒नाति॑सृष्टो जु॒होति॑ ॥
+स᳓ य᳓ एवं᳓ विदु᳓षा व्रा᳓त्येना᳓तिसृष्टो जुहो᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

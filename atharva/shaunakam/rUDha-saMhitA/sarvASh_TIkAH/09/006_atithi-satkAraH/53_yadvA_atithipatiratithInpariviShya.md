@@ -19,9 +19,9 @@ guests, then he is even going down unto the purifactory bath
 Or if the host, having offered food to his guest, goes up to the house, he virtually enters the bath of purification.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वा अति॑थिपति॒रति॑थीन्परि॒विष्य॑ गृ॒हानु॑पो॒दैत्य॑व॒भृथ॑मे॒व तदु॒पावै॑ति ॥
+य᳓द् वा᳓ अ᳓तिथिपतिर् अ᳓तिथीन् परिवि᳓ष्य गृहा᳓न् उपोदै᳓त्य् अवभृ᳓थम् एव᳓ त᳓द् उपा᳓वैति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -31,11 +31,11 @@ variants (only TS. combines *naḥ kṛdhi* in **b**, and MS. reads
 Thou within whose three wide-extended paces all worlds and creatures have their habitation, Drink oil, thou homed in oil! promote the sacrificer more and more.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यो॒रुषु॑ त्रि॒षु वि॒क्रम॑णेष्वधिक्षि॒यन्ति॒ भुव॑नानि॒ विश्वा॑।  
-उ॒रु वि॑ष्णो॒ वि क्र॑मस्वो॒रु क्षया॑य नस्कृधि।  
-घृ॒तं घृ॑तयोने पिब॒ प्रप्र॑ य॒ज्ञप॑तिं तिर ॥
+य᳓स्योरु᳓षु त्रिषु᳓ विक्र᳓मनेष्व् अधिक्षिय᳓न्ति भु᳓वनानि वि᳓श्वा ।  
+उरु᳓ विष्णो वि᳓ क्रमस्वोरु᳓ क्ष᳓याय नस् कृधि ।  
+घृतं᳓ घृतयोने पिब प्र᳓प्र यज्ञ᳓पतिं तिर ॥
 </details>
 
 <details><summary>पदपाठः</summary>

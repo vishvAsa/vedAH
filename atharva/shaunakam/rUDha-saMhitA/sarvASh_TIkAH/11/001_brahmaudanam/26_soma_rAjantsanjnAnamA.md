@@ -25,10 +25,10 @@ quoted in Kāuś.; ⌊but Keśava cites it just before vs. 25 in 63. 3⌋.
 Give understanding unto these, King Soma! all the good Brah mans who attend and serve thee. Oft, in Brahmaudana, and well I call on: Rishis, their sons, and those who sprang from Fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑ राजन्त्सं॒ज्ञान॒मा व॑पैभ्यः॒ सुब्रा॑ह्मणा यत॒मे त्वो॑प॒सीदा॑न्।  
-ऋषी॑नार्षे॒यांस्तप॒सोऽधि॑ जा॒तान्ब्र॑ह्मौद॒ने सु॒हवा॑ जोहवीमि ॥
+सो᳓म राजन्त् संज्ञा᳓नम् आ᳓ वपैभ्यः सु᳓ब्राह्मणा यतमे᳓ त्वोपसी᳓दान् ।  
+ऋ᳓षीन् आर्षेयां᳓स् त᳓पसो᳓ ऽधि जाता᳓न् ब्रह्मौदने᳓ सुह᳓वा जोहवीमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

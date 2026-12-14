@@ -8,9 +8,9 @@ title = "०४ इहेत्थ प्रागपागुदगधराक
 Here east and west and north and south adheres when touched. That water-drop.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हेत्थ प्रागपा॒गुद॑ग॒धरा॒क्स वै॑ पृ॒थु ली॑यते ॥
+इहे᳓त्थ᳓ प्रा᳓ग᳓पागु᳓दगध᳓राक् स᳓ वै पृथु᳓ लीयते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

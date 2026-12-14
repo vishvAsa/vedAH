@@ -21,10 +21,10 @@ The translation implies in **d** emendation of *āpaḥ॰śíkṣantīḥ* to *
 Yea, and supreme, alike in conformation, and brilliant and refulgent and immortal, As such, enjoined, well-guarding, water-givers, dress ye the Odana for wife and husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तेव॑ प्र॒भ्वीरु॒त संमि॑तास उ॒त शु॒क्राः शुच॑यश्चा॒मृता॑सः।  
-ता ओ॑द॒नं दंप॑तिभ्यां॒ प्रशि॑ष्टा॒ आपः॒ शिक्ष॑न्तीः पचता सुनाथाः ॥
+उते᳓व प्रभ्वी᳓र् उत᳓ सं᳓मितास उत᳓ शुक्राः᳓ शु᳓चयश् चामृ᳓तासः ।  
+ता᳓ ओदनं᳓ दं᳓पतिभ्यां प्र᳓शिष्टा आ᳓पः शि᳓क्षन्तीः पचता सुनाथाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

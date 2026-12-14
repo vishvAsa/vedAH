@@ -21,10 +21,10 @@ Ppp. combines *sapatnā ’ndhā* in **a-b**, combines and reads *nirindriyā
 Slay those who are mine enemies, O Kama: headlong to depth of blinding darkness hurl them. Reft be they all of manly strength and vigour! Let them not have a single day's existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॒हि त्वं का॑म॒ मम॒ ये स॒पत्ना॑ अ॒न्धा तमां॒स्यव॑ पादयैनान्।  
-निरि॑न्द्रिया अर॒साः स॑न्तु॒ सर्वे॒ मा ते जी॑विषुः कत॒मच्च॒नाहः॑ ॥
+जहि᳓ त्व᳓म् काम म᳓म ये᳓ सप᳓त्ना अन्धा᳓ त᳓मांस्य् अ᳓व पादयैनान् ।  
+नि᳓रिन्द्रिया अरसाः᳓ सन्तु स᳓र्वे मा᳓ ते᳓ जीविषुः कतम᳓च् चना᳓हः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

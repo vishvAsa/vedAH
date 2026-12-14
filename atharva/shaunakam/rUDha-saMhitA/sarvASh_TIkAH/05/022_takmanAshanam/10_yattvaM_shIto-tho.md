@@ -25,10 +25,10 @@ Most of our mss. have *tābhi sma* in **d**.
 Since thou now cold, now burning hot, with cough besides, hast made us shake, Terrible, Fever, are thy darts: forbear to injure us with these.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्त्वं शी॒तोऽथो॑ रू॒रः स॒ह का॒सावे॑पयः।  
-भी॒मास्ते॑ तक्मन्हे॒तय॒स्ताभिः॑ स्म॒ परि॑ वृङ्ग्धि नः ॥
+य᳓त् त्वं᳓ शीतो᳓ ऽथो रूरः᳓ सह᳓ कासा᳓वेपयः ।  
+भीमा᳓स् ते तक्मन् हेत᳓यस् ता᳓भिः स्म प᳓रि वृङ्ग्धि नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

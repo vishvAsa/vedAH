@@ -9,9 +9,9 @@ Then cried they.
 Here he is, and, Here;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथो॑ इ॒यन्निय॒न्निति॑ ॥
+अ᳓थो इय᳓न्नि᳓यन्न् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

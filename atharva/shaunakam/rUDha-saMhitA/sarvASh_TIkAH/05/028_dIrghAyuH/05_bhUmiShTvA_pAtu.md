@@ -21,10 +21,10 @@ of verse 4.
 With gold let Earth protect thee, and with iron, accordant, all- sustaining Agni save thee! And in accordance with the plants may silver, regarding thee with favour, grant thee vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूमि॑ष्ट्वा पातु॒ हरि॑तेन विश्व॒भृद॒ग्निः पि॑प॒र्त्वय॑सा स॒जोषाः॑।  
-वी॒रुद्भि॑ष्टे॒ अर्जु॑नं संविदा॒नं दक्षं॑ दधातु सुमन॒स्यमा॑नम् ॥
+भू᳓मिष् ट्वा पातु ह᳓रितेन विश्वभृ᳓द् अग्निः᳓ पिपर्त्व् अ᳓यसा सजो᳓षाः ।  
+वीरु᳓द्भिष् टे अ᳓र्जुनं संविदानं᳓ द᳓क्षं दधातु सुमनस्य᳓मानम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ help little.
 On Indra Fervour rests, on him the worlds and Holy Law recline. Indra, I clearly know that all of thee on Skambha findeth rest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रे॑ लो॒का इन्द्रे॒ तप॒ इन्द्रे॑ऽध्यृ॒तमाहि॑तम्।  
-इन्द्रं॒ त्वा वे॑द प्र॒त्यक्षं॑ स्क॒म्भे सर्वं॒ प्रति॑ष्ठितम् ॥
+इ᳓न्द्रे लोका᳓ इ᳓न्द्रे त᳓प इ᳓न्द्रे ऽध्य् ऋत᳓म् आ᳓हितम् ।  
+इ᳓न्द्रं त्वा᳓ वेद प्रत्य᳓क्षं स्कम्भे᳓ स᳓र्वं प्र᳓तिष्ठितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

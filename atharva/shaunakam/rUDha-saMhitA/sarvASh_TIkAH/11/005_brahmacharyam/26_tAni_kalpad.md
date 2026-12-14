@@ -25,10 +25,10 @@ the comm. makes no scruple of glossing it with *kalpayan*.
 These, standing on the flood, the Brahmachari formed practising in sea his hot devotion. When he hath bathed, brown, yellow-hued, he shines exceedingly on earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तानि॒ कल्प॑द् ब्रह्मचा॒री स॑लि॒लस्य॑ पृ॒ष्ठे तपो॑ऽतिष्ठत्त॒प्यमा॑नः समु॒द्रे।  
-स स्ना॒तो ब॒भ्रुः पि॑ङ्ग॒लः पृ॑थि॒व्यां ब॒हु रो॑चते ॥
+ता᳓नि क᳓ल्पन् ब्रह्मचारी᳓ सलिल᳓स्य पृष्ठे᳓ त᳓पो ऽतिष्ठत् तप्य᳓मानः समुद्रे᳓ ।  
+स᳓ स्नातो᳓ बभ्रुः᳓ पिङ्गलः᳓ पृथिव्यां᳓ बहु᳓ रोचते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

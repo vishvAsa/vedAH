@@ -20,9 +20,9 @@ supplement to the minor Lex., iii. 250 c⌋.
 Thus or otherwise let her swallow him up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वाने॒वाव॒ साग॑रत् ॥
+एवा᳓नेवा᳓व सा᳓ गरत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

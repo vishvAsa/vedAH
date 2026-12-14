@@ -21,10 +21,10 @@ emendation.
 Or, made more keen by Prayer, this mind that standeth in the highest place, Whereby the awful spell was made, even through this be peace to us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं यत्प॑रमे॒ष्ठिनं॒ मनो॑ वां॒ ब्रह्म॑संशितम्।  
-येनै॒व स॑सृ॒जे घो॒रं तेनै॒व शान्ति॑रस्तु नः ॥
+इदं᳓ य᳓त् परमेष्ठि᳓नं म᳓नो वां ब्र᳓ह्मसंशितम् ।  
+ये᳓नैव᳓ ससृजे᳓ घोरं᳓ ते᳓नैव᳓ शा᳓न्तिर् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

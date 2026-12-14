@@ -22,10 +22,10 @@ metrical deficiency of **a** ⌊but see note to 7. 1⌋.
 Like as the creeper throws, her arms on every side around the tree, So hold thou me in thine embrace that thou mayst be in love with me, my darling, never to depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ वृ॒क्षं लिबु॑जा सम॒न्तं प॑रिषस्व॒जे।  
-ए॒वा परि॑ ष्वजस्व॒ मां यथा॒ मां का॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ॥
+य᳓था वृक्षं᳓ लि᳓बुजा समन्तं᳓ परिषस्वजे᳓ ।  
+एवा᳓ प᳓रि ष्वजस्व मां᳓ य᳓था मां᳓ कामि᳓न्य् अ᳓सो य᳓था म᳓न् ना᳓पगा अ᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

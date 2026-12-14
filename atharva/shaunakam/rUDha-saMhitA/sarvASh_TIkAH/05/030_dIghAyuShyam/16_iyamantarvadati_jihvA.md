@@ -22,10 +22,10 @@ can supply. *Paniṣpadā* in **b** is prescribed by Prāt. iv. 96.
 Tied, tremulously moving, here the tongue is speaking in the mouth. With thee I charmed Decline away and Fever's hundred ago- nies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यम॒न्तर्व॑दति जि॒ह्वा ब॒द्धा प॑निष्प॒दा।  
-त्वया॒ यक्ष्मं निर॑वोचं श॒तं रोपी॑श्च त॒क्मनः॑ ॥
+इव᳓म् अन्त᳓र् वदति जिह्वा᳓ बद्धा᳓ पनिष्पदा᳓ ।  
+त्व᳓या य᳓क्ष्मम् नि᳓र् अवोचं शतं᳓ रो᳓पीश् च तक्म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

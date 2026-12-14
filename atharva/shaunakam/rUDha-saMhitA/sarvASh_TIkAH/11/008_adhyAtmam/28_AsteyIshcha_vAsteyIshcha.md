@@ -29,10 +29,10 @@ have been intended by some among them. The comm. derives the word from
 They laid in the abhorrent frame those waters hidden, bright, and thick, Which in the bowels spring from blood, from mourning or from hasty toil.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आस्ते॑यीश्च॒ वास्ते॑यीश्च त्वर॒णाः कृ॑प॒णाश्च॒ याः।  
-गुह्याः॑ शु॒क्रा स्थू॒ला अ॒पस्ता बी॑भ॒त्साव॑सादयन् ॥
+आ᳓स्तेयीश् च वा᳓स्तेयीश् च त्वरणाः᳓ कृपणा᳓श् च याः᳓ ।  
+गु᳓हाः शुक्रा᳓ स्थूला᳓ अप᳓स् ता᳓ बीभत्सा᳓व् असादयन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

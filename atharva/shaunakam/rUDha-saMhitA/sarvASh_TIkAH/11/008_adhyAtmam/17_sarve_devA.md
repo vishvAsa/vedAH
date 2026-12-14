@@ -22,10 +22,10 @@ points in the construction.
 All Deities had lent their aid: of this a noble Dame took note, Tsa, the Consort of Command. She gave its colour to the form.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वे॑ दे॒वा उपा॑शिक्ष॒न्तद॑जानाद्व॒धूः स॒ती।  
-ई॒शा वश॑स्य॒ या जा॒या सास्मि॒न्वर्ण॒माभ॑रत् ॥
+स᳓र्वे देवा᳓ उ᳓पाशिक्षन् त᳓द् अजानाद् वधूः᳓ सती᳓ ।  
+ईशा᳓ व᳓शस्य या᳓ जाया᳓ सा᳓स्मिन् व᳓र्णम् आ᳓भरत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

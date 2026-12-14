@@ -18,9 +18,9 @@ The two are indeed auspiciousness & might
 Thus, the two auspiciousness = bhava; might= sharva; of them the blue crested one -- likely sharva is a killer. Thus, the vaidika usage it was likely related bhava-sharvA which makes the kaumAra bahuvrIhI interpretation still compatible with old tradition.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वौ वा॒ ये शि॑शवः ॥
+द्वौ᳓ वा ये᳓ शिशवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

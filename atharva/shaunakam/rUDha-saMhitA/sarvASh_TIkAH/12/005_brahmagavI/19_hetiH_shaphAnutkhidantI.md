@@ -17,9 +17,9 @@ looking away.
 An arrow when she draweth up her hooves, and Mahadeva when she looketh around;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हे॒तिः श॒फानु॑त्खि॒दन्ती॑ महादे॒वो॒३॒॑पेक्ष॑माणा ॥
+हेतिः᳓ शफा᳓न् उत्खिद᳓न्ती महादेवो᳙३ ऽपे᳓क्षमाणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

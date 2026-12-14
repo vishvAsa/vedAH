@@ -22,10 +22,10 @@ it says "they gave her what remained" (*uccheṣaṇa*) etc. Ppp. reads
 The Residue of Sacrifice containeth name, and from, and world: Indra and Agni and the whole universe are comprised therein.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उच्छि॑ष्टे॒ नाम॑ रू॒पं चोच्छि॑ष्टे लो॒क आहि॑तः।  
-उच्छि॑ष्ट॒ इन्द्र॑श्चा॒ग्निश्च॒ विश्व॑म॒न्तः स॒माहि॑तम् ॥
+उ᳓च्छिष्टे ना᳓म रूपं᳓ चो᳓च्छिष्टे लोक᳓ आ᳓हितः ।  
+उ᳓च्छिष्ट इ᳓न्द्रश् चाग्नि᳓श् च वि᳓श्वम् अन्तः᳓ समा᳓हितम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

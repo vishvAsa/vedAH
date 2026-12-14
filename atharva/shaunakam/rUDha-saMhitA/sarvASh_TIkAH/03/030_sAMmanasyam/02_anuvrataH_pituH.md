@@ -23,10 +23,10 @@ the coram.); this ⌊not *śaṁtivā́m*⌋ is given also by Ppp. (cf. xii. 1.
 One-minded with his mother let the son be loyal to his sire. Let the wife, calm and gentle, speak words sweet as honey to her lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑व्रतः पि॒तुः पु॒त्रो मा॒त्रा भ॑वतु॒ संम॑नाः।  
-जा॒या पत्ये॒ मधु॑मतीं॒ वाचं॑ वदतु शन्ति॒वाम् ॥
+अ᳓नुव्रतः पितुः᳓ पुत्रो᳓ मात्रा᳓ भवतु सं᳓मनाः ।  
+जाया᳓ प᳓त्ये म᳓धुमतीं वा᳓चं वदतु शन्तिवा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

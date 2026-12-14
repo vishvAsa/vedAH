@@ -8,9 +8,9 @@ title = "०२ अग्निराग्नीध्रात्सुष्�
 Let Agni from the Kindler's cup drink Trishtups, according to the season Soma from heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निराग्नी॑ध्रात्सु॒ष्टुभः॑ स्व॒र्कादृ॒तुना॒ सोमं॑ पिबतु ॥
+अग्नि᳓र् आ᳓ग्नीध्रात् सुष्टु᳓भः स्वर्का᳓द् ऋतु᳓ना सो᳓मं पिबतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

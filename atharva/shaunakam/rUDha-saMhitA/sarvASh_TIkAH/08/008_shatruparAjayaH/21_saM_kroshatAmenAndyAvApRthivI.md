@@ -20,10 +20,10 @@ puts *enāṅ* before *krośatām*, and adds *ubhe* at the end of **a**.
 Let Heaven and Earth roar out in wrath against them, and Air with all the Deities in concert, Let them not find a surety or a refuge, but torn away go down to Death together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं क्रो॑शतामेना॒न्द्यावा॑पृथि॒वी सम॒न्तरि॑क्षं स॒ह दे॒वता॑भिः।  
-मा ज्ञा॒तारं॒ मा प्र॑ति॒ष्ठां वि॑दन्त मि॒थो वि॑घ्ना॒ना उप॑ यन्तु मृ॒त्युम् ॥
+सं᳓ क्रोशताम् एनान् द्या᳓वापृथिवी᳓ स᳓म् अन्त᳓रिक्षं सह᳓ देव᳓ताभिः ।  
+मा᳓ ज्ञाता᳓रं मा᳓ प्रतिष्ठां᳓ विदन्त मिथो᳓ विघ्नाना᳓ उ᳓प यन्तु मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

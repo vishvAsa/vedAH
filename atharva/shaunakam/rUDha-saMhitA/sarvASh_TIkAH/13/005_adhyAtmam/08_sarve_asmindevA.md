@@ -27,9 +27,9 @@ gāyatrī; 25. 1-p. āsurī gāyatrī; 26. ārcy anuṣṭubh; 27, 28. prājāpa
 सर्वे॑ अस्मिन् दे॒वा ए॑क॒वृतो॑ भवन्ति । य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥२१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वे॑ अस्मिन्दे॒वा ए॑क॒वृतो॑ भवन्ति ॥
+स᳓र्वे अस्मिन् देवा᳓ एकवृ᳓तो भवन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ threefold amulet." Some of SPP's mss. read in **a** *ukhyāmi* and
 Increasing thee with butter I, Agni! with fatness sprinkle thee. Let not magicians harm the life of Agni or of Moon or Sun.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तेन॑ त्वा॒ समु॑क्षा॒म्यग्न॒ आज्ये॑न व॒र्धय॑न्।  
-अ॒ग्नेश्च॒न्द्रस्य॒ सूर्य॑स्य॒ मा प्रा॒णं मा॒यिनो॑ दभन् ॥
+घृते᳓न त्वा स᳓म् उक्षाम्य् अ᳓ग्ने आ᳓ज्येन वर्ध᳓यन् ।  
+अग्ने᳓श् चन्द्र᳓स्य सू᳓र्यस्य मा᳓ प्राणं᳓ मायि᳓नो दभन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -31,9 +31,9 @@ Old Anukr. is *prājāpatyo ha catuṣkaḥ:* see p. 792.⌋
 Mighty are ye, domestic creatures. May Mitra-Varuna stand beside me. May Agni give me inward and outward breath. May,he give me ability.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शक्व॑री स्थप॒शवो॒ मोप॑ स्थेषुर्मि॒त्रावरु॑णौ मे प्राणापा॒नाव॒ग्निर्मे॒ दक्षं॑ दधातु॥
+श᳓क्वरी स्थ पश᳓वो मो᳓प स्थेषुर् मित्रा᳓व᳓रुणौ मे प्राणापाना᳓व् अग्नि᳓र् मे द᳓क्षं दधातु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

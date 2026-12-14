@@ -20,10 +20,10 @@ The Anukr. very strangely ignores the two resolutions in **b** and
 Sprinkled with molten butter, let the two meal-cakes be sport for thee. Make them thy wings, O Goddess, and bear him who dresses thee to heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रो॒डौ ते॑ स्तां पुरो॒डाशा॒वाज्ये॑ना॒भिघा॑रितौ।  
-तौ प॒क्षौ दे॑वि कृ॒त्वा सा प॒क्तारं॒ दिवं॑ वह ॥
+क्रोडौ᳓ ते स्तां पुरोदा᳓शाव् आ᳓ज्येनाभि᳓घारितौ ।  
+तौ᳓ पक्षौ᳓ देवि कृत्वा᳓ सा᳓ पक्ता᳓रं दि᳓वं वह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,9 +21,9 @@ our mss. of the Anukr. in the description of 5 **a**, SPP. prints
 Unlimited nights . . . . unlimited holy realms.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्यस्यै॒वंवि॒द्वान्व्रात्य॑स्तृ॒तीयां॒ रात्रि॒मति॑थिर्गृ॒हे वस॑ति॥
+त᳓द् य᳓स्यैवं᳓ विद्वा᳓न् व्रा᳓त्यस् तृती᳓यां रा᳓त्रिम् अ᳓तिथिर् गृहे᳓ व᳓सति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

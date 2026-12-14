@@ -54,10 +54,10 @@ reads in **c, d** *apravāyuṣaṁ na tarehur ar-*.
 Those oxen that are thine, O Night, with sharpened horns and rapid pace, With those transport us safe to-day o'er difficulties everywhere.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॑ रात्र्यन॒ड्वाह॑स्ती॒क्ष्णशृ॑ङ्गाः स्वा॒शवः॑।  
-तेभि॑र्नो अ॒द्य पा॑र॒याति॑ दु॒र्गाणि॑ वि॒श्वहा॑ ॥
+ये᳓ ते रात्र्य् अनड्वा᳓हस् तीक्ष्ण᳓शृङ्गाः स्वाश᳓वः ।  
+ते᳓भिर् नो अद्य᳓ पारया᳓ति दुर्गा᳓णि विश्व᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ daṅśakaviśeṣāt*. According to the comm., the plant intended is the
 Whether it came from viper, from black snake or snake with transverse stripes, Or Kankaparvan's bite, this herb hath made the poison power- less.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तिर॑श्चिराजेरसि॒तात्पृदा॑कोः॒ परि॒ संभृ॑तम्।  
-तत्क॒ङ्कप॑र्वणो वि॒षमि॒यं वी॒रुद॑नीनशत् ॥
+ति᳓रश्चिराजेर् असिता᳓त् पृ᳓दाकोः प᳓रि सं᳓भृतम् ।  
+त᳓त् कङ्क᳓पर्वणो विष᳓म् इयं᳓ वीरु᳓द् अनीनशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

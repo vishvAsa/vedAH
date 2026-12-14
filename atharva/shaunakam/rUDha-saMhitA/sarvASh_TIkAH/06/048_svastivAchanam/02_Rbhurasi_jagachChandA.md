@@ -22,10 +22,10 @@ of *ṛbhúr asi*, TS. has *sághā ’si* (*jágatīchandās*), GB. and PB. hav
 Thou art the Ribhu, lord of Jagati: I hold thee fast. Happily bear me to the goal of this my sacrifice. Al I hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒भुर॑सि॒ जग॑च्छन्दा॒ अनु॒ त्वा र॑भे।  
-स्व॒स्ति मा॒ सं व॑हा॒स्य य॒ज्ञस्यो॒दृचि॒ स्वाहा॑ ॥
+ऋभु᳓र् असि ज᳓गछन्दा अ᳓नु त्वा᳓ रभे ।  
+स्वस्ति᳓ मा सं᳓ वहास्य᳓ यज्ञ᳓स्योदृ᳓चि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

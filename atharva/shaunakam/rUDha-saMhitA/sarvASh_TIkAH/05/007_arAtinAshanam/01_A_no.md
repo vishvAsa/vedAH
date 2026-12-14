@@ -20,10 +20,10 @@ the metrical definition of the Anukr.
 Bring thou to us, bar not the way, Arati! Stay not the guerdon that is being brought us. Homage be paid to Failure, to Misfortune, and Malignity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ नो॑ भर॒ मा परि॑ ष्ठा अराते॒ मा नो॑ रक्षी॒र्दक्षि॑णां नी॒यमा॑नाम्।  
-नमो॑ वी॒र्त्साया॒ अस॑मृद्धये॒ नमो॑ अ॒स्त्वरा॑तये ॥
+आ᳓ नो भर मा᳓ प᳓रि ष्ठा अराते मा᳓ नो रक्षीर् द᳓क्षिणां नीय᳓मानाम् ।  
+न᳓मो वीर्त्सा᳓या अ᳓समृद्धये न᳓मो अस्त्व् अ᳓रातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

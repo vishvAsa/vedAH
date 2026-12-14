@@ -18,9 +18,9 @@ might equally well be 'his.'
 His belly is dark-blue, his back is red.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नील॑मस्यो॒दरं॒लोहि॑तं पृ॒ष्ठम् ॥
+नी᳓लम् अस्योद᳓रं लो᳓हितं पृष्ठ᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ beginning of **c** is a misprint for *tā́ṁ*.
 Now whether thou hast been prepared by Gods or been pre- pared by men, We, with our Indra at our side to aid us, lead thee back again.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ वासि॑ दे॒वकृ॑ता॒ यदि॑ वा॒ पुरु॑षैः कृ॒ता।  
-तां त्वा॒ पुन॑र्णयाम॒सीन्द्रे॑ण स॒युजा॑ व॒यम् ॥
+य᳓दि वा᳓सि देव᳓कृता य᳓दि वा पु᳓रुषैः कृता᳓ ।  
+तां᳓ त्वा पु᳓नर् णयामसी᳓न्द्रेण सयु᳓जा वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,9 +17,9 @@ title = "२४ सेदिरुपतिष्ठन्ती मिथोय
 The taking away of strength when she approacheth, a hand-to- hand fighter when roughly touched;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-से॒दिरु॑प॒तिष्ठ॑न्ती मिथोयो॒धः परा॑मृष्टा ॥
+सेदि᳓र् उपति᳓ष्ठन्ती मिथोयोधः᳓ प᳓रामृष्टा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

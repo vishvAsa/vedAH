@@ -8,9 +8,9 @@ title = "०४ कः कार्ष्ण्याः"
 Who took the black cow s milk away?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कः का॒र्ष्ण्याः पयः॑ ॥
+कः᳓ कार्ष्ण्याः᳓ प᳓यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

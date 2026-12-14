@@ -25,10 +25,10 @@ the substance of the vs., cf. Weber, *Sb.* 1894, p. 775.⌋
 There where our virtuous friends, who left behind them their bodily infirmities, are happy, Free from distortion of the limbs and lameness, may we behold, in heaven, our sons and parents.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रा॑ सु॒हार्दः॑ सु॒कृतो॒ मद॑न्ति वि॒हाय॒ रोगं॑ त॒न्वः१॒॑ स्वायाः॑।  
-अश्लो॑णा॒ अङ्गै॒रह्रु॑ताः स्व॒र्गे तत्र॑ पश्येम पि॒तरौ॑ च पु॒त्रान् ॥
+य᳓त्रा सुहा᳓र्दः सुकृ᳓तो म᳓दन्ति विहा᳓य रो᳓गं तन्व᳙१ः स्वा᳓याः ।  
+अ᳓श्लोना अ᳓ङ्गैर् अ᳓ह्रुताः स्वर्गे᳓ त᳓त्र पश्येम पित᳓रौ च पुत्रा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>

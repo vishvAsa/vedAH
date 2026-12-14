@@ -23,10 +23,10 @@ discusses *jal-* etc. at length, AJP. xii. 425 ff.⌋
 O Rudra, Lord of Healing Balms, dark-crested, skilful in thy work!-- Refute mine adversary's speech. Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रुद्र॒ जला॑षभेषज॒ नील॑शिखण्ड॒ कर्म॑कृत्।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+रु᳓द्र ज᳓लाषभेषज नी᳓लशिखण्ड क᳓र्मकृत् ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृण्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,9 +8,9 @@ title = "१८ अथो इयन्निति"
 again the cry was, Here is he.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथो॑ इ॒यन्निति॑ ॥
+अ᳓थो इय᳓न्नि᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

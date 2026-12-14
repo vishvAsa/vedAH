@@ -25,10 +25,10 @@ elides *vo ‘stu* in **d**.
 Instructed by the Rishis, bring those waters, the share of strength which was of old assigned you. Let this effectual sacrifice afford you protection, fortune, off- spring, men, and cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्जो भा॒गो निहि॑तो॒ यः पु॒रा व॒ ऋषि॑प्रशिष्टा॒प आ भ॑रै॒ताः।  
-अ॒यं य॒ज्ञो गा॑तु॒विन्ना॑थ॒वित्प्र॑जा॒विदु॒ग्रः प॑शु॒विद्वी॑र॒विद्वो॑ अस्तु ॥
+ऊर्जो᳓ भागो᳓ नि᳓हितो यः᳓ पुरा᳓ व ऋ᳓षिप्रशिष्टाप᳓ आ᳓ भरैताः᳓ ।  
+अयं᳓ यजो᳓ गातुवि᳓न् नाथवि᳓त् प्रजावि᳓द् उग्रः᳓ पशुवि᳓द् वीरवि᳓द् वो अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

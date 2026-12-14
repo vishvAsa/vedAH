@@ -19,10 +19,10 @@ title = "०५ यममी पुरोदधिरे"
 The Brahman whom those yonder have appointed priest, for injury, He, Indra! is beneath thy feet. I cast him to the God of Death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यम॒मी पु॑रोदधि॒रे ब्र॒ह्माण॒मप॑भूतये।  
-इन्द्र॒ स ते॑ अधस्प॒दं तं प्रत्य॑स्यामि मृ॒त्यवे॑ ॥
+य᳓म् अमी᳓ पुरोदधिरे᳓ ब्रह्मा᳓णम् अ᳓पभूतये ।  
+इ᳓न्द्र स᳓ ते अधस्पदं᳓ तं᳓ प्र᳓त्य् अस्यामि मृत्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

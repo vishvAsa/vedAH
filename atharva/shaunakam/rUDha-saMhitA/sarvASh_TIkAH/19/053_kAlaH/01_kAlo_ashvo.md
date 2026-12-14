@@ -23,10 +23,10 @@ the comm. ⌊In **d**, read *cakrā́ṇi?*⌋
 Prolific, thousand-eyed, and undecaying, a horse with seven reins Time bears us onward. Sages inspired with holy knowledge mount him: his chariot wheels are all the worlds of creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लो अश्वो॑ वहति स॒प्तर॑श्मिः सहस्रा॒क्षो अ॒जरो॒ भूरि॑रेताः।  
-तमा रो॑हन्ति क॒वयो॑ विप॒श्चित॒स्तस्य॑ च॒क्रा भुव॑नानि॒ विश्वा॑ ॥
+कालो᳓ अ᳓श्वो वहति सप्त᳓रश्मिः सहस्राक्षो᳓ अज᳓रो भू᳓रिरेताः ।  
+त᳓म् आ᳓ रोहन्ति कव᳓यो विपश्चि᳓तस् त᳓स्य चक्रा᳓ भु᳓वनानि वि᳓श्वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

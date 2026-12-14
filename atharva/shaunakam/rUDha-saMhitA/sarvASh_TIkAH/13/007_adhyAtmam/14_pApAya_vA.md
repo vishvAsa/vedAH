@@ -18,9 +18,9 @@ Asura.
 पा॒पाय॑ वा भ॒द्राय॑ वा पुरु॑षा॒यासु॑राय वा ॥४२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒पाय॑ वा भ॒द्राय॑ वा॒ पुरु॑षा॒यासु॑राय वा ॥
+पापा᳓य वा भद्रा᳓य वा पु᳓रुषाया᳓सुराय वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ hymn; the old Anukr. says: *ekatriṅśakam aṣṭamaṁ vadanti*.
 Great, Indra. is that hook of thine, bestowing treasure, wrought of gold: Therewith, O Lord of Might, bestow a wife on me who long to wed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ऽङ्कु॒शो व॑सु॒दानो॑ बृ॒हन्नि॑न्द्र हिर॒ण्ययः॑।  
-तेना॑ जनीय॒ते जा॒यां मह्यं॑ धेहि शचीपते ॥
+य᳓स् ते ऽङ्कुशो᳓ वसुदा᳓नो बृह᳓न्न् इन्द्र हिरण्य᳓यः ।  
+ते᳓ना जनीयते᳓ जायां᳓ म᳓ह्यं धेहि शचीपते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

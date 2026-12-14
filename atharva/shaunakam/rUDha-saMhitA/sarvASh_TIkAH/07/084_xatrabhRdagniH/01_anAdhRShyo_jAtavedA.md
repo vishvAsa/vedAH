@@ -32,10 +32,10 @@ so divides.
 Holder of sway, shine here refulgent, Agni! invincible immortal Jatavedas. With succours friendly to mankind, auspicious, driving away all maladies, guard our dwelling.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नाधृ॒ष्यो जा॒तवे॑दा॒ अम॑र्त्यो वि॒राड॑ग्ने क्षत्र॒भृद्दी॑दिही॒ह।  
-विश्वा॒ अमी॑वाः प्रमु॒ञ्चन्मानु॑षीभिः शि॒वाभि॑र॒द्य परि॑ पाहि नो॒ गय॑म् ॥
+अनाधृष्यो᳓ जात᳓वेदा अ᳓मर्त्यो विरा᳓ड् अग्ने क्षत्रभृ᳓द् दीदिहीह᳓ ।  
+वि᳓श्वा अ᳓मीवाः प्रमुञ्च᳓न् मा᳓नुषीभिः शिवा᳓भिर् अद्य᳓ प᳓रि पाहि नो ग᳓यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

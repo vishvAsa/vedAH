@@ -32,10 +32,10 @@ gāyatrī.\]
 With this I here invest the power and splendour, the life of that man and his vital breathing, the son of such a sire and such a woman, here do I overthrow and cast him downward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जि॒तम॒स्माक॒मुद्भि॑न्नम॒स्माक॑म॒भ्य᳡ष्ठां॒ विश्वाः॒ पृत॑ना॒ अरा॑तीः।  
-इ॒दम॒हमा॑मुष्याय॒णस्या॒मुष्याः॑ पु॒त्रस्य॒ वर्च॒स्तेजः॑ प्रा॒णमायु॒र्नि  वे॑ष्टयामी॒दमे॑नमध॒राञ्चं॑ पादयामि ॥
+जित᳓म् अस्मा᳓कम् उ᳓द्भिन्नम् अस्मा᳓कम् अभ्य् अ᳙ष्ठां वि᳓श्वाः पृ᳓तना अ᳓रातीः ।  
+इद᳓म् अह᳓म् आमुष्यायण᳓स्यामु᳓ष्याः पुत्र᳓स्य व᳓र्चस् ते᳓जः प्राण᳓म् आ᳓युर् नि᳓ वेष्टयामीद᳓म् एनम् अधरा᳓ञ्चं पादयामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

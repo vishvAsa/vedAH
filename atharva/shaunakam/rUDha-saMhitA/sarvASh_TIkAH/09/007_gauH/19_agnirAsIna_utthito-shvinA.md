@@ -18,9 +18,9 @@ restoration of the *a* of *aśvínā*.
 Sitting he is Agni, when he hath stood up he is the Asvins.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निरासी॑न॒ उत्थि॑तो॒ऽश्विना॑ ॥
+अग्नि᳓र् आ᳓सीन उ᳓त्थितो ऽश्वि᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

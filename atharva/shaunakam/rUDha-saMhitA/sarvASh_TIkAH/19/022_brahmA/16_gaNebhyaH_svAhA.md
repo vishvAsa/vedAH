@@ -16,9 +16,9 @@ title = "१६ गणेभ्यः स्वाहा"
 To the Ganas, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग॒णेभ्यः॒ स्वाहा॑ ॥
+गणे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -49,10 +49,10 @@ iva vāraye*. ⌊"Do I appease," *śamaye*, would be more natural; cf. Ppp's
 Brought hitherward from Sindhu, from a folk of every mingled race, Fetched from afar, thou art I deem, a balm that cureth. jealousy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जना॑द्विश्वज॒नीना॑त्सिन्धु॒तस्पर्याभृ॑तम्।  
-दू॒रात्त्वा॑ मन्य॒ उद्भृ॑तमी॒र्ष्याया॒ नाम॑ भेष॒जम् ॥
+ज᳓नाद् विश्वजनी᳓नात् सिन्धुत᳓स् प᳓र्य् आ᳓भृतम् ।  
+दूरा᳓त् त्वा मन्य उ᳓द्भृतम् ईर्ष्या᳓या ना᳓म भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ needs some such emendation as to *táṁ tu-ám*.
 Thy father's name was Cleaver. Thou with thousand branches cleavest all. Do thou, turned backward, cleave and rend the man who treateth us as foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑भिन्द॒ती श॒तशा॑खा विभि॒न्दन्नाम॑ ते पि॒ता।  
-प्र॒त्यग्वि भि॑न्धि॒ त्वं तं यो अ॒स्माँ अ॑भि॒दास॑ति ॥
+विभिन्दती᳓ शत᳓शाखा विभिन्द᳓न् ना᳓म ते पिता᳓ ।  
+प्रत्य᳓ग् वि᳓ भिन्धि त्वं᳓ तं᳓ यो᳓ अस्मां᳓ अभिदा᳓सति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

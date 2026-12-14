@@ -23,10 +23,10 @@ resolution (*viśu-a*, *pṛ-āṇas*).
 They call thee earth's great strength in every form, they call thee too the ocean's genial seed. Whence comes the Honey-whip bestowing bounty, there Vital Spirit is, and Amrit treasured.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हत्पयो॑ वि॒श्वरू॑पमस्याः समु॒द्रस्य॑ त्वो॒त रेत॑ आहुः।  
-यत॒ ऐति॑ मधुक॒शा ररा॑णा॒ तत्प्रा॒णस्तद॒मृतं॒ निवि॑ष्टम् ॥
+मह᳓त् प᳓यो विश्व᳓रूपम् अस्याः समुद्र᳓स्य त्वोत᳓ रे᳓त आहुः ।  
+य᳓त ऐ᳓ति मधुकशा᳓ र᳓राणा त᳓त् प्राण᳓स् त᳓द् अमृ᳓तं नि᳓विष्टम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,10 +22,10 @@ Bloomfield, AJP. xii. 443.⌋
 Indra here verily hath rejoiced: let him bestow conspicuous wealth. May he draw forth at will from yonder side of heaven a deft cow, good to milk, whose calf is never wanting.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं पि॑पान॒ इन्द्र॒ इद्र॒यिं द॑धातु चेत॒नीम्।  
-अ॒यं धे॒नुं सु॒दुघां॒ नित्य॑वत्सां॒ वशं॑ दुहां विप॒श्चितं॑ प॒रो दि॒वः ॥
+अयं᳓ पिपान इ᳓न्द्र इ᳓द् रयिं᳓ दधातु चेतनी᳓म् ।  
+अयं᳓ धेनुं᳓ सुदु᳓घां नि᳓त्यवत्सां व᳓शं दुहां विपश्चि᳓तं परो᳓ दिवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

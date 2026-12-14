@@ -16,9 +16,9 @@ title = "७१ सर्वास्याङ्गा पर्वाणि"
 Dislocate all his limbs and joints.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॒स्याङ्गा॒ पर्वा॑णि॒ वि श्र॑थय ॥
+स᳓र्वास्या᳓ङ्गा प᳓र्वाणि वि᳓ श्रथय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

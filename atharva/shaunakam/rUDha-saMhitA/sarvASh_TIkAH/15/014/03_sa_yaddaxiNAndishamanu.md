@@ -14,9 +14,9 @@ title = "०३ स यद्दक्षिणान्दिशमनु"
 He, when he went away to the southern region, went away having become Indra, and having made Strength an eater of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स यद्दक्षि॑णां॒दिश॒मनु॒ व्यच॑लद्भू॒त्वानु॒व्य᳡चल॒द्बल॑मन्ना॒दं कृ॒त्वा ॥
+स᳓ य᳓द् द᳓क्षिणां दि᳓शम् अ᳓नु व्य᳓चलद् भूत्वा᳓नुव्य᳙चलद् ब᳓लम् अन्नादं᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

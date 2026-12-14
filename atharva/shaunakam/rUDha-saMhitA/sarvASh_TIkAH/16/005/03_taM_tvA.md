@@ -17,9 +17,9 @@ ill-success (*ábhūti*), agent etc. etc.
 We know thine origin, O Sleep. Thou art the son of Misery, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं त्वा॑ स्वप्न॒तथा॒ सं वि॑द्म॒ स नः॑ स्वप्न दुः॒ष्वप्न्या॑त्पाहि ॥
+तं᳓ त्वा स्वप्न त᳓था सं᳓ विद्म स᳓ नः स्वप्न दुष्व᳓प्न्यात् पाहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

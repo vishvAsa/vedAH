@@ -22,10 +22,10 @@ account in **b** of the two syllables that are lacking to make an
 And Aligi and Viligi, their father and the mother too,-- What will ye do? Your venomed sap, we know, is utterly powerless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आलि॑गी च॒ विलि॑गी च पि॒ता च॑ म॒ता च॑।  
-वि॒द्म वः॑ स॒र्वतो॒ बन्ध्वर॑साः॒ किं क॑रिष्यथ ॥
+आ᳓लिगी च वि᳓लिगी च पिता᳓ च मता᳓ च ।  
+विद्म᳓ वः सर्व᳓तो ब᳓न्ध्व् अ᳓रसाः किं᳓ करिष्यथ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,10 +18,10 @@ Ppp. puts *iva* after *divam* in **c**.
 Whoever for his armour takes an amulet of the Sraktya tree, Like the Sun risen up to heaven, quells witchcraft with superior might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये स्रा॒क्त्यं म॒णिं जना॒ वर्मा॑णि कृ॒ण्वते॑।  
-सूर्य॑ इव॒ दिव॑मा॒रुह्य॒ वि कृ॒त्या बा॑धते व॒शी ॥
+ये᳓ स्राक्त्यं᳓ मणिं᳓ ज᳓ना व᳓र्माणि कृण्व᳓ते ।  
+सू᳓र्य इव दि᳓वम् आरु᳓ह्य वि᳓ कृत्या᳓ बाधते वशी᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

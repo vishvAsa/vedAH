@@ -25,10 +25,10 @@ combines *-pā ’bh-* in **d**.
 Swollen with savoury meath, the stream of treasures, sources of immortality blent with fatness Soma retains all these; in sixty autumns the Guardian Lord of Treasures may desire them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वसो॒र्या धारा॒ मधु॑ना॒ प्रपी॑ना घृ॒तेन॑ मि॒श्रा अ॒मृत॑स्य॒ नाभ॑यः।  
-सर्वा॒स्ता अव॑ रुन्धे स्व॒र्गः ष॒ष्ट्यां श॒रत्सु॑ निधि॒पा अ॒भी᳡च्छा॑त् ॥
+व᳓सोर् या᳓ धा᳓रा म᳓धुना प्र᳓पीना घृते᳓न मिश्रा᳓ अमृ᳓तस्य ना᳓भयः ।  
+स᳓र्वास् ता᳓ अ᳓व रुन्धे स्वर्गः᳓ षष्ट्यां᳓ शर᳓त्सु निधिपा᳓ अभी᳓छात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -18,10 +18,10 @@ Ppp. has *abhidāsati* at end of **b**.
 The godless man whoever plots against us, Brahmanaspati, Thou shalt give up as prey to me the worshipper who pour the juice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॒३॒॑स्मान्ब्र॑ह्मणस्प॒तेऽदे॑वो अभि॒मन्य॑ते।  
-सर्वं॒ तं र॑न्धयासि मे॒ यज॑मानाय सुन्व॒ते ॥
+यो᳓ ऽस्मा᳓न् ब्रह्मणस् पते᳓ ऽदेवो अभिम᳓न्यते ।  
+स᳓र्वं त᳓म् रन्धयासि मे य᳓जमानाय सुन्वते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

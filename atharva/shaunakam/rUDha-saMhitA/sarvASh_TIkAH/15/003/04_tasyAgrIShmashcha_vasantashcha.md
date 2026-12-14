@@ -17,9 +17,9 @@ rains \[were\] two.
 Two of its feet were Summer and Spring, and two were Autumn and the Rains.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॑ग्री॒ष्मश्च॑ वस॒न्तश्च॒ द्वौ पादा॒वास्तां॑ श॒रच्च॑ व॒र्षाश्च॒ द्वौ ॥
+त᳓स्या ग्रीष्म᳓श् च वसन्त᳓श् च द्वौ᳓ पा᳓दाव् आ᳓स्तां शर᳓च् च वर्षा᳓श् च द्वौ᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

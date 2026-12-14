@@ -19,11 +19,11 @@ either *apānena* or *samudrasya* would rectify the meter of **b**.
 Who with the breath he draws sates earth and heaven, with expiration fills the ocean's belly, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः प्राणे॑न॒ द्यावा॑पृथि॒वी त॒र्पय॑त्यपा॒नेन॑ समु॒द्रस्य॑ ज॒ठरं॒ यः पिप॑र्ति।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+यः᳓ प्रा᳓णेन द्या᳓वापृथिवी᳓ तर्प᳓यत्य् अपाने᳓न समुद्र᳓स्य जठ᳓रं यः᳓ पि᳓पर्ति ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

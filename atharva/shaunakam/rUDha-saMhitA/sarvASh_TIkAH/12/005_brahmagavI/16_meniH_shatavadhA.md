@@ -17,9 +17,9 @@ destruction of the Brahman-scather is she.
 A hundred-killing bolt is she: she slays the Brahman's injurer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒निः श॒तव॑धा॒ हि सा ब्र॑ह्म॒ज्यस्य॒ क्षिति॒र्हि सा ॥
+मेनिः᳓ शत᳓वधा हि᳓ सा᳓ ब्रह्मज्य᳓स्य क्षि᳓तिर् हि᳓ सा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

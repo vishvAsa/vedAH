@@ -18,10 +18,10 @@ Ppp. puts *tat* after *sarvam* in **c**.
 Let there be cattle, let there be bodily strength and progeny: All this may the Gods kindly grant to him who gives away the Bull.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गावः॑ सन्तु प्र॒जाः स॒न्त्वथो॑ अस्तु तनूब॒लम्।  
-तत्सर्व॒मनु॑ मन्यन्तां दे॒वा ऋ॑षभदा॒यिने॑ ॥
+गा᳓वः सन्तु प्रजाः᳓ सन्त्व् अ᳓थो अस्तु तनूबल᳓म् ।  
+त᳓त् स᳓र्वम् अ᳓नु मन्यन्तां देवा᳓ ऋषभदायि᳓ने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

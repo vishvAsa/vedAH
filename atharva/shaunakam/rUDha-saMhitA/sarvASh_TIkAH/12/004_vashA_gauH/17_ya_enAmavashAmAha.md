@@ -17,10 +17,10 @@ gods, at him Bhava-and-śarva, both, striding about, hurl the arrow.
 Whoso calls her a worthless Cow, the stored-up treasure of the Gods, Bhava and Sarva, both of them, move round and shoot a shaft at him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॑ना॒मव॑शा॒माह॑ दे॒वानां॒ निहि॑तं नि॒धिम्।  
-उ॒भौ तस्मै॑ भवाश॒र्वौ प॑रि॒क्रम्येषु॑मस्यतः ॥
+य᳓ एनाम् अ᳓वशाम् आ᳓ह देवा᳓नां नि᳓हितं निधि᳓म् ।  
+उभौ᳓ त᳓स्मै भवाशर्वौ᳓ परिक्र᳓म्ये᳓षुम् अस्यतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

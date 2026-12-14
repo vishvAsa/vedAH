@@ -8,10 +8,10 @@ title = "०९ शतं जीव"
 Live waxing in thy strength a hundred autumns, live through a hundred springs, a hundred winters. Through hundred-lived oblation Indra, Agni, Brihaspati, Savitar yield him for a hundred!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं जी॑व श॒रदो॒ वर्ध॑मानः श॒तं हे॑म॒न्ताञ्छ॒तमु॑ वस॒न्तान्।  
-श॒तं त॒ इन्द्रो॑ अ॒ग्निः स॑वि॒ता बृह॒स्पतिः॑ श॒तायु॑षा ह॒विषाहा॑र्षमेनम् ॥
+शतं᳓ जीव शर᳓दो व᳓र्धमानः शतं᳓ हेमन्ता᳓न् छत᳓म् उ वसन्ता᳓न् ।  
+शतं᳓ त इ᳓न्द्रो अग्निः᳓ सविता᳓ बृ᳓हस्प᳓तिः शता᳓युषा हवि᳓षा᳓हार्षम् एनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

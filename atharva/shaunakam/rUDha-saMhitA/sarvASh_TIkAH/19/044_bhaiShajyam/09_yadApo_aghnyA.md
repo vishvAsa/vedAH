@@ -26,10 +26,10 @@ SPP's, although he does not distinctly say so; ⌊his note to vs. 8 (note
 If we have cried, O Waters! Cows! if we have cried, O Varuna! For this endowed with thousand powers! deliver us from misery.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑पो अ॒घ्न्या इति॒ वरु॒णेति॒ यदू॑चि॒म।  
-तस्मा॑त्सहस्रवीर्य मु॒ञ्च नः॒ पर्यंह॑सः ॥
+य᳓द् आपो अघ्न्या᳓ इ᳓ति व᳓रुणे᳓ति य᳓द् ऊचिम᳓ ।  
+त᳓स्मात् सहस्रवीर्य मुञ्च᳓ नः प᳓र्य् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

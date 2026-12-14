@@ -34,10 +34,10 @@ body, to be burned with it.
 Upabhrit stablished air, Juhu the heaven, Dhruva supported earth securely founded. As meed, the Svarga worlds, o'erspread with fatness shall yield the sacrificer all his wishes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जु॒हूर्दा॑धार॒द्यामु॑प॒भृद॒न्तरि॑क्षं ध्रु॒वा दा॑धार पृथि॒वीं प्र॑ति॒ष्ठाम्।  
-प्रती॒मांलो॒का घृ॒तपृ॑ष्ठाः स्व॒र्गाः कामं॑कामं॒ यज॑मानाय दुह्राम् ॥
+जुहू᳓र् दाधार द्या᳓म् उपभृ᳓द् अन्त᳓रिक्षं ध्रुवा᳓ दाधार पृथिवीं᳓ प्रतिष्ठा᳓म् ।  
+प्र᳓तीमां᳓ लोका᳓ घृत᳓पृष्ठाः स्वर्गाः᳓ का᳓मंकामं य᳓जमानाय दुह्राम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

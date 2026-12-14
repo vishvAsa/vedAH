@@ -21,10 +21,10 @@ translates). The comm. renders *ā́ ’śrayan* by *asevanta*, as if it were
 Brihaspati Angirasa, Rishis made strong and keen by prayer, Have set Trishandhi in the heaven, dire weapon that destroys the fiends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॑राङ्गिर॒स ऋष॑यो॒ ब्रह्म॑संशिताः।  
-अ॑सुर॒क्षय॑णं व॒धं त्रिष॑न्धिं दि॒व्याश्र॑यन् ॥
+बृ᳓हस्प᳓तिर् आङ्गिरस᳓ ऋ᳓षयो ब्र᳓ह्मसंशिताः ।  
+असुरक्ष᳓यणं वधं᳓ त्रि᳓षन्धिम् दिव्य् आ᳓स्रयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

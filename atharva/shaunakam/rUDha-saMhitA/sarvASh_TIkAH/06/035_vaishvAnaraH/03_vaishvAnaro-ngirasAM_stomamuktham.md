@@ -23,10 +23,10 @@ pleasure in.' AśS. also has *an̄girobhyas* in **a** (both preserve the
 Vaisvanara hath formed the hymn and laud of the Angirases. To these may he bring glorious right.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रोऽङ्गि॑रसां॒ स्तोम॑मु॒क्थं च॑ चाक्लृपत्।  
-एषु॑ द्यु॒म्नं स्व᳡र्यमत् ॥
+वैश्वानरो᳓ ऽङ्गिरसां स्तो᳓मम् उक्थं᳓ च चाक्ळ्पत् ।  
+ऐ᳓षु द्युम्नं᳓ स्व᳙र् यमत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

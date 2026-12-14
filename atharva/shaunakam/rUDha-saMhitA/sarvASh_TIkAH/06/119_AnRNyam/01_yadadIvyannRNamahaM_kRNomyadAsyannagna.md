@@ -24,10 +24,10 @@ TA. (ii. 4. 1¹). In **a**, TB. reads *cakā́ra* and TA. *babhū́va* for
 The debt which I incur, not gaming, Agni! and, not intending to repay, acknowledge, That may Vaisvanara, the best, our sovran, carry away into the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यददी॑व्यन्नृ॒णम॒हं कृ॒णोम्यदा॑स्यन्नग्न उ॒त सं॑गृ॒णामि॑।  
-वै॑श्वान॒रो नो॑ अधि॒पा वसि॑ष्ठ॒ उदिन्न॑याति सुकृ॒तस्य॑ लो॒कम् ॥
+य᳓द् अ᳓दीव्यन्न् ऋण᳓म् अहं᳓ कृणो᳓म्य् अ᳓दास्यन्न् अग्ने उत᳓ संगृणा᳓मि ।  
+वैश्वानरो᳓ नो अधिपा᳓ व᳓सिष्ठ उ᳓द् इ᳓न् नयाति सुकृत᳓स्य लोक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

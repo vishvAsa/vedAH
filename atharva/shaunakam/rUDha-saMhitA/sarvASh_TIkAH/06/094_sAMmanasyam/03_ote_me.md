@@ -20,10 +20,10 @@ paraphrases *ota* by *ābhimukhyena saṁtata* or *parasparaṁ saṁbaddha*.
 I have invoked both Heaven and Earth, invoked divine Sarasvati, Indra and Agni have I called: Sarasvati, so may we thrive!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओते॑ मे॒ द्यावा॑पृथि॒वी ओता॑ दे॒वी सर॑स्वती।  
-ओतौ॑ म॒ इन्द्र॑श्चा॒ग्निश्च॒र्ध्यास्मे॒दं स॑रस्वति ॥
+ओ᳓ते मे द्या᳓वापृथिवी᳓ ओ᳓ता देवी᳓ स᳓रस्वती ।  
+ओ᳓तौ म इ᳓न्द्रश् चाग्नि᳓श् च र्ध्या᳓स्मेदं᳓ सरस्वति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

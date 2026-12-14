@@ -21,10 +21,10 @@ difficult construction. Ppp. combines *devo ‘gnir* in **a** and *sarvā
 With splendour let God Savitar, and Agni, with splendour Mitra, Varuna invest thee. Treading down all Malignities, come hither. Pleasant and' glorious hast thou made this kingdom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ त्वा धात्सवि॒ता दे॒वो अ॒ग्निर्वर्च॑सा मि॒त्रावरु॑णाव॒भि त्वा॑।  
-सर्वा॒ अरा॑तीरव॒क्राम॒न्नेही॒दं रा॒ष्ट्रम॑करः सु॒नृता॑वत् ॥
+प᳓रि त्वा धात् सविता᳓ देवो᳓ अग्नि᳓र् व᳓र्चसा मित्रा᳓व᳓रुणाव् अभि᳓ त्वा ।  
+स᳓र्वा अ᳓रातीर् अवक्रा᳓मन्न् ए᳓हीदं᳓ राष्ट्र᳓म् अकरः सुनृ᳓तावत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

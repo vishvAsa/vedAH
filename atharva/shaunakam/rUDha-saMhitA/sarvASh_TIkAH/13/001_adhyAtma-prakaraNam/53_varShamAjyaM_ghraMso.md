@@ -23,10 +23,10 @@ vss. ⌊57-58⌋ as *anuṣṭubh*, although it describes a minor feature of vs.
 The earth became an altar, heat was Agni, and the butter rain. There Agni made, by song and hymn, these mountains rise and stand erect.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒र्षमाज्यं॑ घ्रं॒सो अ॒ग्निर्वेदि॒र्भूमि॑रकल्पत।  
-तत्रै॒तान्पर्व॑तान॒ग्निर्गी॒र्भिरू॒र्ध्वाँ अ॑कल्पयत् ॥
+वर्ष᳓म् आ᳓जम् घ्रंसो᳓ अग्नि᳓र् वे᳓दिर् भू᳓मिर् अकल्पत ।  
+त᳓त्रैता᳓न् प᳓र्वतान् अग्नि᳓र् गीर्भि᳓र् ऊर्ध्वाँ᳓ अकल्पयत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

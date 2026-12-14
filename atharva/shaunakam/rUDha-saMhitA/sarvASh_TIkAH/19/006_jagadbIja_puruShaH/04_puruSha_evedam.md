@@ -27,10 +27,10 @@ has *bhavyam*, and, in **d**, *annena*. Some of the mss. accent
 Purusha is in truth this All, what hath been and what yet shall; be Lord, too, of immortality--and what hath grown with some- what else.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुरु॑ष ए॒वेदं सर्वं॒ यद्भू॒तं यच्च॑ भा॒व्य᳡म्।  
-उ॒तामृ॑त॒त्वस्ये॑श्व॒रो यद॒न्येनाभ॑वत्स॒ह ॥
+पु᳓रुष एवे᳓दं᳓ स᳓र्वं य᳓द् भूतं᳓ य᳓च् च भाव्य᳙म् ।  
+उता᳓मृतत्व᳓स्येश्वरो᳓ य᳓द् अन्ये᳓ना᳓भवत् सह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ other renderings are possible ("das Zeugungswerk," Weber;
 I give thee power to bear a child: within, thee pass the germ of life! Obtain a son, O woman, who shall be a blessing unto thee. Be thou a blessing unto him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒णोमि॑ ते प्राजाप॒त्यमा योनिं॒ गर्भ॑ एतु ते।  
-वि॒न्दस्व॒ त्वं पु॒त्रं ना॑रि॒ यस्तुभ्यं॒ शमस॒च्छमु॒ तस्मै॒ त्वं भव॑ ॥
+कृणो᳓मि ते प्राजापत्य᳓म् आ᳓ यो᳓निं ग᳓र्भ एतु ते ।  
+विन्द᳓स्व त्वं᳓ पुत्रं᳓ नारि य᳓स् तु᳓भ्यं श᳓म् अ᳓सच् छ᳓म् उ त᳓स्मै त्व᳓म् भ᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

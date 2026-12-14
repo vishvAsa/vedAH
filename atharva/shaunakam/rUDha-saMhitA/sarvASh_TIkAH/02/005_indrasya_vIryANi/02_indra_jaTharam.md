@@ -32,10 +32,10 @@ as 8 + 8: 8 + 10 = 34 syllables.
 O Indra, even as one athirst, fill thee with meath as 'twere from heaven. Sweet-toned, the raptures of this juice have come to thee as to the light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ ज॒ठरं॑ न॒व्यो न पृ॒णस्व॒ मधो॑र्दि॒वो न।  
-अ॒स्य सु॒तस्य॒ स्व॑१र्णोप॑ त्वा॒ मदाः॑ सु॒वाचो॑ अगुः ॥
+इ᳓न्द्र जठ᳓रं नव्यो᳓ न᳓ पृण᳓स्व म᳓धोर् दिवो᳓ न᳓ ।  
+अस्य᳓ सुत᳓स्य स्व᳙१र् णो᳓प त्वा म᳓दाः सुवा᳓चो अगुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

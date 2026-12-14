@@ -21,10 +21,10 @@ the latter of which, indeed, is easily made up for by resolving
 O Agni Jatavedas, slay the bloody Pisacha, flesh-devourer, mind- destroyer, Strong Indra strike him with his bolt of thunder, courageous Soma cut his head to pieces!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्र॒व्याद॑मग्ने रुधि॒रं पि॑शा॒चं म॑नो॒हनं॑ जहि जातवेदः।  
-तमिन्द्रो॑ वा॒जी वज्रे॑ण हन्तु छि॒नत्तु॒ सोमः॒ शिरो॑ अस्य धृ॒ष्णुः ॥
+क्रव्या᳓दम् अग्ने रुधिरं᳓ पिशाचं᳓ मनोह᳓नं जहि जातवेदः ।  
+त᳓म् इ᳓न्द्रो वाजी᳓ व᳓ज्रेण हन्तु छिन᳓त्तु सो᳓मः शि᳓रो अस्य धृष्णुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

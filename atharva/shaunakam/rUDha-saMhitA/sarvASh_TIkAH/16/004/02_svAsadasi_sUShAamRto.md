@@ -19,9 +19,9 @@ The adjectives are sing. masculine. The *pada*-text reads *su॰āsát* and
 Pleasant art thou to sit by one, a mother: immortal among mortals.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वा॒सद॑सि सू॒षाअ॒मृतो॒ मर्त्ये॒श्वा ॥
+स्वास᳓द् असि सूषा᳓ अमृ᳓तो म᳓र्त्येश्व् आ᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

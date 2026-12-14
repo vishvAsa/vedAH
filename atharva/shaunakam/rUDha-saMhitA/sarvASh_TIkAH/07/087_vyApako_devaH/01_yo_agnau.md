@@ -26,10 +26,10 @@ a trisyllable⌋.
 To Rudra in the fire, to him who dwells in floods, to Rudra who hath entered into herbs and plants, To him who formed and fashioned all these worlds, to him this Rudra, yea, to Agni, reverence be paid!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒ग्नौ रु॒द्रो यो अ॒प्स्व१॒॑न्तर्य ओष॑धीर्वी॒रुध॑ आवि॒वेश॑।  
-य इ॒मा विश्वा॒ भुव॑नानि चा॒क्लृ॒पे तस्मै॑ रु॒द्राय॒ नमो॑ अस्त्व॒ग्नये॑ ॥
+यो᳓ अग्नौ᳓ रुद्रो᳓ यो᳓ अप्स्व् अ᳙न्त᳓र् य᳓ ओ᳓षधीर् वीरु᳓ध आविवे᳓श ।  
+य᳓ इमा᳓वि᳓श्वा भु᳓वनानि चाक्ळ्पे᳓ त᳓स्मै रुद्रा᳓य न᳓मो अस्त्व् अग्न᳓ये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

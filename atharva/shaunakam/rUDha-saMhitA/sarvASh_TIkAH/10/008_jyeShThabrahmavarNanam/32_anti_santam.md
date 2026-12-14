@@ -20,10 +20,10 @@ Ludwig renders 'she.'
 When he is near she leaves him not, she sees him not though he is near. Behold the wisdom of the God; he hath not died, he grows not old.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्ति॒ सन्तं॒ न ज॑हा॒त्यन्ति॒ सन्तं॒ न प॑श्यति।  
-दे॒वस्य॑ पश्य॒ काव्यं॒ न म॑मार॒ न जी॑र्यति ॥
+अ᳓न्ति स᳓न्तं न᳓ जहात्य् अ᳓न्ति स᳓न्तं न᳓ पश्यति ।  
+देव᳓स्य पश्य का᳓व्यं न᳓ ममार न᳓ जीर्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ syllables.
 Each several form, each several force I seize, and compass round this man. May the Four Quarters strengthen this my sacrifice. I offer up a duly mixt oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रू॒पंरू॑पं॒ वयो॑वयः सं॒रभ्यै॑नं॒ परि॑ ष्वजे।  
-य॒ज्ञमि॒मं चत॑स्रः प्र॒दिशो॑ वर्धयन्तु संस्रा॒व्ये᳡ण ह॒विषा॑ जुहोमि ॥
+रूपं᳓रूपं व᳓योवयः संर᳓भ्यैनं प᳓रि ष्वजे ।  
+यज्ञ᳓म् इमं᳓ च᳓तस्रः प्रदि᳓शो वर्धयन्तु संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

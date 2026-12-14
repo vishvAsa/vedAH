@@ -48,10 +48,10 @@ Be thou the midmost of thine equals;
 O Agni, shine forth here to be invoked by kings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्ष॒त्रेणा॑ग्ने॒ स्वेन॒ सं र॑भस्व मि॒त्रेणा॑ग्ने मित्र॒धा य॑तस्व।  
-स॑जा॒तानां॑ मध्यमे॒ष्ठा राज्ञा॑मग्ने वि॒हव्यो॑ दीदिही॒ह ॥
+क्षत्रे᳓णाग्ने स्वे᳓न सं᳓ रभस्व मित्रे᳓णाग्ने मित्रधा᳓ यतस्व ।  
+सजाता᳓नां मध्यमेष्ठा᳓ रा᳓ज्ञाम् अग्ने विह᳓व्यो दीदिहीह᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

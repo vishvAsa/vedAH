@@ -31,10 +31,10 @@ blending RV. and AV. readings.⌋
 Whatever wrong we have committed, sleeping or waking, by ill-wish, dislike, or slander, All these offences, which deserve displeasure, may Agni take from us and keep them distant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑व॒शसा॑ निः॒शसा॒ यत्प॑रा॒शसो॑पारि॒म जाग्र॑तो॒ यत्स्व॒पन्तः॑।  
-अ॒ग्निर्विश्वा॒न्यप॑ दुष्कृ॒तान्यजु॑ष्टान्या॒रे अ॒स्मद्द॑धातु ॥
+अवश᳓सा निःश᳓सा य᳓त् पराश᳓सोपारिम᳓ जा᳓ग्रतो य᳓त् स्वप᳓न्तः ।  
+अग्नि᳓र् वि᳓श्वान्य् अ᳓प दुष्कृता᳓न्य् अ᳓जुष्टान्य् आरे᳓ अस्म᳓द् दधातु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -31,10 +31,10 @@ the other animals, comrades of the victim, to be aimed at in the verse.
 Those who are looking, deep in meditation, on the bound ani- mal with eye and spirit To them, the first, may Agni, God, give freedom, rejoicing in his creatures, Visvakarman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ब॒ध्यमा॑न॒मनु॒ दीध्या॑ना अ॒न्वैक्ष॑न्त॒ मन॑सा॒ चक्षु॑षा च।  
-अ॒ग्निष्टानग्रे॒ प्र मु॑मोक्तु दे॒वो वि॒श्वक॑र्मा प्र॒जया॑ संररा॒णः ॥
+ये᳓ बध्य᳓मानम् अ᳓नु दी᳓ध्याना अन्वै᳓क्षन्त म᳓नसा च᳓क्षुषा च ।  
+अग्नि᳓ष् टा᳓न् अ᳓ग्रे प्र᳓ मुमोक्तु देवो᳓ विश्व᳓कर्मा प्रज᳓या संरराणः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

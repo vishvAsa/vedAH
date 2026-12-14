@@ -21,10 +21,10 @@ explains *ṛta* here by *manasā yathārthasaṁkalpanam* 'right conception';
 Right, truth, dominion, fervent zeal, toil, duty, action, future, past, Valour; prosperity, and strength dwell in the Residue in strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तं स॒त्यं तपो॑ रा॒ष्ट्रं श्रमो॒ धर्म॑श्च॒ कर्म॑ च।  
-भू॒तं भ॑वि॒ष्यदुच्छि॑ष्टे वी॒र्यं᳡ ल॒क्ष्मीर्बलं॒ बले॑ ॥
+ऋतं᳓ सत्यं᳓ त᳓पो रास्ट्रं᳓ श्र᳓मो ध᳓र्मश् च क᳓र्म च ।  
+भूतं᳓ भविष्य᳓द् उ᳓च्छिष्टे वीर्यं᳙ लक्ष्मी᳓र् ब᳓लं ब᳓ले ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

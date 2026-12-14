@@ -21,10 +21,10 @@ times: see note to iii. 19. 8.⌋
 May Indra, Lord of Might, strike down each bravest warrior of the foes, Whom this our band hath put to flight: let not one man of those escape.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तया॑र्बुदे॒ प्रणु॑त्ताना॒मिन्द्रो॑ हन्तु॒ वरं॑वरम्।  
-अ॒मित्रा॑णां॒ शची॒पति॒र्मामीषां॑ मोचि॒ कश्च॒न ॥
+त᳓यार्बुदे प्र᳓णुत्तानाम् इ᳓न्द्रो हन्तु व᳓रंवरम् ।  
+अमि᳓त्राणां श᳓चीप᳓तिर् मा᳓मी᳓षां मोचि क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

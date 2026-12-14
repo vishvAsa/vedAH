@@ -29,11 +29,10 @@ true *śakvarī*.
 The purifier, shrinking from the Serpent, she who held fires that lie within the waters, Who gives as prey the God-blaspheming Dasyus, Earth choosing Indra for her Lord, not Vritra, hath clung to Sakra, to the Strong and Mighty.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याप॑ स॒र्पं वि॒जमा॑ना वि॒मृग्व॑री॒ यस्या॒मास॑न्न॒ग्नयो॒ ये अ॒प्स्व१॒॑न्तः।  
-परा॒ दस्यू॒न्दद॑ती देवपी॒यूनिन्द्रं॑ वृणा॒ना पृ॑थि॒वी न वृ॒त्रम्।  
-श॒क्राय॑ दध्रे वृष॒भाय॒ वृष्णे॑ ॥
+या᳓प सर्पं᳓ विज᳓माना विमृ᳓ग्वरी य᳓स्याम् आ᳓सन्न् अग्न᳓यो ये᳓ अप्स्व् अ᳙न्तः᳓ ।  
+प᳓रा द᳓स्यून् द᳓दती देवपीयू᳓न् इ᳓न्द्रं वृणाना᳓ पृथिवी᳓ न᳓ वृत्र᳓म् शक्रा᳓य दध्रे वृषभा᳓य वृ᳓ष्णे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

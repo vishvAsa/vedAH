@@ -28,10 +28,10 @@ of corrupt text. Most of the *pada-*mss. have the false accent
 Those who, what time the moon is dark, hunt with loud cry and answering shout, Flesh-eaters, others who would harm,--all these I overcome with might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॑ग॒रे मृ॒गय॑न्ते प्रतिक्रो॒शेऽमा॑वा॒स्ये॑।  
-क्र॒व्यादो॑ अ॒न्यान्दिप्स॑तः॒ सर्वां॒स्तान्त्सह॑सा सहे ॥
+य᳓ आगरे᳓ मृग᳓यन्ते प्रतिक्रोशे᳓ ऽमावास्ये᳙ ।  
+क्रव्या᳓दो अन्या᳓न् दि᳓प्सतः स᳓र्वांस् ता᳓न्त् स᳓हसा सहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

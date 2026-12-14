@@ -26,10 +26,10 @@ apparently has *dikṣu* in **b**.
 Let hymns of praise ascend to thee, uplifted in every place of human habitation. But give me now the gift thou hast not given. Thou art my friend for ever firm and faithful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॑ स्तो॒त्राण्युद्य॑तानि यन्त्व॒न्तर्विश्वा॑सु॒ मानु॑षीषु दि॒क्षु।  
-दे॒हि नु मे॒ यन्मे॒ अद॑त्तो॒ असि॒ युज्यो॑ मे स॒प्तप॑दः॒ सखा॑सि ॥
+आ᳓ ते स्तोत्रा᳓ण्य् उ᳓द्यतानि यन्त्व् अन्त᳓र् वि᳓श्वासु मा᳓नुषीषु दिक्षु᳓ ।  
+देहि᳓ नु᳓ मे य᳓न् मे अ᳓दत्तो अ᳓सि यु᳓ज्यो मे सप्त᳓पदः स᳓खासि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

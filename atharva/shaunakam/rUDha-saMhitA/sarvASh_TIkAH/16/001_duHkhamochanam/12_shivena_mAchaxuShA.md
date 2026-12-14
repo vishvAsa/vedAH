@@ -18,9 +18,9 @@ We had this verse above as i. 33. 4 **a, b**.
 Look on me with a friendly eye, O, Waters, and touch my skin with your auspicious body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वेन॑ मा॒चक्षु॑षा पश्यतापः शि॒वया॑ त॒न्वोप॑ स्पृशत॒ त्वचं॑ मे ॥
+शिवे᳓न मा च᳓क्षुषा पश्यतापः शिव᳓या तन्वो᳓प स्पृशत त्व᳓चं मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

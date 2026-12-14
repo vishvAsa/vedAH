@@ -26,10 +26,10 @@ above, or RV. x. 14. 1. Pischel renders the vs., *Ved. Stud.* ii. 74.⌋
 They ford the mighty rivers by the pathway which they who sacrifice, the righteous, travel. There they gave room unto the sacrificer when they made regions and existing creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ती॒र्थैस्त॑रन्तिप्र॒वतो॑ म॒हीरिति॑ यज्ञ॒कृतः॑ सु॒कृतो॒ येन॒ यन्ति॑।  
-अत्रा॑दधु॒र्यज॑मानायलो॒कं दिशो॑ भू॒तानि॒ यदक॑ल्पयन्त ॥
+तीर्थै᳓स् तरन्ति प्रव᳓तो मही᳓र् इ᳓ति यज्ञकृ᳓तः सुकृ᳓तो ये᳓न य᳓न्ति ।  
+अ᳓त्रादधुर् य᳓जमानाय लोकं᳓ दि᳓शो भूता᳓नि य᳓द् अ᳓कल्पयन्त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

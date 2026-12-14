@@ -22,10 +22,10 @@ real reading in **b**.
 As wind the trees, so smite and overthrow them: leave not cow, horse, or man of them surviving Return, O Kritya, unto those who made thee. Wake them from sleep to find that they are childless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वात॑ इव वृ॒क्षान्नि मृ॑णीहि पा॒दय॒ मा गामश्वं॒ पुरु॑ष॒मुच्छि॑ष एषाम्।  
-क॒र्तॄन्नि॒वृत्ये॒तः कृ॑त्येऽप्रजा॒स्त्वाय॑ बोधय ॥
+वा᳓त इव वृक्षा᳓न् नि᳓ मृणीहि पाद᳓य मा᳓ गा᳓म् अ᳓श्वं पु᳓रुषम् उ᳓च् छिष एषाम् ।  
+कर्तॄ᳓न् निवृ᳓त्येतः᳓ कृत्ये ऽप्रजास्त्वा᳓य बोधय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

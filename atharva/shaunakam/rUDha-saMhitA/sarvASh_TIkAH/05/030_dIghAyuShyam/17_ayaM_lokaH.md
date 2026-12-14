@@ -22,11 +22,11 @@ ni hvayāmasi*.
 This living world, unconquered of the Gods, is most beloved of all. To whatsoever death thou wast destined when thou wast born,. O man, This death and we call after thee. Die not before decrepit age!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं लो॒कः प्रि॒यत॑मो दे॒वाना॒मप॑राजितः।  
-यस्मै॒ त्वमि॒ह मृ॒त्यवे॑ दि॒ष्टः पु॑रुष जज्ञि॒षे।  
-स च॒ त्वानु॑ ह्वयामसि॒ मा पु॒रा ज॒रसो॑ मृथाः ॥
+अयं᳓ लोकः᳓ प्रिय᳓तमो देवा᳓नाम् अ᳓पराजितः ।  
+य᳓स्मै त्व᳓म् इह᳓ मृत्य᳓वे दिष्टः᳓ पुरुष जज्ञिषे᳓ ।  
+स᳓ च त्वा᳓नु ह्वयामसि मा᳓ पुरा᳓ जर᳓सो मृथाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

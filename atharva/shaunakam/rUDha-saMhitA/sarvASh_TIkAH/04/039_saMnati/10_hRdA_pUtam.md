@@ -27,10 +27,10 @@ added to the hymn.
 Skilled in all ways, O God, O Jatavedas, I offer what is cleansed by heart and spirit. To all thy seven mouths, O Jatavedas. Do thou accept with pleasure my libation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हृ॒दा पू॒तं मन॑सा जातवेदो॒ विश्वा॑नि देव व॒युना॑नि वि॒द्वान्।  
-स॒प्तास्या॑नि॒ तव॑ जातवेद॒स्तेभ्यो॑ जुहोमि॒ स जु॑षस्व ह॒व्यम् ॥
+हृदा᳓ पूत᳓म् म᳓नसा जातवेदो वि᳓श्वानि देव वयु᳓नानि विद्वा᳓न् ।  
+सप्ता᳓स्या᳙नि त᳓व जातवेदस् ते᳓भ्यो जुहोमि स᳓ जुषस्व हव्य᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

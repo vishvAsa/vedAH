@@ -20,9 +20,9 @@ so as is thy will (*váśa*); *Vrātya*, be it so as is thy desire
 Rise up of his own accord to meet him, and say, Vratya, where didst thou pass the night? Vratya, here is water, Let them refresh thee. Vratya, let it be as thou pleasest. Vratya, as thy wish is so let it be. Vratya, as thy desire is so be it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒यमे॑नमभ्यु॒देत्य॑ ब्रूया॒द्व्रात्य॒ क्वा᳡वात्सी॒र्व्रात्यो॑द॒कं व्रात्य॑त॒र्पय॑न्तु॒ व्रात्य॒ यथा॑ ते प्रि॒यं तथा॑स्तु॒ व्रात्य॒ यथा॑ ते॒वश॒स्तथा॑स्तु॒ व्रात्य॒ यथा॑ ते निका॒मस्तथा॒स्त्विति॑ ॥
+स्वय᳓म् एनम् अभ्युदे᳓त्य ब्रूयाद् व्रा᳓त्य क्वा᳙वात्सीर् व्रा᳓त्योदकं᳓ व्रा᳓त्य तर्प᳓यन्तु व्रा᳓त्य य᳓था ते प्रियं᳓ त᳓थास्तु व्रा᳓त्य य᳓था ते व᳓शस् त᳓थास्तु व्रा᳓त्य य᳓था ते निकाम᳓स् त᳓थास्त्व् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,9 +22,9 @@ Aufrecht, 'unvisited'; but both against the analogy of *nā́ ”vartsyán*
 He went away to the unfrequented region. Thence he thought that he should not return.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोऽना॑वृत्तां॒दिश॒मनु॒ व्य᳡चल॒त्ततो॒ नाव॒र्त्स्यन्न॑मन्यत ॥
+सो᳓ ऽनावृत्तां दि᳓शम् अ᳓नु व्य् अ᳙चलत् त᳓तो ना᳓वर्त्स्य᳓न्न् अमन्यत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

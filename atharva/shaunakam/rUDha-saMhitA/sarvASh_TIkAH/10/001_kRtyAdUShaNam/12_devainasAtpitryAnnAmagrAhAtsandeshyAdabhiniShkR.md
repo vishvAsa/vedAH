@@ -26,10 +26,10 @@ nearly (and can easily be reduced to precisely) 40 syllables.
 From mention of thy name, from sin against the Fathers or the Gods, These herbs of healing shall by prayer release thee, by power, by holy texts, the milk of .Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑वैन॒सात्पित्र्या॑न्नामग्रा॒हात्सं॑दे॒श्या᳡दभि॒निष्कृ॑तात्।  
-मु॒ञ्चन्तु॑ त्वा वी॒रुधो॑ वीर्ये᳡ण॒ ब्रह्म॑णा ऋ॒ग्भिः पय॑स॒ ऋषी॑णाम् ॥
+देवैनसा᳓त् पि᳓त्र्यान् नामग्राहा᳓त् संदेश्या᳙द् अभिनि᳓ष्कृतात् ।  
+मुञ्च᳓न्तु त्वा वीरु᳓धो वीर्येण ब्र᳓ह्मणा ऋग्भिः᳓ प᳓यसा ऋ᳓षीणाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

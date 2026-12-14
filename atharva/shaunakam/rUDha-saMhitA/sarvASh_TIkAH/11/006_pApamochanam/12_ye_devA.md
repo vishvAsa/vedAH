@@ -19,10 +19,10 @@ earth—let them free us from distress.
 Gods whose abode is in the heaven and those who dwell in middle air, And Mighty ones who rest on earth: may they deliver us from. woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॒वा दि॑वि॒षदो॑ अन्तरिक्ष॒सद॑श्च॒ ये।  
-पृ॑थि॒व्यां श॒क्रा ये श्रि॒तास्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ये᳓ देवा᳓ दिविष᳓दो अन्तरिक्षस᳓दश् च ये᳓ ।  
+पृथिव्यां᳓ शक्रा᳓ ये᳓ श्रिता᳓स् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

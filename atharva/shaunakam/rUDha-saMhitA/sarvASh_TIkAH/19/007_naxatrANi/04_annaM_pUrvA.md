@@ -79,10 +79,10 @@ left, over *hyu* from over *tta*.⌋
 Food shall be earlier Ashadhas grant me; let those that follow bring me strength and vigour; With virtuous merit Abhijit endow me! Sravana and Sravishthas make me prosper.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्नं॒ पूर्वा॑ रासतां मे अषा॒ढा ऊर्जं॑ दे॒व्युत्त॑रा॒ आ व॑हन्तु।  
-अ॑भि॒जिन्मे॑ रासतां॒ पुण्य॑मे॒व श्रव॑णः॒ श्रवि॑ष्ठाः कुर्वतां सुपु॒ष्टिम् ॥
+अ᳓न्नं पू᳓र्वा रासतां मे अषाढा᳓ ऊ᳓र्जं देव्य् उ᳓त्तरा आ᳓ वहन्तु ।  
+अभिजि᳓न् मे रासतां पु᳓ण्यम् एव᳓ श्र᳓वणः श्र᳓विष्ठाः कुर्वतां सुपुष्टि᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -32,10 +32,10 @@ omitted at the beginning would make a good *anuṣṭubh*.
 Puerpera (infatem) detegat: nos uterum aperimus. Lexa teipsam, puerpera. Tu, parturiens! emitte eum non carni, non adipi, non medullae adhaerntem.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॒षा व्यू॑र्णोतु॒ वि योनिं॑ हापयामसि।  
-श्र॒थया॑ सूषणे॒ त्वमव॒ त्वं बि॑ष्कले सृज ॥
+सूषा᳓ व्य् ऊर्णोतु वि᳓ यो᳓निं हापयामसि ।  
+श्रथ᳓या सूषणे त्व᳓म् अ᳓व त्वं᳓ बिष्कले सृज ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ the meters as defined can be made out.
 Let those who vex me from the zenith, sinners, extol Brihaspati with the Visve Devas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पतिं॒ ते वि॒श्वदे॑ववन्तमृच्छन्तु।  
-ये मा॑ऽघा॒यव॑ ऊ॒र्ध्वाया॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+बृ᳓हस्प᳓तिं ते᳓ विश्व᳓देववन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓व ऊर्ध्वा᳓या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

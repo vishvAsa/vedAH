@@ -16,10 +16,10 @@ title = "१३ इन्द्रस्य वर्मासि"
 Thou art the shield of Indra. I betake me to thee, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ वर्मा॑सि।  
-तं त्वा॒ प्र प॑द्ये॒ तं त्वा॒ प्र वि॑शामि॒ सर्व॑गुः॒ सर्व॑पूरुषः॒ सर्वा॑त्मा॒ सर्व॑तनूः स॒ह यन्मेऽस्ति॒ तेन॑ ॥
+इ᳓न्द्रस्य व᳓र्मासि ।  
+तं᳓ त्वा प्र᳓ पद्ये तं᳓ त्वा प्र᳓ विशामि स᳓र्वगुः स᳓र्वपूरुषः स᳓र्वात्मा स᳓र्वतनूः सह᳓ य᳓न् मे᳓ ऽस्ति ते᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>

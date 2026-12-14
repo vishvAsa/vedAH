@@ -16,10 +16,10 @@ title = "०२ द्वे च"
 Twenty and two, O Plant, have I who shall avert the threatened ill. O sacred Plant, produced aright! make sweetness, sweet thyself, for me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वे च॑ मे विंश॒तिश्च॑ मेऽपव॒क्तार॑ ओषधे।  
-ऋत॑जात॒ ऋता॑वरि॒ मधु॑ मे मधु॒ला क॑रः ॥
+द्वे᳓ च मे विंशति᳓श् च मे ऽपवक्ता᳓र ओषधे ।  
+ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

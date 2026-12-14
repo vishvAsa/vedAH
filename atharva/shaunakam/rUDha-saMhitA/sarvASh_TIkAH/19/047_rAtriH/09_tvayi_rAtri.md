@@ -22,10 +22,10 @@ and emending a *jāgṛhí*. In **c**, Ppp. has *yachād aś-*.
 Crush the wolf's jaws in pieces, strike the robber dead against a post. In thee, O Night, do we abide: we here will sleep. Be watchful thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वयि॑ रात्रि वसामसि स्वपि॒ष्याम॑सि जागृ॒हि।  
-गोभ्यो॑ नः॒ शर्म॑ य॒च्छाश्वे॑भ्यः॒ पुरु॑षेभ्यः ॥
+त्व᳓यि रात्रि वसामसि स्वपिष्या᳓मसि जागृहि᳓ ।  
+गो᳓भ्यो नः श᳓र्म यछा᳓श्वेभ्यः पु᳓रुषेभ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

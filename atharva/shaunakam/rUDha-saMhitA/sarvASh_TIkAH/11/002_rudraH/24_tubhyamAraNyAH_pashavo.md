@@ -26,10 +26,10 @@ of a dissyllable), and **b** is precisely xii. 1. 51 **b**: for
 For thee were forest beasts and sylvan creatures placed in the wood, and small birds, swans, and eagles. Floods, Lord of Beasts! contain thy living beings: to swell thy strength flow the celestial Waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तुभ्य॑मार॒ण्याः प॒शवो॑ मृ॒गा वने॑ हि॒ता हं॒साः सु॑प॒र्णाः श॑कु॒ना वयां॑सि।  
-तव॑ य॒क्षं प॑शुपते अ॒प्स्व१॒॑न्तस्तुभ्यं॑ क्षरन्ति दि॒व्या आपो॑ वृ॒धे ॥
+तु᳓भ्यम् आरण्याः᳓ पश᳓वो मृगा᳓ व᳓ने हिता᳓ हंसाः᳓ सुपर्णाः᳓ शकुना᳓ व᳓यांसि ।  
+त᳓व यक्षं᳓ पशुपते अप्स्व् अ᳙न्त᳓स् तु᳓भ्यं क्षरन्ति दिव्या᳓ आ᳓पो वृधे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

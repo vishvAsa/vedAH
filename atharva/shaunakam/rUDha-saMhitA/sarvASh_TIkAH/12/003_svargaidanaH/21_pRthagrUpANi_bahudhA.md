@@ -28,10 +28,10 @@ syllable makes a regular *triṣṭubh* of it.
 Manifold, various are the shapes of victims. Thou growest uni- form by great abundance. Push thou away this skin of ruddy colour: the stone will cleanse as one who cleanses raiment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृथ॑ग्रू॒पाणि॑ बहु॒धा प॑शू॒नामेक॑रूपो भवसि॒ सं समृ॑द्ध्या।  
-ए॒तां त्वचं॒ लोहि॑नीं॒ तां नु॑दस्व॒ ग्रावा॑ शुम्भाति मल॒ग इ॑व॒ वस्त्रा॑ ॥
+पृ᳓थग् रूपा᳓णि बहुधा᳓ पशूना᳓म् ए᳓करूपो भवसि सं᳓ स᳓मृद्ध्या ।  
+एतां᳓ त्व᳓चं लो᳓हिनीं तां᳓ नुदस्व ग्रा᳓वा शुम्भाति मलग᳓ इव व᳓स्त्रा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

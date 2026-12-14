@@ -18,10 +18,10 @@ greatness, dwell a guest in our house.
 This Amulet, decked with chain of gold, shall give faith, sacrifice, and might, and dwell as guest within our house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यस्रग॒यं म॒णिः श्र॒द्धां य॒ज्ञं महो॒ दध॑त्।  
-गृ॒हे व॑सतु॒ नोऽति॑थिः ॥
+हि᳓रण्यस्रग् अयं᳓ मणिः᳓ श्रद्धां᳓ यज्ञं᳓ म᳓हो द᳓धत् ।  
+गृहे᳓ वसतु नो᳓ ऽतिथिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

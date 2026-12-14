@@ -28,10 +28,10 @@ is only mechanically correct.
 I break in pieces both thy horns wherewith thou pushest here and there: I cleave and rend the bag which holds the venom which is* stored in thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र ते॑ शृणामि॒ शृङ्गे॒ याभ्यां॑ वितुदा॒यसि॑।  
-भि॒नद्मि॑ ते कु॒षुम्भं॒ यस्ते॑ विष॒धानः॑ ॥
+प्र᳓ ते शृणामि शृ᳓ङ्गे या᳓भ्यां वितुदाय᳓सि ।  
+भिना᳓द्मि ते कुषु᳓म्भं य᳓स् ते विषधा᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

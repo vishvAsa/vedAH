@@ -25,10 +25,10 @@ from Sanskrit Writers*, p. 1, gives a metrical paraphrase of the verse.⌋
 Desireless, firm, immortal, self-existent, contented with the es- sence, lacking nothing, Free from the fear of Death is he who knoweth that Soul cou- rageous, youthful, undecaying.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑का॒मो धीरो॑ अ॒मृतः॑ स्वयं॒भू रसे॑न तृ॒प्तो न कुत॑श्च॒नोनः॑।  
-तमे॒व वि॒द्वान्न बि॑भाय मृ॒त्योरा॒त्मानं॒ धीर॑म॒जरं॒ युवा॑नम् ॥
+अकामो᳓ धी᳓रो अमृ᳓तः स्वयंभू᳓ र᳓सेन तृप्तो᳓ न᳓ कु᳓तश् चनो᳓नः ।  
+त᳓म् एव᳓ विद्वा᳓न् न᳓ बिभाय मृत्यो᳓र् आत्मा᳓नं धी᳓रम् अज᳓रं यु᳓वानम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

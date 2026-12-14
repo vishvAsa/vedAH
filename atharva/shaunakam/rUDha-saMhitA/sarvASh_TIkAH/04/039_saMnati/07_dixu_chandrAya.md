@@ -21,10 +21,10 @@ several other divinities.
 To Chandra in the quarters have I bowed me. May he bless me. As unto Chandra in the quarters I have bent, so let the Favour- ing Graces bow them down to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒क्षु च॒न्द्राय॒ सम॑नम॒न्त्स आ॑र्ध्नोत्।  
-यथा॑ दि॒क्षु च॒न्द्राय॑ स॒मन॑मन्ने॒वा मह्यं॑ सं॒नमः॒ सं न॑मन्तु ॥
+दिक्षु᳓ चन्द्रा᳓य स᳓म् अनमन्त् स᳓ आर्ध्नोत् ।  
+य᳓था दिक्षु᳓ चन्द्रा᳓य सम᳓नमन्न् एवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

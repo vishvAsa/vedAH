@@ -22,10 +22,10 @@ example of the former.
 Endowed with true strength, let the Bull, Agni Vaisvanara, burn them up. Him who would pain and injure us, him who would treat us as a foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तान्त्स॒त्यौजाः॒ प्र द॑हत्व॒ग्निर्वै॑श्वान॒रो वृषा॑।  
-यो नो॑ दुर॒स्याद्दिप्सा॒च्चाथो॒ यो नो॑ अराति॒यात् ॥
+ता᳓न्त् सत्यौ᳓जाः प्र᳓ दहत्व् अग्नि᳓र् वैश्वानरो᳓ वृ᳓षा ।  
+यो᳓ नो दुरस्या᳓द् दि᳓प्साच् चा᳓थो यो᳓ नो अरातिया᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

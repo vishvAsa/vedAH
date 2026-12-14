@@ -20,10 +20,10 @@ yāvayaḥ*.
 Gandharvas and Apsarases, Kimidins, and malignant sprites, Pisachas all, and Rakshasas, these keep thou, Earth! afar from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ग॑न्ध॒र्वा अ॑प्स॒रसो॒ ये चा॒रायाः॑ किमी॒दिनः॑।  
-पि॑शा॒चान्त्सर्वा॒ रक्षां॑सि॒ तान॒स्मद्भू॑मे यावय ॥
+ये᳓ गन्धर्वा᳓ अप्सर᳓सो ये᳓ चारा᳓याः किमीदि᳓नः ।  
+पिशाचा᳓न्त् स᳓र्वा र᳓क्षांसि ता᳓न् अस्म᳓द् भूमे यावय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

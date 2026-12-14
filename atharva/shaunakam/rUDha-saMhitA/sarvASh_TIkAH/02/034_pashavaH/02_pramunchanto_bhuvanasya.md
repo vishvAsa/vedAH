@@ -37,10 +37,10 @@ the dedicated [victim] that stood laboring, let it go to the dear abode of the g
 Distinct is the breath of the sacrificer from the animal;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑मु॒ञ्चन्तो॒ भुव॑नस्य॒ रेतो॑ गा॒तुं ध॑त्त॒ यज॑मानाय देवाः।  
-उ॒पाकृ॑तं शशमा॒नं यदस्था॑त्प्रि॒यम्दे॒वाना॒मप्ये॑तु॒ पाथः॑ ॥
+प्रमुञ्च᳓न्तो भु᳓वनस्य रे᳓तो गातुं᳓ धत्त य᳓जमानाय देवाः ।  
+उपा᳓कृतं शशमानं᳓ य᳓द् अ᳓स्थात् प्रिय᳓म् देवा᳓नाम् अ᳓प्य् एतु पा᳓थः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

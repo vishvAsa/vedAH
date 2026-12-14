@@ -24,10 +24,10 @@ seems to reject the obvious resolution *-vi-e-ṇa* in **d.**
 Together stream the cattle! stream together horses and the men! Hitherward press all growth of grain! I offer sacrifice with mixt oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं सं स्र॑वन्तु प॒शवः॒ समश्वाः॒ समु॒ पूरु॑षाः।  
-सं धा॒न्य॑स्य॒ या स्फा॒तिः सं॑स्रा॒व्ये॑ण ह॒विषा॑ जुहोमि ॥
+सं᳓ सं᳓ स्रवन्तु पश᳓वः स᳓म् अ᳓श्वाः स᳓म् उ पू᳓रुषाः ।  
+सं᳓ धान्य᳙स्य या᳓ स्फातिः᳓ संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

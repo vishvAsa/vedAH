@@ -24,10 +24,10 @@ in its iii.⌋ The definition of the meter by the Anukr. seems senseless
 Unborn art thou, O Goat: to heaven thou goest. Though thee Angirases knew that radiant region. So may I know that holy world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒जो॒३॒॑स्यज॑ स्व॒र्गो᳡सि॒ त्वया॑ लो॒कमङ्गि॑रसः॒ प्राजा॑नन्।  
-तं लो॒कं पुण्यं॒ प्र ज्ञे॑षम् ॥
+अजो᳓ ऽस्य् अ᳓ज स्वर्गो᳓ ऽसि त्व᳓या लोक᳓म् अ᳓ङ्गिरसः प्रा᳓जानन् ।  
+तं᳓ लोकं᳓ पु᳓ण्यं प्र᳓ ज्ञेषम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

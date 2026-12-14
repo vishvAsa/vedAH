@@ -21,10 +21,10 @@ punīmahe*.
 God Savitar, byboth of these, filter and pressing out this juice, purify us that we may see.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒भाभ्यां॑ देव सवितः प॒वित्रे॑ण स॒वेन॑ च।  
-अ॒स्मान्पु॑नीहि॒ चक्ष॑से ॥
+उभा᳓भ्यां देव सवितः पवि᳓त्रेण सवे᳓न च ।  
+अस्मा᳓न् पुनीहि च᳓क्षसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -35,10 +35,10 @@ to help us. The reading of the line in our edition is not to be praised.
 May we escape an evil sneeze, enjoy the sneeze of happy luck, And may our nostrils smelling what is pleasant pour forth fragrant scent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑पा॒पं प॑रिक्ष॒वं पुण्यं॑ भक्षी॒महि॒ क्षव॑म्।  
-शि॒वा ते॑ पाप॒ नासि॑कां॒ पुण्य॑गश्चा॒भि मे॑हताम् ॥
+अ᳓पपापं᳓ परिक्षवं᳓ पु᳓ण्यं भक्षीम᳓हि क्ष᳓वम् ।  
+शिवा᳓ ते पाप ना᳓सिकां पु᳓ण्यगश् चाभि᳓ मेहताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

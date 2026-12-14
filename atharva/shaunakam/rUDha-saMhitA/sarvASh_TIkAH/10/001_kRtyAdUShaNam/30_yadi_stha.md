@@ -19,10 +19,10 @@ The *pada*-txt strangely reads *ā́॰vṛtā* in **a**, instead of *-tāḥ*.
 If ye be girt about with clouds of darkness, bound as with a net. We rend and tear all witcheries hence and to their maker send them back.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ स्थ तम॒सावृ॑ता॒ जाले॑न॒भिहि॑ता इव।  
-सर्वाः॑ सं॒लुप्ये॒तः कृ॒त्याः पुनः॑ क॒र्त्रे प्र हि॑ण्मसि ॥
+य᳓दि स्थ᳓ त᳓मसा᳓वृता जा᳓लेनभि᳓हिता इव ।  
+स᳓र्वाः संलु᳓प्येतः᳓ कृत्याः᳓ पु᳓नः कर्त्रे᳓ प्र᳓ हिण्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

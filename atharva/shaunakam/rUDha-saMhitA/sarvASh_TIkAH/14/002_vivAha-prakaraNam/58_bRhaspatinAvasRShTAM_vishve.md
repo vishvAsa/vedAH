@@ -18,10 +18,10 @@ omits one (58), and puts 55 after 56.
 Her whom Brihaspati hath freed the Visve Devas keep secure. With all the store of sap that cows contain do we enrich this. girl.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॒नाव॑सृष्टां॒ विश्वे॑ दे॒वा अ॑धारयन्।  
-रसो॒ गोषु॒ प्रवि॑ष्टो॒यस्तेने॒मां सं सृ॑जामसि ॥
+बृ᳓हस्प᳓तिना᳓वसृष्टां वि᳓श्वे देवा᳓ अधारयन् ।  
+र᳓सो गो᳓षु प्र᳓विष्टो य᳓स् ते᳓नेमां᳓ सं᳓ सृजामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

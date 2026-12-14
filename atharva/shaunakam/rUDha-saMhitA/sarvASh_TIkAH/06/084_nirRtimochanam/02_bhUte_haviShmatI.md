@@ -19,10 +19,10 @@ beginning to *bhū́me*.
 Be thou enriched, O Welfare, with oblations, here among us is thine allotted portion. Free--Hail to thee!--from sin those here and yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूते॑ ह॒विष्म॑ती भवै॒ष ते॑ भा॒गो यो अ॒स्मासु॑।  
-मु॒ञ्चेमान॒मूनेन॑सः॒ स्वाहा॑ ॥
+भू᳓ते हवि᳓ष्मती भवैष᳓ ते भागो᳓ यो᳓ अस्मा᳓सु ।  
+मुञ्चे᳓मा᳓न् अमू᳓न् ए᳓नसः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

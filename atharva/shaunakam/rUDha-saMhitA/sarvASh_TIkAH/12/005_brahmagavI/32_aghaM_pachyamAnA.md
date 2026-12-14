@@ -17,9 +17,9 @@ The description of the Anukr. implies the resolution *-pni-am*.
 Sin while she is cooking, evil dream when she is cooked;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒घं प॒च्यमा॑ना दुः॒ष्वप्न्यं॑ प॒क्वा ॥
+अघं᳓ प्रच्य᳓माना दुष्व᳓प्न्यं पक्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

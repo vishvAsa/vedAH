@@ -29,10 +29,10 @@ darśatam*.
 Peerless 'mid golden ornaments art thou: from Soma wast thou born. Thou gleamest on the quiver, thou art beautiful upon the car: may it prolong our days of life!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्याना॒मेको॑ऽसि॒ सोमा॒त्त्वमधि॑ जज्ञिषे।  
-रथे॒ त्वम॑सि दर्श॒त इ॑षु॒धौ रो॑च॒नस्त्वं प्र ण॒ आयूं॑षि तारिषत् ॥
+हि᳓रण्यानाम् ए᳓को ऽसि सो᳓मात् त्व᳓म् अ᳓धि जज्ञिषे ।  
+र᳓थे त्व᳓म् असि दर्शत᳓ इषुधौ᳓ रोचन᳓स् त्वं᳓ प्र᳓ ण आ᳓यूंषि तारिषत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,10 +8,10 @@ title = "०८ सहस्राक्षेण शतवीर्येण"
 With thousand-eyed oblation, hundred-autumned, bringing a hundred lives, have restored him. That Indra for a hundred years may lead him safe to the farther shore of all misfortune.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑हस्रा॒क्षेण॑ श॒तवी॑र्येण श॒तायु॑षा ह॒विषाहा॑र्षमेनम्।  
-इन्द्रो॒ यथै॑नं श॒रदो॒ नया॒त्यति॒ विश्व॑स्य दुरि॒तस्य॑ पा॒रम् ॥
+सहस्राक्षे᳓ण शत᳓वीर्येण शता᳓युषा हवि᳓षा᳓हार्षम् एनम् ।  
+इ᳓न्द्रो य᳓थैनं शर᳓दो न᳓यात्य् अ᳓ति वि᳓श्वस्य दुरित᳓स्य पार᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

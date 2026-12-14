@@ -20,10 +20,10 @@ read in **b** *rājanyàḥ kṛtáḥ*, and in **c** *ūrū́* (for *mádhyam*)
 The Brahman was his mouth, of both his arms was the Rajanya made. His waist became the Vaisya, from his feet the Sudra was produced.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒णो᳡ऽस्य॒ मुख॑मासीद्बा॒हू रा॑ज॒न्यो᳡ऽभवत्।  
-मध्यं॒ तद॑स्य॒ यद्वैश्यः॑ प॒द्भ्यां शू॒द्रो अ॑जायत ॥
+ब्राह्मणो᳓ ऽस्य मु᳓खम् आसीद् बाहू᳓ राजन्यो᳙ ऽभवत् ।  
+म᳓ध्यं त᳓द् अस्य य᳓द् वै᳓श्यः पद्भ्यां᳓ शूद्रो᳓ अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

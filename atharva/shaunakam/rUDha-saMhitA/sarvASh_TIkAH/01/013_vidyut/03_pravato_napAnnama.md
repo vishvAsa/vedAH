@@ -23,10 +23,10 @@ verse is scanned by the Anukr. as 12 + 12: 11 + 11 = 46 syllables.
 Yea, homage be to thee, O Offspring of the Flood! Homage we pay to thee, the dart and fiery flame: For well we know thy secret and sublimest home, where thou as central point art buried in the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रव॑तो नपा॒न्नम॑ ए॒वास्तु॒ तुभ्यं॒ नम॑स्ते हे॒तये॒ तपु॑षे च कृण्मः।  
-वि॒द्म ते॒ धाम॑ पर॒मं गुहा॒ यत्स॑मु॒द्रे अ॒न्तर्निहि॑तासि॒ नाभिः॑ ॥
+प्र᳓वतो नपान् न᳓म एवा᳓स्तु तु᳓भ्यं न᳓मस् ते हेत᳓ये त᳓पुषे च कृण्मः ।  
+विद्म᳓ ते धा᳓म परमं᳓ गु᳓हा य᳓त् समुद्रे᳓ अन्त᳓र् नि᳓हितासि ना᳓भिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

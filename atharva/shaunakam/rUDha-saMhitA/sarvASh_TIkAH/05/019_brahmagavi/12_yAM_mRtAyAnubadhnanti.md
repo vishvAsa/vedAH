@@ -23,10 +23,10 @@ Böhtlingk*, p. 98 ⌊and Bloomfield, AJP. xii. 416⌋.
 Oppressor of the Brahmans! thus the Gods have spoken and declared, The step-effacing wisp they bind upon the dead shall be thy couch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां मृ॒ताया॑नुब॒ध्नन्ति॑ कू॒द्यं॑ पद॒योप॑नीम्।  
-तद्वै ब्र॑ह्मज्य ते दे॒वा उ॑प॒स्तर॑णमब्रुवन् ॥
+या᳓म् मृता᳓यानुबध्न᳓न्ति कूद्यं᳙ पदयो᳓पनीम् ।  
+त᳓द् वै᳓ ब्रह्मज्य ते देवा᳓ उपस्त᳓रणम् अब्रुवन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

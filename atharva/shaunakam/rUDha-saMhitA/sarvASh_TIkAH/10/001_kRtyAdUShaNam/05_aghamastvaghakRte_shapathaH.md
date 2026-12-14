@@ -23,10 +23,10 @@ comment as example.
 Ill fall on him who doeth ill, on him who curseth fall the curse! We drive her back that she may slay the man who wrought the witchery.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒घम॑स्त्वघ॒कृते॑ श॒पथः॑ शपथीय॒ते।  
-प्र॒त्यक्प्र॑ति॒प्रहि॑ण्मो॒ यथा॑ कृत्या॒कृतं॒ हन॑त् ॥
+अघ᳓म् अस्त्व् अघकृ᳓ते शप᳓थः शपथीयते᳓ ।  
+प्रत्य᳓क् प्रतिप्र᳓हिण्मो य᳓था कृत्याकृ᳓तं ह᳓नत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

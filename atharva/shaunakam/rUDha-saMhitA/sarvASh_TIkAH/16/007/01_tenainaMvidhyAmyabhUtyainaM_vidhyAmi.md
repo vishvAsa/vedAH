@@ -19,9 +19,9 @@ The 'that' of the first clause doubtless refers to 6. 11.
 Herewith I pierce this man. With poverty I pierce him. With disappearance I pierce him. With defeat I pierce him. With Grahi I pierce him. With darkness I pierce him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेनै॑नंविध्या॒म्यभू॑त्यैनं विध्यामि॒ निर्भू॑त्यैनं विध्यामि॒ परा॑भूत्यैनं विध्यामि॒ग्राह्यै॑नं विध्यामि॒ तम॑सैनं विध्यामि ॥
+ते᳓नैनं विध्याम्य् अ᳓भूत्यैनं विध्यामि नि᳓र्भूत्यैनं विध्यामि प᳓राभूत्यैनं विध्यामि ग्रा᳓ह्यैनं विध्यामि त᳓मसैनं विध्यामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ brahmavido viduḥ*. Read in **a** *devā́* (an accent-sign dropped out).
 Where the Gods, versed in Sacred Lore, worship the loftiest Power Divine The priest who knows them face to face may be a sage who knows the truth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ दे॒वा ब्र॑ह्म॒विदो॒ ब्रह्म॑ ज्ये॒ष्ठमु॒पास॑ते।  
-यो वै तान्वि॒द्यात्प्र॒त्यक्षं॒ स ब्र॒ह्मा वेदि॑ता स्यात् ॥
+य᳓त्र देवा᳓ ब्रह्मवि᳓दो ब्र᳓ह्म ज्येष्ठ᳓म् उपा᳓सते ।  
+यो᳓ वै᳓ ता᳓न् विद्या᳓त् प्रत्य᳓क्षं स᳓ ब्रह्मा᳓ वे᳓दिता स्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

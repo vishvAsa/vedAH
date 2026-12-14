@@ -20,10 +20,10 @@ In **b**, Ppp. reads *sadasyate* for *nabhatām;* in **c**, *sadam* for
 Let not the Sun's heat burn, nor cold destroy her. Let Earth with all her quickening drops burst open. Even for her the waters flow, and fatness: where Soma is even there is bliss for ever.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न घ्रंस्त॑ताप॒ न हि॒मो ज॑घान॒ प्र न॑भतां पृथि॒वी जी॒रदा॑नुः।  
-आप॑श्चिदस्मै घृ॒तमित्क्ष॑रन्ति॒ यत्र॒ सोमः॒ सद॒मित्तत्र॑ भ॒द्रम् ॥
+न᳓ घ्रं᳓स् तताप न᳓ हिमो᳓ जघान प्र᳓ नभतां पृथिवी᳓ जीर᳓दानुः ।  
+आ᳓पश् चिद् अस्मै घृत᳓म् इ᳓त् क्षरन्ति य᳓त्र सो᳓मः स᳓दम् इ᳓त् त᳓त्र भद्र᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

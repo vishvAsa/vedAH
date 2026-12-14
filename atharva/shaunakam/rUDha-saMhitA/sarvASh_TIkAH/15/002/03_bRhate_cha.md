@@ -16,9 +16,9 @@ he offend (*ā-vraśc*) who revileth a thus-knowing Vrātya;
 That man is alienated from the Brihat, the Rathantara, the Adityas, and all Gods who reviles the Vratya who possesses this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॑ह॒ते च॒ वै सर॑थन्त॒राय॑ चादि॒त्येभ्य॑श्च॒ विश्वे॑भ्यश्च दे॒वेभ्य॒ आ वृ॑श्चते॒ य ए॒वंवि॒द्वांसं॒ व्रात्य॑मुप॒वद॑ति ॥
+बृहते᳓ च वै᳓ स᳓ रथंतरा᳓य चादित्ये᳓भ्यश् च वि᳓श्वेभ्यश् च देवे᳓भ्य आ᳓ वृश्चते य᳓ एवं᳓ विद्वां᳓सं व्रा᳓त्यम् उपव᳓दति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

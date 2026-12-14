@@ -21,10 +21,10 @@ at the end of **b**. The second half-verse is VS. xxxii. 14 **c, d**
 Do thou, O Agni, make me wise this day with that Intelligence. Which the creative ishis, which the men endowed with wisdom knew.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यामृष॑यो भूत॒कृतो॑ मे॒धां मे॑धा॒विनो॑ वि॒दुः।  
-तया॒ माम॒द्य मे॒धयाग्ने॑ मेधा॒विनं॑ कृणु ॥
+या᳓म् ऋ᳓षयो भूतकृ᳓तो मेधां᳓ मेधावि᳓नो विदुः᳓ ।  
+त᳓या मा᳓म् अद्य᳓ मेध᳓या᳓ग्ने मेधावि᳓नं कृणु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

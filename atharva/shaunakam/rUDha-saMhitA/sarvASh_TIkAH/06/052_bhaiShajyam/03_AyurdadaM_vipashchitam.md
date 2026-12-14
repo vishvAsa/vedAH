@@ -23,10 +23,10 @@ unmetrical, because nearly all his authorities read so (the comm. gives
 I have brought Kanva's famous Plant, life-giving, and itself inspired, The medicine that healeth all: may it suppress my hidden foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑यु॒र्ददं॑ विप॒श्चितं॑ श्रु॒तां कण्व॑स्य वी॒रुध॑म्।  
-आभा॑रिषं वि॒श्वभे॑षजीम॒स्यादृष्टा॒न्नि श॑मयत् ॥
+आयुर्द᳓दं विपश्चि᳓तं श्रुतां᳓ क᳓ण्वस्य वीरु᳓धम् ।  
+आ᳓भारिषं विश्व᳓भेषजीम् अस्या᳓दृ᳓ष्टान् नि᳓ शमयत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

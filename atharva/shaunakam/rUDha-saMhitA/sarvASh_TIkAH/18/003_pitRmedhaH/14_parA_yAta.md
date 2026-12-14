@@ -27,10 +27,10 @@ their own sacrifice; and this is probably the sense.
 Depart, O Fathers, and again come hither; this sacrifice of yours is balmed with sweetness. Enrich us here with gift of great possessions; grant blessed wealth with ample store of heroes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑ यात पितर॒ आच॑ याता॒यं वो॑ य॒ज्ञो मधु॑ना॒ सम॑क्तः।  
-द॒त्तो अ॒स्मभ्यं॒ द्रवि॑णे॒ह भ॒द्रंर॒यिं च॑ नः॒ सर्व॑वीरं दधात ॥
+प᳓रा यात पितर आ᳓ च यातायं᳓ वो यज्ञो᳓ म᳓धुना स᳓मक्तः ।  
+दत्तो᳓ अस्म᳓भ्यं द्र᳓विणेह᳓ भद्रं᳓ रयिं᳓ च नः स᳓र्ववीरं दधात ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,11 +17,10 @@ me breaths: to Vāyu hail!
 Whither etc. Thither let Vayu lead me, let Vayu vouchsafe me vital breath. All hail to Vayu!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ ब्रह्म॒विदो॒ यान्ति॑ दी॒क्षया॒ तप॑सा स॒ह।  
-वा॒युर्मा॒ तत्र॑ नयतु वा॒युः प्र॒णान्द॑धातु मे।  
-वा॒यवे॒ स्वाहा॑ ॥
+य᳓त्र ब्रह्मवि᳓दो या᳓न्ति दीक्ष᳓या त᳓पसा सह᳓ ।  
+वायु᳓र् मा त᳓त्र नयतु वायुः᳓ प्राणा᳓न् दधातु मे वाय᳓वे स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

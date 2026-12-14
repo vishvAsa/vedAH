@@ -18,9 +18,9 @@ Part of the mss. read in **b** *devy ū̀ṣásā*.
 May the Goddess Dawn in accord with Speech, and the Goddess Speech in accord with Dawn,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒षा दे॒वी वा॒चासं॑विदा॒ना वाग्दे॒व्यु१॒॑षसा॑ संविदा॒ना ॥
+उषा᳓ देवी᳓ वाचा᳓ संविदाना᳓ वा᳓ग् देव्य् उ᳙ष᳓सा संविदाना᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

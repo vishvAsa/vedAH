@@ -29,10 +29,10 @@ in both **a** and **b**.
 The fastened frame hath roared as 'twere a lion, like a bull bel- lowing to meet the heifer. Thou art a bull, thine enemies are weaklings: thine is the foe- subduing strength of Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिं॒ह इ॑वास्तानीद्द्रु॒वयो॒ विब॑द्धोऽभि॒क्रन्द॑न्नृष॒भो वा॑सि॒तामि॑व।  
-वृषा॒ त्वं वध्र॑यस्ते स॒पत्ना॑ ऐ॒न्द्रस्ते॒ शुष्मो॑ अभिमातिषा॒हः ॥
+सिंह᳓ इवास्तानीद् द्रुव᳓यो वि᳓बद्धो ऽभिक्र᳓न्दन्न् ऋषभो᳓ वासिता᳓म् इव ।  
+वृ᳓षा त्वं᳓ व᳓ध्रयस् ते सप᳓त्ना ऐन्द्र᳓स् ते शु᳓ष्मो अभिमातिषाहः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

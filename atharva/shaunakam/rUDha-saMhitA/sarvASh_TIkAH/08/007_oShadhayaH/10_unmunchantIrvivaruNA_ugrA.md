@@ -22,10 +22,10 @@ with which he visits guilt on the guilty. Ppp. reads in **c-d**
 Strong, antidotes of poison, those releasers, free from Varuna, And those that drive away Catarrh, and those that frustrate magic arts, let all those Plants come hitherward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑न्मु॒ञ्चन्ती॑र्विवरु॒णा उ॒ग्रा या वि॑ष॒दूष॑णीः।  
-अथो॑ बलास॒नाश॑नीः कृत्या॒दूष॑णीश्च॒ यास्ता इ॒हा य॒न्त्वोष॑धीः ॥
+उन्मुञ्च᳓न्तीर् विवरुणा᳓ उग्रा᳓ या᳓ विषदू᳓षनीः ।  
+अ᳓थो बलासना᳓शनीः कृत्यादू᳓षणीश् च या᳓स् ता᳓ इहा᳓ यन्त्व् ओ᳓षधीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

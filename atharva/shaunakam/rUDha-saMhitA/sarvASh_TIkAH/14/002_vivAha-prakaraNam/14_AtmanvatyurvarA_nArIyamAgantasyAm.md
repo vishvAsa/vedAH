@@ -38,10 +38,10 @@ use of *dhayati* at RV. i. 179. 4, *Lópāmudrā vṛ́ṣaṇaṁ (nadáṁ) dh
 This dame hath come, an animated corn-field: there sow, thou man, the seed of future harvest. She from her teeming side shall bear thee children, and feed them from the fountain of her bosom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑त्म॒न्वत्यु॒र्वरा॒ नारी॒यमाग॒न्तस्यां॑ नरो वपत॒ बीज॑मस्याम्।  
-सा वः॑प्र॒जां ज॑नयद्व॒क्षणा॑भ्यो॒ बिभ्र॑ती दु॒ग्धमृ॑ष॒भस्य॒ रेतः॑ ॥
+आत्मन्व᳓त्य् उर्व᳓रा ना᳓रीय᳓म् आ᳓गन् त᳓स्यां नरो वपत बी᳓जम् अस्याम् ।  
+सा᳓ वः प्रजां᳓ जनयद् वक्ष᳓णाभ्यो बि᳓भ्रती दुग्ध᳓म् ऋषभ᳓स्य रे᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

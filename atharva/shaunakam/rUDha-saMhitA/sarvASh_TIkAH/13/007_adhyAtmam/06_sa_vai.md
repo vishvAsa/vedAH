@@ -17,9 +17,9 @@ Here we are to make both elisions, in **a** and **b**.
 स वै दि॒ग्भ्योऽजायत॒ तस्मा॒द् दिशोऽजायन्त ॥३४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै दि॒ग्भ्यो᳡जा॑यत॒ तस्मा॒द्दिशो᳡जायन्त ॥
+स᳓ वै᳓ दिग्भ्यो᳓ ऽजायत त᳓स्माद् दि᳓शो ऽजायन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>

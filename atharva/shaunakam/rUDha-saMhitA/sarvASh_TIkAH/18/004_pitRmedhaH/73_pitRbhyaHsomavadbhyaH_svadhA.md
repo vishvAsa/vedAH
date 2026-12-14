@@ -16,9 +16,9 @@ title = "७३ पितृभ्यःसोमवद्भ्यः स्व
 To the Fathers connected with Soma Hail! and homage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒तृभ्यः॒सोम॑वद्भ्यः स्व॒धा नमः॑ ॥
+पितृ᳓भ्यः सो᳓मवद्भ्यः स्वधा᳓ न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

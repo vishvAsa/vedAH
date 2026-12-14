@@ -8,10 +8,10 @@ title = "०१ अभुत्स्यु प्र"
 Together with the Goddess, with the Asvins' Speech have I awoke. Thou, Goddess, hast disclosed the hymn and holy gift from mortal men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभु॑त्स्यु॒ प्र दे॒व्या सा॒कं वा॒चाह॑म॒श्विनोः॑।  
-व्या॑वर्दे॒व्या म॒तिं वि रा॒तिं मर्त्ये॑भ्यः ॥
+अ᳓भुत्स्य् उ प्र᳓ देव्या᳓ साकं᳓ वाचा᳓हम् अश्वि᳓नोः ।  
+व्य् आ᳙वर् देव्य् आ᳓ मतिं᳓ वि᳓ रातिं᳓ म᳓र्त्येभ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

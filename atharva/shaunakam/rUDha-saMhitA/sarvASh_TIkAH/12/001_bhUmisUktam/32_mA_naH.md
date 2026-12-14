@@ -25,10 +25,10 @@ is curiously defined by the Anukr.
 Drive us not from the west or east, drive us not from the north or south, Be gracious unto us, O Earth: let not the robbers find us; keep the deadly weapon far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नः॑ प॒श्चान्मा पु॒रस्ता॑न्नुदिष्ठा॒ मोत्त॒राद॑ध॒रादु॒त।  
-स्व॒स्ति भू॑मे नो भव॒ मा वि॑दन्परिप॒न्थिनो॒ वरी॑यो यावया व॒धम् ॥
+मा᳓ नः पश्चा᳓न् मा᳓ पुर᳓स्तान् नुदिष्ठा मो᳓त्तरा᳓द् अधरा᳓द् उत᳓ ।  
+स्वस्ति᳓ भूमे नो भव मा᳓ विदन् परिपन्थि᳓नो व᳓रीयो यावया वध᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

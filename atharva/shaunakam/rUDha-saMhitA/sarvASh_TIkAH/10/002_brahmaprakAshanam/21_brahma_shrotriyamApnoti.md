@@ -23,10 +23,10 @@ brahmā ’smi ca hataṁ manaḥ*.
 He, Brahma gains the learned priest, he Brahma, gains this Lord Supreme. As Brahma, Man wins Agni here Brahma hath measured out the year.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॒ श्रोत्रि॑यमाप्नोति॒ ब्रह्मे॒मं प॑रमेष्ठिनम्।  
-ब्रह्मे॒मम॒ग्निं पूरु॑षो॒ ब्रह्म॑ संवत्स॒रं म॑मे ॥
+ब्र᳓ह्म श्रो᳓त्रियम् आप्नोति ब्र᳓ह्मेमं᳓ परमेष्ठिनम् ।  
+ब्र᳓ह्मेम᳓म् अग्निं᳓ पू᳓रुषो ब्र᳓ह्म संवत्सरं᳓ ममे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

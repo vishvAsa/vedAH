@@ -18,10 +18,10 @@ The other texts say Soma instead of Varuṇa.
 O Jatavedas, westward sacrificers as foes assail us from the western quarter. For harming Varuna be they turned and troubled! I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये प॒श्चाज्जुह्व॑ति जातवेदः प्र॒तीच्या॑ दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-वरु॑णमृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+ये᳓ पश्चा᳓ज् जु᳓ह्वति जातवेदः प्रती᳓च्या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+व᳓रुणम् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

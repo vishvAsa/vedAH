@@ -16,9 +16,9 @@ title = "०७ दशर्चेभ्यः स्वाहा"
 Hail to the ten-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॑श॒र्चेभ्यः॒ स्वाहा॑ ॥
+दशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

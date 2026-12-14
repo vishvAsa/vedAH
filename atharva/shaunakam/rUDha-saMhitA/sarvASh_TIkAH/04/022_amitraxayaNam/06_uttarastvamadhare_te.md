@@ -24,10 +24,10 @@ corresponding; and it reads *ékavṛṣā* for *ehavṛṣás*. The comm. takes
 Supreme art thou, beneath thee are thy rivals, and all, O King, who were thine adversaries. Sole lord and leader and allied with Indra, bring, conqueror, thy foremen's goods and treasures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त॑र॒स्त्वमध॑रे ते स॒पत्ना॒ ये के च॑ राज॒न्प्रति॑शत्रवस्ते।  
-ए॑कवृ॒ष इन्द्र॑सखा जिगी॒वां छ॑त्रूय॒तामा भ॑रा॒ भोज॑नानि ॥
+उ᳓त्तरस् त्व᳓म् अ᳓धरे ते सप᳓त्ना ये᳓ के᳓ च राजन् प्र᳓तिशत्रवस् ते ।  
+एकवृष᳓ इ᳓न्द्रसखा जिगीवां᳓ छत्रूयता᳓म् आ᳓ भरा भो᳓जनानि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

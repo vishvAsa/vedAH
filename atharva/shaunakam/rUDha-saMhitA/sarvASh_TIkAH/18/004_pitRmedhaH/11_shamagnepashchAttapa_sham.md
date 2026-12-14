@@ -30,10 +30,10 @@ it has not displaced an original *samyák táṁ*.⌋
 Happily from the rear burn this man, Agni, happily from before, above, and under. One, triply parted, Jatavedas, place him happily in the world that holds the righteous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शम॑ग्नेप॒श्चात्त॑प॒ शं पु॒रस्ता॒च्छमु॑त्त॒राच्छम॑ध॒रात्त॑पैनम्।  
-एक॑स्त्रे॒धाविहि॑तो जातवेदः स॒म्यगे॑नं धेहि सु॒कृता॑मु लो॒के ॥
+श᳓म् अग्ने पश्चा᳓त् तप शं᳓ पुर᳓स्ताच् छ᳓म् उत्तरा᳓च् छ᳓म् अधरा᳓त् तपैनम् ।  
+ए᳓कस् त्रेधा᳓ वि᳓हितो जातवेदः सम्य᳓ग् एनं धेहि सुकृ᳓ताम् उ लोके᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

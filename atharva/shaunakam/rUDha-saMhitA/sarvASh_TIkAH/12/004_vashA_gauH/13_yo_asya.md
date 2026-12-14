@@ -26,10 +26,10 @@ expect *pū́ruṣam* at end of **c**, as elsewhere in such a position.
 Then let him seek another Cow, whate'er his profit be in this. The Cow, not given, harms a man when he denies her at their prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑स्य॒ स्याद्व॑शाभो॒गो अ॒न्यामि॑च्छेत॒ तर्हि॒ सः।  
-हिंस्ते॒ अद॑त्ता॒ पुरु॑षं याचि॒तां च॒ न दित्स॑ति ॥
+यो᳓ अस्य स्या᳓द् वशाभोगो᳓ अन्या᳓म् इछेत त᳓र्हि सः᳓ ।  
+हिं᳓स्ते अ᳓दत्ता पु᳓रुषं याचितां᳓ च न᳓ दि᳓त्सति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,10 +17,10 @@ honeyed speech have I spoken in the god-invocations of the gods.
 We, suppliant, call on Bhaga, on Sarasvati, Anumati, Pleasant words have I spoken, sweet as honey is, at invocations of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर॑स्वती॒मनु॑मतिं॒ भगं॒ यन्तो॑ हवामहे।  
-वाचं जु॒ष्टां मधु॑मतीमवादिषं दे॒वानां॑ दे॒वहू॑तिषु ॥
+स᳓रस्वतीम् अ᳓नुमतिम् भ᳓गम् य᳓न्तो हवामहे ।  
+वा᳓चम् जुष्टां᳓ म᳓धुमतीम् अवादिषं देवा᳓नां देव᳓हूतिषु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

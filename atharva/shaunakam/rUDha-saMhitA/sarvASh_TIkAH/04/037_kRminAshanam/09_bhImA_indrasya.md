@@ -19,10 +19,10 @@ mss. have *ṛṣatu* at the end here.
 With those dread hundred golden spears, the darts of Indra, let it pierce. The Blyxa-fed Gandharvas, those who bring no sacrificial gift.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भी॒मा इन्द्र॑स्य हे॒तयः॑ श॒तं ऋ॒ष्टीर्हि॑र॒ण्ययीः॑।  
-ताभि॑र्हविर॒दान्ग॑न्ध॒र्वान॑वका॒दान्व्यृ॑षतु ॥
+भीमा᳓ इ᳓न्द्रस्य हेत᳓यः शतं᳓ ऋष्टी᳓र् हिरण्य᳓यीः ।  
+ता᳓भिर् हविरदा᳓न् गन्धर्वा᳓न् अवकादा᳓न् व्यृ᳙षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

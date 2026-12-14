@@ -25,10 +25,10 @@ intended.
 It drives off demons with its horns and sorceresses with its root, It stays Consumption with its waist: from this no wickedness escapes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शृङ्गा॑भ्यां॒ रक्षो॑ नुदते॒ मूले॑न यातुधा॒न्यः᳡।  
-मध्ये॑न॒ यक्ष्मं॑ बाधते॒ नैनं॑ पा॒प्माति॑ तत्रति ॥
+शृ᳓ङ्गाभ्यां र᳓क्षो नुदते मू᳓लेन यातुधान्यः᳙ ।  
+म᳓ध्येन य᳓क्ष्मं बाधते नै᳓नं पाप्मा᳓ति तत्रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

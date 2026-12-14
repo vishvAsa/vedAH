@@ -18,10 +18,10 @@ Ppp. combines *sikatā ’śm-* in **a**. ⌊Read *oṣadhīr?*⌋
 Pebbles, sand, stones, and herbs, and plants, and grass are in the Residue, Closely embraced and laid therein are lightnings and the clouds and rain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शर्क॑राः॒ सिक॑ता॒ अश्मा॑न॒ ओष॑धयो वी॒रुध॒स्तृणा॑।  
-अ॒भ्राणि॑ वि॒द्युतो॑ व॒र्षमुच्छि॑ष्टे॒ संश्रि॑ता श्रि॒ता ॥
+श᳓र्कराः सि᳓कता अ᳓श्मान ओ᳓षधयो वीरु᳓धस् तृ᳓णा ।  
+अभ्रा᳓णि विद्यु᳓तो वर्ष᳓म् उ᳓च्छिष्टे सं᳓श्रिता श्रिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

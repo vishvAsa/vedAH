@@ -21,10 +21,10 @@ correspondent to this verse.
 May Pavamana make me pure for wisdom and for power and life, and unassailed security.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पव॑मानः पुनातु मा॒ क्रत्वे॒ दक्षा॑य जी॒वसे॑।  
-अथो॑ अरि॒ष्टता॑तये ॥
+प᳓वमानः पुनातु मा क्र᳓त्वे द᳓क्षाय जीव᳓से ।  
+अ᳓थो अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

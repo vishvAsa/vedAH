@@ -24,10 +24,10 @@ syllable in **a**, but the Anukr. passes this without notice. Kāuś. 61.
 Drops flow, made pure by filters, from the rain-cloud: to heaven and earth and to the worlds they travel, May Indra light them up, poured in the vessel, lively and sted- fast, quickening living creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॒ताः प॒वित्रैः॑ पवन्ते अ॒भ्राद्दिवं॑ च॒ यन्ति॑ पृथि॒वीं च॑ लो॒कान्।  
-ता जी॑व॒ला जी॒वध॑न्याः प्रति॒ष्ठाः पात्र॒ आसि॑क्ताः॒ पर्य॒ग्निरि॑न्धाम् ॥
+पूताः᳓ पवि᳓त्रैः पवन्ते अभ्रा᳓द् दि᳓वं च य᳓न्ति पृथिवीं᳓ च लोका᳓न् ।  
+ता᳓ जीवला᳓ जीव᳓धन्याः प्रतिष्ठाः᳓ पा᳓त्र आ᳓सिक्ताः प᳓र्य् अग्नि᳓र् इन्धाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

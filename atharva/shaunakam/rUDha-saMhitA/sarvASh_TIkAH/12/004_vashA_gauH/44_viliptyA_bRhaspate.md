@@ -28,10 +28,10 @@ Anukr. heeds none of these cases.
 Vilipti, cow, and she who drops no second calf, Brihaspati! Of these none not a Brahmana should eat if he hope for emi- nence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑लि॒प्त्या बृ॑हस्पते॒ या च॑ सू॒तव॑शा व॒शा।  
-तस्या॒ नाश्नी॑या॒दब्रा॑ह्मणो॒ य आ॒शंसे॑त॒ भूत्या॑म् ॥
+विलिप्त्या᳓ बृहस्पते या᳓ च सूत᳓वशा वशा᳓ ।  
+त᳓स्या ना᳓श्नीयाद् अ᳓ब्राह्मणो य᳓ आशं᳓सेत भू᳓त्याम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

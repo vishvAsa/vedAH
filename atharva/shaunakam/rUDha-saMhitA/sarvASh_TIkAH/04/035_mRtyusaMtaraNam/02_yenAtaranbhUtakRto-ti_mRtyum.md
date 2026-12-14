@@ -20,10 +20,10 @@ The comm. explains *bhūtakṛ́tas* as *prāṇināṁ kartāro devāḥ*, but
 Whereby the World-Creators vanquished Mrityu, that which they found by fervour, toil and trouble, That which prayer first made ready for the Brahman,--I with this Odana will conquer Mrityu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येनात॑रन्भूत॒कृतोऽति॑ मृ॒त्युं यम॒न्ववि॑न्द॒न्तप॑सा॒ श्रमे॑ण।  
-यं प॒पाच॑ ब्र॒ह्मणे॒ ब्रह्म॒ पूर्वं॒ तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ॥
+ये᳓ना᳓तरन् भूतकृ᳓तो᳓ ऽति मृत्युं᳓ य᳓म् अन्व᳓विन्दन् त᳓पसा श्र᳓मेण ।  
+यं᳓ पपा᳓च ब्रह्म᳓णे ब्र᳓ह्म पू᳓र्वं ते᳓नौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

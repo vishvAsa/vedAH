@@ -29,10 +29,10 @@ pool. Ppp. has an independent second half-verse: *aruspānam asy
 The emmets from the water-flood produce this healing medicine: This is the cure for morbid flow, this driveth malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑प॒जीका॒ उद्भ॑रन्ति समु॒द्रादधि॑ भेष॒जम्।  
-तदा॑स्रा॒वस्य॑ भेष॒जं तदु॒ रोग॑मशीशमत् ॥
+उपजी᳓का उ᳓द् भरन्ति समुद्रा᳓द् अ᳓धि भेषज᳓म् ।  
+त᳓द् आस्राव᳓स्य भेषजं᳓ त᳓द् उ रो᳓गम् अशीशमत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

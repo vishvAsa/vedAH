@@ -20,10 +20,10 @@ The comm. to SV. explains *aghahāra* by *atipratyavara;* ours, by
 Handless be every foeman who assaileth, they who with missiles come to fight against us! Dash them together with great slaughter, Indra! and let their robber chief run pierced with arrows.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्ह॑स्तः॒ शत्रु॑रभि॒दास॑न्नस्तु॒ ये सेना॑भि॒र्युध॑मा॒यन्त्य॒स्मान्।  
-सम॑र्पयेन्द्र मह॒ता व॒धेन॒ द्रात्वे॑षामघहा॒रो विवि॑द्धः ॥
+नि᳓र्हस्तः श᳓त्रुर् अभिदा᳓सन्न् अस्तु ये᳓ से᳓नाभिर् यु᳓धम् आय᳓न्त्य् अस्मा᳓न् ।  
+स᳓म् अर्पयेन्द्र महता᳓ वधे᳓न द्रा᳓त्व् एषाम् अघहारो᳓ वि᳓विद्धः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

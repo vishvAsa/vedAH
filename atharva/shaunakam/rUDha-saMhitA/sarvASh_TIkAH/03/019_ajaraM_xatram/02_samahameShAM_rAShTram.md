@@ -23,10 +23,10 @@ aśvām aśvān aham*). The Anukr. ignores the redundant syllable in **a**.
 I quicken these men's princely sway, the might, the manly strength and force; I rend away the foemen's arms with this presented sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सम॒हमे॒षां रा॒ष्ट्रं स्या॑मि॒ समोजो॑ वी॒र्यं१॒॑ बल॑म्।  
-वृ॒श्चामि॒ शत्रू॑णां बा॒हून॒नेन॑ ह॒विषा॒हम् ॥
+स᳓म् अह᳓म् एषां᳓ राष्ट्रं᳓ स्यामि स᳓म् ओ᳓जो वीर्य᳙१ं ब᳓लम् ।  
+वृश्चा᳓मि श᳓त्रूणां बाहू᳓न् अने᳓न हवि᳓षा अह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

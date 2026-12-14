@@ -22,10 +22,10 @@ the comm. makes it from the root as 'throw,' and = *kṣepanīyam*. Perhaps
 Here is, Sarasvati, thy fat libation, this sacrifice passing to the mouth of Fathers. These most auspicious offerings have ascended to thee: through, these may we be full of sweetness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं ते॑ ह॒व्यं घृ॒तव॑त्सरस्वती॒दं पि॑तॄ॒णां ह॒विरा॒स्यं१॒॑ यत्।  
-इ॒मानि॑ त उदि॒ता शम्त॑मानि॒ तेभि॑र्व॒यं मधु॑मन्तः स्याम ॥
+इदं᳓ ते हव्यं᳓ घृत᳓वत् सरस्वतीदं᳓ पितॄणां᳓ हवि᳓र् आस्य᳙१ं य᳓त् ।  
+इमा᳓नि त उदिता᳓ श᳓म्तमानि ते᳓भिर् वयं᳓ म᳓धुमन्तः स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

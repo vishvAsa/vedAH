@@ -16,9 +16,9 @@ title = "३५ कीर्तिं च"
 And the fame and reputation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-की॒र्तिं च॒ वा ए॒ष यश॑श्च गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+कीर्तिं᳓ वा᳓ एष᳓ य᳓शश् च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

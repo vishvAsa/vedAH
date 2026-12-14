@@ -19,10 +19,10 @@ W. and O.s.m. xkaA. *pārayāmasi* at end of **b**; Ppp. has
 We give the essence of that stream of nectar of this man to drink: So I prepare a remedy that he may live a hundred years.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॒मृत॑स्ये॒मं बलं॒ पुरु॑षं पाययामसि।  
-अथो॑ कृणोमि भेष॒जं यथास॑च्छ॒तहा॑यनः ॥
+त᳓स्यामृ᳓तस्येमं᳓ ब᳓लं पु᳓रुषं पययामसि ।  
+अ᳓थो कृणोमि भेषजं᳓ य᳓था᳓सच् छत᳓हायनः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

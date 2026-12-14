@@ -25,10 +25,10 @@ again as x. 5. 22 **c, d**. The comm. says that the bird is a crow.
 From all that woe and trouble may the Waters save and rescue me, Whate'er the Raven, black of hue, flying out hither ward, hath dropped.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं यत्कृ॒ष्णः श॒कुनि॑रभिनि॒ष्पत॒न्नपी॑पतत्।  
-आपो॑ मा॒ तस्मा॒त्सर्व॑स्माद्दुरि॒तात्पा॒न्त्वंह॑सः ॥
+इदं᳓ य᳓त् कृष्णः᳓ शकु᳓निर् अभिनिष्प᳓तन्न् अ᳓पीपतत् ।  
+आ᳓पो मा त᳓स्मात् स᳓र्वस्माद् दुरिता᳓त् पान्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

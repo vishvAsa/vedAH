@@ -37,9 +37,9 @@ Delighting, as Naraśansa, O Agni,
 The kindly god Savitr, with every boon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मध्वा॑ य॒ज्ञं न॑क्षति प्रैणा॒नो नरा॒शंसो॑ अ॒ग्निः सु॒कृद्दे॒वः स॑वि॒ता वि॒श्ववा॑रः ॥
+म᳓ध्वा यज्ञ᳓म् नक्षति प्रैणानो᳓ न᳓राशं᳓सो अग्निः᳓ सुकृ᳓द् देवः᳓ सविता᳓ विश्व᳓वारः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

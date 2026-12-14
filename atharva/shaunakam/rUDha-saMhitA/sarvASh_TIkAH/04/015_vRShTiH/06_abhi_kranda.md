@@ -29,10 +29,10 @@ xv. (1884), p. vii.⌋
 Roar, thunder, set the sea in agitation, bedew the ground with thy sweet rain, Parjanya! Send plenteous showers on him who seeketh shelter, and let the owner of lean kine go homeward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि क्र॑न्द स्त॒नया॒र्दयो॑द॒धिं भूमिं॑ पर्जन्य॒ पय॑सा॒ सम॑ङ्धि।  
-त्वया॑ सृ॒ष्टं ब॑हु॒लमैतु॑ व॒र्षमा॑शारै॒षी कृ॒शगु॑रे॒त्वस्त॑म् ॥
+अभि᳓ क्रन्द स्तन᳓यार्द᳓योदधिं᳓ भू᳓मिं पर्जन्य प᳓यसा स᳓म् अङ्धि ।  
+त्व᳓या सृष्टं᳓ बहुल᳓म् ऐ᳓तु वर्ष᳓म् आशारैषी᳓ कृश᳓गुर् एत्व् अ᳓स्तम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

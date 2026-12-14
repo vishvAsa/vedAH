@@ -18,10 +18,10 @@ made all that has soul, with rain as sacrificial butter.
 Rohita made the earth to be his altar, heaven his Dakshina. Then heat he took for Agni, and with rain for molten butter he created every living thing.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेदिं॒ भूमिं॑ कल्पयि॒त्वा दिवं॑ कृ॒त्वा दक्षि॑णाम्।  
-घ्रं॒सं तद॒ग्निं कृ॒त्वा च॒कार॒ विश्व॑मात्म॒न्वद्व॒र्षेणाज्ये॑न॒ रोहि॑तः ॥
+वे᳓दिं भू᳓मिं कल्पयित्वा᳓ दि᳓वं कृत्वा᳓ द᳓क्षिणाम् ।  
+घ्रंसं᳓ त᳓द् अग्निं᳓ कृत्वा᳓ चका᳓र वि᳓श्वम् आत्मन्व᳓द् वर्षे᳓णा᳓ज्येन रो᳓हितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

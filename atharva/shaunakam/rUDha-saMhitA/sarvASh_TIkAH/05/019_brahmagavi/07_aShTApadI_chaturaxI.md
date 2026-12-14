@@ -20,10 +20,10 @@ Ppp. reads, in **c**, *dvijihvā dviprāṇā bhūtvā*, and omits
 She grows eight-footed, and four-eyed, four-eared, four-jawed, two-faced, two-tongued, And shatters down the kingdom of the man who doth the Brahman wrong.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ष्टाप॑दी चतुर॒क्षी चतुः॑श्रोत्रा॒ चतु॑र्हनुः।  
-द्व्या॑स्या॒ द्विजि॑ह्वा भू॒त्वा सा रा॒ष्ट्रमव॑ धूनुते ब्रह्म॒ज्यस्य॑ ॥
+अष्टा᳓पदी चतुरक्षी᳓ च᳓तुःश्रोत्रा च᳓तुर्हनुः ।  
+द्व्या᳙स्या द्वि᳓जिह्वा भूत्वा᳓ सा᳓ राष्ट्र᳓म् अ᳓व धूनुते ब्रह्मज्य᳓स्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

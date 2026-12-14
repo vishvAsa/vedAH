@@ -23,10 +23,10 @@ p. 99. Ppp. reads *prasraveṇo* for *pravadó* in **a**, and *bhaja* for
 Resonant, roaring, with thy powerful weapons, warning, and heard by troops in many places, Knowing all rules and winning us advantage, deal fame to many where two kings are fighting.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒क्रन्द॑नः प्रव॒दो धृ॒ष्णुषे॑णः प्रवेद॒कृद्ब॑हु॒धा ग्रा॑मघो॒षी।  
-श्रेयो॑ वन्व॒नो व॒युना॑नि वि॒द्वान्की॒र्तिं ब॒हुभ्यो॒ वि ह॑र द्विरा॒जे ॥
+संक्र᳓न्दनः प्रवदो᳓ धृष्णु᳓षेणः प्रवेदकृ᳓द् बहुधा᳓ ग्रामघोषी᳓ ।  
+श्रि᳓यो वन्वनो᳓ वयु᳓नानि विद्वा᳓न् कीर्ति᳓म् बहु᳓भ्यो वि᳓ हर द्विराजे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

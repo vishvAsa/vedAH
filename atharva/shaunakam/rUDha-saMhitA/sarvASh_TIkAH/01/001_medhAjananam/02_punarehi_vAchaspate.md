@@ -23,10 +23,10 @@ tanvàm máma*; and it begins **a** with *upapréhi*. The comm. explains
 Come thou again, Vachaspati, come with divine intelligence. Vasoshpati, repose thou here. In me be Knowledge, yea, in me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुन॒रेहि॑ वाचस्पते दे॒वेन॒ मन॑सा स॒ह।  
-वसो॑ष्पते॒ नि र॑मय॒ मय्ये॒वास्तु॒ मयि॑ श्रु॒तम् ॥
+पु᳓नर् ए᳓हि वचस् पते देवे᳓न म᳓नसा सह᳓ ।  
+व᳓सोष् पते नि᳓ रमय म᳓य्य् एवा᳓स्तु म᳓यि श्रुत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

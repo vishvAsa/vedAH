@@ -18,9 +18,9 @@ adds 22. 7.
 Hail to the little ones!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षु॒द्रेभ्यः॒ स्वाहा॑ ॥
+क्षुद्रे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

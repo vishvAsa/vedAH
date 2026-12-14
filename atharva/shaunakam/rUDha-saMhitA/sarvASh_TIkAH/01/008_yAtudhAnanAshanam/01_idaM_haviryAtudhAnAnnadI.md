@@ -20,10 +20,10 @@ Ppp. has for **c, d** *nïdaṁ strī pumān kar yaśam bhuvatāṁ janaḥ.* �
 This sacrifice shall bring the Yatudhanas as the flood brings foam: Here let the doer of this deed woman or man, acknowledge it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं ह॒विर्या॑तु॒धाना॑न्न॒दी फेन॑मि॒वा व॑हत्।  
-य इ॒दं स्त्री पुमा॒नक॑रि॒ह स स्तु॑वतां॒ जनः॑ ॥
+इदं᳓ हवि᳓र् यातुधा᳓नान् नादी᳓ फे᳓नम् इवा᳓ वहत् ।  
+य᳓ इदं᳓ स्त्री᳓ पु᳓मान् अ᳓कर् इह᳓ स᳓ स्तुवतां ज᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

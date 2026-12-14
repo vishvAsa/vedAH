@@ -20,10 +20,10 @@ AJP. xvii. 433, JAOS., etc.⌋
 Insane through sin against the Gods, or maddened by a demon's power-- Well-skilled I make a medicine to free thee from insanity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑वैन॒सादुन्म॑दित॒मुन्म॑त्तं॒ रक्ष॑स॒स्परि॑।  
-कृ॑णोमि वि॒द्वान्भे॑ष॒जं य॒दानु॑न्मदि॒तोऽस॑ति ॥
+देवैनसा᳓द् उ᳓न्मदितम् उ᳓न्मत्तम् र᳓क्षसस् प᳓रि ।  
+कृणोमि विद्वा᳓न् भेषजं᳓ यदा᳓नुन्मदितो᳓ ऽसति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

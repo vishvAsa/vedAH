@@ -17,10 +17,10 @@ The decided majority of mss. accent *dahá*.
 Consume, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दह॑ दर्भ स॒पत्ना॑न्मे॒ दह॑ मे पृतनाय॒तः।  
-दह॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ दह॑ मे द्विष॒तो म॑णे ॥
+द᳓ह दर्भ सप᳓त्नान् मे द᳓ह मे पृतनायतः᳓ ।  
+द᳓ह मे स᳓र्वान् दुर्हा᳓र्दो द᳓ह मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

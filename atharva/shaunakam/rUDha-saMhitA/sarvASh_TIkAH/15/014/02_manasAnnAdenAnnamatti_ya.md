@@ -14,9 +14,9 @@ eat food who knoweth thus.
 He who hath this knowledge eats food with Mind as food-eater.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन॑सान्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ॥
+म᳓नसान्नादे᳓ना᳓न्नम् अत्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ Vāit. 8. 6 (unless Vāit. takes it rather from Kāuś.).
 O Kritya, I will cut thy throat and hew thy feet off. Run, be- gone! Indra and Agni, Guardian Lords of living creatures, shield us well!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्री॒वास्ते॑ कृत्ये॒ पादौ॒ चापि॑ कर्त्स्यामि॒ निर्द्र॑व।  
-इ॑न्द्रा॒ग्नी अ॒स्मान्र॑क्षतां॒ यौ प्र॒जानां॑ प्र॒जाव॑ती ॥
+ग्रीवा᳓स् ते कृत्ये पा᳓दौ चा᳓पि कर्त्स्यामि नि᳓र् द्रव ।  
+इन्द्राग्नी᳓ अस्मा᳓न् रक्षतां यौ᳓ प्रजा᳓नां प्रजा᳓वती ॥
 </details>
 
 <details><summary>पदपाठः</summary>

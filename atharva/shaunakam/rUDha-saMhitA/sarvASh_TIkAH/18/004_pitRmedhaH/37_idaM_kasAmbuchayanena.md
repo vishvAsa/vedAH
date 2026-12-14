@@ -32,10 +32,10 @@ its trench, is in flat contradiction with such reference.⌋
 This pile of wood, collected, heaped together, regard it, O ye, kinsmen, and come near it. To immortality this mortal goeth: prepare a home for him, all ye his kindred.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं कसा॑म्बु॒चय॑नेन चि॒तं तत्स॑जाता॒ अव॑ पश्य॒तेत॑।  
-मर्त्यो॒ऽयम॑मृत॒त्वमे॑ति॒ तस्मै॑गृ॒हान्कृ॑णुत याव॒त्सब॑न्धु ॥
+इदं᳓ क᳓साम्बु च᳓यनेन चितं᳓ त᳓त् सजाता अ᳓व पश्यते᳓त ।  
+म᳓र्त्यो ऽय᳓म् अमृतत्व᳓म् एति त᳓स्मै गृहा᳓न् कृणुत यावत्स᳓बन्धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

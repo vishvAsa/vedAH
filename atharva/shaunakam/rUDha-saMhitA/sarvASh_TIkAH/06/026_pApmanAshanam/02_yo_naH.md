@@ -21,10 +21,10 @@ for *naḥ* in **a**⌋.
 From thee, from thee who fliest not from us, O Misery, we fly. Then at the turning of the paths let Misery fall on someone else.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॑ पाप्म॒न्न जहा॑सि॒ तमु॑ त्वा जहिमो व॒यम्।  
-प॒थामनु॑ व्या॒वर्त॑ने॒ऽन्यं पा॒प्मानु॑ पद्यताम् ॥
+यो᳓ नः पाप्मन् न᳓ ज᳓हासि त᳓म् उ त्वा जहिमो वय᳓म् ।  
+पथा᳓म् अ᳓नु व्याव᳓र्तने ऽन्यं᳓ पाप्मा᳓नु पद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

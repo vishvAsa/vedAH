@@ -22,10 +22,10 @@ give the latter.
 What time the might body lay firmly compact with tie and bond, Who gave its colour to the form, the hue wherewith it shines to-day?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्तच्छरी॑र॒मश॑यत्सं॒धया॒ संहि॑तं म॒हत्।  
-येने॒दम॒द्य रोच॑ते॒ को अ॑स्मि॒न्वर्ण॒माभ॑रत् ॥
+य᳓त् त᳓च् छ᳓रीरम् अ᳓शयत् संध᳓या सं᳓हितं मह᳓त् ।  
+ये᳓नेद᳓म् अद्य᳓ रो᳓चते को᳓ अस्मिन् व᳓र्णम् आ᳓भरत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

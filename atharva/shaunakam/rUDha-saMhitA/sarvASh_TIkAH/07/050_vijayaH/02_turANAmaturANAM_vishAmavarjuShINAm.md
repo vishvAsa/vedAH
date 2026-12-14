@@ -24,10 +24,10 @@ in spite of ill luck. For **d**, Ppp. has *antarhastyaṁ kṛtaṁ manaḥ*.
 From every side, from hale and sick, impotent to defend them- selves, May all the fortune of the folk as winnings pass into my hands.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तु॒राणा॒मतु॑राणां वि॒शामव॑र्जुषीणाम्।  
-स॒मैतु॑ वि॒श्वतो॒ भगो॑ अन्तर्ह॒स्तं कृ॒तं मम॑ ॥
+तुरा᳓णाम् अ᳓तुराणां विशा᳓म् अ᳓वर्जुषीणाम् ।  
+समै᳓तु विश्व᳓तो भ᳓गो अन्तर्हस्तं᳓ कृतं᳓ म᳓म ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,10 +20,10 @@ of 80. 3. For the parallels etc., see under that verse.
 Night of New Moon! ne'er hath been born another than thou embracing all these forms and natures, May we have what we longed for when we brought thee obla- tions: may we be the lords of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अमा॑वास्ये॒ न त्वदे॒तान्य॒न्यो विश्वा॑ रू॒पाणि॑ परि॒भूर्ज॑जान।  
-यत्का॑मास्ते जुहु॒मस्तन्नो॑ अस्तु व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+अ᳓मावास्ये न᳓ त्व᳓द् एता᳓न्य् अन्यो᳓ वि᳓श्वा रूपा᳓णि परिभू᳓र् जजान ।  
+य᳓त्कामास् ते जुहुम᳓स् त᳓न् नो अस्तु वयं᳓ स्याम प᳓तयो रयिणा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

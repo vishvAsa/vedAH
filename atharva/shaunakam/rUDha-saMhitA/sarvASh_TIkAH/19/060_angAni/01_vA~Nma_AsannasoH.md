@@ -34,10 +34,10 @@ the translation.
 May I have voice in my mouth, breath in my nostrils, sight in mine eyes, hearing in mine ears, hair that hath not turned gray, teeth free from yellowness, and much strength in mine arms.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाङ्म॑ आ॒सन्न॒सोः प्रा॒णश्चक्षु॑र॒क्ष्णोः श्रोत्रं॒ कर्ण॑योः।  
-अप॑लिताः॒ केशा॒ अशो॑णा॒ दन्ता॑ ब॒हु बा॒ह्वोर्बल॑म् ॥
+वा᳓ङ् म आस᳓न् नसोः᳓ प्राण᳓श् च᳓क्षुर् अक्ष्णोः᳓ श्रो᳓त्रं क᳓र्णयोः ।  
+अ᳓पलिताः के᳓शा अ᳓शोणा द᳓न्ता बहु᳓ बाह्वो᳓र् ब᳓लम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

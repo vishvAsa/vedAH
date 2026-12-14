@@ -21,10 +21,10 @@ supports the change, reading *vimanyako manyuśamano ‘stu me;* it has
 For stranger and for friend alike this Darbha-grass removeth wrath. Soother of Anger is it called because it calms the angry man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं द॒र्भो विम॑न्युकः॒ स्वाय॒ चार॑णाय च।  
-म॒न्योर्वि॑मन्युकस्या॒यं म॑न्यु॒शम॑न उच्यते ॥
+अयं᳓ दर्भो᳓ वि᳓मन्युकः स्वा᳓य चा᳓रणाय च ।  
+मन्यो᳓र् विमन्युकस्यायं᳓ मन्युश᳓मन उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

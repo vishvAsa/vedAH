@@ -27,10 +27,10 @@ were in question.
 A mighty rampart built of sand hath circled and encompassed you: Be still, and quietly take rest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ वः॒ सिक॑तावती ध॒नूर्बृ॑ह॒त्य॑क्रमीत्।  
-तिष्ठ॑ते॒लय॑ता॒ सु क॑म् ॥
+प᳓रि वः सि᳓कतावती धनू᳓र् बृहत्य् अ᳙क्रमीत् ।  
+ति᳓ष्ठतेल᳓यता सु᳓ कम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

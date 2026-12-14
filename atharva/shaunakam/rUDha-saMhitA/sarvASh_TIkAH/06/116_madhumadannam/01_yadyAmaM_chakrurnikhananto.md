@@ -27,10 +27,10 @@ metrical irregularities are ignored by the Anukr.
 The wealth which husbandmen aforetime, digging, like men who find their food with knowledge, buried, This to the King, Vivasvan's son, I offer, Sweet be our food and fit for sacrificing!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्या॒मं च॒क्रुर्नि॒खन॑न्तो॒ अग्रे॒ कार्षी॑वणा अन्न॒विदो॒ न वि॒द्यया॑।  
-वै॑वस्व॒ते राज॑नि॒ तज्जु॑हो॒म्यथ॑ य॒ज्ञियं॒ मधु॑मदस्तु॒ नोऽन्न॑म् ॥
+य᳓द् याम᳓म् चक्रु᳓र् निख᳓नन्तो अ᳓ग्रे का᳓र्षीवणा अन्नवि᳓दो न᳓ विद्य᳓या ।  
+वैवस्वते᳓ रा᳓जनि त᳓ज् जुहोम्य् अ᳓थ यज्ञि᳓यं म᳓धुमद् अस्तु नो᳓ ऽन्नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

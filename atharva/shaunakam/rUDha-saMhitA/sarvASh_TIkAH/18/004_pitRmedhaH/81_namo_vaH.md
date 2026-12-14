@@ -17,9 +17,9 @@ to your sap.
 Hail, Fathers, to your energy! Hail, Fathers, to your sap!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ वः पितरऊ॒र्जे नमो॑ वः पितरो॒ रसा॑य ॥
+न᳓मो वः पितर ऊर्जे᳓ न᳓मो वः पितरो र᳓साय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

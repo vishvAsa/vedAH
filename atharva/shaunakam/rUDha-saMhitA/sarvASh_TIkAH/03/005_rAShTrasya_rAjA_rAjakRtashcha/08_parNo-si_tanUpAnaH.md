@@ -23,10 +23,10 @@ Anukr. says: *triṅśannimittāḥ ṣaḍṛceṣu* (mss. *-ḍarc-*) *kāryā
 Thou, Parna, art my body's guard, man kin my birth to me a man. With splendour of the circling year I bind thee on me, Amulet!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒र्णोऽसि॑ तनू॒पानः॒ सयो॑निर्वी॒रो वी॒रेण॒ मया॑।  
-सं॑वत्स॒रस्य॒ तेज॑सा॒ तेन॑ बध्नामि त्वा मणे ॥
+पर्णो᳓ ऽसि तनूपा᳓नः स᳓योनिर् वीरो᳓ वीरे᳓ण म᳓या ।  
+संवत्सर᳓स्य ते᳓जसा ते᳓न बध्नामि त्वा मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

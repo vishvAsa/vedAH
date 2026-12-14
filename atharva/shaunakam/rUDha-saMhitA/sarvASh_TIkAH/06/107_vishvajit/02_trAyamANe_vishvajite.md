@@ -19,10 +19,10 @@ Ppp. has *sarvavide* instead of *viśvajite*. The comm. prefixes
 To Visvajit entrust me, Trayamana. O Visvajit, guard all our men, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्राय॑माणे विश्व॒जिते॑ मा॒ परि॑ देहि।  
-विश्व॑जिद्द्वि॒पाच्च॒ सर्वं॑ नो॒ रक्ष॒ चतु॑ष्पा॒द्यच्च॑ नः॒ स्वम् ॥
+त्रा᳓यमाणे विश्वजि᳓ते मा प᳓रि देहि ।  
+वि᳓श्वजिद् द्विपा᳓च् च स᳓र्वं नो र᳓क्ष च᳓तुष्पाड् य᳓च् च नः स्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

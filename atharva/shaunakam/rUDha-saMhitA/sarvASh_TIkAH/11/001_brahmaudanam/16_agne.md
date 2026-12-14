@@ -24,10 +24,10 @@ the fire: so Kāuś. 61. 31; also 2. 7.
 Agni, on thee the sacrificial caldron hath mounted: shining,. fiercely flaming, heat it. May hottest flames, divine, sprung from the Rishis, gathering, with the Seasons, heat this portion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ च॒रुर्य॒ज्ञिय॒स्त्वाध्य॑रुक्ष॒च्छुचि॒स्तपि॑ष्ठ॒स्तप॑सा तपैनम्।  
-आ॑र्षे॒या दै॒वा अ॑भिसं॒गत्य॑ भा॒गमिमं तपि॑ष्ठा ऋ॒तुभि॑स्तपन्तु ॥
+अ᳓ग्ने चरु᳓र् यज्ञि᳓यस् त्वा᳓ध्य् अरुक्षच् छु᳓चिस् त᳓पिष्ठस् त᳓पसा तपैनम् ।  
+आर्षेया᳓ दैवा᳓ अभिसंग᳓त्य भाग᳓म् ए᳓मं᳓ त᳓पिष्ठा ऋतु᳓भिस् तपन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

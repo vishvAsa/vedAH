@@ -20,9 +20,9 @@ v. 28. 5, 9.⌋
 Tin is its ashes, gold its colour, the blue lotus flower its scent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रपु॒ भस्म॒ हरि॑तं॒ वर्णः॒ पुष्क॑रमस्य ग॒न्धः ॥
+त्र᳓पु भ᳓स्म ह᳓रितं व᳓र्णः पु᳓ष्करम् अस्य गन्धः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>

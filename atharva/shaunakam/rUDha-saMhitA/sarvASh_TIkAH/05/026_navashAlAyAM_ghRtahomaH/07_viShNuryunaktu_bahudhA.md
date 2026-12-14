@@ -18,9 +18,9 @@ Ppp. again gives *sayujas sv-*.
 Let Vishnu in this rite in varied manner--All hail! use well- yoked steeds, his fervours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्णु॑र्युनक्तु बहु॒धा तपां॑स्य॒स्मिन्य॒ज्ञे सु॒युजः॒ स्वाहा॑ ॥
+वि᳓ष्णुर् युनक्तु बहुधा᳓ त᳓पांस्य् अस्मि᳓न् यज्ञे᳓ सुयु᳓जः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

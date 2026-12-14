@@ -20,10 +20,10 @@ with i. 34. 2 **c, d**.
 Away Lfrom mother and from sire I drive thee hither with a whip, That thou mayst be at my command and yield to every wish of mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आजा॑मि॒ त्वाज॑न्या॒ परि॑ मा॒तुरथो॑ पि॒तुः।  
-यथा॒ मम॒ क्रता॒वसो॒ मम॑ चि॒त्तमु॒पाय॑सि ॥
+आ᳓जामि त्वा᳓जन्या प᳓रि मातु᳓र् अ᳓थो पितुः᳓ ।  
+य᳓था म᳓म क्र᳓ताव् अ᳓सो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

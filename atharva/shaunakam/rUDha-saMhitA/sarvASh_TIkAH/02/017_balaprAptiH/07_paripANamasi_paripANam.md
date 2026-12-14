@@ -21,9 +21,9 @@ Here ends also the third *prapāṭhaka.*
 Shield art thou, shield me well. All hail
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑रि॒पाण॑मसि परि॒पाणं॑ मे दाः॒ स्वाहा॑ ॥
+परिपा᳓णम् असि परिपा᳓णं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

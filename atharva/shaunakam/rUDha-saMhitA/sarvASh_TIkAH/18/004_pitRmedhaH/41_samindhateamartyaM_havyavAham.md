@@ -28,10 +28,10 @@ sūtras immediately following 86. 18.⌋
 Lover of butter, deathless, him, Oblation-bearer, they inflame. He knoweth well the treasured stores gone to the Fathers, far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑न्धते॒अम॑र्त्यं हव्य॒वाहं॑ घृत॒प्रिय॑म्।  
-स वे॑द॒ निहि॑तान्नि॒धीन्पि॒तॄन्प॑रा॒वतो॑ग॒तान् ॥
+स᳓म् इन्धते अ᳓मर्त्यं हव्यवा᳓हं घृतप्रि᳓यम् ।  
+स᳓ वेद नि᳓हितान् निधी᳓न् पितॄ᳓न् पराव᳓तो गता᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

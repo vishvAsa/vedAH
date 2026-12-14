@@ -21,10 +21,10 @@ te*.*
 I send thee back thy vital breath; I drive Consumption far from thee, May Agni here, most excellent, sustain our life on every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॑ प्रा॒णं सु॑वामसि॒ परा॒ यक्ष्मं॑ सुवामि ते।  
-आयु॑र्नो वि॒श्वतो॑ दधद॒यम॒ग्निर्वरे॑ण्यः ॥
+आ᳓ ते प्राणं᳓ सुवामसि प᳓रा य᳓क्ष्मं सुवामि ते ।  
+आ᳓युर् नो विश्व᳓तो दधद् अय᳓म् अग्नि᳓र् व᳓रेण्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

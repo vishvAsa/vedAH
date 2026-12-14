@@ -27,11 +27,11 @@ the_refrain, see notes to vs. 6.⌋
 Rise up, O Surya, rise thou up; with strength and splendour rise on me. Make me the favourite of all, of those I see and do not see. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदि॒ह्युदि॑हिसूर्य॒ वर्च॑सा मा॒भ्युदि॑हि।  
-यांश्च॒ पश्या॑मि॒ यांश्च॒ न तेषु॑ मा सुम॒तिंकृ॑धि॒ तवेद्वि॑ष्णो बहु॒धा वी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैःसु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+उ᳓द् इह्य् उ᳓द् इहि सूर्य व᳓र्चसा माभ्यु᳓दिहि ।  
+आं᳓श् च प᳓श्यामि यां᳓श् च न᳓ ते᳓षु मा सुमतिं᳓ कृधि त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙नि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

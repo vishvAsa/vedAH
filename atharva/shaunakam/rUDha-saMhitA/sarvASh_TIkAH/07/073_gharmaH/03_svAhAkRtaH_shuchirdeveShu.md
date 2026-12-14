@@ -22,10 +22,10 @@ called *upayamana;* the "Gandharva" is either the sun or the fire.
 Pure with the Gods is sacrifice with cry of Hail! That is the Asvins' cup whence Gods are wont to drink. Yea, the Immortal Ones accept it, one and all, and come to kiss that cup with the Gandharva's mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वाहा॑कृतः॒ शुचि॑र्दे॒वेषु॑ य॒ज्ञो यो अ॒श्विनो॑श्चम॒सो दे॑व॒पानः॑।  
-तमु॒ विश्वे॑ अ॒मृता॑सो जुषा॒णा ग॑न्ध॒र्वस्य॒ प्रत्या॒स्ना रि॑हन्ति ॥
+स्वा᳓हाकृतः शु᳓चिर् देवे᳓षु यज्ञो᳓ यो᳓ अश्वि᳓नोश् चमसो᳓ देवपा᳓नः ।  
+त᳓म् उ वि᳓श्वे अमृ᳓तासो जुषाणा᳓ गन्धर्व᳓स्य प्र᳓त्य् आस्ना᳓ रिहन्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -16,9 +16,9 @@ title = "१० त्रयोदशर्चेभ्यः स्वाहा
 Hail to the thirteen-versed
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्र॑योदश॒र्चेभ्यः॒ स्वाहा॑ ॥
+त्रयोदशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

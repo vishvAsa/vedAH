@@ -21,10 +21,10 @@ constantly come to thee. Ppp. reads *dhartrī ca* for *bhartrī hi* in
 Whoever drinketh thee hath life: thou savest and protectest man. As nursing mother of mankind, thou takest all upon thy lap.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॒ पिब॑ति॒ जीव॑ति॒ त्राय॑से॒ पुरु॑षं॒ त्वम्।  
-भ॒र्त्री हि शश्व॑ता॒मसि॒ जना॑नां च॒ न्यञ्च॑नी ॥
+य᳓स् त्वा पि᳓बति जी᳓वति त्रा᳓यसे पु᳓रुषं त्व᳓म् ।  
+भर्त्री᳓ हि᳓ श᳓श्वताम् अ᳓सि ज᳓नानां च न्य᳓ञ्चनी ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

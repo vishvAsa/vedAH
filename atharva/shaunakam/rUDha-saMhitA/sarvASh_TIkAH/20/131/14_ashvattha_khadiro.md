@@ -8,9 +8,9 @@ title = "१४ अश्वत्थ खदिरो"
 Asvattha, Dhava, Khadira,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्व॑त्थ॒ खदि॑रो ध॒वः ॥
+अ᳓श्वत्थ ख᳓दिरो धवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ in the first half-verse, thus counting 35 syllables.
 Worship to him when he is turning westward, to him when set- ting, and when set be worship! To him far-shining, him the self-refulgent, to him the Sovran Lord and King be glory!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑स्तंय॒ते नमो॑ऽस्तमेष्य॒ते नमो॑ऽस्तमिताय॒ नमः॑।  
-वि॒राजे॒ नमः॑ स्व॒राजे॒ नमः॑ स॒म्राजे॒नमः॑ ॥
+अस्तंयते᳓ न᳓मो ऽस्तमेष्यते᳓ न᳓मो ऽस्तमिताय न᳓मः ।  
+विरा᳓जे न᳓मः स्वरा᳓जे न᳓मः सम्रा᳓जे न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ Ppp. In **b**, the comm. reads *vratatapas* for *bráhma tápas*.
 From Kala sprang the Waters, sprang the regions, Brahma, Holy Fire. The Sun ascends by Kala, and in Kala sinks again to rest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लादापः॒ सम॑भवन्का॒लाद्ब्रह्म॒ तपो॒ दिशः॑।  
-का॒लेनोदे॑ति॒ सूर्यः॑ का॒ले नि वि॑शते॒ पुनः॑ ॥
+काला᳓द् आ᳓पः स᳓म् अभवन् काला᳓द् ब्र᳓ह्म त᳓पो दि᳓शः ।  
+काले᳓नो᳓द् एति सू᳓र्यः काले᳓ नि᳓ विशते पु᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ three words of **d** singular⌋.
 Gain, acquisition, and success, fulness, complete prosperity. Great gain and wealth, are laid, concealed and treasured, in the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-राद्धिः॒ प्राप्तिः॒ समा॑प्ति॒र्व्या᳡प्ति॒र्मह॑ एध॒तुः।  
-अत्या॑प्ति॒रुच्छि॑ष्टे॒ भूति॒श्चाहि॑ता॒ निहि॑ता हि॒ता ॥
+रा᳓द्धिः प्रा᳓प्तिः स᳓माप्तिर् व्या᳙प्तिर् म᳓ह एधतुः᳓ ।  
+अ᳓त्याप्तिर् उ᳓च्छिष्टे भू᳓तिश् चा᳓हिता नि᳓हिता हिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

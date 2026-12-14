@@ -21,10 +21,10 @@ now.'
 As the Calf both his parents so thou joinest both the distant bounds, Surely the Gods up yonder knew this sacred mystery long ago.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒भावन्तौ॒ सम॑र्षसि व॒त्सः सं॑मा॒तरा॑विव।  
-न॒न्वे॒३॒॑तदि॒तः पु॒रा ब्रह्म॑ दे॒वा अ॒मी वि॑दुः ॥
+उभा᳓व् अ᳓न्तौ स᳓म् अर्षसि वत्सः᳓ संमात᳓राव् इव ।  
+नन्व् ए᳙३त᳓द् इतः᳓ पुरा᳓ ब्र᳓ह्म देवा᳓ अमी᳓ विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

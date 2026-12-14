@@ -21,11 +21,11 @@ and puts it in 4, after all the rest.
 These Goddesses, four regions of the heavens, on whom the Sun looks kindly, wives of Vata-- From family sickness, kinsmen's curse, Destruction, from Druh, from Varuna's noose I thus release thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा या दे॒वीः प्र॒दिश॒श्चत॑स्रो॒ वात॑पत्नीर॒भि सूर्यो॑ वि॒चष्टे॑।  
-ए॒वाहं त्वां क्षे॑त्रि॒यान्निरृ॑त्या जामिशं॒साद्द्रु॒हो मु॑ञ्चामि॒ वरु॑णस्य॒ पाशा॑त्।  
-अ॑ना॒गसं॒ ब्रह्म॑णा त्वा कृणोमि शि॒वे ते॒ द्यावा॑पृथि॒वी उ॒भे स्ता॑म् ॥
+इमा᳓ या᳓ देवीः᳓ प्रदि᳓शश् च᳓तस्रो वा᳓तपत्नीर् अभि᳓ सू᳓र्यो विच᳓ष्टे ।  
+एवा᳓हं᳓ त्वां᳓ क्षेत्रिया᳓न् नि᳓रृत्या जामिशंसा᳓द् द्रुहो᳓ मुञ्चामि व᳓रुणस्य पा᳓शात् ।  
+अनाग᳓सं ब्र᳓ह्मणा त्वा कृनोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

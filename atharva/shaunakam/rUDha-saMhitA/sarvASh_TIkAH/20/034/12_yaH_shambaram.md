@@ -8,10 +8,10 @@ title = "१२ यः शम्बरम्"
 Who drank the juice poured at the seas of Order, subduing Sambara by superior prowess, Who hoarded food within the mountain's hollow wherein he grew in strength, He, men, is Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः श॑म्ब॑रं प॒र्यत॑र॒त्कसी॑भि॒र्योऽचा॑रुका॒स्नापि॑बत्सु॒तस्य॑।  
-अ॒न्तर्गि॒रौ यज॑मानं ब॒हुं जनं॒ यस्मि॒न्नामू॑र्छ॒त्स ज॑नास॒ इन्द्रः॑ ॥
+यः᳓ शम्भरं पर्य᳓तरत् क᳓सीभिर् यो᳓ ऽचारुकास्ना᳓पिबत् सुत᳓स्य ।  
+अन्त᳓र् गिरौ᳓ य᳓जमानं बहुं᳓ ज᳓नं य᳓स्मिन्न् आ᳓मूर्छत् स᳓ जनास इ᳓न्द्रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ Ppp. reads in **b** *ropaṇā saha*. Some of our mss. (P.M.O.p.m.) read
 Consumptions with their Colic pains which make thy limbs insensible I have evoked the poison-taint of all Consumptions out of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अङ्गा॑नि म॒दय॑न्ति॒ यक्ष्मा॑सो रोप॒णास्तव॑।  
-यक्ष्मा॑णां॒ सर्वे॑षां वि॒षं निर॑वोचम॒हं त्वत् ॥
+ये᳓ अ᳓ङ्गानि मद᳓यन्ति य᳓क्ष्मासो रोपणा᳓स् त᳓व ।  
+य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓र् अवोचम् अहं᳓ त्व᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

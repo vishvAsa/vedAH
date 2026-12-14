@@ -21,10 +21,10 @@ propitious to all this field (*kṣétra*); be propitious to us here.
 शि॒वास्मै सर्व॑स्मै॒ क्षेत्रा॑य शि॒वा न॑ इ॒हैधि॑ ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वा भ॑व॒ पुरु॑षेभ्यो॒ गोभ्यो॒ अश्वे॑भ्यः शि॒वा।  
-शि॒वास्मै सर्व॑स्मै॒ क्षेत्रा॑य शि॒वा न॑ इ॒हैधि॑ ॥
+शिवा᳓ भव पु᳓रुषेभ्यो गो᳓भ्यो अ᳓श्वेभ्यः शिवा᳓ ।  
+शिवा᳓स्मै᳓ स᳓र्वस्मै क्षे᳓त्राय शिवा᳓ न इहै᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

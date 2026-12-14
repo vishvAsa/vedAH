@@ -30,10 +30,10 @@ serpents, cf. vi. 56. 1, where they are called "god-people."⌋
 Ye Gods who dwell within this eastward region, entitled Weapons, Agni forms your arrows. Be kind and gracious unto us and bless us. To you be reverence, to you be welcome!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्यां स्थ प्राच्यां॑ दि॒शि हे॒तयो॒ नाम॑ दे॒वास्तेषां॑ वो अ॒ग्निरि॑षवः।  
-ते नो॑ मृडत॒ ते नो ऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ॥
+ये᳙३ ऽस्यां᳓ स्थ᳓ प्रा᳓च्यां दिशि᳓ हेत᳓यो ना᳓म देवा᳓स् ते᳓षां वो अग्नि᳓र् इषवः ।  
+ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

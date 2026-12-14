@@ -14,9 +14,9 @@ etc. etc.
 Day and Night are his running attendants, Mind, etc., as above.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अह॑श्च॒ रात्री॑च परिष्क॒न्दौ मनो॑ विप॒थम्।
+अ᳓हश् च रा᳓त्री च परिष्कन्दौ᳓ म᳓नो विपथ᳓म् ।
 </details>
 
 <details><summary>पदपाठः</summary>

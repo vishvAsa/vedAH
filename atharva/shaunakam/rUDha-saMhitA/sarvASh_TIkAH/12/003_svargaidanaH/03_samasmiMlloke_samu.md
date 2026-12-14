@@ -22,10 +22,10 @@ upon their offspring (*apatya*).
 Together in this world, in God-ward pathway, together be ye in the realms of Yama. Invite, made pure with means of purifying, whatever seed of yours hath been developed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सम॑स्मिंल्लो॒के समु॑ देव॒याने॒ सं स्मा॑ स॒मेतं॑ यम॒राज्ये॑षु।  
-पू॒तौ प॒वित्रै॒रुप॒ तद्ध्व॑येथां॒ यद्य॒द्रेतो॒ अधि॑ वां संब॒भूव॑ ॥
+स᳓म् अस्मिंल् लोके᳓ स᳓म् उ देवया᳓ने सं᳓ स्मा समे᳓तं यमरा᳓ज्येषु ।  
+पूतौ᳓ पवि᳓त्रैर् उ᳓प त᳓द् ध्वयेथां य᳓द्यद् रे᳓तो अ᳓धि वां संबभू᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

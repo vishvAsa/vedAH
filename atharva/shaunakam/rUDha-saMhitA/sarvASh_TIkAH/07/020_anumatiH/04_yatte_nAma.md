@@ -22,10 +22,10 @@ is superfluous.⌋
 Thy name is easy to invoke, good leader! approved, Anumati and rich in bounty. Source of all bonds! fill up therewith our worship, and, Blest One! grant us wealth with goodly heroes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ नाम॑ सु॒हवं॑ सुप्रणी॒तेऽनु॑मते॒ अनु॑मतं सु॒दानु॑।  
-तेना॑ नो य॒ज्ञं पि॑पृहि विश्ववारे र॒यिं नो॑ धेहि सुभगे सु॒वीर॑म् ॥
+य᳓त् ते ना᳓म सुह᳓वं सुप्रणीते᳓ ऽनुमते अ᳓नुमतं सुदा᳓नु ।  
+ते᳓ना नो यज्ञं᳓ पिपृहि विश्ववारे रयिं᳓ नो धेहि सुभगे सुवी᳓रम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -33,10 +33,10 @@ tasmāi.* The comm. ⌊quoting Yaska⌋ declares *śunāsīrāu* to be Vāyu and
 Happily let the shares turn up the ploughland, the ploughers happily follow the oxen. Pleased with our sacrifice, Suna and Sira! make the plants bring this man abundant produce.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒नं सु॑फा॒ला वि तु॑दन्तु॒ भूमिं॑ शु॒नं की॒नाशा॒ अनु॑ यन्तु वा॒हान्।  
-शुना॑सीरा ह॒विषा॒ तोश॑माना सुपिप्प॒ला ओष॑धीः कर्तम॒स्मै ॥
+शुनं᳓ सुफाला᳓ वि᳓ तुदन्तु भू᳓मिं शुनं᳓ कीना᳓शा अ᳓नु यन्तु वाहा᳓न् ।  
+शु᳓नासीरा हवि᳓षा तो᳓शमाना सुपिप्पला᳓ ओ᳓षधीः कर्तम् अस्मै᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

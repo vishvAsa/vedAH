@@ -33,10 +33,10 @@ order (12 + 11:? + 11), except in **c** (*tád ít sárve?*).⌋
 Famed be the Elephant's strength, the lofty glory, which out of Aditi's body took existence! They all have given me this for my possession, even all the Gods and Aditi accordant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॑स्तिवर्च॒सं प्र॑थतां बृ॒हद्यशो॒ अदि॑त्या॒ यत्त॒न्वः॑ संब॒भूव॑।  
-तत्स॑र्वे॒ सम॑दु॒र्मह्य॑मे॒तद्विश्वे॑ दे॒वा अदि॑तिः स॒जोषाः॑ ॥
+हस्तिवर्चसं᳓ प्रथतां बृह᳓द् य᳓शो अ᳓दित्या य᳓त् तन्वः᳙ संबभू᳓व ।  
+त᳓त् सर्वे स᳓म् अदुर् म᳓ह्यम् एत᳓द् वि᳓श्वे देवा᳓ अ᳓दितिः सजो᳓षाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -24,10 +24,10 @@ overslaugher—see comm. to vs. 3 **a**⌋. Ppp. reads *prajā nas* at end of
 Let not this one, O Agni, wound the highest of these: preserve thou him from utter ruin. Knowing the way do thou untie the nooses of the she-fiend: let all the Gods approve thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा ज्ये॒ष्ठं व॑धीद॒यम॑ग्न ए॒षां मू॑ल॒बर्ह॑णा॒त्परि॑ पाह्येनम्।  
-स ग्राह्याः॒ पाशा॒न्वि चृ॑त प्रजा॒नन्तुभ्यं॑ दे॒वा अनु॑ जानन्तु॒ विश्वे॑ ॥
+मा᳓ ज्येष्ठं᳓ वधीद् अय᳓म् अग्न एषा᳓म् मूलब᳓र्हणात् प᳓रि पाह्य् एनम् ।  
+स᳓ ग्रा᳓ह्याः पा᳓शान् वि᳓ चृत प्रजान᳓न् तु᳓भ्यं देवा᳓ अ᳓नु जानन्तु वि᳓श्वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

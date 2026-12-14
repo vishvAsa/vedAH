@@ -40,10 +40,10 @@ minor applications. ⌊Verses 61 and 62 are translated by Hillebrandt,
 Vivasvan make us free from fear and peril, good rescuer, quick- pouring, bounteous giver! Many in number be these present heroes! Increase of wealth be mine in kine and horses!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒वस्वा॑न्नो॒अभ॑यं कृणोतु॒ यः सु॒त्रामा॑ जी॒रदा॑नुः सु॒दानुः॑।  
-इ॒हेमे वी॒रा ब॒हवो॑भवन्तु॒ गोम॒दश्व॑व॒न्मय्य॑स्तु पु॒ष्टम् ॥
+विव᳓स्वान् नो अ᳓भयं कृणोतु यः᳓ सुत्रा᳓मा जीर᳓दानुः सुदा᳓नुः ।  
+इहे᳓मे᳓ वीरा᳓ बह᳓वो भवन्तु गो᳓मद् अ᳓श्ववन् म᳓य्य् अस्तु पुष्ट᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

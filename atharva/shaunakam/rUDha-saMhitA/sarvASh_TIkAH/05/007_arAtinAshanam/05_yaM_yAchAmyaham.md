@@ -19,10 +19,10 @@ below. ⌊See Bloomfield, AJP. xvii. 412; Oldenberg, ZDMG. l. 448.⌋
 The portion that I crave with speech intelligent and full of power, May faith, presented with the gift of tawny Soma, find to-day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं याचा॑म्य॒हं वा॒चा सर॑स्वत्या मनो॒युजा॑।  
-श्र॒द्धा तम॒द्य वि॑न्दतु द॒त्ता सोमे॑न ब॒भ्रुणा॑ ॥
+यं᳓ या᳓चाम्य् अहं᳓ वाचा᳓ स᳓रस्वत्या मनोयु᳓जा ।  
+श्रद्धा᳓ त᳓म् अद्य᳓ विन्दतु दत्ता᳓ सो᳓मेन बभ्रु᳓णा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

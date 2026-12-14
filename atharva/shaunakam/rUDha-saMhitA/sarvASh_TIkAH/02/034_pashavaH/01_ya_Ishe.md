@@ -38,10 +38,10 @@ dvipadaḥ!*⌋
 May this, of all the beasts that Pasupati rules, Lord of animals,. quadruped and biped, Come, purchased, to the sacrificial portion. May growth of wealth attend the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ईशे॑ पशु॒पतिः॑ पशू॒नां चतु॑ष्पदामु॒त यो द्वि॒पदा॑म्।  
-निष्क्री॑तः॒ स य॒ज्ञियं॑ भा॒गमे॑तु रा॒यस्पोषा॒ यज॑मानं सचन्ताम् ॥
+य᳓ ई᳓शे पशुप᳓तिः पशूना᳓म् च᳓तुष्पदाम् उत᳓ यो᳓ द्विप᳓दाम् ।  
+नि᳓ष्क्रीतः स᳓ यज्ञि᳓यं भाग᳓म् एतु राय᳓स् पो᳓षा य᳓जमानं सचन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

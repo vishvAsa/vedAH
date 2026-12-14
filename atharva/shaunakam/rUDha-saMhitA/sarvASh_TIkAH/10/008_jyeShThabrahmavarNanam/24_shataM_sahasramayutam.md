@@ -22,10 +22,10 @@ possible, by violence, to count only 44 syllables in the verse.
 A hundred, thousand, myriad, yea a hundred million stores of wealth that passes count are laid in him. This wealth they kill as he looks on, and now this God shines bright therefrom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं स॒हस्र॑म॒युतं॒ न्य᳡र्बुदमसंख्ये॒यं स्वम॑स्मि॒न्निवि॑ष्टम्।  
-तद॑स्य घ्नन्त्यभि॒पश्य॑त ए॒व तस्मा॑द्दे॒वो रो॑चत ए॒ष ए॒तत् ॥
+शतं᳓ सह᳓स्रम् अयु᳓तं न्य᳙र्बुदम् असंख्येयं᳓ स्व᳓म् अस्मिन् नि᳓विष्टम् ।  
+त᳓द् अस्य घ्नन्त्य् अभिप᳓श्यत एव᳓ त᳓स्माद् देवो᳓ रोचत् एष᳓ एत᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

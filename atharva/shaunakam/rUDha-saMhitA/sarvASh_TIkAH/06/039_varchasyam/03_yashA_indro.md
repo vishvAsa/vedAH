@@ -19,10 +19,10 @@ Ppp. combines *yaśā ’gnir* in **a**. This verse is repeated below, as
 Indra was glorious at his birth; Agni, Soma were born renowned. And glorious am I, the most illustrious of all that is.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒शा इन्द्रो॑ य॒शा अ॒ग्निर्य॒शाः सोमो॑ अजायत।  
-य॒शा विश्व॑स्य भू॒त्स्या॒हम॑स्मि य॒शस्त॑मः ॥
+यशा᳓ इ᳓न्द्रो यशा᳓ अग्नि᳓र् यशाः᳓ सो᳓मो अजायत ।  
+यशा᳓ वि᳓श्वस्य भूत᳓स्य अह᳓म् अस्मि यश᳓स्तमः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

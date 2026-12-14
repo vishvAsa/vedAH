@@ -8,10 +8,10 @@ title = "११ महानग्नी महानग्नम्"
 Arnica post currentem amatorem currit: Has ejus boves custodi tu. Me futue: coctam oryzam ede.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑हान॒ग्नी म॑हान॒ग्नं धाव॑न्त॒मनु॑ धावति।  
-इ॒मास्तद॑स्य॒ गा र॑क्ष॒ यभ॒ माम॑द्ध्यौद॒नम् ॥
+महानग्नी᳓ महानग्नं᳓ धा᳓वन्तम् अ᳓नु धावति ।  
+इमा᳓स् त᳓द् अस्य गा᳓ रक्ष य᳓भ मा᳓म् अद्ध्यौदन᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

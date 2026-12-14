@@ -23,10 +23,10 @@ regular, and it can, indeed, be read by violence into 11 syllables.
 Rise to that world, O Goat, where dwell the righteous: pass, like a Sarabha veiled, all difficult places. The Goat Panchaudana, given to a Brahman, shall with all ful- ness satisfy the giver.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अजा रो॑ह सु॒कृतां॒ यत्र॑ लो॒कः श॑र॒भो न च॒त्तोऽति॑ दु॒र्गाण्ये॑षः।  
-पञ्चौ॑दनो ब्र॒ह्मणे॑ दी॒यमा॑नः॒ स दा॒तारं॒ तृप्त्या॑ तर्पयाति ॥
+अ᳓जा᳓ रोह सुकृ᳓तां य᳓त्र लोकः᳓ शरभो᳓ न᳓ चत्तो᳓ ऽति दुर्गा᳓न्य् एषः ।  
+प᳓ञ्चौदनो ब्रह्म᳓णे दीय᳓मानः स᳓ दाता᳓रं तृ᳓प्त्या तर्पयाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

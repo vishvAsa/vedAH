@@ -32,10 +32,10 @@ vasattarā*.
 Rapidly dropping, quick to drop, more evil than the evil ones, More sapless than a dried-up bone, swifter than salt to melt away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ सु॒स्रसः॑ सु॒स्रसो॒ अस॑तीभ्यो॒ अस॑त्तराः।  
-सेहो॑रर॒सत॑रा लव॒णाद्विक्ले॑दीयसीः ॥
+आ᳓ सुस्र᳓सः सुस्र᳓सो अ᳓सतीभ्यो अ᳓सत्तराः ।  
+से᳓होर् अरस᳓तरा हवणा᳓द् वि᳓क्लेदीयसीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,9 +19,9 @@ intended. ⌊Cf. p. 805, ¶1.⌋
 Hail to the hymn of victory!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑षास॒ह्यै स्वाहा॑ ॥
+विषासह्यै᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

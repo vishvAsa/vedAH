@@ -32,10 +32,10 @@ Anukr. passes without notice the deficiency of a syllable in **b**.
 Do ye, with your most kindly forms, O Agni, waft, turned to rapid steeds whose ribs bear burthens, The sacrificer to the world of Svarga where with the Gods they banquet and are joyful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यू॒यम॑ग्नेशन्तमाभिस्त॒नूभि॑रीजा॒नम॒भि लो॒कं स्व॒र्गम्।  
-अश्वा॑ भू॒त्वा पृ॑ष्टि॒वाहो॑वहाथ॒ यत्र॑ दे॒वैः स॑ध॒मादं॒ मद॑न्ति ॥
+यूय᳓म् अग्ने शंतमाभिस् तनू᳓भिर् ईजान᳓म् अभि᳓ लोकं᳓ स्वर्ग᳓म् ।  
+अ᳓श्वा भूत्वा᳓ पृष्टिवा᳓हो वहाथ य᳓त्र देवैः᳓ सधमा᳓दं म᳓दन्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

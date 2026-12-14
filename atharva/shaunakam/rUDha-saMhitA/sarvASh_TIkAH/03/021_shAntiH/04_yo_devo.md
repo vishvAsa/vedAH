@@ -26,10 +26,10 @@ gods. In our edition, an accent-mark belonging under *ā* of *āhús* in
 The all-devouring God whom men call Kama, he whom they call the Giver and Receiver, Invincible, pervading, wise, and mighty--to all these Fires be this oblation offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो दे॒वो वि॒श्वाद्यमु॒ काम॑मा॒हुर्यं दा॒तारं॑ प्रतिगृ॒ह्णन्त॑मा॒हुः।  
-यो धीरः॑ श॒क्रः प॑रि॒भूरदा॑भ्य॒स्तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+यो᳓ देवो᳓ विश्वा᳓द् य᳓म् उ का᳓मम् आहु᳓र् यं᳓ दाता᳓रं प्रतिगृह्ण᳓न्तम् आहुः᳓ ।  
+यो᳓ धी᳓रः शक्रः᳓ परिभू᳓र् अ᳓दाभ्यस् ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ like; the comm. reads instead *sāyakāt*. Ppp. has at the beginning
 From the Kimidin, for thy lord and children, Pinga shield thee well, From Sayaka, and Nagnaka, Tangalva, and Pavinasa.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पवीन॒सात्त॑ङ्ग॒ल्वा॒३॒॑ च्छाय॑कादु॒त नग्न॑कात्।  
-प्र॒जायै॒ पत्ये॑ त्वा पि॒ङ्गः परि॑ पातु किमी॒दिनः॑ ॥
+पवीनसा᳓त् तङ्गल्वा᳙३च् छा᳓यकाद् उत᳓ न᳓ग्नकात् ।  
+प्रजा᳓यै प᳓त्ये त्वा पिङ्गः᳓ प᳓रि पातु किमीदि᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

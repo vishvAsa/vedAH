@@ -19,10 +19,10 @@ Ppp. reads in **c** *tejas* for *ojas*, and in **d** *tat* for *tam*.
 A stern and all-victorious king, foe-queller, dear to every man-- That energy of Gods and mighty power, I bind this on thee for long life and welfare.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ती॒क्ष्णो राजा॑ विषास॒ही र॑क्षो॒हा वि॒श्वच॑र्षणिः।  
-ओजो॑ दे॒वानां॒ बल॑मु॒ग्रमे॒तत्तं ते॑ बध्नामि ज॒रसे॑ स्व॒स्तये॑ ॥
+तीक्ष्णो᳓ रा᳓जा विषासही᳓ रक्षोहा᳓ विश्व᳓चर्षणिः ।  
+ओ᳓जो देवा᳓नां ब᳓लम् उग्र᳓म् एत᳓त् तं᳓ ते बध्नामि जर᳓से स्वस्त᳓ये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

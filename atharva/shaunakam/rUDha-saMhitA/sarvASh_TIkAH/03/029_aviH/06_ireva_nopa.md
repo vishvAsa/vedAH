@@ -25,10 +25,10 @@ contraction *samudrá ’va* in **b**.
 Like a refreshing draught, like sea, the mighty flood, he faileth not. Like the two Gods whose home is one, the ram white-footed, faileth not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इरे॑व॒ नोप॑ दस्यति समु॒द्र इ॑व॒ पयो॑ म॒हत्।  
-दे॒वौ स॑वा॒सिना॑विव शिति॒पान्नोप॑ दस्यति ॥
+इ᳓रेव नो᳓प दस्यति समुद्र᳓ इव प᳓यो मह᳓त् ।  
+देवौ᳓ सवासि᳓नाव् इव शितिपा᳓न् नो᳓प दस्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

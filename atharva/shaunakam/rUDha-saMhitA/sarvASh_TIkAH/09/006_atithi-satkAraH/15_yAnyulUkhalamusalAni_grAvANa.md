@@ -18,9 +18,9 @@ The Anukr. expects us to read *yā́ni ul-*. Ppp. omits *yāni* and reads
 The pestle and mortar are really the stones of the Soma press.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यान्यु॑लूखलमुस॒लानि॒ ग्रावा॑ण ए॒व ते ॥
+या᳓न्य् उलूखलमुसला᳓नि ग्रा᳓वाण एव᳓ ते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

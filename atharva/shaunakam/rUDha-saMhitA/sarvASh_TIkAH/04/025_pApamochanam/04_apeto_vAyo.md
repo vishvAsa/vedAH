@@ -24,10 +24,10 @@ comm. takes it as accented (= *asmadīyam pāpam*).
 Hence, Vayu, Savitar drive evil action, chase Simida away, drive off the demons. Ye give us store of energy and power. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॒तो वा॑यो सवि॒ता च॑ दुष्कृ॒तमप॒ रक्षां॑सि॒ शिमि॑दां च सेधतम्।  
-सं ह्यू॒३॒॑र्जया॑ सृ॒जथः॒ सं बले॑न॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+अ᳓पेतो᳓ वायो सविता᳓ च दुष्कृत᳓म् अ᳓प र᳓क्षांसि शि᳓मिदां च सेधतम् ।  
+सं᳓ ह्य् ऊर्ज᳓या सृज᳓थः सं᳓ ब᳓लेन तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

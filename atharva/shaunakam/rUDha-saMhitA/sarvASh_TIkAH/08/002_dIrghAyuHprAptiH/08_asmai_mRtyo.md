@@ -21,10 +21,10 @@ Ppp. reads *him* for *’yam* in **b**, and combines in **d-e** *-hāyanā
 Comfort him, Death, and pity him: let him arise and pass away, Unharmed, with all his members, hearing well, with old, may he through hundred years win profit with his soul.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै मृ॑त्यो॒ अधि॑ ब्रूही॒मं द॑य॒स्वोदि॒तो॒३॒॑ऽयमे॑तु।  
-अरि॑ष्टः॒ सर्वा॑ङ्गः सु॒श्रुज्ज॒रसा॑ श॒तहा॑यन आ॒त्मना॒ भुज॑मश्नुताम् ॥
+अस्मै᳓ मृत्यो अ᳓धि ब्रूहीमं᳓ दयस्वो᳓द् इतो᳓ ऽय᳓म् एतु ।  
+अ᳓रिष्टः स᳓र्वाङ्गः सुश्रु᳓ज् जर᳓सा शत᳓हायन आत्म᳓ना भु᳓जम् अश्नुताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -29,10 +29,10 @@ vs. 67.
 Here hast thou left thy heart; O man, as sisters leave their little pet. Do thou, O earth, envelop him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असौ॒ हा इ॒ह ते॒मनः॒ ककु॑त्सलमिव जा॒मयः॑।  
-अ॒भ्ये᳡नं भूम ऊर्णुहि ॥
+अ᳓सौ हा᳓ इह᳓ ते म᳓नः क᳓कुत्सलम् इव जाम᳓यः ।  
+अभ्य् ए᳙नं भूम ऊर्णुहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

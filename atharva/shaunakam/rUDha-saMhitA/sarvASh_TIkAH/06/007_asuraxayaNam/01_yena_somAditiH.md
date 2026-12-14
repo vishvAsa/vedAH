@@ -21,10 +21,10 @@ impossible. ⌊The description as *nicṛt* belongs rather to 8. 1.⌋
 तेना॒ नोऽव॒सा ग॑हि ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ सो॒मादि॑तिः प॒था मि॒त्रा वा॒ यन्त्य॒द्रुहः॑।  
-तेना॒ नोऽव॒सा ग॑हि ॥
+ये᳓न सोमा᳓दितिः पथा᳓ मित्रा᳓ वा य᳓न्त्य् अद्रु᳓हः ।  
+ते᳓ना नो᳓ ऽवसा᳓ गहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

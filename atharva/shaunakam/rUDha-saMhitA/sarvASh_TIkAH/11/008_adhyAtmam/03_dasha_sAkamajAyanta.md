@@ -19,10 +19,10 @@ last clause.
 Ten Gods before the Gods were born together in the ancient time. Whoso may know them face to face may now pronounce the mighty word.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दश॑ सा॒कम॑जायन्त दे॒वा दे॒वेभ्यः॑ पु॒रा।  
-यो वै तान्वि॒द्यात्प्र॒त्यक्षं॒ स वा अ॒द्य म॒हद्व॑देत् ॥
+द᳓श साक᳓म् अजायन्त देवा᳓ देवे᳓भ्यः पुरा᳓ ।  
+यो᳓ वै᳓ ता᳓न् विद्या᳓त् प्रत्य᳓क्षं स᳓ वा᳓ अद्य᳓ मह᳓द् वदेत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

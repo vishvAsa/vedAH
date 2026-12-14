@@ -24,10 +24,10 @@ Jātaka, i., p. 138²⁴, and scholion; Journal of the Pāli Text Society,
 Him have the living banished from their houses: remove him to a distance from the hamlet. Yama's observant messenger was Mrityu he hath despatched men's lives unto the Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॒मं जी॒वाअ॑रुधन्गृ॒हेभ्य॒स्तं निर्व॑हत॒ परि॒ ग्रामा॑दि॒तः।  
-मृ॒त्युर्य॒मस्या॑सीद्दू॒तःप्रचे॑ता॒ असू॑न्पि॒तृभ्यो॑ गम॒यां च॑कार ॥
+अ᳓पेमं᳓ जीवा᳓ अरुधन् गृहे᳓भ्यस् तं᳓ नि᳓र् वहत प᳓रि ग्रा᳓माद् इतः᳓ ।  
+मृत्यु᳓र् यम᳓स्यासीद् दूतः᳓ प्र᳓चेता अ᳓सून् पितृ᳓भ्यो गमयां᳓ चकार ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

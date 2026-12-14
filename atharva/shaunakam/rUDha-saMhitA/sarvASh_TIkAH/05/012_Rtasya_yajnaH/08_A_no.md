@@ -34,10 +34,10 @@ May Bhāratī come swiftly to our sacrifice, and Iḍā, directing here like Man
 let the three goddesses, Sarasvatī, of good works, sit upon this comfortable sacrificial grass.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ नो॑ य॒ज्ञं भार॑ती॒ तूय॑मे॒त्विडा॑ मनु॒ष्वदि॒ह चे॒तय॑न्ती।  
-ति॒स्रो दे॒वीर्ब॒र्हिरेदं स्यो॒नं सर॑स्वतीः॒ स्वप॑सः सदन्ताम् ॥
+आ᳓ नो यज्ञं᳓ भा᳓रती तू᳓यम् एत्व् इ᳓डा मनुष्व᳓द् इह᳓ चेत᳓यन्ती ।  
+तिस्रो᳓ देवी᳓र् बर्हि᳓र् ए᳓दं᳓ स्योनं᳓ स᳓रस्वतीः स्व᳓पसः सदन्ताम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

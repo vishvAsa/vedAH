@@ -27,10 +27,10 @@ rather 'where the burden is put,' i.e. the back; cf. Deussen, l.c., p.
 The middle of the Bullock's neck, there where the shoulder-bar is placed, Extends as far to east of him as that is settled to the west.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मध्य॑मे॒तद॑न॒डुहो॒ यत्रै॒ष वह॒ आहि॑तः।  
-ए॒ताव॑दस्य प्रा॒चीनं॒ यावा॑न्प्र॒त्यङ्स॒माहि॑तः ॥
+म᳓ध्यम् एत᳓द् अनडु᳓हो य᳓त्रैष᳓ व᳓ह आ᳓हितः ।  
+एता᳓वद् अस्य प्राची᳓नं या᳓वान् प्रत्य᳓ङ् समा᳓हितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

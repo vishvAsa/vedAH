@@ -31,10 +31,10 @@ in **c** is lost.
 Sing, Atharvana, at eve, sing loudly, bring a splendid present: hymn God Savitar with praises.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दो॒षो गा॑य बृ॒हद्गा॑य द्यु॒मद्धे॑ह्याथ॑र्वण।  
-स्तु॒हि दे॒वं स॑वि॒तार॑म् ॥
+दोषो᳓ गाय बृह᳓द् गाय द्युम᳓द् धेहि ।  
+आ᳓थर्वण स्तुहि᳓ देवं᳓ सविता᳓रम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

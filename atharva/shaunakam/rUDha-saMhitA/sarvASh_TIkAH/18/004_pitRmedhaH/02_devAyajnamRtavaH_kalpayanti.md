@@ -25,10 +25,10 @@ takes no notice of this.
 The Seasons, Deities, form and order Worship, butter, cake, ladles, sacrificial weapons. Tread thou God-travelled paths whereby the righteous, payers of sacrifices, go to Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वाय॒ज्ञमृ॒तवः॑ कल्पयन्ति ह॒विः पु॑रो॒डाशं॑ स्रु॒चो य॑ज्ञायु॒धानि॑।  
-तेभि॒र्याहि॑ प॒थिभि॑र्देव॒यानै॒र्यैरी॑जा॒नाः स्व॒र्गं य॑न्ति लो॒कम् ॥
+देवा᳓ यज्ञ᳓म् ऋत᳓वः कल्पयन्ति हविः᳓ पुरोडा᳓शं स्रुचो᳓ यज्ञायुधा᳓नि ।  
+ते᳓भिर् या᳓हि पथि᳓भिर् देवया᳓नैर् यै᳓र् ईजानाः᳓ स्वर्गं᳓ यन्ति लोक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

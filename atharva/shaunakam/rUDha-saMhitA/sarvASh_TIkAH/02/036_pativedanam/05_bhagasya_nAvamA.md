@@ -22,10 +22,9 @@ made to ascend a properly prepared boat.
 Mount up, embark on Bhaga's ship, the full, the inexhaustible, Thereon bring hitherward to us the lover whom thou fain wouldst wed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॑स्य॒ नाव॒मा रो॑ह पू॒र्णामनु॑पदस्वतीम्।  
-तयो॑प॒प्रता॑रय॒ यो व॒रः प्र॑तिका॒म्यः॑ ॥
+भ᳓गस्य ना᳓वम् आ᳓ रोह पूर्णा᳓म् अ᳓नुपदस्वतीम् । त᳓योपप्र᳓तारय यो᳓ वरः᳓ प्रतिकाम्यः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

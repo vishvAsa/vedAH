@@ -23,10 +23,10 @@ Anukr. strangely forbids the resolution *-bhi-as* in **a** and **b**.
 Let homage to thy ploughs be paid, our homage to the pole and yokes. So let the plague-destroying Plant remove inherited disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते॒ लाङ्ग॑लेभ्यो॒ नम॑ ईषायु॒गेभ्यः॑।  
-वी॒रुत्क्षे॑त्रिय॒नाश॒न्यप॑ क्षेत्रि॒यमु॑च्छतु ॥
+न᳓मस् ते ला᳓ङ्गलेभ्यो न᳓म ईषायुगे᳓भ्यः ।  
+वीरु᳓त् क्षेत्रियना᳓शन्य् अ᳓प क्षेत्रिय᳓म् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

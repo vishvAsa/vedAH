@@ -36,10 +36,10 @@ else "the intelligent (*cetana*) and unintelligent creation."
 He with three quarters rose to heaven here reappeared a fourth of him. Thence he strode forth on every side to all that eats not and that eats.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रि॒भिः प॒द्भिर्द्याम॑रोह॒त्पाद॑स्ये॒हाभ॑व॒त्पुनः॑।  
-तथा॒ व्य᳡क्राम॒द्विष्व॑ङ्ङशनानश॒ने अनु॑ ॥
+त्रिभिः᳓ पद्भि᳓र् द्या᳓म् अरोहत् पा᳓द् अस्येहा᳓भवत् पु᳓नः ।  
+त᳓था व्य् अ᳙क्रामद् वि᳓ष्वङ् अशनानशने᳓ अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

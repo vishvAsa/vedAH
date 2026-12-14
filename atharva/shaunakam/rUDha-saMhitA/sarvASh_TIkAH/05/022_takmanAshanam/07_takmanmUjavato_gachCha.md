@@ -20,10 +20,10 @@ gṛhāḥ; dāsīm ṛtyuccha prapharvyaṁ tāṅs takman nī ’va dhūnuhi*.
 Go, Fever, to the Mujavans, or, farther, to the Bahlikas. Seek a lascivious Sara girl and seem to shake her through and through.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तक्म॒न्मूज॑वतो गच्छ॒ बल्हि॑कान्वा परस्त॒राम्।  
-शू॒द्रामि॑च्छ प्रप॒र्व्यं॑१॒॑ तां त॑क्म॒न्वीव॑ धूनुहि ॥
+त᳓क्मन् मू᳓जवतो गछ ब᳓ल्हिकान् वा परस्तरा᳓म् ।  
+शूद्रा᳓म् इछ प्रफर्व्य᳙१ं तां᳓ तक्मन् वी᳓व धूनुहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

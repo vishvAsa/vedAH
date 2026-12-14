@@ -21,10 +21,10 @@ misreading for *kaśmala*, as equivalent to which it is here translated.
 Speak to our enemies, O Drum, discouragement and wild dismay. We bring upon our foemen fear and discord and discomfiture. Drum! drive these enemies away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विहृ॑दयं वैमन॒स्यं वदा॒मित्रे॑षु दुन्दुभे।  
-वि॑द्वे॒षं कश्म॑शं भ॒यम॒मित्रे॑षु॒ नि द॑ध्म॒स्यव॑ एनान्दुन्दुभे जहि ॥
+वि᳓हृदयं वैमनस्यं᳓ व᳓दामि᳓त्रेषु दुन्दुभे ।  
+विद्वेषं᳓ क᳓श्मशं भय᳓म् अमि᳓त्रेषु नि᳓ दध्मस्य् अ᳓व एनान् दुन्दुभे जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ te naddhān vi cṛtāmasi*.
 We loose the ties and fastenings of the house that holds all precious things, The bands of pillars and of stays, the ties of beams that form the roof.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॒मितां॑ प्रति॒मिता॒मथो॑ परि॒मिता॑मु॒त।  
-शाला॑या वि॒श्ववा॑राया न॒द्धानि॒ वि चृ॑तामसि ॥
+उपमि᳓तां प्रतिमि᳓ताम् अ᳓थो परिमि᳓ताम् उत᳓ ।  
+शा᳓लाया विश्व᳓वाराया नद्धा᳓नि वि᳓ चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

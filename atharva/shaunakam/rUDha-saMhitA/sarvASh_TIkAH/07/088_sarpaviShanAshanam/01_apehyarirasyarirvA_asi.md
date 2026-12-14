@@ -24,10 +24,10 @@ snake-venoms, see note to v. 13. 4.⌋
 Depart! thou art a foe, a foe. Poison with poison hast thou mixt, yea, verily poison hast thou mixt. Go to the serpent: strike him dead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॒ह्यरि॑र॒स्यरि॒र्वा अ॑सि वि॒षे वि॒षम॑पृक्था वि॒षमिद्वा अ॑पृक्थाः।  
-अहि॑मे॒वाभ्यपे॑हि॒ तं ज॑हि ॥
+अ᳓पेह्य् अ᳓रिर् अस्य् अ᳓रिर् वा᳓ असि विषे᳓ विष᳓म् अपृक्था विष᳓म् इ᳓द् वा᳓ अपृक्थाः ।  
+अ᳓हिम् एवा᳓भ्य᳓पेहि तं᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

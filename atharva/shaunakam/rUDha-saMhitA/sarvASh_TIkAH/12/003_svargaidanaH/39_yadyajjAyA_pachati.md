@@ -20,10 +20,10 @@ upon it. ⌊Has a second *pácati* fallen out after *jāye?*⌋
 Whate'er thy wife, away from thee, makes ready, or what, O wife, apart from thee, thy husband, Combine it all: let it be yours in common while ye produce one world with joint endeavour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्य॑ज्जा॒या पच॑ति॒ त्वत्परः॑परः॒ पति॑र्वा जाये॒ त्वत्ति॒रः।  
-सं तत्सृ॑जेथां स॒ह वां॒ तद॑स्तु संपा॒दय॑न्तौ स॒ह लो॒कमेक॑म् ॥
+य᳓द्यज् जाया᳓ प᳓चति त्व᳓त् प᳓रःपरः प᳓तिर् वा जाये त्व᳓त् तिरः᳓ ।  
+सं᳓ त᳓त् सृजेथां सह᳓ वां त᳓द् अस्तु संपाद᳓यन्तौ सह᳓ लोक᳓म् ए᳓कम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

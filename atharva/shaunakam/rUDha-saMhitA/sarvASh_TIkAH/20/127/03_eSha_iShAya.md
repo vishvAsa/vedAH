@@ -8,10 +8,10 @@ title = "०३ एष इषाय"
 A hundred chains of gold, ten wreaths, upon thee Rishi he bestowed, And thrice-a-hundred mettled steeds, ten-times-a-thousand cows he gave.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ष इ॒षाय॑ मामहे श॒तं नि॒ष्कान्दश॒ स्रजः॑।  
-त्रीणि॑ श॒तान्यर्व॑तां स॒हस्रा॒ दश॒ गोना॑म् ॥
+एष᳓ इषा᳓य मामहे शतं᳓ निष्का᳓न् द᳓श स्र᳓जः ।  
+त्री᳓णि शता᳓न्य᳓र्वतां सह᳓स्रा द᳓श गो᳓नाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

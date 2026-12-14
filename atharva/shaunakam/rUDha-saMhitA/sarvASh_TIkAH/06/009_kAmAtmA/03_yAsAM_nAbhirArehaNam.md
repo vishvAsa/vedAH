@@ -21,10 +21,9 @@ tasting.' The obscure and difficult first pāda is perhaps corrupt.
 May they whose kisses are a bond, a love-charm laid within the heart, Mothers of butter, may the cows incline that maid to love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यासां॒ नाभि॑रा॒रेह॑णं हृ॒दि सं॒वन॑नं कृ॒तम्।  
-गावो॑ घृ॒तस्य॑ मा॒तरो॒ऽमूं सं वा॑नयन्तु मे ॥
+या᳓सां ना᳓भिर् आरे᳓हणं हृदि᳓ संव᳓ननं कृत᳓म् गा᳓वो घृत᳓स्य मात᳓रो ऽमूं᳓ सं᳓ वानयन्तु मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

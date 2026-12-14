@@ -19,9 +19,9 @@ This paragraph and the one following are wanting in Ppp.
 She rose, the Garhapatya fire she entered. He who knows this becomes lord of a household, performer of domestic sacri- fices.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा गार्ह॑पत्ये॒ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓ गा᳓र्हपत्ये न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

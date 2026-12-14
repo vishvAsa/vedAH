@@ -47,10 +47,10 @@ Placing in every house seven treasures,
 May your tongue move forth to the ghee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ना॑विष्णू॒ महि॒ तद्वां॑ महि॒त्वं पा॒थो घृ॒तस्य॒ गुह्य॑स्य॒ नाम॑।  
-दमे॑दमे स॒प्त रत्ना॒ दधा॑नौ॒ प्रति॑ वां जि॒ह्वा घृ॒तमा च॑रण्यात् ॥
+अ᳓ग्नाविष्णू म᳓हि त᳓द् वां महित्व᳓म् पाथो᳓ घृत᳓स्य गु᳓ह्यस्य ना᳓म ।  
+द᳓मेदमे सप्त᳓ र᳓त्ना द᳓धानौ प्र᳓ति वां जिह्वा᳓ घृत᳓म् आ᳓ चरण्यात् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

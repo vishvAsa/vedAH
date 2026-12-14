@@ -19,10 +19,10 @@ mostly wanting in Ppp.
 We offer reverence to thee from eastward, and from north and south, From all the compass of the sky, to thee and to the firmament.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒रस्ता॑त्ते॒ नमः॑ कृण्म उत्त॒राद॑ध॒रादु॒त।  
-अ॑भीव॒र्गाद्दि॒वस्पर्य॒न्तरि॑क्षाय ते॒ नमः॑ ॥
+पुर᳓स्तात् ते न᳓मः कृण्म उत्तरा᳓द् अधरा᳓द् उत᳓ ।  
+अभीवर्गा᳓द् दिव᳓स् प᳓र्य् अन्त᳓रिक्षाय ते न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ may be that "adornest" is a slip on W's part. Cf. Henry's note, p.
 Rising, thou spreadest out thy rays, thou nourishest all shapes and forms. Thou with thy power illumest both the oceans, encompassing all spheres with thy refulgence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒द्यन्र॒श्मीना त॑नुषे॒ विश्वा॑ रु॒पाणि॑ पुष्यसि।  
-उ॒भा स॑मु॒द्रौ क्रतु॑ना॒ वि भा॑सि॒ सर्वां॑ल्लो॒कान्प॑रि॒भूर्भ्राज॑मानः ॥
+उद्य᳓न् रश्मी᳓न् आ᳓ तनुषे वि᳓श्वा रुपा᳓णि पुष्यसि ।  
+उभा᳓ समुद्रौ᳓ क्र᳓तुना वि᳓ भासि स᳓र्वांल् लोका᳓न् परिभू᳓र् भ्रा᳓जमानः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

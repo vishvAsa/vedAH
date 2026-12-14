@@ -24,10 +24,10 @@ reading *avasvan* (voc.: = *avanavan* or *pālaka*).
 We have worked for thee, we have toiled and laboured: bright Dawns have shed their light upon our worship. All that the Gods regard with love is blessed. Loud may we speak, with heroes, in assembly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अक॑र्म ते॒स्वप॑सो अभूम ऋ॒तम॑वस्रन्नु॒षसो॑ विभा॒तीः।  
-विश्वं॒ तद्भ॒द्रं यदव॑न्ति दे॒वाबृ॒हद्व॑देम वि॒दथे॑ सु॒वीराः॑ ॥
+अ᳓कर्म ते स्व᳓पसो अभूम ऋत᳓म् अवस्रन्न् उष᳓सो विभातीः᳓ ।  
+वि᳓श्वं त᳓द् भद्रं᳓ य᳓द् अ᳓वन्ति देवा᳓ बृह᳓द् वदेम विद᳓थे सुवी᳓राः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

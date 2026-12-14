@@ -31,10 +31,10 @@ uses.
 Mitra and Varuna have stood about me. Adityas, Sacirifical Posts exalt me! May Indra balm my hands with strength and splendour. A long, long life may Savitar vouchsafe me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्रावरु॑णा॒परि॒ माम॑धातामादि॒त्या मा॒ स्वर॑वो वर्धयन्तु।  
-वर्चो॑ म॒ इन्द्रो॒ न्य᳡नक्तु॒हस्त॑योर्ज॒रद॑ष्टिं मा सवि॒ता कृ॑णोतु ॥
+मित्रा᳓व᳓रुणा प᳓रि मा᳓म् अधाताम् आदित्या᳓ मा स्व᳓रवो वर्धयन्तु ।  
+व᳓र्चो म इ᳓न्द्रो न्य् अ᳙नक्तु ह᳓स्तयोर् जर᳓दष्टिं मा सविता᳓ कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ enough correctly, by *sevārthaṁ samīpe vidyamānān upāsīnām vā.*
 Sagacious builders of the car, cleaver and skilful artisans,-- Make all the men on every side, Parna, obedient to my will
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये धीवा॑नो रथका॒राः क॒र्मारा॒ ये म॑नी॒षिणः॑।  
-उ॑प॒स्तीन्प॑र्ण॒ मह्यं॑ त्वं॒ सर्वा॑न्कृण्व॒भितो॒ जना॑न् ॥
+ये᳓ धी᳓वानो रथकाराः᳓ कर्मा᳓रा ये᳓ मनीषि᳓णः ।  
+उपस्ती᳓न् पर्ण म᳓ह्यं त्वं स᳓र्वान् कृण्व् अभि᳓तो ज᳓नान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

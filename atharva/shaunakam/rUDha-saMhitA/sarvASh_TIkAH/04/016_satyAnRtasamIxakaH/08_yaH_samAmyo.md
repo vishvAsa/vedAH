@@ -32,10 +32,10 @@ accordance with the comm. Though so differently defined by the Anukr.
 Varuna sends, and drives away, diseases: Varuna is both native and a stranger, Varuna is celestial and is human.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः स॑मा॒म्यो॒३॒॑ वरु॑णो॒ यो व्या॒म्यो॒३॒॑ यः सं॑दे॒श्यो॒३॒॑ वरु॑णो॒ यो वि॑दे॒श्यः।  
-यो दै॒वो वरु॑णो॒ यश्च॒ मानु॑षः ॥
+यः᳓ समाभ्यो᳙३ व᳓रुणो यो᳓ व्याभ्यो᳙३ यः᳓ संदेश्यो᳙३ व᳓रुणो यो᳓ विदेश्यो᳙ ।  
+यो᳓ दैवो᳓ व᳓रुणो य᳓श् च मा᳓नुषः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

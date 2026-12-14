@@ -29,10 +29,10 @@ synonym or appellation of the other. In his introduction, he speaks of
 Death caused by famine, caused by thirst, failure of children,. loss of kine, With thee, O Apamarga, all this ill we cleanse and wipe away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षु॑धामा॒रं तृ॑ष्णामा॒रम॒गोता॑मनप॒त्यता॑म्।  
-अपा॑मार्ग॒ त्वया॑ व॒यं सर्वं॒ तदप॑ मृज्महे ॥
+क्षुधामारं᳓ तृष्णामार᳓म् अगो᳓ताम् अनपत्य᳓ताम् ।  
+अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द् अ᳓प मृज्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

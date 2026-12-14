@@ -20,10 +20,10 @@ Ppp. reads at end of **a** *yaś ca nādyā*.
 O Prithivi, thy centre and thy navel, all forces that have issued from thy body Set us amid those forces; breathe upon us. I am the son of Earth, Earth is my Mother. Parjanya is my Sire; may he promote me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ मध्यं॑ पृथिवि॒ यच्च॒ नभ्यं॒ यास्त॒ ऊर्ज॑स्त॒न्वः संबभू॒वुः।  
-तासु॑ नो धेह्य॒भि नः॑ पवस्व मा॒ता भूमिः॑ पु॒त्रो अ॒हं पृ॑थि॒व्याः प॒र्जन्यः॑ पि॒ता स उ॑ नः पिपर्तु ॥
+य᳓त् ते म᳓ध्यं पृथिवि य᳓च् च न᳓भ्यं या᳓स् त ऊ᳓र्जस् तन्वः᳙ संबभूवुः᳓ ।  
+ता᳓सु नो धेह्य् अभि᳓ नः पवस्व माता᳓ भू᳓मिः पुत्रो᳓ अहं᳓ पृथिव्याः᳓ पर्ज᳓न्यः पिता᳓ स᳓ उ नः पिपर्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

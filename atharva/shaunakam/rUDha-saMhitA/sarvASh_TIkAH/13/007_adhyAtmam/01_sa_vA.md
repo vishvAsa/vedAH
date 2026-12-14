@@ -19,9 +19,9 @@ syllables.
 स वा अह्नो॑ऽजायत॒ तस्मा॒दह॑रजायत ॥२९॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वा अह्नो॑ऽजायत॒ तस्मा॒दह॑रजायत ॥
+स᳓ वा᳓ अ᳓ह्नो ऽजायत त᳓स्माद् अ᳓हर् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

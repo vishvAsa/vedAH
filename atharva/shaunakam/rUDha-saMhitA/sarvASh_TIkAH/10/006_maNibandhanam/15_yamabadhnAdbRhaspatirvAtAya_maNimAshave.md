@@ -18,11 +18,11 @@ etc. etc.
 King Varuna assumed and wore this salutary Amulet. This yieldeth him his truthfulness, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तं राजा॒ वरु॑णो म॒णिं प्रत्य॑मुञ्चत शं॒भुव॑म्।  
-सो अ॑स्मै स॒त्यमिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+त᳓म् रा᳓जा व᳓रुणो मणिं᳓ प्र᳓त्य् अमुञ्चत शंभु᳓वम् ।  
+सो᳓ अस्मै सत्य᳓म् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,9 +26,9 @@ An accent-mark has dropped out in our edition under the *va* of
 She mounted up, she came to men. They called her, Come unto- us, come hither thou Free-giver! Earth was her milking-pail, the calf beside her Manu Vaivasvata, Vivasvan's offspring. Prithi the son of Vena was her milker: he milked forth hus- bandry and grain for sowing. These men depend for life on corn and tillage. He who knows this becomes a meet supporter, successful in the culture of his_ corn-land.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा वन॒स्पती॒नाग॑च्छ॒त्तां वन॒स्पत॑योऽघ्नत॒ सा सं॑वत्स॒रे सम॑भवत्।
+सो᳓द् अक्रामत् सा᳓ व᳓नस्प᳓तीन् आ᳓गछत् तां᳓ व᳓नस्प᳓तयो ऽघ्नत सा᳓ संवत्सरे᳓ स᳓म् अभवत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ does not help the defective meter; of this the Anukr. takes no notice.
 Corpse-eating Agni, toil-worn, meet for praises, I send away bypaths used by the Fathers. Stay there; keep watch among the Fathers: come not again to us by ways whereon Gods travel.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्र॒व्याद॑म॒ग्निं श॑शमा॒नमु॒क्थ्यं१॒॑ प्र हि॑णोमि प॒थिभिः॑ पितृ॒याणैः॑।  
-मा दे॑व॒यानैः॒ पुन॒रा गा॒ अत्रै॒वैधि॑ पि॒तृषु॑ जागृहि॒ त्वम् ॥
+क्रव्या᳓दम् अग्निं᳓ शशमान᳓म् उक्थ्य᳙१ं प्र᳓ हिणोमि पथि᳓भिः पितृया᳓णैः ।  
+मा᳓ देवया᳓नैः पु᳓नर् आ᳓ गा अ᳓त्रैवै᳓धि पितृ᳓षु जागृहि त्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

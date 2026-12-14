@@ -20,10 +20,10 @@ and used.
 Spread on the surface of the earth, downward from heaven thy root depends: With this that hath a thousand joints keep thou us safe on every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वो मूल॒मव॑ततं पृथि॒व्या अध्युत्त॑तम्।  
-तेन॑ स॒हस्र॑काण्डेन॒ परि॑ णः पाहि वि॒श्वतः॑ ॥
+दिवो᳓ मू᳓लम् अ᳓वततं पृथिव्या᳓ अ᳓ध्य् उ᳓त्ततम् ।  
+ते᳓न सह᳓स्रकाण्डेन प᳓रि णः पाहि विश्व᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

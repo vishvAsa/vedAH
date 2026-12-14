@@ -20,10 +20,10 @@ thus a *kakubh*-element (**b**), but no *bṛhatī*.
 Here, Agni, is the fuel, here are logs that crush Pisachas down. O Jatavedas, willingly accept them and be pleased therewith.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तास्ते॑ अग्ने स॒मिधः॑ पिशाच॒जम्भ॑नीः।  
-तास्त्वं जु॑षस्व॒ प्रति॑ चैना गृहाण जातवेदः ॥
+एता᳓स् ते अग्ने समि᳓धः पिशाचज᳓म्भनीः ।  
+ता᳓स् त्वं᳓ जुषस्व प्र᳓ति चैना गृहाण जातवेदः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

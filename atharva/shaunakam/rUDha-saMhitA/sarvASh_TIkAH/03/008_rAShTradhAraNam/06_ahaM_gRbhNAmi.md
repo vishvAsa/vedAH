@@ -28,10 +28,10 @@ as if it had blundered in from the end of **b**.⌋
 I with my spirit seize and hold your spirits. Follow with thought and wish my thoughts and wishes. I make your hearts the thralls of my dominion; on me attendant come thy way I guide you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं गृ॑भ्णामि॒ मन॑सा॒ मनां॑सि॒ मम॑ चि॒त्तमनु॑ चि॒त्तेभि॒रेत॑।  
-मम॒ वशे॑षु॒ हृद॑यानि वः कृणोमि॒ मम॑ या॒तमनु॑वर्त्मान॒ एत॑ ॥
+अहं᳓ गृभ्णामि म᳓नसा म᳓नांसि म᳓म चित्त᳓म् अ᳓नु चित्ते᳓भिर् ए᳓त ।  
+म᳓म व᳓शेषु हृ᳓दयानि वः कृणोमि म᳓म यात᳓म् अ᳓नुवर्त्मान ए᳓त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

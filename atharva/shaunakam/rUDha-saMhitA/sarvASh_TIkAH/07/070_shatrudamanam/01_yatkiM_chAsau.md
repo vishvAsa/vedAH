@@ -25,10 +25,10 @@ asya* intending *dṛṣṭād ājyam?*⌋.
 Whatever sacrifice that man performeth with voice, mind, sacred formula, oblation, May, in accord with Death, Destruction ruin his offering before it gain fulfilment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्किं चा॒सौ मन॑सा॒ यच्च॑ वा॒चा य॒ज्ञैर्जु॒होति॑ ह॒विषा॒ यजु॑षा।  
-तन्मृ॒त्युना॒ निरृ॑तिः संविदा॒ना पु॒रा स॒त्यादाहु॑तिं हन्त्वस्य ॥
+य᳓त् किं᳓ चासौ᳓ म᳓नसा य᳓च् च वाचा᳓ यज्ञै᳓र् जुहो᳓ति हवि᳓षा य᳓जुषा ।  
+त᳓न् मृत्यु᳓ना नि᳓रृतिः संविदाना᳓ पुरा᳓ सत्या᳓द् आ᳓हुतिं हन्त्व् अस्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

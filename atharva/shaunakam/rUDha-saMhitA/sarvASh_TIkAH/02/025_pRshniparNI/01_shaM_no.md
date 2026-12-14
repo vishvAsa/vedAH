@@ -38,10 +38,10 @@ Mythol.* i. 207.⌋ Ppp. reads in **b** *nirṛtaye karat*, and in **d**
 The Goddess Prisniparni hath blest us, and troubled Nirriti. Fierce crusher of the Kanvas she: her have I gained, the mighty one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ दे॒वी पृ॑श्निप॒र्ण्यशं॒ निरृ॑त्या अकः।  
-उ॒ग्रा हि क॑ण्व॒जम्भ॑नी॒ ताम॑भक्षि॒ सह॑स्वतीम् ॥
+शं᳓ नो देवी᳓ पृश्निपर्ण्य् अ᳓शं नि᳓रृत्या अकः ।  
+उग्रा᳓ हि᳓ कण्वज᳓म्भनी ता᳓म् अभक्षि स᳓हस्वतीम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

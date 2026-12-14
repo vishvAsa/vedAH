@@ -19,10 +19,10 @@ the stock-phrase **d**, see iii. 19. 8, note.⌋
 Do thou, Trishandhi, with the gloom of darkness compass round our foes; Let none escape of them expelled with speckled butter mixt with curds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिष॑न्धे॒ तम॑सा॒ त्वम॒मित्रा॒न्परि॑ वारय।  
-पृ॑षदा॒ज्यप्र॑णुत्तानां॒ मामीषां॑ मोचि॒ कश्च॒न ॥
+त्रि᳓षन्धे त᳓मसा त्व᳓म् अमि᳓त्रान् प᳓रि वारय ।  
+पृषदाज्य᳓प्रणुत्तानां मा᳓मी᳓षां मोचि क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

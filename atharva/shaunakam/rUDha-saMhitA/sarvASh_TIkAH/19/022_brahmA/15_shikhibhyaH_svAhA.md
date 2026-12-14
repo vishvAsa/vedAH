@@ -17,9 +17,9 @@ Here the mss. vary between *śikhíbhyas* and *śiṣíbhyas*.
 To those with hair in tufts, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒खिभ्यः॒ स्वाहा॑ ॥
+शिखि᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

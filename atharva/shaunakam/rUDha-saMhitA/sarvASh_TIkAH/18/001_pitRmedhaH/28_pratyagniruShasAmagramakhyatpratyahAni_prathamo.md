@@ -21,10 +21,10 @@ above, p. 815.⌋
 Agni hath looked against the van of Mornings, against the days- the earliest Jatavedas; In many a place against the beams of Surya, against the heavens and earth hath he extended.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रत्य॒ग्निरु॒षसा॒मग्र॑मख्य॒त्प्रत्यहा॑नि प्रथ॒मो जा॒तवे॑दाः।  
-प्रति॒सूर्य॑स्य पुरु॒धा च॑ र॒श्मीन्प्रति॒ द्यावा॑पृथि॒वी आ त॑तान ॥
+प्र᳓त्य् अग्नि᳓र् उष᳓साम् अ᳓ग्रम् अख्यत् प्र᳓त्य् अ᳓हानि प्रथमो᳓ जात᳓वेदाः ।  
+प्र᳓ति सू᳓र्यस्य पुरुधा᳓ च रश्मी᳓न् प्र᳓ति द्या᳓वापृथिवी᳓ आ᳓ ततान ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

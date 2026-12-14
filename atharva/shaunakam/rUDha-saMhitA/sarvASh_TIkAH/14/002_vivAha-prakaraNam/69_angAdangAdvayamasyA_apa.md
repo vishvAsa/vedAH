@@ -23,11 +23,11 @@ as the Anukr. knows how.
 We take away consumption from each limb and member of the bride. Let not this reach Earth, nor the Gods in heaven, let it not reach the sky or air's wide region. Let not this dust that sullies reach the Waters, nor Yama, Agni, nor the host of Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गा॑दङ्गाद्व॒यम॒स्या अप॒ यक्ष्मं॒ नि द॑ध्मसि।  
-तन्मा प्राप॑त्पृथि॒वीं मोतदे॒वान्दिवं॒ मा प्राप॑दु॒र्व१॒॑न्तरि॑क्षम्।  
-अ॒पो मा प्राप॒न्मल॑मे॒तद॑ग्नेय॒मं मा प्राप॑त्पि॒तॄंश्च॒ सर्वा॑न् ॥
+अ᳓ङ्गादङ्गाद् वय᳓म् अस्या᳓ अ᳓प य᳓क्ष्मं नि᳓ दध्मसि ।  
+त᳓न् मा᳓ प्रा᳓पत् पृथिवीं᳓ मो᳓त᳓ देवा᳓न् दि᳓वं मा᳓ प्रा᳓पद् उर्व् अ᳙न्त᳓रिक्षम् ।  
+अपो᳓ मा᳓ प्रा᳓पन् म᳓लम् एत᳓द् अग्ने यम᳓म् मा᳓ प्रा᳓पत् पितॄ᳓ंश् च स᳓र्वान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

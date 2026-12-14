@@ -47,9 +47,9 @@ sāmny anuṣṭubh.*⌋
 Spoon, ladle, fork, stirring-prong are the wooden Soma tubs; the earthen cooking-pots are the mortar-shaped Soma vessels; this earth is just the black-antelope's skin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्रुग्दर्वि॒र्नेक्ष॑णमा॒यव॑नं द्रोणकल॒शाः कु॒म्भ्यो᳡ वाय॒व्या᳡नि॒ पात्रा॑णी॒यमे॒व कृ॑ष्णाजि॒नम् ॥
+स्रु᳓ग् द᳓र्विर् ने᳓क्षणम् आय᳓वनं द्रोणकलशाः᳓ कुम्भ्यो᳙ वायव्या᳙नि पा᳓त्राणीय᳓म् एव᳓ कृष्णाजिन᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

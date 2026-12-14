@@ -30,10 +30,10 @@ based on senseless etymologies). In **a**, Ppp. reads *-gulis*.
 Whoever with five fingers hath discharged thee from the crooked bow, I from the shaft have charmed away the poison of the fastening band.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त॒ आस्य॒त्पञ्चा॑ङ्गुरिर्व॒क्राच्चि॒दधि॒ धन्व॑नः।  
-अ॑पस्क॒म्भस्य॑ श॒ल्यान्निर॑वोचम॒हं वि॒षम् ॥
+य᳓स् त आ᳓स्यत् प᳓ञ्चाङ्गुरिर् वक्रा᳓च् चिद् अ᳓धि ध᳓न्वनः ।  
+अपस्कम्भ᳓स्य शल्या᳓न् नि᳓र् अवोचम् अहं᳓ विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

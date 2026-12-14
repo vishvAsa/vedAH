@@ -26,10 +26,10 @@ decided majority having the latter.
 May he who was our Household Fire, the ruler of our cattle, strong. Amulet of Udumbara endow us with prosperity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॑ अ॒ग्निर्गार्ह॑पत्यः पशू॒नाम॑धि॒पा अस॑त्।  
-औदु॑म्बरो॒ वृषा॑ म॒णिः सं मा॑ सृजतु पु॒ष्ट्या ॥
+यो᳓ नो अग्नि᳓र् गा᳓र्हपत्यः पशूना᳓म् अधिपा᳓ अ᳓सत् ।  
+औ᳓दुम्बरो वृ᳓सो मणिः᳓ सं᳓ मा सृजतु पुष्ट्या᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

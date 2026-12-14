@@ -39,10 +39,10 @@ the comm.⌋
 Whomso thou creepest over, Salve! member by member, joint by joint, From him, like some strong arbiter of strife, thou banishest decline.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्या॑ञ्जन प्र॒सर्प॒स्यङ्ग॑मङ्गं॒ परु॑ष्परुः।  
-ततो॒ यक्ष्मं॒ वि बा॑धस उ॒ग्रो म॑ध्यम॒शीरि॑व ॥
+य᳓स्याञ्जन प्रस᳓र्पस्य् अ᳓ङ्गमङ्गम् प᳓रुष्परुः ।  
+त᳓तो य᳓क्ष्मं वि᳓ बाधस उग्रो᳓ मध्यमशी᳓र् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

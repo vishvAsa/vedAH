@@ -19,10 +19,10 @@ Ppp. reads in **b** *-tandriyaḥ*, and in **d** again *pāur-*.
 Whence bringeth mighty Purusha both pleasant and unpleasant things, Of varied sort, sleep, and alarm, fatigue, enjoyments and de- lights?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रि॑याप्रि॒याणि॑ बहु॒ला स्वप्नं॑ संबाधत॒न्द्र्यः᳡।  
-आ॑न॒न्दानु॒ग्रो नन्दां॑श्च॒ कस्मा॑द्वहति॒ पूरु॑षः ॥
+प्रियाप्रिया᳓णि बहुला᳓ स्व᳓प्नं संबाधतन्द्यः᳙ ।  
+आनन्दा᳓न् उग्रो᳓ न᳓न्दांश् च क᳓स्माद् वहति पू᳓रुषः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

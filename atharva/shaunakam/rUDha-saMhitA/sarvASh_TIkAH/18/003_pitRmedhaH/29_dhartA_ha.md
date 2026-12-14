@@ -36,10 +36,10 @@ the light, the sky above.' Cf. my note, p. 847, ¶ 8.—†Cf. xix. 36. 6
 May the strong firm Sustainer bear thee upright, as Savitar bears light above the heaven. Those who give room, who made the paths, we worship, you mid the Gods, whe share the gifts we offer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध॒र्ता ह॑ त्वाध॒रुणो॑ धारयाता ऊ॒र्ध्वं भा॒नुं स॑वि॒ता द्यामि॑वो॒परि॑।  
-लो॑क॒कृतः॑ पथि॒कृतो॑यजामहे॒ ये दे॒वानां॑ हु॒तभा॑गा इ॒ह स्थ ॥
+धर्ता᳓ ह त्वा धरु᳓णो धारयाता ऊर्ध्वं᳓ भानुं᳓ सविता᳓ द्या᳓म् इवोप᳓रि ।  
+लोककृ᳓तः पथिकृ᳓तो यजामहे ये᳓ देवा᳓नां हुत᳓भागा इह᳓ स्थ᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

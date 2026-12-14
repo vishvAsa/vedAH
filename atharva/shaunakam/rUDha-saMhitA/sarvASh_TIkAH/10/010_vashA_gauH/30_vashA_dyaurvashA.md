@@ -18,10 +18,10 @@ Prajāpati; the yield (*dugdhá*) of the cow did the Perfectibles
 The Cow is Heaven, the Cow is Earth, the Cow is Vishnu, Lord of Life. e The Sadhyas and the Vasus have drunk the out-pourings of the Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा द्यौर्व॒शा पृ॑थि॒वी व॒शा विष्णुः॑ प्र॒जाप॑तिः।  
-व॒शाया॑ दु॒ग्धम॑पिबन्त्सा॒ध्या वस॑वश्च ये ॥
+वशा᳓ द्यौ᳓र् वशा᳓ पृथिवी᳓ वशा᳓ वि᳓ष्णुः प्रजा᳓पतिः ।  
+वशा᳓या दुग्ध᳓म् अपिबन्त् साध्या᳓ व᳓सवश् च ये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

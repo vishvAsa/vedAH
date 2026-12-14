@@ -18,10 +18,10 @@ Ppp. reads *rakṣate* in **b**, and *ichati* in **d**.
 By Fervour and by self-restraint the King protects the realm he rules. By self-restraint the Master seeks a Brahmachari to instruct.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्म॒चर्ये॑ण॒ तप॑सा॒ राजा॑ रा॒ष्ट्रं वि र॑क्षति।  
-आ॑चा॒र्यो᳡ ब्रह्म॒चर्ये॑ण ब्रह्मचा॒रिण॑मिच्छते ॥
+ब्रह्मच᳓र्येण त᳓पसा रा᳓जा राष्ट्रं᳓ वि᳓ रक्षति ।  
+आचार्यो᳙ ब्रह्मच᳓र्येण ब्रह्मचारि᳓णम् इछते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

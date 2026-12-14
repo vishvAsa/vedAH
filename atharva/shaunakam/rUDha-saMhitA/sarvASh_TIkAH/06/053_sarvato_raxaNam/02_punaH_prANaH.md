@@ -27,10 +27,10 @@ me;* and MB. i. 6. 34.⌋
 Again return to us our breath and spirit, again come back to us our life and vision! Vaisvanara, unscathed, our bodies' guardian, stand between us and every woe and danger!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुनः॑ प्रा॒णः पुन॑रा॒त्मा न॒ ऐतु॒ पुन॒श्चक्षुः॒ पुन॒रसु॑र्न॒ ऐतु॑।  
-वै॑श्वान॒रो नो॒ अद॑ब्धस्तनू॒पा अ॒न्तस्ति॑ष्ठाति दुरि॒तानि॒ विश्वा॑ ॥
+पु᳓नः प्राणः᳓ पु᳓नर् आत्मा᳓ न ऐ᳓तु पु᳓नश् च᳓क्षुः पु᳓नर् अ᳓सुर् न ऐ᳓तु ।  
+वैश्वानरो᳓ नो अ᳓दब्धस् तनूपा᳓ अन्त᳓स् तिष्ठाति दुरिता᳓नि वि᳓श्वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

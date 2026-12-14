@@ -17,10 +17,10 @@ let thine etc. etc.
 Even as this mighty Earth hath borne and bears the mountains and the hills, So may the germ of life be borne in thee that thou mayst bear a son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒यं पृ॑थि॒वी म॒ही दा॒धार॒ पर्व॑तान्गि॒रीन्।  
-ए॒वा ते॑ ध्रियतां॒ गर्भो॒ अनु॒ सूतुं॒ सवि॑तवे ॥
+य᳓थेयं᳓ पृथिवी᳓ मही᳓ दाधा᳓र प᳓र्वतान् गिरी᳓न् ।  
+एवा᳓ ते ध्रियतां ग᳓र्भो अ᳓नु सू᳓तुं स᳓वितवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

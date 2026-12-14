@@ -24,10 +24,10 @@ text.
 Dark the descent: the birds are golden-coloured. Robed in the floods they fly aloft to heaven. Again from Order's seat have they descended, and inundated all the earth with fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒ष्णं नि॒यानं॒ हर॑यः सुप॒र्णा अ॒पो वसा॑ना॒ दिव॒मुत्प॑तन्ति।  
-तं आव॑वृत्र॒न्त्सद॑नादृ॒तस्यादिद्घृ॒तेन॑ पृथि॒वीं व्यू᳡दुः ॥
+कृष्णं᳓ निया᳓नं ह᳓रयः सुपर्णा᳓ अपो᳓ व᳓साना दि᳓वम् उ᳓त् पतन्ति ।  
+तं᳓ आ᳓ववृत्रन्त् स᳓दनाद् ऋत᳓स्या᳓द् इ᳓द् घृते᳓न पृथिवीं᳓ व्य् ऊ᳙दुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

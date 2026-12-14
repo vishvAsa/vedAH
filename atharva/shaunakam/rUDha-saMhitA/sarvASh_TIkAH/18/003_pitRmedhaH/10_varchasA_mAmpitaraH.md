@@ -39,10 +39,10 @@ strongest possible support for *dhuvanāni* as against *dhru-*.⌋
 With splendour may the Fathers, meet for Soma, with mead and. fatness may the Gods anoint me. Lead me on farther to extended vision, and prosper me through life of long duration.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्च॑सा॒ मांपि॒तरः॑ सो॒म्यासो॒ अञ्ज॑न्तु दे॒वा मधु॑ना घृ॒तेन॑।  
-चक्षु॑षे मा प्रत॒रंता॒रय॑न्तो ज॒रसे॑ मा ज॒रद॑ष्टिं वर्धन्तु ॥
+व᳓र्चसा मां᳓ पित᳓रः सोम्या᳓सो अ᳓ञ्जन्तु देवा᳓ म᳓धुना घृते᳓न ।  
+च᳓क्षुषे मा प्रतरं᳓ तार᳓यन्तो जर᳓से मा जर᳓दष्टिं वर्धन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

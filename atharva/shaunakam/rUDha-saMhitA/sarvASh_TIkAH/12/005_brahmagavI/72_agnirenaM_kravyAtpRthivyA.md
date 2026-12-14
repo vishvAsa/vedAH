@@ -18,9 +18,9 @@ up; let Vāyu \[do so\] from the atmosphere, the great expanse
 From earth let the Carnivorous Agni drive him, let Vayu burn. him from mid-air's broad region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निरे॑नं क्र॒व्यात्पृ॑थि॒व्या नु॑दता॒मुदो॑षतु वा॒युर॒न्तरि॑क्षान्मह॒तो व॑रि॒म्णः ॥
+अग्नि᳓र् एनं क्रव्या᳓त् पृथिव्या᳓ नुदताम् उ᳓द् ओषतु वायु᳓र् अन्त᳓रिक्षान् महतो᳓ वरिम्णः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

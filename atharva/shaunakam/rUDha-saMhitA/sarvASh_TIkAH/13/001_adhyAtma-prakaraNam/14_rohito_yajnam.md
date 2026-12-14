@@ -22,10 +22,10 @@ two resolutions in **b** (*-si úpa* and *mā im-*, doubtless), to make a
 Rohita ordered sacrifice for Visvakarman: thence have I obta- ined this strength and energy. May I proclaim thee as my kin over the greatness of the world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहि॑तो य॒ज्ञं व्य᳡दधाद्वि॒श्वक॑र्मणे॒ तस्मा॒त्तेजां॒स्युप॑ मे॒मान्यागुः॑।  
-वो॒चेयं॑ ते॒ नाभिं॒ भुव॑न॒स्याधि॑ म॒ज्मनि॑ ॥
+रो᳓हितो यज्ञं᳓ व्य् अ᳙दधाद् विश्व᳓कर्मणे त᳓स्मात् ते᳓जांस्य् उ᳓प मेमा᳓न्य् आ᳓गुः ।  
+वोचे᳓यं ते ना᳓भिं भु᳓वनस्या᳓धि मज्म᳓नि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

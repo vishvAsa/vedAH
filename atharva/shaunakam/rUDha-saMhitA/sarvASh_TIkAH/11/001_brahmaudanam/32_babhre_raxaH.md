@@ -25,10 +25,10 @@ verse is not quoted in Kāuś.
 Supporter, send to those men fiends and battle, to all non-Brah- mans who attend and serve thee. Famous and foremost, with their great possessions, let not these here, the Rishis sons, be injured.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बभ्रे॒ रक्षः॑ स॒मद॒मा व॑पै॒भ्योऽब्रा॑ह्मणा यत॒मे त्वो॑प॒सीदा॑न्।  
-पु॑री॒षिणः॒ प्रथ॑मानाः पु॒रस्ता॑दार्षे॒यास्ते॒ मा रि॑षन्प्राशि॒तारः॑ ॥
+ब᳓भ्रे र᳓क्षः सम᳓दम् आ᳓ वपैभ्यो᳓ ऽब्राह्मणा यतमे᳓ त्वोपसी᳓दान् ।  
+पुरीषि᳓णः प्र᳓थमानाः पुर᳓स्ताद् आर्षेया᳓स् ते मा᳓ रिषन् प्राशिता᳓रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

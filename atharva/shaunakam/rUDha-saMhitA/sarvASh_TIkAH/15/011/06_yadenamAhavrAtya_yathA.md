@@ -17,9 +17,9 @@ thereby gains possession of what is dear.
 When he says to him, Vratya, let it be as thou pleasest, he secures to himself thereby what is pleasant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदे॑न॒माह॒व्रात्य॒ यथा॑ ते प्रि॒यं तथा॒स्त्विति॑ प्रि॒यमे॒व तेनाव॑ रुन्द्धे ॥
+य᳓द् एनम् आ᳓ह व्रा᳓त्य य᳓था ते प्रियं᳓ त᳓थास्त्व् इ᳓ति प्रिय᳓म् एव᳓ ते᳓ना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

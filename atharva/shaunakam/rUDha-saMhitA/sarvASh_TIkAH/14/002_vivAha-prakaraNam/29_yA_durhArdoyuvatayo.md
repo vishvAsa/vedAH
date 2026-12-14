@@ -22,10 +22,10 @@ unavoidable.
 Ye youthful maidens, ill-disposed, and all ye ancient woman here, Give all your brilliance to the bride, then to your several homes depart!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या दु॒र्हार्दो॑युव॒तयो॒ याश्चे॒ह जर॑ती॒रपि॑।  
-वर्चो॒ न्व१॒॑स्यै सं द॒त्ताथास्तं॑ वि॒परे॑तन॥
+या᳓ दुर्हा᳓र्दो युवत᳓यो या᳓श् चेह᳓ ज᳓रतीर् अ᳓पि ।  
+व᳓र्चो न्व् अ᳙स्यै᳓ सं᳓ दत्ता᳓था᳓स्तं विप᳓रेतन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ accentuations of *vyádhūnuta* are precisely the same here as there.
 Those nine-and-ninety people whom Earth shook and cast away from her, When they had wronged the Brahman race were ruined incon- ceivably.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नवै॒व ता न॑व॒तयो॒ या भूमि॒र्व्य॑धूनुत।  
-प्र॒जां हिं॑सि॒त्वा ब्राह्म॑णीमसंभ॒व्यं परा॑भवन् ॥
+न᳓वैव᳓ ता᳓ नवत᳓यो या᳓ भू᳓मिर् व्य᳙धूनुत ।  
+प्रजां᳓ हिंसित्वा᳓ ब्रा᳓ह्मणीम् असंभव्यं᳓ प᳓राभवन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

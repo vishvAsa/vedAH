@@ -26,10 +26,10 @@ supposition that the address is to the moon itself.
 O spray of Soma, Lord of Wars! all-perfect verily art thou. Make me all-perfect, Beauteous One! in riches and in progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑स्यांशो युधां प॒तेऽनू॑नो॒ नाम॒ वा अ॑सि।  
-अनू॑नं दर्श मा कृधि प्र॒जया॑ च॒ धने॑न च ॥
+सो᳓मस्याम्शो युधां पते᳓ ऽनूनो ना᳓म वा᳓ असि ।  
+अ᳓नूनम् दर्श मा कृधि प्रज᳓या च ध᳓नेन च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

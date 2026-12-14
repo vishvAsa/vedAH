@@ -27,10 +27,10 @@ maṇim*).
 Let the Gods' Charm be bound on me to keep me safe from every ill. Come ye and enter all within this pillar, the safe-guard of the body, thrice-defended.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ मा॑रुक्षद्देवम॒णिर्म॒ह्या अ॑रि॒ष्टता॑तये।  
-इ॒मं मे॒थिम॑भि॒संवि॑शध्वं तनू॒पानं॑ त्रि॒वरू॑थ॒मोज॑से ॥
+आ᳓ मारुक्षद् देवमणि᳓र् मह्या᳓ अरिष्ट᳓तातये ।  
+इमं᳓ मेथि᳓म् अभिसं᳓विशध्वं तनूपा᳓नं त्रिव᳓रूथम् ओ᳓जसे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

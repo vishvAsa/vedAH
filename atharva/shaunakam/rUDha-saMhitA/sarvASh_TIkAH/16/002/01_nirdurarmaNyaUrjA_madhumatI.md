@@ -29,9 +29,9 @@ resolution *-ṇí-a*.
 Away from distasteful food, strength and sweet speech,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्दु॑रर्म॒ण्य᳡ऊ॒र्जा मधु॑मती॒ वाक् ॥
+नि᳓र् दुरर्मण्य᳙ ऊर्जा᳓ म᳓धुमती वा᳓क् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

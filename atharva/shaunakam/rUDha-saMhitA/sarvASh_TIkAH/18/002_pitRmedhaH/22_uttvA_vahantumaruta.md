@@ -20,10 +20,10 @@ under vs. 8 above. ⌊Cf. the use of *bā́l* in i. 3. 1.⌋
 Floating in water, bringing streams, let Maruts carry thee aloft, And causing coolness by their rush sprinkle thee with their fall- ing rain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त्वा॑ वहन्तुम॒रुत॑ उदवा॒हा उ॑द॒प्रुतः॑।  
-अ॒जेन॑ कृ॒ण्वन्तः॑ शी॒तं व॒र्षेणो॑क्षन्तु॒बालिति॑ ॥
+उ᳓त् त्वा वहन्तु मरु᳓त उदवाहा᳓ उदप्रु᳓तः ।  
+अजे᳓न कृण्व᳓न्तः शीतं᳓ वर्षे᳓णोक्षन्तु बा᳓ल् इ᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

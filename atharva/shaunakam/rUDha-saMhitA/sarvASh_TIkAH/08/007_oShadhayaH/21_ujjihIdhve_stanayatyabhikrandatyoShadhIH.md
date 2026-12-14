@@ -21,10 +21,10 @@ with *stanáyati*, under the domain of *yadā́*⌋.
 Lift yourselves up, ye Healing Plants, loud is the thunder's crash and roar. When with full flow Parjanya, ye Children of Prisni! blesseth; you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उज्जि॑हीध्वे स्त॒नय॑त्यभि॒क्रन्द॑त्योषधीः।  
-य॒दा वः॑ पृश्निमातरः प॒र्जन्यो॒ रेत॒साव॑ति ॥
+उ᳓ज् जिहीध्वे स्तन᳓यत्य् अभिक्र᳓न्दत्य् ओषधीः ।  
+यदा᳓ वः पृश्निमातरः पर्ज᳓न्यो रे᳓तसा᳓वति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

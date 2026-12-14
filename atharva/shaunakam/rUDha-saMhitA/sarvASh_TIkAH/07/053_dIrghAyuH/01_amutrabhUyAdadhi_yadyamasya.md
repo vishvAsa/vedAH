@@ -51,10 +51,10 @@ When you freed him from the realm of the beyond, from Yama's curse, O Bṛhaspat
 may the two Aśvins, the physicians of the gods, push back death from him by their powers, O Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑मुत्र॒भूया॒दधि॒ यद्य॒मस्य॒ बृह॑स्पतेर॒भिश॑स्ते॒रमु॑ञ्चः।  
-प्रत्यौ॑हताम॒श्विना॑ मृ॒त्युम॒स्मद्दे॒वाना॑मग्ने भि॒षजा॒ शची॑भिः ॥
+अमुत्रभू᳓याद् अ᳓धि य᳓द् यम᳓स्य बृ᳓हस्पते अभि᳓शस्तेर् अ᳓मुञ्चः ।  
+प्र᳓त्य् औहताम् अश्वि᳓ना मृत्यु᳓म् अस्म᳓द् देवा᳓नाम् अग्ने भिष᳓जा श᳓चीभिः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

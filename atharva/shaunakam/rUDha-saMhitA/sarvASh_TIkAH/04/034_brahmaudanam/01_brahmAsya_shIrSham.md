@@ -24,10 +24,10 @@ the highest *brahman";* *viṣṭārín* he makes to mean
 The head of this is prayer, its back the Brihat, Odanas's belly is the Vamadevya; Its face reality, its sides the metre, Vishtari sacrifice produced from fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्मा॑स्य शी॒र्षं बृ॒हद॑स्य पृ॒ष्ठं वा॑मदे॒व्यमु॒दर॑मोद॒नस्य॑।  
-छन्दां॑सि प॒क्षौ मुख॑मस्य स॒त्यं वि॑ष्टा॒री जा॒तस्तप॑सोऽधि य॒ज्ञः ॥
+ब्र᳓ह्मास्य शीर्ष᳓म् बृह᳓द् अस्य पृष्ठं᳓ वामदेव्य᳓म् उद᳓रम् ओदन᳓स्य ।  
+छ᳓न्दांसि पक्षौ᳓ मु᳓खम् अस्य सत्यं᳓ विष्टारी᳓ जात᳓स् त᳓पसोऽधि यज्ञः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

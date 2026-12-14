@@ -35,10 +35,10 @@ accent ⌊so as to read⌋ *sumedhā́s*. \*⌊The Anukr. would scan as 6 + 8: 8
 Disturb ye not our intellect, O Waters, nor the power of prayer_ Glide on your way, strength-giving, invocated: may I be vigor- ous and wise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा न॑ आपो मे॒धां मा ब्रह्म॒ प्र म॑थिष्टन।  
-सु॑ष्य॒दा यू॒यं स्य॑न्दध्व॒मुप॑हूतो॒ऽहं सु॒मेधा॑ वर्च॒स्वी ॥
+मा᳓ न आपो मेधां᳓ मा᳓ ब्र᳓ह्म प्र᳓ मथिष्टन ।  
+सुष्यदा᳓ यूयं᳓ स्यन्दध्वम् उ᳓पहूतो ऽहं᳓ सुमे᳓धा वर्चस्वी᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

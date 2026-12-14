@@ -14,10 +14,10 @@ title = "०९ दैवा होतार"
 Celestial Hotars, with the tongues of Agni praise and extol our lofty ceremony, so that our sacrifice be well conducted!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दैवा॒ होता॑र ऊ॒र्ध्वम॑ध्व॒रं नो॒ऽग्नेर्जि॒ह्वया॒भि गृ॑णत गृ॒णता॑ नः॒ स्वि॑ष्टये।  
-ति॒स्रो दे॒वीर्ब॒र्हिरेदं स॑दन्ता॒मिडा॒ सर॑स्वती म॒ही भार॑ती गृणा॒ना ॥
+दै᳓वा हो᳓तार ऊर्ध्व᳓म् अध्वरं᳓ नो ऽग्ने᳓र् जिह्व᳓याभि᳓ गृनत गृन᳓ता नः स्वि᳙ष्टये ।  
+तिस्रो᳓ देवी᳓र् बर्हि᳓र् ए᳓दं᳓ सदन्ताम् इ᳓डा स᳓रस्वती मही᳓ भा᳓रती गृणाना᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

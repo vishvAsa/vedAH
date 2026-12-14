@@ -8,9 +8,9 @@ title = "१२ पाक बलिः"
 The plain domestic sacrifice,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पाक॑ ब॒लिः ॥
+पा᳓क बलिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

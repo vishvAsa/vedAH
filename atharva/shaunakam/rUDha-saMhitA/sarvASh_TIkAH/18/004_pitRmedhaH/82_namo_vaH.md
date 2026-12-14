@@ -17,9 +17,9 @@ to your fury.
 Hail Father; to your wrath! Hail, Fathers, to your ardour!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ वः पितरो॒भामा॑य॒ नमो॑ वः पितरो म॒न्यवे॑ ॥
+न᳓मो वः पितरो भा᳓माय न᳓मो वः पितरो मन्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

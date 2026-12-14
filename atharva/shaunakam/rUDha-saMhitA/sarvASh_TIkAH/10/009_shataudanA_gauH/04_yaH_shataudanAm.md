@@ -19,10 +19,10 @@ All the *saṁhitā*-mss. read in **c** *asya rtv-*.
 He who prepares the Hundredfold Oblation gains each wish thereby: For all his ministering priests, contented, move as fitteth them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः श॒तौद॑नां॒ पच॑ति काम॒प्रेण॒ स क॑ल्पते।  
-प्री॒ता ह्य᳡स्य ऋ॒त्विजः॒ सर्वे॒ यन्ति॑ यथाय॒थम् ॥
+यः᳓ शतौ᳓दनां प᳓चति कामप्रे᳓ण स᳓ कल्पते ।  
+प्रीता᳓ ह्य् अ᳙स्य ऋत्वि᳓जः स᳓र्वे य᳓न्ति यथायथ᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

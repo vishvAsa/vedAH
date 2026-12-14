@@ -28,10 +28,10 @@ and *hatām* at the end of the two lines respectively.
 The Gharma hath been warmed with fire: this Homa slays a thousand men. Let Bhava, Prisnibahu, and Sarva destroy that armament.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घ॒र्मः समि॑द्धो अ॒ग्निना॒यं होमः॑ सहस्र॒हः।  
-भ॒वश्च॒ पृश्नि॑बाहुश्च॒ शर्व॒ सेना॑म॒मूं ह॑तम् ॥
+घर्मः᳓ स᳓मिद्धो अग्नि᳓नायं᳓ हो᳓मः सहस्रहः᳓ ।  
+भव᳓श् च पृ᳓श्निबाहुश् च श᳓र्व से᳓नाम् अमूं᳓ हतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

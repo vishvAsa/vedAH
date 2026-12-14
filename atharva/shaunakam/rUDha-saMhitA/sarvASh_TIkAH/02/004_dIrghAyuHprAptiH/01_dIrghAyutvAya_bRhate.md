@@ -25,10 +25,10 @@ the same manner as above, to i. 16. 3.
 For length of life, for mighty joy, uninjured, ever showing strength. We wear Vishkandha's antidote, the Amulet of Jangida.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दी॑र्घायु॒त्वाय॑ बृहते रणा॒यारि॑ष्यन्तो॒ दक्ष॑माणाः॒ सदै॒व।  
-म॒णिं वि॑ष्कन्ध॒दूष॑णं जङ्गि॒डं बि॑भृमो व॒यम् ॥
+दीर्घायुत्वा᳓य बृहत्ं र᳓णाया᳓रिष्यन्तो द᳓क्षमाणाः स᳓दैव᳓ ।  
+मणिं᳓ विष्कन्धदू᳓षणं जङ्गिडं᳓ बिभृमो वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

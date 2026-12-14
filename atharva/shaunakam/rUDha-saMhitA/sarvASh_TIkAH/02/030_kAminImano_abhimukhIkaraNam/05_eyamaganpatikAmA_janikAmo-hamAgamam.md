@@ -20,10 +20,10 @@ accent *yáthā* in **c.**
 Seeking a husband she hath come! and I came longing for a wife: Even as a loudly-neighing steed may fate and fortune have I met.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एयम॑ग॒न्पति॑कामा॒ जनि॑कामो॒ऽहमाग॑मम्।  
-अश्वः॒ कनि॑क्रद॒द्यथा॒ भगे॑ना॒हं स॒हाग॑मम् ॥
+ए᳓य᳓म् अगन् प᳓तिकामा ज᳓निकामो ऽह᳓म् आ᳓गमम् ।  
+अ᳓श्वः क᳓निक्रदद् य᳓था भ᳓गेनाहं᳓ सहा᳓गमम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

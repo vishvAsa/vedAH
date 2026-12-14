@@ -17,9 +17,9 @@ and strong drink.
 Meeting and Assembly and Army and Wine followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं स॒भा च॒समि॑तिश्च॒ सेना॑ च॒ सुरा॑ चानु॒व्य᳡चलन् ॥
+तं᳓ सभा᳓ च स᳓मितिश् च से᳓ना च शु᳓रा चानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -29,10 +29,10 @@ balihṛtas karat* (cf. RV. x. 173. 6 **c, d**).
 The Bounteous Paths in sundry forms and places, all in accord, have given thee room and comfort. Let all of these in concert call thee hither. Live thy tenth decade here, a strong kind ruler.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒थ्या॑ रे॒वती॑र्बहु॒धा विरू॑पाः॒ सर्वाः॑ सं॒गत्य॒ वरी॑यस्ते अक्रन्।  
-तास्त्वा॒ सर्वाः॑ संविदा॒ना ह्व॑यन्तु दश॒मीमु॒ग्रः सु॒मना॑ वशे॒ह ॥
+पथ्या᳙ रेव᳓तीर् बहुधा᳓ वि᳓रूपाः स᳓र्वाः संग᳓त्य व᳓रीयस् ते अक्रन् ।  
+ता᳓स् त्वा स᳓र्वाः संविदाना᳓ ह्वयन्तु दशमी᳓म् उग्रः᳓ सुम᳓ना वशेह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

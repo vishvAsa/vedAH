@@ -24,10 +24,10 @@ the metrical irregularities of **a** and **b**.
 This man no fiends may conquer, no Pisachas, for this is might of Gods, their primal offspring. Whoever wears the Gold of Daksha's children hath a long lengthened life among the living.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैनं॒ रक्षां॑सि॒ न पि॑शा॒चाः स॑हन्ते दे॒वाना॒मोजः॑ प्रथम॒जं ह्ये॒३॒॑तत्।  
-यो बिभ॑र्ति दाक्षाय॒णं हिर॑ण्यं॒ स जी॒वेषु॑ कृणुते दी॒र्घमायुः॑ ॥
+नै᳓नं र᳓क्षांसि न᳓ पिशाचाः᳓ सहन्ते देवा᳓नाम् ओ᳓जः प्रथमज᳓म् ह्य् ए᳙त᳓त् ।  
+यो᳓ बि᳓भर्ति दाक्षायणं᳓ हि᳓रण्यं स᳓ जीवे᳓षु कृणुते दीर्घ᳓म् आ᳓युः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

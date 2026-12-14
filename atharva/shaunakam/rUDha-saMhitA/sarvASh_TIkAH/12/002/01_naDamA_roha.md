@@ -22,10 +22,10 @@ putting fuel on the flesh-eating (*kravyād*) fire; also, in 71. 8, vss.
 This is no place to hold thee; mount the Nada: this lead is thine appointed share. Come hither. Together with Consumption in the cattle, Consumption in our men, go henee, go southward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒डमा रो॑ह॒ न ते॒ अत्र॑ लो॒क इ॒दं सीसं॑ भाग॒धेयं॑ त॒ एहि॑।  
-यो गोषु॒ यक्ष्मः॒ पुरु॑षेषु॒ यक्ष्म॒स्तेन॒ त्वं सा॒कम॑ध॒राङ्परे॑हि ॥
+नड᳓म् आ᳓ रोह न᳓ ते अ᳓त्र लोक᳓ इदं᳓ सी᳓सं भागधे᳓यं त ए᳓हि ।  
+यो᳓ गो᳓षु य᳓क्ष्मः पु᳓रुषेषु य᳓क्ष्मस् ते᳓न त्वं᳓ साक᳓म् अधरा᳓ङ् प᳓रेहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,9 +20,9 @@ as food. Bp. reads *udhrīyá-*.
 Discord by her smell, grief when she is being eviscerated: ser- pent with poison in its fang when drawn;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असं॑ज्ञा ग॒न्धेन॒ शुगु॑द्ध्रि॒यमा॑णाशीवि॒ष उद्धृ॑ता ॥
+अ᳓संज्ञा गन्धे᳓न शु᳓ग् उद्ध्रिय᳓माणाशीविष᳓ उ᳓द्धृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

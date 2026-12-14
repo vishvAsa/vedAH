@@ -16,9 +16,9 @@ hair, yellow the two *pravartás*, *kalmalí* the jewel (*maṇí*),
 In the eastern region Faith is his leman, the hymn his panegyrist, knowledge his vesture, day his turban, night his hair, Indra's two Bays his circular ornaments, the splendour of the stars his jewel.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्र॒द्धापुं॑श्च॒ली मि॒त्रो मा॑ग॒धो वि॒ज्ञानं॒ वासोऽह॑रु॒ष्णीषं॒ रात्री॒ केशा॒ हरि॑तौप्रव॒र्तौ क॑ल्म॒लिर्म॒णिः ॥
+श्रद्धा᳓ पुंश्चली᳓ मित्रो᳓ मागधो᳓ विज्ञा᳓नं व᳓सो᳓ ऽहर् उष्णी᳓षं रा᳓त्री के᳓शा ह᳓रितौ प्रवर्तौ᳓ कल्मलि᳓र् मणिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

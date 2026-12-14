@@ -21,10 +21,10 @@ in **a**. The use by Kāuś. was noticed under the preceding verse.
 Thou followest the day and night, supporting, standing, at peace, promoting, rich in heroes. Long bearing undiseased and happy sleepers, be ours, O Bed, with smell of man about thee,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑होरा॒त्रे अन्वे॑षि॒ बिभ्र॑त्क्षे॒म्यस्तिष्ठ॑न्प्र॒तर॑णः सु॒वीरः॑।  
-अना॑तुरान्त्सु॒मन॑सस्तल्प॒ बिभ्र॒ज्ज्योगे॒व नः॒ पुरु॑षगन्धिरेधि ॥
+अहोरात्रे᳓ अ᳓न्व् एषि बि᳓भ्रत् क्षेम्य᳓स् ति᳓ष्ठन् प्रत᳓रणः सुवी᳓रः ।  
+अ᳓नातुरान्त् सुम᳓नसस् तल्प बि᳓भ्रज् ज्यो᳓ग् एव᳓ नः पु᳓रुषगन्धिर् एधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,9 +17,9 @@ Ppp. gives *baladā agnir balaṁ me svāhā.*
 Strength art thou, give me strength. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बल॑मसि॒ बलं॑ दाः॒ स्वाहा॑ ॥
+ब᳓लम् असि ब᳓लं दाः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

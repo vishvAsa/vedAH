@@ -17,10 +17,10 @@ all the three lights that are in Prājapati.
 Darkness is chased away from him: he is exempt from all dist- ress. In him are all the lights, the three abiding in Prajapati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॒ तस्य॑ ह॒तं तमो॒ व्यावृ॑त्तः॒ स पा॒प्मना॑।  
-सर्वा॑णि॒ तस्मि॒ञ्ज्योतीं॑षि॒ यानि॒ त्रीणि॑ प्र॒जाप॑तौ ॥
+अ᳓प त᳓स्य हतं᳓ त᳓मो व्या᳓वृत्तः स᳓ पाप्म᳓ना ।  
+स᳓र्वाणि त᳓स्मिन् ज्यो᳓तींषि या᳓नि त्री᳓णि प्रजा᳓पतौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

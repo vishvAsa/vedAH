@@ -21,10 +21,10 @@ in **c** *sarvāṅs tān*.
 All children of Prajapati have breath distinctly in themselves. The Brahma that is stored within the Brahmachari guards them all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृथ॒क्सर्वे॑ प्राजाप॒त्याः प्रा॒णाना॒त्मसु॑ बिभ्रति।  
-तान्त्सर्वा॒न्ब्रह्म॑ रक्षति ब्रह्मचा॒रिण्याभृ॑तम् ॥
+पृ᳓थक् स᳓र्वे प्राजापत्याः᳓ प्राणा᳓न् आत्म᳓सु बिभ्रति ।  
+ता᳓न्त् स᳓र्वान् ब्र᳓ह्म रक्षति ब्रह्मचारि᳓ण्य् आ᳓भृतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

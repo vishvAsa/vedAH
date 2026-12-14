@@ -20,10 +20,10 @@ kine, by horses, by progeny, by cattle, by houses, by riches.
 Thou art the New Moon, fair to see, thou art complete in every part. May I be perfect, fully blest in every way in steeds and kine, in children, cattle, home, and wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒र्शो᳡सि॑ दर्श॒तो᳡सि॒ सम॑ग्रोऽसि॒ सम॑न्तः।  
-सम॑ग्रः॒ सम॑न्तो भूयासं॒ गोभि॒रश्वैः॑ प्र॒जया॑ प॒शुभि॑र्गृ॒हैर्धने॑न ॥
+दर्शो᳓ ऽसि दर्शतो᳓ ऽसि स᳓मग्रो ऽसि स᳓मन्तः ।  
+स᳓मग्रः स᳓मन्तो भूयासं गो᳓भिर् अ᳓श्वैः प्रज᳓या पशु᳓भिर् गृहै᳓र् ध᳓नेन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

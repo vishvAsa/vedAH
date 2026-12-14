@@ -24,10 +24,10 @@ qualify all the persons and things mentioned.
 Hence, filled with holy strength let Agni, Soma, and Varuna, the Press-stone, and the Altar. And Grass, and glowing Fuel banish Fever. Let hateful things stay at a distance yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निस्त॒क्मान॒मप॑ बाधतामि॒तः सोमो॒ ग्रावा॒ वरु॑णः पू॒तद॑क्षाः।  
-वेदि॑र्ब॒र्हिः स॒मिधः॒ शोशु॑चाना॒ अप॒ द्वेषां॑स्यमु॒या भ॑वन्तु ॥
+अग्नि᳓स् तक्मा᳓नम् अ᳓प बाधताम् इतः᳓ सो᳓मो ग्रा᳓वा व᳓रुणः पूत᳓दक्षाः ।  
+वे᳓दिर् बर्हिः᳓ समि᳓धः शो᳓शुचाना अ᳓प द्वे᳓षांस्य् अमुया᳓ भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

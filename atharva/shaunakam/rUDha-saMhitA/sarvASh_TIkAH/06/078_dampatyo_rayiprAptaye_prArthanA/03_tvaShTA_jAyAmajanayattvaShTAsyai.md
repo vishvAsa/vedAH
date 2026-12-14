@@ -20,10 +20,10 @@ long life-time.
 Tvashtar formed her to be thy dame, Tvashtar made thee to be her lord. Long life let Tvashtar give you both. Let Tvashtar give a thousand lives.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वष्टा॑ जा॒याम॑जनय॒त्त्वष्टा॑स्यै॒ त्वां पति॑म्।  
-त्वष्टा॑ स॒हस्र॒मायुं॑षि दी॒र्घमायुः॑ कृणोतु वाम् ॥
+त्व᳓ष्टा जाया᳓म् अजनयत् त्व᳓ष्टास्यै त्वां᳓ प᳓तिम् ।  
+त्व᳓ष्टा सह᳓स्रम् आ᳓युंषि दीर्घ᳓म् आ᳓युः कृणोतु वाम् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

@@ -22,10 +22,10 @@ in **a** as "barren cow" (*vandhyā gāuḥ*), and *svaru* as
 The lord of barren cows and bulls and oxen, finder of light for whom the posts are planted, For whom the bright juice flows cleansed by devotion. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ व॒शास॑ ऋष॒भास॑ उ॒क्षणो॒ यस्मै॑ मी॒यन्ते॒ स्वर॑वः स्व॒र्विदे॑।  
-यस्मै॑ शु॒क्रः पव॑ते॒ ब्रह्म॑शुम्भितः॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓स्य वशा᳓स ऋषभा᳓स उक्ष᳓णो य᳓स्मै मीय᳓न्ते स्व᳓रवः स्वर्वि᳓दे ।  
+य᳓स्मै शुक्रः᳓ प᳓वते ब्र᳓ह्मशुम्भितः स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

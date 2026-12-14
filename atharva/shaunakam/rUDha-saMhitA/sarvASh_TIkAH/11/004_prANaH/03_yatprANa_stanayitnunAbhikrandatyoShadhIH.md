@@ -22,10 +22,10 @@ better say 'in great numbers.'⌋
 When Prana with a thunderous voice shouts his loud message to the plants, They straightway are impregnate, they conceive, and bear abundantly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प्रा॒ण स्त॑नयि॒त्नुना॑भि॒क्रन्द॒त्योष॑धीः।  
-प्र वी॑यन्ते॒ गर्भा॑न्दध॒तेऽथो॑ ब॒ह्वीर्वि जा॑यन्ते ॥
+य᳓त् प्राण᳓ स्तनयित्नु᳓नाभिक्र᳓न्दत्य् ओ᳓षधीः ।  
+प्र᳓ वीयन्ते ग᳓र्भान् दधते᳓ ऽथो बह्वी᳓र् वि᳓ जायन्ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,10 +8,10 @@ title = "२० धन्व च"
 The desert plains and steep descents, how many leagues in length they spread! Go to the nearest houses, go unto thine home, Vrishakapi. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धन्व॑ च॒ यत्कृ॒न्तत्रं॑ च॒ कति॑ स्वि॒त्ता वि योज॑ना।  
-नेदी॑यसो वृषाक॒पेऽस्त॒मेहि॑ गृ॒हाँ उप॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+ध᳓न्व च य᳓त् कृन्त᳓त्रं च क᳓ति स्वित् ता᳓ वि᳓ यो᳓जना ।  
+ने᳓दीयसो वृषाकपे᳓ ऽस्तम् ए᳓हि गृहाँ᳓ उ᳓प वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

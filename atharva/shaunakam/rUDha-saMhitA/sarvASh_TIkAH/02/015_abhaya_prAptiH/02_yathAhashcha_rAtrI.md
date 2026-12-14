@@ -18,10 +18,10 @@ sentences, correspondent but with elements in part different.
 यथाह॑श्च॒ रात्री॑ च॒ न बि॑भी॒तो न रिष्य॑तः । ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथाह॑श्च॒ रात्री॑ च॒ न बि॑भी॒तो न रिष्य॑तः।  
-ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥
+य᳓था᳓हश् च रा᳓त्री च न᳓ बिभीतो᳓ न᳓ रि᳓ष्यतः ।  
+एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

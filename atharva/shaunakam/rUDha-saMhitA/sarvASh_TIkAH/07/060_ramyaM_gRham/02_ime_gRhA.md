@@ -19,10 +19,10 @@ Ppp. reads in **c** *vāmasya*, and at the end *jānatas*.
 Let these delightful Houses that are rich in power and store of milk, Replete with wealth and standing firm, become aware of our approach.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मे गृ॒हा म॑यो॒भुव॒ ऊर्ज॑स्वन्तः॒ पय॑स्वन्तः।  
-पू॒र्णा वा॒मेन॒ तिष्ठ॑न्त॒स्ते नो॑ जानन्त्वाय॒तः ॥
+इमे᳓ गृहा᳓ मयोभु᳓व ऊ᳓र्जस्वन्तः प᳓यस्वन्तः ।  
+पूर्णा᳓ वामे᳓न ति᳓ष्ठन्तस् ते᳓ नो जानन्त्व् आयतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

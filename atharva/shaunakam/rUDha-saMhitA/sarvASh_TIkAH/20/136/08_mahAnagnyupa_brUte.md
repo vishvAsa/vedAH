@@ -8,10 +8,10 @@ title = "०८ महानग्न्युप ब्रूते"
 Arnica eum alloquitur: Tum etiam tu defceisti. Ut silvae ignis. inflammatur, sic ardent mea membra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑हान॒ग्न्युप॑ ब्रूते भ्र॒ष्टोऽथाप्य॑भूभुवः।  
-यथा॑ वयो॒ विदाह्य॑ स्व॒र्गे न॒मवद॑ह्यते ॥
+महानग्न्यु᳓प ब्रूते भ्रष्टो᳓था᳓प्यभूभुवः ।  
+य᳓था वयो वि᳓दा᳓ह्य स्वर्गे᳓ नम᳓व᳓दह्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

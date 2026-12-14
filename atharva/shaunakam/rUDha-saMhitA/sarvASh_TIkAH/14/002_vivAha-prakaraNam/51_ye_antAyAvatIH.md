@@ -22,10 +22,10 @@ with vs. 44. The Anukr. notices this time the redundant syllable in
 May all the hems and borders all the threads that form the web and woof. The garment woven by the bride, be soft and pleasant to our touch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अन्ता॒याव॑तीः॒ सिचो॒ य ओत॑वो॒ ये च॒ तन्त॑वः।  
-वासो॒ यत्पत्नी॑भिरु॒तं तन्नः॑स्यो॒नमुप॑ स्पृशात् ॥
+ये᳓ अ᳓न्ता या᳓वतीः सि᳓चो य᳓ ओ᳓तवो ये᳓ च त᳓न्तवः ।  
+वा᳓सो य᳓त् प᳓त्नीभिर् उतं᳓ त᳓न् न स्योन᳓म् उ᳓प स्पृशात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

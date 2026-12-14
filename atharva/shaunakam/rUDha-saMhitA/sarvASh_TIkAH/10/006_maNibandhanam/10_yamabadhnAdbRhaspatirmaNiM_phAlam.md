@@ -19,11 +19,11 @@ Ppp. reads *tejas* for *śriyam*.
 The Charm Brihaspati, etc. This Charm did Chandra wear, with this conquered the forts of Asuras, the golden forts of Danavas. This yields him glory and renown, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्म॒णिं फालं॑ घृत॒श्चुत॑मु॒ग्रं ख॑दि॒रमोज॑से।  
-त बिभ्र॑च्च॒न्द्रमा॑ म॒णिमसु॑राणां॒ पुरो॑ऽजयद्दान॒वानां॑ हिर॒ण्ययीः॑।  
-सो अ॑स्मै॒ श्रिय॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् मणिं᳓ फा᳓लं घृतश्चु᳓तम् उग्र᳓म् खदिर᳓म् ओ᳓जसे ।  
+त᳓म् बि᳓भ्रच् चन्द्र᳓मा मणि᳓म् अ᳓सुराणां पु᳓रो ऽजयद् दानवा᳓नां हिरण्य᳓यीः ।  
+सो᳓ अस्मै श्रि᳓यम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

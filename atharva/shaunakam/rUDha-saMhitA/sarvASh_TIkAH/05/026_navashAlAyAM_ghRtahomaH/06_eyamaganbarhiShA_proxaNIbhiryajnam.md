@@ -18,9 +18,9 @@ A perfectly good pair of *triṣṭubh* pādas.
 Here Aditi is come--All hail!--preparing the rite with grass and lustral waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एयम॑गन्ब॒र्हिषा॒ प्रोक्ष॑णीभिर्य॒ज्ञं त॑न्वा॒नादि॑तिः॒ स्वाहा॑ ॥
+ए᳓य᳓म् अगन् बर्हि᳓षा प्रो᳓क्षणीभिर् यज्ञं᳓ तन्वाना᳓दितिः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

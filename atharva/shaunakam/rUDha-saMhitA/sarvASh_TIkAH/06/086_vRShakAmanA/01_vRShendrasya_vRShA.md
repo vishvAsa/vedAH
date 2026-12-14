@@ -20,10 +20,10 @@ in **a** can hardly stand; rather *āindrasya*, or, we may conjecture,
 This is the Lord of Indra, this the Lord of Heaven, the Lord of Earth, The Lord of all existing things: the one and only Lord be thou,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषेन्द्र॑स्य॒ वृषा॑ दि॒वो वृषा॑ पृथि॒व्या अ॒यम्।  
-वृषा॒ विश्व॑स्य भू॒तस्य॒ त्वमे॑कवृ॒षो भ॑व ॥
+वृ᳓षे᳓न्द्रस्य वृ᳓षा दिवो᳓ वृ᳓सा पृथिव्या᳓ अय᳓म् ।  
+वृ᳓षा वि᳓श्वस्य भूत᳓स्य त्व᳓म् एकवृषो᳓ भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

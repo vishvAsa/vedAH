@@ -26,10 +26,10 @@ Anukr. does not heed the redundant syllable in **c**. ⌊Ppp. combines
 I, As the Sun goes round the heaven, have travelled round the Serpents' race. I ward thy poison off, as Night parts all else living from the Sun.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ द्यामि॑व॒ सूर्योऽही॑नां॒ जनि॑मागमम्।  
-रात्री॒ जग॑दिवा॒न्यद्धं॒सात्तेना॑ ते वारये वि॒षम् ॥
+प᳓रि द्या᳓म् इव सू᳓र्यो᳓ ऽहीनां ज᳓निमागमम् ।  
+रा᳓त्री ज᳓गद् इवान्य᳓द् धंसा᳓त् ते᳓ना ते वारये विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

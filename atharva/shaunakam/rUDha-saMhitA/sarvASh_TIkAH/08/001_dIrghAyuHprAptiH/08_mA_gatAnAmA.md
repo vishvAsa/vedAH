@@ -22,10 +22,10 @@ cf. v. 30. 12 **b**.⌋
 Yearn not for the departed ones, for those who lead men far away. Rise up from darkness into light: come, both thy hands we clasp in ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा ग॒ताना॒मा दी॑धीथा॒ ये नय॑न्ति परा॒वत॑म्।  
-आ रो॑ह॒ तम॑सो॒ ज्योति॒रेह्या ते॒ हस्तौ॑ रभामहे ॥
+मा᳓ गता᳓नाम् आ᳓ दीधीथा ये᳓ न᳓यन्ति पराव᳓तम् ।  
+आ᳓ रोह त᳓मसो ज्यो᳓तिर् ए᳓ह्य् आ᳓ ते ह᳓स्तौ रभामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

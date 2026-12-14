@@ -28,10 +28,10 @@ the verse was explained above, under vs. 61.
 In immortality Vivasvan set us! Go from us Death, come to us life eternal! To good old age may he protect these people: let not their spirits pass away to Yama.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒वस्वा॑न्नोअमृत॒त्वे द॑धातु॒ परै॑तु मृ॒त्युर॒मृतं॑ न॒ ऐतु॑।  
-इ॑मान्रक्षतु॒ पुरु॑षा॒नाज॑रि॒म्णो मो ष्वे᳡षा॒मस॑वो य॒मं गुः॑ ॥
+विव᳓स्वान् नो अमृतत्वे᳓ दधातु प᳓रैतु मृत्यु᳓र् अमृ᳓तं न ऐ᳓तु ।  
+इमान् रक्षतु पु᳓रुषान् आ᳓ जरिम्णो᳓ मो᳓ स्व् ए᳙षाम् अ᳓सवो यमं᳓ गुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

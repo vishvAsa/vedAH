@@ -31,10 +31,10 @@ intention.⌋ Ppp. reads *janān asanāṁ*, ⌊and, in **b**, *divaṣṭambhen
 With Darbha that hath sprung from Gods, stationed in heaven, full many a time. With this have I won many men, have won and may I win them still.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒र्भेण॑ दे॒वजा॑तेन दि॒वि ष्ट॒म्भेन॒ शश्व॒दित्।  
-तेना॒हं शश्व॑तो॒ जनाँ॒ अस॑नं॒ सन॑वानि च ॥
+दर्भे᳓ण देव᳓जातेन दिवि᳓ ष्टम्भे᳓न श᳓श्वद् इ᳓त् ।  
+ते᳓नाहं᳓ श᳓श्वतो ज᳓नाँ अ᳓सनं स᳓नवानि च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

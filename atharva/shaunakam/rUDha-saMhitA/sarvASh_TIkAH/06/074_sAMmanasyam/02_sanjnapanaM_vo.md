@@ -32,10 +32,10 @@ suspect that the *avagraha* of *sám॰jñapayāmi* has blundered in from the
 Let there be union of your minds, let there be union of your hearts: All that is troubled in your lot with this I mend and harmonize.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒ज्ञप॑नं वो॒ मन॒सोऽथो॑ संज्ञप॑नं हृ॒दः।  
-अथो॒ भग॑स्य॒ यच्छ्रा॒न्तं तेन॒ संज्ञ॑पयामि वः ॥
+सम्ज्ञ᳓पनं वो म᳓नसो᳓ ऽथो सम्ज्ञ᳓पनम् हृदः᳓ ।  
+अ᳓थो भ᳓गस्य य᳓च् छ्रान्तं᳓ ते᳓न सं᳓ज्ञपयामि वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

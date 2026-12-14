@@ -17,9 +17,9 @@ I am about to make oblation.
 Should of his own accord rise to meet him and say, Vratya, give me permission. I will sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒यमे॑नमभ्यु॒देत्य॑ ब्रूया॒द्व्रात्याति॑ सृज हो॒ष्यामीति॑ ॥
+स्वय᳓म् एनम् अभ्युदे᳓त्य ब्रूयाद् व्रा᳓त्या᳓ति सृज होष्या᳓मी᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

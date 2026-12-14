@@ -21,10 +21,10 @@ expects us to make the unusual resolution *a-si-a* in **c**.
 The four-eyed worm, of every shape, the variegated, and the white I break and crush the creature's ribs, and tear away its head besides.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वरू॑पं चतुर॒क्षं क्रिमिं॑ सा॒रङ्ग॒मर्जु॑नम्।  
-शृ॒णाम्य॑स्य पृ॒ष्टीरपि॑ वृश्चामि॒ यच्छिरः॑ ॥
+विश्व᳓रूपं चतुरक्षं᳓ क्रि᳓मिं सार᳓ङ्गम् अ᳓र्जुनम् ।  
+शृणा᳓म्य् अस्य पृष्टी᳓र् अ᳓पि वृश्चामि य᳓च् छि᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

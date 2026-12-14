@@ -14,9 +14,9 @@ both right and truth and sun and moon and asterisms.
 Right and Truth and Sun and Moon and Stars followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमृ॒तं च॑ स॒त्यंच॒ सूर्य॑श्च च॒न्द्रश्च॒ नक्ष॑त्राणि चानु॒व्य᳡चलन् ॥
+त᳓म् ऋतं᳓ च सत्यं᳓ च सू᳓र्यश् च चन्द्र᳓श् च न᳓क्षत्राणि चानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

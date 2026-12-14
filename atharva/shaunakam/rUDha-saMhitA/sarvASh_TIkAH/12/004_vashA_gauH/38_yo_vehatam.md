@@ -21,10 +21,10 @@ interlines "in private": see vs. 53.⌋
 Whoever looking on the Cow as fruitless, cooks her flesh at home, Brihaspati compels his sons and children of his sons to beg.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वे॒हतं॒ मन्य॑मानो॒ऽमा च॒ पच॑ते व॒शाम्।  
-अप्य॑स्य पु॒त्रान्पौत्रां॑श्च या॒चय॑ते॒ बृह॒स्पतिः॑ ॥
+यो᳓ वेह᳓तं म᳓न्यमानो ऽमा᳓ च प᳓चते वशा᳓म् ।  
+अ᳓प्य् अस्य पुत्रा᳓न् पौ᳓त्रांश् च याच᳓यते बृ᳓हस्प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -44,10 +44,10 @@ You, O Agni, are the vow-protector among gods and among mortals;
 you are to be praised at sacrifices.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वम॑ग्ने व्रत॒पा अ॑सि दे॒व आ मर्त्ये॒ष्वा।  
-त्वं य॒ज्ञेष्वीड्यः॑ ॥
+त्व᳓म् अग्ने व्रतपा᳓ असि देव᳓ आ᳓ म᳓र्त्येष्व् आ᳓ ।  
+त्वं᳓ यज्ञे᳓ष्व् ई᳓ड्यः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

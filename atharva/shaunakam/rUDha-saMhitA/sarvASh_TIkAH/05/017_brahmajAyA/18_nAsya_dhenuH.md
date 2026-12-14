@@ -19,10 +19,10 @@ Ppp. reads for **a** *na tatra dhenur dohena*. ⌊See BR. vi. 1023.⌋
 His milch-cow doth not profit one, his draught-ox masters not the yoke, Wherever, severed from his wife, a Brahman spends the mourn- ful night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॑ धे॒नुः क॑ल्या॒णी नान॒ड्वान्त्स॑हते॒ धुर॑म्।  
-विजा॑नि॒र्यत्र॑ ब्राह्म॒णो रात्रिं॒ वस॑ति पा॒पया॑ ॥
+ना᳓स्य धेनुः᳓ कल्याणी᳓ ना᳓नड्वा᳓न्त् सहते धु᳓रम् ।  
+वि᳓जानिर् य᳓त्र ब्रह्मणो᳓ रा᳓त्रिं व᳓सति पाप᳓या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,9 +8,9 @@ title = "१० यदीयं हनत्कथम्"
 How, if he beat it, will he beat?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदी॒यं ह॑न॒त्कथं॑ हनत् ॥
+य᳓दीयं᳓ हनत् क᳓थं हनत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

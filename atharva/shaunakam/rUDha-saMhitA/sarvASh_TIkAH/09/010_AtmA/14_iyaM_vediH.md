@@ -24,10 +24,10 @@ ré. brahmāí ’vá vācáḥ* etc. The Anukr. absurdly calls the verse a
 The earth's most distant limit is this altar: this Soma is the Stallion's genial humour; This sacrifice the universe's centre: this Brahman highest heaven where Speech abideth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं वेदिः॒ परो॒ अन्तः॑ पृथि॒व्या अ॒यं सोमो॒ वृष्णो॒ अश्व॑स्य॒ रेतः॑।  
-अ॒यं य॒ज्ञो विश्व॑स्य॒ भुव॑नस्य॒ नाभि॑र्ब्र॒ह्मायं वा॒चः प॑र॒मं व्यो᳡म ॥
+इयं᳓ वे᳓दिः प᳓रो अ᳓न्तः पृथिव्या᳓ अयं᳓ सो᳓मो वृ᳓ष्णो अ᳓श्वस्य रे᳓तः ।  
+अयं᳓ यज्ञो᳓ वि᳓श्वस्य भु᳓वनस्य ना᳓भिर् ब्रह्मा᳓यं᳓ वाचः᳓ परमं᳓ व्यो᳙म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ save *tátas* for *tásmāt*. Ppp. reads in **b** *pāuruṣāt*, and in **d**
 In the beginning rose Viraj: Purusha from Viraj was born. As soon as he was born he spread westward and eastward o'er the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒राडग्रे॒ सम॑भवद्वि॒राजो॒ अधि॒ पूरु॑षः।  
-स जा॒तो अत्य॑रिच्यत प॒श्चाद्भूमि॒मथो॑ पु॒रः ॥
+विरा᳓ड् अ᳓ग्रे स᳓म् अभवद् विरा᳓जो अ᳓धि पू᳓रुषः ।  
+स᳓ जातो᳓ अ᳓त्य् अरिच्यत पश्चा᳓द् भू᳓मिम् अ᳓थो पुरः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -29,10 +29,10 @@ good *anuṣṭubh*, not *virāj*.
 Rough Plant, thou rough rude parasite, cut thou that man, O Rough and Rude, That thou mayst hinder from his act that man in all his manly strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृष्टि॑के॒ तृष्ट॑वन्दन॒ उद॒मूं छि॑न्धि तृष्टिके।  
-यथा॑ कृ॒तद्वि॒ष्टासो॒ऽमुष्मै॑ शे॒प्याव॑ते ॥
+तृ᳓ष्टिके तृ᳓ष्टवन्दन उ᳓द् अमूं᳓ छिन्धि तृष्टिके ।  
+य᳓था कृत᳓द्विष्टा᳓सो ऽमु᳓ष्मै शेप्या᳓वते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

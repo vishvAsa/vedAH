@@ -19,10 +19,10 @@ Ppp. reads *aruspānam* (or *-syā-*) in **a**, and in **b** *pṛthivyā
 Mighty is this wound-healing balm: from out the earth was it produced. This is the cure for morbid flow, this driveth malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑रु॒स्राण॑मि॒दं म॒हत्पृ॑थि॒व्या अध्युद्भृ॑तम्।  
-तदा॑स्रा॒वस्य॑ भेष॒जं तदु॒ रोग॑मनीनशत् ॥
+अरुस्रा᳓णम् इदं᳓ मह᳓त् पृथिव्या᳓ अ᳓ध्य् उ᳓द्भृतम् ।  
+त᳓द् आस्राव᳓स्य भेषजं᳓ त᳓द् उ रो᳓गम् अनीनशत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

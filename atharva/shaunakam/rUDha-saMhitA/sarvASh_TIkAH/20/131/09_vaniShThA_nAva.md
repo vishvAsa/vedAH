@@ -8,9 +8,9 @@ title = "०९ वनिष्ठा नाव"
 The ladle doth not hold apart
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वनि॑ष्ठा॒ नाव॑ गृ॒ह्यन्ति॑ ॥
+व᳓निष्ठा ना᳓व गृह्य᳓न्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

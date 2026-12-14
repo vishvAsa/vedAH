@@ -18,9 +18,9 @@ With the last two verses compare parts of x. 5. 24.
 May they carry sin away from us, may they carry away from us the evil dream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रास्मदेनो॑वहन्तु॒ प्र दुः॒ष्वप्न्यं॑ वहन्तु ॥
+प्रा᳓स्म᳓द् ए᳓नो वहन्तु प्र᳓ दुष्व᳓प्न्यं वहन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

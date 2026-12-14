@@ -30,10 +30,10 @@ hymn, contains 5 hymns and 39 verses; the Anukr. quotation is *nava ca*.
 Bone of the Good became the pearl's shell-mother endowed with soul it moveth in the waters. I bind this on thee for life, strength, and vigour, for long life lasting through a hundred autumns. May the pearl's mother keep and guard thee safely!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वाना॒मस्थि॒ कृश॑नं बभूव॒ तदा॑त्म॒न्वच्च॑रत्य॒प्स्व१॒॑न्तः।  
-तत्ते॑ बध्ना॒म्यायु॑षे॒ वर्च॑से॒ बला॑य दीर्घायु॒त्वाय॑ श॒तशा॑रदाय कार्श॒नस्त्वा॒भि र॑क्षतु ॥
+देवा᳓नाम् अ᳓स्थि कृ᳓शनं बभूव त᳓द् आत्मन्व᳓च् चरत्य् अप्स्व् अ᳙१न्तः᳓ ।  
+त᳓त् ते बध्नाम्य् आ᳓युषे व᳓र्चसे ब᳓लाय दीर्घायुत्वा᳓य शत᳓शारदाय कार्शन᳓स् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

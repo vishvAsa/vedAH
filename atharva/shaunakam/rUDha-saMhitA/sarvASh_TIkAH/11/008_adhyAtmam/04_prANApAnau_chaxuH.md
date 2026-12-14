@@ -21,10 +21,10 @@ three pādas as vs. 26 **a, b, c** below. Ppp. combines *vā ”kūtim* in
 Inbreath and outbreath, eye and ear, decay and freedom from. decay, Spiration upward and diffused, voice, mind have brought us wish and plan.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑णापा॒नौ चक्षुः॒ श्रोत्र॒मक्षि॑तिश्च॒ क्षिति॑श्च॒ या।  
-व्या॑नोदा॒नौ वाङ्मन॒स्ते वा आकू॑ति॒माव॑हन् ॥
+प्राणापानौ᳓ च᳓क्षुः श्रो᳓त्रम् अ᳓क्षितिश् च क्षि᳓तिश् च या᳓ ।  
+व्यानोदानौ᳓ वा᳓ङ् म᳓नस् ते᳓ वा᳓ आ᳓कूतिम् आ᳓वहन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

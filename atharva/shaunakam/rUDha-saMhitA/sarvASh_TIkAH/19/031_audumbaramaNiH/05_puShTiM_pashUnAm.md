@@ -19,10 +19,10 @@ Nearly all the mss. accent this time *puṣṭím*.
 I have obtained abundant wealth of cattle, bipeds and quad- rupeds, and corn in plenty. Savitar and Brihaspati vouchsafe me the milk of kine and herbs' refreshing juices!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒ष्टिं प॑शू॒नां परि॑ जग्रभा॒हं चतु॑ष्पदां द्वि॒पदां॒ यच्च॑ धा॒न्य᳡म्।  
-पयः॑ पशू॒नां रस॒मोष॑धीनां॒ बृह॒स्पतिः॑ सवि॒ता मे॒ नि य॑च्छात् ॥
+पुष्टिं᳓ पशूना᳓म् प᳓रि जग्रभाहं᳓ च᳓तुष्पदां द्विप᳓दां य᳓च् च धान्य᳙म् ।  
+प᳓यः पशूनां᳓ र᳓सम् ओ᳓षधीनां बृ᳓हस्प᳓तिः सविता᳓ मे नि᳓ यछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

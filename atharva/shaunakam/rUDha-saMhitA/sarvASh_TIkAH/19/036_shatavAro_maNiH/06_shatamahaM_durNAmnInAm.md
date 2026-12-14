@@ -30,10 +30,10 @@ is masculine. ⌊For the play in **d**, cf. my note to xviii. 3. 29.⌋
 Hundred she-fiends, a hundred of Gandharvas and Apsarasas, A hundred of dog-mated nymphs, I keep away with Hundred- Hair
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तम॒हं दु॒र्णाम्नी॑नां गन्धर्वाप्स॒रसां॑ श॒तम्।  
-श॒तं श॒श्व॒न्वती॑नां श॒तवा॑रेण वारये ॥
+शत᳓म् अहं᳓ दुर्णा᳓म्नीनां गन्धर्वाप्सर᳓सां शत᳓म् ।  
+शत᳓म् शश्वन्व᳓तीनां शत᳓वारेण वारये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

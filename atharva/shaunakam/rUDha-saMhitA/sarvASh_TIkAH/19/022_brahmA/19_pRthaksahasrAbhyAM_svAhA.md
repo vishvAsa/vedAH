@@ -16,9 +16,9 @@ title = "१९ पृथक्सहस्राभ्यां स्वाह
 To those two with separate thousands, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थक्स॒ह॒स्राभ्यां॒ स्वाहा॑ ॥
+पृथक्सहस्रा᳓भ्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

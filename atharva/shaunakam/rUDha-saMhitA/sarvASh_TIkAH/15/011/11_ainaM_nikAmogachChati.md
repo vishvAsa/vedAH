@@ -18,9 +18,9 @@ One would like to emend *nikāmé* to *-mī́*.
 His desire comes to him who possesses this knowledge and he gains the complete satisfaction of his wish.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐनं॑ निका॒मोग॑च्छति निका॒मे नि॑का॒मस्य॑ भवति॒ य ए॒वं वेद॑ ॥
+ऐ᳓नं निकामो᳓ गछति निकामे᳓ निकाम᳓स्य भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

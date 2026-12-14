@@ -8,10 +8,10 @@ title = "०१ भुगित्यभिगतः शलित्यपक्
 Bang! here he is. A dog,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भुगि॑त्य॒भिग॑तः॒ शलि॑त्य॒पक्रा॑न्तः॒ फलि॑त्य॒भिष्ठि॑तः।  
-दु॒न्दुभि॑माहनना॒भ्यां जरितरोथा॑मो दै॒व ॥
+भु᳓ग् इत्य् अभि᳓गतः श᳓लित्यप᳓क्रान्तः फ᳓लित्यभि᳓ष्ठितः ।  
+दुन्दु᳓भिम् आहननाभ्यां᳓ ज᳓रि᳓त᳓रो᳓थामो दैव᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

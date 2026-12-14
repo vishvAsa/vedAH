@@ -30,10 +30,10 @@ Scherman.
 He verily who knows the Reed of Gold that stands amid the flood, is the mysterious Lord of Life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वे॑त॒सं हि॑र॒ण्ययं॑ तिष्ठन्तं सलि॒ले वेद॑।  
-स वै गुह्यः॑ प्र॒जाप॑तिः ॥
+यो᳓ वेतसं᳓ हिरण्य᳓यं तिष्ठन्तं सलिले᳓ वे᳓द ।  
+स᳓ वै᳓ गु᳓ह्यः प्रजा᳓पतिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

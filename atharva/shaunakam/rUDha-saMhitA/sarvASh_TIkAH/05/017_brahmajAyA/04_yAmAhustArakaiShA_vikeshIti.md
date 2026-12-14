@@ -24,10 +24,10 @@ Kāuś. 126.
 She whom they call the star with loosened tresses, descending as. misfortune on the village, The Brahman's consort, she disturbs the kingdom where hath appeared the hare with fiery flashing.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यामा॒हुस्तार॑कै॒षा वि॑के॒शीति॑ दु॒च्छुनां॒ ग्राम॑मव॒पद्य॑मानाम्।  
-सा ब्र॑ह्मजा॒या वि दु॑नोति रा॒ष्ट्रं यत्र॒ प्रापा॑दि श॒श उ॑ल्कु॒षीमा॑न् ॥
+या᳓म् आहु᳓स् ता᳓रकैषा᳓ विकेशी᳓ति दुछु᳓नां ग्रा᳓मम् अवप᳓द्यमानाम् ।  
+सा᳓ ब्रह्मजाया᳓ वि᳓ दुनोति राष्ट्रं᳓ य᳓त्र प्रा᳓पादि शश᳓ उल्कुषी᳓मान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

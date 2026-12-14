@@ -16,10 +16,10 @@ title = "०३ तस्यव्रात्यस्य योऽस्य"
 His first vital breath, called Upward, is this Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ प्रथ॒मः प्रा॒ण ऊ॒र्ध्वो नामा॒यं सो अ॒ग्निः ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य प्रथमः᳓ प्राण᳓ ऊर्ध्वो᳓ ना᳓मायं᳓ सो᳓ अग्निः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

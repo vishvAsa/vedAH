@@ -23,10 +23,10 @@ suggests that *pṛkṣāmahe* (root *pṛc*) may be intended.⌋
 Since, Agni, with our fervent zeal we undergo austerity, May we be dear to Sacred Lore, may we be wise and live long lives.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑ग्ने॒ तप॑सा॒ तप॑ उपत॒प्याम॑हे॒ तपः॑।  
-प्रि॒याः श्रु॒तस्य॑ भूया॒स्मायु॑ष्मन्तः सुमे॒धसः॑ ॥
+य᳓द् अग्ने त᳓पसा त᳓प उपतप्या᳓महे त᳓पः ।  
+प्रियाः᳓ श्रुत᳓स्य भूयास्मा᳓युष्मन्तः सुमेध᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

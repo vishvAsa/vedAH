@@ -25,10 +25,10 @@ The first half-verse (13 + 11: 8 + 8) is irregular.
 Hither hath come this one, the most effectual of herbs and plants.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ वः प्रे॒ङ्खा हरि॑ता॒ अर्जु॑ना उ॒त यत्रा॑घा॒टाः क॑र्क॒र्यः॑ सं॒वद॑न्ति।  
-तत्परे॑ताप्सरसः॒ प्रति॑बुद्धा अभूतन ॥
+य᳓त्र वः प्रेङ्खा᳓ ह᳓रिता अ᳓र्जुना उत᳓ य᳓त्राघाताः᳓ कर्कर्यः᳙ संव᳓दन्ति ।  
+त᳓त् प᳓रेताप्सरसः प्र᳓तिबुद्धा अभूतन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

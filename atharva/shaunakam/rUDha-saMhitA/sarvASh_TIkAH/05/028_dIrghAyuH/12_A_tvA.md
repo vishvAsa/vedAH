@@ -21,10 +21,10 @@ Ppp., seem to be independent of what precedes.
 Aryaman be thy binder-on, and Pushan and Brihaspati: Whatever name the brood of day possess, therewith we fasten thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑ चृतत्वर्य॒मा पू॒षा बृह॒स्पतिः॑।  
-अह॑र्जातस्य॒ यन्नाम॒ तेन॒ त्वाति॑ चृतामसि ॥
+आ᳓ त्वा चृतत्व् अर्यमा᳓ पूषा᳓ बृ᳓हस्प᳓तिः ।  
+अ᳓हर्जातस्य य᳓न् ना᳓म ते᳓न त्वा᳓ति चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

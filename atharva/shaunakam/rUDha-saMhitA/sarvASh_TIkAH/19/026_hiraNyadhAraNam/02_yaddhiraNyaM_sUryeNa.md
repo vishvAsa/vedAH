@@ -25,10 +25,10 @@ comm. reads *sṛjatu*. As to *bibharti* at the end, see note to vs. i.
 The men of ancient time with children round them longed for this Gold, bright with the Sun's own colour, This shall endow thee, as it shines, with splendour, and long shall be the life of him who wears it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्धिर॑ण्यं॒ सूर्ये॑ण सु॒वर्णं॑ प्र॒जाव॑न्तो॒ मन॑वः॒ पूर्व॑ ईषि॒रे।  
-तत्त्वा॑ च॒न्द्रं वर्च॑सा॒ सं सृ॑ज॒त्यायु॑ष्मान्भवति॒ यो बि॒भर्ति॑ ॥
+य᳓द् धि᳓रण्यं सू᳓र्येण सुव᳓र्णम् प्रजा᳓वन्तो म᳓नवः पू᳓र्व ईषिरे᳓ ।  
+त᳓त् त्वा चन्द्रं᳓ व᳓र्चसा सं᳓ सृजत्य् आ᳓युष्मान् भवति यो᳓ बिभ᳓र्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

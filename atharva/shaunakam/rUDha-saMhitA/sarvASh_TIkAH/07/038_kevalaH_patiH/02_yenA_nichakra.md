@@ -21,10 +21,10 @@ Oertel, JAOS. xix². 120.⌋ ⌊Ppp. corrupt, as noted above.⌋
 This Herb wherewith the Asuri drew Indra downward from the Gods, With this same Herb I draw thee close that I may be most dear to thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॑ निच॒क्र आ॑सु॒रीन्द्रं॑ दे॒वेभ्य॒स्परि॑।  
-तेना॒ नि कु॑र्वे॒ त्वाम॒हं यथा॒ तेऽसा॑नि॒ सुप्रि॑या ॥
+ये᳓ना निचक्र᳓ आसुरी᳓न्द्रं देवे᳓भ्यस् प᳓रि ।  
+ते᳓ना नि᳓ कुर्वे त्वा᳓म् अहं᳓ य᳓था ते᳓ ऽसानि सु᳓प्रिया ॥
 </details>
 
 <details><summary>पदपाठः</summary>

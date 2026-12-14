@@ -23,9 +23,9 @@ Berlin ed.⌋
 He who holds Gods within himself, the rampart and defence of men, Agni, the sacred household fire, hath come and stands between them both.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न्त॒र्धिर्दे॒वानां॑ परि॒धिर्म॑नु॒ष्या᳡णाम॒ग्निर्गा॑र्ह्पत्य उ॒भया॑नन्त॒रा श्रि॒तः ॥
+अन्तर्धि᳓र् देवा᳓नां परिधि᳓र् मनुष्या᳙णाम् अग्नि᳓र् गार्ह्पत्य उभ᳓यान् अन्तरा᳓ श्रितः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

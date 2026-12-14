@@ -24,10 +24,10 @@ exposition. Ppp. gives *gṛhṇīyāṁ teṣāṁ bhāumānaṁ*.
 I win great plenty, while I wear the Amulet of Udumbara. Of quadrupeds and bipeds, of juices and food of every sort.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्द्वि॒पाच्च॒ चतु॑ष्पाच्च॒ यान्यन्ना॑नि॒ ये रसाः॑।  
-गृ॒ह्णे॒३॒॑हं त्वे॑षां भू॒मानं॒ बिभ्र॒दौदु॑म्बरं म॒णिम् ॥
+य᳓द् द्विपा᳓च् च च᳓तुष्पाच् च या᳓न्य् अ᳓न्नानि ये᳓ र᳓साः ।  
+गृह्णे᳙३ ऽहं᳓ त्व् ए᳙षां भूमा᳓नं बि᳓भ्रद् औ᳓दुम्बरं मणि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

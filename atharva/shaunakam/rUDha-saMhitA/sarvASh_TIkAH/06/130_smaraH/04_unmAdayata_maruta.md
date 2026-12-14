@@ -17,10 +17,10 @@ Agni, do thou craze \[him\]; let yon \[man\] burn for me.
 Madden him, Maruts, madden him. Madden him, madden him, O Air. Madden him, Agni, madden him. Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उन्मा॑दयत मरुत॒ उद॑न्तरिक्ष मादय।  
-अग्न॒ उन्मा॑दया॒ त्वम॒सौ मामनु॑ शोचतु ॥
+उ᳓न् मादयत मरुत उ᳓द् अन्तरिक्ष मादय ।  
+अ᳓ग्न उ᳓न् मादया त्व᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

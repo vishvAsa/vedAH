@@ -18,10 +18,10 @@ The comm. renders *samasyatām* by *saṁyojayatām*.
 May Varuna and Mitra, may Sarasvati the Goddess, May the centre of the earth, and both her limits bring thee close to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मह्यं॑ त्वा मि॒त्रावरु॑णौ॒ मह्यं॑ दे॒वी सर॑स्वती।  
-मह्यं॑ त्वा॒ मध्यं॒ भूम्या॑ उ॒भावन्तौ॒ सम॑स्यताम् ॥
+म᳓ह्यं त्वा मित्रा᳓व᳓रुणौ म᳓ह्यं देवी᳓ स᳓रस्वती ।  
+म᳓ह्यं त्वा म᳓ध्यं भू᳓म्या उभा᳓व् अ᳓न्तौ स᳓म् अस्यताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

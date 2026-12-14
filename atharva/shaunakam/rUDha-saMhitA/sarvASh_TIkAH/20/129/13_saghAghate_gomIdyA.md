@@ -8,9 +8,9 @@ title = "१३ सघाघते गोमीद्या"
 As by their dung the course of kine. What wouldst thou in the home of men? (with next verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सघा॑घते॒ गोमी॒द्या गोग॑ती॒रिति॑ ॥
+स᳓घाघते गो᳓मीद्या᳓ गो᳓गतीर् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

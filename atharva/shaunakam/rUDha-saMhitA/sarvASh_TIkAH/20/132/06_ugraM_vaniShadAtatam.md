@@ -8,9 +8,9 @@ title = "०६ उग्रं वनिषदाततम्"
 he shall obtain it strong and stretched.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒ग्रं व॑नि॒षदा॑ततम् ॥
+उग्रं᳓ वनिष᳓दाततम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

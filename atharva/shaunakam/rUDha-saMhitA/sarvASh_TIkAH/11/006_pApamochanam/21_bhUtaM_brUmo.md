@@ -21,10 +21,10 @@ brūmas*.
 The spirit, yea, the spirits' Lord, ruler of spirits, we address. Together let all spirits meet: may these deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भू॒तं ब्रू॑मो भूत॒पतिं॑ भू॒ताना॑मु॒त यो व॒शी।  
-भू॒तानि॒ सर्वा॑ सं॒गत्य॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+भूतं᳓ ब्रूमो भूतप᳓तिं भूता᳓नाम् उत᳓ यो᳓ वशी᳓ ।  
+भूता᳓नि स᳓र्वा संग᳓त्य ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ had **a, b** above as 2 **c, d**, and **c** as 6 **b**.⌋
 He who withholds the Cow of Gods from Rishis' sons who ask the gift Is made an alien to the Gods, and subject to the Brahmans' wrath:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॑र्षे॒येभ्यो॒ याच॑द्भ्यो दे॒वानां॒ गां न दित्स॑ति।  
-आ स दे॒वेषु॑ वृश्चते ब्राह्म॒णानां॑ च म॒न्यवे॑ ॥
+य᳓ आर्षेये᳓भ्यो या᳓चद्भ्यो देवा᳓नां गां᳓ न᳓ दि᳓त्सति ।  
+आ᳓ स᳓ देवे᳓षु वृश्चते ब्राह्मणा᳓नां च मन्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

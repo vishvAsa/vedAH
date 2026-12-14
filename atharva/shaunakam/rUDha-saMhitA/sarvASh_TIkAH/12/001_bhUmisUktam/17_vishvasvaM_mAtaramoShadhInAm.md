@@ -24,10 +24,10 @@ reproduced in translation.⌋
 Kind, ever gracious be the Earth we tread on, the firm Earth, Prithivi, borne up by Order, mother of plants and herbs, the all-producer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑श्व॒स्वं᳡ मा॒तर॒मोष॑धीनां ध्रु॒वां भूमिं॑ पृथि॒वीं धर्म॑णा धृ॒ताम्।  
-शि॒वां स्यो॒नामनु॑ चरेम वि॒श्वहा॑ ॥
+विश्वस्वं᳙ मात᳓रम् ओ᳓षधीनां ध्रुवां᳓ भू᳓मिं पृथिवीं᳓ ध᳓र्मणा धृता᳓म् ।  
+शिवां᳓ स्योना᳓म् अ᳓नु चरेम विश्व᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

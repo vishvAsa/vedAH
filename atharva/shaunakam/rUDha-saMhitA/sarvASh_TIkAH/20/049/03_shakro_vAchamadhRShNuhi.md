@@ -8,10 +8,10 @@ title = "०३ शक्रो वाचमधृष्णुहि"
 Praise with the voice the Mighty: he rules in each realm. In transport he Hath set upon the sacred grass.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒क्रो वाच॒मधृ॑ष्णुहि॒ धाम॑धर्म॒न्वि रा॑जति।  
-विम॑दन्ब॒र्हिरास॑रन् ॥
+शक्रो᳓ वा᳓चम् अ᳓धृष्णुहि धा᳓मधर्मन् वि᳓ राजति ।  
+वि᳓मदन् बर्हि᳓र् आ᳓सरन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

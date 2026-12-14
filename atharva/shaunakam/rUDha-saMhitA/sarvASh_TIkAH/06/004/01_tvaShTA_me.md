@@ -26,10 +26,10 @@ notice.
 May Tvashtar, Brahmanaspati, Parjanya hear my holy prayer. May Aditi with all her sons, the brothers, guard us, invincible, protecting power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वष्टा॑ मे॒ दैव्यं॒ वचः॑ प॒र्जन्यो॒ ब्रह्म॑ण॒स्पतिः॑।  
-पु॒त्रैर्भ्रातृ॑भि॒रदि॑ति॒र्नु पा॑तु नो दु॒ष्टरं॒ त्राय॑माणं॒ सहः॑ ॥
+त्व᳓ष्टा मे दै᳓व्यं व᳓चः पर्ज᳓न्यो ब्र᳓ह्मणस् प᳓तिः ।  
+पुत्रै᳓र् भ्रा᳓तृभिर् अ᳓दितिर् नु᳓ पातु नो दुष्ट᳓रं त्रा᳓यमाणं स᳓हः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

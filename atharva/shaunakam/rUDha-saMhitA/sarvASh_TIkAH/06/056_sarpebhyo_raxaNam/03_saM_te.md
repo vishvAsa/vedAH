@@ -23,10 +23,10 @@ some object or instrument used in the incantation.
 I close together fangs with fang, I close together jaws with jaw. I close together tongue with tongue, I close together mouth with mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं ते॑ हन्मि द॒ता द॒तः समु॑ ते॒ हन्वा॒ हनू॑।  
-सं ते॑ जि॒ह्वया॑ जि॒ह्वां सम्वा॒स्नाह॑ आ॒स्य᳡म् ॥
+सं᳓ ते हन्मि दता᳓ दतः᳓ स᳓म् उ ते ह᳓न्वा ह᳓नू ।  
+सं᳓ ते जिह्व᳓या जिह्वां᳓ स᳓म् व् आस्ना᳓ह आस्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

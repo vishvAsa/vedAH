@@ -19,9 +19,9 @@ reciters give the same. ⌊But cf. p. 931, ¶6, end.⌋
 Hail, twenty!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विं॑श॒तिः स्वाहा॑ ॥
+विंशतिः᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

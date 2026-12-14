@@ -24,10 +24,10 @@ after our vs. 4. Pāda **b** lacks a syllable, unnoticed by the Anukr.
 Thou art the Lord of all terrestrial cattle, of cattle born and to be born hereafter. Let not breath drawn or breath emitted fail him. Let not his friends, let not his foemen slay him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमी॑शिषे पशू॒नां पार्थि॑वानां॒ ये जा॒ता उ॒त वा॒ ये ज॒नित्राः॑।  
-मेमं प्रा॒णो हा॑सीन्मो अपा॒नो मेमं मि॒त्रा व॑धिषु॒र्मो अ॒मित्राः॑ ॥
+त्व᳓म् ईशिषे पशूना᳓म् पा᳓र्थिवानां ये᳓ जाता᳓ उत᳓ वा ये᳓ जनि᳓त्राः ।  
+मे᳓मं᳓ प्राणो᳓ हासीन् मो अपानो᳓ मे᳓मं᳓ मित्रा᳓ वधिषुर् मो᳓ अमि᳓त्राः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

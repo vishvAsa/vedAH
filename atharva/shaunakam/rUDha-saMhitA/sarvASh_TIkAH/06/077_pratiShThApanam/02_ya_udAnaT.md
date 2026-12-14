@@ -22,10 +22,10 @@ and *parā́yaṇam* for *nyā́yanam* in **b**. The comm. appears to read
 I call the Herdsman, him who knows the way to drive the cattle forth, Who knows the way to drive them home, to drive them back and drive them in.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य उ॒दान॑ट् प॒राय॑णं॒ य उ॒दान॒ण्न्याय॑नम्।  
-आ॒वर्त॑नं नि॒वर्त॑नं॒ यो गो॒पा अपि॒ तं हु॑वे ॥
+य᳓ उदा᳓नत् परा᳓यणं य᳓ उदा᳓नण् न्या᳓यनम् ।  
+आव᳓र्तनम् निव᳓र्तनं यो᳓ गोपा᳓ अ᳓पि तं᳓ हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

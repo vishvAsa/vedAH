@@ -22,10 +22,10 @@ has *pannagās* (*pādena na gacchantaḥ*); for *pādaya* in **c**,
 Sightless and with distorted eyes, impotent. woman less be they. O Healing Plant, cast each away who, not her husband, would approach this woman wedded to her lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑र्यस्ता॒क्षा अप्र॑चङ्कशा अस्त्रै॒णाः स॑न्तु॒ पण्ड॑गाः।  
-अव॑ भेषज पादय॒ य इ॒मां सं॒विवृ॑त्स॒त्यप॑तिः स्वप॒तिं स्त्रिय॑म् ॥
+पर्यस्ताक्षा᳓ अ᳓प्रचङ्कशा अस्त्रैणाः᳓ सन्तु प᳓ण्डगाः ।  
+अ᳓व भेषज पादय य᳓ इमां᳓ संवि᳓वृत्सत्य् अ᳓पतिः स्वपतिं᳓ स्त्रि᳓यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

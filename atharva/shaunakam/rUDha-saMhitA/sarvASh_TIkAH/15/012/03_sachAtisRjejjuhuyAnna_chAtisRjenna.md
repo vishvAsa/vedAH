@@ -17,9 +17,9 @@ he may not make oblation.
 And if he gives permission he should sacrifice, if he does not permit him he should not sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सचा॑तिसृ॒जेज्जु॑हु॒यान्न चा॑तिसृ॒जेन्न जु॑हुयात् ॥
+स᳓ चातिसृजे᳓ज् जुहुया᳓न् न᳓ चातिसृजे᳓न् न᳓ जुहुयात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

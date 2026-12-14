@@ -20,10 +20,10 @@ if the word were a neut. pl. from the stem *śaknuvánt*. Ppp. has in
 Ye who delight in nectar and in fatness, ye without whom men have no strength or power, To me, O Heaven and Earth, be ye auspicious. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये की॒लाले॑न त॒र्पय॑थो॒ ये घृ॒तेन॒ याभ्या॑मृ॒ते न किं च॒न श॑क्नु॒वन्ति॑।  
-द्यावा॑पृथिवी॒ भव॑तं मे स्यो॒ने ते नो॑ मुञ्चत॒मंह॑सः ॥
+ये᳓ कीला᳓लेन तर्प᳓यथो ये᳓ घृते᳓न या᳓भ्याम् ऋते᳓ न᳓ किं᳓ चन᳓ शक्नुव᳓न्ति ।  
+द्या᳓वापृथिवी भ᳓वतं मे स्योने᳓ ते᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -27,10 +27,10 @@ VS. is quite different: *dh. dh. mánasā vācā́ sómam áva nayāmi: áthā n
 We laid the constant Soma on with constant sacrificial gift, That Indra may make all the tribes unanimous and only ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वं ध्रु॒वेण॑ ह॒विषाव॒ सोमं॑ नयामसि।  
-यथा॑ न॒ इन्द्रः॒ केव॑ली॒र्विशः॒ संम॑नस॒स्कर॑त् ॥
+ध्रुवं᳓ ध्रुवे᳓ण हवि᳓षा᳓व सो᳓मं नयामसि ।  
+य᳓था न इ᳓न्द्रः के᳓वलीर् वि᳓शः सं᳓मनसस् क᳓रत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

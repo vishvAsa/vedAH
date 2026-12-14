@@ -17,9 +17,9 @@ thou give me: hail!
 Arayis' ruiner art thou, give me to drive Arayis off. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑राय॒क्षय॑णमस्यराय॒चात॑नं मे दाः॒ स्वाहा॑ ॥
+अरायक्ष᳓यणम् अस्य् अरायचा᳓तनं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

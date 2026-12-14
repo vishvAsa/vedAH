@@ -20,10 +20,10 @@ quotes the verse to accompany the laying down of the enclosing sticks.
 Hither we call the firmly held, the all-supporting Prithivi, On whom the trees, lords of the wood, stand evermore immov- able.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॑ वृ॒क्षा वा॑नस्प॒त्या ध्रु॒वास्तिष्ठ॑न्ति वि॒श्वहा॑।  
-पृ॑थि॒वीं वि॒श्वधा॑यसं धृ॒ताम॒च्छाव॑दामसि ॥
+य᳓स्यां वृक्षा᳓ वानस्पत्या᳓ ध्रुवा᳓स् ति᳓ष्ठन्ति विश्व᳓हा ।  
+पृथिवीं᳓ विश्व᳓धायसं धृता᳓म् अछा᳓वदामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

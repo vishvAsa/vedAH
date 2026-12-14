@@ -20,10 +20,10 @@ quoted, with others (see note to vs. 1), in Kāuś. 71. 8.
 The Flesh-eater hath entered him: he hath pursued the Flesh- eater. Making two tigers different-wise, I bear away the ungracious one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं क्र॒व्यादा वि॑वेशा॒यं क्र॒व्याद॒मन्व॑गात्।  
-व्या॒घ्रौ कृ॒त्वा ना॑ना॒नं तं ह॑रामि शिवाप॒रम् ॥
+इमं᳓ क्रव्या᳓द् आ᳓ विवेशायं᳓ क्रव्या᳓दम् अ᳓न्व् अगात् ।  
+व्याग्रौ᳓ कृत्वा᳓ नानानं᳓ तं᳓ हरामि शिवापर᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

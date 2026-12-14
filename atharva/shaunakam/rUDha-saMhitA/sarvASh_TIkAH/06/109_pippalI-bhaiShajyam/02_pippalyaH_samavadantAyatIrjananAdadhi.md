@@ -28,10 +28,10 @@ ends with *pāuruṣaḥ*.⌋
 When from their origin they came, the Berries spake among themselves: The man whom we shall find alive shall never suffer injury.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॑प्प॒ल्यः१॒॑ सम॑वदन्ताय॒तीर्जन॑ना॒दधि॑।  
-यं जी॒वम॒श्नवा॑महै॒ न स रि॑ष्याति॒ पूरु॑षः ॥
+पिप्पल्य᳙१ः स᳓म् अवदन्तायती᳓र् ज᳓ननाद् अ᳓धि ।  
+यं᳓ जीव᳓म् अश्न᳓वामहै न᳓ स᳓ रिष्याति पू᳓रुषः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

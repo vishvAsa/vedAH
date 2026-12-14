@@ -22,10 +22,10 @@ text emends to *lokè*.
 Good milker, with rice-cake as calf, she in the world comes nigh to him, To him who gave her as a gift the Cow grants every hope and. wish.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॑रो॒डाश॑वत्सा सु॒दुघा॑ लो॒केऽस्मा॒ उप॑ तिष्ठति।  
-सास्मै॒ सर्वा॒न्कामा॑न्व॒शा प्र॑द॒दुषे॑ दुहे ॥
+पुरोडा᳓शवत्सा सुदु᳓घा लोके᳓ ऽस्मा उ᳓प तिष्ठति ।  
+सा᳓स्मै स᳓र्वान् का᳓मान् वशा᳓ प्रददु᳓षे दुहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

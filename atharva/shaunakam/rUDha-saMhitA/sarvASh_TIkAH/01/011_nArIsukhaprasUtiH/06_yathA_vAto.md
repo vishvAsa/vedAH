@@ -27,10 +27,10 @@ of *an.* 1 belongs rather here than there).
 Sicut ventus, sicut mens, sicut alites volant, sic, decem mensium puer, cum placenta descende: descendat placenta.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वातो॒ यथा॒ मनो॒ यथा॒ पत॑न्ति प॒क्षिणः॑।  
-ए॒वा त्वं द॑शमास्य सा॒कं ज॒रायु॑णा प॒ताव॑ ज॒रायु॑ पद्यताम् ॥
+य᳓था वा᳓तो य᳓था म᳓नो य᳓था प᳓तन्ति पक्षि᳓णः ।  
+एवा᳓ त्वं᳓ दशमास्य साकं᳓ जरा᳓युणा पता᳓व जरा᳓यु पद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

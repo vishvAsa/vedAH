@@ -29,10 +29,10 @@ sadh-*.
 For splendour, seize on her whom all men worship, becoming pure yourselves, and bright, and brilliant. Here, through our prayer rejoicing in the banquet, long may we look upon the Sun ascending.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रीं वर्च॑स॒ आ र॑भध्वं शु॒द्धा भव॑न्तः॒ शुच॑यः पाव॒काः।  
-इ॒हेड॑या सध॒मादं॒ मद॑न्तो॒ ज्योक्प॑श्येम॒ सूर्य॑मु॒च्चर॑न्तम् ॥
+वैश्वानरीं᳓ व᳓र्चस आ᳓ रभध्वं शुद्धा᳓ भ᳓वन्तः शु᳓चयः पावकाः᳓ ।  
+इहे᳓डया सधमा᳓दं म᳓दन्तो ज्यो᳓क् पश्येम सू᳓र्यम् उच्च᳓रन्तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

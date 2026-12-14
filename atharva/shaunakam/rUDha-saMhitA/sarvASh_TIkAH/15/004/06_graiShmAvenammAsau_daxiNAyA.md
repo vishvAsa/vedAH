@@ -19,9 +19,9 @@ who knoweth thus.
 They made the two Dewy months his protectors from the region of the zenith, and Heaven and the Adityas superintendents. The two Dewy months, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्रैष्मा॑वेनं॒मासौ॒ दक्षि॑णाया दि॒शो गो॑पायतो यज्ञाय॒ज्ञियं॑ च वामदे॒व्यं चानु॑ तिष्ठतो॒ यए॒वं वेद॑ ॥
+ग्रै᳓ष्माव् एनं मा᳓सौ द᳓क्षिणाया दिशो᳓ गोपायतो यज्ञायज्ञि᳓यं च वामदेव्यं᳓ चा᳓नु तिष्ठतो य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

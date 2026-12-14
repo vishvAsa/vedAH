@@ -19,10 +19,10 @@ W. reads in **b** *vásoṣ ká-*.
 Masculine, pregnant, stedfast. full of vigour, the Bull sustains a trunk of goodly treasure. May Agni Jatavedas bear him offered, on pathways traversed by the Gods, to Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुमा॑न॒न्तर्वा॒न्त्स्थवि॑रः॒ पय॑स्वा॒न्वसोः॒ कब॑न्धमृष॒भो बि॑भर्ति।  
-तमिन्द्रा॑य प॒थिभि॑र्देव॒यानै॑र्हु॒तम॒ग्निर्व॑हतु जा॒तवे॑दाः ॥
+पु᳓मान् अन्त᳓र्वान्त् स्थ᳓विरः प᳓यस्वान् व᳓सोः क᳓बन्धं ऋषभो᳓ बिभर्ति ।  
+त᳓म् इ᳓न्द्राय पथि᳓भिर् देवया᳓नैर् हुत᳓म् अग्नि᳓र् वहतु जात᳓वेदाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

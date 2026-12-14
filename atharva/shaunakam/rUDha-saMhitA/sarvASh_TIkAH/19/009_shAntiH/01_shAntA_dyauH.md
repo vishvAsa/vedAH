@@ -19,10 +19,10 @@ appeased be the herbs for us.
 Gentle be heaven, gentle be earth, gentle this spacious, atmosphere. Gentle be waters as they flow, gentle to us be plants and herbs!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शा॒न्ता द्यौः शा॒न्ता पृ॑थि॒वी शा॒न्तमि॒दमु॒र्व१॒॑न्तरि॑क्षम्।  
-शा॒न्ता उ॑द॒न्वती॒रापः॑ शा॒न्ता नः॑ स॒न्त्वोष॑धीः ॥
+शान्ता᳓ द्यौः᳓ शान्ता᳓ पृथिवी᳓ शान्त᳓म् इद᳓म् उर्व् अ᳙१न्त᳓रिक्षम् ।  
+शान्ता᳓ उदन्व᳓तीर् आ᳓पः शान्ता᳓ नः सन्त्व् ओ᳓षधीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

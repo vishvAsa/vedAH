@@ -21,10 +21,10 @@ manuṣyā ṛṣayo 'mitrān no vi viddhatu;* the comm. also reads *vidhyatu*.
 Turned from us let the arrows fall, those shot and those that will be shot. Shafts of the Gods and shafts of men, strike and transfix mine enemies:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्व॑ञ्चो अ॒स्मच्छर॑वः पतन्तु॒ ये अ॒स्ता ये चा॒स्याः॑।  
-दै॑वीर्मनुष्येसषवो॒ ममा॑मित्रा॒न्वि वि॑ध्यत ॥
+वि᳓ष्वञ्चो अस्म᳓च् छ᳓रवः पतन्तु ये᳓ अस्ता᳓ ये᳓ चास्याः᳙ ।  
+दैवीर् मनुष्येसवो म᳓मामित्रान् वि᳓ विध्यत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,10 +8,10 @@ title = "१२ त्वमिन्द्र कपोताय"
 Thou, Indra, to the trembling dove whose pinions had been rent and torn. Gayest ripe grain and Pilu fruit, gavest him water when athirst.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्र क॒पोता॑य च्छिन्नप॒क्षाय॒ वञ्च॑ते।  
-श्यामा॑कं प॒क्वं पीलु॑ च॒ वार॑स्मा॒ अकृ॑णोर्ब॒हुः ॥
+त्व᳓म् इन्द्र कपो᳓ताय छिन्नपक्षा᳓य व᳓ञ्चते ।  
+श्या᳓माकं पक्वं᳓ पी᳓लु च वा᳓रस्मा अ᳓कृणोर् बहुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

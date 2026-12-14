@@ -25,10 +25,10 @@ verb in the second half-verse is plural.
 Do ye, O Brahmanaspati, invest for the royal sway this man. With that wherewith the Deities invested Savitar the God.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ दे॒वं स॑वि॒तारं॒ परि॑ दे॒वा अधा॑रयन्।  
-तेने॒मं ब्र॑ह्मणस्पते॒ परि॑ रा॒ष्ट्राय॑ धत्तन ॥
+ये᳓न देवं᳓ सविता᳓रं प᳓रि देवा᳓ अ᳓धारयन् ।  
+ते᳓नेमं᳓ ब्रह्मणस् पते प᳓रि राष्ट्रा᳓य धत्तन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ a frequent error. Ludwig suggests *vāivasvatena* for *vāiśvānareṇa* in
 Whoso oppresseth us O Jatavedas, asleep or waking, standing still or moving. Accordant with Vaisvanara thy comrade, O Jatavedas, meet them and consume them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॑ सु॒प्ताञ्जाग्र॑तो वाभि॒दासा॒त्तिष्ठ॑तो वा॒ चर॑तो जातवेदः।  
-वै॑श्वान॒रेण॑ स॒युजा॑ स॒जोषा॒स्तान्प्र॒तीचो॒ निर्द॑ह जातवेदः ॥
+यो᳓ नः सुप्ता᳓न् जा᳓ग्रतो वाभिदा᳓सात् ति᳓ष्ठतो वा च᳓रतो जातवेदः ।  
+वैश्वानरे᳓ण सयु᳓जा सजो᳓षास् ता᳓न् प्रती᳓चो नि᳓र् दह जातवेदः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

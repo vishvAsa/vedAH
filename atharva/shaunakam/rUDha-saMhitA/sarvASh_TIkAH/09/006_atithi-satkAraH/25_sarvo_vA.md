@@ -17,9 +17,9 @@ of.
 This man whose food they eat hath all his wickedness blotted out.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वो॒ वा ए॒ष ज॒ग्धपा॑प्मा॒ यस्यान्न॑म॒श्नन्ति॑ ॥
+स᳓र्वो वा᳓ एष᳓ जग्ध᳓पाप्मा य᳓स्या᳓न्नम् अश्न᳓न्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

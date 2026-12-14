@@ -18,10 +18,10 @@ witchcraft they have made—I take that back again.
 The spell that they have cast upon thy public room thy gambl- ing-board, Spell they have cast upon thy dice, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुः स॒भायां॒ यां च॒क्रुर॑धि॒देव॑ने।  
-अ॒क्षेषु॑ कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रुः᳓ सभा᳓यां या᳓म् चक्रु᳓र् अधिदे᳓वने ।  
+अक्षे᳓षु कृत्यां᳓ यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ and as to *vidáthā*, see Geldner, ZDMG. lii. 735.⌋
 O Tree, give back again this man who is deposited on thee. That he may dwell in Yama's home addressing the assemblies there.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुन॑र्देहिवनस्पते॒ य ए॒ष निहि॑त॒स्त्वयि॑।  
-यथा॑ य॒मस्य॒ साद॑न॒ आसा॑तै वि॒दथा॒ वद॑न्॥
+पु᳓नर् देहि वनस्पते य᳓ एष᳓ नि᳓हितस् त्व᳓यि ।  
+य᳓था यम᳓स्य सा᳓दन आ᳓सातौ विद᳓था व᳓दन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

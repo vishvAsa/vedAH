@@ -37,10 +37,10 @@ b**, *kilviṣam akṣam aktam avilipsamānāḥ*.
 If we have sinned with both our hands, desiring to take the host of dice for our possession, May both Apsarases to-day forgive us that debt, the fiercely- conquering, fiercely-looking.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्धस्ता॑भ्यां चकृ॒म किल्बि॑षाण्य॒क्षाणां॑ ग॒त्नुमु॑प॒लिप्स॑मानाः।  
-उ॑ग्रंप॒श्ये उ॑ग्र॒जितौ॒ तद॒द्याप्स॒रसा॒वनु॑ दत्तामृ॒णं नः॑ ॥
+य᳓द् ध᳓स्ताभ्यां चकृम᳓ कि᳓ल्बिषान्य् अक्षा᳓नां गत्नु᳓म् उपलि᳓प्समानाः ।  
+उग्रंपश्ये᳓ उग्रजि᳓तौ त᳓द् अद्या᳓प्सर᳓साव् अ᳓नु दत्ताम् ऋणं᳓ नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

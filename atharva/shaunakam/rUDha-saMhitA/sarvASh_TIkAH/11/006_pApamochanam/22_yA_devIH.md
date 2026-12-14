@@ -21,10 +21,10 @@ is nearly 9 **d** above.⌋
 The five Sky regions, Goddesses, and the twelve Seasons which are Gods. The teeth of the completed year, may these deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या दे॒वीः पञ्च॑ प्र॒दिशो॒ ये दे॒वा द्वाद॑श॒र्तवः॑।  
-सं॑वत्स॒रस्य॒ ये दंष्ट्रा॒स्ते नः॑ सन्तु॒ सदा॑ शि॒वाः ॥
+या᳓ देवीः᳓ प᳓ञ्च प्रदि᳓शो ये᳓ देवा᳓ द्वा᳓दश र्त᳓वः ।  
+संवत्सर᳓स्य ये᳓ दं᳓ष्ट्रास् ते᳓ नः सन्तु स᳓दा शिवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

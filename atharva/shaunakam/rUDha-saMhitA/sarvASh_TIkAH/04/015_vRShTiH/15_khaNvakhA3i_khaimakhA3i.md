@@ -46,10 +46,10 @@ appears doubtful. ⌊The Anukr. scans 8 + 5: 8 + 8.⌋
 Khanvakha, ho! Khaimakha, ho! thou in the middle, Taduri! Fathers, enjoy the rain from one who strives to win the Marutes heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ख॑ण्व॒खा३इ॑ खैम॒खा३इ॒ मध्ये॑ तदुरि।  
-व॒र्षं व॑नुध्वं पितरो म॒रुतां॒ मन॑ इच्छत ॥
+खण्वखा᳓३इ खैमखा᳓३इ म᳓ध्ये तदुरि ।  
+वर्षं᳓ वनुध्वं पितरो मरु᳓तां म᳓न इछत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -15,9 +15,9 @@ they of the worlds and the months and the half-months and day-and-night.
 The Seasons, groups of seasons, the worlds and their inhabitants, the months and half-months, and Day and Night followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमृ॒तव॑श्चार्त॒वाश्च॑ लो॒काश्च॑ लौ॒क्याश्च॒ मासा॑श्चार्धमा॒साश्चा॑होरा॒त्रेचा॑नु॒व्य᳡चलन् ॥
+त᳓म् ऋत᳓वश् चार्तवा᳓श् च लोका᳓श् च लौक्या᳓श् च मा᳓साश् चार्धमासा᳓श् चाहोरात्रे᳓ चानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

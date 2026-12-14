@@ -27,10 +27,10 @@ Anukr. does not heed that the last pāda is *jagatī*. Ppp. combines in
 The tribes thy heat produced have followed hither the Calf and Gayatri, the strain that lauds him. With friendly heart let them approach to serve thee, and the Calf Rohita come with his mother.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॒ विश॒स्तप॑सः संबभू॒वुर्व॒त्सं गा॑य॒त्रीमनु॒ ता इ॒हागुः॑।  
-तास्त्वा॑ विशन्तु॒ मन॑सा शि॒वेन॒ संमा॑ता व॒त्सो अ॒भ्ये᳡तु॒ रोहि॑तः ॥
+य᳓स् ते वि᳓शस् त᳓पसः संबभूवु᳓र् वत्सं᳓ गायत्री᳓म् अ᳓नु ता᳓ इहा᳓गुः ।  
+ता᳓स् त्वा विशन्तु म᳓नसा शिवे᳓न सं᳓माता वत्सो᳓ अभ्य् ए᳙तु रो᳓हितः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

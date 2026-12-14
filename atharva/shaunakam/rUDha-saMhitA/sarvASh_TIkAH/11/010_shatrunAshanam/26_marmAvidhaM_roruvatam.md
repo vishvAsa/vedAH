@@ -31,10 +31,10 @@ instance of non-separation in *pada*-text.⌋
 With eagles let them eat the evil-hearted, pierced in the vitals, lying crushed and howling. The foe whoe'er will fight against this our protecting sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑र्मा॒विधं॒ रोरु॑वतं सुप॒र्णैर॒दन्तु॑ दु॒श्चितं॑ मृदि॒तं शया॑नम्।  
-य इ॒मां प्र॒तीची॒माहु॑तिम॒मित्रो॑ नो॒ युयु॑त्सति ॥
+मर्मावि᳓धं रो᳓रुवतं सुपर्णै᳓र् अद᳓न्तु दुश्चि᳓तं मृदित᳓म् श᳓यानम् ।  
+य᳓ इमां᳓ प्रती᳓चीम् आ᳓हुतिम् अमि᳓त्रो नो यु᳓युत्सति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

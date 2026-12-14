@@ -8,9 +8,9 @@ title = "१८ अश्वस्य वारो"
 As the big serpent feeds on sheep. Cow's hoof and horse's tail hast thou, (with previous verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्व॑स्य॒ वारो॑ गोशपद्य॒के ॥
+अ᳓श्वस्य वा᳓रो गोशपद्यके᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

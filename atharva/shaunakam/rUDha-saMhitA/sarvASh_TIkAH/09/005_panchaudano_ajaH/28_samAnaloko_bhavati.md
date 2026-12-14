@@ -21,10 +21,10 @@ pañcāudanaṁ dadat*.
 One world with the re-wedded wife becomes the second hus- band's home. Who gives the Goat Panchaudana illumined with the priestly fee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मा॒नलो॑को भवति पुन॒र्भुवाप॑रः॒ पतिः॑।  
-यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+समान᳓लोको भवति पुनर्भु᳓वा᳓परः प᳓तिः ।  
+यो᳙३ ऽजं᳓ प᳓ञ्चौदनम् द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

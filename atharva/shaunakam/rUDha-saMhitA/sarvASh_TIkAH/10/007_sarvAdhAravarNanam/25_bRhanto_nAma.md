@@ -23,10 +23,10 @@ variant⌋.
 Great, verily, are those Gods who sprang from non-existence into life. Further, men say that that one part of Skambha is nonentity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हन्तो॒ नाम॒ ते दे॒वा येऽस॑तः॒ परि॑ जज्ञि॒रे।  
-एकं॒ तदङ्गं॑ स्क॒म्भस्यास॑दाहुः प॒रो जनाः॑ ॥
+बृह᳓न्तो ना᳓म ते᳓ देवा᳓ ये᳓ ऽसतः प᳓रि जज्ञिरे᳓ ।  
+ए᳓कं त᳓द् अ᳓ङ्गं स्कम्भ᳓स्या᳓सद् आहुः परो᳓ ज᳓नाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

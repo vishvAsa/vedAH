@@ -33,10 +33,10 @@ note), loquacity being their salient characteristic; but what is the
 Auspicious be this stall to you. Prosper like cultivated rice. Even here increase and multiply. Myself do we bestow on you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वो वो॑ गो॒ष्ठो भ॑वतु शारि॒शाके॑व पुष्यत।  
-इ॒हैवोत प्र जा॑यध्वं॒ मया॑ वः॒ सं सृ॑जामसि ॥
+शिवो᳓ वो गोष्ठो᳓ भवतु शारिशा᳓केव पुष्यत ।  
+इहै᳓वो᳓त᳓ प्र᳓ जायध्वं म᳓या वः सं᳓ सृजामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

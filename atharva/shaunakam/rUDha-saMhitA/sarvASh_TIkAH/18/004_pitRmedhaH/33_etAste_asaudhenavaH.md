@@ -22,10 +22,10 @@ irregular *āstārapan̄kti*.
 Let these become thy milch-kine, man! supplying all thy heart's desires. There, speckled, white, like-hued and various-coloured, with calves of Sesamum let them stand beside thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तास्ते॑ असौधे॒नवः॑ काम॒दुघा॑ भवन्तु।  
-एनीः॒ श्येनीः॒ सरू॑पा॒ विरू॑पास्ति॒लव॑त्सा॒ उप॑तिष्ठन्तु॒ त्वात्र॑ ॥
+एता᳓स् ते असौ धेन᳓वः कामदु᳓घा भवन्तु ।  
+ए᳓नीः श्ये᳓नीः स᳓रूपा वि᳓रूपास् तिल᳓वत्सा उ᳓प तिष्ठन्तु त्वा᳓त्र ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

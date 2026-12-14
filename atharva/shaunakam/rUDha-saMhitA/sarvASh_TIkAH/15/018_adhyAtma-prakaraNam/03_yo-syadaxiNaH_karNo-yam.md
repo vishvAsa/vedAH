@@ -17,9 +17,9 @@ is this cleansing one ('wind').
 His right ear is Agni and his left ear is Pavamana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो᳡ऽस्य॒दक्षि॑णः॒ कर्णो॒ऽयं सो अ॒ग्निर्यो᳡ऽस्य॑ स॒व्यः कर्णो॒ऽयं स पव॑मानः ॥
+यो᳓ ऽस्य द᳓क्षिणः क᳓र्णो ऽयं᳓ सो᳓ अग्नि᳓र् यो᳓ ऽस्य सव्यः᳓ क᳓र्णो ऽयं᳓ स᳓ प᳓वमानः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,10 +8,10 @@ title = "११ इन्द्रः कारुमबूबुधदुत्
 Indra hath waked the bard and said, Rise, wander singing here and there. Praise me, the strong: each pious man will give thee riches in return,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रः॑ का॒रुम॑बूबुध॒दुत्ति॑ष्ठ॒ वि च॑रा॒ जन॑म्।  
-ममेदु॒ग्रस्य॒ चर्कृ॑धि॒ सर्व॒ इत्ते॑ पृणाद॒रिः ॥
+इ᳓न्द्रः कारु᳓म् अबूबुधद् उ᳓त्तिष्ठ वि᳓ चरा ज᳓नम् ।  
+म᳓मे᳓दुग्र᳓स्य च᳓र्कृधि स᳓र्व इ᳓त् ते पृणादरिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -60,10 +60,10 @@ etc.: cf. śB. xii. 5. 1⁴ (dead man's *agnihotra*) and Caland, l.c., p.
 I offer in Vaisvanara this oblation, thousandfold spring that pours a hundred steamlets. This with a swelling flow supports the Father, supports grand- fathers and their sires before them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रेह॒विरि॒दं जु॑होमि साह॒स्रं श॒तधा॑र॒मुत्स॑म्।  
-स बि॑भर्ति पि॒तरं॑पिताम॒हान्प्र॑पिताम॒हान्बि॑भर्ति॒ पिन्व॑मानः ॥
+वैश्वानरे᳓ हवि᳓र् इदं᳓ जुहोमि साहस्रं᳓ शत᳓धारम् उ᳓त्सम् ।  
+स᳓ बिभर्ति पित᳓रं पितामहा᳓न् प्रपितामहा᳓न् बिभर्ति पि᳓न्वमानः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

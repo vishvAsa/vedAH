@@ -20,10 +20,10 @@ the former; the comm. has the latter.
 Up from this place, O man, rise! sink not downward, casting away the bonds of Death that hold thee. Be not thou parted from this world, from sight of Agni and the Sun.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्क्रा॒मातः॑ पुरुष॒ माव॑ पत्था मृ॒त्योः पड्वी॑षमवमु॒ञ्चमा॑नः।  
-मा च्छि॑त्था अ॒स्माल्लो॒काद॒ग्नेः सूर्य॑स्य सं॒दृशः॑ ॥
+उ᳓त् क्रामा᳓तः पुरुष मा᳓व पत्था मृत्योः᳓ प᳓ड्वीषम् अवमुञ्च᳓मानः ।  
+मा᳓ छित्था अस्मा᳓ल् लोका᳓द् अग्नेः᳓ सू᳓र्यस्य संदृ᳓शः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

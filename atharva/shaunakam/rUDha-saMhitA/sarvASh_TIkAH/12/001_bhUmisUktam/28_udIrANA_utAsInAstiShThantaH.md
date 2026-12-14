@@ -20,10 +20,10 @@ steps, while looking around, in the *āgrahāyaṇī* ceremony.
 Sitting at ease or rising up, standing or going on our way. With our right foot and with our left we will not reel upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒दीरा॑णा उ॒तासी॑ना॒स्तिष्ठ॑न्तः प्र॒क्राम॑न्तः।  
-प॒द्भ्यां द॑क्षिणस॒व्याभ्यां॒ मा व्य॑थिष्महि॒ भूम्या॑म् ॥
+उदी᳓राणा उता᳓सीनास् ति᳓ष्ठन्तः प्रक्रा᳓मन्तः ।  
+पद्भ्यां᳓ दक्षिणसव्या᳓भ्यां मा᳓ व्यथिष्महि भू᳓म्याम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

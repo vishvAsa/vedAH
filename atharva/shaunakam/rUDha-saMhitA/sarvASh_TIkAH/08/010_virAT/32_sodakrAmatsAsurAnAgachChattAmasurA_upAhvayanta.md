@@ -16,9 +16,9 @@ title = "३२ सोदक्रामत्सासुरानागच्�
 The poison that it drives away, that poison verily repels.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सासु॑रा॒नाग॑च्छ॒त्तामसु॑रा॒ उपा॑ह्वयन्त॒ माय॒ एहीति॑।
+सो᳓द् अक्रामत् सा᳓सुरान् आ᳓गछत् ता᳓म् अ᳓सुरा उ᳓पाह्वयन्त मा᳓य ए᳓ही᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -16,9 +16,9 @@ title = "११ उपोत्तमेभ्यः स्वाहा"
 To the penultimates, Hail.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑पोत्त॒मेभ्यः॒ स्वाहा॑ ॥
+उपोत्तमे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

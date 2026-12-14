@@ -19,10 +19,10 @@ The last pāda is identical with iii. 19. 8 **c**.
 With the Flesh-eater and with Death, following the Purohita, On! forward with Trishandhi's host! conquering enemies advance!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्र॒व्यादा॑नुव॒र्तय॑न्मृ॒त्युना॑ च पु॒रोहि॑तम्।  
-त्रिष॑न्धे॒ प्रेहि॒ सेन॑या जयामित्रा॒न्प्र प॑द्यस्व ॥
+क्रव्या᳓दानुवर्त᳓यन् मृत्यु᳓ना च पुरो᳓हितम् ।  
+त्रि᳓षन्धे प्रे᳓हि से᳓नया जयामित्रान् प्र᳓ पद्यस्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

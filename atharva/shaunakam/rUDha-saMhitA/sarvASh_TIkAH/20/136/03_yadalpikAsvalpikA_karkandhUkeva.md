@@ -8,10 +8,10 @@ title = "०३ यदल्पिकास्वल्पिका कर्क
 Quum parvum, admodum parvum, Ziziphi Jujubae quasi granum in eam incidit, ventris ejus partes interiores, velut verno tempore arundo, extentae videntur.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑ल्पिका॒स्व᳡ल्पिका॒ कर्क॑न्धू॒केव॒ पद्य॑ते।  
-वा॑सन्ति॒कमि॑व॒ तेज॑नं॒ यन्त्य॒वाता॑य॒ वित्प॑ति ॥
+य᳓द् अल्पिकास्व᳙ल्पिका क᳓र्कधूके᳓वष᳓द्यते ।  
+वासन्तिक᳓म् इव ते᳓जनं य᳓न्त्य् अवा᳓ताय वि᳓त्पति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

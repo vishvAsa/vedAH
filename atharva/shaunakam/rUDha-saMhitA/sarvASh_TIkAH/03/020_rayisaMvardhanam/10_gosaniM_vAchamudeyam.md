@@ -23,10 +23,10 @@ quotation from the old Anukr. is simply *daśa*.
 May speech that winneth cows be mine. With splendour mount thou over me. May Vayu hedge me round about May Pushan make me pros- perous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गो॒सनिं॒ वाच॑मुदेयं॒ वर्च॑सा मा॒भ्युदि॑हि।  
-आ रु॑न्धां स॒र्वतो॑ वा॒युस्त्वष्टा॒ पोषं॑ दधातु मे ॥
+गोस᳓निं वा᳓चम् उदेयं व᳓र्चसा माभ्यु᳓दिहि ।  
+आ᳓ रुन्धां सर्व᳓तो वायु᳓स् त्व᳓ष्टा पो᳓षं दधातु मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,9 +20,9 @@ meaning and reference.
 Let not Ruja and Vena desert me. Let not the Head and the Preserver forsake me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒जश्च॑ मावे॒नश्च॒ मा हा॑सिष्टां मू॒र्धा च॑ मा॒ विध॑र्मा च॒ मा हा॑सिष्टाम् ॥
+रुज᳓श् च मा वेन᳓श् च मा᳓ हासिष्टां मूर्धा᳓ च मा वि᳓धर्मा च मा᳓ हासिष्टाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

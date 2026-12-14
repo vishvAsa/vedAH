@@ -25,10 +25,10 @@ variant in his edition.
 As the wind shake this Tuft of Grass hither and thither on the ground. So do I stir and shake thy mind, that thou mayst be in love with me, my darling, never to depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒दं भूम्या॒ अधि॒ तृणं॒ वातो॑ मथा॒यति॑।  
-ए॒वा म॑थ्नामि ते॒ मनो॒ यथा॒ मां का॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ॥
+य᳓थेदं᳓ भू᳓म्या अ᳓धि तृ᳓णं वा᳓तो मथाय᳓ति ।  
+एवा᳓ मथ्नामि ते म᳓नो य᳓था मां᳓ कामि᳓न्य् अ᳓सो य᳓था म᳓न् ना᳓पगा अ᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

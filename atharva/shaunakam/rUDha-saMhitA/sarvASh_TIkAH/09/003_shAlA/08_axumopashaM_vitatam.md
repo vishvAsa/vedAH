@@ -23,10 +23,10 @@ and has in **c** the easier reading *apinaddham apihitam*.
 We with our incantation loose the net that hath a thousand. eyes. The diadem, securely tied and laid upon the central beam.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अक्षु॒मोप॒शं वित॑तं सहस्रा॒क्षं वि॑षू॒वति॑।  
-अव॑नद्धम॒भिहि॑तं॒ ब्रह्म॑णा॒ वि चृ॑तामसि ॥
+अ᳓क्षुम् ओ᳓पशं᳓ वि᳓ततं सहस्राक्षं᳓ विषूव᳓ति ।  
+अ᳓वनद्धम् अभि᳓हितं ब्र᳓ह्मणा वि᳓ चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

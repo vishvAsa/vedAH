@@ -25,10 +25,10 @@ Ppp. reads in **a** *brāhmaṇāya vṛṣabhaṁ*, and in **d** *vi paśyatu*.
 He who hath given away the Bull to Brahmans frees and cheers his soul. In his own cattle-pen he sees the growth and increase of his cows.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒णेभ्य॑ ऋष॒भं द॒त्त्वा वरी॑यः कृणुते॒ मनः॑।  
-पुष्टिं॒ सो अ॒घ्न्यानां॒ स्वे गो॒ष्ठेऽव॑ पश्यते ॥
+ब्राह्मणे᳓भ्य ऋषभं᳓ दत्त्वा᳓ व᳓रीयः कृणुते म᳓नः ।  
+पु᳓ष्टिं सो᳓ अघ्न्या᳓नां स्वे᳓ गोष्ठे᳓ ऽव पश्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

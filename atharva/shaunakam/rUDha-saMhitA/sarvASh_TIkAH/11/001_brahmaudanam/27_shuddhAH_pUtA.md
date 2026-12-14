@@ -24,10 +24,10 @@ reads *brāhmaṇā* at beginning of **b**⌋; and combines *yatkāme ‘dam* in
 Here I set singly in the hands of Brahmans these cleansed and. purifie d and holy Women, May Indra, Marut girt, grant me the blessing which as I sprinkle you, my heart desireth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒द्धाः पू॒ता यो॒षितो॑ य॒ज्ञिया॑ इ॒मा ब्र॒ह्मणां॒ हस्ते॑षु प्रपृ॒थक् सा॑दयामि।  
-यत्का॑म इ॒दम॑भिषि॒ञ्चामि॑ वो॒ऽहमिन्द्रो॑ म॒रुत्वा॒न्त्स द॑दादि॒दं मे॑ ॥
+शुद्धाः᳓ पूता᳓ योसि᳓तो यज्ञि᳓या इमा᳓ ब्रह्म᳓णां ह᳓स्तेषु प्रपृथः᳓ सादयामि ।  
+य᳓त्काम इद᳓म् अभिषिञ्चा᳓मि वो ऽह᳓म् इ᳓न्द्रो मरु᳓त्वान्त् स᳓ ददात् इद᳓म् मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

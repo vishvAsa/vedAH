@@ -25,10 +25,10 @@ The second half-verse is identical with 7 **c, d** above. Ppp. has, for
 That is the third light that is yours, ye Fathers. He gives the Goat Panchaudana to the Brahman. Given in this world by the devout believer, the Goat dispels and drives afar the darkness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्वो॒ ज्योतिः॑ पितरस्तृ॒तीयं॒ पञ्चौ॑दनं ब्र॒ह्मणे॒ऽजं द॑दाति।  
-अ॒जस्तमां॒स्यप॑ हन्ति दू॒रम॒स्मिंल्लो॒के श्र॒द्दधा॑नेन द॒त्तः ॥
+एत᳓द् वो ज्यो᳓तिः पितरस् तृती᳓यं प᳓ञ्चौदनं ब्रह्म᳓णे ऽजं᳓ ददाति ।  
+अज᳓स् त᳓मांस्य् अ᳓प हन्ति दूर᳓म् अस्मिं᳓ल् लोके᳓ श्रद्द᳓धानेन दत्तः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

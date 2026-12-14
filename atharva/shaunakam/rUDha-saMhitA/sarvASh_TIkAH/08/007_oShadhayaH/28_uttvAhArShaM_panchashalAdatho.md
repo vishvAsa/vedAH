@@ -32,10 +32,10 @@ says *sa saptamaṁ vṛddhiviṅśatim ṛco ’ṣṭa cā ’parāḥ* (uncle
 From the Five-arrowed, from the Ten-arrowed have I delivered thee, Freed thee from Yama's fetter and from all offence against the Gods,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त्वा॑हार्षं॒ पञ्च॑शला॒दथो॒ दश॑शलादु॒त।  
-अथो॒ यम॑स्य॒ पड्वी॑शा॒द्विश्व॑स्माद्देवकिल्बि॒षात् ॥
+उ᳓त् त्वाहार्षं प᳓ञ्चशलाद् अ᳓थो द᳓शशलाद् उत᳓ ।  
+अ᳓थो य᳓मस्य प᳓ड्वीशाद् वि᳓श्वस्माद् देवकिल्बिषा᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

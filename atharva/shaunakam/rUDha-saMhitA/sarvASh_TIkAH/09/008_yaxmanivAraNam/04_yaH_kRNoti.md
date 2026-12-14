@@ -21,10 +21,10 @@ combination. The Anukr. takes no notice of the defective pāda.
 The malady that makes one deaf, the malady that makes one blind, All malady that wrings thy brow we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कृ॒णोति॑ प्र॒मोत॑म॒न्धं कृ॒णोति॒ पूरु॑षम्।  
-सर्वं॑ शीर्ष॒र्ण्यं᳡ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+यः᳓ कृणो᳓ति प्रमो᳓तम् अन्धं᳓ कृणो᳓ति पू᳓रुषम् ।  
+स᳓र्वं शीर्षन्यं᳙ ते रो᳓गं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,9 +19,9 @@ has 23 syllables, but is not 'ant-waisted,' as it divides 8 + 9 + 6.
 Mitra and Varuna are the shoulder-blades. Tvashtar and Arya- man the fore-arms, Mahadeva is the arms.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्रश्च॒ वरु॑ण॒श्चांसौ॒ त्वष्टा॑ चार्य॒मा च॑ दो॒षणी॑ महादे॒वो बा॒हू ॥
+मित्र᳓श् च व᳓रुणश् चां᳓सौ त्व᳓ष्टा चार्यमा᳓ च दोष᳓णी महादेवो᳓ बाहू᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

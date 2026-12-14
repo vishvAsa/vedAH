@@ -25,10 +25,10 @@ ad-*, thus supporting our emendation. ⌊In Ppp. this verse precedes our
 If he withholds the Cow they beg, she lies rebellious in his stall. Vain are the wishes and the hopes which he, withholding her, would gain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॑रद॒भ्नैन॒मा श॑ये याचि॒तां च॒ न दित्स॑ति।  
-नास्मै॒ कामाः॒ समृ॑ध्यन्ते॒ यामद॑त्त्वा॒ चिकी॑र्षति ॥
+दुरदभ्नै᳓नम् आ᳓ शये याचितां᳓ च न᳓ दि᳓त्सति ।  
+ना᳓स्मै का᳓माः स᳓म् ऋध्यन्ते या᳓म् अ᳓दत्त्वा चि᳓कीर्षति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

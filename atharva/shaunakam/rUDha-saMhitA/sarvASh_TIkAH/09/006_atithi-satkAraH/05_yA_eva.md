@@ -18,9 +18,9 @@ ones.
 The water that is solemnly brought at a sacrifice is this same water.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ए॒व य॒ज्ञ आपः॑ प्रणी॒यन्ते॒ ता ए॒व ताः ॥
+या᳓ एव᳓ यज्ञ᳓ आ᳓पः प्रणीय᳓न्ते ता᳓ एव᳓ ताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

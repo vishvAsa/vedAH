@@ -21,11 +21,11 @@ their calves, or with other kine." ⌊The Anukr. seems to scan 8 + 7: 10:
 Ye know the place and rest content, close-gathered, called by many a name. Come to me, Goddesses, with Gods Bedew with streams of fatness us, this cattle-pen, and all this place.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑द॒ज्ञा स्थ॒ रम॑तयः॒ संहि॑ता वि॒श्वना॑म्नीः।  
-उप॑ मा देवीर्दे॒वेभि॒रेत॑।  
-इ॒मं गो॒ष्ठमि॒दं सदो॑ घृ॒तेना॒स्मान्त्समु॑क्षत ॥
+पदज्ञा᳓ स्थ र᳓मतयः सं᳓हिता विश्व᳓नाम्नीः ।  
+उ᳓प मा देवीर् देवे᳓भिर् ए᳓त ।  
+इमं᳓ गोष्ठ᳓म् इदं᳓ स᳓दो घृते᳓नास्मा᳓न्त् स᳓म् उक्षत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,11 +18,11 @@ amulet the waters run always unexhausted; it yields to them immortality
 Wearing this Charm the Waters flow eternally inviolate. This yieldeth them ambrosia, again etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तमापो॒ बिभ्र॑तीर्म॒णिं सदा॑ धाव॒न्त्यक्षि॑ताः।  
-स आ॑भ्यो॒ऽमृत॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+त᳓म् आ᳓पो बि᳓भ्रतीर् मणिं᳓ स᳓दा धावन्त्य् अ᳓क्षिताः ।  
+स᳓ आभ्यो ऽमृ᳓तम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

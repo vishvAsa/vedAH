@@ -32,10 +32,10 @@ possibly of Buddhistic influence: *Sb.* 1895, p. 845, and 1897, p. 597.⌋
 When thou hast made him ready, Jatavedas, then do thou give him over to the Fathers. When he attains unto the life that waits him he will obey the Deities' commandment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒दा शृ॒तंकृ॒णवो॑ जातवे॒दोऽथे॒ममे॑नं॒ परि॑ दत्तात्पि॒तृभ्यः॑।  
-य॒दोगच्छा॒त्यसु॑नीतिमे॒तामथ॑ दे॒वानां॑ वश॒नीर्भ॑वाति ॥
+यदा᳓ शृतं᳓ कृण᳓वो जातवेदो᳓ ऽथेम᳓म् एनं प᳓रि दत्तात् पितृ᳓भ्यः ।  
+यदो᳓ ग᳓छात्य् अ᳓सुनीतिम् एता᳓म् अ᳓थ देवा᳓नां वशनी᳓र् भवाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

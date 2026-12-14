@@ -26,10 +26,10 @@ has **a** and **b**, with ⌊aham for asmi and⌋ *madhumāṅ* for *madughāt*.
 Sweeter am I than honey, yet more full of sweets than licorice: So mayst thou love me as a branch full of all sweets, and only me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मधो॑रस्मि॒ मधु॑तरो म॒दुघा॒न्मधु॑मत्तरः।  
-मामित्किल॒ त्वं वनाः॒ शाखां॒ मधु॑मतीमिव ॥
+म᳓धोर् अस्मि म᳓धुतरो मदु᳓घान् म᳓धुमत्तरः ।  
+मा᳓म् इ᳓त् कि᳓ल त्वं᳓ व᳓नाः शा᳓खां म᳓धुमतीम् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

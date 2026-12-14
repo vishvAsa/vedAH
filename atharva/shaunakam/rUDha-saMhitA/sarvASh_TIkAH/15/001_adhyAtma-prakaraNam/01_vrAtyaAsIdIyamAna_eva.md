@@ -18,9 +18,9 @@ full *sāmnī pan̄kti* (20 syll.).
 There was a roaming Vratya. He roused Prajapati to action.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्रात्य॑आसी॒दीय॑मान ए॒व स प्र॒जाप॑तिं॒ समै॑रयत् ॥
+व्रा᳓त्य आसीद् ई᳓यमान एव᳓ स᳓ प्रजा᳓पतिं स᳓म् ऐरयत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

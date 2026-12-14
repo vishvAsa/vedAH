@@ -8,10 +8,10 @@ title = "०२ कोशबिले रजनि"
 Swish! it is gone. Falling of leaves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को॑श॒बिले॑ रजनि॒ ग्रन्थे॑र्धा॒नमु॒पानहि॑ पा॒दम्।  
-उत्त॑मां॒ जनि॑मां ज॒न्यानुत्त॑मां॒ जनी॒न्वर्त्म॑न्यात् ॥
+कोशबि᳓ले रजनि ग्र᳓न्थेर् धान᳓म् उपा᳓न᳓हि पाद᳓म् ।  
+उ᳓त्तमां ज᳓निमां जन्या᳓नु᳓त्तमां ज᳓नीन् व᳓र्त्मन्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

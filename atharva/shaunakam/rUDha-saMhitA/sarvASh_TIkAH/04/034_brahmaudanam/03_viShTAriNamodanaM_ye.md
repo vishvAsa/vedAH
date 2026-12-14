@@ -24,10 +24,10 @@ initial *ṛ*; the comm. understands and explains it as *a-vartti!*
 Never doth want or evil fortune visit those who prepare oblation called Vishtari. He goes unto the Gods, he dwells with Yama, he joys among Gandharvas meet for Soma.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑ष्टा॒रिण॑मोद॒नं ये पच॑न्ति॒ नैना॒नव॑र्तिः सचते क॒दा च॒न।  
-आस्ते॑ य॒म उप॑ याति दे॒वान्त्सं ग॑न्ध॒र्वैर्म॑दते सो॒म्येभिः॑ ॥
+विष्टारि᳓णम् ओदनं᳓ ये᳓ प᳓चन्ति नै᳓नान् अ᳓वर्तिः सचते कदा᳓ चन᳓ ।  
+आ᳓स्ते यम᳓ उ᳓प याति देवा᳓न्त् स᳓म् गन्धर्वै᳓र् मदते सोम्ये᳓भिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

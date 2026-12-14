@@ -21,10 +21,10 @@ place of this verse, and puts it before our 16.
 May all the sweetness that is found in hills and mountains, steeds and kine, And wine that floweth from the cup,--may all that sweetness be in me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्गि॒रिषु॒ पर्व॑तेषु॒ गोष्वश्वे॑षु॒ यन्मधु॑।  
-सुरा॑यां सि॒च्यमा॑नायां॒ यत्तत्र॒ मधु॒ तन्मयि॑ ॥
+य᳓द् गिरि᳓षु प᳓र्वतेषु गो᳓ष्व् अ᳓श्वेषु य᳓न् म᳓धु ।  
+सु᳓रायां सिच्य᳓मानायां य᳓त् त᳓त्र म᳓धु त᳓न् म᳓यि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

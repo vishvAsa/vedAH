@@ -22,10 +22,10 @@ and has, in **b**, *bhīmo* and *pārayantam*.⌋
 Foremost we go to meet his car, the chariot of the long-haired God, Drawn by brown horses, dusky, black, o'erthrowing, slaying, terrible. Let reverence be paid to him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्या॒वाश्वं॑ कृ॒ष्णमसि॑तं मृ॒णन्तं॑ भी॒मं रथं॑ के॒शिनः॑ पा॒दय॑न्तम्।  
-पूर्वे॒ प्रती॑मो॒ नमो॑ अस्त्वस्मै ॥
+श्यावा᳓श्वं कृष्ण᳓म् अ᳓सितं मृण᳓न्तं भीमं᳓ र᳓थं केशि᳓नः पाद᳓यन्तम् ।  
+पू᳓र्वे प्र᳓तीमो न᳓मो अस्त्व् अस्मै ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

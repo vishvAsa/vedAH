@@ -13,9 +13,9 @@ title = "०४ स ऊर्ध्वान्दिशमनु"
 He went his way to the region of the zenith.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ऊ॒र्ध्वांदिश॒मनु॒ व्य᳡चलत् ॥
+स᳓ ऊर्ध्वां᳓ दि᳓शम् अ᳓नु व्य् अ᳙चलत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

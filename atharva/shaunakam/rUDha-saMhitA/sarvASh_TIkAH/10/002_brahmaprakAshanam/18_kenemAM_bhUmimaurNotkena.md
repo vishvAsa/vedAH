@@ -19,10 +19,10 @@ This verse, as noted above, is wanting in Ppp.
 Through whom did he bedeck the earth, through whom did he encompass heaven? Whose might made Purusha surpass the mountains and created things?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केने॒मां भूमि॑मौर्णो॒त्केन॒ पर्य॑भव॒द्दिव॑म्।  
-केना॒भि म॒ह्ना पर्व॑ता॒न्केन॒ कर्मा॑णि॒ पुरु॑षः ॥
+के᳓नेमां᳓ भू᳓मिम् और्णोत् के᳓न प᳓र्य् अभवद् दि᳓वम् ।  
+के᳓नाभि᳓ मह्ना᳓ प᳓र्वतान् के᳓न क᳓र्माणि पु᳓रुषः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

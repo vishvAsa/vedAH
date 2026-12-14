@@ -19,10 +19,10 @@ ca taṁ tve nir man-*: cf. v. 22. 10, 13.
 The malady whose awful look makes a man quiver with alarm, Fever whom every Autumn brings we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ भी॒मः प्र॑तीका॒श उ॑द्वे॒पय॑ति॒ पूरु॑षम्।  
-त॒क्मानं॑ वि॒श्वशा॑रदं ब॒हिर्निर्म॑न्त्रयामहे ॥
+य᳓स्य भीमः᳓ प्रतीकाश᳓ उद्वेप᳓यति पू᳓रुषम् ।  
+तक्मा᳓नं विश्व᳓शारदं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

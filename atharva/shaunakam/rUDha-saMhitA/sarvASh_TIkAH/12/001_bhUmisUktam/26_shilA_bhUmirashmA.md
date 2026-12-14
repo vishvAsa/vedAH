@@ -20,10 +20,10 @@ d**. ⌊Cf. note to vs. 6.⌋
 Rock earth, and stone, and dust, this Earth is held together,. firmly bound. To this gold-breasted Prithivi mine adoration have I paid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒ला भूमि॒रश्मा॑ पां॒सुः सा भूमिः॒ संधृ॑ता धृ॒ता।  
-तस्यै॒ हिर॑ण्यवक्षसे पृथि॒व्या अ॑करं॒ नमः॑ ॥
+शिला᳓ भू᳓मिर् अ᳓श्मा पांसुः᳓ सा᳓ भू᳓मिः सं᳓धृता धृता᳓ ।  
+त᳓स्यै हि᳓रण्यवक्षसे पृथिव्या᳓ अकरं न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

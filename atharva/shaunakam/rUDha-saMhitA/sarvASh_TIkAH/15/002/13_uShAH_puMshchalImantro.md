@@ -25,9 +25,9 @@ would suit the connection better than 'cattle,' here and below.⌋
 In the southern region Dawn is his leman, Mitra his panegyrist, knowledge his vesture, day his turban, night his hair, Indra's two Bays are his circular ornaments,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उषाः पुं॑श्च॒लीमन्त्रो॑ माग॒धो वि॒ज्ञानं॒ वासोऽह॑रु॒ष्णीषं॒ रात्री॒ केशा॒ हरि॑तौ प्रव॒र्तौक॑ल्म॒लिर्म॒णिः ॥
+उषाः᳓ पुंश्चली᳓ म᳓न्त्रो मागधो᳓ विज्ञा᳓नं वा᳓सो᳓ ऽहर् उष्णी᳓षं रा᳓त्री के᳓शा ह᳓रितौ प्रवर्तौ᳓ कल्मलि᳓र् मणिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

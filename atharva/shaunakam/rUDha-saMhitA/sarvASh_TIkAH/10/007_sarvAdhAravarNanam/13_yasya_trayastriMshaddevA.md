@@ -18,10 +18,10 @@ Wanting in Ppp., as noted above.
 Who out of many, tell me, is that Skambha He in whose body are contained all three-and-thirty Deities?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ त्रय॑स्त्रिंशद्दे॒वा अङ्गे॒ सर्वे॑ स॒माहि॑ताः।  
-स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्य त्र᳓यस्त्रिंशद् देवा᳓ अ᳓ङ्गे स᳓र्वे समा᳓हिताः ।  
+स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

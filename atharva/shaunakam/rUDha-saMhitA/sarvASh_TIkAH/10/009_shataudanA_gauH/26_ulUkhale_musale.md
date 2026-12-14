@@ -31,10 +31,10 @@ Ppp. reads in **b** *ye vā śūrpe taṇḍulāṣ kaṇāḥ*.
 Each grain of rice in mortar or on pestle, all on the skin or in the winnowing-basket, Whatever purifying Matarisvan, the Wind, hath sifted, let the Hotar Agni make of it an acceptable oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒लूख॑ले॒ मुस॑ले॒ यश्च॒ चर्म॑णि॒ यो वा॒ शूर्पे॑ तण्डु॒लः कणः॑।  
-यं वा॒ वातो॑ मात॒रिश्वा॒ पव॑मानो म॒माथा॒ग्निष्टद्धोता॒ सुहु॑तं कृणोतु ॥
+उलू᳓खले मु᳓सले य᳓श् च च᳓र्मणि यो᳓ वा शू᳓र्पे तण्डुलः᳓ क᳓णः ।  
+यं᳓ वा वा᳓तो मातरि᳓श्वा प᳓वमानो ममा᳓थाग्नि᳓ष् ट᳓द् धो᳓ता सु᳓हुतं कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

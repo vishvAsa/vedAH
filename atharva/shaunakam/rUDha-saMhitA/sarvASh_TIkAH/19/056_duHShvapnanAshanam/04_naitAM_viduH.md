@@ -37,10 +37,10 @@ to fit the immediate case.
 Of him nor Fathers nor the Gods have knowledge, the Gods whose gentle talk is still about him. Urged by command of Varuna the Adityas, Heroes, transported Sleep to Trita Aptya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैतां वि॑दुः पि॒तरो॒ नोत दे॒वा येषां॒ जल्पि॒श्चर॑त्यन्त॒रेदम्।  
-त्रि॒ते स्वप्न॑मदधुरा॒प्त्ये नर॑ आदि॒त्यासो॒ वरु॑णे॒नानु॑शिष्टाः ॥
+नै᳓तां᳓ विदुः पित᳓रो नो᳓त᳓ देवा᳓ ये᳓षां ज᳓ल्पिश् च᳓रत्य् अन्तरे᳓द᳓म् ।  
+त्रिते᳓ स्व᳓प्नम् अदधुर् आप्त्ये᳓ न᳓र आदित्या᳓सो व᳓रुणेना᳓नुशिष्टाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

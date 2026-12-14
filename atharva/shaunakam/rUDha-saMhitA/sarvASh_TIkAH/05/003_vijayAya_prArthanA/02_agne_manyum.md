@@ -26,10 +26,10 @@ reads *agnís* at the beginning, *purástāt* for *páreṣām* in **a**, and
 Baffling the range of our opponents, Agni! guard us as our protector round about us. Down the steep slope go they who hate us, backward, and let their thought who watch at home be ruined.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ म॒न्युं प्र॑तिनु॒दन्परे॑षां॒ त्वं नो॑ गो॒पाः परि॑ पाहि वि॒श्वतः॑।  
-अपा॑ञ्चो यन्तु नि॒वता॑ दुर॒स्यवो॒ऽमैषां॑ चि॒त्तं प्र॒बुधां॒ वि ने॑शत् ॥
+अ᳓ग्ने मन्युं᳓ प्रतिनुद᳓न् प᳓रेषां त्वं᳓ नो गोपाः᳓ प᳓रि पाहि विश्व᳓तः ।  
+अ᳓पाञ्चो यन्तु निव᳓ता दुरस्य᳓वो ऽमै᳓षां चित्तं᳓ प्रबु᳓धां वि᳓ नेशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

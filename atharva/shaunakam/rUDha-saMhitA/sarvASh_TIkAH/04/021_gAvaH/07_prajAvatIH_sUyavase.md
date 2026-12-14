@@ -37,10 +37,10 @@ in **c** *vyāghrādir duṣṭamṛgaḥ*. ⌊For *īśata*, see *Skt. Gram.* �
 In goodly pasturage, bright-hued, prolific, drinking pure water at fair drinking-places, Never be thief or sinful man your master, and may the dart of Rudra still avoid you!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाव॑तीः सू॒यव॑से रु॒शन्तीः॑ शु॒द्धा अ॒पः सु॑प्रपा॒णे पिब॑न्तीः।  
-मा व॑ स्ते॒न ई॑शत॒ माघशं॑सः॒ परि॑ वो रु॒द्रस्य॑ हे॒तिर्वृ॑णक्तु ॥
+प्रजा᳓वतीः सूय᳓वसे रुश᳓न्तीः शुद्धा᳓ अपः᳓ सुप्रपाणे᳓ पि᳓बन्तीः ।  
+मा᳓ व स्तेन᳓ ईशत मा᳓घ᳓शंसः प᳓रि वो रुद्र᳓स्य हेति᳓र् वृणक्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

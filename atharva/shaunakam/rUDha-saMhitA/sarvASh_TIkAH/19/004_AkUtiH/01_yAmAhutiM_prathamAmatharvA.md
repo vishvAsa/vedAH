@@ -37,10 +37,10 @@ match that emendation.
 The first oblation that Atharvan oared, earliest sacrifice paid by Jatavedas, Even this I, foremost, with repeated worship, now offer unto thee. May Agni carry the sacrificer's present. Hail to Agni!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यामाहु॑तिं प्रथ॒मामथ॑र्वा॒ या जा॒ता या ह॒व्यमकृ॑णोज्जा॒तवे॑दाः।  
-तां त॑ ए॒तां प्र॑थ॒मो जो॑हवीमि॒ ताभि॑ष्टु॒प्तो व॑हतु ह॒व्यम॒ग्निर॒ग्नये॒ स्वाहा॑ ॥
+या᳓म् आ᳓हुतिं प्रथमा᳓म् अ᳓थर्वा या᳓ जाता᳓ या᳓ हव्य᳓म् अ᳓कृणोज् जात᳓वेदाः ।  
+तां᳓ त एतां᳓ प्रथमो᳓ जोहवीमि ता᳓भिष् टुप्तो᳓ वहतु हव्य᳓म् अग्नि᳓र् अग्न᳓ये स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

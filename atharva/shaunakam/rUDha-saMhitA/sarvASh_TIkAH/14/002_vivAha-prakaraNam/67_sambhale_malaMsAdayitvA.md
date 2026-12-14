@@ -23,10 +23,10 @@ syllable in **a**.
 We, having laid the stain and fault upon the interceder's cloak, Are pure and meet for sacrifice. May he prolong our lives for us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑भ॒ले मलं॑सादयि॒त्वा क॑म्ब॒ले दु॑रि॒तं व॒यम्।  
-अभू॑म य॒ज्ञियाः॑ शु॒द्धाः प्र ण॒ आयूं॑षितारिषत् ॥
+संभले᳓ म᳓लं सादयित्वा᳓ कम्बले᳓ दुरितं᳓ वय᳓म् ।  
+अ᳓भूम यज्ञि᳓याः शुद्धाः᳓ प्र᳓ ण आ᳓यूंषि तारिषत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

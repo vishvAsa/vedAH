@@ -22,9 +22,9 @@ following paragraphs. Ppp. puts *vanaspatīnām* after *saṁvatsare*. ⌊For
 She rose, she came unto the tress: they killed her. A year went by and she again existed. Hence in a year the wounds of trees heal over. He who knows this sees his loathed rival wounded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॒ इन्द्रो॑ व॒त्स आसी॑द्गाय॒त्र्य᳡भि॒धान्य॒भ्रमूधः॑ ॥
+त᳓स्या इ᳓न्द्रो वत्स᳓ आ᳓सीद् गायत्र्य् अ᳙भिधा᳓न्य् अभ्र᳓म् ऊ᳓धः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

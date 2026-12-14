@@ -25,10 +25,10 @@ has *apā́ṁ gárbha óṣahīṣu nyàktaḥ*, and MS. *apā́m pátir vṛ�
 He is the Gods' allotted share and bundle, essence of waters, and of plants, and butter. Sakra elected him, the draught of Soma. What was his body was a lofty mountain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वानां॑ भा॒ग उ॑पना॒ह ए॒षो॒३॒॑पां रस॒ ओष॑धीनां घृ॒तस्य॑।  
-सोम॑स्य भ॒क्षम॑वृणीत श॒क्रो बृ॒हन्नद्रि॑रभव॒द्यच्छरी॑रम् ॥
+देवा᳓नां भाग᳓ उपनाह᳓ एषो᳓ ऽपां᳓ र᳓स ओ᳓षधीनां घृत᳓स्य ।  
+सो᳓मस्य भक्ष᳓म् अवृणीत शक्रो᳓ बृह᳓न्न् अ᳓द्रिर् अभवद् य᳓च् छ᳓रीरम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

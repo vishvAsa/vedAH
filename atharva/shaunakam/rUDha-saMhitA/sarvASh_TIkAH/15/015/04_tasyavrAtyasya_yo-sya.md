@@ -19,10 +19,10 @@ The *pada*-mss. accent, doubtless falsely, *pra॰ū́ḍhaḥ* (instead of
 His second vital breath, called Mature, is that Aditya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ द्वि॒तीयः॑ प्रा॒णः प्रौढो॒ नामा॒सौ स आ॑दि॒त्यः ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य द्विती᳓यः प्राणः᳓ प्रौ᳓ढो ना᳓मासौ᳓ स᳓ आदित्यः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

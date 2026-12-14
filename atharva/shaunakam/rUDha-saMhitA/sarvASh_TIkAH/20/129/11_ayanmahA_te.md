@@ -8,9 +8,9 @@ title = "११ अयन्महा ते"
 Hither hath come a stallion: he is known by droppings on his way, (with next verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यन्म॒हा ते॑ अर्वा॒हः ॥
+अय᳓न्महा᳓ ते अर्वाहः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

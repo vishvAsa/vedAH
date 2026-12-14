@@ -24,10 +24,10 @@ could easily scan **d** as an *anuṣṭubh* pāda, *áśvevānvápate naḍám*
 They sever from the Gods, they live in sin and misery evermore, Those whom from very near at hand Carnivorous Agni casteth down as a horse tramples down the reeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ते दे॒वेभ्य॒ आ वृ॑श्चन्ते पा॒पं जी॑वन्ति सर्व॒दा।  
-क्र॒व्याद्यान॒ग्निर॑न्ति॒कादश्व॑ इवानु॒वप॑ते न॒डम् ॥
+ते᳓ देवे᳓भ्य आ᳓ वृश्चन्ते पापं᳓ जीवन्ति सर्वदा᳓ ।  
+क्रव्या᳓द् या᳓न् अग्नि᳓र् अन्तिका᳓द् अ᳓श्व इवानुव᳓पते नड᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

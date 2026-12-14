@@ -20,11 +20,11 @@ The *pada*-text resolves *yudhā́jayan* erroneously into *yudhā́ ájayan*
 Wearing this Amulet the Gods conquered in battle all the worlds. This yieldeth victory for them, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तं दे॒वा बिभ्र॑तो म॒णिं सर्वां॑ल्लो॒कान्यु॒धाज॑यन्।  
-स ए॑भ्यो॒ जिति॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+तं᳓ देवा᳓ बि᳓भ्रतो मणिं᳓ स᳓र्वांल् लोका᳓न् युधा᳓जयन् ।  
+स᳓ एभ्यो जि᳓तिम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -33,10 +33,10 @@ with us *ánu préy-* in **b**; SPP. gives *anu*, with the *pada*-text
 Mitra and Varuna, O Salve have closely followed after thee May they, when they have followed thee afar, restore thee for our use.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्रश्च॑ त्वा॒ वरु॑णश्चानु॒प्रेय॑तुराञ्जन।  
-तौ त्वा॑नु॒गत्य॑ दू॒रं भो॒गाय॒ पुन॒रोह॑तुः ॥
+मित्र᳓श् च त्वा व᳓रुणश् चानुप्रे᳓यतुर् आञ्जन ।  
+तौ᳓ त्वानुग᳓त्य दूरं᳓ भोगा᳓य पु᳓नर् ओ᳓हतुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

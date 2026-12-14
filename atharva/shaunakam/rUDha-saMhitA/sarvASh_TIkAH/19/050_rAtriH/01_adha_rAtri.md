@@ -35,10 +35,10 @@ téna*.⌋
 Blind him and make him headless, Night! the serpent with the pungent breath. Strike from his head the wolf's two eyes, and dash the thief against a post.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अध॑ रात्रि तृ॒ष्टधू॑ममशी॒र्षाण॒महिं॑ कृणु।  
-अ॒क्षौ वृक॑स्य॒ निर्ज॑ह्या॒स्तेन॒ तं द्रु॑प॒दे ज॑हि ॥
+अ᳓ध रात्रि तृष्ट᳓धूमम् अशीर्षा᳓णम् अ᳓हिं कृणु ।  
+अक्षौ᳓ वृ᳓कस्य नि᳓र् जह्यास् ते᳓न तं᳓ द्रुपदे᳓ जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

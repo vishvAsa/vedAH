@@ -27,10 +27,10 @@ We speak to heaven, to the lunar mansions, to earth, to the spirits, to the moun
 to the oceans, the rivers, the pools: may they release us from distress!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिवं॑ ब्रूमो॒ नक्ष॑त्राणि॒ भूमिं॑ य॒क्षाणि॒ पर्व॑तान्।  
-स॑मु॒द्रा न॒द्यो᳡ वेश॒न्तास्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+दि᳓वं ब्रूमो न᳓क्षत्राणि भू᳓मिं यक्षा᳓णि प᳓र्वतान् ।  
+समुद्रा᳓ नद्यो᳙ वेशन्ता᳓स् ते᳓ नो मुञ्चन्त्व् अँ᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

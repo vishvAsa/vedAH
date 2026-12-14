@@ -21,10 +21,10 @@ begins *yas tiṣṭhati viśvabhṛto antarikṣe ‘yajvanaṣ pra-*.
 Homage be paid him with ten Sakvari verses who stands established in the air's mid-region, slaying non-sacrificing God-despisers!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॒३॒॑न्तरि॑क्षे॒ तिष्ठ॑ति॒ विष्ट॑भि॒तोऽय॑ज्वनः प्रमृ॒णन्दे॑वपी॒यून्।  
-तस्मै॒ नमो॑ द॒शभिः॒ शक्व॑रीभिः ॥
+यो᳙ ऽन्त᳓रिक्षे ति᳓ष्ठति वि᳓ष्टभितो᳓ ऽयज्वनः प्रमृण᳓न् देवपीयू᳓न् ।  
+त᳓स्मै न᳓मो दश᳓भिः श᳓क्वरीभिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

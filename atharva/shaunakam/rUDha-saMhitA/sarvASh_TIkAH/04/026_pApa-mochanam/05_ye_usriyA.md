@@ -20,10 +20,10 @@ beginning the false combination *yá usr-*. The comm. declares *usriya* a
 Ye by whom cows and forest trees are cherished within whose range all creatures are included, To me, O Heaven and Earth, be ye auspicious. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये उ॒स्रिया॑ बिभृ॒थो ये वन॒स्पती॒न्ययो॑र्वां॒ विश्वा॒ भुव॑नान्य॒न्तः।  
-द्यावा॑पृथिवी॒ भव॑तं मे स्यो॒ने ते नो॑ मुञ्चत॒मंह॑सः ॥
+ये᳓ उस्रि᳓या बिभृथो᳓ ये᳓ व᳓नस्प᳓तीन् य᳓योर् वां वि᳓श्वा भु᳓वनान्य् अन्तः᳓ ।  
+द्या᳓वापृथिवी भ᳓वतं मे स्योने᳓ ते᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

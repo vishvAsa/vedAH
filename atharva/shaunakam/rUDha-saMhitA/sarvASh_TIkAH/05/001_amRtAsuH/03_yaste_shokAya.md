@@ -27,10 +27,10 @@ be derived only from the occurrence of *vástrāṇi* in **d**.
 He who--the fluid gold, with radiant kinsmen--to fervent glow delivered up thy body, On him both set names, that shall live for ever: to him the regions shall send robes to clothe him,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ शोका॑य त॒न्वं॑ रि॒रेच॒ क्षर॒द्धिर॑ण्यं॒ शुच॒योऽनु॒ स्वाः।  
-अत्रा॑ दधेते अ॒मृता॑नि॒ नामा॒स्मे वस्त्रा॑णि॒ विश॒ एर॑यन्ताम् ॥
+य᳓स् ते शो᳓काय तन्वं᳙ रिरे᳓च क्ष᳓रद् धि᳓रण्यं शु᳓चयो᳓ ऽनु स्वाः᳓ ।  
+अ᳓त्रा दधेते अमृ᳓तानि ना᳓मास्मे᳓ व᳓स्त्राणि वि᳓श ए᳓रयन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

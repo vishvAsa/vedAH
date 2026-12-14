@@ -21,9 +21,9 @@ In Ppp. the initial *a* of *atisṛṣṭās* is not elided.
 The Bull of the Waters hath been let go; the heavenly fires have been let go.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॑सृष्टो अ॒पांवृ॑ष॒भोऽति॑सृष्टा अ॒ग्नयो॑ दि॒व्याः ॥
+अ᳓तिसृष्टो अपां᳓ वृषभो᳓ ऽतिसृष्टा अग्न᳓यो दिव्याः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

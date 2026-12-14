@@ -19,10 +19,10 @@ accordingly, with mechanical correctness.
 O Lord of Life, Prajapati, within this woman's body lay A male germ with the noblest form for her in the tenth month to bear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रजा॑पते॒ श्रेष्ठे॑न रू॒पेणा॒स्या नार्या॑ गवी॒न्योः।  
-पुमां॑सं पु॒त्रमा धे॑हि दश॒मे मा॒सि सूत॑वे ॥
+प्र᳓जापते श्रे᳓ष्ठेन रूपे᳓णास्या᳓ ना᳓र्या गवीन्योः᳓ ।  
+पु᳓मांसं पुत्र᳓म् आ᳓ धेहि दशमे᳓ मासि᳓ सू᳓तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

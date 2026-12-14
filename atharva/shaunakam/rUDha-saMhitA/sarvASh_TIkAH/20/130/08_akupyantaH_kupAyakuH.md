@@ -8,9 +8,9 @@ title = "०८ अकुप्यन्तः कुपायकुः"
 The patient ones are angry now.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अकु॑प्यन्तः॒ कुपा॑यकुः ॥
+अ᳓कुप्यन्तः कु᳓पायकुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

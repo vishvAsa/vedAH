@@ -34,10 +34,10 @@ karotu*. ⌊Ppp. begins **b** with *so ‘stabh-*.⌋
 He who first born fixed earth in her position, he who established heaven and air's mid-region, Whom sinner ne'er hath known as his supporter,--this Darbha be our shelter and protection!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो जाय॑मानः पृथि॒वीमदृं॑ह॒द्यो अस्त॑भ्नाद॒न्तरि॑क्षं॒ दिवं॑ च।  
-यं बि॑भ्रतं न॒नु पा॒प्मा वि॑वेद॒ स नो॒ऽयं द॒र्भो वरु॑णो दि॒वा कः॑ ॥
+यो᳓ जा᳓यमानः पृथिवी᳓म् अ᳓दृंहद् यो᳓ अ᳓स्तभ्नाद् अन्त᳓रिक्षं दि᳓वं च ।  
+यं᳓ बिभ्रतं ननु᳓ पाप्मा᳓ विवेद स᳓ नो ऽयं᳓ दर्भो᳓ व᳓रुणो दिवा᳓ कः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

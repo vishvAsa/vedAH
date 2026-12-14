@@ -16,9 +16,9 @@ title = "१२ उत्तमेभ्यः स्वाहा"
 To the last ones, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑त्त॒मेभ्यः॒ स्वाहा॑ ॥
+उत्तमे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ sakhyā juṣāṇaḥ*. The comm. paraphrases *praṇītīs* by
 Leaving humanity behind, making the heavenly word thy choice, With all thy friends address thyself to furthering and guiding men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प॒क्राम॒न्पौरु॑षेयाद्वृणा॒नो दैव्यं॒ वचः॑।  
-प्रणी॑तीर॒भ्याव॑र्तस्व॒ विश्वे॑भिः॒ सखि॑भिः स॒ह ॥
+अपक्रा᳓मन् पौ᳓रुषेयाद् वृणानो᳓ दै᳓व्यं व᳓चः ।  
+प्र᳓णीतीर् अभ्या᳓वर्तस्व वि᳓श्वेभिः स᳓खिभिः सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

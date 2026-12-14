@@ -28,11 +28,11 @@ For *cā́kaśān*, see *Gram.* §1008 b.⌋
 Oft may it fly to us to save our heroes from slaughter, oft perch here to bring fair offspring, Turn thee and send thy voice afar: cry to the region far away; That I may see thee in the home of Yama reft of all thy power, that I may see thee impotent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑वैरह॒त्याये॒दमा प॑पत्यात्सुवी॒रता॑या इ॒दमा स॑सद्यात्।  
-परा॑ङे॒व परा॑ वद॒ परा॑ची॒मनु॑ सं॒वत॑म्।  
-यथा॑ य॒मस्य॑ त्वा गृ॒हेऽर॒सं प्र॑ति॒चाक॑शाना॒भूकं॑ प्रति॒चाक॑शान् ॥
+अवैरहत्या᳓येद᳓म् आ᳓ पपत्यात् सुवीर᳓ताया इद᳓म् आ᳓ ससद्यात् ।  
+प᳓राङ् एव᳓ प᳓रा वद प᳓राचीम् अ᳓नु संव᳓तम् ।  
+य᳓था यम᳓स्य त्वा गृहे᳓ ऽरसं᳓ प्रतिचा᳓कशान् आभू᳓कं प्रतिचा᳓कशान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

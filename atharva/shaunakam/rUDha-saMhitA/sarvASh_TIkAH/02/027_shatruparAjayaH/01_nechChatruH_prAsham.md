@@ -29,10 +29,10 @@ things much easier. For **a** Ppp. has *yaś catrūn saṁjayāt.* *Néd* in
 Let not the enemy win the cause! Strong and predominant art thou. Refute mine adversary's speech. Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नेच्छत्रुः॒ प्राशं॑ जयाति॒ सह॑मानाभि॒भूर॑सि।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+ने᳓च् छ᳓त्रुः प्रा᳓शं जयाति स᳓हमानाभिभू᳓र् असि ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृन्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

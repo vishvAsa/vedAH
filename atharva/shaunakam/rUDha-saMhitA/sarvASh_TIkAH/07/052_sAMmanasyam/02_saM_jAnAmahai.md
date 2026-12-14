@@ -34,10 +34,10 @@ also: ⌊is the second *sám* an intrusion?⌋. \*⌊Alternatively, and as
 May we agree in mind, agree in purpose: let us not fight against the heavenly spirit. Around us rise no din of frequent slaughter, nor Indra's arrow fly, for day is present!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं जा॑नामहै॒ मन॑सा॒ सं चि॑कि॒त्वा मा यु॑ष्महि॒ मन॑सा॒ दैव्ये॑न।  
-मा घोषा॒ उत्स्थु॑र्बहु॒ले वि॒निर्ह॑ते॒ मेषुः॑ पप्त॒दिन्द्र॒स्याह॒न्याग॑ते ॥
+सं᳓ जानामहै म᳓नसा सं᳓ चिकित्वा᳓ मा᳓ युष्महि म᳓नसा दै᳓व्येन ।  
+मा᳓ घो᳓षा उ᳓त् स्थुर् बहुले᳓ विनि᳓र्हते मे᳓षुः पप्तद् इ᳓न्द्रस्या᳓हन्य् आ᳓गते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

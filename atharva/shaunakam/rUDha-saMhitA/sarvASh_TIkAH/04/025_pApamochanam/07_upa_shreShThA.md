@@ -25,10 +25,10 @@ has 5 hymns and 35 verses; and the old Anukr. says *aparāḥ pañca*.
 Like noblest benisons they have stayed in the God loving man's abode. I glorify bright Savitar and Vayu. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒प श्रेष्ठा॑ न आ॒शिषो॑ दे॒वयो॒र्धाम॑न्नस्थिरन्।  
-स्तौमि॑ दे॒वं स॑वि॒तारं॑ च वा॒युं तौ नो॑ मुञ्चत॒मंह॑सः ॥
+उप᳓ श्रे᳓ष्ठा न आशि᳓षो देव᳓योर् धा᳓मन्न् अस्थिरन् ।  
+स्तौ᳓मि देवं᳓ सविता᳓रं च वायुं᳓ तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

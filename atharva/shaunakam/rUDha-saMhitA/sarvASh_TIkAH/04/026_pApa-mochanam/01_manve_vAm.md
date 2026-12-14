@@ -29,10 +29,10 @@ with *ámitam abhi yójanam;* its second half-verse is our 2 **c, d**.
 O Heaven and Earth, I think on you, wise, givers of abundant gifts, ye who through measureless expanses have spread forth. For ye are seats and homes of goodly treasures. Deliver us, ye twain from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒न्वे वां॑ द्यावापृथिवी सुभोजसौ॒ सचे॑तसौ॒ ये अप्र॑थेथा॒ममि॑ता॒ योज॑नानि।  
-प्र॑ति॒ष्ठे ह्यभ॑वतं॒ वसू॑नां॒ ते नो॑ मुञ्चत॒मंह॑सः ॥
+मन्वे᳓ वां द्यावापृथिवी सुभोजसौ स᳓चेतसौ ये᳓ अ᳓प्रथेथाम् अ᳓मिता यो᳓जनानि ।  
+प्रतिष्ठे᳓ ह्य् अ᳓भवतं व᳓सूनां ते᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

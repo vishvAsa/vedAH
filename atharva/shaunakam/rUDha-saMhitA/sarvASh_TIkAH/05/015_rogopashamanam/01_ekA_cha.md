@@ -20,10 +20,10 @@ Ppp. omits throughout the second *me* in **a**, and reads for **d**
 Plant! I have those who shall avert the threatened danger, ten and one. O sacred Plant, produced aright! make sweetness, sweet thy self, for me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एका॑ च मे॒ दश॑ च मेऽपव॒क्तार॑ ओषधे।  
-ऋत॑जात॒ ऋता॑वरि॒ मधु॑ मे मधु॒ला क॑रः ॥
+ए᳓का च मे द᳓श च मे ऽपवक्ता᳓र ओषधे ।  
+ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

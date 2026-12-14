@@ -25,10 +25,10 @@ envelop to be *avakārūpeṇa śāivālena*. ⌊Ppp. combines *bhuvo ‘gnir.*�
 O House, we compass thee about with coolness to envelop thee. Cool as a lake be thou to us. Let Agni bring us healing balm!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॒मस्य॑ त्वा ज॒रायु॑णा॒ शाले॒ परि॑ व्ययामसि।  
-शी॒तह्र॑दा॒ हि नो॒ भुवो॒ऽग्निष्कृ॑णोतु भेष॒जम् ॥
+हिम᳓स्य त्वा जरा᳓युणा शा᳓ले प᳓रि व्ययामसि ।  
+शीत᳓ह्रदा हि᳓ नो भु᳓वो ऽग्नि᳓ष् कृणोतु भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

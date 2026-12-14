@@ -19,10 +19,10 @@ Ppp. puts this verse at the end of the book.
 Be pleasant to the husband's sire, sweet to thy household and thy lord, To all this clan be gentle, and favour these men's prosperity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्यो॒ना भ॑व॒श्वशु॑रेभ्यः स्यो॒ना पत्ये॑ गृ॒हेभ्यः॑।  
-स्यो॒नास्यै॒ सर्व॑स्यै वि॒शे स्यो॒नापु॒ष्टायै॑षां भव ॥
+स्योना᳓ भव श्व᳓शुरेभ्यः स्योना᳓ प᳓त्ये गृहे᳓भ्यः ।  
+स्योना᳓स्यै स᳓र्वस्यै विशे᳓ स्योना᳓ पुष्टा᳓यैषां भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

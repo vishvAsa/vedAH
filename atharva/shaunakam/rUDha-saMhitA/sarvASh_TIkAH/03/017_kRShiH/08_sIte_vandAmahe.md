@@ -23,10 +23,10 @@ resolution *tu-ā* in **a**.
 Auspicious Sita, come thou near: we venerate and worship thee. That thou mayst bless and prosper us and bring us fruits abundantly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीते॒ वन्दा॑महे त्वा॒र्वाची॑ सुभगे भव।  
-यथा॑ नः सु॒मना॒ असो॒ यथा॑ नः सुफ॒ला भुवः॑ ॥
+सी᳓ते व᳓न्दामहे त्वार्वा᳓ची सुभगे भव ।  
+य᳓था नः सुम᳓ना अ᳓सो य᳓था नः सुफला᳓ भु᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

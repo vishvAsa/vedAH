@@ -24,10 +24,10 @@ and that one pāda contains seven.
 The thunder is thy voice, O Lord of Creatures: a Bull, thou castest on the earth thy vigour. The Honey-whip, the Manus' first-born daughter, derives her origin from Wind and Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्त॑नयि॒त्नुस्ते॒ वाक्प्र॑जापते॒ वृषा॒ शुष्मं॑ क्षिपसि॒ भूम्या॒मधि॑।  
-अ॒ग्नेर्वाता॑न्मधुक॒शा हि ज॒ज्ञे म॒रुता॑मु॒ग्रा न॒प्तिः ॥
+स्तनयित्नु᳓स् ते वा᳓क् प्रजापते वृ᳓षा शु᳓ष्मं क्षिपसि भू᳓म्याम् अ᳓धि ।  
+अग्ने᳓र् वा᳓तान् मधुकशा᳓ हि᳓ जज्ञे᳓ मरु᳓ताम् उग्रा᳓ नप्तिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -29,10 +29,10 @@ vs. 6 would reduce the first part ⌊vss. 1-7⌋ to the norm of this book.
 All fiery flames that follow after lightning, flashing o'er earth, through firmament and heaven, All that are in the wind and skyey regions--to all these Fires be this oblation offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिवं॑ पृथि॒वीमन्व॒न्तरि॑क्षं॒ ये वि॒द्युत॑मनुसं॒चर॑न्ति।  
-ये दि॒क्ष्व॑१न्तर्ये वाते॑ अ॒न्तस्तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+दि᳓वं पृथिवी᳓म् अ᳓न्व् अन्त᳓रिक्षम् ये᳓ विद्यु᳓तम् अनुसंच᳓रन्ति ।  
+ये᳓ दिक्ष्व् अ᳙१न्त᳓र् ये᳓ वा᳓ते अन्त᳓स् ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -28,10 +28,10 @@ Agni Kama in other homes shines forth the sole imperial Lord of all that is and 
 In dear homes, Agni, the desire of all that is and is to be, Shines forth the One Imperial Lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः परे॑षु॒ धाम॑सु॒ कामो॑ भू॒तस्य॒ भव्य॑स्य।  
-स॒म्राडेको॒ वि रा॑जति ॥
+अग्निः᳓ प᳓रेषु धा᳓मसु का᳓मो भूत᳓स्य भ᳓व्यस्य ।  
+सम्रा᳓द् ए᳓को वि᳓ राजति ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

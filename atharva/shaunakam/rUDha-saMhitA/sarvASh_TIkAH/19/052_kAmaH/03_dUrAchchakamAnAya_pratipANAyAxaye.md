@@ -38,10 +38,10 @@ verse as 7 + 7: 7 + 7 = 28.
 They heard his prayers, and they begot, by Kama, heavenly- light for him. Who from a distance longed for it, a dealer ready to exchange.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दू॒राच्च॑कमा॒नाय॑ प्रतिपा॒णायाक्ष॑ये।  
-आस्मा॑ अशृण्व॒न्नाशाः॒ कामे॑नाजनय॒न्त्स्वः᳡ ॥
+दूरा᳓च् चकमाना᳓य प्रतिपाणा᳓या᳓क्षये ।  
+आ᳓स्मा अशृण्वन्न् आ᳓शाः का᳓मेनाजनयन्त् स्वः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

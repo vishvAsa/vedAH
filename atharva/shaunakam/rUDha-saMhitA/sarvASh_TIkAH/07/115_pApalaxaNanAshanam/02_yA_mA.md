@@ -27,10 +27,10 @@ refers back to 113. 1 as another instance of the use of the word;
 Granting us riches, Savitar! golden-banded, send thou away from us to other regions That Fortune who, flying, abominable, hath, as a creeper climbs* a tree, assailed me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या मा॑ ल॒क्ष्मीः प॑तया॒लूरजु॑ष्टाभिच॒स्कन्द॒ वन्द॑नेव वृ॒क्षम्।  
-अ॒न्यत्रा॒स्मत्स॑वित॒स्तामि॒तो धा॒ हिर॑ण्यहस्तो॒ वसु॑ नो॒ ररा॑णः ॥
+या᳓ मा लक्ष्मीः᳓ पतयालू᳓र् अ᳓जुष्टाभिचस्क᳓न्द व᳓न्दनेव वृक्ष᳓म् ।  
+अन्य᳓त्रास्म᳓त् सवितस् ता᳓म् इतो᳓ धा हि᳓रण्यहस्तो व᳓सु नो र᳓राणः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

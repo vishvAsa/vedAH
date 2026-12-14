@@ -20,9 +20,9 @@ vs. 9 follow our 6.
 Indrani is the hinder parts, Vayu the tail, Pavamana the hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑न्द्रा॒णी भ॒सद्वा॒युः पुच्छं॒ पव॑मानो॒ बालाः॑ ॥
+इन्द्राणी᳓ भस᳓द् वायुः᳓ पु᳓छं प᳓वमानो बा᳓लाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

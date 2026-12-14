@@ -15,11 +15,11 @@ title = "०७ माश्वानां भद्रे"
 Let not the thief, O Blessed, seize our horses, nor she-fiends our men. Let thief and robber run away on pathways most remote from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-माश्वा॑नां भद्रे॒ तस्क॑रो॒ मा नृ॒णां या॑तुधा॒न्यः᳡।  
-प॑र॒मेभिः॑ प॒थिभिः॑ स्ते॒नो धा॑वतु॒ तस्क॑रः।  
-परे॑ण द॒त्वती॒ रज्जुः॒ परे॑णाघा॒युर॑र्षतु ॥
+मा᳓श्वानां भद्रे त᳓स्करो मा᳓ नृणां᳓ यातुधान्यः᳙ ।  
+परमे᳓भिः पथि᳓भिः स्तेनो᳓ धावतु त᳓स्करः ।  
+प᳓रेण दत्व᳓ती र᳓ज्जुः प᳓रेणाघयु᳓र् अर्षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

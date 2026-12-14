@@ -18,10 +18,10 @@ Ppp. reads at the end *bhavyam*.
 Then, having made the hills stand up, Rohita spake to Earth, and said: In thee let every thing be born, what is and what is yet to be.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गी॒र्भिरू॒र्ध्वान्क॑ल्पयि॒त्वा रोहि॑तो॒ भूमि॑मब्रवीत्।  
-त्वयी॒दं सर्वं॑ जायतां॒ यद्भू॒तं यच्च॑ भा॒व्य᳡म् ॥
+गीर्भि᳓र् ऊर्ध्वा᳓न् कल्पयित्वा᳓ रो᳓हितो भू᳓मिम् अब्रवीत् ।  
+त्व᳓यीदं᳓ स᳓र्वं जायतां य᳓द् भूतं᳓ य᳓च् च भाव्य᳙म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

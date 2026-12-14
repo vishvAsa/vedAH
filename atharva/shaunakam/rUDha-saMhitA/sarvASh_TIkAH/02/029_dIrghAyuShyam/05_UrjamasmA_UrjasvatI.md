@@ -29,10 +29,10 @@ editions. The verse (10 + 10: 12 + 11 = 43) is far from being a good
 Ye twain endowed with vigour, grant him vigour. Ye who are rich in milk, give milk to feed him. These twain have given him vigour, Earth and Heaven, and all the Gods, the Maruts, and the Waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊर्ज॑मस्मा ऊर्जस्वती धत्तं॒ पयो॑ अस्मै पयस्वती धत्तम्।  
-ऊर्ज॑म॒स्मै द्याव॑पृथि॒वी अ॑धातां॒ विश्वे॑ दे॒वा म॒रुत॒ ऊर्ज॒मापः॑ ॥
+ऊ᳓र्जम् अस्मा ऊर्जस्वती धत्तं प᳓यो अस्मै पयस्वती धत्तम् ।  
+ऊ᳓र्जम् अस्मै᳓ द्या᳓वपृथिवी᳓ अधातां वि᳓श्वे देवा᳓ मरु᳓त ऊ᳓र्जम् आ᳓पः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

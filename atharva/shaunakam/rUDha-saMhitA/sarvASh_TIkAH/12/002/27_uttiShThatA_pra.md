@@ -22,10 +22,10 @@ the preceding note.
 Rise up erect, cross over, my companions: the stream is stony that flows here before us. Abandon here the powers that were ungracious, and let us cross to powers benign and friendly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठता॒ प्र त॑रता सखा॒योऽश्म॑न्वती न॒दी स्य॑न्दत इ॒यम्।  
-अत्रा॑ जहीत॒ ये अस॒न्नशि॑वाः शि॒वान्त्स्यो॒नानुत्त॑रेमा॒भि वाजा॑न् ॥
+उ᳓त् तिष्ठता प्र᳓ तरता सखायो᳓ ऽश्मन्वती नदी᳓ स्यन्दत इय᳓म् ।  
+अ᳓त्रा जहीत ये᳓ अ᳓सन्न् अ᳓शिवाः शिवा᳓न्त् स्योना᳓न् उ᳓त् तरेमाभि᳓ वा᳓जान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

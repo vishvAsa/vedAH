@@ -19,10 +19,10 @@ The comm. glosses *anīkaśas* with *saṁghaśas*.
 Those yonder who approach to fight, with banners raised along their ranks, Indra hath girded these with cord: bind them together, Agni, thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मी ये युध॑मा॒यन्ति॑ के॒तून्कृ॒त्वानी॑क॒शः।  
-इन्द्र॒स्तान्पर्य॑हा॒र्दाम्ना॒ तान॑ग्ने॒ सं द्या॒ त्वम् ॥
+अमी᳓ ये᳓ यु᳓धम् आय᳓न्ति केतू᳓न् कृत्वा᳓नीकशः᳓ ।  
+इ᳓न्द्रस् ता᳓न् प᳓र्य् अहार् दा᳓म्न ता᳓न् अग्ने सं᳓ द्या त्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

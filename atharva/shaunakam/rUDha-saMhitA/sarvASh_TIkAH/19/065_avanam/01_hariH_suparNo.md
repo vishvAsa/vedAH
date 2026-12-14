@@ -28,10 +28,10 @@ numbering it 66, the one-versed RV. i. 99, without variant.
 A Golden Eagle thou hast soared with light to heaven. Those who would harm thee as thou fliest skyward. Beat down, O Jatavedas, with thy fury. The strong hath feared: to heaven mount up with light, O Surya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हरिः॑ सुप॒र्णो दिव॒मारु॑हो॒ऽर्चिषा॒ ये त्वा॒ दिप्स॑न्ति॒ दिव॑मु॒त्पत॑न्तम्।  
-अव॒ तां ज॑हि॒ हर॑सा जातवे॒दोऽबि॑भ्यदु॒ग्रोऽर्चिषा॒ दिव॒मा रो॑ह सूर्य ॥
+ह᳓रिः सुपर्णो᳓ दि᳓वम् आ᳓रुहो ऽर्चि᳓षा ये᳓ त्वा दि᳓प्सन्ति दि᳓वम् उत्प᳓तन्तम् ।  
+अ᳓व तां᳓ जहि ह᳓रसा जातवेदो᳓ ऽबिभ्यद् उग्रो᳓ ऽर्चि᳓षा दि᳓वम् आ᳓ रोह सूर्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

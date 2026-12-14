@@ -28,10 +28,10 @@ remark.⌋
 For lengthened life I bind on thee the Darbha grass, the mighty plant. Excellent, hard to overthrow, with hundred stems and thousand blades.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तका॑ण्डो दुश्च्यव॒नः स॒हस्र॑पर्ण उत्ति॒रः।  
-द॒र्भो य उ॒ग्र ओष॑धि॒स्तं ते॑ बध्ना॒म्यायु॑षे ॥
+शत᳓काण्डो दुश्च्यवनः᳓ सह᳓स्रपर्ण उत्तिरः᳓ ।  
+दर्भो᳓ य᳓ उग्र᳓ ओ᳓षधिस् तं᳓ ते बध्नाम्य् आ᳓युषे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

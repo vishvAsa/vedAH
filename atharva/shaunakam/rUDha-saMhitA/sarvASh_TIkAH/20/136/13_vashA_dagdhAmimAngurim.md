@@ -8,10 +8,10 @@ title = "१३ वशा दग्धामिमाङ्गुरिम्"
 Sine digito mulcta vacca vanankaram producit, Magna et bona est Aegle Marmelos. Futue me, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा द॒ग्धामि॑माङ्गु॒रिं प्रसृ॑जतो॒ग्रतं॑ परे।  
-म॒हान्वै भ॒द्रो यभ॒ माम॑द्ध्यौद॒नम् ॥
+वशा᳓ दग्धा᳓म् इमाङ्गुरिं᳓ प्र᳓सृजतोग्र᳓तं परे ।  
+महा᳓न् वै᳓ भद्रो᳓ य᳓भ मा᳓म् अद्ध्यौदन᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

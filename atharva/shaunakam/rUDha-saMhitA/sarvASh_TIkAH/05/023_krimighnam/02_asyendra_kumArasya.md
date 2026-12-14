@@ -19,10 +19,10 @@ vacasā mimā*.
 O Indra, Lord of Treasures, kill the worms that prey upon this boy. All the malignant spirits have been smitten by my potent spell. We utterly destroy the worm, the worm that creeps around the eyes. The worm that crawls about the nose, the worm that gets bet- ween the teeth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्येन्द्र॑ कुमा॒रस्य॒ क्रिमी॑न्धनपते जहि।  
-ह॒ता विश्वा॒ अरा॑तय उ॒ग्रेण॒ वच॑सा॒ मम॑ ॥
+अस्ये᳓न्द्र कुमार᳓स्य क्रि᳓मीन् धनपते जहि ।  
+हता᳓ वि᳓श्वा अ᳓रातय उग्रे᳓ण व᳓चसा म᳓म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

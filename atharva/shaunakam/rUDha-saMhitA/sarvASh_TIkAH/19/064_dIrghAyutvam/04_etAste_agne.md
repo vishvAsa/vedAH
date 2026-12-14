@@ -41,10 +41,10 @@ of the ms.-reading *ācāryā̀ya:* this dative, no less than the locative
 Agni, these logs are thine: with these be, fain to burn! a flaming brand. Vouchsafe us length of life and give us hope of immortality.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तास्ते॑ अग्ने स॒मिध॒स्त्वमि॒द्धः स॒मिद्भ॑व।  
-आयु॑र॒स्मासु॑ धेह्यमृत॒त्वमा॑चा॒र्या᳡य ॥
+एता᳓स् ते अग्ने समि᳓धस् त्व᳓म् इद्धः᳓ समि᳓द् भव ।  
+आ᳓युर् अस्मा᳓सु धेह्य् अमृतत्व᳓म् आचार्या᳙य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

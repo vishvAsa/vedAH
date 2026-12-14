@@ -25,10 +25,10 @@ Ges.*, 1897, xlix. 50, who takes it as 'a stiff neck with head awry.'⌋
 Do thou release this man from headache, free him from cough which has entered into all his limbs and joints. May he, the child of cloud, the offspring of the wind, the whiz- zing lighting, strike the mountains and the trees.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॒ञ्च शी॑र्ष॒क्त्या उ॒त का॒स ए॑नं॒ परु॑ष्परुरावि॒वेशा॒ यो अ॑स्य।  
-यो अ॑भ्र॒जा वा॑त॒जा यश्च॒ शुष्मो॒ वन॒स्पती॑न्त्सचतां॒ पर्व॑तांश्च ॥
+मुञ्च᳓ शीर्षक्त्या᳓ उत᳓ कास᳓ एनं प᳓रुष्परुर् आविवे᳓शा यो᳓ अस्य ।  
+यो᳓ अभ्रजा᳓ वातजा᳓ य᳓श् च शु᳓ष्मो व᳓नस्प᳓तीन्त् सचतां प᳓र्वतांश् च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -29,12 +29,12 @@ verse). Ppp. omits **a, b**, and reads (better) *sarvadā* instead of
 Lord of the clan who brings, us bliss, fiend-slayer, queller of the foe, May he, the conqueror, ne'er subdued, may Indra bind the Charm on thee, Bull, Soma-drinker, he who gives us peace. May he protect thee round about, by night and day on every, side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॑स्ति॒दा वि॒शां पति॑र्वृत्र॒हा वि॑मृ॒धो व॒शी।  
-इन्द्रो॑ बध्नातु ते म॒णिं जि॑गी॒वाँ अप॑राजितः।  
-सो॑म॒पा अ॑भयङ्क॒रो वृषा॑।  
-स त्वा॑ रक्षतु स॒र्वतो॒ दिवा॒ नक्तं॑ च वि॒श्वतः॑ ॥
+स्वस्तिदा᳓ विशां᳓ प᳓तिर् वृत्रहा᳓ विमृधो᳓ वशी᳓ ।  
+इ᳓न्द्रो बध्नातु ते मणिं᳓ जिगीवाँ᳓ अ᳓पराजितः ।  
+सोमपा᳓ अभयङ्करो᳓ वृ᳓षा ।  
+स᳓ त्वा रक्षतु सर्व᳓तो दि᳓वा न᳓क्तं च विश्व᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

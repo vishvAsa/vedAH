@@ -26,10 +26,10 @@ in Ppp.⌋.
 Bring forth a male, bring forth a son. Another male shall follow him. The mother shalt thou be of sons born and hereafter to be born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुमां॑सं पु॒त्रं ज॑नय॒ तं पुमा॒ननु॑ जायताम्।  
-भवा॑सि पु॒त्राणां॑ मा॒ता जा॒तानां॑ ज॒नया॑श्च॒ यान् ॥
+पु᳓मांसं पुत्रं᳓ जनय तं᳓ पु᳓मान् अ᳓नु जायताम् ।  
+भ᳓वासि पुत्रा᳓णां माता᳓ जाता᳓नां जन᳓याश् च या᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

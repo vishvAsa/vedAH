@@ -22,10 +22,10 @@ vi. 15.⌋
 Let breath and mind return to him, let sight and vigour come again Let all his body be restored and firmly stand upon its feet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐतु॑ प्रा॒ण ऐतु॒ मन॒ ऐतु॒ चक्षु॒रथो॒ बल॑म्।  
-शरी॑रमस्य॒ सम्वि॑दां॒ तत्प॒द्भ्यां प्रति॑ तिष्ठतु ॥
+ऐ᳓तु प्राण᳓ ऐ᳓तु म᳓न ऐ᳓तु च᳓क्षुर् अ᳓थो ब᳓लम् ।  
+श᳓रीरम् अस्य स᳓म् विदां त᳓त् पद्भ्यां᳓ प्र᳓ति तिष्ठतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

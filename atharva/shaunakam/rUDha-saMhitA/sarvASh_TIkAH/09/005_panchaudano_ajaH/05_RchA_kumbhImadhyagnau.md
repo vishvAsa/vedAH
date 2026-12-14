@@ -22,10 +22,10 @@ heed the redundant syllable in **d**.
 With verse upon the fire I set the caldron: pour in the water; lay him down within it! Encompass him with fire, ye Immolators. Cooked, let him reach the world where dwell the righteous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒चा कु॒म्भीमध्य॒ग्नौ श्र॑या॒म्या सि॑ञ्चोद॒कमव॑ धेह्येनम्।  
-प॒र्याध॑त्ता॒ग्निना॑ शमितारः शृ॒तो ग॑च्छतु सु॒कृतां॒ यत्र॑ लो॒कः ॥
+ऋचा᳓ कुम्भी᳓म् अ᳓ध्य् अग्नौ᳓ श्रयाम्य् आ᳓ सिञ्चोदक᳓म् अ᳓व धेह्य् एनम् ।  
+पर्या᳓धत्ताग्नि᳓ना शमितारः सृतो᳓ गछतु सुकृ᳓तां य᳓त्र लोकः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

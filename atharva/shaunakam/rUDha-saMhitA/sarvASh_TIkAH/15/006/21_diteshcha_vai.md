@@ -14,9 +14,9 @@ and of Indrāṇī doth he become the dear abode who knoweth thus.
 He who, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिते॑श्च॒ वै सोऽदि॑ते॒श्चेडा॒याश्चे॑न्द्रा॒ण्याश्च॑ प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ॥
+दि᳓तेश् च वै᳓ सो᳓ ऽदितेश् चे᳓डाया᳓श् चेन्द्राण्या᳓श् च प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ Hillebrandt, *Mythologie*, i. 65.⌋
 Thou art descended from thee Gods, Soma's benignant friend art thou, Befriend my breath and vital air be gracious unto this mine eye.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वेभ्यो॒ अधि॑ जा॒तोऽसि॒ सोम॑स्यासि॒ सखा॑ हि॒तः।  
-स प्रा॒णाय॑ व्या॒नाय॒ चक्षु॑षे मे अ॒स्मै मृ॑ड ॥
+देवे᳓भ्यो अ᳓धि जातो᳓ ऽसि सो᳓मस्यासि स᳓खा हितः᳓ ।  
+स᳓ प्राणा᳓य व्याना᳓य च᳓क्षुषे मे अस्मै᳓ मृड ॥
 </details>
 
 <details><summary>पदपाठः</summary>

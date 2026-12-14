@@ -36,10 +36,10 @@ of two readings.⌋
 No slayer of thy husband or his father, gentle and bright, bring blessing on the cattle. Loving thy husband's father, bring forth heroes. Tend well this household fire: be soft and pleasant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदे॑वृ॒घ्न्यप॑तिघ्नी॒हैधि॑ शि॒वा प॒शुभ्यः॑ सु॒यमा॑ सु॒वर्चाः॑।  
-प्र॒जाव॑तीवीर॒सूर्दे॒वृका॑मा स्यो॒नेमम॒ग्निं गार्ह॑पत्यं सपर्य ॥
+अ᳓देवृघ्न्य् अ᳓पतिघ्नीहै᳓धि शिवा᳓ पशु᳓भ्यः सुय᳓मा सुव᳓र्चाः ।  
+प्रजा᳓वती वीरसू᳓र् देवृ᳓कामा स्योने᳓म᳓म् अग्निं᳓ गा᳓र्हपत्यं सपर्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

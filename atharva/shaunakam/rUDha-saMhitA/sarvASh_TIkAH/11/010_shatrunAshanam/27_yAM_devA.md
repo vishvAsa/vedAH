@@ -40,10 +40,10 @@ the discrepancy I do not see. One ms. sums up the last *anuvāka* as 51
 With this which Gods attend, with this which never fails to gain its end, Let Indra, Vritra-slayer, smite, and with Trishandhi as a bolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां दे॒वा अ॑नु॒तिष्ठ॑न्ति॒ यस्या॒ नास्ति॑ वि॒राध॑नम्।  
-तयेन्द्रो॑ हन्तु वृत्र॒हा वज्रे॑ण॒ त्रिष॑न्धिना ॥
+यां᳓ देवा᳓ अनुति᳓स्ठन्ति य᳓स्या ना᳓स्ति विरा᳓धनम् ।  
+त᳓ये᳓न्द्रो हन्तु वृत्रहा᳓ व᳓ज्रेण त्रि᳓षंधिना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

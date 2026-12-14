@@ -66,10 +66,10 @@ gravemaker pats the mound with his spade to give it shape and firmness.⌋
 As the Five Races of mankind for Yama set apart a house. Even so I set a house apart that greater numbers may be mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ य॒माय॑ह॒र्म्यमव॑प॒न्पञ्च॑ मान॒वाः।  
-ए॒वा व॑पामि ह॒र्म्यं यथा॑ मे॒ भूर॒योऽस॑त॥
+य᳓था यमा᳓य हर्म्य᳓म् अ᳓वपन् प᳓ञ्च मानवाः᳓ ।  
+एवा᳓ वपामि हर्म्यं᳓ य᳓था मे भू᳓रयो᳓ ऽसत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ with *-khaṇḍī*; in **c** it has *vṛn̄janti* (its exchange of *-ti* and
 Yama, Death direly fatal, the Destroyer, with his black crest, Sarva the tawny archer, And all the Gods uprisen with their army, may these on every side avoid our heroes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒मो मृ॒त्युर॑घमा॒रो नि॑रृ॒थो ब॒भ्रुः श॒र्वोऽस्ता॒ नील॑शिखण्डः।  
-दे॑वज॒नाः सेन॑योत्तस्थि॒वांस॒स्ते अ॒स्माकं॒ परि॑ वृञ्जन्तु वी॒रान् ॥
+यमो᳓ मृत्यु᳓र् अघमारो᳓ निरृथो᳓ बभ्रुः᳓ शर्वो᳓ ऽस्ता नी᳓लशिखण्डः ।  
+देवजनाः᳓ से᳓नयोत्तस्थिवां᳓सस् ते᳓ अस्मा᳓कं प᳓रि वृञ्जन्तु वीरा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

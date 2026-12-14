@@ -22,10 +22,10 @@ vid.* i. 278 n., ii. 182.⌋
 When, closely clinging round the wood, the bowstring sings triumph to the swift and whizzing arrow, Indra, ward off from us the shaft, the missile.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृ॒क्षं यद्गावः॑ परिषस्वजा॒ना अ॑नुस्फु॒रं श॒रमर्च॑न्त्यृ॒भुम्।  
-शरु॑म॒स्मद्या॑वय दि॒द्युमि॑न्द्र ॥
+वृक्षं᳓ य᳓द् गा᳓वः परिषस्वजाना᳓ अनुस्फुरं᳓ शरं᳓ अ᳓र्चन्त्य् ऋभु᳓म् ।  
+श᳓रुम् अस्म᳓द् यावय दिद्यु᳓म् इन्द्र ॥
 </details>
 
 <details><summary>पदपाठः</summary>

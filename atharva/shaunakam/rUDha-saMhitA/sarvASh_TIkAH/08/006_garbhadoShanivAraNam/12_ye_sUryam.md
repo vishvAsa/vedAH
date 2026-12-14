@@ -28,10 +28,10 @@ Ppp., see above.⌋
 All those who cannot bear the Sun who warms us yonder from the sky, Arayas with the smell of goats, malodorous, with bloody mouths, the Makakas we drive afar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये सूर्यं॒ न तिति॑क्षन्त आ॒तप॑न्तम॒मुं दि॒वः।  
-अ॒राया॑न्बस्तवा॒सिनो॑ दु॒र्गन्धीं॒ल्लोहि॑तास्या॒न्मक॑कान्नाशयामसि ॥
+ये᳓ सू᳓र्यं न᳓ ति᳓तिक्षन्त आत᳓पन्तम् अमुं᳓ दिवः᳓ ।  
+अरा᳓यान् बस्तवासि᳓नो दुर्ग᳓न्धींल् लो᳓हितास्यान् म᳓ककान् नाशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

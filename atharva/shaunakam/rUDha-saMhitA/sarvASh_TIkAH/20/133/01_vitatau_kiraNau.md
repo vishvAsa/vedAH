@@ -8,10 +8,10 @@ title = "०१ विततौ किरणौ"
 Two rays of light are lengthened out, and the man gently touches them with the two beatings on the drum.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वित॑तौ किरणौ॒ द्वौ तावा॑ पिनष्टि॒ पूरु॑षः।  
-न वै॑ कुमारि॒ तत्तथा॒ यथा॑ कुमारि॒ मन्य॑से ॥
+वि᳓ततौ किरणौ द्वौ᳓ ता᳓वा पिनष्टि पू᳓रुषः ।  
+न᳓ वै कुमारि त᳓त् त᳓था य᳓था कुमारि म᳓न्यसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -39,10 +39,10 @@ kṣāntena lokena dhārayati*.
 The Sage of Fathers, guardian of devotions who holds thee up with might in air's mid-region,-- Praise him ye Visvamitras, with oblation. To lengthened life shall be, this Yama, lead us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो द॒ध्रेअ॒न्तरि॑क्षे॒ न म॑ह्ना पितॄ॒णां क॒विः प्रम॑तिर्मती॒नाम्।  
-तम॑र्चतवि॒श्वमि॑त्रा ह॒विर्भिः॒ स नो॑ य॒मः प्र॑त॒रं जी॒वसे॑ धात् ॥
+यो᳓ दध्रे᳓ अन्त᳓रिक्षे न᳓ मह्ना पितॄणां᳓ कविः᳓ प्र᳓मतिर् मतीना᳓म् ।  
+त᳓म् अर्चत विश्व᳓मित्रा हवि᳓र्भिः स᳓ नो यमः᳓ प्रतरं᳓ जीव᳓से धात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

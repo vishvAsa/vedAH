@@ -33,10 +33,10 @@ word; SPP. has *asyá*, with us. In **d**, a few mss. have *vándye* or
 Kind through the Night be absence of the sunshine: Mother of Frost, may she be swift to hear us. Take notice of the hymn, thou highly favoured, wherewith I worship thee in all the regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वां रात्रि॑मनु॒सूर्यं॑ च हि॒मस्य॑ मा॒ता सु॒हवा॑ नो अस्तु।  
-अ॒स्य स्तोम॑स्य सुभगे॒ नि बो॑ध॒ येन॑ त्वा॒ वन्दे॒ विश्वा॑सु दि॒क्षु ॥
+शिवां᳓ रा᳓त्रिम् अनुसू᳓र्यं च हिम᳓स्य माता᳓ सुह᳓वा नो अस्तु ।  
+अस्य᳓ स्तो᳓मस्य सुभगे नि᳓ बोध ये᳓न त्वा व᳓न्दे वि᳓श्वासु दिक्षु᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

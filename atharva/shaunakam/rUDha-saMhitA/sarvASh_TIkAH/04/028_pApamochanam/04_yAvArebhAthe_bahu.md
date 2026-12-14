@@ -23,10 +23,10 @@ has the better reading *ugrāu* for *agre* in **a**. The comm. treats
 Ye who of old wrought many a deed in concert, and showed among mankind unhappy omens; Lords of this world both quadruped and biped, Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यावा॑रे॒भाथे॑ ब॒हु सा॒कमग्रे॒ प्र चेदस्रा॑ष्ट्रमभि॒भां जने॑षु।  
-याव॒स्येशा॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+या᳓व् आरेभा᳓थे बहु᳓ साक᳓म् अ᳓ग्रे प्र᳓ चे᳓द् अ᳓स्राष्ट्रम् अभिभां᳓ ज᳓नेषु ।  
+या᳓व् अस्ये᳓शथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

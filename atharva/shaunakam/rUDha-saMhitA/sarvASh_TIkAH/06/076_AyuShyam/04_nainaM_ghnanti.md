@@ -27,10 +27,10 @@ iv. 9. 5 **d**).⌋
 Those who encompass slay him not: he goes not near his lurk-- ing foes The Kshatriya who, knowing well, takes Agni's name for length of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैनं॑ घ्नन्ति पर्या॒यिणो॒ न स॒न्नाँ अव॑ गछति।  
-अ॒ग्नेर्यः क्ष॒त्रियो॑ वि॒द्वान्नाम॑ गृ॒ह्णात्यायु॑षे ॥
+नै᳓नं घ्नन्ति पर्यायि᳓नो न᳓ सन्नाँ᳓ अ᳓व गछति ।  
+अग्ने᳓र् यः᳓ क्षत्रि᳓यो विद्वा᳓न् ना᳓म गृह्ना᳓ति आ᳓युषे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

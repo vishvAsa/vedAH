@@ -19,11 +19,11 @@ Ppp. reads *vīrudbhyas* for *oṣadhībhyas*.
 To the stedfast region, to Vishnu the Regent, to Kalmashagriva the Protector, to Plants the Archers, we present, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वायै॑ त्वा दि॒शे विष्ण॒वेऽधि॑पतये क॒ल्माष॑ग्रीवाय रक्षि॒त्र ओष॑धीभ्य॒ इषु॑मतीभ्यः।  
-ए॒तं परि॑ दद्म॒स्तं नो॑ गोपाय॒तास्माक॒मैतोः॑।  
-दि॒ष्टं नो॒ अत्र॑ ज॒रसे॒ नि ने॑षज्ज॒रा मृ॒त्यवे॒ परि॑ णो ददा॒त्वथ॑ प॒क्वेन॑ स॒ह सं भ॑वेम ॥
+ध्रुवा᳓यै त्वा दिशे᳓ वि᳓ष्णवे᳓ ऽधिपतये कल्मा᳓षग्रीवाय रक्षित्र᳓ ओ᳓षधीभ्य इ᳓षुमतीभ्यः ।  
+एतं᳓ प᳓रि दद्मस् तं᳓ नो गोपायता᳓स्मा᳓कम् ऐ᳓तोः ।  
+दिष्टं᳓ नो अ᳓त्र जर᳓से नि᳓ नेषज् जरा᳓ मृत्य᳓वे प᳓रि णो ददात्व् अ᳓थ पक्वे᳓न सह᳓ सं᳓ भवेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

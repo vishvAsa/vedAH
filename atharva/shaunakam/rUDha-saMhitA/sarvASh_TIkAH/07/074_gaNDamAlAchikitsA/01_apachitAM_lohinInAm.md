@@ -23,10 +23,10 @@ is "daughter of the black one."⌋
 Black is the mother, we have heard, from whom the red-hued Pustules sprang. With the divine ascetic's root I pierce and penetrate them all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प॒चितां॒ लोहि॑नीनां कृ॒ष्णा मा॒तेति॑ शुश्रुम।  
-मुने॑र्दे॒वस्य॒ मूले॑न॒ सर्वा॑ विध्यामि॒ ता अ॒हम् ॥
+अपचि᳓तां लो᳓हिनीनां कृष्णा᳓ माते᳓ति शुश्रुम ।  
+मु᳓नेर् देव᳓स्य मू᳓लेन स᳓र्वा विध्यामि ता᳓ अह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ The comm. explains the first two epithets respectively by "collecting"
 Hither I call that Apsaras who scatters and who gathers up. The Apsaras who plays with skill and takes her winnings in the game.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑चिन्व॒तीमा॑कि॒रन्ती॑मप्स॒रां सा॑धुदे॒विनी॑म्।  
-ग्लहे॑ कृ॒तानि॑ गृह्णा॒नाम॑प्स॒रां तामि॒ह हु॑वे ॥
+विचिन्वती᳓म् आकिर᳓न्तीम् अप्सरां᳓ साधुदेवि᳓नीम् ।  
+ग्ल᳓हे कृता᳓नि गृह्णाना᳓म् अप्सरां᳓ ता᳓म् इह᳓ हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

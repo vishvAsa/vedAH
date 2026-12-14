@@ -8,10 +8,10 @@ title = "०३ वज्रापवसाध्यः कीर्तिर्
 Fair hymns bring glory to the Strong, and Indra-vigour; unto, me Fatness and milk and length of days.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वज्रा॑पव॒साध्यः॑ की॒र्तिर्म्रि॒यमा॑ण॒माव॑हन्।  
-मह्य॒मायु॑र्घृ॒तं पयः॑ ॥
+व᳓ज्रापवसा᳓ध्यः कीर्ति᳓र् म्रिय᳓माणम् आ᳓वहन् ।  
+म᳓ह्यम् आ᳓युर् घृतं᳓ प᳓यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

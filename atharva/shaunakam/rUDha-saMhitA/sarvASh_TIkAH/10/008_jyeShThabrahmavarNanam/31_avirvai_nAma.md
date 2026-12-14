@@ -20,10 +20,10 @@ means 'sheep,' but is possibly here a derivative from the root *av*
 Known by the name of Guardian Grace the Deity sits girt by Right. The trees have taken from her hue, green-garlanded, their robe of green.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अवि॒र्वै नाम॑ दे॒वत॒र्तेना॑स्ते॒ परी॑वृता।  
-तस्या॑ रू॒पेणे॒मे वृ॒क्षा हरि॑ता॒ हरि॑तस्रजः ॥
+अ᳓विर् वै᳓ ना᳓म देव᳓तर्ते᳓नास्ते प᳓रीवृता ।  
+त᳓स्या रूपे᳓णेमे᳓ वृक्षा᳓ ह᳓रिता ह᳓रितस्रजः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

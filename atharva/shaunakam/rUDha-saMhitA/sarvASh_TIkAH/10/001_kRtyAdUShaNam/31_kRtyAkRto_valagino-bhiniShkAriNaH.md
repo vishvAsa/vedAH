@@ -19,10 +19,10 @@ Ppp. uses the singular in **d**.
 The brood of wizard, sorcerer, the purposer of evil deed. Crush thou, O Kritya spare not, kill those practisers of magic arts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॑त्या॒कृतो॑ वल॒गिनो॑ऽभिनिष्का॒रिणः॑ प्र॒जाम्।  
-मृ॑णी॒हि कृ॑त्ये॒ मोच्छि॑षो॒ऽमून्कृ॑त्या॒कृतो॑ जहि ॥
+कृत्याकृ᳓तो वलगि᳓नो ऽभिनिष्कारि᳓णः प्रजा᳓म् ।  
+मृणीहि᳓ कृत्ये मो᳓च् छिषो ऽमू᳓न् कृत्याकृ᳓तो जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

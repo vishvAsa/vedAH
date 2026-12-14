@@ -21,10 +21,10 @@ meter of **c** by omitting  *adbhis*. The comm. takes *váyas* first as
 They who delight in nectar and in fatness, they who bestow upon us health and vigour. The Maruts who rain mighty with their waters, may they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये की॒लाले॑न त॒र्पय॑न्ति॒ ये घृ॒तेन॒ ये वा॒ वयो॒ मेद॑सा संसृ॒जन्ति॑।  
-ये अ॒द्भिरीशा॑ना म॒रुतो॑ व॒र्षय॑न्ति॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ये᳓ कीला᳓लेन तर्प᳓यन्ति ये᳓ घृते᳓न ये᳓ वा व᳓यो मे᳓दसा संसृज᳓न्ति ।  
+ये᳓ अद्भि᳓र् ई᳓शाना मरु᳓तो वर्ष᳓यन्ति ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

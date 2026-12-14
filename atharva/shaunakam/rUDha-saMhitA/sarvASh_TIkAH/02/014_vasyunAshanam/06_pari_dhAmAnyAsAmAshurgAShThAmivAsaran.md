@@ -25,10 +25,10 @@ further goal, where one stops (*sthā*) wearied (*glāna*)."
 I have gone round their homes as runs a fleet-foot racer round the post, And in all races conquered you. Vanish, Sadanvas, and begone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ धामा॑न्यासामा॒शुर्गाष्ठा॑मिवासरन्।  
-अजै॑षं॒ सर्वा॑ना॒जीन्वो॒ नश्य॑ते॒तः स॒दान्वाः॑ ॥
+प᳓रि धा᳓मान्य् आसाम् आशु᳓र् गा᳓ष्ठाम् इवासरम् ।  
+अ᳓जैषं स᳓र्वान् आजी᳓न् वो न᳓श्यतेतः᳓ सदा᳓न्वाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -8,10 +8,10 @@ title = "०२ यदा स्थूलेन"
 Quum magno pene parvula ejus pudenda vir percutit, huc et illuc ilia increscunt veluti duo asini in solo arenoso.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑ स्थू॒लेन॒ पस॑साणौ मु॒ष्का उपा॑वधीत्।  
-विष्व॑ञ्चा व॒स्या वर्ध॑तः॒ सिक॑तास्वेव॒ गर्द॑भौ ॥
+य᳓दा स्थूले᳓न प᳓ससाणौ मुष्का᳓ उ᳓पावधीत् ।  
+वि᳓ष्वञ्चा वस्या᳓ व᳓र्धतः सि᳓कतास्व् एव ग᳓र्दभौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

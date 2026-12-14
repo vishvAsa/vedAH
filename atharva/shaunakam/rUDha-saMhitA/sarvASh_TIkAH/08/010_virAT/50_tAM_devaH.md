@@ -13,9 +13,9 @@ title = "५० तां देवः"
 तां दे॒वः स॑वि॒ताधो॒क् तामू॒र्जामे॒वाधो॑क् ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां दे॒वः स॑वि॒ताधो॒क्तामू॒र्जामे॒वाधो॑क्।
+तां᳓ देवः᳓ सविता᳓धोक् ता᳓म् ऊर्जा᳓म् एवा᳓धोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>

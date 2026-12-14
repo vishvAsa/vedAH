@@ -20,10 +20,10 @@ and *oṣadhīs* change places.
 The multitude of herbs whereon the Cows whom none may slaughter feed, all that are food for goats and sheep, So many Plants, brought hitherward, give shelter and defence to thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑तीना॒मोष॑धीनां॒ गावः॑ प्रा॒श्नन्त्य॒घ्न्या याव॑तीनामजा॒वयः॑।  
-ताव॑ती॒स्तुभ्य॒मोष॑धीः॒ शर्म॒ यच्छ॒न्त्वाभृ॑ताः ॥
+या᳓वतीनाम् ओ᳓षधीनां गा᳓वः प्राश्न᳓न्त्य् अघ्न्या᳓ य᳓वतीनाम् अजाव᳓यः ।  
+ता᳓वतीस् तु᳓भ्यम् ओ᳓षधीः श᳓र्म य᳓छन्त्व् आ᳓भृताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

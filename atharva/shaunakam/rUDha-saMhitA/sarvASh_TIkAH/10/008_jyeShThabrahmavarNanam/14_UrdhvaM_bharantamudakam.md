@@ -18,10 +18,10 @@ Some mss. (P.M.I.) accent *vidúḥ* at the end.
 All men behold him with the eye, but with the mind they know not him. Holding aloft the water as a water-bearer in her jar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वं भर॑न्तमुद॒कं कु॒म्भेने॑वोदहा॒र्य᳡म्।  
-पश्य॑न्ति॒ सर्वे॒ चक्षु॑षा॒ न सर्वे॒ मन॑सा विदुः ॥
+ऊर्ध्वं᳓ भ᳓रन्तम् उदकं᳓ कुम्भे᳓नेवोदहार्य᳙म् ।  
+प᳓श्यन्ति स᳓र्वे च᳓क्षुषा न᳓ स᳓र्वे म᳓नसा विदुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

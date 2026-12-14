@@ -36,10 +36,10 @@ MGS. ii. 8. 4^(b).⌋ The first pāda is *jagatī*, unnoted in the Anukr.
 Loud was the wooden pass-gear's ring and rattle, as it made annual oblation ready. First Ashtaka! may we be lords of riches, with goodly children and good men about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॑नस्प॒त्या ग्रावा॑णो॒ घोष॑मक्रत ह॒विष्कृ॒ण्वन्तः॑ परिवत्स॒रीण॑म्।  
-एका॑ष्टके सुप्र॒जसः॑ सु॒वीरा॑ व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+वानस्पत्या᳓ ग्रा᳓वाणो घो᳓षम् अक्रत हवि᳓ष् कृण्व᳓न्तः परिवत्सरी᳓णम् ।  
+ए᳓काष्टके सुप्रज᳓सः सुवी᳓रा वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

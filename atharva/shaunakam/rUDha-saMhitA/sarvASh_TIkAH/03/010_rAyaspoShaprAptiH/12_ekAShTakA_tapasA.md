@@ -33,10 +33,10 @@ different explanations of *gárbham* in **b**, adding *garaṇīyam* or
 Ekashtaka, burning with zealous fervour, brought forth her babe the great and glorious Indra. With him the Gods subdued their adversaries: the Lord of Might became the Dasyus' slayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॑काष्ट॒का तप॑सा त॒प्यमा॑ना ज॒जान॒ गर्भं॑ महि॒मान॒मिन्द्र॑म्।  
-तेन॑ दे॒वा व्य॑षहन्त॒ शत्रू॑न्ह॒न्ता दस्यू॑नामभव॒च्छची॒पतिः॑ ॥
+एकाष्टका᳓ त᳓पसा तप्य᳓माना जजा᳓न ग᳓र्भं महिमा᳓नम् इ᳓न्द्रम् ।  
+ते᳓न देवा᳓ व्य् अ᳙सहन्त श᳓त्रून् हन्ता᳓ द᳓स्यूनाम् अभवच् छ᳓चीप᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

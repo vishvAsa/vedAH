@@ -22,10 +22,10 @@ verb *sam-nud*, has the verse used to accompany the act of coition.
 Join thou this couple, Indra! like the Chakravaka and his. mate: May they attain to full old age with children in their happy home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हेमावि॑न्द्र॒सं नु॑द चक्रवा॒केव॒ दम्प॑ती।  
-प्र॒जयै॑नौ स्वस्त॒कौ विश्व॒मायु॒र्व्य᳡श्नुताम्॥
+इहे᳓मा᳓व् इन्द्र सं᳓ नुद चक्रवाके᳓व दं᳓पती ।  
+प्रज᳓यैनौ स्वस्तकौ᳓ वि᳓श्वम् आ᳓युर् व्य् अ᳙श्नुताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

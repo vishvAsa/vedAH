@@ -25,10 +25,10 @@ the last and to the whole verse, see the introd.⌋
 Let Putirajju with her breath corrupt and putrefy that host, And terror smite our foemen's heart when fire and smoke are seen afar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॑तिर॒ज्जुरु॑प॒ध्मानी॒ पूतिं॒ सेनां॑ कृणोत्व॒मूम्।  
-धू॒मम॒ग्निं प॑रा॒दृश्या॒ऽमित्रा॑ हृ॒त्स्वा द॑धतां भ॒यम् ॥
+पूतिरज्जु᳓र् उपध्मा᳓नी पू᳓तिं से᳓नां कृणोत्व् अमू᳓म् ।  
+धूम᳓म् अग्नि᳓म् परादृ᳓श्या ऽमि᳓त्रा हृत्स्व् आ᳓ दधतां भय᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

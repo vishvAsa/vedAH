@@ -15,9 +15,9 @@ title = "२३ सयत्सर्वानन्तर्देशानन�
 He, when he went away to all the intermediate spaces, went away having become Parameshthin and having made Devotion an eater of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सयत्सर्वा॑नन्तर्दे॒शाननु॒ व्यच॑लत्परमे॒ष्ठीभू॒त्वानु॒व्य᳡चल॒द्ब्रह्मा॑न्ना॒दं कृ॒त्वा ॥
+स᳓ य᳓त् स᳓र्वान्न् अन्तर्देशा᳓न् अ᳓नु व्य᳓चलत् परमेष्ठी᳓ भूत्वा᳓नुव्य᳙चलद् ब्र᳓ह्मान्नादं᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

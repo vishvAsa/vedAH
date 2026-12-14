@@ -26,10 +26,10 @@ The comm. explains *radantām* by *svatuṇḍāiḥ pādāiś ca vilikhantu*.
 Let all the birds that move on wings come downward, all fowls that roam the heavens and air's midregion. Let beasts of prey and flies attacks, and vultures that eat raw flesh mangle and gnaw the carcase.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अवा॑यन्तां प॒क्षिणो॒ ये वयां॑स्य॒न्तरि॑क्षे दि॒वि ये चर॑न्ति।  
-श्वाप॑दो॒ मक्षि॑काः॒ सं र॑भन्तामा॒मादो॒ गृध्राः॒ कुण॑पे रदन्ताम् ॥
+अ᳓वायन्तां पक्षि᳓णो ये᳓ व᳓यांस्य् अन्त᳓रिक्षे दिवि᳓ ये᳓ च᳓रन्ति ।  
+श्वा᳓पदो म᳓क्षिकाः सं᳓ रभन्ताम् आमा᳓दो गृ᳓ध्राः कु᳓णपे रदन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

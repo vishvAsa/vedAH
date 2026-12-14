@@ -17,10 +17,10 @@ with greatness, growth.
 The Amulet, etc. That Amulet here hath come to me with store of barley and of rice, with greatness and prosperity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑मत्स॒ह व्री॑हिय॒वाभ्यां॒ मह॑सा॒ भूत्या॑ स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमत् सह᳓ व्रीहियवा᳓भ्यां म᳓हसा भू᳓त्या सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

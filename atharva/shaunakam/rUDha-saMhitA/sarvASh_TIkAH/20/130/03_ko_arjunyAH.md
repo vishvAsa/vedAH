@@ -8,9 +8,9 @@ title = "०३ को अर्जुन्याः"
 Who took away the white cow's milk?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अर्जु॑न्याः॒ पयः॑ ॥
+को᳓ अ᳓र्जुन्याः प᳓यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,10 +18,10 @@ sister slain.
 Destroyed are his dependants, who those dwell around him are destroyed, And all the worms that seem to be the little ones are done to death
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒तो राजा॒ क्रिमी॑णामु॒तैषां॑ स्थ॒पति॑र्ह॒तः।  
-ह॒तो ह॒तमा॑ता॒ क्रिमि॑र्ह॒तभ्रा॑ता ह॒तस्व॑सा ॥
+हतो᳓ रा᳓जा क्रि᳓मीणाम् उतै᳓षां स्थप᳓तिर् हतः᳓ ।  
+हतो᳓ हत᳓माता क्रि᳓मिर् हत᳓भ्राता हत᳓स्वसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ Ppp. has *viśvānām* in **c**.
 Worship to weapons of the Gods! worship to weapons of the Kings! Then worship to the people's arms! worship, O Death, be paid to thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ देवव॒धेभ्यो॒ नमो॑ राजव॒धेभ्यः॑।  
-अथो॒ ये विश्या॑नां व॒धास्तेभ्यो॑ मृत्यो॒ नमो॑ऽस्तु ते ॥
+न᳓मो देववधे᳓भ्यो न᳓मो राजवधे᳓भ्यः ।  
+अ᳓थो ये᳓ वि᳓श्यानां वधा᳓स् ते᳓भ्यो मृत्यो न᳓मो ऽस्तु ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -55,10 +55,10 @@ sāutyavivāha iti*.
 Wake to long life, watchful and understanding, yea, to a life shall last a hundred autumns Enter the house to be the household's mistress. A long long life let Savitar vouchsafe thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र बु॑ध्यस्वसु॒बुधा॒ बुध्य॑माना दीर्घायु॒त्वाय॑ श॒तशा॑रदाय।  
-गृ॒हान्ग॑च्छ गृ॒हप॑त्नी॒यथासो॑ दी॒र्घं त॒ आयुः॑ सवि॒ता कृ॑णोतु ॥
+प्र᳓ बुध्यस्व सुबु᳓धा बु᳓ध्यमाना दीर्घायुत्वा᳓य शत᳓शारदाय ।  
+गृहा᳓न् गछ गृह᳓पत्नी य᳓था᳓सो दीर्घं᳓ त आ᳓युः सविता᳓ कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

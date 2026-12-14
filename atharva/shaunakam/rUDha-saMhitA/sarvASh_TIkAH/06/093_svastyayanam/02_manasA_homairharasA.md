@@ -23,10 +23,10 @@ th'm I pay.'⌋
 With mind, burnt offerings, butter, and libation, to royal Bhava and the archer Sarva, To these the worshipful I pay my worship: may they turn else- where things with deadly venom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन॑सा॒ होमै॒र्हर॑सा घृ॒तेन॑ श॒र्वायास्त्र॑ उ॒त राज्ञे॑ भ॒वाय॑।  
-न॑म॒स्ये᳡भ्यो॒ नम॑ एभ्यः कृणोम्य॒न्यत्रा॒स्मद॒घवि॑षा नयन्तु ॥
+म᳓नसा हो᳓मैर् ह᳓रसा घृते᳓न शर्वा᳓या᳓स्त्र उत᳓ रा᳓ज्ञे भवा᳓य ।  
+नमस्ये᳙भ्यो न᳓म एभ्यः कृणोम्य् अन्य᳓त्रास्म᳓द् अघ᳓विषा नयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

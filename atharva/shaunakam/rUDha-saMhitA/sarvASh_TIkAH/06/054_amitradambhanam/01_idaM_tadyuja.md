@@ -35,10 +35,10 @@ mere omission of the accent by which he distinguishes the palatal sonant
 Win the love of Indra that his friend may reach yet higher state. Increase, as rain the grass, this man's dominion and his lofty fame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं तद्यु॒ज उत्त॑र॒मिन्द्रं॑ शुम्भा॒म्यष्ट॑ये।  
-अ॒स्य क्ष॒त्रं श्रियं॑ म॒हीं वृ॒ष्टिरि॑व वर्धया॒ तृण॑म् ॥
+इदं᳓ त᳓द् युज᳓ उ᳓त्तरम् इ᳓न्द्रं शुम्भाम्य् अ᳓ष्टये ।  
+अस्य᳓ क्षत्रं᳓ श्रि᳓यं महीं᳓ वृष्टि᳓र् इव वर्धया तृ᳓णम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

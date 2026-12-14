@@ -29,10 +29,10 @@ dhṛ́daye níviṣṭam*. Ppp. reads *devyām* in **a**, and *me ‘stu* in **
 In front I set Intention, blessed Goddess. Mother of thought, may she be prompt to hear us. Mine, and mine only, be the hope I fashion! May I gain this that hath possessed my spirit.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आकू॑तिं दे॒वीं सु॒भगां॑ पु॒रो द॑धे चि॒त्तस्य॑ मा॒ता सु॒हवा॑ नो अस्तु।  
-यामा॒शामेमि॒ केव॑ली॒ सा मे॑ अस्तु वि॒देय॑मेनां॒ मन॑सि॒ प्रवि॑ष्टाम् ॥
+आ᳓कूतिं देवीं᳓ सुभ᳓गां पुरो᳓ दधे चित्त᳓स्य माता᳓ सुह᳓वा नो अस्तु ।  
+या᳓म् आशा᳓म् ए᳓मि के᳓वली सा᳓ मे अस्तु विदे᳓यम् एनां म᳓नसि प्र᳓विष्टाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

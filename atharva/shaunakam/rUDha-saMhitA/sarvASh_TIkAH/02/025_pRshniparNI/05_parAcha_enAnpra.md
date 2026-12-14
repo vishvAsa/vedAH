@@ -17,10 +17,10 @@ the darknesses go, there have I made the flesh-eaters go.
 Drive and imprison in a hill these Kanvas harassers of life: Follow them Prisniparni, thou Goddess, like fire consuming. them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑च एना॒न्प्र णु॑द॒ कण्वा॑ञ्जीवित॒योप॑नान्।  
-तमां॑सि॒ यत्र॒ गछ॑न्ति॒ तत्क्र॒व्यादो॑ अजीगमम् ॥
+प᳓राच एनान् प्र᳓ णुद क᳓ण्वान् जीवितयो᳓पनान् ।  
+त᳓मांसि य᳓त्र ग᳓छन्ति त᳓त् क्रव्या᳓दो अजीगमम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -28,10 +28,10 @@ does give it.⌋
 The weapons of these men I whet and sharpen, with valiant heroes I increase their kingdom. Victorious be their power and ever ageless! May all the Gods promote their thoughts and wishes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षाम॒हमायु॑धा॒ सं स्या॑म्ये॒षां रा॒ष्ट्रं सु॒वीरं॑ वर्धयामि।  
-ए॒षां क्ष॒त्रम॒जर॑मस्तु जि॒ष्ण्वे॒३॒॑षां चि॒त्तं विश्वे॑ऽवन्तु दे॒वाः ॥
+एषा᳓म् अह᳓म् आ᳓युधा सं᳓ स्याम्य् एषां᳓ राष्ट्रं᳓ सुवी᳓रं वर्धयामि ।  
+एषा᳓म् क्षत्र᳓म् अज᳓रम् अस्तु जिष्ण्व् ए᳙षां᳓ चित्तं᳓ वि᳓श्वे ऽवन्तु देवाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

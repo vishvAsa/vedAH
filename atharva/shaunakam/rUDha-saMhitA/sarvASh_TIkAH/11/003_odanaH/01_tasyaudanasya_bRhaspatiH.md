@@ -19,9 +19,9 @@ together in giving his explanations.
 Of that Odana Brihaspati is the head, Brahma the mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्यौ॑द॒नस्य॒ बृह॒स्पतिः॒ शिरो॒ ब्रह्म॒ मुख॑म् ॥
+त᳓स्यौदन᳓स्य बृ᳓हस्प᳓तिः शि᳓रो ब्र᳓ह्म मु᳓खम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

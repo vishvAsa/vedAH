@@ -22,9 +22,9 @@ accent *jānā́ti*.
 She mounted up, she came unto the Fathers: they killed her: in a month she re-existed. Hence men give monthly offerings to the Fathers: who knows this, knows the path which they have trodden.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हच्च॑ रथन्त॒रं च॒ द्वौ स्तना॒वास्तां॑ यज्ञाय॒ज्ञियं॑ च वामदे॒व्यं च॒ द्वौ ॥
+बृह᳓च् च रथंतरं᳓ च द्वौ᳓ स्त᳓नाव् आ᳓स्तां यज्ञायज्ञि᳓यं च वामदेव्यं᳓ च द्वौ᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

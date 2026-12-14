@@ -20,10 +20,10 @@ beginning *utāi ’tāṁ bh-;* its second half-verse is corrupt.
 Solicited by Indra, still Bheda refused to give this Cow. In strife for victory the Gods destroyed him for that sin of his.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तैनां॑ भे॒दो नाद॑दाद्व॒शामिन्द्रे॑ण याचि॒तः।  
-तस्मा॒त्तं दे॒वा आग॒सोऽवृ॑श्चन्नहमुत्त॒रे ॥
+उतै᳓नां भेदो᳓ ना᳓ददाद् वशा᳓म् इ᳓न्द्रेण याचितः᳓ ।  
+त᳓स्मात् तं᳓ देवा᳓ आ᳓गसो᳓ ऽवृश्चन्न् अहमुत्तरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

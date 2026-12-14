@@ -14,10 +14,10 @@ title = "०२ कस्मादङ्गाद्दीप्यते अग
 Out of which member glows the light of Agni? Form which proceeds the breath of Matarisvan? From which doth Chandra measure out his journey, travelling over Skambha's mighty body?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कस्मा॒दङ्गा॑द्दीप्यते अ॒ग्निर॑स्य॒ कस्मा॒दङ्गा॑त्पवते मात॒रिश्वा॑।  
-कस्मा॒दङ्गा॒द्वि मि॑मी॒तेऽधि॑ च॒न्द्रमा॑ म॒ह स्क॒म्भस्य॒ मिमा॑नो॒ अङ्ग॑म् ॥
+क᳓स्माद् अ᳓ङ्गाद् दीप्यते अग्नि᳓र् अस्य क᳓स्माद् अ᳓ङ्गात् पवते मातरि᳓श्व ।  
+क᳓स्माद् अ᳓ङ्गाद् वि᳓ मिमीते᳓ ऽधि चन्द्र᳓मा मह᳓ स्कम्भ᳓स्य मि᳓मानो अ᳓ङ्गम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

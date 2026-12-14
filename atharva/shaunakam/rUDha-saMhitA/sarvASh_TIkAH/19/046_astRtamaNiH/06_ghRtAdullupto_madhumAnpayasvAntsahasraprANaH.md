@@ -37,10 +37,10 @@ plainly the *sahásram prāṇā́ḥ* of vs. 5 **b**.⌋
 Drawn forth from butter, rich in milk and sweetness, hundred- lived, thousand-homed, bestowing vigour, Kindly, delightsome, full of sap, and mighty, invincible let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तादुल्लु॑प्तो॒ मधु॑मा॒न्पय॑स्वान्त्स॒हस्र॑प्राणः श॒तयो॑निर्वयो॒धाः।  
-श॒म्भूश्च॑ मयो॒भूश्चोर्ज॑स्वांश्च॒ पय॑स्वां॒श्चास्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+घृता᳓द् उ᳓ल्लुप्तो म᳓धुमान् प᳓यस्वान्त् सह᳓स्रप्राणः शत᳓योनिर् वयोधाः᳓ ।  
+शम्भू᳓श् च मयोभू᳓श् चो᳓र्जस्वांश् च प᳓यस्वांश् चा᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

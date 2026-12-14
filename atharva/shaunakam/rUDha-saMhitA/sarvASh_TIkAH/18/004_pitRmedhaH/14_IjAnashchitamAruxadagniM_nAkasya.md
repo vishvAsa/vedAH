@@ -25,10 +25,10 @@ laying of the body supine on the pile; it comes next after 1. 46.
 Fain to fly up from the sky's ridge to heaven, the worshipper hath mounted visible Agni. Lucid from out the mist to him, the pious, gleams the God- travelled path that leads to Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॑जा॒नश्चि॒तमारु॑क्षद॒ग्निं नाक॑स्य पृ॒ष्ठाद्दिव॑मुत्पति॒ष्यन्।  
-तस्मै॒ प्रभा॑ति॒ नभ॑सो॒ ज्योति॑षीमान्त्स्व॒र्गः पन्थाः॑ सु॒कृते॑ देव॒यानः॑ ॥
+ईजान᳓श् चित᳓म् आ᳓रुक्षद् अग्निं᳓ ना᳓कस्य पृष्ठा᳓द् दि᳓वम् उत्पतिष्य᳓न् ।  
+त᳓स्मै प्र᳓ भाति न᳓भसो ज्यो᳓तिषीमान्त् स्वर्गः᳓ प᳓न्थाः सुकृ᳓ते देवया᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

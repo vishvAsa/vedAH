@@ -27,10 +27,10 @@ vi. 127 and ix. 8), the comm. gives *visarpakas*, explaining it as
 The yellow hue, the feverish heat, the shooting pain that rends II the limbs, All the consumptive malady let the Ointment drive from out thy frame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो ह॑रि॒मा जा॒यान्यो॑ऽङ्गभे॒दो वि॒सल्प॑कः।  
-सर्वं॑ ते॒ यक्ष्म॒मङ्गे॑भ्यो ब॒हिर्निर्ह॒न्त्वाञ्ज॑नम् ॥
+यो᳓ हरिमा᳓ जाया᳓न्यो ऽङ्गभेदो᳓ विष᳓ल्पकः ।  
+स᳓र्वं ते य᳓क्ष्मम् अ᳓ङ्गेभ्यो बहि᳓र् नि᳓र् हन्त्व् आ᳓ञ्जनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

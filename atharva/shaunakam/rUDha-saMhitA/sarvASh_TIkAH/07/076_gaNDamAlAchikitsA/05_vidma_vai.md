@@ -26,10 +26,10 @@ reads *tvaṁ hanyād yatra kuryān mahaṁ haviḥ*. ⌊We had our **d** at vi.
 We know thine origin, Scrofula! know whence thou, Scrofula, art born. How hast thou then struck this man here, him in whose house we sacrifice?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्म वै ते॑ जायान्य॒ जानं॒ यतो॑ जायान्य॒ जाय॑से।  
-क॒थं ह॒ तत्र॒ त्वं ह॑नो॒ यस्य॑ कृ॒ण्मो ह॒विर्गृ॒हे ॥
+विद्म᳓ वै᳓ ते जायान्य जा᳓नं य᳓तो जायान्य जा᳓यसे ।  
+कथं᳓ ह त᳓त्र त्व᳓म् हनो य᳓स्य कृण्मो᳓ हवि᳓र् गृहे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

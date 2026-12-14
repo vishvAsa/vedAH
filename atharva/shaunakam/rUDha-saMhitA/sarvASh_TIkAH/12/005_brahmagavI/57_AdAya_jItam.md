@@ -17,9 +17,9 @@ presentest \[it to him\] in yonder world.
 Bearing off wrong, thou givest in that world to him who hath been wronged.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒दाय॑ जी॒तं जी॒ताय॑ लो॒के३॒॑मुष्मि॒न्प्र य॑च्छसि ॥
+आदा᳓य जीतं᳓ जीता᳓य लोके᳙३ ऽमु᳓ष्मिन् प्र᳓ यछसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

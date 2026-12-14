@@ -20,10 +20,10 @@ kommen fúrwahr die strebenden Wasser niemals zur Ruhe?'⌋
 Why doth the Wind move ceaselessly? Why doth the spirit take no rest? Why do the Waters, seeking truth, never at any time repose?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒थं वातो॒ नेल॑यति क॒थं न र॑मते॒ मनः॑।  
-किमापः॑ स॒त्यं प्रेप्स॑न्ती॒र्नेल॑यन्ति क॒दा च॒न ॥
+कथं᳓ वा᳓तो ने᳓लयति कथं᳓ न᳓ रमते म᳓नः ।  
+कि᳓म् आ᳓पः सत्यं᳓ प्रे᳓प्सन्तीर् ने᳓लयन्ति कदा᳓ चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

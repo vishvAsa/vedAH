@@ -8,9 +8,9 @@ title = "१२ स इच्छकम्"
 Hither hath come a stallion: he is known by droppings on his way, (with previous verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स इच्छकं॒ सघा॑घते ॥
+स᳓ इ᳓छ᳓कं स᳓घाघते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ víśvā avṛṇod ápa svā́ḥ*. RV. has also before it *svarā́jas*, and i
 Brihaddiva, the foremost of light-winners, hath made these holy prayers, this strength for Indra. Free Lord, he rules the mighty fold of cattle, winning, aglow, even all the billowy waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा ब्रह्म॑ बृ॒हद्दि॑वः कृणव॒दिन्द्रा॑य शू॒षम॑ग्रि॒यः स्व॒र्षाः।  
-म॒हो गो॒त्रस्य॑ क्षयति स्व॒राजा॒ तुर॑श्चि॒द्विश्व॑मर्णव॒त्तप॑स्वान् ॥
+इमा᳓ ब्र᳓ह्म बृह᳓द्दिवः कृणवद् इ᳓न्द्राय शूष᳓म् अग्रियः᳓ स्वर्षाः᳓ ।  
+महो᳓ गोत्र᳓स्य क्षयति स्वरा᳓जा तु᳓रश् चिद् वि᳓श्वम् अर्णवत् त᳓पस्वान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

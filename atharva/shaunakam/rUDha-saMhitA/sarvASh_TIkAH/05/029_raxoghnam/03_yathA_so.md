@@ -18,10 +18,10 @@ Ppp. reads *yathā somasya paridhiṣ patātiḥ tathā tvam agne*.
 Unanimous, with all the Gods together, so do this thing O Agni Jatavedas, that this defence of his may fall and fail him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सो अ॒स्य प॑रि॒धिष्पता॑ति॒ तथा॒ तद॑ग्ने कृणु जातवेदः।  
-विश्वे॑भिर्दे॒वैः स॒ह सं॑विदा॒नः ॥
+य᳓था सो᳓ अस्य᳓ परिधि᳓ष् प᳓ताति त᳓था त᳓द् अग्ने कृणु जातवेदः ।  
+वि᳓श्वेभिर् देवै᳓र् सह᳓ संविदानः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

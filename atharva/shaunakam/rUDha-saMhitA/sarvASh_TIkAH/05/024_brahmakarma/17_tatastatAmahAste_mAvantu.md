@@ -25,10 +25,11 @@ them.
 Next may the Fathers of our fathers save me, in this my prayer,. in this mine act, in this my sacerdotal charge, in this perfor- mance, in this thought, in this my plan and wish, in this my calling on the Gods! All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒तस्त॑ताम॒हास्ते॑ मावन्तु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+तत᳓स् ततामहा᳓स् ते मावन्तु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

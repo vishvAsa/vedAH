@@ -23,10 +23,10 @@ refrain through vss. 3-6. ⌊In **c**, scan *-pṛthvī...sioné*.⌋
 Yea, seats and homes are ye of goodly treasures, grown strong, divine, blessed, and far-extending, To me, O Heaven and Earth, be ye auspicious. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑ति॒ष्ठे ह्यभ॑वतं॒ वसू॑नां॒ प्रवृ॑द्धे देवी सुभगे उरूची।  
-द्यावा॑पृथिवी॒ भव॑तं मे स्यो॒ने ते नो॑ मुञ्चत॒मंह॑सः ॥
+प्रतिष्ठे᳓ ह्य् अ᳓भवतं व᳓सूनां प्र᳓वृद्धे देवी सुभगे उरूची ।  
+द्या᳓वापृथिवी भ᳓वतं मे स्योने᳓ ते᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

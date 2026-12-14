@@ -29,10 +29,10 @@ of this verse. Griffith and the other translators may be consulted.⌋
 All trembled at the babe that came from him who brings not to the birth. He hath produced her--thus they cried--He is a cow, and formed by spells, he hath become skin to her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वे॒ गर्भा॑दवेपन्त॒ जाय॑मानादसू॒स्वः᳡।  
-स॒सूव॒ हि तामा॒हुर्व॒शेति॒ ब्रह्म॑भिः॒ क्लृप्तः स ह्य᳡स्या॒ बन्धुः॑ ॥
+स᳓र्वे ग᳓र्भाद् अवेपन्त जा᳓यमानाद् असूस्वः᳙ ।  
+ससू᳓व हि᳓ ता᳓म् आहु᳓ वशे᳓ति ब्र᳓ह्मभिः क्ळ्प्तः᳓ स᳓ ह्य् अ᳙स्या ब᳓न्धुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

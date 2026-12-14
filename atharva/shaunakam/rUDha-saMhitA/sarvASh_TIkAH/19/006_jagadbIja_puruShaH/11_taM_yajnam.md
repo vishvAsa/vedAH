@@ -23,10 +23,10 @@ authorities accent *áyajanta* ⌊as does also TA.⌋.
 That sacrifice, first-born Purusha, they hallowed with the sprink- led Rains. The Deities, the Sadhyas, all the Vasus sacrificed with him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं य॒ज्ञं प्रा॒वृषा॒ प्रौक्ष॒न्पुरु॑षं जा॒तम॑ग्र॒शः।  
-तेन॑ दे॒वा अ॑यजन्त सा॒ध्या वस॑वश्च॒ ये ॥
+तं᳓ यज्ञं᳓ प्रावृ᳓षा प्रौ᳓क्षन् पु᳓रुषं जात᳓म् अग्रशः᳓ ।  
+ते᳓न देवा᳓ अयजन्त साध्या᳓ व᳓सवश् च ये᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

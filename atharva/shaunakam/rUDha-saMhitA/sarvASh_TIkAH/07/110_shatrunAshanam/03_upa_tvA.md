@@ -26,10 +26,10 @@ fifth pāda: *sarvaṁ taṁ rīradhāsi naḥ:* compare the Ppp. version of vi.
 The God Brihaspati hath won thy friendly favour with the cup. With hymns, O Indra, enter us for the juice-pouring worshipper.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ त्वा दे॒वो अ॑ग्रभीच्चम॒सेन॒ बृह॒स्पतिः॑।  
-इन्द्र॑ गी॒र्भिर्न॒ आ वि॑श॒ यज॑मानाय सुन्व॒ते ॥
+उ᳓प त्वा देवो᳓ अग्रमीच् चमसे᳓न बृ᳓हस्प᳓तिः ।  
+इ᳓न्द्र गीर्भि᳓र् न आ᳓ विश य᳓जमानाय सुन्वते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

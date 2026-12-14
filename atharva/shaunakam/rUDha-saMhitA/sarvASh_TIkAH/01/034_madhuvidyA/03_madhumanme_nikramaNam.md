@@ -22,10 +22,10 @@ independent words.
 My coming in is honey-sweet and honey-sweet, my going forth: My voice and words are sweet: I fain would be like honey in my look.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मधु॑मन्मे नि॒क्रम॑णं॒ मधु॑मन्मे प॒राय॑णम्।  
-वा॒चा व॑दामि॒ मधु॑मद्भू॒यासं॒ मधु॑संदृशः ॥
+म᳓धुमन् मे निक्र᳓मणं म᳓धुमन् मे परा᳓यणम् ।  
+वाचा᳓ वदामि म᳓धुमद् भूया᳓सं म᳓धुसंदृशः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

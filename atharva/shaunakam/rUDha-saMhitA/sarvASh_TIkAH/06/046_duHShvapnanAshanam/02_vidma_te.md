@@ -21,11 +21,10 @@ This verse is repeated below as xvi. 5. 6. The comm. renders *-jāmi* by
 We know thy birth, O Sleep, thou art son of the sisters of the Gods; the minister of Yama thou, thou art Antaka, thou art Death. So well we know thee who thou art. Sleep, guard us from the evil dream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्म ते॑ स्वप्न ज॒नित्रं॑ देवजामी॒नां पु॒त्रो᳡ऽसि॑ य॒मस्य॒ कर॑णः।  
-अन्त॑कोऽसि मृ॒त्युर॑सि॒।  
-तं त्वा॑ स्वप्न॒ तथा॒ सं वि॑द्म॒ स नः॑ स्वप्न दुः॒ष्वप्न्या॑त्पाहि ॥
+विद्म᳓ ते स्वप्न जनि᳓त्रं देवजामीनां᳓ पुत्रो᳓ ऽसि यम᳓स्य क᳓रणः ।  
+अ᳓न्तको ऽसि मृत्यु᳓र् असि तं᳓ त्वा स्वप्न त᳓था सं᳓ विद्म स᳓ नः स्वप्न दुष्व᳓प्न्यात् पाहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

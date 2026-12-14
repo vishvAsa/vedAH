@@ -24,9 +24,9 @@ the word, and holds that *irā́* is the true AV. reading.⌋ Some mss.
 In the western region Ira is his leman, Laughter his panegyrist, knowledge, etc., as above.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इरा पुं॑श्च॒लीहसो॑ माग॒धो वि॒ज्ञानं॒ वासोऽह॑रु॒ष्णीषं॒ रात्री॒ केशा॒ हरि॑तौ प्रव॒र्तौक॑ल्म॒लिर्म॒णिः ॥
+इरा᳓ पुंश्चली᳓ ह᳓सो मागधो᳓ विज्ञा᳓नं वा᳓सो᳓ ऽहर् उष्णी᳓षं रा᳓त्री के᳓शा ह᳓रितौ प्रवर्तौ᳓ कल्मलि᳓र् मणिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

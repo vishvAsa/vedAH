@@ -22,10 +22,10 @@ primal Brahman was Takṣaka.
 The Brahman first was brought to life ten-headed and with faces ten. First drinker of the Soma, he made poison ineffectual.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒णो ज॑ज्ञे प्रथ॒मो दश॑शीर्षो॒ दशा॑स्यः।  
-स सोमं॑ प्रथ॒मः प॑पौ॒ स च॑कारार॒सं वि॒षम् ॥
+ब्राह्मणो᳓ जज्ञे प्रथमो᳓ द᳓शशीर्षो द᳓शास्यः ।  
+स᳓ सो᳓मं प्रथमः᳓ पपौ स᳓ चकारारसं᳓ विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

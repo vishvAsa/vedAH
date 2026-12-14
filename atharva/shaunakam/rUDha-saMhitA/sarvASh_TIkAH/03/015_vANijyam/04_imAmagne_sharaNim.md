@@ -46,11 +46,11 @@ in fruit,' i.e. 'may barter bring me its reward.'⌋
 Pardon this stubbornness of ours. O Agni, the distant pathway which our feet have trodden. Propitious unto us be sale and barter, may interchange of mer- chandise enrich me. Accept, ye twain, accordant, this libation! Prosperous be our ventures and incomings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒माम॑ग्ने श॒रणिं॑ मीमृषो नो॒ यमध्वा॑न॒मगा॑म दू॒रम्।  
-शु॒नं नो॑ अस्तु प्रप॒णो वि॒क्रय॑श्च प्रतिप॒णः फ॒लिनं॑ मा कृणोतु।  
-इ॒दं ह॒व्यं सं॑विदा॒नौ जु॑षेथां शु॒नं नो॑ अस्तु चरि॒तमुत्थि॑तं च ॥
+इमा᳓म् अग्ने शर᳓णिं मीमृषो नो य᳓म् अ᳓ध्वानम् अ᳓गाम दूर᳓म् ।  
+शुनं᳓ नो अस्तु प्रपणो᳓ विक्र᳓यश् च प्रतिपणः᳓ फलि᳓नं मा कृणोतु ।  
+इदं᳓ हव्यं᳓ संविदानौ᳓ जुषेथां शुनं᳓ नो अस्तु चरित᳓म् उ᳓त्थितं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -31,9 +31,9 @@ follows: I. *av.*, 17; II. *av.*, 13; III. *av.*, 9; IV. *av.*, 5;
 He who hath this knowledge wins the luminous spheres.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्योति॑ष्मतो लो॒काञ्ज॑यति॒ य ए॒वं वेद॑ ॥
+ज्यो᳓तिष्मतो लोका᳓न् जयति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

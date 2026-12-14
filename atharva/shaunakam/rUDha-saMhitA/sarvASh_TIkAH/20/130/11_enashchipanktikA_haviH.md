@@ -8,9 +8,9 @@ title = "११ एनश्चिपङ्क्तिका हविः"
 Dapple, Harinika, and Bay
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एन॑श्चिपङ्क्ति॒का ह॒विः ॥
+ए᳓नश्चिपङ्क्तिका᳓ हविः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

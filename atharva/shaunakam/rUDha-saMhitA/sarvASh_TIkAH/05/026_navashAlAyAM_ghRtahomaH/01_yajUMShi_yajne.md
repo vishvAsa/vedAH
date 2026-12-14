@@ -21,9 +21,9 @@ reckons only 21 syllables.
 In sacrifice for you may sapient Agni--All hail!--use Yajus texts and fuel.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यजूं॑षि य॒ज्ञे स॒मिधः॒ स्वाहा॒ग्निः प्र॑वि॒द्वानि॒ह वो॑ युनक्तु ॥
+य᳓जूंषि यज्ञे᳓ समि᳓धः स्वा᳓हाग्निः᳓ प्रविद्वा᳓न् इह᳓ वो युनक्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

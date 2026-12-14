@@ -31,10 +31,10 @@ his version he has quite overlooked the verb-accent.⌋
 This Child, Old Age! shall grow to meet thee only: none of the hundred other deaths shall harm him. From trouble caused by friends let Mitra guard him, as a kind mother guards the son she nurses.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तुभ्य॑मे॒व ज॑रिमन्वर्धताम॒यम्मेमम॒न्ये मृ॒त्यवो॑ हिंसिषुः श॒तं ये।  
-मा॒तेव॑ पु॒त्रं प्रम॑ना उ॒पस्थे॑ मि॒त्र ए॑नं मि॒त्रिया॑त्पा॒त्वंह॑सः ॥
+तु᳓भ्यम् एव᳓ जरिमन् वर्धताम् अय᳓म् मे᳓म᳓म् अन्ये᳓ मृत्य᳓वो हिंसिषुः शतं᳓ ये᳓ ।  
+माते᳓व पुत्रं᳓ प्र᳓मना उप᳓स्थे मित्र᳓ एनं मित्रि᳓यात् पात्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

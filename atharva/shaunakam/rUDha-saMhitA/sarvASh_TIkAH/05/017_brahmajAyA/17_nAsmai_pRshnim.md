@@ -18,10 +18,10 @@ In **b**, P. begins *yò ‘syā*, I.H. *yé ‘syā*.
 The men whose task it is to milk drain not the brindled cow for him, In whose dominion is detained, through senseless love, a Brahman's dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्मै॒ पृश्निं॒ वि दु॑हन्ति॒ येऽस्या॒ दोह॑मु॒पास॑ते।  
-यस्मि॑न्रा॒ष्ट्रे नि॑रु॒ध्यते॑ ब्रह्मजा॒याचि॑त्त्या ॥
+ना᳓स्मै पृ᳓श्निं वि᳓ दुहन्ति ये᳓ ऽस्या दो᳓हम् उपा᳓सते ।  
+य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ irregular verse (8 + 7: 10 = 25) is but ill defined by the Anukr.
 Thy downward paths from heaven, whereby thou hast raised all the world to life, Give us in gracious love, good Lord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॒ पन्था॑नोऽव दि॒वो येभि॒र्विश्व॒मैर॑यः।  
-तेभिः॑ सुम्न॒या धे॑हि नो वसो ॥
+ये᳓ ते प᳓न्थानो ऽव दिवो᳓ ये᳓भिर् वि᳓श्वम् ऐ᳓रयः ।  
+ते᳓भिः सुम्नया᳓ धेहि नो वसो ॥
 </details>
 
 <details><summary>पदपाठः</summary>

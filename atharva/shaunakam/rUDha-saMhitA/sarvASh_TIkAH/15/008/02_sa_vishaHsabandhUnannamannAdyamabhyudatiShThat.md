@@ -19,9 +19,9 @@ of the Anukr. implies its presence.
 He came to the people, to kinsmen, food and nourishment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स विशः॒सब॑न्धू॒नन्न॑म॒न्नाद्य॑म॒भ्युद॑तिष्ठत् ॥
+स᳓ वि᳓शः स᳓बन्धून् अ᳓न्नम् अन्ना᳓द्यम् अभ्यु᳓दतिष्ठत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

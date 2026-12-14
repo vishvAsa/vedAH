@@ -24,10 +24,10 @@ little from the AGS. verse. The Anukr. apparently expects us to resolve
 Come hither, stand upon the stone: thy body shall become a stone. The Universal Gods shall make thy life a hundred autumns long.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एह्यश्मा॑न॒मा ति॒ष्ठाश्मा॑ भवतु ते त॒नूः।  
-कृ॒ण्वन्तु॒ विश्वे॑ दे॒वा आयु॑ष्टे श॒रदः॑ श॒तम् ॥
+ए᳓ह्य् अ᳓श्मानम् आ᳓ तिष्ठा᳓श्मा भवतु ते तनूः᳓ ।  
+कृण्व᳓न्तु वि᳓श्वे देवा᳓ आ᳓युष्टे शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -13,9 +13,9 @@ title = "१४ तस्यामेवास्यतद्देवताय�
 तस्या॑मे॒वास्य॒ तद् दे॒वता॑यां हु॒तं भ॑वति॒ य ए॒वं वेद॑ ॥१४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॑मे॒वास्य॒तद्दे॒वता॑यां हु॒तं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓स्याम् एवा᳓स्य त᳓द् देव᳓तायां हुतं᳓ भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

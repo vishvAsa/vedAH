@@ -23,10 +23,10 @@ pariṇatāṅs tān* (*dhūmān*), and *nīhārān* by *tajjanyān avaśyāyān
 Enter the particles of light and vapours, go to the rising fogs or mists, O Evil! Hence! vanish in the foams of rivers. Pushan, wipe woes away upon the babe-destroyer!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मरी॑चीर्धू॒मान्प्र वि॒शानु॑ पाप्मन्नुदा॒रान्ग॑च्छो॒त वा॑ नीहा॒रान्।  
-न॒दीनां॒ फेनाँ॒ अनु॒ तान्वि न॑श्य भ्रूण॒घ्नि पू॑षन्दुरि॒तानि॑ मृक्ष्व ॥
+म᳓रीचीर् धूमा᳓न् प्र᳓ विशा᳓नु पाप्मन्न् उदारा᳓न् गछोत᳓ वा नीहारा᳓न् ।  
+नदी᳓नं फे᳓नाम् अ᳓नु ता᳓न् वि᳓ नश्य भ्रूणघ्नि᳓ पूषन् दुरिता᳓नि मृक्ष्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

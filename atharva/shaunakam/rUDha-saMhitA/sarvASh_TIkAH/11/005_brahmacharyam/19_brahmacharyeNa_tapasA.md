@@ -19,10 +19,10 @@ Ppp. reads *apā ’jayan* at end of **b** ⌊and *amṛtaṁ* for *devebhyaḥ*
 By Fervour and by self-restraint the Gods draye Death away from them, And Indra brought by self-restraint heaven's lustre to the deities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्म॒चर्ये॑ण॒ तप॑सा दे॒वा मृ॒त्युमपा॑घ्नत।  
-इन्द्रो॑ ह ब्रह्म॒चर्ये॑ण दे॒वेभ्यः॒ स्व१॒॑राभ॑रत् ॥
+ब्रह्मच᳓र्येण त᳓पसा देवा᳓ मृत्यु᳓म् अ᳓पाघ्नत ।  
+इ᳓न्द्रो ह ब्रह्मच᳓र्येण देवे᳓भ्यः स्व᳙र् आ᳓भरत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

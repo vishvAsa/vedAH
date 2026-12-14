@@ -20,9 +20,9 @@ more or less throughout the hymn.
 He who possesses this knowledge becomes the dear home of Earth and Agni and herbs and trees and shrubs and plants.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूमे॑श्च॒ वैसो॒३॒॑ऽग्नेश्चौष॑धीनां च॒ वन॒स्पती॑नां च वानस्प॒त्यानां॑ च॑ वी॒रुधां॑ चप्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ॥
+भू᳓मेश् च वै᳓ सो᳙३ ऽग्ने᳓श् चौ᳓षधीनां च व᳓नस्प᳓तीनां च वानस्पत्या᳓नां । च वीरु᳓धां च प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

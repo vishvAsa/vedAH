@@ -24,10 +24,10 @@ conjecture *maryadās* 'giver of a male.' Ppp. has at end *-gamaḥ*.
 Prepare accordantly, O Ring, the mother for the infant's birth. On the right way bring forth the boy. Make him come hither. I am here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑हस्त॒ वि धा॑रय॒ योनिं॒ गर्भा॑य॒ धात॑वे।  
-मर्या॑दे पु॒त्रमा धे॑हि॒ तं त्वमा ग॑मयागमे ॥
+प᳓रिहस्त वि᳓ धारय यो᳓निं ग᳓र्भाय धा᳓तवे ।  
+म᳓र्यादे पुत्र᳓म् आ᳓ धेहि तं᳓ त्व᳓म् आ᳓ गमयागमे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

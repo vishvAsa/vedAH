@@ -23,10 +23,10 @@ the verse is used to accompany the washing off of an instrument or post.
 What though the strong-armed carpenter have cleft thee with his hand and axe. Pure animating waters shall cleanse thee and make thee bright again.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्त्वा॑ शि॒क्वः प॒राव॑धी॒त्तक्षा॒ हस्ते॑न॒ वास्या॑।  
-आप॑स्त्वा॒ तस्मा॑ज्जीव॒लाः पु॒नन्तु॒ शुच॑यः॒ शुचि॑म् ॥
+य᳓त् त्वा शिक्वः᳓ परा᳓वधीत् त᳓क्षा ह᳓स्तेन वा᳓स्या ।  
+आ᳓पस् त्वा त᳓स्मज् जीवलाः᳓ पुन᳓न्तु शु᳓चयः शु᳓चिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

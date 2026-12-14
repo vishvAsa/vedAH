@@ -21,10 +21,10 @@ verse, with vss. 15-21, 50, in Kāuś. was noted above, ⌊see introd.⌋.
 We hunt that man, we beat him down and slay him with our murderous blows. We with the spell have hurried him to Parameshthin's opened jaws.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं व॒यं मृ॒गया॑महे॒ तं व॒धै स्तृ॑णवामहै।  
-व्यात्ते॑ परमे॒ष्ठिनो॒ ब्रह्म॒णापी॑पदाम॒ तम् ॥
+य᳓म् वयं᳓ मृग᳓यामहे तं᳓ वधै᳓ स्तृणवामहै ।  
+व्या᳓त्ते परमेष्ठि᳓नो ब्र᳓ह्मणा᳓पीपदाम त᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,9 +17,9 @@ title = "०५ प्राणापानौ मामा"
 Let not outward and inward breath fail me. Be not thou destruc- tive among the men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राणा॑पानौ॒ मामा॑ हासिष्टं॒ मा जने॒ प्र मे॑षि ॥
+प्रा᳓णापनौ मा᳓ मा हासिष्टम् मा᳓ ज᳓ने प्र᳓ मेषि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

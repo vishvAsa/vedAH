@@ -14,10 +14,10 @@ title = "०७ अव बाधे"
 I drive away the hostile God-despiser: far off be those who are mine adversaries, I dress Brahmaudana that winneth all things. May the Gods hear me who believe and trust them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ बाधे द्वि॒षन्तं॑ देवपी॒युं स॒पत्ना॒ ये मेऽप॑ ते भवन्तु।  
-ब्र॑ह्मौद॒नं वि॑श्व॒जितं॑ पचामि शृ॒ण्वन्तु॑ मे श्र॒द्दधा॑नस्य दे॒वाः ॥
+अ᳓व बाधे द्विष᳓न्तं देवपीयुं᳓ सप᳓त्ना ये᳓ मे᳓ ऽप ते भवन्तु ।  
+ब्रह्मौदनं᳓ विश्वजि᳓तं पचामि शृण्व᳓न्तु मे श्रद्द᳓धानस्य देवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

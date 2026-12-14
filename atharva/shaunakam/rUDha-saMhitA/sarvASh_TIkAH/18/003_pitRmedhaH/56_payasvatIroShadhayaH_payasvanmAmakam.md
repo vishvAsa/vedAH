@@ -34,10 +34,10 @@ waters, for subject of the concluding verb.
 The plants of earth are rich in milk, and rich in milk is this my milk. With all the milky essence of the Waters let them make me clean.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पय॑स्वती॒रोष॑धयः॒ पय॑स्वन्माम॒कं पयः॑।  
-अ॒पां पय॑सो॒ यत्पय॒स्तेन॑ मा स॒हशु॑म्भतु ॥
+प᳓यस्वतीर् ओ᳓षधयः प᳓यस्वन् मामकं᳓ प᳓यः ।  
+अपां᳓ प᳓यसो य᳓त् प᳓यस् ते᳓न मा सह᳓ शुम्भतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,9 +20,9 @@ error.
 He is at variance with the Gods. He hath offered no accepted. sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ दे॒वेषु॑वृश्चते अहु॒तम॑स्य भवति ॥
+आ᳓ देवे᳓षु वृश्चते अहुत᳓म् अस्य भवति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

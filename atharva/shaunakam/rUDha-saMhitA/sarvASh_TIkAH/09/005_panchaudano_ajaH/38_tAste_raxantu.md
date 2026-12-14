@@ -27,9 +27,9 @@ fails to coincide with the *anuvāka*-division.⌋
 May these preserve him for thee. Here I offer t o these the molten butter as oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तास्ते॑ रक्षन्तु॒ तव॒ तुभ्य॑मे॒तं ता॑भ्य॒ आज्यं॑ ह॒विरि॒दं जु॑होमि ॥
+ता᳓स् ते रक्षन्तु त᳓व तु᳓भ्यम् एतं᳓ ताभ्य आ᳓ज्यं हवि᳓र् इदं᳓ जुहोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

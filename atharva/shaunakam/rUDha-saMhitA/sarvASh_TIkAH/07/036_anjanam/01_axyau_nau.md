@@ -20,10 +20,10 @@ wrong (should be *asati*).
 Sweet are the glances of our eyes, our faces are as smooth as balm, Within thy bosom harbour me; one spirit dwell in both of us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒क्ष्यौ᳡ नौ॒ मधु॑संकाशे॒ अनी॑कं नौ स॒मञ्ज॑नम्।  
-अ॒न्तः कृ॑णुष्व॒ मां हृ॒दि मन॒ इन्नौ॑ स॒हास॑ति ॥
+अक्ष्यौ᳙ नौ म᳓धुसंकाशे अ᳓नीकम् नौ सम᳓ञ्जनम् ।  
+अन्तः᳓ कृष्णुष्व मां᳓ हृदि᳓ म᳓न इ᳓न् नौ सहा᳓सति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

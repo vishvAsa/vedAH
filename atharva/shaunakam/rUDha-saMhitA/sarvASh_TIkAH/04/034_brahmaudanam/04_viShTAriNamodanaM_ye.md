@@ -20,10 +20,10 @@ Anukr. seems confused here; but vs. 4 appears to be intended.⌋
 Yama robs not of generative vigour the men who dress oblation called Vishtari. Borne on his car, a charioteer, he travels: endowed with wings he soars beyond the heavens.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑ष्टा॒रिण॑मोद॒नं ये पच॑न्ति॒ नैना॑न्य॒मः परि॑ मुष्णाति॒ रेतः॑।  
-र॒थी ह॑ भू॒त्वा र॑थ॒यान॑ ईयते प॒क्षी ह॑ भू॒त्वाति॒ दिवः॒ समे॑ति ॥
+विष्टारि᳓णम् ओदन᳓म् ये᳓ प᳓चन्ति नै᳓नान् यमः᳓ प᳓रि मुष्णाति रे᳓तः ।  
+रथी᳓ ह भूत्वा᳓ रथया᳓न ईयते पक्षी᳓ ह भूत्वा᳓ति दि᳓वः स᳓म् एति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

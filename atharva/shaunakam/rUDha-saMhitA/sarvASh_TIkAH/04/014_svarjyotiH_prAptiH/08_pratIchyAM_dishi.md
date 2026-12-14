@@ -26,10 +26,10 @@ get five good *triṣṭubh* pādas.⌋ Our edition inserts after *pājasyàm* a
 Set the Goat's backbone upmost in the zenith, and lay his belly downward in the nadir; set his midportion in mid-air between them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒तीच्यां॑ दि॒शि भ॒सद॑मस्य धे॒ह्युत्त॑रस्यां दि॒श्युत्त॑रं धेहि पा॒र्श्वम्।  
-ऊ॒र्ध्वायां॑ दि॒श्य१॒॑जस्यानू॑कं धेहि दि॒शि ध्रु॒वायां॑ धेहि पाज॒स्य॑म॒न्तरि॑क्षे मध्य॒तो मध्य॑मस्य ॥
+प्रती᳓च्यां दिशि᳓ भस᳓दम् अस्य धेह्य् उ᳓त्तरस्यां दिश्य् उ᳓त्तरं धेहि पार्श्व᳓म् ।  
+ऊर्ध्वा᳓यां दिश्य् अ᳙१ज᳓स्या᳓नूकं धेहि दिशि᳓ ध्रुवा᳓यां धेहि पाजस्य᳙म् अन्त᳓रिक्षे मध्यतो᳓ म᳓ध्यम् अस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

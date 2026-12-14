@@ -18,10 +18,10 @@ distress.
 This we address to all the Gods, faithful, maintainers of the Right, With all their Consorts by their side: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्वा॑न्दे॒वानि॒दं ब्रू॑मः स॒त्यसं॑धानृता॒वृधः॑।  
-विश्वा॑भिः॒ पत्नी॑भिः स॒ह ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+वि᳓श्वान् देवा᳓न् इदं᳓ ब्रूमः सत्य᳓संधान् ऋतवृ᳓धः ।  
+वि᳓श्वाभिः प᳓त्नीभिः सह᳓ ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

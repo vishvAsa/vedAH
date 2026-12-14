@@ -27,10 +27,10 @@ note of Mr. Whitney's suggests?⌋ Our P.M.I. read *amúm* at beginning of
 Drive us together, tawny! fair! a go-between who wakens love. Drive us together, him and me, and give us both one heart and mind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒वन॑नी समुष्प॒ला बभ्रु॒ कल्या॑णि॒ सं नु॑द।  
-अ॒मूं च॒ मां च॒ सं नु॑द समा॒नं हृद॑यं कृधि ॥
+संव᳓ननी समुष्पला᳓ ब᳓भ्रु क᳓ल्याणि सं᳓ नुद ।  
+अमूं᳓ च मां᳓ च सं᳓ नुद समानं᳓ हृ᳓दयं कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

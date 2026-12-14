@@ -19,10 +19,10 @@ Ppp. reads *sugantubhyas* at end of **b**.
 Live very long, be healthy, be immortal: let not the vital breath forsake thy body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ त्वा पातु समा॒नेभ्यो॑ऽभिचा॒रात्सब॑न्धुभ्यः।  
-अम॑म्रिर्भवा॒मृतो॑ऽतिजी॒वो मा ते॑ हासिषु॒रस॑वः॒ शरी॑रम् ॥
+प᳓रि त्वा पातु समाने᳓भ्यो ऽभिचारा᳓त् स᳓बन्धुभ्यः ।  
+अ᳓मम्रिर् भवामृ᳓तो ऽतिजीवो᳓ मा᳓ ते हासिषुर् अ᳓सवः श᳓रीरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

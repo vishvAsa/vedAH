@@ -24,10 +24,10 @@ in **d** reads *vibhajya*, and *hvayīta* for *jahītāt*. SPP. reads in
 Go, Dame, and quickly come again: the waters, enclosed, have mounted thee that thou mayst bear them. Take thou of these such as are fit for service: skilfully separating. leave the others.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परे॑हि नारि॒ पुन॒रेहि॑ क्षि॒प्रम॒पां त्वा॑ गो॒ष्ठोऽध्य॑रुक्ष॒द्भरा॑य।  
-तासां॑ गृह्णीताद्यत॒मा य॒ज्ञिया॒ अस॑न्वि॒भाज्य॑ धी॒रीत॑रा जहीतात् ॥
+प᳓रेहि नारि पु᳓नर् ए᳓हि क्षिप्र᳓म् अपां᳓ त्वा गोष्ठो᳓ ऽध्य् अरुक्षद् भ᳓राय ।  
+ता᳓सां गृह्णीताद् यतमा᳓ यज्ञि᳓या अ᳓सन् विभा᳓ज्य धीरी᳓तरा जहीतात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

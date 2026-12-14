@@ -34,11 +34,11 @@ given by some of SPP's authorities.⌋
 Halt with the milk, its other half, thou minglest and with that half, strong! unbeguiled! increasest. Let us exalt the gracious friend, the mighty, Varuna son of- Aditi, strength-giver. We have told him the marvels sung by poets. The utterance of Heaven and Earth is truthful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒र्धम॒र्धेन॒ पय॑सा पृणक्ष्य॒र्धेन॑ शुष्म वर्धसे अमुर।  
-अविं॑ वृधाम श॒ग्मियं॒ सखा॑यं॒ वरु॑णं पु॒त्रमदि॑त्या इषि॒रम्।  
-क॑विश॒स्तान्य॑स्मै॒ वपूं॑ष्यवोचाम॒ रोद॑सी सत्य॒वाचा॑ ॥
+अर्ध᳓म् अर्धे᳓न प᳓यसा पृणक्ष्य् अर्धे᳓न शुष्म वर्धसे अमुर ।  
+अ᳓विं वृधाम शग्मि᳓यं स᳓खायं व᳓रुणं पुत्र᳓म् अ᳓दित्या इषिर᳓म् ।  
+कविशस्ता᳓न्य् अस्मै व᳓पूंष्य् अवोचाम रो᳓दसी सत्यवा᳓चा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

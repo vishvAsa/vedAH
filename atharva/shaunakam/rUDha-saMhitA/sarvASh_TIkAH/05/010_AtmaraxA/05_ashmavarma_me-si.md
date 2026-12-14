@@ -16,10 +16,10 @@ title = "०५ अश्मवर्म मेऽसि"
 Thou art my wall of stone against the sinner who fights against me from the stedfast region. May he encounter it! r 6.Thou art my wall of stone against the sinner who fights against Lme from the lofty region! M iy he encounter it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्मव॒र्म मे॑ऽसि॒ यो मा॑ ध्रु॒वाया॑ दि॒शोऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत्स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मा ध्रुवा᳓या दिशो᳓ ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

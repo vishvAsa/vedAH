@@ -23,12 +23,12 @@ Anukr.
 This is the God who dwells-within the waters, the thousand- rooted, many-powered Atri, He who brought all this world into existence. This God; etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं स दे॒वो अ॒प्स्वन्तः स॒हस्र॑मूलः पुरु॒शाको॒ अत्त्रिः॑।  
-य इ॒दं विश्वं॒ भुव॑नं॒ जजा॑न।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+अयं᳓ स᳓ देवो᳓ अप्स्व् अ᳙१न्तः᳓ सह᳓स्रमूलः परुशा᳓को अ᳓त्त्रिः ।  
+य᳓ इदं᳓ वि᳓श्वं भु᳓वनं ज᳓जान ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

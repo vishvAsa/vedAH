@@ -27,10 +27,10 @@ parāḥ*.⌋
 May we invested with that light go upward, ascending to the sky's most lofty summit. Wherewith the Gods, what time they had made ready Brahmaudana, mounted to the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ दे॒वा ज्योति॑षा॒ द्यामु॒दाय॑न्ब्रह्मौद॒नं प॒क्त्वा सु॑कृ॒तस्य॑ लो॒कम्।  
-तेन॑ गेष्म सुकृ॒तस्य॑ लो॒कं स्व᳡रा॒रोह॑न्तो अ॒भि नाक॑मुत्त॒मम् ॥
+ये᳓न देवा᳓ ज्यो᳓तिषा द्या᳓म् उदा᳓यन् ब्रह्मौदनं᳓ पक्त्वा᳓ सुकृत᳓स्य लोक᳓म् ।  
+ते᳓न गेष्म सुकृत᳓स्य लोकं᳓ स्व᳙र् आरो᳓हन्तो अभि᳓ ना᳓कम् उत्तम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

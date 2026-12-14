@@ -23,10 +23,10 @@ accent-mark under *-vī* is missing.⌋
 O Heaven and Earth, regard me with your favour, and, all ye Gods, stand on my side and help me. Angirases, Fathers worthy of the Soma! woe fall on him who, caused the hateful outrage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यावा॑पृथिवी॒ अनु॒ मा दी॑धीथां॒ विश्वे॑ देवासो॒ अनु॒ मा र॑भध्वम्।  
-अङ्गि॑रसः॒ पित॑रः॒ सोम्या॑सः पा॒पमार्छ॑त्वपका॒मस्य॑ क॒र्ता ॥
+द्या᳓वापृथिवी अ᳓नु मा᳓ दीधीथां वि᳓श्वे देवासो अ᳓नु मा᳓ रभध्वम् ।  
+अ᳓ङ्गिरसः पि᳓तरः सो᳓म्यासः पाप᳓म् आ᳓ ऋछत्व् अपकाम᳓स्य कर्ता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

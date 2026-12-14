@@ -29,10 +29,10 @@ down (apparently merely on account of the occurrence of -*saṁ-viś* in
 Thy lovely and auspicious forms, O Kama, whereby the thing thou wilt becometh real, With these come thou and make thy home among us, and make malignant thoughts inhabit elsewhere.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॑ शि॒वास्त॒न्वः᳡ काम भ॒द्रा याभिः॑ स॒त्यं भव॑ति॒ यद्वृ॑णी॒षे।  
-ताभि॒ष्ट्वम॒स्माँ अ॑भि॒संवि॑शस्वा॒न्यत्र॑ पा॒पीरप॑ वेशया॒ धियः॑ ॥
+या᳓स् ते शिवा᳓स् तन्वः᳙ काम भद्रा᳓ या᳓भिः सत्यं᳓ भ᳓वति य᳓द् वृणिषे᳓ ।  
+ता᳓भिष् ट्व᳓म् अस्माँ᳓ अभिसं᳓विशस्वान्य᳓त्र पापी᳓र् अ᳓प वेशया धि᳓यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

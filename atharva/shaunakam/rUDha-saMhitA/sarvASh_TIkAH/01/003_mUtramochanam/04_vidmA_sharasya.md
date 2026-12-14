@@ -16,10 +16,10 @@ title = "०४ विद्मा शरस्य"
 We know the father of the shaft, the Moon endowed with hundred powers: By this, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्मा श॒रस्य॑ पि॒तरं॑ च॒न्द्रं श॒तवृ॑ष्ण्यम्।  
-तेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ॥
+विद्मा᳓ शर᳓स्य पित᳓रं चन्द्रं᳓ शत᳓वृष्ण्यं ।  
+ते᳓ना ते तन्वे᳙३ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष् टे अस्तु बा᳓ल् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

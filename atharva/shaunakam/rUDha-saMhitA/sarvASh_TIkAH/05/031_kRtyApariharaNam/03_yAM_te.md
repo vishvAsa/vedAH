@@ -18,10 +18,10 @@ they have made—I take that back again.
 The spell that they have cast upon thy beast that hath uncloven hooves, The ass with teeth in both his jaws, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुरेक॑शफे पशू॒नामु॑भ॒याद॑ति।  
-ग॑र्द॒भे कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रु᳓र् ए᳓कशफे पशूना᳓म् उभया᳓दति ।  
+गर्दभे᳓ कृत्यां᳓ यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

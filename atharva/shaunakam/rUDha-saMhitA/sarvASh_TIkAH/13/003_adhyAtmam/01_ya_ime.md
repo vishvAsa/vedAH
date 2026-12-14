@@ -38,12 +38,12 @@ the laying on of fetters; and Bloomfield suggests that the whole hymn
 He who engendered these, the earth and heaven, who made the worlds the mantle that he weareth, In whom abide the six wide-spreading regions through which the Bird's keen vision penetrateth, This God is wroth offended by the sinner who wrongs the Brahman who hath gained this knowledge Agitate him, O Rohita; destroy him: entangle in thy snares the Braman's tyrant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य इ॒मे द्यावा॑पृथि॒वी ज॒जान॒ यो द्रापिं॑ कृ॒त्वा भुव॑नानि॒ वस्ते॑।  
-यस्मि॑न्क्षि॒यन्ति॑ प्र॒दिशः॒ षडु॒र्वीर्याः प॑त॒ङ्गो अनु॑ वि॒चाक॑शीति।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓ इमे᳓ द्या᳓वापृथिवी᳓ जजा᳓न यो᳓ द्रा᳓पिम् कृत्वा᳓ भु᳓वनानि व᳓स्ते ।  
+य᳓स्मिन् क्षिय᳓न्ति प्रदि᳓शः ष᳓ड् उर्वी᳓र् याः᳓ पतङ्गो᳓ अ᳓नु विचा᳓कशीति ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

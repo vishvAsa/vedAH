@@ -20,10 +20,10 @@ the last pāda is one of 10 syllables (*virāj*).⌋
 Homage to highest Brahma, him whose eye is Surya and the Moon who groweth young and new again, him who made Agni for his mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ सूर्य॒श्चक्षु॑श्च॒न्द्रमा॑श्च॒ पुन॑र्णवः।  
-अ॒ग्निं यश्च॒क्र आ॒स्यं१॒॑ तस्मै॑ ज्ये॒ष्ठाय॒ ब्रह्म॑णे॒ नमः॑ ॥
+य᳓स्य सू᳓र्यश् च᳓क्षुश् चन्द्र᳓माश् च पु᳓नर्णवः ।  
+अग्निं᳓ य᳓श् चक्र᳓ आस्य᳙१ं त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

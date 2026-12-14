@@ -25,10 +25,10 @@ doṣāya*. The third pāda is really *jagatī*.
 If from a tree that fruit hath fallen downward if, aught from air that is vayu. Where it hath touched my body or my garment, thence may the Waters drive Destruction backward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ वृ॒क्षाद॒भ्यप॑प्त॒त्पलं॒ तद्यद्य॒न्तरि॑क्षा॒त्स उ॑ वा॒युरे॒व।  
-यत्रास्पृ॑क्षत्त॒न्वो॒३॒॑ यच्च॒ वास॑स॒ आपो॑ नुदन्तु॒ निरृ॑तिं परा॒चैः ॥
+य᳓दि वृक्षा᳓द् अभ्य᳓पप्तत् फ᳓लं त᳓द् य᳓द्य् अन्त᳓रिक्षात् स᳓ उ वायु᳓र् एव᳓ ।  
+य᳓त्रा᳓स्पृक्षत् तन्वो᳙३ य᳓च् च वा᳓सस आ᳓पो नुदन्तु नि᳓रृतिं पराचैः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

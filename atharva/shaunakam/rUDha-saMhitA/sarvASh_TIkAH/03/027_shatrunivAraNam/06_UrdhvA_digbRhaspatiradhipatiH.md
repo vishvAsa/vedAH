@@ -26,11 +26,11 @@ Brihaspati controls the topmost region, Svitra is warder, and the Rain the arrow
 Worship to these the regents, these the warders, and to the arrows, yea, to these be worship,! Within your jaws we lay the man who hateth us and whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वा दिग्बृह॒स्पति॒रधि॑पतिः श्वि॒त्रो र॑क्षि॒ता व॒र्षमिष॑वः।  
-तेभ्यो॒ नमो॑ऽधिपतिभ्यो॒ नमो॑ रक्षि॒तृभ्यो॒ नम॒ इषु॑भ्यो॒ नम॑ एभ्यो अस्तु।  
-यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तं वो॒ जम्भे॑ दध्मः ॥
+ऊर्ध्वा᳓ दि᳓ग् बृ᳓हस्प᳓तिर् अ᳓धिपतिः श्वित्रो᳓ रक्षिता᳓ वर्ष᳓म् इ᳓षवः ।  
+ते᳓भ्यो न᳓मो ऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु ।  
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स् तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ the datives in **a** and **b** as *nomina agentis*.
 Let worship be to thy defence and to thine accusation paid. Death! be this worship paid to thy good-will and thy malevo- lence!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते अधिवा॒काय॑ परावा॒काय॑ ते॒ नमः॑।  
-सु॑म॒त्यै मृ॑त्यो ते॒ नमो॑ दुर्म॒त्यै त॑ इ॒दं नमः॑ ॥
+न᳓मस् ते अधिवाका᳓य परावाका᳓य ते न᳓मः ।  
+सुमत्यै᳓ मृत्यो ते न᳓मो दुर्मत्यै᳓ ते इदं᳓ न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

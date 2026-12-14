@@ -17,10 +17,10 @@ at man through thoughtlessness, deliverance and etc. etc.
 If in thy folly thou hast lied or cursed a woman or a man, I with my voice declare to thee thy freedom and release there- from.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दु॒द्रोहि॑थ शेपि॒षे स्त्रि॒यै पुं॒से अचि॑त्त्या।  
-उ॑न्मोचनप्रमोच॒ने उ॒भे वा॒चा व॑दामि ते ॥
+य᳓द् दुद्रो᳓हिथ शेपिषे᳓ स्त्रियै᳓ पुंसे᳓ अ᳓चित्त्या ।  
+उन्मोचनप्रमोचने᳓ उभे᳓ वाचा᳓ वदामि ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -32,10 +32,10 @@ thus we get an orderly *triṣṭubh*.⌋
 Intelligent, submissive, rest united, friendly and kind, bearing the yoke together. Come, speaking sweetly each one to the other. I make you one- intentioned and one-minded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्याय॑स्वन्तश्चि॒त्तिनो॒ मा वि यौ॑ष्ट संरा॒धय॑न्तः॒ सधु॑रा॒श्चर॑न्तः।  
-अ॒न्यो अ॒न्यस्मै॑ व॒ल्गु वद॑न्त॒ एत॑ सध्री॒चीना॑न्वः॒ संम॑नसस्कृणोमि ॥
+ज्या᳓यस्वन्तश् चित्ति᳓नो मा᳓ वि᳓ यौष्ट संराध᳓यन्तः स᳓धुराश् च᳓रन्तः ।  
+अन्यो᳓ अन्य᳓स्मै वल्गु᳓ व᳓दन्त ए᳓त सध्रीची᳓नान् वः सं᳓मनसस् क्र्णोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

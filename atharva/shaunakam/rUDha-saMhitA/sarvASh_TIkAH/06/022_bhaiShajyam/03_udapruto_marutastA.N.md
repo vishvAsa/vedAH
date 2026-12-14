@@ -51,10 +51,10 @@ shaking of the dice-holder and the agitatio of a female at the *coitus*.
 O Maruts, send ye down, streaming with water rain which, may, filling all the sloping valleys, Leap like a bold girl in a man's embraces, or like a matron tumbled by her husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑द॒प्रुतो॑ म॒रुत॒स्ताँ इ॑यर्त वृ॒ष्टिर्या विश्वा॑ नि॒वत॑स्पृ॒णाति॑।  
-एजा॑ति॒ ग्लहा॑ क॒न्ये॑व तु॒न्नैरुं॑ तुन्दा॒ना पत्ये॑व जा॒या ॥
+उदप्रु᳓तो मरु᳓तस् ताँ᳓ इयर्त वृष्टि᳓र् या᳓ वि᳓श्वा निव᳓तस् पृणा᳓ति ।  
+ए᳓जाति ग्ल᳓हा कन्ये᳙व तुन्नै᳓रुं तुन्दाना᳓ प᳓त्येव जाया᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

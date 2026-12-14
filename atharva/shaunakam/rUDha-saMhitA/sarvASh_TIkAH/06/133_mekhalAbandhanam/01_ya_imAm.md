@@ -24,10 +24,10 @@ the contraction *ye ’mām*.⌋
 By the direction of that God we journey, he will seek means to save and he will free us; The God who hath engirt us with this Girdle, he who hath fast- ened it, and made us ready.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य इ॒मां दे॒वो मेख॑लामाब॒बन्ध॒ यः सं॑न॒नाह॒ य उ॑ नो यु॒योज॑।  
-यस्य॑ दे॒वस्य॑ प्र॒शिषा॒ चरा॑मः॒ स पा॒रमि॑च्छा॒त्स उ॑ नो॒ वि मु॑ञ्चात् ॥
+य᳓ इमां᳓ देवो᳓ मे᳓खलाम् आबब᳓न्ध यः᳓ संनना᳓ह य᳓ उ नो युयो᳓ज ।  
+य᳓स्य देव᳓स्य प्रशि᳓षा च᳓रामः स᳓ पार᳓म् इछात् स᳓ उ नो वि᳓ मुञ्चात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

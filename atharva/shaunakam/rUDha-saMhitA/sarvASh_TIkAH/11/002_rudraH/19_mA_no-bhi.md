@@ -23,10 +23,10 @@ devahitam* in **a**.
 Cast not thy club at us, thy heavenly weapon. Lord of Beasts, be not wroth with us. Let reverence be paid to thee. Shake thy celestial branch above some others elsewhere, not o'er us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॒ऽभि स्रा॑ म॒त्यं᳡ देवहे॒तिं मा नः॑ क्रुधः पशुपते॒ नम॑स्ते।  
-अ॒न्यत्रा॒स्मद्दि॒व्यां शाखां॒ वि धू॑नु ॥
+मा᳓ नो ऽभि᳓ स्रा मत्यं᳙ देवहेतिं᳓ मा᳓ नः क्रुधः पशुपते न᳓मस् ते ।  
+अन्य᳓त्रास्म᳓द् दिव्यां᳓ शा᳓खां वि᳓ धूनु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

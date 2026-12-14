@@ -26,10 +26,10 @@ for *kaś-* and *sapta madhumatīm* for *madhumān bhavati;* then follows
 Whoever knows the Whip's seven kinds of honey, becomes himself a man endowed with sweetness. Brahman and King, the draught-ox and the milch-cow, barley and rice, and honey is the seventh.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वै कशा॑याः स॒प्त मधू॑नि॒ वेद॒ मधु॑मान्भवति।  
-ब्रा॑ह्म॒णश्च॒ राजा॑ च धे॒नुश्चा॑न॒ड्वांश्च॑ व्री॒हिश्च॒ यव॑श्च॒ मधु॑ सप्त॒मम् ॥
+यो᳓ वै᳓ क᳓शायाः सप्त᳓ म᳓धूनि वे᳓द म᳓धुमान् भवति ।  
+ब्राह्मण᳓श् च रा᳓जा च धेनु᳓श् चानड्वां᳓श् च व्रीहि᳓श् च य᳓वश् च म᳓धु सप्तम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

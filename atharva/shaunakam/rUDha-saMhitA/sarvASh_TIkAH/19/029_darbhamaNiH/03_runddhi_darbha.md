@@ -26,10 +26,10 @@ is accordingly only a careless misreading. Ppp. has *bhaṅkti*.
 Check thou, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒न्द्धि द॑र्भ स॒पत्ना॑न्मे रु॒न्द्धि मे॑ पृतनाय॒तः।  
-रु॒न्द्धि मे॒ सर्वा॑न्दु॒र्हार्दो॑ रु॒न्द्धि मे॑ द्विष॒तो म॑णे ॥
+रुन्द्धि᳓ दर्भ सप᳓त्नान् मे रुन्द्धि᳓ मे पृतनायतः᳓ ।  
+रुन्द्धि᳓ मे स᳓र्वान् दुर्हा᳓र्दो रुन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

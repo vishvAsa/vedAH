@@ -20,10 +20,10 @@ Ppp. reads in **b** *veda* instead of *vidyāt*. The verse is quoted by
 The man who knows the Seven Floods, who knows the seven distances, Who knows the head of sacrifice, he may receive the holy Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वि॒द्यात्स॒प्त प्र॒वतः॑ स॒प्त वि॒द्यात्प॑रा॒वतः॑।  
-शिरो॑ य॒ज्ञस्य॒ यो वि॒द्यात्स व॒शां प्रति॑ गृह्णीयात् ॥
+यो᳓ विद्या᳓त् सप्त᳓ प्रव᳓तः सप्त᳓ विद्या᳓त् पराव᳓तः ।  
+शि᳓रो यज्ञ᳓स्य यो᳓ विद्या᳓त् स᳓ वशां᳓ प्र᳓ति गृह्णीयात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,10 +17,10 @@ snakes from the road by which we come.
 Go onward, horse of Pedu! go thou first: we follow after thee. Cast thou aside the Serpents from the pathway whereupon we tread.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पैद्व॒ प्रेहि॑ प्रथ॒मोऽनु॑ त्वा व॒यमेम॑सि।  
-अही॒न्व्य᳡स्यतात्प॒थो येन॑ स्मा व॒यमे॒मसि॑ ॥
+पै᳓द्व प्रे᳓हि प्रथमो᳓ ऽनु त्वा वय᳓म् ए᳓मसि ।  
+अ᳓हीन् व्य् अ᳙स्यतात् पथो᳓ ये᳓न स्मा वय᳓म् एम᳓सि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

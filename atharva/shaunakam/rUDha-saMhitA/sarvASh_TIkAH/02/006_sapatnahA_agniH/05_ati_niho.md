@@ -35,10 +35,10 @@ definition of the verse, *prastāra-* must be a bad reading for
 Past those who slay, past enemies, past thoughtless men, past those who hate, Yea, Agni, hear us safe past all distresses: give thou us opulence with men about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॒ निहो॒ अति॒ सृधो ऽत्यचि॑त्ती॒रति॒ द्विषः॑।  
-विश्वा॒ ह्य॑ग्ने दुरि॒ता तर॒ त्वमथा॒स्मभ्यं॑ स॒हवी॑रं र॒यिं दाः॑ ॥
+अ᳓ति नि᳓हो अ᳓ति सृ᳓धो᳓ ऽत्य् अ᳓चित्तीर् अ᳓ति द्वि᳓षः ।  
+वि᳓श्वा ह्य् अ᳙ग्ने दुरिता᳓ त᳓र त्व᳓म् अ᳓थास्म᳓भ्यं सह᳓वीरं रयिं᳓ दाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

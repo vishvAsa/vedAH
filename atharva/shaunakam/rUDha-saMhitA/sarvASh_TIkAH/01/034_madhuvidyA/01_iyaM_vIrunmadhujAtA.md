@@ -20,10 +20,10 @@ mss. vary greatly in their readings).
 From honey sprang this Plant to life; with honey now we dig thee up. Make us as sweet as honey, for from honey hast thou been pro- duced.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं वी॒रुन्मधु॑जाता॒ मधु॑ना त्वा खनामसि।  
-मधो॒रधि॒ प्रजा॑तासि॒ सा नो॒ मधु॑मतस्कृधि ॥
+इयं᳓ वीरु᳓न् म᳓धुजाता म᳓धुना त्वा खनामसि ।  
+म᳓धोर् अ᳓धि प्र᳓जातासि सा᳓ नो म᳓धुमतस् कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -29,10 +29,10 @@ by *krodha*. The Anukr. does not heed that **c** is a *jagatī* pāda.
 Sky-reaching, like the Sun in brightness, holy, he who averts from us the Gods' displeasure. Lord of the World, may the Gandharva bless us, the friendly God who only must be worshipped.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वि स्पृ॒ष्टो य॑ज॒तः सूर्य॑त्वगवया॒ता हर॑सो॒ दैव्य॑स्य।  
-मृ॒डाद्ग॑न्ध॒र्वो भुव॑नस्य॒ यस्पति॒रेक॑ ए॒व न॑म॒स्यः॑ सु॒शेवाः॑ ॥
+दिवि᳓ स्पृष्टो᳓ यजतः᳓ सू᳓र्यत्वग् अवयाता᳓ ह᳓रसो दै᳓व्यस्य ।  
+मृडा᳓त् गन्धर्वो᳓ भु᳓वनस्य य᳓स् प᳓तिर् ए᳓क एव᳓ नमस्यः᳙ सुशे᳓वाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

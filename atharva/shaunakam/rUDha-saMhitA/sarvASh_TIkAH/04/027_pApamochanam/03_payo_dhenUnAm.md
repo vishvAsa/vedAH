@@ -23,10 +23,10 @@ noted⌋ combine *na syon-* in **c**.
 Bards, who invigorate the milk of milch-kine, the sap of growing plants, the speed of coursers To us may the strong Maruts be auspicious. May they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पयो॑ धेनू॒नां रस॒मोष॑धीनां ज॒वमर्व॑तां कवयो॒ य इन्व॑थ।  
-श॒ग्मा भ॑वन्तु म॒रुतो॑ नः स्यो॒नास्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+प᳓यो धेनूनां᳓ र᳓सम् ओ᳓षधीनां जव᳓म् अ᳓र्वतां कवयो य᳓ इ᳓न्वथ ।  
+शग्मा᳓ भवन्तु मरु᳓तो नः स्योना᳓स् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

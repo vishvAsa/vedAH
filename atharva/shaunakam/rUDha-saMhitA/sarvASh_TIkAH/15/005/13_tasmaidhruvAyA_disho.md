@@ -14,9 +14,9 @@ title = "१३ तस्मैध्रुवाया दिशो"
 They made Rudra the Archer his deliverer from the intermediate space of the region of the nadir etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॑ध्रु॒वाया॑ दि॒शो अ॑न्तर्दे॒शाद्रु॒द्रमि॑ष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ॥
+त᳓स्मै ध्रुवा᳓या दिशो᳓ अन्तर्देशा᳓द् रुद्र᳓म् इष्वास᳓म् अनुष्ठाता᳓रम् अकुर्वन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

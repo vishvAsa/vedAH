@@ -27,10 +27,10 @@ a bull ⌊cf. introd. to iv. 22⌋.
 Grasp ye this Indra, furtherer, satisfier: he will release you from disgrace and trouble. With him drive back the shaft that flies against you, with him. ward off the missile shot by Rudra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ममिन्द्रं॒ वह्निं॒ पप्रि॑म॒न्वार॑भध्वं॒ स वो॒ निर्व॑क्षद्दुरि॒ताद॑व॒द्यात्।  
-तेनाप॑ हत॒ शरु॑मा॒पत॑न्तं॒ तेन॑ रु॒द्रस्य॒ परि॑ पाता॒स्ताम् ॥
+इम᳓म् इ᳓न्द्रं व᳓ह्निं प᳓प्रिम् अन्वा᳓रभध्वं स᳓ वो नि᳓र् वक्षद् दुरिता᳓द् अवद्या᳓त् ।  
+ते᳓ना᳓प हत श᳓रुम् आप᳓तन्तं ते᳓न रुद्र᳓स्य प᳓रि पातास्ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

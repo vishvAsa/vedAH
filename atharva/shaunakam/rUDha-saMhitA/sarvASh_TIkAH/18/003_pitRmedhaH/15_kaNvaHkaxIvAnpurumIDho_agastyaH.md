@@ -19,10 +19,10 @@ only passing over Agastya and Sobharī as "evident" (*prasiddha*).
 Kanva, Kakshivan, Purumidha, Agastya, Syavasva Sobhari, and Archananas, This Visvamitra, Jamadagni, Atri, Kasyapa, Vamadeva be our helpers!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कण्वः॑क॒क्षीवा॑न्पुरुमी॒ढो अ॒गस्त्यः॑ श्या॒वाश्वः॒ सोभ॑र्यर्च॒नानाः॑।  
-वि॒श्वामि॑त्रो॒ऽयं ज॒मद॑ग्नि॒रत्रि॒रव॑न्तु नः क॒श्यपो॑ वा॒मदे॑वः ॥
+क᳓ण्वः कक्षी᳓वान् पुरुमीढो᳓ अग᳓स्त्यः श्यावा᳓श्वः सो᳓भर्य् अर्चना᳓नाः ।  
+विश्वा᳓मित्रो ऽयं᳓ जम᳓दग्निर् अ᳓त्रिर् अ᳓वन्तु नः कश्य᳓पो वाम᳓देवः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,10 +20,10 @@ and makes **c, d** agree with our 9 **c, d**. The Anukr. brings out an
 Forth from thy belly and thy lungs, forth from thy navel and thy heart. I have evoked the poison taint of all Consumptions out of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒दरा॑त्ते क्लो॒म्नो नाभ्या॒ हृद॑या॒दधि॑।  
-यक्ष्मा॑णां॒ सर्वे॑षां वि॒षं निर॑वोचम॒हं त्वत् ॥
+उद᳓रात् ते क्लोम्नो᳓ ना᳓भ्या हृ᳓दयाद् अ᳓धि ।  
+य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓र् अवोचम् अहं᳓ त्व᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

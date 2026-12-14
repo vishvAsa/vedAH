@@ -24,10 +24,10 @@ end the decidedly better reading *prajāyāi*.
 Tvashtar, by order of the holy sages, hath laid on her Brihas- pati's robe for glory, By means of this let Savitar and Bhaga surround this dame, like Surya, with her children.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वष्टा॒ वासो॒व्य᳡दधाच्छु॒भे कं बृह॒स्पतेः॑ प्र॒शिषा॑ कवी॒नाम्।  
-तेने॒मां नारीं॑ सवि॒ताभग॑श्च सू॒र्यामि॑व॒ परि॑ धत्तां प्र॒जया॑ ॥
+त्व᳓ष्टा वा᳓सो व्य् अ᳙दधाच् छुभे᳓ कं᳓ बृ᳓हस्प᳓तेः प्रशि᳓षा कवीना᳓म् ।  
+ते᳓नेमां᳓ ना᳓रीं सविता᳓ भ᳓गश् च सूर्या᳓म् इव प᳓रि धत्तां प्रज᳓या ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

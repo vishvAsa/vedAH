@@ -23,10 +23,10 @@ the subject-nominative, *kṛtyā́* understood.⌋
 Made by a Sidra or a Prince, by priests or women let her go. Back to her maker as her kin, like a dame banished by her lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शू॒द्रकृ॑ता॒ राज॑कृता॒ स्त्रीकृ॑ता ब्र॒ह्मभिः॑ कृ॒ता।  
-जा॒या पत्या॑ नु॒त्तेव॑ क॒र्तारं॒ बन्ध्वृ॑च्छतु ॥
+शूद्र᳓कृता रा᳓जकृता स्त्री᳓कृता ब्रह्म᳓भिः कृता᳓ ।  
+जाया᳓ प᳓त्या नुत्ते᳓व कर्ता᳓रं ब᳓न्ध्व् ऋछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

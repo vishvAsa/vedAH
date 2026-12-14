@@ -19,9 +19,9 @@ Some of the mss. (Bp.²O.) read *asmā́t* instead of *asmā́n*. Ppp. has
 Free us from trouble, free us from dishonour, accept our wor- ship, give us life immortal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॑मु॒क्तम॒स्मान्दु॑रि॒ताद॑व॒द्याज्जु॒षेथां॑ य॒ज्ञम॒मृत॑म॒स्मासु॑ धत्तम् ॥
+मुमुक्त᳓म् अस्मा᳓न् दुरिता᳓द् अवद्या᳓ज् जुषे᳓थाम् यज्ञ᳓म् अमृ᳓तम् अस्मा᳓सु धत्तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

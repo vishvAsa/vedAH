@@ -25,10 +25,10 @@ lacks two syllables of being a full *atijagatī* (52). The *pratīka*
 As Surya frees himself from depth of darkness, and casts away the night and rays of morning, So I repel each baleful charm which an enchanter hath pre- pared; And, as an elephant shakes off the dust, I cast the plague aside.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सूर्यो॑ मु॒च्यते॒ तम॑स॒स्परि॒ रात्रिं॒ जहा॑त्यु॒षस॑श्च के॒तून्।  
-ए॒वाहं सर्वं॑ दुर्भू॒तं कर्त्रं॑ कृत्या॒कृता॑ कृ॒तं ह॒स्तीव॒ रजो॑ दुरि॒तं ज॑हामि ॥
+य᳓था सू᳓र्यो मुच्य᳓ते त᳓मसस् प᳓रि रा᳓त्रिं ज᳓हात्य् उष᳓सश्च केतू᳓न् ।  
+एवा᳓हं᳓ स᳓र्वं दुर्भूतं᳓ क᳓र्त्रं कृत्याकृ᳓ता कृतं᳓ हस्ती᳓व र᳓जो दुरितं᳓ जहामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -33,10 +33,10 @@ mss. accent *urvī́s* in **a** (Bp.P.M.K.), and some accent *devā́sas* in
 Ye six divine Expanses, give us freedom. Here, all ye Gods, acquit yourselves like heroes. Let not calamity or curse o'ertake us, nor deeds of wickedness that merit hatred.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दैवीः॑ षडुर्वीरु॒रु नः॑ कृणोत॒ विश्वे॑ देवास इ॒ह मा॑दयध्वम्।  
-मा नो॑ विददभि॒भा मो अश॑स्ति॒र्मा नो॑ विदद्वृजि॒ना द्वेष्या॒ या ॥
+दै᳓वीः षड् उर्वीर् उरु᳓ नः कृणोत वि᳓श्वे देवास इह᳓ मादयध्वम् ।  
+मा᳓ नो विदद् अभिभा᳓ मो᳓ अ᳓शस्तिर् मा᳓ नो विदद् वृजिना᳓ द्वे᳓ष्या या᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

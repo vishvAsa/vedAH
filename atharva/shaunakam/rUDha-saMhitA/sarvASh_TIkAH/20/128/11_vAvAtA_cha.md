@@ -8,10 +8,10 @@ title = "११ वावाता च"
 The favourite wife most dearly loved, the man who safely goes to war, The fleet steed who obeys the rein, these things are ordered in the rules.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॑वा॒ता च॒ महि॑षी स्व॒स्त्या᳡ च यु॒धिंग॒मः।  
-श्वा॒शुर॑श्चाया॒मी तो॒ता कल्पे॑षु सं॒मिता॑ ॥
+वावाता᳓ च म᳓हिषी स्वस्त्या᳙ च युधिं᳓ गमः᳓ ।  
+श्वाशु᳓रश् चायामी᳓ तोता᳓ क᳓ल्पेषु संमि᳓ता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

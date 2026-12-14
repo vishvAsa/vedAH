@@ -23,10 +23,10 @@ The Anukr. does not heed that the third pāda is *jagatī*.
 Binding the mouths of those who threaten mischief, against my rivals cast this bolt of thunder, Indra first gave the Hundredfold Oblation, welfare of him who worships, foe-destroying.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अघाय॒तामपि॑ नह्या॒ मुखा॑नि स॒पत्ने॑षु॒ वज्र॑मर्पयै॒तम्।  
-इन्द्रे॑ण द॒त्ता प्र॑थ॒मा श॒तौद॑ना भ्रातृव्य॒घ्नी यज॑मानस्य गा॒तुः ॥
+अघायता᳓म् अ᳓पि नह्या मु᳓खानि सप᳓त्नेषु व᳓ज्रम् अर्पयैत᳓म् ।  
+इ᳓न्द्रेण दत्ता᳓ प्रथमा᳓ शतौ᳓दना भ्रातृव्यघ्नी᳓ य᳓जमानस्य गातुः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

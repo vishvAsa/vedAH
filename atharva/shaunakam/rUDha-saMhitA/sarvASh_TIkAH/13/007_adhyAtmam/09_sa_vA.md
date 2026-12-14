@@ -20,9 +20,9 @@ emended to *-uṣṇihāu*).
 स वा अ॒द्भ्योऽजायत॒ तस्मा॒दापो॑ऽजायन्त ॥३७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वा अ॒द्भ्यो᳡जा॑यत॒ तस्मा॒दापो॑ऽजायन्त ॥
+स᳓ वा᳓ अद्भ्यो᳓ ऽजायत त᳓स्माद् आ᳓पो ऽजायन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>

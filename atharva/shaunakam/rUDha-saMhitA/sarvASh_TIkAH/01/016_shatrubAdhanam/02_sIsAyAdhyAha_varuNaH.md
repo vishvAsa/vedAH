@@ -22,10 +22,10 @@ JAOS. xv. 158.⌋
 Varuna's benison hath blessed the lead, and Agni strengthens it. Indra hath given me the lead: this verily repels the fiends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीसा॒याध्या॑ह॒ वरु॑णः॒ सीसा॑या॒ग्निरुपा॑वति।  
-सीसं॑ म॒ इन्द्रः॒ प्राय॑च्छ॒त्तद॒ङ्ग या॑तु॒चात॑नम् ॥
+सी᳓साया᳓ध्य् आह व᳓रुणः सी᳓सायाग्नि᳓र् उ᳓पावति ।  
+सी᳓सं म इ᳓न्द्रः प्रा᳓यछत् त᳓द् अङ्ग᳓ यातुचा᳓तनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

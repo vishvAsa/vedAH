@@ -28,10 +28,10 @@ RV. iii. 36. 8 **a**.⌋
 Belly of Indra art thou, Soma-holder! the very soul of Gods and human beings. Here be the sire of offspring, thine here present! Here be they glad in thee who now are elsewhere.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य कु॒क्षिर॑सि सोम॒धान॑ आ॒त्मा दे॒वाना॑मु॒त मानु॑षाणाम्।  
-इ॒ह प्र॒जा ज॑नय॒ यास्त॑ आ॒सु या अ॒न्यत्रे॒ह तास्ते॑ रमन्ताम् ॥
+इ᳓न्द्रस्य कुक्षि᳓र् असि सोमधा᳓न आत्मा᳓ देवा᳓नाम् उत᳓ मा᳓नुषाणाम् ।  
+इह᳓ प्रजा᳓ जनय या᳓स् त आसु᳓ या᳓ अन्य᳓त्रेह᳓ ता᳓स् ते रमन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

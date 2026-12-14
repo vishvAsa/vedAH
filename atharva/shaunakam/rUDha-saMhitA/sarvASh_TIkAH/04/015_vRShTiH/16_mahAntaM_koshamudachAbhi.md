@@ -29,10 +29,10 @@ Anukr. says *ekaviṅśatiḥ*.
 Lift up the mighty cask and pour down water; let the wind blow, and lightnings flash around us. Let sacrifice be paid, and, widely scattered, let herbs and plants be full of joy and gladness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हान्तं॒ कोश॒मुद॑चा॒भि षि॑ञ्च सविद्यु॒तं भ॑वतु॒ वातु॒ वातः॑।  
-त॒न्वतां॑ य॒ज्ञं ब॑हु॒धा विसृ॑ष्टा आन॒न्दिनी॒रोष॑धयो भवन्तु ॥
+महा᳓न्तं को᳓शम् उ᳓द् अचाभि᳓ षिञ्च सविद्युतं᳓ भवतु वा᳓तु वा᳓तः ।  
+तन्व᳓तां यज्ञं᳓ बहुधा᳓ वि᳓सृष्टा आनन्दि᳓नीर् ओ᳓षधयो भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -35,10 +35,10 @@ for *vanaspati*) usually means
 Let not a tree oppness thee, nor Earth the great Goddess weigh thee down. Among the Fathers find thy home, and thrive mid those whom Yama rules.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा त्वा॑ वृ॒क्षःसं बा॑धिष्ट॒ मा दे॒वी पृ॑थि॒वी म॒ही।  
-लो॒कं पि॒तृषु॑ वि॒त्त्वैध॑स्व य॒मरा॑जसु॥
+मा᳓ त्वा वृक्षः᳓ सं᳓ बाधिष्ट मा᳓ देवी᳓ पृथिवी᳓ मही᳓ ।  
+लोकं᳓ पितृ᳓षु वित्त्वै᳓धस्व यम᳓राजसु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

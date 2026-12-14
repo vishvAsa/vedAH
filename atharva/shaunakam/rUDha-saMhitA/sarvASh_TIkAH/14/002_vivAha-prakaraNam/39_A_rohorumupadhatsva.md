@@ -24,10 +24,10 @@ for *vām*, combining *tv āyus sav-*.⌋ The verse is ill defined as a
 Up, happy bridegroom! with a joyous spirit caress thy wife and throw thine arm around her. Here take your pleasure, procreate your offspring. May Savitar bestow long life upon you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ रो॑हो॒रुमुप॑धत्स्व॒ हस्तं॒ परि॑ ष्वजस्व जा॒यांसु॑मन॒स्यमा॑नः।  
-प्र॒जां कृ॑ण्वाथामि॒हमोद॑मानौ दी॒र्घं वा॒मायुः॑ सवि॒ता कृ॑णोतु ॥
+आ᳓ रोहोरु᳓म् उ᳓प धत्स्व ह᳓स्तं प᳓रि ष्वजस्व जायां᳓ सुमनस्य᳓मानः ।  
+प्रजां᳓ कृण्वाथाम् इह᳓ मो᳓दमानौ दीर्घं᳓ वाम् आ᳓युः सविता᳓ कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

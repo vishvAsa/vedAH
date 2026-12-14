@@ -19,10 +19,10 @@ form.
 Stifled and crushed, O Nyarbudi, low let the smitten foeman lie. With tongue of fire and crest of smoke go conquering maidens with our host!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रब्ली॑नो मृदि॒तः श॑यां ह॒तोऽमित्रो॑ न्यर्बुदे।  
-अ॑ग्निजि॒ह्वा धू॑मशि॒खा जय॑न्तीर्यन्तु॒ सेन॑या ॥
+प्र᳓ब्लीनो मृदितः᳓ शयां हतो᳓ ऽमि᳓त्रो न्यर्बुदे ।  
+अग्निजिह्वा᳓ धूमशिखा᳓ ज᳓यन्तीर् यन्तु से᳓नया ॥
 </details>
 
 <details><summary>पदपाठः</summary>

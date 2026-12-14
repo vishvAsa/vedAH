@@ -29,10 +29,10 @@ double sandhi (as often in Ppp.).⌋
 All majesty of thine in floods, in forest, in plants, in cattle, in the depths of waters Closely uniting all thy forms, O Agni, come unto us wealth-giv- ing, undecaying.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ अ॒प्सु म॑हि॒मा यो वने॑षु॒ य ओष॑धीषु प॒शुष्व॒प्स्व१॒॑न्तः।  
-अग्ने॒ सर्वा॑स्त॒न्वः१॒॑ सं र॑भस्व॒ ताभि॑र्न॒ एहि॑ द्रविणो॒दा अज॑स्रः ॥
+य᳓स् ते अप्सु᳓ महिमा᳓ यो᳓ व᳓नेषु य᳓ ओ᳓षधीषु पशु᳓ष्व् अप्स्व् अ᳙न्तः᳓ ।  
+अ᳓ग्ने स᳓र्वास् तन्व᳙१ः सं᳓ रभस्व ता᳓भिर् न ए᳓हि द्रविणोदा᳓ अ᳓जस्रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

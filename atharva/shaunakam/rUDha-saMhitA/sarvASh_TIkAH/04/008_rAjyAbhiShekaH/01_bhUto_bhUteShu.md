@@ -32,10 +32,10 @@ interpretation. Ppp. reads in **c** *sa te* for *tásya*.
 The Being lays the sap of life in beings: he hath become the sovran Lord of creatures. Death comes to this man's royal consecration: let him as King own and allow this kingdom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भू॒तो भू॒तेषु॒ पय॒ आ द॑धाति॒ स भू॒ताना॒मधि॑पतिर्बभूव।  
-तस्य॑ मृ॒त्युश्च॑रति राज॒सूयं॒ स राजा॒ रा॒ज्यमनु॑ मन्यतामि॒दम् ॥
+भूतो᳓ भूते᳓षु प᳓य आ᳓ दधाति स᳓ भूता᳓नाम् अ᳓धिपतिर् बभूव ।  
+त᳓स्य मृत्यु᳓श् चरति राजसू᳓यं स᳓ रा᳓जा अ᳓नु मन्यताम् इदं᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ Ppp. reads in **a** *kṣīre tvā māṅse*, and in **b** *-pāśye*.
 If one hath cheated me in milk or porridge, in food from grain or plants that need no culture. Let the Pisachas, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षी॒रे मा॑ म॒न्थे य॑त॒मो द॒दम्भा॑कृष्टप॒च्ये अश॑ने धा॒न्ये॒३॒॑ यः।  
-तदा॒त्मना॑ प्र॒जया॑ पिशा॒चा वि या॑तयन्तामग॒दो॒३॒॑यम॑स्तु ॥
+क्षिरे᳓ मा मन्थे᳓ यतमो᳓ दद᳓म्भाकृष्टपच्ये᳓ अ᳓शने धान्ये᳙३ यः᳓ ।  
+त᳓द् आत्म᳓ना प्रज᳓या पिशाचा᳓ वि᳓ यातयन्ताम् अगदो᳓ ऽय᳓म् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

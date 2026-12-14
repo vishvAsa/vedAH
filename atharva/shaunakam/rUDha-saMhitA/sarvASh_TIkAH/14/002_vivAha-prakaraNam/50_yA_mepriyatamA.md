@@ -22,10 +22,10 @@ noted above, is wanting in Ppp.
 My body that I hold most dear trembles in terror at this robe. Tree, make an apron at the top. Let no misfortune fall on us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या मे॑प्रि॒यत॑मा त॒नूः सा मे॑ बिभाय॒ वास॑सः।  
-तस्याग्रे॒ त्वं व॑नस्पते नी॒विंकृ॑णुष्व॒ मा व॒यं रि॑षाम ॥
+या᳓ मे प्रिय᳓तमा तनूः᳓ सा᳓ मे बिभाय वा᳓ससः ।  
+त᳓स्या᳓ग्रे त्वं᳓ वनस्पते नीविं᳓ कृणुष्व मा᳓ वयं᳓ रिषाम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

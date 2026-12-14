@@ -21,10 +21,10 @@ being a *śarūṇām bāṇānāṁ samūhaḥ*.
 May this four-footed White-foot, may this arrow brace and bind thee fast: Together with Trishandhi's host, be thou, O Witchcraft, meant for foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॑तिप॒दी सं द्य॑तु शर॒व्ये॒३॒॑यं चतु॑ष्पदी।  
-कृत्ये॒ऽमित्रे॑भ्यो भव॒ त्रिष॑न्धेः स॒ह सेन॑या ॥
+शितिपदी᳓ सं᳓ द्यतु शरव्ये᳙यं᳓ च᳓तुष्पदी ।  
+कृ᳓त्ये ऽमि᳓त्रेभ्यो भव त्रि᳓षन्धेः सह᳓ से᳓नया ॥
 </details>
 
 <details><summary>पदपाठः</summary>

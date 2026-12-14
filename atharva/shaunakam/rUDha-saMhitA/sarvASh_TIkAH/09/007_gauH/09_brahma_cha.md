@@ -17,9 +17,9 @@ his (two) hips, force his (two) thighs.
 Priestly rank and princely power are the hips, and strength is. the thigh.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ च क्ष॒त्रं च॒ श्रोणी॒ बल॑मू॒रू ॥
+ब्र᳓ह्म च क्षत्रं᳓ च श्रो᳓णी ब᳓लम् ऊरू᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

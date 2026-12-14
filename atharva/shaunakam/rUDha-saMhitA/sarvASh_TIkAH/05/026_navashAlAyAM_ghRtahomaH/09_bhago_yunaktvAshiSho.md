@@ -19,9 +19,9 @@ evidently reckons three pādas, of 11 + 7 + 8 syllables.
 Let Bhaga in this rite use prayers, foreknowing--All hail! for this use well-yoked coursers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भगो॑ युनक्त्वा॒शिषो॒ न्व१॒॑स्मा अ॒स्मिन्य॒ज्ञे प्र॑वि॒द्वान्यु॑नक्तु सु॒युजः॒ स्वाहा॑ ॥
+भ᳓गो युनक्त्वाशि᳓षो न्व् अ᳙स्मा᳓ अस्मि᳓न् यज्ञे᳓ प्रविद्वा᳓न् युनक्तु सुयु᳓जः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

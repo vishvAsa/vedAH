@@ -20,10 +20,10 @@ follows the process of measurement (Kāuś. 85. 17).
 The period I have measured--come to heaven. I would my life were long Not to be measured out again; a hundred autumns, not before.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अमा॑सि॒ मात्रां॒स्व᳡रगा॒मायु॑ष्मान्भूयासम्।  
-यथाप॑रं॒ न मासा॑तै श॒ते श॒रत्सु॑ नो पु॒रा ॥
+अ᳓मासि मा᳓त्रां स्व᳙र् अगाम् आ᳓युष्मान् भूयासम् ।  
+य᳓था᳓परं न᳓ मा᳓सातै शते᳓ शर᳓त्सु नो पुरा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

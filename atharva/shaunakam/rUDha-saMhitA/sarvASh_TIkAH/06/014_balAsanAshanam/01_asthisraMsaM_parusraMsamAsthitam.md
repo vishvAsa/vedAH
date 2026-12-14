@@ -32,10 +32,10 @@ them as occasioned by phlegm (*śleṣman*); *balāsa* he defines as
 Remove thou all Decline that lurks within the members and the joints, The firmly-settled heart-disease that racks the bones and rends the limbs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑स्थिस्रं॒सं प॑रुस्रं॒समास्थि॑तं हृदयाम॒यम्।  
-ब॒लासं॒ सर्वं॑ नाशयाङ्गे॒ष्ठा यश्च॒ पर्व॑सु ॥
+अस्थिस्रंसं᳓ परुस्रंस᳓म् आ᳓स्थितम् हृदयामय᳓म् ।  
+बला᳓सं स᳓र्वं नाशयाङ्गेष्ठा᳓ य᳓श् च प᳓र्वसु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

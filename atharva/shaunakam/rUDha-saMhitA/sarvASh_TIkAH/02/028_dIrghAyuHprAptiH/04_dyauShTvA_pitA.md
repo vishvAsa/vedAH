@@ -26,10 +26,10 @@ orderly, 11 + 11: 11 + 12. The accent-mark over *pṛ-* is gone.⌋
 Let Heaven thy father and let Earth thy mother, accordant, give thee death in course of nature, That thou mayst live on Aditi's bosom, guarded, a hundred winters, through thy respirations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यौष्ट्वा॑ पि॒ता पृ॑थि॒वी मा॒ता ज॒रामृ॑त्युं कृणुतां संविदा॒ने।  
-यथा॒ जीवा॒ अदि॑तेरु॒पस्थे॑ प्राणापा॒नाभ्यां॑ गुपि॒तः श॒तं हिमाः॑ ॥
+द्यौ᳓ष् ट्वा पिता᳓ पृथिवी᳓ माता᳓ जरा᳓मृत्युं कृणुतां संविदाने᳓ ।  
+य᳓था जी᳓वा अ᳓दितेर् उप᳓स्थे प्राणापाना᳓भ्यां गुपितः᳓ शतं᳓ हि᳓माः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

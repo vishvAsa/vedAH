@@ -29,10 +29,10 @@ suggestion about the Yatis, note to ii. 5. 3.⌋
 With this I overcome my foes as Indra overcame the wolves. Refute mine adversary's speech! Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तया॒हं शत्रू॑न्त्साक्ष॒ इन्द्रः॑ सालावृ॒काँ इ॑व।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+त᳓याहं᳓ श᳓त्रून्त् साक्षे इ᳓न्द्रः सालावृकाँ᳓ इव ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृण्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

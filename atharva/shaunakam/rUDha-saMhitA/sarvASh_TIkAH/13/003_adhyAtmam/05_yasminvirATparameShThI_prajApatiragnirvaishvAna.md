@@ -23,12 +23,12 @@ the seers' there. The verse, of very irregular meter (12 + 12: 15: 44 =
 In whom Viraj, Prajapati, Parameshthin, Agni Vaisvanara abide with Pankti, He who hath taken to himself the breathing of the Supreme, the vigour of the Highest, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॑न्वि॒राट्प॑रमे॒ष्ठी प्र॒जाप॑तिर॒ग्निर्वै॑श्वान॒रः स॒ह प॒ङ्क्त्या श्रि॒तः।  
-यः पर॑स्य प्रा॒णं प॑र॒मस्य॒ तेज॑ आद॒दे।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓स्मिन् विरा᳓ट् परमेष्ठी᳓ प्रजा᳓पतिर् अग्नि᳓र् वैश्वानरः᳓ सह᳓ पङ्क्त्या᳓ श्रितः᳓ ।  
+यः᳓ प᳓रस्य प्राणं᳓ परम᳓स्य ते᳓ज आददे᳓ ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

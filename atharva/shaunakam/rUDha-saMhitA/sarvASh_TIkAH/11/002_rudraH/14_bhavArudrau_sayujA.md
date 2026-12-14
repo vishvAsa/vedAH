@@ -21,10 +21,10 @@ which is doubtless correct.
 Accordant and allies, Bhava and Rudra, with mighty strength ye go to deeds of valour. Wherever they may be, we pay them homage.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॑वारु॒द्रौ स॒युजा॑ संविदा॒नावु॒भावु॒ग्रौ च॑रतो वी॒र्या᳡य।  
-ताभ्यां॒ नमो॑ यत॒मस्यां॑ दि॒शी॒३॒॑तः ॥
+भवारुद्रौ᳓ सयु᳓जा संविदाना᳓व् उभा᳓व् उग्रौ᳓ चरतो वीर्या᳙य ।  
+त᳓भ्यां न᳓मो यतम᳓स्याम् दिशी᳓तः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

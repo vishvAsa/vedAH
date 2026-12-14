@@ -21,10 +21,10 @@ ground of antithesis.
 Fain would I be the lord of herds of cattle: may he who rules o'er riches send me riches! May the Udumbara Amulet vouchsafe possessions unto me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं प॑शू॒नाम॑धि॒पा असा॑नि॒ मयि॑ पु॒ष्टं पु॑ष्ट॒पति॑र्दधातु।  
-मह्य॒मौदु॑म्बरो म॒णिर्द्रवि॑णानि॒ नि य॑च्छतु ॥
+अहं᳓ पशूना᳓म् अधिपा᳓ अ᳓सानि म᳓यि पुष्टं᳓ पुष्टप᳓तिर् दधातु ।  
+म᳓ह्यम् औ᳓दुम्बरो मणि᳓र् द्र᳓विणानि नि᳓ यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

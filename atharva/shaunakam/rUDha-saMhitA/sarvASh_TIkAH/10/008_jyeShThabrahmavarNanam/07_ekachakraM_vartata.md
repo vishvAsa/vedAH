@@ -20,10 +20,10 @@ not here. The sun is evidently meant, with half his course lost to view.
 Up, eastward downward in the west, 'it rolleth, with countless elements, one-wheeled, single-fellied. With half it hath begotten all creation. Where hath the other half become unnoticed?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑चक्रं वर्तत॒ एक॑नेमि स॒हस्रा॑क्षरं॒ प्र पु॒रो नि प॑श्चा।  
-अ॒र्धेन॒ विश्वं॒ भुव॑नं ज॒जान॒ यद॑स्या॒र्धं क्व१॒॑ तद्ब॑भूव ॥
+ए᳓कचक्रं वर्तत ए᳓कनेमि सह᳓स्राक्षरं प्र᳓ पुरो᳓ नि᳓ पश्चा ।  
+अर्धे᳓न वि᳓श्वं भु᳓वनं जजा᳓न य᳓द् अस्यार्धं᳓ क्व᳙१ त᳓द् बभूव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ which is made also by Roth and Muir. The pāda is corrupt in Pāipp.
 Many reproaches, Varuna, dost thou utter against the misers. who revoke their presents. Be not thou added to that crowd of niggards: let not men call thee an illiberal giver.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं ह्य१॒॑ङ्ग व॑रुण॒ ब्रवी॑षि॒ पुन॑र्मघेष्वव॒द्यानि॒ भूरि॑।  
-मो षु प॒णीँर॑भ्ये॒३॒॑ताव॑तो भू॒न्मा त्वा॑ वोचन्नरा॒धसं॒ जना॑सः ॥
+त्वं᳓ ह्य् अ᳙ङ्ग᳓ वरुण ब्र᳓वीषि पु᳓नर्मघेष्व् अवद्या᳓नि भू᳓रि ।  
+मो᳓ षु᳓ पणीँ᳓र् अभ्य् एता᳓वतो भून् मा᳓ त्वा वोचन्न् अराध᳓सं ज᳓नासः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

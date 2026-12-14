@@ -26,10 +26,10 @@ syllables, and counts 46 syllables in all; the natural number is 45 (12
 This, even this is his true form: the man uniteth him therewith. Food, greatness, strength he bringeth him who giveth the Goat Panchaudana illumed with guerdon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमि॑दमे॒वास्य॑ रू॒पं भ॑वति॒ तेनै॑नं॒ सं ग॑मयति।  
-इषं॒ मह॒ ऊर्ज॑मस्मै दुहे॒ यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+इद᳓मिदम् एवा᳓स्य रूपं᳓ भवति ते᳓नैनं सं᳓ गमयति ।  
+इ᳓षं म᳓ह ऊ᳓र्जम् अस्मै दुहे यो᳙३ ऽजं᳓ प᳓ञ्चौदनम् द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

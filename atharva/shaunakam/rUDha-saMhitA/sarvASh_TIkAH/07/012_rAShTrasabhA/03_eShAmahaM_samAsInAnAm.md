@@ -18,10 +18,10 @@ Indra, possessor of the fortune (*bhagín*).
 Of these men seated here I make the splendour and the lore mine own. Indra, make me conspicuous in all this gathered company.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षाम॒हं स॒मासी॑नानां॒ वर्चो॑ वि॒ज्ञान॒मा द॑दे।  
-अ॒स्याः सर्व॑स्याः सं॒सदो॒ मामि॑न्द्र भ॒गिनं॑ कृणु ॥
+एषा᳓म् अहं᳓ समा᳓सीनानां व᳓र्चो विज्ञा᳓नम् आ᳓ ददे ।  
+अस्याः᳓ स᳓र्वस्याः संस᳓दो मा᳓म् इन्द्र भगि᳓नं कृणु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

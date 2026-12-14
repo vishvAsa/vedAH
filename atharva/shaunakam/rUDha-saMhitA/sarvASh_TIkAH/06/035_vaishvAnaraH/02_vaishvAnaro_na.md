@@ -27,10 +27,10 @@ he come.'
 Vaisvanara with friendly thoughts hath come to this our sacrifice, Agni who saves from woe, to lauds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रो न॒ आग॑मदि॒मं य॒ज्ञं स॒जूरुप॑।  
-अ॒ग्निरु॒क्थेष्वंह॑सु ॥
+वैश्वानरो᳓ न आ᳓गमद् इमं᳓ यज्ञं᳓ सजू᳓र् उ᳓प ।  
+अग्नि᳓र् उक्थे᳓ष्व् अं᳓हसु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

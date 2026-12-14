@@ -19,9 +19,9 @@ takes *drúh* here and at ii. 10 as a female fiend.⌋
 Wishes for boons that will not come, thoughts of poverty, the snares of the Druh who never releases.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अना॑गमिष्यतो॒वरा॒नवि॑त्तेः संक॒ल्पानमु॑च्या द्रु॒हः पाशा॑न् ॥
+अ᳓नागमिष्यतो व᳓रान् अ᳓वित्तेः संकल्पा᳓न् अ᳓मुच्या द्रुहः᳓ पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

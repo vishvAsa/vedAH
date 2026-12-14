@@ -24,10 +24,10 @@ tṛtīye nāke adhi vikramasva*.
 Wash from his feet all trace of evil-doing: foreknowing, with cleansed hooves let him go upward. Gazing on many a spot, crossing the darkness, let the Goat mount to the third heaven above us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र प॒दोऽव॑ नेनिग्धि॒ दुश्च॑रितं॒ यच्च॒चार॑ शु॒द्धैः श॒फैरा क्र॑मतां प्रजा॒नन्।  
-ती॒र्त्वा तमां॑सि बहु॒धा वि॒पश्य॑न्न॒जो नाक॒मा क्र॑मतां तृ॒तीय॑म् ॥
+प्र᳓ पदो᳓ ऽव नेनिग्धि दु᳓श्चरितं य᳓च् चचा᳓र शुद्धैः᳓ शफै᳓र् आ᳓ क्रमतां प्रजान᳓न् ।  
+तीर्त्वा᳓ त᳓मांसि बहुधा᳓ विप᳓श्यन्न् अजो᳓ ना᳓कम् आ᳓ क्रमतां तृती᳓यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

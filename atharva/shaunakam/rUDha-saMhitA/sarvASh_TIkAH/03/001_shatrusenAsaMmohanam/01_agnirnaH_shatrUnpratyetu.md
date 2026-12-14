@@ -23,10 +23,10 @@ lacks a syllable, unless we allow ourselves to resolve *sé-na-ām.*
 Let the wise Agni go against our foemen, burning against ill-will and imprecation Let him bewilder our opponents' army, Let Jatavedas smite and make them handless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्नः॒ शत्रू॒न्प्रत्ये॑तु वि॒द्वान्प्र॑ति॒दह॑न्न॒भिश॑स्ति॒मरा॑तिम्।  
-स सेनां॑ मोहयतु॒ परे॑षां॒ निर्ह॑स्तांश्च कृणवज्जा॒तवे॑दाः ॥
+अग्नि᳓र् नः श᳓त्रून् प्र᳓त्य् एतु विद्वा᳓न् प्रतिद᳓हन्न् अभि᳓शस्तिम् अ᳓रातिम् ।  
+स᳓ से᳓नां मोहयतु प᳓रेषां नि᳓र्हस्तांश् च कृणवज् जात᳓वेदाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

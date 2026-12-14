@@ -25,10 +25,10 @@ value was *-viṇam*, and this the translation assumes.
 I with celestial prayer appoint thee, Agni, maintainer of this man in princely powers. Here brightly shine for us with wealth: declare thou to Gods this favoured giver of oblations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै क्ष॒त्राणि॑ धा॒रय॑न्तमग्ने यु॒नज्मि॑ त्वा॒ ब्रह्म॑णा॒ दैव्ये॑न।  
-दी॑दि॒ह्य१॒॑स्मभ्यं॒ द्रवि॑णे॒ह भ॒द्रं प्रेमं वो॑चो हवि॒र्दां दे॒वता॑सु ॥
+अस्मै᳓ क्षत्रा᳓णि धार᳓यन्तम् अग्ने युन᳓ज्मि त्वा ब्र᳓ह्मणा दै᳓व्येन ।  
+दीदिह्य् अ᳙स्म᳓भ्यं द्र᳓विणेह᳓ भद्रं᳓ प्रे᳓मं᳓ वोचो हविर्दा᳓म् देव᳓तासु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

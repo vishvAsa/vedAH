@@ -21,9 +21,9 @@ prāptavyatveno ’cyamānaḥ*.
 The sacrificial word, all worlds are to be won with Odana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओ॑द॒नेन॑ यज्ञव॒चः सर्वे॑ लो॒काः स॑मा॒प्याः᳡ ॥
+ओदने᳓न यज्ञवचः᳓ स᳓र्वे लोकाः᳓ समाप्याः᳙ ।
 </details>
 
 <details><summary>पदपाठः</summary>

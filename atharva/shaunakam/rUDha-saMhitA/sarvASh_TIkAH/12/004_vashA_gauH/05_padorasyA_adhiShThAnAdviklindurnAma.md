@@ -26,10 +26,10 @@ vikulaṁ dvin nāma*.
 The malady Viklindu springs on him from ground whereon she stands, And suddenly, from fell disease, perish the men on whom she sniffs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒दोर॑स्या अधि॒ष्ठाना॑द्वि॒क्लिन्दु॒र्नाम॑ विन्दति।  
-अ॑नाम॒नात्सं शी॑र्यन्ते॒ या मुखे॑नोप॒जिघ्र॑ति ॥
+पदो᳓र् अस्या अधिष्ठा᳓नाद् विक्लि᳓न्दुर् ना᳓म विन्दति ।  
+अनामना᳓त् सं᳓ शीर्यन्ते या᳓ मु᳓खेनोपजि᳓घ्रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -27,9 +27,9 @@ anuṣṭubh; 15. āsurī gāyatrī; 17. sāmnī bṛhatī.*\]
 She mounted up, she entered Consultation. Whoso knows this is fit to be consulted, and to his consultation come the people.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञर्तो॑ दक्षि॒णीयो॒ वास॑तेयो भवति॒ य ए॒वं वेद॑ ॥
+यज्ञ᳓र्तो दक्षिणी᳓यो वा᳓सतेयो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -54,10 +54,10 @@ The waters are divine; the waters were indeed clarified butter; the waters bear 
 sharp is the sap of those that blend with sweetness, coming readily; may it come to me with breath and splendor!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॑ भ॒द्रा घृ॒तमिदाप॑ आसन्न॒ग्नीषोमौ॑ बिभ्र॒त्याप॒ इत्ताः।  
-ती॒व्रो रसो॑ मधु॒पृचा॑मरंग॒म आ मा॑ प्रा॒णेन॑ स॒ह वर्च॑सा गमेत् ॥
+आ᳓पो भद्रा᳓ घृत᳓म् इ᳓द् आ᳓प आसन्न् अग्नी᳓षो᳓मौ बिभ्रत्य् आ᳓प इ᳓त् ताः᳓ ।  
+तीव्रो᳓ र᳓सो मधुपृ᳓चाम् अरंगम᳓ आ᳓ मा प्राणे᳓न सह᳓ व᳓र्चसा गमेत् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

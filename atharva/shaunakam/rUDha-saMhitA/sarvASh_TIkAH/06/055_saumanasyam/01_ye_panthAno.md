@@ -26,10 +26,10 @@ Both this verse and vs. 3 are incomplete as *jagatī*.
 Of all the many God-frequented pathways that traverse realms between the earth and heaven, Consign me, all ye Gods to that which leadeth to perfect and inviolable safety.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पन्था॑नो ब॒हवो॑ देव॒याना॑ अन्त॒रा द्यावा॑पृथि॒वी सं॒चर॑न्ति।  
-तेषा॒मज्या॑निं यत॒मो वहा॑ति॒ तस्मै॑ मा देवाः॒ परि॑ धत्ते॒ह सर्वे॑ ॥
+ये᳓ प᳓न्थानो बह᳓वो देवया᳓ना अन्तरा᳓ द्या᳓वापृथिवी᳓ संच᳓रन्ति ।  
+ते᳓षाम् अ᳓ज्यानिं यतमो᳓ व᳓हाति त᳓स्मै मा देवाः प᳓रि दत्तेह᳓ स᳓र्वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

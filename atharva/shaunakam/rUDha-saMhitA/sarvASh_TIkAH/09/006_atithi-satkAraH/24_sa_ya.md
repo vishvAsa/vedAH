@@ -27,9 +27,9 @@ both requiring 34 syllables (which implies restoration of *‘nnam* to
 He who hath this knowledge should not eat hating, should not eat the food of one who hates him, nor of one who is doubt- ful, nor of one who is undecided.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वान्न द्वि॒षन्न॑श्नीया॒न्न द्वि॑ष॒तोऽन्न॑मश्नीया॒न्न मी॑मांसि॒तस्य॒ न मी॑मां॒समा॑नस्य ॥
+स᳓ य᳓ एवं᳓ विद्वा᳓न् न᳓ द्विष᳓न्न् अश्नीयान् न᳓ द्विषतो᳓ ऽन्नम् अश्नीयान् न᳓ मीमांसित᳓स्य न᳓ मीमांस᳓मानस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -16,9 +16,9 @@ title = "११ यदहरहरभिगच्छामि तस्माद
 Whether I meet with it day by day, from that do I bribe him away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदह॑रहरभि॒गच्छा॑मि॒ तस्मा॑देन॒मव॑ दये ॥
+य᳓द् अ᳓हरहर् अभिग᳓छामि त᳓स्माद् एनम् अ᳓व दये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

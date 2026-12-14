@@ -28,10 +28,10 @@ the vs., *Ved. Stud.* ii. 61. Aufrecht, KZ. xxxiv. 459, sees here a root
 That which is hateful to mine eye and spirit, that harasses and robs me of enjoyment, The evil dream I loose upon my foemen. May I rend him when I have lauded Kama.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मे॒ मन॑सो॒ न प्रि॒यं न चक्षु॑षो॒ यन्मे॒ बभ॑स्ति॒ नाभि॒नन्द॑ति।  
-तद्दुः॒ष्वप्न्यं॒ प्रति॑ मुञ्चामि स॒पत्ने॒ कामं॑ स्तु॒त्वोद॒हं भि॑देयम् ॥
+य᳓न् मे म᳓नसो न᳓ प्रियं᳓ च᳓क्षुषो य᳓न् मे ब᳓भस्ति ना᳓भिन᳓न्दति ।  
+त᳓द् दुष्व᳓प्न्यं प्र᳓ति मुञ्चामि सप᳓त्ने का᳓मं स्तुत्वो᳓द् अहं᳓ भिदेयम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

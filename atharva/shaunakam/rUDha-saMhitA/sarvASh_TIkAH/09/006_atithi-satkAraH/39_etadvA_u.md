@@ -27,9 +27,9 @@ wanting in Ppp. The so-called *gāyatrī* is to be thus divided: 7 + 11 +
 Now the sweetest portion, the produce of the cow, milk, or flesh, that verily he should not eat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्वा उ॒ स्वादी॑यो॒ यद॑धिग॒वं क्षी॒रं वा मां॒सं वा तदे॒व नाश्नी॑यात् ॥
+एत᳓द् वा᳓ उ स्वा᳓दीयो य᳓द् अधिगवं᳓ क्षीरं᳓ वा᳓ मांसं᳓ वा᳓ त᳓द् एव᳓ ना᳓श्नीयात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

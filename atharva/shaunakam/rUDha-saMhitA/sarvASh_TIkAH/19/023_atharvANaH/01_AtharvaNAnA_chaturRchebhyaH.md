@@ -16,9 +16,9 @@ title = "०१ आथर्वणाना चतुरृचेभ्यः"
 Hail to the four-verse strophes of the Atharvanas!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑थर्व॒णाना॑ चतुरृ॒चेभ्यः॒ स्वाहा॑ ॥
+आथर्वणा᳓नां चतुरृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -16,9 +16,9 @@ title = "२३ स य"
 He who may know the magnitude of the Odana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ओ॑द॒नस्य॑ महि॒मानं॑ वि॒द्यात् ॥
+तं᳓ त्वौदन᳓स्य महिमा᳓नं विद्या᳓त् ।
 </details>
 
 <details><summary>पदपाठः</summary>

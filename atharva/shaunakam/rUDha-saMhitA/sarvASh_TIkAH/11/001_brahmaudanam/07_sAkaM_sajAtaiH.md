@@ -22,10 +22,10 @@ explains *ud ubja* as *ud gamaya unnataśiraskāṁ kuru*. Ppp. reads
 Increase with kinsmen and with all abundance: to mighty strength and power lift up this woman. Erect, rise upward to the sky's high station, rise to the lofty world which men call Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा॒कं स॑जा॒तैः पय॑सा स॒हैध्युदु॑ब्जैनां मह॒ते वी॒र्या᳡य।  
-ऊ॒र्ध्वो नाक॒स्याधि॑ रोह वि॒ष्टपं॑ स्व॒र्गो लो॒क इति॒ यं वद॑न्ति ॥
+साकं᳓ सजातैः᳓ प᳓यसा सहै᳓ध्य् उ᳓द् उब्जैनां महते᳓ वीर्या᳙य ।  
+ऊर्ध्वो᳓ ना᳓कस्या᳓धि रोह विष्ट᳓पं स्वर्गो᳓ लोक᳓ इ᳓ति यं᳓ व᳓दन्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

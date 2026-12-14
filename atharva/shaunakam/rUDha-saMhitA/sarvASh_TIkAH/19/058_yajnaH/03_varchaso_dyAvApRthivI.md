@@ -40,10 +40,10 @@ qualify. The verse counts (16 + 14: 16 + 14 = 60) as a full
 The earth and heaven have come to be two gatherers up of vigo- rous might. So let us gather vigour up and closely follow after Earth. With glory come the cows and stand beside the master of the herd. Let us when we have gathered fame and glory closely follow Earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्च॑सो द्यावापृथि॒वी सं॒ग्रह॑णी बभू॒वथु॒र्वर्चो॑ गृहीत्वा पृथि॒वीमनु॒ सं च॑रेम।  
-य॒शसं॒ गावो॒ गोप॑ति॒मुप॑ तिष्ठन्त्याय॒तीर्यशो॑ गृही॒त्वा पृ॑थि॒वीमनु॒ सं च॑रेम ॥
+व᳓र्चसो द्यावापृथिवी᳓ संग्र᳓हणी बभूव᳓थुर् व᳓र्चो गृहीत्वा पृथिवी᳓म् अ᳓नु सं᳓ चरेम ।  
+यश᳓सम् गा᳓वो गो᳓पतिम् उ᳓प तिष्ठन्त्य् आयती᳓र् य᳓शो गृहीत्वा᳓ पृथिवी᳓म् अ᳓नु सं᳓ चरेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

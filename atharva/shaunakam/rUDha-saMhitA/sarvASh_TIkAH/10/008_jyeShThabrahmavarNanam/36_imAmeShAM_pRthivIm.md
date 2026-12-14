@@ -20,10 +20,10 @@ for *eke* of our **d**.⌋
 One God inhabiteth the earth we live on; another hath encom- passed air's mid-region. One, the Supporter, takes the heaven and bears it: some keep- ing watch guard all the quarters safely.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मामे॑षां पृथि॒वीं वस्त॒ एको॒ऽन्तरि॑क्षं॒ पर्येको॑ बभूव।  
-दिव॑मेषां ददते॒ यो वि॑ध॒र्ता विश्वा॒ आशाः॒ प्रति॑ रक्ष॒न्त्येके॑ ॥
+इमा᳓म् एषां पृथिवीं᳓ व᳓स्त ए᳓को ऽन्त᳓रिक्षं प᳓र्य् ए᳓को बभूव ।  
+दि᳓वम् एषां ददते यो᳓ विधर्ता᳓ वि᳓श्वा आ᳓शाः प्र᳓ति रक्षन्त्य् ए᳓के ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,11 +18,11 @@ The meter is the same as that of vs. 20.
 He who, as soon as born, laid broad earth open, and set the ocean in the air's mid-region, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि य और्णो॑त्पृथि॒वीं जाय॑मान॒ आ स॑मु॒द्रमद॑धाद॒न्तरि॑क्षे।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+वि᳓ य᳓ औ᳓र्णोत् पृथिवीं᳓ जा᳓यमान आ᳓ समुद्र᳓म् अ᳓दधात् अन्त᳓रिक्षे ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

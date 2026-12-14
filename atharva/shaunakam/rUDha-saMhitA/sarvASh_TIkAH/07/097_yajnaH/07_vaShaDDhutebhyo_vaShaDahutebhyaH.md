@@ -20,10 +20,10 @@ VS. viii. 21 et al., TS. i. 4. 44³ et al., MS. i. 3. 38. Ppp. reads
 Vashat to paid and yet unpaid oblations! Ye Gods who know the way, find and pursue it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वष॑ड्ढु॒तेभ्यो॒ वष॒डहु॑तेभ्यः।  
-देवा॑ गातुविदो गा॒तुं वि॒त्त्वा गा॒तुमि॑त ॥
+व᳓षड् धुते᳓भ्यो व᳓षड् अ᳓हुतेभ्यः ।  
+दे᳓वा गातुविदो गातुं᳓ वित्त्वा᳓ गातु᳓म् इत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

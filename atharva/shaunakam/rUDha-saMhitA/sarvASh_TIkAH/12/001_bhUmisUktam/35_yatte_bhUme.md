@@ -24,10 +24,10 @@ similarly at 137. 12.
 Let what I dig from thee, O Earth, rapidly spring and grow again. O Purifier, let me not pierce through thy vitals or thy heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ भूमे वि॒खना॑मि क्षि॒प्रं तदपि॑ रोहतु।  
-मा ते॒ मर्म॑ विमृग्वरि॒ मा ते॒ हृद॑यमर्पिपम् ॥
+य᳓त् ते भूमे विख᳓नामि क्षिप्रं᳓ त᳓द् अ᳓पि रोहतु ।  
+मा᳓ ते म᳓र्म विमृग्वरि मा᳓ ते हृ᳓दयम् अर्पिपम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

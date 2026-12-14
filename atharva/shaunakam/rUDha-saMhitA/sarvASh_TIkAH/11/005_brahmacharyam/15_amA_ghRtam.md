@@ -26,10 +26,10 @@ Ludwig understands *mitrás* as signifying the god Mitra.
 Varuna, made a Master, takes at home the butter to himself. Whatever with Prajapati he sought, the Brahmachari gave like Mitra from his loftiest soul.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मा घृ॒तं कृ॑णुते॒ केव॑लमाचा॒र्यो᳡ भू॒त्वा वरु॑णो॒ यद्य॒दैच्छ॑त्प्र॒जाप॑तौ।  
-तद्ब्र॑ह्मचा॒री प्राय॑च्छ॒त्स्वान्मि॒त्रो अध्या॒त्मनः॑ ॥
+अमा᳓ घृतं᳓ कृणुते के᳓वलम् आचार्यो᳙ भूत्वा᳓ व᳓रुणो य᳓द्यद् ऐ᳓छत् प्रजा᳓पतौ ।  
+त᳓द् ब्रह्मचारी᳓ प्रा᳓यछत् स्वा᳓न् मित्रो᳓ अ᳓ध्य् आत्म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

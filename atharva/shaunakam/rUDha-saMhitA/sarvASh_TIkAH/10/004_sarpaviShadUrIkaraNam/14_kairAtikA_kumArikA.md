@@ -17,10 +17,10 @@ with golden shovels, upon the ridges (*sā́nu*) of the mountains.
 The young maid of Kirata race, a little damsel, digs the drug, Digs it with shovels wrought of gold on the high ridges of the hills.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कै॑राति॒का कु॑मारि॒का स॒का खन॑ति भेष॒जम्।  
-हि॑र॒ण्ययी॑भि॒रभ्रि॑भिर्गिरी॒णामुप॒ सानु॑षु ॥
+कैरातिका᳓ कुमारिका᳓ सका᳓ ख᳓नति भेषज᳓म् ।  
+हिरण्य᳓यीभिर् अ᳓भ्रिभिर् गिरीना᳓म् उ᳓प सा᳓नुषु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

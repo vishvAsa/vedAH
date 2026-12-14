@@ -16,9 +16,9 @@ title = "७८ स्वधापितृभ्यः पृथिविषद
 Hail to the Fathers who inhabit earth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒धापि॒तृभ्यः॑ पृथिवि॒षद्भ्यः॑ ॥
+स्वधा᳓ पितृ᳓भ्यः पृथिविष᳓द्भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

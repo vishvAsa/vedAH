@@ -38,11 +38,11 @@ in **C**.⌋
 Who follow in their course the rays of Surya, or as a particle of light attend him. Whose leader from afar, with store of riches, compasses quickly all the worlds and guards them. Pleased, may he come to this our burnt oblation, together with the Air, enriched with treasure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॑स्य र॒श्मीननु॒ याः स॒ञ्चर॑न्ति॒ मरी॑चीर्वा॒ या अ॑नुस॒ञ्चर॑न्ति।  
-यासा॑मृष॒भो दू॑र॒तो वा॒जिनी॑वान्त्स॒द्यः सर्वा॑न्लो॒कान्प॒र्येति॒ रक्ष॑न्।  
-स न॒ ऐतु॒ होम॑मि॒मं जु॑षाणो॑३ऽन्तरि॑क्षेण स॒ह वा॒जिनी॑वान् ॥
+सू᳓र्यस्य रश्मी᳓न् अ᳓नु याः᳓ सञ्च᳓रन्ति म᳓रीचीर् वा या᳓ अनुसञ्च᳓रन्ति ।  
+या᳓साम् ऋषभो᳓ दूरतो᳓ वाजि᳓नीवान्त् सद्यः᳓ स᳓र्वान् लोका᳓न् पर्ये᳓ति र᳓क्षन् ।  
+स᳓ न ऐ᳓तु हो᳓मम् इमं᳓ जुसाणो᳙३ ऽन्त᳓रिक्षेण सह᳓ वाजि᳓नीवान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

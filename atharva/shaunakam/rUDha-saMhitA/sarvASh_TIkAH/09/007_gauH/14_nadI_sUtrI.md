@@ -19,9 +19,9 @@ Ppp. prefixes *samudro vastir*, and puts *varṣasya patayas stanās* after
 The river is the womb, the Lords of the Rain are the breasts,. the thunder is the udder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒दी सू॒त्री व॒र्षस्य॒ पत॑य॒ स्तना॑ स्तनयि॒त्नुरूधः॑ ॥
+नदी᳓ सूत्री᳓ वर्ष᳓स्य प᳓तय स्त᳓ना स्तनयित्नु᳓र् ऊ᳓धः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

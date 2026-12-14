@@ -20,10 +20,10 @@ Ppp. combines at the end *kutā ”bharat*. The comm. appears again to read
 Whence, from what region did he bring the hair, the sinews, and the bones, Marrow and limbs, and joints, and flesh? Who was the bringer, and from whence?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कुतः॒ केशा॒न्कुतः॒ स्नाव॒ कुतो॒ अस्थी॒न्याभ॑रत्।  
-अङ्गा॒ पर्वा॑णि म॒ज्जानं॒ को मां॒सं कुत॒ आभ॑रत् ॥
+कु᳓तः के᳓शान् कु᳓तः स्ना᳓व कु᳓तो अ᳓स्थीन्य् आ᳓भरत् ।  
+अ᳓ङ्गा प᳓र्वाणि मज्जा᳓नं को᳓ मांसं᳓ कु᳓त आ᳓भरत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ the emergence of the bride from the bath (with vs. 35, above).
 As vigorous Sindhu won himself imperial lordship of the streams, So be imperial queen when thou hast come within thy husband's home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒सिन्धु॑र्न॒दीनां॒ साम्रा॑ज्यं सुषु॒वे वृषा॑।  
-ए॒वा त्वं॑ स॒म्राज्ञ्ये॑धि॒पत्यु॒रस्तं॑ प॒रेत्य॑ ॥
+य᳓था सि᳓न्धुर् नदी᳓नां सा᳓म्राज्यं सुषुवे᳓ वृ᳓षा ।  
+एवा᳓ त्वं सम्रा᳓ज्ञ्य् एधि प᳓त्युर् अ᳓स्तं परे᳓त्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

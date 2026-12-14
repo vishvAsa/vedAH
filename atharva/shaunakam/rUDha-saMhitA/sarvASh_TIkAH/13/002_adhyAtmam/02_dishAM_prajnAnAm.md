@@ -24,10 +24,10 @@ prajñā́nīḥ*. Ppp. reads *prajñānaṁ svadayanto arc-*; and it combines i
 Let us laud him, the whole world's Herdsman, Surya, who with his rays illumines all the regions, Mark of the quarters, brightening them with lustre, swift, mighty-pinioned, flying in the ocean.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒शां प्र॒ज्ञानां॑ स्व॒रय॑न्तम॒र्चिषा॑ सुप॒क्षमा॒शुं प॒तय॑न्तमर्ण॒वे।  
-स्तवा॑म॒ सूर्यं॒ भुव॑नस्य गो॒पां यो र॒श्मिभि॒र्दिश॑ आ॒भाति॒ सर्वाः॑ ॥
+दिशां᳓ प्रज्ञा᳓नां स्वर᳓यन्तम् अर्चि᳓षा सुपक्ष᳓म् आशुं᳓ पत᳓यन्तम् अर्णवे᳓ ।  
+स्त᳓वाम सू᳓र्यं भु᳓वनस्य गोपां᳓ यो᳓ रश्मि᳓भिर् दि᳓श आभा᳓ति स᳓र्वाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

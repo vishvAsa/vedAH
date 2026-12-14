@@ -20,10 +20,10 @@ this tense occurs a couple of times in other texts also.
 May he, may Bhava from all sides avoid us, avoid us even as fire avoids the waters. Let him not threaten us. To him be homage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स नो॑ भ॒वः परि॑ वृणक्तु वि॒श्वत॒ आप॑ इवा॒ग्निः परि॑ वृणक्तु नो भ॒वः।  
-मा नो॒ऽभि मां॑स्त॒ नमो॑ अस्त्वस्मै ॥
+स᳓ नो भवः᳓ प᳓रि वृणक्तु विश्व᳓त आ᳓प इवाग्निः᳓ प᳓रि वृणक्तु नो भवः᳓ ।  
+मा᳓ नो ऽभि᳓ मांस्त न᳓मो अस्त्व् अस्मै ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

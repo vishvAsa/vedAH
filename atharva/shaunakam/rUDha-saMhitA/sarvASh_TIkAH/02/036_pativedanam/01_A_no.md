@@ -29,10 +29,9 @@ accented *júṣṭā*. In **d** he reads *ūṣam*, and declares it to signify
 To please us may the suitor come, O Agni, seeking this maid and bringing us good fortune. Approved by wooers, lovely in assemblies, may she be soon made happy with a husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ नो॑ अग्ने सुम॒तिं सं॑भ॒लो ग॑मेदि॒मां कु॑मा॒रीं स॒ह नो॒ भगे॑न।  
-जु॒ष्टा व॒रेषु॒ सम॑नेषु व॒ल्गुरो॒षं पत्या॒ सौभ॑गमस्त्व॒स्यै ॥
+आ᳓ नो अग्ने सुमतिं᳓ संभलो᳓ गमेद् इमां᳓ कुमारीं᳓ सह᳓ नो भ᳓गेन । जुष्टा᳓ वरे᳓षु स᳓मनेषु वल्गु᳓र् ओषं᳓ प᳓त्या सौ᳓भगम् अस्तु अस्यै᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

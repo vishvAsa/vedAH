@@ -28,10 +28,10 @@ of it the comm. has *durhatān*.
 Those who enrage me with their prate, as flies torment an elephant, I deem unhappy creatures, like small insects troublesome to man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये मा॑ क्रो॒धय॑न्ति लपि॒ता ह॒स्तिनं॑ म॒शका॑ इव।  
-तान॒हं म॑न्ये॒ दुर्हि॑ता॒ञ्जने॒ अल्प॑शयूनिव ॥
+ये᳓ मा क्रोध᳓यन्ति लपिता᳓ हस्ति᳓नं मश᳓का इव ।  
+ता᳓न् अहं᳓ मन्ये दु᳓र्हितान् ज᳓ने अ᳓ल्पशयून् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

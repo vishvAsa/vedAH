@@ -18,10 +18,10 @@ water.
 The share of water which the Gods have destined to be thine, is that, Oppressor of the priest! wherewith men lave the corpse and wet the beard.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ मृ॒तं स्न॒पय॑न्ति॒ श्मश्रू॑णि॒ येनो॒न्दते॑।  
-तं वै ब्र॑ह्मज्य ते दे॒वा अ॒पां भा॒गम॑धारयन् ॥
+ये᳓न मृतं᳓ स्नप᳓यन्ति श्म᳓श्रूणि ये᳓नोन्द᳓ते ।  
+तं᳓ वै᳓ ब्रह्मज्य ते देवा᳓ अपां᳓ भाग᳓म् अधारयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

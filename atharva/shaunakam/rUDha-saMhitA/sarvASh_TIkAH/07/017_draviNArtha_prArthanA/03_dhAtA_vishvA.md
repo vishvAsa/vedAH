@@ -26,10 +26,10 @@ conjecture made at the former occurrence of this pāda at iii. 22. 1
 To him may Dhatar grant all kinds of blessings who, craving children, serves him in his dwelling. Him may the Gods invest with life eternal, yea, all the Gods and Aditi accordant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता विश्वा॒ वार्या॑ दधातु प्र॒जाका॑माय दा॒शुषे॑ दुरो॒णे।  
-तस्मै॑ दे॒वा अ॒मृतं॒ सं व्य॑यन्तु॒ विश्वे॑ दे॒वा अदि॑तिः स॒जोषाः॑ ॥
+धाता᳓ वि᳓श्वा वा᳓र्या दधातु प्रजा᳓कामाय दाशु᳓षे दुरोणे᳓ ।  
+त᳓स्मै देवा᳓ अमृ᳓तं सं᳓ व्ययन्तु वि᳓श्वे देवा᳓ अ᳓दितिः सजो᳓षाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

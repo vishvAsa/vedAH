@@ -15,9 +15,9 @@ father and the grandfather.
 Prajapati and Parameshthin and the Father and the Great Father followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं प्र॒जाप॑तिश्चपरमे॒ष्ठी च॑ पि॒ता च॑ पिताम॒हश्चा॑नु॒व्य᳡चलन् ॥
+तं᳓ प्रजा᳓पतिश् च परमेष्ठी᳓ च पिता᳓ च पितामह᳓श् चानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

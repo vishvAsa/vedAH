@@ -53,10 +53,10 @@ One god stood by when you came flowing;
 'The great ones have breathed upward (ud āniṣuḥ)!' [he cried]; therefore it is called water (udaka).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एको॑ वो दे॒वोऽप्य॑तिष्ठ॒त्स्यन्द॑माना यथाव॒शम्।  
-उदा॑निषुर्म॒हीरिति॒ तस्मा॑दुद॒कमु॑च्यते ॥
+ए᳓कः वो देवो᳓ ऽप्य् अतिष्ठत् स्य᳓न्दमाना यथावश᳓म् ।  
+उ᳓द् आनिषुर् मही᳓र् इ᳓ति त᳓स्माद् उदक᳓म् उच्यते ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

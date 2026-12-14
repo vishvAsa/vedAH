@@ -20,10 +20,10 @@ Compare the verse 48. 2, above ⌊and MB. i. 5. 15, there cited⌋.
 Do thou entrust us to the Dawn, all of us free from sin, O Night. May Dawn deliver us to Day, and Day to thee, O glorious One.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒षसे॑ नः॒ परि॑ देहि॒ सर्वा॑न्रात्र्यना॒गसः॑।  
-उ॒षा नो॒ अह्ने॒ आ भ॑जा॒दह॒स्तुभ्यं॑ विभावरि ॥
+उष᳓से नः प᳓रि देहि स᳓र्वान् रात्र्य् अनाग᳓सः ।  
+उषा᳓ नो अ᳓ह्ने आ᳓ भजाद् अ᳓हस् तु᳓भ्यं विभावरि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -14,10 +14,10 @@ title = "०४ येना श्रवस्यवश्चरथ"
 Ye who move active in your strength like Gods with Asuras' magic powers, Even as the monkey scorns the dogs, Bandages! scorn the Kabava.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॑ श्रवस्यव॒श्चर॑थ दे॒वा इ॑वासुरमा॒यया॑।  
-शुनां॑ क॒पिरि॑व॒ दूष॑णो॒ बन्धु॑रा काब॒वस्य॑ च ॥
+ये᳓ना श्रवस्यवश् च᳓रथ देवा᳓ इवासुरमाय᳓या ।  
+शु᳓नां कपि᳓र् इव दू᳓षणो ब᳓न्धुरा काबव᳓स्य च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

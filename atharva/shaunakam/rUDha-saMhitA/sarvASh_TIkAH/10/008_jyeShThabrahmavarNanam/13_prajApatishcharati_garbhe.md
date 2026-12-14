@@ -30,10 +30,10 @@ the *jagatī* pāda **b**.
 Within the womb Prajapati is moving: he, though unseen, is born in sundry places. He with one half engendered all creation. What sign is there to tell us of the other?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिश्चरति॒ गर्भे॑ अ॒न्तरदृ॑श्यमानो बहु॒धा वि जा॑यते।  
-अ॒र्धेन॒ विश्वं॒ भुव॑नं ज॒जान॒ यद॑स्या॒र्धं क॑त॒मः स के॒तुः ॥
+प्रजा᳓पतिश् चरति ग᳓र्भे अन्त᳓र् अ᳓दृश्यमानो बहुधा᳓ वि᳓ जायते ।  
+अर्धे᳓न वि᳓श्वं भु᳓वनं जजा᳓न य᳓द् अस्यार्धं᳓ कतमः᳓ स᳓ केतुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

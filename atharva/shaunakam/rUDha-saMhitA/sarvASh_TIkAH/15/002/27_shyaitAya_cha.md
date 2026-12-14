@@ -15,9 +15,9 @@ offend who revileth a thus-knowing Vrātya;
 He who reviles the Vratya possessing this knowledge is alienated from Syaita, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्यै॒ताय॑ च॒ वैस नौ॑ध॒साय॑ च सप्त॒र्षिभ्य॑श्च॒ सोमा॑य च॒ राज्ञ॒ आ वृ॑श्चते॒ य ए॒वंवि॒द्वांसं॒ व्रात्य॑मुप॒वद॑ति ॥
+श्यैता᳓य च वै᳓ स᳓ नौधसा᳓य च सप्तर्षि᳓भ्यश् च सो᳓माय च रा᳓ज्ञ आ᳓ वृश्चते य᳓ एवं᳓ विद्वां᳓सं व्रा᳓त्यम् उपव᳓दति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

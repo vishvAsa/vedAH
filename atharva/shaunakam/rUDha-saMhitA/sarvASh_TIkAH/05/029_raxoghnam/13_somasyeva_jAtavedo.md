@@ -21,10 +21,10 @@ of this; it reads at the end *jīvase*. Our mss. are uncertain about
 Like as the Soma's tendril, thus, O Jatavedas let him swell, Let him live, Agni I Make him fat, free from consumption, full of sap.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑स्येव जातवेदो अं॒शुरा प्या॑यताम॒यम्।  
-अग्ने॑ विर॒प्शिनं॒ मेध्य॑मय॒क्ष्मं कृ॑णु॒ जीव॑तु ॥
+सो᳓मस्येव जातवेदो अंशु᳓र् आ᳓ प्यायताम् अय᳓म् ।  
+अ᳓ग्ने विरप्शि᳓नं मे᳓ध्यम् अयक्ष्मं᳓ कृणु जी᳓वतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

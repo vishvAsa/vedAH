@@ -48,10 +48,10 @@ verse (*taṁ tvā* to *gṛhe*) as 9 + 9 + 7 + 13 (reading *vapa*): 8 + 8 =
 Thou whose name is Rough art the mouth of the Black Bird. As such we know thee, Dream, as such we know thee well. Like a horse art thou, O Dream. As they bind girth and surcingle on a horse, so bind the alien mischief-maker, the scorner of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं त्वा॑ स्वप्न॒ तथा॒ सं वि॑द्म॒ स त्वं स्व॒प्नाश्व॑ इव का॒यमश्व॑ इव नीना॒हम्।  
-अ॑नास्मा॒कं दे॑वपी॒युं पिया॑रुं वप॒ यद॒स्मासु॑ दुः॒ष्वप्न्यं॒ यद्गोषु॒ यच्च॑ नो गृ॒हे ॥
+तं᳓ त्वा स्वप्न त᳓था सं᳓ विद्म स᳓ त्वं᳓ स्वप्ना᳓श्व इव काय᳓म् अ᳓श्व इव नीनाह᳓म् ।  
+अनास्माकं᳓ देवपीयुं᳓ पि᳓यारुं वप य᳓द् अस्मा᳓सु दुष्व᳓प्न्यं य᳓द् गो᳓षु य᳓च् च नो गृहे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

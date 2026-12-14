@@ -22,10 +22,10 @@ even a *pragṛhya;* part of the mss. (M.W.I.H.O.) read *ubhá e-*.
 Whoever smites him, deeming him a weakling-blasphemer, coveting his wealth through folly Indra sets fire alight within his bosom. He who acts thus is loathed by Earth and Heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॑नं॒ हन्ति॑ मृ॒दुं मन्य॑मानो देवपी॒युर्धन॑कामो॒ न चि॒त्तात्।  
-सं तस्येन्द्रो॒ हृद॑ये॒ऽग्निमि॑न्ध उ॒भे ए॑नं द्विष्टो॒ नभ॑सी॒ चर॑न्तम् ॥
+य᳓ एनं ह᳓न्ति मृदुं᳓ म᳓न्यमानो देवपीयु᳓र् ध᳓नकामो न᳓ चित्ता᳓त् ।  
+सं᳓ त᳓स्ये᳓न्द्रो हृ᳓दये ऽग्नि᳓म् इन्धे उभे᳓ एनं द्विष्टो न᳓भसी च᳓रन्तम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

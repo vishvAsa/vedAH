@@ -28,10 +28,10 @@ hanging low, may have been really a weather-sign.
 Be worship ever paid to thee, O Weather Prophet, King of Star s, Who gavest us oo weather in the evening and by night and day!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॑ भद्रा॒हमक॑रः सा॒यं नक्त॑मथो॒ दिवा॑।  
-तस्मै॑ ते नक्षत्रराज॒ शक॑धूम॒ सदा॒ नमः॑ ॥
+यो᳓ नो भद्राह᳓म् अ᳓करः सायं᳓ न᳓क्तम् अथो दि᳓वा ।  
+त᳓स्मै ते नक्षत्रराज श᳓कधूम स᳓दा न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

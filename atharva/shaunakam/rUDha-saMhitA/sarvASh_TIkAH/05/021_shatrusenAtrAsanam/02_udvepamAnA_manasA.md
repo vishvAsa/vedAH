@@ -19,10 +19,10 @@ The *pada*-mss. unaccountably read *ut॰vépamānā* (instead of -*nāḥ*) in
 When sacrificial butter hath been offered, let our foemen flee. Through consternation, terrified, trembling in mind and eye and heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒द्वेप॑माना॒ मन॑सा॒ चक्षु॑षा॒ हृद॑येन च।  
-धाव॑न्तु॒ बिभ्य॑तो॒ऽमित्राः॑ प्रत्रा॒सेनाज्ये॑ हु॒ते ॥
+उद्वे᳓पमाना म᳓नसा च᳓क्षुषा हृ᳓दयेन च ।  
+धा᳓वन्तु बि᳓भ्यतो ऽमि᳓त्राः प्रत्रासे᳓ना᳓ज्ये हुते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

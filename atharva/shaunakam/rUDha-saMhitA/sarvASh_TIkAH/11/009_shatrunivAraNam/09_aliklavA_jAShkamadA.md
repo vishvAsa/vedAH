@@ -22,10 +22,10 @@ klamadāḥ;* and some of the mss. have *jāḥkam-* (so our B.O.s.m.).
 Let vultures, ravens, kites, and crows, and every carrion-eating bird. Feast on our foes, and show where one, Arbudi! hath been pierced by thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒लिक्ल॑वा जाष्कम॒दा गृध्राः॑ श्ये॒नाः प॑त॒त्त्रिणः॑।  
-ध्वाङ्क्षाः॑ श॒कुन॑यस्तृप्यन्त्व॒मित्रे॑षु समी॒क्षय॑न्रदि॒ते अ॑र्बुदे॒ तव॑ ॥
+अलि᳓क्लवा जाष्कमदा᳓ गृ᳓ध्राः श्येनाः᳓ पतत्रि᳓णः ।  
+ध्वा᳓ङ्क्षाः शकु᳓नयस् तृप्यन्त्व् अमि᳓त्रेषु समीक्ष᳓यन् रदिते᳓ अर्बुदे त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

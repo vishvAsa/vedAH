@@ -25,10 +25,10 @@ of **c, d**. ⌊Render *apa-ci* by 'regard'?⌋
 I free thee from Vaisvanara, from the great surging flood of sin. Call thou thy brothers, Awful One! and pay attention to our prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॒ञ्चामि॑ त्वा वैश्वान॒राद॑र्ण॒वान्म॑ह॒तस्परि॑।  
-स॑जा॒तानु॑ग्रे॒हा व॑द॒ ब्रह्म॒ चाप॑ चिकीहि नः ॥
+मुञ्चा᳓मि त्वा वैश्वानरा᳓द् अर्णवा᳓न् महत᳓स् प᳓रि ।  
+सजाता᳓न् उग्रेहा᳓ वद ब्र᳓ह्म चा᳓प चिकीहि नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

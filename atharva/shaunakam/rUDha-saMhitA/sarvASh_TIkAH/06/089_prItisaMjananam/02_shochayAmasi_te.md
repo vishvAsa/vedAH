@@ -20,10 +20,10 @@ usual, vary between 1 and 3 and nothing. The comm. reads *sadhrim*.
 We make thy spirit sorrowful, we fill thy mind with pain and grief. As smoke accompanies the wind, so let thy fancy follow me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शो॒चया॑मसि ते॒ हार्दिं॑ शो॒चया॑मसि ते॒ मनः॑।  
-वातं॑ धू॒म इ॑व स॒ध्र्य१॒॑ङ्मामे॒वान्वे॑तु ये॒ मनः॑ ॥
+शोच᳓यामसि ते हा᳓र्दिं शोच᳓यामसि ते म᳓नः ।  
+वा᳓तं धूम᳓ इव सध्र्य᳙१ङ् मा᳓म् एवा᳓न्व् एतु ये म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

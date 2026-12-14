@@ -20,11 +20,11 @@ One would like to emend *devás* to *devā́s* in **a**.
 High sway have Maruts, and the God Aditya, Brahmanaspati, High sway have Indra, Agni, and Dilator, Mitra, Prajapati, High sway have Rishis given to you, showing upon our enemies where thou, O Arbudi, hast pierced.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॒शां वो॑ म॒रुतो॑ दे॒व आ॑दि॒त्यो ब्रह्म॑ण॒स्पतिः॑।  
-ई॒शां व॒ इन्द्र॑श्चा॒ग्निश्च॑ धा॒ता मि॒त्रः प्र॒जाप॑तिः।  
-ई॒शां व॒ ऋष॑यश्चक्रुर॒मित्रे॑षु समी॒क्षय॑न्रदि॒ते अ॑र्बुदे॒ तव॑ ॥
+ईशां᳓ वो मरु᳓तो देव᳓ आदित्यो᳓ ब्र᳓ह्मणस् प᳓तिः ।  
+ईशां᳓ व इ᳓न्द्रश् चाग्नि᳓श् च धाता᳓ मित्रः᳓ प्रजा᳓पतिः ।  
+ईशां᳓ व ऋ᳓षयश् चक्रुर् अमि᳓त्रेषु समीक्ष᳓यन् रदिते᳓ अर्बुदे त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

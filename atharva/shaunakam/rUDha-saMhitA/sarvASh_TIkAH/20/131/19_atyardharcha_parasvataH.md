@@ -8,9 +8,9 @@ title = "१९ अत्यर्धर्च परस्वतः"
 one and a half of the wild ass,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अत्य॑र्ध॒र्च प॑र॒स्वतः॑ ॥
+अ᳓त्यर्धर्च᳓ परस्व᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

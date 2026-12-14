@@ -26,10 +26,10 @@ Geldner, *Ved. Stud.* i. 150; Foy, KZ. xxxiv. 251.⌋
 May we all, much-invoked! repel with cattle want that brings sin, hunger with store of barley. May we uninjured, first among the princes, obtain possessions by our own exertions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गोभि॑ष्टरे॒माम॑तिं दु॒रेवां॒ यवे॑न वा॒ क्षुधं॑ पुरुहूत॒ विश्वे॑।  
-व॒यं राज॑सु प्रथ॒मा धना॒न्यरि॑ष्टासो वृज॒नीभि॑र्जयेम ॥
+गो᳓भिष् टरेमा᳓मतिं दुरे᳓वां य᳓वेन वा क्षु᳓धं पुरुहूत वि᳓श्वे ।  
+वयं᳓ रा᳓जसु प्रथमा᳓ ध᳓नान्य् अ᳓रिष्टासो वृजनी᳓भिर् जयेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -33,10 +33,10 @@ sacrifice.
 Be pleasant unto him, O Earth, thornless and lulling him to rest. Vouchsafe him shelter broad and sure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्यो॒नास्मै॑ भवपृथिव्यनृक्ष॒रा नि॒वेश॑नी।  
-यच्छा॑स्मै॒ शर्म॑ स॒प्रथाः॑ ॥
+स्योना᳓स्मै भव पृथिव्य् अनृक्षरा᳓ निवे᳓शनी ।  
+य᳓छास्मै श᳓र्म सप्र᳓थाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

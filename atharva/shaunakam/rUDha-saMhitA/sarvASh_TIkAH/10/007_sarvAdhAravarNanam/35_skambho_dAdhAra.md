@@ -24,10 +24,10 @@ Véd.*, ii. 122, would separate *pradiśas* from *urvīs*.⌋
 Skambha set fast these two, the earth and heaven, Skambha maintained the ample air between them. Skambha established the six spacious regions: this whole world Skambha entered and pervaded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्क॒म्भो दा॑धार॒ द्यावा॑पृथि॒वी उ॒भे इ॒मे स्क॒म्भो दा॑धारो॒र्व१॒॑न्तरि॑क्षम्।  
-स्क॒म्भो दा॑धार प्र॒दिशः॒ षडु॒र्वीः स्क॒म्भ इ॒दं विश्वं॒ भुव॑न॒मा वि॑वेश ॥
+स्कम्भो᳓ दाधार द्या᳓वापृथिवी᳓ उभे᳓ इमे᳓ स्कम्भो᳓ दाधारोर्व् अ᳙न्त᳓रिक्षम् ।  
+स्कम्भो᳓ दाधार प्रदि᳓शः ष᳓ड् उर्वीः᳓ स्कम्भ᳓ इदं᳓ वि᳓श्वं भु᳓वनम् आ᳓ विवेश ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

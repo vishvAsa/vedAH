@@ -27,10 +27,10 @@ kalpyata iti dyūtakriyājeyo* (mss. *-jayo*) *‘rtho glahaḥ*.
 Hither I call the Apsaras, victorious, who plays with skill, Her who comes freely fort to view, who wins the stakes in games of dice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑द्भिन्द॒तीं सं॒जय॑न्तीमप्स॒रां सा॑धुदे॒विनी॑म्।  
-ग्लहे॑ कृ॒तानि॑ कृण्वा॒नाम॑प्स॒रां तामि॒ह हु॑वे ॥
+उद्भिन्दतीं᳓ संज᳓यन्तीम् अप्सरां᳓ साधुदेवि᳓नीम् ।  
+ग्ल᳓हे कृता᳓नि कृण्वाना᳓म् अप्सरां᳓ ता᳓म् इह᳓ हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

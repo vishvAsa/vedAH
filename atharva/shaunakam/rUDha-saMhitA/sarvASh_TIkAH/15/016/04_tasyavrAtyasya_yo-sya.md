@@ -16,10 +16,10 @@ title = "०४ तस्यव्रात्यस्य योऽस्य"
 His fourth downward breath is Faith.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ चतु॒र्थो᳡ऽपा॒नः सा श्र॒द्धा ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य चतुर्थो᳓ ऽपानः᳓ सा᳓ श्रद्धा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

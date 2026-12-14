@@ -23,10 +23,10 @@ ant-hill (*valmīkamṛttikā*) as addressed in the verse.
 दि॒वस्पृ॑थि॒व्याः संभू॑ता॒ सा च॑कर्थार॒सं वि॒षम्॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असु॑राणां दुहि॒तासि॒ सा दे॒वाना॑मसि॒ स्वसा॑।  
-दि॒वस्पृ॑थि॒व्याः संभू॑ता॒ सा च॑कर्थार॒सं वि॒षम् ॥
+अ᳓सुराणां दुहिता᳓सि सा᳓ देवा᳓नाम् असि स्व᳓सा ।  
+दिव᳓स् पृथिव्याः᳓ सं᳓भूता सा᳓ चकर्थारसं᳓ विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

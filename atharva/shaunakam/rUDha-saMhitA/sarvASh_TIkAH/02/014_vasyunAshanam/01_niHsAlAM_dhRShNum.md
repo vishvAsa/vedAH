@@ -32,10 +32,10 @@ compound; SPP. lets the division stand in his *pada*-text. Ppp. reads in
 Forth from the hall the bold, the sharp, the greedy one, the single-voiced, Sadanvas, and all progeny of Chanda we exterminate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निः॑सा॒लां धृ॒ष्णुं धि॒षण॑मेकवा॒द्यां जि॑घ॒त्स्व॑म्।  
-सर्वा॒श्चण्ड॑स्य न॒प्त्यो॑ ना॒शया॑मः स॒दान्वाः॑ ॥
+निःसालां᳓ धृष्णुं᳓ धिष᳓णम् एकवाद्या᳓म् जिघत्स्व᳙म् ।  
+स᳓र्वाश् च᳓ण्डस्य नप्त्यो᳙ नाश᳓यामः सदा᳓न्वाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,10 +22,10 @@ remarks that *ni-pṛ* is used distinctively of a gift for the Fathers
 Now by this cow I bring thee, by the boiled rice set in milk for thee, Be the supporter of the folk left here without a livelihood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ धे॒नुंनि॑पृ॒णामि॒ यमु॑ ते क्षी॒र ओ॑द॒नम्।  
-तेना॒ जन॑स्यासो भ॒र्ता योऽत्रास॒दजी॑वनः॥
+यां᳓ ते धेनुं᳓ निपृणा᳓मि य᳓म् उ क्षीर᳓ ओदन᳓म् ।  
+ते᳓ना ज᳓नस्यासो भर्ता᳓ यो᳓ ऽत्रा᳓सद् अ᳓जीवनः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

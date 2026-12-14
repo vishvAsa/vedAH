@@ -18,10 +18,10 @@ Ppp. arranges in **d** *dhātā dhātur*.
 Indra from Indra, Soma from Soma, Agni from Agni sprang Tvashtar from Tvashtar was produced, Dilator was Dhatar's origin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॒दिन्द्रः॒ सोमा॒त्सोमो॑ अ॒ग्नेर॒ग्निर॑जायत।  
-त्वष्टा॑ ह जज्ञे॒ त्वष्टु॑र्धा॒तुर्धा॒ताजा॑यत ॥
+इ᳓न्द्राद् इ᳓न्द्रः सो᳓मात् सो᳓मो अग्ने᳓र् अग्नि᳓र् अजायत ।  
+त्व᳓ष्टा ह जज्ञे त्व᳓ष्टुर् धातु᳓र् धाता᳓जायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

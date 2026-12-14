@@ -25,10 +25,10 @@ time⌋ *bibharti*. ⌊We have the converse variant at xiii. 1. 1.⌋
 This log is earth, the second log is heaven: he fills the air's mid region with the fuel. With fuel, with his zone the Brahmachari contents the worlds, with labour and with Fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं स॒मित्पृ॑थि॒वी द्यौर्द्वि॒तीयो॒तान्तरि॑क्षं स॒मिधा॑ पृणाति।  
-ब्र॑ह्मचा॒री स॒मिधा॒ मेख॑लया॒ श्रमे॑ण लो॒कांस्तप॑सा पिपर्ति ॥
+इयं᳓ समि᳓त् पृथिवी᳓ द्यौ᳓र् द्विती᳓योता᳓न्त᳓रिक्षं समि᳓धा पृणाति ।  
+ब्रह्मचारी᳓ समि᳓धा मे᳓खलया श्र᳓मेण लोकां᳓स् त᳓पसा पिपर्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

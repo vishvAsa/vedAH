@@ -8,9 +8,9 @@ title = "०१ को अर्य"
 Who carried off these stores of milk?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑र्य बहु॒लिमा॒ इषू॑नि ॥
+को᳓ अर्य बहुलि᳓मा इ᳓षूनि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

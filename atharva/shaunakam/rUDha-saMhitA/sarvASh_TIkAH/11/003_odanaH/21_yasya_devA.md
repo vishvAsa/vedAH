@@ -18,9 +18,9 @@ The comm. paraphrases *akalpanta* by *samarthā vīryavanto ‘bhavan*.
 Within the residue whereof the Gods arranged six eightieth parts--
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ दे॒वा अक॑ल्प॒न्तोच्छि॑ष्टे॒ षड॑शी॒तयः॑ ॥
+य᳓स्य देवा᳓ अ᳓कल्पन्तो᳓च्छिष्टे ष᳓ड् अशीत᳓यः ।
 </details>
 
 <details><summary>पदपाठः</summary>

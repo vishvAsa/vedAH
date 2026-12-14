@@ -29,10 +29,10 @@ ahiśyāvaso anusāricchas tenā-* etc.—too corrupt to give any help.
 Thou whom Ikshvaku's ancestor, whom he who well-loved Kushtha, knew, Whom Vayasa and Matsya knew, hence healer of all ills art thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं त्वा॒ वेद॒ पूर्व॒ इक्ष्वा॑को॒ यं वा॑ त्वा कुष्ठ का॒म्यः᳡।  
-यं वा॒ वसो॒ यमात्स्य॒स्तेना॑सि वि॒श्वभे॑षजः ॥
+यं᳓ त्वा वे᳓द पू᳓र्व इ᳓क्ष्वाको यं᳓ वा त्वा कुष्ठ काम्यः᳙ ।  
+यं᳓ वा व᳓सो य᳓म् आ᳓त्स्यस् ते᳓नासि विश्व᳓भेषजः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

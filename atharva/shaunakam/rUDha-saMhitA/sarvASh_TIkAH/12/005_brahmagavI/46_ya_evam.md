@@ -20,9 +20,9 @@ thus.
 So shall it be with the Kshatriya who takes to himself the cow of the Braman who hath this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॒वं वि॒दुषो॑ ब्राह्म॒णस्य॑ क्ष॒त्रियो॒ गामा॑द॒त्ते ॥
+य᳓ एवं᳓ विदु᳓षो ब्राह्मण᳓स्य क्षत्रि᳓यो गा᳓म् आदत्ते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

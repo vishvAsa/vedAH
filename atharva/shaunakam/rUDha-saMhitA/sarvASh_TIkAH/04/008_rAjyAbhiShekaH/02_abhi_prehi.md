@@ -36,10 +36,10 @@ Advance, display your heroism; formidable, mindful, slayer of rivals;
 mount [the chariot], strengthener of friends; the gods have spoken on your behalf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि प्रेहि॒ माप॑ वेन उ॒ग्रश्चे॒त्ता स॑पत्न॒हा।  
-आ ति॑ष्ठ मित्रवर्धन॒ तुभ्यं॑ दे॒वा अधि॑ ब्रुवन् ॥
+अभि᳓ प्रे᳓हि मा᳓प वेन उग्र᳓श् चेत्ता᳓ सपत्नहा᳓ ।  
+आ᳓ तिष्ठ मित्रवर्धन तु᳓भ्यम् देवा᳓ अ᳓धि ब्रुवन् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

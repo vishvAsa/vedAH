@@ -21,10 +21,10 @@ men.' The meter is pure *triṣṭubh*.
 Observing men, and viewing home, the Falcon hath cleft his swift way over wastes and waters. May he, with Indra for a friend, auspicious, traversing all air's lower realms, come hither.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॒ धन्वा॒न्यत्य॒पस्त॑तर्द श्ये॒नो नृ॒चक्षा॑ अवसानद॒र्शः।  
-तर॒न्विश्वा॒न्यव॑रा॒ रजां॒सीन्द्रे॑ण॒ सख्या॑ शि॒व आ ज॑गम्यात् ॥
+अ᳓ति ध᳓न्वान्य् अ᳓त्य् अप᳓स् ततर्द श्येनो᳓ नृच᳓क्षा अवसानदर्शः᳓ ।  
+त᳓रन् वि᳓श्वान्य् अ᳓वरा र᳓जंसी᳓न्द्रेण स᳓ख्या शिव᳓ आ᳓ जगम्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

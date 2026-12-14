@@ -31,10 +31,10 @@ read *sā́viṣat*, with accent. The Anukr. seems to scan 11 + 6: 9 = 26.
 Savitar our God shall send us many everlasting treasures, that both paths may well be travelled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स घा॑ नो दे॒वः स॑वि॒ता सा॑विषद॒मृता॑नि॒ भूरि॑।  
-उ॒भे सु॑ष्टु॒ती सु॒गात॑वे ॥
+स᳓ घा नो देवः᳓ सविता᳓ साविषद् अमृ᳓तानि भू᳓रि ।  
+उभे᳓ सुष्टुती᳓ सुगा᳓तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

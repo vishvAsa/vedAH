@@ -23,10 +23,10 @@ Ppp. reads *utapidānaṁ* (for *utpipānam* ⌊discussed AJP. xii. 441⌋) in
 Cast down our foes beneath our feet, O Agni. Brihaspati, oppress our rebel kinsman. Low let them fall, O Indra-Agni. Mitra-Varuna, powerless to show their anger.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ स॒पत्ना॒नध॑रान्पादया॒स्मद्व्य॒थया॑ सजा॒तमु॒त्पिपा॑नं बृहस्पते।  
-इन्द्रा॑ग्नी॒ मित्रा॑वरुणा॒वध॑रे पद्यन्ता॒मप्र॑तिमन्यूयमानाः ॥
+अ᳓ग्ने सप᳓त्नान् अ᳓धरान् पादयास्म᳓द् व्यथ᳓या सजात᳓म् उत्पि᳓पानं बृहस्पते ।  
+इ᳓न्द्राग्नी मि᳓त्रावरुणाव् अ᳓धरे पद्यन्ताम् अ᳓प्रतिमन्यूयमानाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

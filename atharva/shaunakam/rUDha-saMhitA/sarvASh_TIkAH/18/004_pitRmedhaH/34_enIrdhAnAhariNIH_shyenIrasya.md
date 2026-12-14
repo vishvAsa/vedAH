@@ -35,10 +35,10 @@ version of the accentless *asya:* Weber notices the wild incongruity
 Let the green grains become thy white, and speckled, The dusky corns become thy ruddy milch-kine. Let those with calves of Sesamum for ever yield strength to him and never flinch from milking.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एनी॑र्धा॒नाहरि॑णीः॒ श्येनी॑रस्य कृ॒ष्णा धा॒ना रोहि॑णीर्धे॒नव॑स्ते।  
-ति॒लव॑त्सा॒ऊर्ज॑म॒स्मै दुहा॑ना वि॒श्वाहा॑ स॒न्त्वन॑पस्पुरन्तीः ॥
+ए᳓नीर् धाना᳓ ह᳓रिणीः श्ये᳓नीर् अस्य कृष्णा᳓ धाना᳓ रो᳓हिणीर् धेन᳓वस् ते ।  
+तिल᳓वत्सा ऊ᳓र्जम् अस्मै᳓ दु᳓हाना विश्वा᳓हा सन्त्व् अ᳓नपस्फुरन्तीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

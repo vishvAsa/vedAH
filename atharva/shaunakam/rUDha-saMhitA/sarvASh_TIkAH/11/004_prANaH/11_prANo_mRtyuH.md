@@ -19,10 +19,10 @@ which is less devoid of sense; at the end it reads *lokaṁ dadhat*.
 Prana is Fever, he is Death. Prana is worshipped by the Gods. Prana sets in the loftiest sphere the man who speaks the words of truth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णो मृ॒त्युः प्रा॒णस्त॒क्मा प्रा॒णं दे॒वा उपा॑सते।  
-प्रा॒णो ह॑ सत्यवा॒दिन॑मुत्त॒मे लो॒क आ द॑धत् ॥
+प्राणो᳓ मृत्युः᳓ प्राण᳓स् तक्मा᳓ प्राणं᳓ देवा᳓ उ᳓पासते ।  
+प्राणो᳓ ह सत्यवादि᳓नम् उत्तमे᳓ लोक᳓ आ᳓ दधत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

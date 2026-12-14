@@ -66,10 +66,10 @@ makes the sum 61 instead of 63.⌋
 They formed in Kala sacrifice, eternal portion for the Gods. In Kala the Gandharvas and Apsarasas and worlds abide.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लो य॒ज्ञं समै॑रयद्दे॒वेभ्यो॑ भा॒गमक्षि॑तम्।  
-का॒ले ग॑न्धर्वाप्स॒रसः॑ का॒ले लो॒काः प्रति॑ष्ठिताः ॥
+कालो᳓ यज्ञं᳓ स᳓म् ऐरयद् देवे᳓भ्यो भाग᳓म् अ᳓क्षितम् ।  
+काले᳓ गन्धर्वाप्सर᳓सः काले᳓ लोकाः᳓ प्र᳓तिष्ठिताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

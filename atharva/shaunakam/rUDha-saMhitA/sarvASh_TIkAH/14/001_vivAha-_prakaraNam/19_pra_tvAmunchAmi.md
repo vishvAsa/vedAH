@@ -33,10 +33,10 @@ however, *‘stu sahapatnī vadhū* for our *astu sahásambhalāyai*.
 Now from the noose of Varuna I free thee, where with the bless- ed Savitar hath bound thee. May bless be thine together with thy wooer in Order's dwelling, in the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र त्वा॑मुञ्चामि॒ वरु॑णस्य॒ पाशा॒द्येन॒ त्वाब॑ध्नात्सवि॒ता सु॒शेवाः॑।  
-ऋ॒तस्य॒ योनौ॑सुकृ॒तस्य॑ लो॒के स्यो॒नं ते॑ अस्तु स॒हसं॑भलायै ॥
+प्र᳓ त्वा मुञ्चामि व᳓रुणस्य पा᳓शाद् ये᳓न त्वा᳓बध्नात् सविता᳓ सुशे᳓वाः ।  
+ऋत᳓स्य यो᳓नौ सुकृत᳓स्य लोके᳓ स्योनं᳓ ते अस्तु सह᳓संभलायै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

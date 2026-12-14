@@ -27,9 +27,9 @@ pan̄kti.*\]
 The glory, the heroism, and the favouring fortune depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑ क्रामति सू॒नृता॑ वी॒र्यं१॒॑ पुण्या॑ ल॒क्ष्मीः ॥
+अ᳓प क्रामति सूनृ᳓ता वीर्य᳙१ं पु᳓न्या लक्ष्मीः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

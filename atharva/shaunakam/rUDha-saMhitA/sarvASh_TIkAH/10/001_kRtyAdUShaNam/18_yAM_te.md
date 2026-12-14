@@ -24,10 +24,10 @@ deficiency in **a** nor the redundancy in **d**.
 The charm or secret power which they have buried for thee in sacred grass, field, cemetery, Or spell in household fire which men more cunning have wrought against thee innocent and simple,--
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ ब॒र्हिषि॒ यां श्म॑शा॒ने क्षेत्रे॑ कृ॒त्यां व॑ल॒गं वा॑ निच॒ख्नुः।  
-अ॒ग्नौ वा॑ त्वा॒ गार्ह॑पत्येऽभिचे॒रुः पाकं॒ सन्तं॒ धीर॑तरा अना॒गस॑म् ॥
+यां᳓ ते बर्हि᳓षि यां᳓ श्मशाने᳓ क्षे᳓त्रे कृत्यां᳓ वलगं᳓ वा निचख्नुः᳓ ।  
+अग्नौ᳓ वा त्वा गा᳓र्हपत्ये ऽभिचेरुः᳓ पा᳓कं स᳓न्तं धी᳓रतरा अनाग᳓सम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

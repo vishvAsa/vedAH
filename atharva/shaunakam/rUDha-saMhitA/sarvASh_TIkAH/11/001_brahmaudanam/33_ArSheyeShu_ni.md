@@ -26,10 +26,10 @@ is quoted with vs. 25 **c** in Kāuś. 65. 12.
 I set thee, Odana, with Rishis' children: naught here belongs to men not sprung from Rishis. Let Agni my protector, all the Maruts, the Visve Devas guard the cooked oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑र्षे॒येषु॒ नि द॑ध ओदन त्वा॒ नाना॑र्षेयाणा॒मप्य॒स्त्यत्र॑।  
-अ॒ग्निर्मे॑ गो॒प्ता म॒रुत॑श्च॒ सर्वे॒ विश्वे॑ दे॒वा अ॒भि र॑क्षन्तु प॒क्वम् ॥
+आर्षेये᳓षु नि᳓ दध ओदन त्वा ना᳓नार्षेयाणाम् अ᳓प्य् अस्त्य् अ᳓त्र ।  
+अग्नि᳓र् मे गोप्ता᳓ मरु᳓तश् च स᳓र्वे वि᳓श्वे देवा᳓ अभि᳓ रक्षन्तु पक्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

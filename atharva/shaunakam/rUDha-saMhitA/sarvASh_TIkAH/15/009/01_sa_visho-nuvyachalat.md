@@ -16,9 +16,9 @@ title = "०१ स विशोऽनुव्यचलत्"
 He went away to the people.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वि॒शोऽनु॒व्य᳡चलत् ॥
+स᳓ विशो᳓ ऽनु व्य् अ᳙चलत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

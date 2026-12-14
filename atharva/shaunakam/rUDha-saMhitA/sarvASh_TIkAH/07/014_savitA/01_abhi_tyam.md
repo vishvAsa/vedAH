@@ -39,10 +39,10 @@ Towards that divine Savitṛ within the two halves [of the world], possessing th
 I sing, of true instigation, bestower of jewels, towards [his] beloved thought.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्यं दे॒वं स॑वि॒तार॑मो॒ण्योः᳡ क॒विक्र॑तुम्।  
-अर्चा॑मि स॒त्यस॑वं रत्न॒धाम॒भि प्रि॒यं म॒तिम् ॥
+अभि᳓ त्यं᳓ देवं᳓ सविता᳓रम् ओण्योः᳙ कवि᳓क्रतुम् ।  
+अ᳓र्चामि सत्य᳓सवं रत्नधा᳓म् अभि᳓ प्रियं᳓ मति᳓म् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

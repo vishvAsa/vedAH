@@ -18,9 +18,9 @@ After *gopāyantu*, Ppp. inserts *te tvāṁ hasassāyatu*.
 Let these be thy preservers, these thy keepers. All hail to these, to these be lowly worship!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ते त्वा॑ रक्षन्तु॒ ते त्वा॑ गोपायन्तु॒ तेभ्यो॒ नम॒स्तेभ्यः॒ स्वाहा॑ ॥
+ते᳓ त्वा रक्षन्तु ते᳓ त्वा गोपायन्तु ते᳓भ्यो न᳓मस् ते᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -33,10 +33,10 @@ connects it with *ní-līna* of vs. 3; cf. *Gram.* §995 a, and my
 If a man stands or walks or moves in secret, goes to his lying- down or his uprising, What two men whisper as they sit together, King Varuna knows: he as the third is present.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्तिष्ठ॑ति॒ चर॑ति॒ यश्च॑ वञ्चति॒ यो नि॒लायं॒ चर॑ति॒ यः प्र॒तङ्क॑म्।  
-द्वौ सं॑नि॒षद्य॒ यन्म॒न्त्रये॑ते॒ राजा॒ तद्वे॑द॒ वरु॑णस्तृ॒तीयः॑ ॥
+य᳓स् ति᳓ष्ठति च᳓रति य᳓श् च वञ्चति यो᳓ निला᳓यं च᳓रति यः᳓ प्रत᳓ङ्कम् ।  
+द्वौ᳓ संनिष᳓द्य य᳓न् मन्त्र᳓येते रा᳓जा त᳓द् वेद व᳓रुणस् तृती᳓यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

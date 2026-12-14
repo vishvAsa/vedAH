@@ -17,10 +17,10 @@ have conquered all fighters; I smite away the scorners, the demoniacs.
 With Amulet of Sraktya wood, as with a thoughtful Rishi's aid, In every fight have I prevailed; I smite the foes and Rakshasas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्रा॒क्त्येन॑ म॒णिना॒ ऋषि॑णेव मनी॒षिणा॑।  
-अजै॑षं॒ सर्वाः॒ पृत॑ना॒ वि मृधो॑ हन्मि र॒क्षसः॑ ॥
+स्राक्त्ये᳓न मणि᳓ना ऋ᳓षिणेव मनीषि᳓णा ।  
+अ᳓जैषं स᳓र्वाः पृ᳓तना वि᳓ मृ᳓धो हन्मि रक्ष᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

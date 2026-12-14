@@ -25,10 +25,10 @@ sacrificial post in the ground.
 On the earth's breast stand firmly as supporter: may Deities stir thee who ne'er hast shaken. So living man and wife with living children remove thee from the hearth of circling Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध॒र्ता ध्रि॑यस्व ध॒रुणे॑ पृथि॒व्या अच्यु॑तं॒ त्वा दे॒वता॑श्च्यावयन्तु।  
-तं त्वा॒ दंप॑ती॒ जीव॑न्तौ जी॒वपु॑त्रा॒वुद्वा॑सयातः॒ पर्य॑ग्नि॒धाना॑त् ॥
+धर्ता᳓ ध्रियस्व धरु᳓णे पृथिव्या᳓ अ᳓च्युतं त्वा᳓ देव᳓ताश् च्यावयन्तु ।  
+तं᳓ त्वा दं᳓पती जी᳓वन्तौ जीव᳓पुत्राव् उ᳓द् वासयातः प᳓र्य् अग्निधा᳓नात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

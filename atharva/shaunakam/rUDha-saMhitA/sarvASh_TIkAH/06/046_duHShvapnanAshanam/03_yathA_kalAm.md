@@ -26,10 +26,10 @@ accordingly received in both published texts.
 As men discharge a debt, as they pay up an eighth and half-an- eighth, So the whole evil dream do we pay and assign unto our foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ क॒लां यथा॑ श॒फं यथ॒र्णं सं॒नय॑न्ति।  
-ए॒वा दुः॒ष्वप्न्यं॒ सर्वं॑ द्विष॒ते सं न॑यामसि ॥
+य᳓था कलां᳓ य᳓था शफं᳓ य᳓थर्णं᳓ संन᳓यन्ति ।  
+एवा᳓ दुष्व᳓प्न्यं स᳓र्वं द्विषते᳓ सं᳓ नयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

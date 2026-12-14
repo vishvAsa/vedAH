@@ -34,10 +34,10 @@ usual combinations, *tā ”paś śivā ”po ‘y-*, and reads for **d**
 Blest be the Waters unto thee, suspicious Waters, bringing. health. They cure the injured place for thee even as thy comfort craveth it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ता अ॒पः शि॒वा अ॒पोऽय॑क्ष्मं॒कर॑णीर॒पः।  
-यथै॒व तृ॑प्यते॒ मय॒स्तास्त॒ आ द॑त्त भेष॒जीः ॥
+ता᳓ अपः᳓ शिवा᳓ अपो᳓ ऽयक्ष्मंक᳓रणीर् अपः᳓ ।  
+य᳓थैव᳓ तृप्यते म᳓यस् ता᳓स् त आ᳓ दत्त भेसजीः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

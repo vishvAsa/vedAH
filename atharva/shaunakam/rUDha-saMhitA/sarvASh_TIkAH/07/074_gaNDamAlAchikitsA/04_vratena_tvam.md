@@ -25,10 +25,10 @@ of the verse as *triṣṭubh* is lacking in the Anukr.
 Lord of religious rites, by law, anointed, shine thou forth here for ever friendly-minded. So may we all with children, Jatavedas! worship and humbly wait on thee enkindled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्र॒तेन॒ त्वं व्र॑तपते॒ सम॑क्तो वि॒श्वाहा॑ सु॒मना॑ दीदिही॒ह।  
-तं त्वा॑ व॒यं जा॑तवेदः॒ समि॑द्धं प्र॒जाव॑न्त॒ उप॑ सदेम॒ सर्वे॑ ॥
+व्रते᳓न त्वं᳓ व्रतपते स᳓मक्तो विश्वा᳓हा सुम᳓ना दीदिहीह᳓ ।  
+तं᳓ त्वा वयं᳓ जातवेदः स᳓मिद्धं प्रजा᳓वन्त उ᳓प सदेम स᳓र्वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

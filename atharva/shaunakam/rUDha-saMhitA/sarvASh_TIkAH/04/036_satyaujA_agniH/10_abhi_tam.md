@@ -22,10 +22,10 @@ be welcome, if honestly come by. *Malva* he glosses with *śatru*. ⌊As to
 Destruction seize upon the man, as with a cord they hold a horse, The fool who is enraged with me! He is not rescued from the noose.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि तं निरृ॑तिर्धत्ता॒मश्व॑मिवाश्वाभि॒धान्या॑।  
-म॒ल्वो यो मह्यं॒ क्रुध्य॑ति॒ स उ॒ पाशा॒न्न मु॑च्यते ॥
+अभि᳓ तं᳓ नि᳓रृतिर् धत्ताम् अ᳓श्वम् इव अश्वाभिधा᳓न्या ।  
+मल्वो᳓ यो᳓ म᳓ह्यं क्रु᳓ध्यति स᳓ उ पा᳓शान् न᳓ मुच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

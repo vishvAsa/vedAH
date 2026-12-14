@@ -33,10 +33,10 @@ That which is within soma, that within cows, that which has entered birds, that 
 that which has entered two-footed [creatures], that four-footed—to those fires let this be offered!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः सोमे॑ अ॒न्तर्यो गोष्व॒न्तर्य आवि॑ष्टो॒ वयः॑सु॒ यो मृ॒गेषु॑।  
-य आ॑वि॒वेश॑ द्वि॒पदो॒ यश्चतु॑ष्पद॒स्तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+यः᳓ सो᳓मे अन्त᳓र् यो᳓ गो᳓ष्व् अन्त᳓र् य᳓ आ᳓विष्टो व᳓यःसु यो᳓ मृगे᳓षु ।  
+य᳓ आविवे᳓श द्विप᳓दो य᳓स् च᳓तुष्पदस् ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

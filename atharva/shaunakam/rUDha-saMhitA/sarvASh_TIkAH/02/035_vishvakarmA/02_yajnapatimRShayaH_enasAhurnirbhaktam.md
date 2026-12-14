@@ -41,10 +41,10 @@ drops he failed of"—that is, 'missed.'⌋
 Rishis have called the sacrifice's patron amerced through sin, sorrowing for his offspring. Those drops of meath whereof the missed enjoyment,--may Visvakarman with those drops unite us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञप॑ति॒मृष॑यः॒ एन॑साहु॒र्निर्भ॑क्तं प्र॒जा अ॑नुत॒प्यमा॑नम्।  
-म॑थ॒व्या॑न्त्स्तो॒कानप॒ यान्र॒राध॒ सं न॒ष्टेभिः॑ सृजतु वि॒श्वक॑र्मा ॥
+यज्ञ᳓पतिम् ऋ᳓षयः ए᳓नसाहुर् नि᳓र्भक्तं प्रजा᳓ अनुतप्य᳓मानम् ।  
+मथव्या᳙न्त् स्तोका᳓न् अ᳓प या᳓न् ररा᳓ध सं᳓ नष् टे᳓भिः सृजतु विश्व᳓कर्मा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

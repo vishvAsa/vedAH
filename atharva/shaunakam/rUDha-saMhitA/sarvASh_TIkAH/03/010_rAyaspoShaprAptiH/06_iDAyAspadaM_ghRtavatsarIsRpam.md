@@ -33,10 +33,10 @@ requires *iḍāyās p-.*⌋
 The shrine of Ila flows with oil and fatness: accept, O Jatavedas, our oblations. Tame animals of varied form and colour--may all the seven abide with me contented.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इडा॑यास्प॒दं घृ॒तव॑त्सरीसृ॒पं जात॑वेदः॒ प्रति॑ ह॒व्या गृ॑भाय।  
-ये ग्रा॒म्याः प॒शवो॑ वि॒श्वरू॑पा॒स्तेषां॑ सप्ता॒नां मयि॒ रन्ति॑रस्तु ॥
+इ᳓डायास् पदं᳓ घृत᳓वत् सरीसृपं᳓ जा᳓तवेदः प्र᳓ति हव्या᳓ गृभाय ।  
+ये᳓ ग्राम्याः᳓ पश᳓वो विश्व᳓रूपास् ते᳓षां सप्तानां᳓ म᳓यि र᳓न्तिर् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

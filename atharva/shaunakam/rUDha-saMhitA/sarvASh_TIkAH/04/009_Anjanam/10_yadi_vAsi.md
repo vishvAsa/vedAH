@@ -22,10 +22,10 @@ should not give us *nā́manī*.
 If thou art from the Three-peaked hill or hast thy name from Yamuna, These names are both auspicious: by these two protect thou us, O Salve!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ वासि॑ त्रैककु॒दं यदि॑ यामु॒नमु॒च्यसे॑।  
-उ॒भे ते॑ भ॒द्रे नाम्नी॒ ताभ्यां॑ नः पाह्याञ्जन ॥
+य᳓दि वा᳓सि त्रैककुदं᳓ य᳓दि यामुन᳓म् उच्य᳓से ।  
+उभे᳓ ते भद्रे᳓ ना᳓म्नी ता᳓भ्यां नः पाह्य् आञ्जन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

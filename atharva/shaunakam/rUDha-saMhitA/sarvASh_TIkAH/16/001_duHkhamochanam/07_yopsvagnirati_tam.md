@@ -20,9 +20,9 @@ seems to be wide of the mark.⌋
 I let loose the Agni who is within the waters, Mroka the up- rooter, the destroyer of the body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॒३॒॑प्स्व१॒॑ग्निरति॒ तं सृ॑जामि म्रो॒कं ख॒निं त॑नू॒दूषि॑म् ॥
+यो᳙३ ऽप्स्व् अ᳙१ग्नि᳓र् अ᳓ति तं᳓ सृजामि म्रोकं᳓ खनिं᳓ तनूदू᳓षिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

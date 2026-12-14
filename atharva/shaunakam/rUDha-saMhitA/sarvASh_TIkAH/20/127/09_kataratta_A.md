@@ -8,10 +8,10 @@ title = "०९ कतरत्त आ"
 'Which shall I set before thee, curds, gruel of milk, or barley- brew?' Thus the wife asks her husband in the realm which King Parikshit rules.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॑त॒रत्त॒ आ ह॑राणि॒ दधि॒ मन्थां॒ परि॒ श्रुत॑म्।  
-जा॒याः पतिं॒ वि पृ॑च्छति रा॒ष्ट्रे राज्ञः॑ परि॒क्षितः॑ ॥
+कतर᳓त् त आ᳓ हराणि द᳓धि म᳓न्थां प᳓रि श्रु᳓तम् ।  
+जायाः᳓ प᳓तिं वि᳓ पृछति राष्ट्रे᳓ रा᳓ज्ञः परिक्षि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

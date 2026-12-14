@@ -21,10 +21,10 @@ in **b** unaccented; and then, as if by way of compensation, they mostly
 He who hath heard her verses and still makes her roam among his kine. The Gods in anger rend away his life and his prosperity
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑स्या॒ ऋच॑ उप॒श्रुत्याथ॒ गोष्वची॑चरत्।  
-आयु॑श्च॒ तस्य॒ भूतिं॑ च दे॒वा वृ॑श्चन्ति हीडि॒ताः ॥
+यो᳓ अस्या ऋ᳓च उपश्रु᳓त्या᳓थ गो᳓ष्व् अ᳓चीचरत् ।  
+आ᳓युश् च त᳓स्य भू᳓तिं च देवा᳓ वृश्चन्ति हीडिताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

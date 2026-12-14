@@ -31,10 +31,10 @@ gāyatrī;* 47 **b**. 3-p. *virāḍ viṣamā nāma gāyatrī;* 48 **a**. 3-p.
 The man who having this knowledge pours out water and offers it obtains a resting-place for the procreation of living beings and becomes dear to living beings, even the man who having this knowledge pours out water and offers it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वानु॑द॒कमु॑प॒सिच्यो॑प॒हर॑ति ।  
-प्र॒जानां॑ प्र॒जन॑नाय गच्छति प्रति॒ष्ठां प्रि॒यः प्र॒जानां॑ भवति॒ य ए॒वं वि॒द्वानु॑द॒कमु॑प॒सिच्यो॑प॒हर॑ति ।
+स᳓ य᳓ एवं᳓ विद्वा᳓न् उदक᳓म् उपसि᳓च्योपह᳓रति ।  
+प्रजा᳓नां प्रज᳓ननाय गछति प्रतिष्ठां᳓ प्रियः᳓ प्रजा᳓नां भवति य᳓ एवं᳓ विद्वा᳓न् उपसि᳓च्योपह᳓रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

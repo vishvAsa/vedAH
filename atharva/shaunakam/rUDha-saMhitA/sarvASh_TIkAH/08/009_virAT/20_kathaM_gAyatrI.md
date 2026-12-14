@@ -20,10 +20,10 @@ manner interruptions of the progress of the hymn.
 How hath the Gayatri filled out three triads? On the fifteen how is the Trishtup moulded, Jagati fashioned on the three-and-thirty? How is Anushtup formed? how Ekavinsa?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒थं गा॑य॒त्री त्रि॒वृतं॒ व्या᳡प क॒थं त्रि॒ष्टुप्प॑ञ्चद॒शेन॑ कल्पते।  
-त्र॑यस्त्रिं॒शेन॒ जग॑ती क॒थम॑नु॒ष्टुप्क॒थमे॑कविं॒शः ॥
+कथं᳓ गायत्री᳓ त्रिवृ᳓तं व्य् आ᳙प कथं᳓ त्रिष्टु᳓प् पञ्चदशे᳓न कल्पते ।  
+त्रयस्त्रिंशे᳓न ज᳓गती कथ᳓म् अनुष्टु᳓प् कथ᳓म् एकविंशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

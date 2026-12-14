@@ -29,10 +29,10 @@ The translation follows our emendation (*aśvinā*, with TS.; *dhiyé
 With prayer I call on him who frees from trouble, Prince of Gods, Splendid, chief of sacrifices, I call the Waters' Child and both the Asvins, Vigour is mine, and strength bestowed by Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अं॒हो॒मुचं॑ वृष॒भं य॒ज्ञिया॑नां वि॒राज॑न्तं प्रथ॒मम॑ध्व॒राण॑म्।  
-अ॒पां नपा॑तम॒श्विना॑ हुवे॒ धिय॑ इन्द्रि॒येण॑ त इन्द्रि॒यं द॑त्त॒मोजः॑ ॥
+अँहोमु᳓चं व्र्षभं᳓ यज्ञि᳓यानां विरा᳓जन्तं प्रथम᳓म् अध्वरा᳓णम् ।  
+अपां᳓ न᳓पातम् अश्वि᳓ना हुवे धि᳓य इन्द्रिये᳓ण त इन्द्रियं᳓ दत्तम् ओ᳓जः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

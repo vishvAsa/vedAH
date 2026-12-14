@@ -22,10 +22,10 @@ iii. 25. 5; vi. 9. 2; 43. 3.⌋
 I trample on thine anger thus, I tread it down with heel and toe: So dost thou yield thee to my will, to speak no more rebelliously.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि ति॑ष्ठामि ते म॒न्युं पार्ष्ण्या॒ प्रप॑देन च।  
-यथा॑व॒शो न वादि॑षो॒ मम॑ चित्तमु॒पाय॑सि ॥
+अभि᳓ तिष्ठामि ते मन्युं᳓ पा᳓र्ष्ण्या प्र᳓पदेन च ।  
+य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्तम् उपा᳓यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

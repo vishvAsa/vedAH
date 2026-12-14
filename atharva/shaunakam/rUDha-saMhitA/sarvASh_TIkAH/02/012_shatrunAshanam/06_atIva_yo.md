@@ -24,10 +24,10 @@ renders *vṛjinā́ni* falsely by *varjakāni bādhakāni.*
 Whoever either scorns us, O ye Maruts, or blames devotion which we now are paying. Let his own wicked deeds be fires to burn him. May Heaven consume the man who hates devotion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अती॑व॒ यो म॑रुतो॒ मन्य॑ते नो॒ ब्रह्म॑ वा॒ यो निन्दि॑षत्क्रि॒यमा॑णम्।  
-तपूं॑षि॒ तस्मै॑ वृजि॒नानि॑ सन्तु ब्रह्म॒द्विषं॒ द्यौर॑भि॒संत॑पाति ॥
+अ᳓तीव यो᳓ मरुतो म᳓न्यते नो ब्र᳓ह्म वा यो᳓ नि᳓न्दिषत् क्रिय᳓माणम् ।  
+त᳓पूंषि त᳓स्मै वृजिना᳓नि सन्तु ब्रह्मद्वि᳓षं द्यौ᳓र् अभिसं᳓तपाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -27,10 +27,10 @@ vāpīkūpataṭākadevāyatanārāmādinirmāṇam*.
 Faith fire-oblation, fervent zeal, service, and sacrificial cry, Guerdon, good works and their reward, are stored within the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ग्निहो॒त्रं च॑ श्र॒द्धा च॑ वषट्का॒रो व्र॒तं तपः॑।  
-दक्षि॑णे॒ष्टं पू॒र्तं चोच्छि॒ष्टेऽधि॑ स॒माहि॑ताः ॥
+अग्निहोत्रं᳓ च श्रद्धा᳓ च वषट्कारो᳓ व्रतं᳓ त᳓पः ।  
+द᳓क्षिणेष्टं᳓ पूर्तं᳓ चो᳓च्छिष्टे᳓ ऽधि समा᳓हिताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

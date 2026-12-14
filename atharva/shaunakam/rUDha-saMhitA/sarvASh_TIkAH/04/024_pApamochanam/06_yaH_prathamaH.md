@@ -27,10 +27,10 @@ subject and with acc., Whitney has noted the excellent parallel, RV. i.
 Why was born, first, for active operation, whose valour as the first hath been awakened, Who raised his bolt when he encountered Ahi. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः प्र॑थ॒मः क॑र्म॒कृत्या॑य ज॒ज्ञे यस्य॑ वी॒र्यं प्रथ॒मस्यानु॑बुद्धम्।  
-येनोद्य॑तो॒ वज्रो॒ऽभ्याय॒ताहिं॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+यः᳓ प्रथमः᳓ कर्मकृ᳓त्याय जज्ञे᳓ य᳓स्य वीर्य᳙म् प्रथम᳓स्या᳓नुबुद्धम् ।  
+ये᳓नो᳓द्यतो व᳓ज्रो ऽभ्या᳓यता᳓हिं स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

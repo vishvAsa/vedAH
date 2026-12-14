@@ -28,10 +28,10 @@ Anukr. says *"naḍas" tu pañconā*.⌋
 Against the sinking western Sun I set them; each sundered path, knowing my way, I entered. I have warned off the ghosts of the Departed: to these I give the boon of long existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्यञ्च॑म॒र्कं प्र॑त्यर्पयि॒त्वा प्र॑वि॒द्वान्पन्थां॒ वि ह्या᳡वि॒वेश॑।  
-परा॒मीषा॒मसू॑न्दि॒देश॑ दी॒र्घेणायु॑षा॒ समि॒मान्त्सृ॑जामि ॥
+प्रत्य᳓ञ्चम् अर्कं᳓ प्रत्यर्पयित्वा᳓ प्रविद्वा᳓न् प᳓न्थां वि᳓ ह्य् आ᳙विवे᳓श ।  
+प᳓रामी᳓षाम् अ᳓सून् दिदे᳓श दीर्घे᳓णा᳓युषा स᳓म् इमा᳓न्त् सृजामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

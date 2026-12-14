@@ -28,10 +28,10 @@ perfectly good *triṣṭubh*⌋.
 Encompassed by Prajapati's devotion as shield, with Kasyapa's bright light and splendour, Reaching old age, may I made strong and mighty live through a thousand years with happy fortune.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑ते॒रावृ॑तो॒ ब्रह्म॑णा॒ वर्म॑णा॒हं क॒श्यप॑स्य॒ ज्योति॑षा॒ वर्च॑सा च।  
-ज॒रद॑ष्टिः कृ॒तवी॑र्यो॒ विहा॑याः स॒हस्रा॑युः॒ सुकृ॑तश्चरेयम् ॥
+प्रजा᳓पतेर् आ᳓वृतो ब्र᳓ह्मणा व᳓र्मणाहं᳓ कश्य᳓पस्य ज्यो᳓तिषा व᳓र्चसा च ।  
+जर᳓दष्टिः कृत᳓वीर्यो वि᳓हायाः सह᳓स्रायुः सु᳓कृतश् चरेयम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

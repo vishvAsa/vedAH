@@ -18,10 +18,10 @@ gāyatragarbhā ’nuṣṭubh (?); 50. triṣṭubh.*\]
 I turn me unto Brahmans. May they etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्राह्म॒णाँ अ॒भ्याव॑र्ते।  
-ते मे॒ द्रवि॑णं यच्छन्तु॒ ते मे॑ ब्राह्मणवर्च॒सम् ॥
+ब्राह्मणाँ᳓ अभ्या᳓वर्ते ।  
+ते᳓ मे द्र᳓विणं यछन्तु ते᳓ मे ब्राह्मणवर्चस᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

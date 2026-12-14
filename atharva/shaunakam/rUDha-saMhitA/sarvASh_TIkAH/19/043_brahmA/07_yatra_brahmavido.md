@@ -24,11 +24,11 @@ after *ā́pas* at xv. 7. 3.⌋
 Whither, etc. Thither, let Waters lead me, let the Waters give me deathless life. All hail to Waters!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ ब्रह्म॒विदो॒ यान्ति॑ दी॒क्षया॒ तप॑सा स॒ह।  
-आपो॑ मा॒ तत्र॑ नयत्व॒मृतं॒ मोप॑ तिष्ठतु।  
-अ॒द्भ्यः स्वाहा॑ ॥
+य᳓त्र ब्रह्मवि᳓दो या᳓न्ति दीक्ष᳓या त᳓पसा सह᳓ ।  
+आ᳓पो मा त᳓त्र नयत्व् अमृ᳓तम् मो᳓प तिष्ठतु ।  
+अद्भ्यः᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

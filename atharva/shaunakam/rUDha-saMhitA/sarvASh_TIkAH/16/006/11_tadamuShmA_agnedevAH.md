@@ -37,9 +37,9 @@ the sole mark of pāda-division in W's Collation Book comes after
 This, O Agni, let the Gods bear off to Such-an-one that he may be a fragile good-for-nothing eunuch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद॒मुष्मा॑ अग्नेदे॒वाः परा॑ वहन्तु॒ वघ्रि॒र्यथास॑द्विथु॒रो न सा॒धुः ॥
+त᳓द् अमु᳓ष्मा अग्ने देवाः᳓ प᳓रा वहन्तु व᳓घ्रिर् य᳓था᳓सद् विथुरो᳓ न᳓ साधुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ Geldner, ZDMG. lii. 746⌋.
 Shaker of things unshaken, readiest corner to battles; conquer- ing foes, resistless leader, Guarded by Indra, watching our assemblies, go quickly, breaker of their hearts who hate us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑च्युत॒च्युत्स॒मदो॒ गमि॑ष्ठो॒ मृधो॒ जेता॑ पुरए॒तायो॒ध्यः।  
-इन्द्रे॑ण गु॒प्तो वि॒दथा॑ निचिक्यद्धृ॒द्द्योत॑नो द्विष॒तां या॑हि॒ शीभ॑म् ॥
+अच्युतच्यु᳓त् सम᳓दो ग᳓मिष्ठो मृ᳓धो जे᳓ता पुरएता᳓योध्यः᳓ ।  
+इ᳓न्द्रेण गुप्तो᳓ विद᳓था निचिक्यद् धृद्द्यो᳓तनो द्विषतां᳓ याहि शी᳓भम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

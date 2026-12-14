@@ -21,10 +21,10 @@ as an example under Prāt. iii. 38, which teaches the combination.
 Thou who wast born on mountains, thou most mighty of all plants that grow. Thou Banisher of Fever, come, Kushtha! make Fever pass away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो गि॒रिष्वजा॑यथा वी॒रुधां॒ बल॑वत्तमः।  
-कुष्ठेहि॑ तक्मनाशन त॒क्मानं॑ ना॒शय॑न्नि॒तः ॥
+यो᳓ गिरि᳓ष्व् अ᳓जायथा वीरु᳓धां ब᳓लवत्तमः ।  
+कु᳓ष्ठे᳓हि तक्मनाशन तक्मा᳓नं नाश᳓यन्न् इतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

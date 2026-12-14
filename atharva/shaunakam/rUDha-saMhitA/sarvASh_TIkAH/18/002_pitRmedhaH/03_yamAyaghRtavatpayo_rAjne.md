@@ -51,10 +51,10 @@ peradventure to be a blunder by the *mṛtā́ya jīvā́m* of TA.); at xviii. 4
 Offer to Yama, to the King, butter and milk in sacrifice. So may he grant that we may live long days of life mid living men,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॑मायघृ॒तव॒त्पयो॒ राज्ञे॑ ह॒विर्जु॑होतन।  
-स नो॑ जी॒वेष्वा य॑मेद्दी॒र्घमायुः॒ प्रजी॒वसे॑ ॥
+यमाय घृत᳓वत् प᳓यो रा᳓ज्ञे हवि᳓र् जुहोतन ।  
+स᳓ नो जीवे᳓ष्व् आ᳓ यमेद् दीर्घ᳓म् आ᳓युः प्र᳓ जीव᳓से ॥
 </details>
 
 <details><summary>पदपाठः</summary>

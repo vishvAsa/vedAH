@@ -26,10 +26,10 @@ from 38 to 40. ⌊We might have expected the epithet *tryavasāna*
 Agni no earth kath had mine homage. May he bless me. As I have bowed me down to Agni on the earth, so let the Favouring Graces bow them down to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒व्याम॒ग्नये॒ सम॑नम॒न्त्स आ॑र्ध्नोत्।  
-यथा॑ पृथि॒व्याम॒ग्नये॑ स॒मन॑मन्ने॒वा मह्यं॑ सं॒नमः॒ सं न॑मन्तु ॥
+पृथिव्या᳓म् अग्न᳓ये स᳓म् अनमन्त् स᳓ आर्ध्नोत् ।  
+य᳓था पृथिव्या᳓म् अग्न᳓ये सम᳓नमन्न् एवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

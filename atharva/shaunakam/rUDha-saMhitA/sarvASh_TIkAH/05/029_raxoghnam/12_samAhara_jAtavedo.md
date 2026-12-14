@@ -19,10 +19,10 @@ The Anukr. refuses to sanction the abbreviation *’va* in **d**.
 Collect, O Jatavedas, what hath been removed and borne away. Let this man's members grow, let him swell like the tendril of a plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒माह॑र जातवेदो॒ यद्धृ॒तं यत्परा॑भृतम्।  
-गात्रा॑ण्यस्य वर्धन्तामं॒शुरि॒वा प्या॑यताम॒यम् ॥
+समा᳓हर जातवेदो य᳓द् धृतं᳓ य᳓त् प᳓राभृतम् ।  
+गा᳓त्राण्य् अस्य वर्धन्ताम् अंशु᳓र् इवा᳓ प्यायताम् अय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

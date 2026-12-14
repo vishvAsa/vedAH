@@ -17,9 +17,9 @@ food-eating, coming into being (*bhūtvā́*).
 Faith, and Sacrifice and the world, having become food and nourishment, turned toward him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं श्र॒द्धा च॑य॒ज्ञश्च॑ लो॒कश्चान्नं॑ चा॒न्नाद्यं॑ च भू॒त्वाभि॑प॒र्याव॑र्तन्त ॥
+तं᳓ श्रद्धा᳓ च यज्ञ᳓श् च लोक᳓श् चा᳓न्नं चान्ना᳓द्यं च भूत्वा᳓भिपर्या᳓वर्तन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>

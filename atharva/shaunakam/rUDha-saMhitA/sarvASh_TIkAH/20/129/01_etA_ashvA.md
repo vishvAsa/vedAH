@@ -8,9 +8,9 @@ title = "०१ एता अश्वा"
 These mares come springing forward to Pratipa Pratisutvana. (with next verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ता अश्वा॒ आ प्ल॑वन्ते ॥
+एता᳓ अ᳓श्वा आ᳓ प्लवन्ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

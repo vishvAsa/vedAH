@@ -20,10 +20,10 @@ only.
 Upon her back there are a hundred keepers, a hundred metal bowls, a hundred milkers. The Deities who breathe in her all separately know the Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं कं॒साः श॒तं दो॒ग्धारः॑ श॒तं गो॒प्तारो॒ अधि॑ पृ॒ष्ठे अ॑स्याः।  
-ये दे॒वास्तस्यां॑ प्रा॒णन्ति॑ ते व॒शां वि॑दुरेक॒धा ॥
+शतं᳓ कंसाः᳓ शतं᳓ दोग्धा᳓रः शतं᳓ गोप्ता᳓रो अ᳓धि पृष्ठे᳓ अस्याः ।  
+ये᳓ देवा᳓स् त᳓स्यां प्राण᳓न्ति ते वशां᳓ विदुर् एकधा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

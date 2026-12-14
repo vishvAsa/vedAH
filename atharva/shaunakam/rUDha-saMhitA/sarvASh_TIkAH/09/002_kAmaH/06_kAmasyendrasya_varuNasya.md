@@ -21,10 +21,10 @@ Ppp. reads in **c** *piśācān* instead of *sapatnān*.
 By Kama's might, King Varuna's and Indra's, by Vishnu's strength, and Savitar's instigation, I chase my foes with sacrifice to Agni, as a deft steersman drives his boat through waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-काम॒स्येन्द्र॑स्य॒ वरु॑णस्य॒ राज्ञो॒ विष्णो॒र्बले॑न सवि॒तुः स॒वेन॑।  
-अ॒ग्नेर्हो॒त्रेण॒ प्र णु॑दे स॒पत्ना॑ञ्छ॒म्बीव॒ नाव॑मुद॒केषु॒ धीरः॑ ॥
+का᳓मस्ये᳓न्द्रस्य व᳓रुणस्य रा᳓ज्ञो वि᳓ष्णोर् ब᳓लेन सवितुः᳓ सवे᳓न ।  
+अग्ने᳓र् होत्रे᳓ण प्र᳓ णुदे सप᳓त्नां छम्बी᳓व ना᳓वम् उदके᳓षु धी᳓रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

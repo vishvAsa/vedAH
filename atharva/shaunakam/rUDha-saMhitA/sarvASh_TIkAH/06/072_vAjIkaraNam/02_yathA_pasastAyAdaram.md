@@ -22,10 +22,10 @@ root: *sthāulyena bhāsamānam*.
 Velut penis (tayadarus quem ventus permagnum fecit, quantus. est onagri penis, tantus penis tuus increscat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ पस॑स्तायाद॒रं वाते॑न स्थूल॒भं कृ॒तम्।  
-याव॑त्पर॒स्वतः॒ पस॒स्ताव॑त्ते वर्धतां॒ पसः॑ ॥
+य᳓था प᳓सस् तायादरं᳓ वा᳓तेन स्थूलभं᳓ कृत᳓म् ।  
+या᳓वत् परस्व᳓तः प᳓सस् ता᳓वत् ते वर्धतां प᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

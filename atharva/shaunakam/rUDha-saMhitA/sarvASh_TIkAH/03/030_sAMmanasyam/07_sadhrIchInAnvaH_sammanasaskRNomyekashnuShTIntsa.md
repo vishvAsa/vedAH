@@ -28,10 +28,10 @@ have plainly *-śr-*: cf. the note to 17. 2 above. Ppp. has at the end
 With binding charm I make you all united, obeying one sole leader and one-minded. Even as the Gods who watch and guard the Amrit, at morn and eve may ye be kindly-hearted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑ध्री॒चीना॑न्वः॒ संम॑नसस्कृणो॒म्येक॑श्नुष्टीन्त्सं॒वन॑नेन॒ सर्वा॑न्।  
-दे॒वा इ॑वा॒मृतं॒ रक्ष॑माणाः सा॒यंप्रा॑तः सौमन॒सो वो॑ अस्तु ॥
+सध्रीची᳓नान् वः सं᳓मनसस् कृणोम्य् ए᳓कश्नुष्टीन्त् संव᳓ननेन स᳓र्वान् ।  
+देवा᳓ इवामृ᳓तं र᳓क्षमाणाः सायं᳓प्रातः सौमनसो᳓ वो अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

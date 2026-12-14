@@ -17,10 +17,10 @@ amulet created by Prajāpati hath made my haters beneath me (*ádhard*).
 The regions of the heaven, the points that lie between them fashioned it. Created by Prajapati, may the Charm cast my foemen down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न्तर्दे॒शा अ॑बध्नत प्र॒दिश॒स्तम॑बध्नत।  
-प्र॒जाप॑तिसृष्टो म॒णिर्द्वि॑ष॒तो मेऽध॑राँ अकः ॥
+अन्तर्देशा᳓ अबध्नत प्रदि᳓शस् त᳓म् अबध्नत ।  
+प्रजा᳓पतिसृष्टो मणि᳓र् द्विषतो᳓ मे᳓ ऽधराँ अकः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

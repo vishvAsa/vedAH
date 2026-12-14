@@ -27,10 +27,10 @@ in the next verse; see the note to Prāt. i. 86. Ppp. reads in **d**
 Roaming in many a place the Cow is the stored treasure of the Gods, Make manifest thy shape and form when she would seek her dwelling-place.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा चर॑न्ती बहु॒धा दे॒वानां॒ निहि॑तो नि॒धिः।  
-आ॒विष्कृ॑णुष्व रू॒पाणि॑ य॒दा स्थाम॒ जिघां॑सति ॥
+वशा᳓ च᳓रन्ती बहुधा᳓ देवा᳓नां नि᳓हितो निधिः᳓ ।  
+आवि᳓ष् कृणुष्व रूपा᳓णि यदा᳓ स्था᳓म जि᳓घांसति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

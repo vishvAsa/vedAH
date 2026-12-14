@@ -36,11 +36,11 @@ rest of the hymn.
 To the eastern region, to Agni the Regent, to Asita the Protector, Aditya the Archer, we present thee, this offering of ours. Do ye preserve it from aggression To full old age may Destiny conduct us; may full old age deliver us to Mrityu. Then may we be with our prepared oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राच्यै॑ त्वा दि॒शे॒३॒॑ग्नयेऽधि॑पतयेऽसि॒ताय॑ रक्षि॒त्र आ॑दि॒त्यायेषु॑मते।  
-ए॒तं परि॑ दद्म॒स्तं नो॑ गोपाय॒तास्माक॒मैतोः॑।  
-दि॒ष्टं नो॒ अत्र॑ ज॒रसे॒ नि ने॑षज्ज॒रा मृ॒त्यवे॒ परि॑ णो ददा॒त्वथ॑ प॒क्वेन॑ स॒ह सं भ॑वेम ॥
+प्रा᳓च्यै त्वा दिशे᳙३ ऽग्न᳓ये᳓ ऽधिपतये ऽसिता᳓य रक्षित्र᳓ आदित्या᳓ये᳓षुमते ।  
+एतं᳓ प᳓रि दद्मस् तं᳓ नो गोपायता᳓स्मा᳓कम् ऐ᳓तोः ।  
+दिष्टं᳓ नो अ᳓त्र जर᳓से नि᳓ नेषज् जरा᳓ मृत्य᳓वे प᳓रि णो ददात्व् अ᳓थ पक्वे᳓न सह᳓ सं᳓ भवेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

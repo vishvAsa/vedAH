@@ -23,10 +23,10 @@ The Anukr. scans vs. 1 as 6 + 6 + 6: 12 = 30, and the other verses as 8
 Fulgent art thou, and splendid, thou art heavenly lustre, thou art light. Reach thy superior, thou; surpass thine equal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒क्रोऽसि॑ भ्रा॒जोऽसि॒ स्व॑रसि॒ ज्योति॑रसि।  
-आ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं क्रा॑म ॥
+शुक्रो᳓ ऽसि भ्राजो᳓ ऽसि स्व᳙र् असि ज्यो᳓तिर् असि ।  
+आप्नुहि᳓ श्रे᳓यांसम् अ᳓ति समं᳓ क्राम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

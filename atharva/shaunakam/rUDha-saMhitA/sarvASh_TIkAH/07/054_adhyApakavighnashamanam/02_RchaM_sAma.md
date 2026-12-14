@@ -14,10 +14,10 @@ title = "०२ ऋचं साम"
 As I have asked about Verse, Song, Sacrifice, strength, force,. Yajus-text, So never let this lore that I have sought forsake me, Lord of Might!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋचं॒ साम॒ यदप्रा॑क्षं ह॒विरोजो॒ यजु॒र्बल॑म्।  
-ए॒ष मा॒ तस्मा॒न्मा हिं॑सी॒द्वेदः॑ पृ॒ष्टः श॑चीपते ॥
+ऋ᳓चं सा᳓म य᳓द् अ᳓प्राक्षं हवि᳓र् ओ᳓जो य᳓जुर् ब᳓लम् ।  
+एष᳓ मा त᳓स्मान् मा᳓ हिंसीद् वे᳓दः पृष्टः᳓ शचीपते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

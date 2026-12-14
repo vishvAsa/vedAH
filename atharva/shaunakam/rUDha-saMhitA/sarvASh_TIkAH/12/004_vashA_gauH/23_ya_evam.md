@@ -24,10 +24,10 @@ which favors this understanding of the pāda; it also combines *tasmā
 Whoso to others, not to him who hath this knowledge, gives the Cow, Earth, with the Deities, is hard for him to win and rest upon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॒वं वि॒दुषे॑ऽद॒त्त्वाथा॒न्येभ्यो॒ दद॑द्व॒शाम्।  
-दु॒र्गा तस्मा॑ अधि॒ष्ठाने॑ पृथि॒वी स॒हदे॑वता ॥
+य᳓ एवं᳓ विदु᳓षे ऽदत्त्वा᳓थान्ये᳓भ्यो द᳓दद् वशा᳓म् ।  
+दुर्गा᳓ त᳓स्मा अधिष्ठा᳓ने पृथिवी᳓ सह᳓देवता ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -29,10 +29,10 @@ simply by *saṁroddhāram*.
 I have completely cleaned thee out, won from thee what thou keptest back. As a wolf tears and rends a sheep, so do I tear thy stake away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अजै॑षं त्वा॒ संलि॑खित॒मजै॑षमु॒त सं॒रुध॑म्।  
-अविं॒ वृको॒ यथा॒ मथ॑दे॒वा म॑थ्नामि ते कृ॒तम् ॥
+अ᳓जैषं त्वा सं᳓लिखितम् अ᳓जैषम् उत᳓ संरु᳓धम् ।  
+अ᳓विं वृ᳓को य᳓था म᳓थद् एवा᳓ मथ्नामि ते कृत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

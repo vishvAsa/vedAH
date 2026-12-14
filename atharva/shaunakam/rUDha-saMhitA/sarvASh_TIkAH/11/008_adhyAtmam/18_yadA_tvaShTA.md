@@ -22,10 +22,10 @@ openings for the senses, the eyes and ears etc. ⌊Ludwig renders **c**:
 When Tvashtar, Tvashtar's loftier Sire, had bored it out and hollowed it. Gods made the mortal their abode, and entered and possessed the man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒दा त्वष्टा॒ व्यतृ॑णत्पि॒ता त्वष्टु॒र्य उत्त॑रः।  
-गृ॒हं कृ॒त्वा मर्त्यं॑ दे॒वाः पुरु॑ष॒मावि॑शन् ॥
+यदा᳓ त्व᳓ष्टा व्य᳓तृणत् पिता᳓ त्व᳓ष्टुर् य᳓ उ᳓त्तरः ।  
+गृहं᳓ कृत्वा᳓ म᳓र्त्यं देवाः᳓ पु᳓रुषम् आ᳓विशन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

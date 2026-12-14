@@ -21,9 +21,9 @@ For the summations of *avasānarcas* (questionable), see p. 771.⌋
 By day the Vratya is turned westward, by night he is turned eastward. Worship to the Vratya!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अह्ना॑प्र॒त्यङ्व्रात्यो॒ रात्र्या॒ प्राङ्नमो॒ व्रात्या॑य ॥
+अ᳓ह्ना प्रत्य᳓ङ् व्रा᳓त्यो रा᳓त्र्या प्रा᳓ङ् न᳓मो व्रा᳓त्याय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

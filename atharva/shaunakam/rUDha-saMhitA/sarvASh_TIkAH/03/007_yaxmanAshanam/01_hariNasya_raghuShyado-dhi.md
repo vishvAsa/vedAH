@@ -27,10 +27,10 @@ above, ii. 8.
 The fleet-foot Roebuck wears upon his head a healing remedy. Innate disease he drives away to all directions with his horn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॑रि॒णस्य॑ रघु॒ष्यदोऽधि॑ शी॒र्षणि॑ भेष॒जम्।  
-स क्षे॑त्रि॒यं वि॒षाण॑या विषू॒चीन॑मनीनशत् ॥
+हरिण᳓स्य रघुष्य᳓दो᳓ ऽधि शीर्ष᳓णि भेषज᳓म् ।  
+स᳓ क्षेत्रियं᳓ विषा᳓णया विषूची᳓नम् अनीनशत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,10 +20,10 @@ vary between *-ñó aj-* and *-ñò aj-*. Ppp. reads *-ño aj-*; and, in
 Rohita's Agni-his who found heaven's light-is kindled with the prayer. From him the heat, from him the cold, from him the sacrifice was born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒र्विदो॒ रोहि॑तस्य॒ ब्रह्म॑णा॒ग्निः समि॑ध्यते।  
-तस्मा॑द्घ्रं॒सस्तस्मा॑द्धि॒मस्तस्मा॑द्य॒ज्ञो᳡जा॑यत ॥
+स्वर्वि᳓दो रो᳓हितस्य ब्र᳓ह्मणाग्निः᳓ स᳓म् इध्यते ।  
+त᳓स्माद् घ्रंस᳓स् त᳓स्माद् धिम᳓स् त᳓स्माद् यज्ञो᳓ ऽजायत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ ko amrtaṁ dadhāu*.
 What God, what only Deity placed sacrifice in Purusha? Who gave him truth and falsehood? Whence came Death and immortality?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मिन्य॒ज्ञम॑दधा॒देको॑ दे॒वोऽधि॒ पूरु॑षे।  
-को अ॑स्मिन्त्स॒त्यं कोऽनृ॑तं॒ कुतो॑ मृ॒त्युः कुतो॒ऽमृत॑म् ॥
+को᳓ अस्मिन् यज्ञ᳓म् अदधाद् ए᳓को देवो᳓ ऽधि पु᳓रुषे ।  
+को᳓ अस्मिन्त् सत्यं᳓ को᳓ ऽनृतं कु᳓तो मृत्युः᳓ कु᳓तो ऽमृ᳓तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

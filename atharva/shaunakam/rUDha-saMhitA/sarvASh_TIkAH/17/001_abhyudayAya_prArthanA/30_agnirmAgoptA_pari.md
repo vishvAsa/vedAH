@@ -31,10 +31,10 @@ are found in several of W's mss. The quotation from the Old Anukr. is
 On every side let Agni guard and keep me; the rising Sun drive off the snares of Mrityu! Let brightly flushing Mornings, firm-set mountains, and lives a thousand be with me united.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्मा॑गो॒प्ता परि॑ पातु वि॒श्वत॑ उ॒द्यन्त्सूर्यो॑ नुदतां मृत्युपा॒शान्।  
-व्यु॒छन्ती॑रु॒षसः॒ पर्व॑ता ध्रु॒वाः स॒हस्रं॑ प्रा॒णा मय्या य॑तन्ताम् ॥
+अग्नि᳓र् मा गोप्ता᳓ प᳓रि पातु विश्व᳓तः उद्य᳓न्त् सू᳓र्यो नुदतां मृत्युपाशा᳓न् ।  
+व्युछ᳓न्तीर् उष᳓सः प᳓र्वता ध्रुवाः᳓ सह᳓स्रं प्राणा᳓ म᳓य्य् आ᳓ यतन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

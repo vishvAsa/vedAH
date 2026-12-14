@@ -17,10 +17,10 @@ O Aśvins, let splendor be maintained in my self.
 As at the morning sacrifice the Asvins twain love Soma well, Even so may both the Asvins lay splendour and strength within my soul.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सोमः॑ प्रातःसव॒ने अ॒श्विनो॑र्भवति प्रि॒यः।  
-ए॒वा मे॑ अश्विना॒ वर्च॑ आ॒त्मनि॑ ध्रियताम् ॥
+य᳓था सो᳓मः प्रातःसवने᳓ अश्वि᳓नोर् भवति प्रियः᳓ ।  
+एवा᳓ मे अश्विना व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

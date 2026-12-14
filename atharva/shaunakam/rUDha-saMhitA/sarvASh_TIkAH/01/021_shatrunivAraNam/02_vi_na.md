@@ -21,10 +21,10 @@ kṛdhi*. ⌊Cf. MGS. ii. 15. 6 h and p. 155.⌋
 Indra, subdue our enemies, lay low the men who fight with us: Down into nether darkness send the man who shows us enmity:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि न॒ इन्द्र॒ मृधो॑ जहि नी॒चा य॑च्छ पृतन्य॒तः।  
-अ॑ध॒मं ग॑मया॒ तमो॒ यो अ॒स्माँ अ॑भि॒दास॑ति ॥
+वि᳓ न इ᳓न्द्र मृ᳓धो जहि नीचा᳓ यछ पृतन्यतः᳓ ।  
+अधमं᳓ गमया त᳓मो यो᳓ अस्माँ᳓ अभिदा᳓सति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

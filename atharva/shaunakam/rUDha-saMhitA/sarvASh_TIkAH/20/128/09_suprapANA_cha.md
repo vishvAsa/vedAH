@@ -8,10 +8,10 @@ title = "०९ सुप्रपाणा च"
 Pools with good drinking places, and the wealthy man who freely gives, The pretty girl who may be touched, these things are ordered in the rules.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सुप्र॑पा॒णा च॑ वेश॒न्ता रे॒वान्त्सुप्रति॑दिश्ययः।  
-सुय॑भ्या क॒न्या᳡ कल्या॒णी तो॒ता कल्पे॑षु सं॒मिता॑ ॥
+सु᳓प्रपाणा᳓ च वेशन्ता᳓ रेवा᳓न्त् सु᳓प्र᳓तिदिश्ययः ।  
+सु᳓यभ्या कन्या᳙ कल्याणी᳓ तोता᳓ क᳓ल्पेषु संमि᳓ता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

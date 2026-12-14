@@ -21,10 +21,10 @@ definition of the⌋ verse (11 + 11: 11 + 8 + 8 = 49) ⌊should be added
 Thy scent which entered and possessed the lotus, the scent which they prepared at Surya's bridal, Scent which Immortals Earth! of old collected, therewith make thou me sweet: let no man hate me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ ग॒न्धः पुष्क॑रमावि॒वेश॒ यं सं॑ज॒भ्रुः सू॒र्याया॑ विवा॒हे।  
-अम॑र्त्याः पृथिवि ग॒न्धमग्रे॒ तेन॒ मा सु॑र॒भिं कृ॑णु॒ मा नो॑ द्विक्षत॒ कश्च॒न ॥
+य᳓स् ते गन्धः᳓ पु᳓ष्करम् आविवे᳓श यं᳓ संजभ्रुः᳓ सूर्या᳓या विवाहे᳓ ।  
+अ᳓मर्त्याः पृथिवि गन्ध᳓म् अ᳓ग्रे ते᳓न मा᳓ सुरभिं᳓ कृणु मा᳓ नो द्विक्षत क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

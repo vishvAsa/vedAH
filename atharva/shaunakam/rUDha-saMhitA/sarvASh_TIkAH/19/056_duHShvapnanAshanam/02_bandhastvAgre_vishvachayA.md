@@ -46,10 +46,10 @@ that is possibly the real meaning.
 At first the all-containing, depth beheld thee, ere Night was born, when only Day existed. Thence hast thou come, thence, Sleep, hast thou come hither, concealing, deep within, all form and figure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॒न्धस्त्वाग्रे॑ वि॒श्वच॑या अपश्यत्पु॒रा रात्र्या॒ जनि॑तो॒रेके॒ अह्नि॑।  
-ततः॑ स्वप्ने॒दमध्या ब॑भूविथ भि॒षग्भ्यो॑ रू॒पम॑प॒गूह॑मानः ॥
+बन्ध᳓स् त्वा᳓ग्रे विश्व᳓चया अपश्यत् पुरा᳓ रा᳓त्र्या ज᳓नितोर् ए᳓के अ᳓ह्नि ।  
+त᳓तः स्वप्नेद᳓म् अ᳓ध्य् आ᳓ बभूविथ भिष᳓ग्भ्यो रूप᳓म् अपगू᳓हमानः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

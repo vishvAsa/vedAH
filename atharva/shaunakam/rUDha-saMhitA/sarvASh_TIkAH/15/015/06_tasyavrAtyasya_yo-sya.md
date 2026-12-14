@@ -18,10 +18,10 @@ That is, doubtless, the wind, and not soma.
 His fourth vital breath, called Pervading is this Pavamana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ चतु॒र्थः प्रा॒णो वि॒भूर्नामा॒यं स पव॑मानः ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य चतुर्थः᳓ प्राणो᳓ विभू᳓र् ना᳓मायं᳓ स᳓ प᳓वमानः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

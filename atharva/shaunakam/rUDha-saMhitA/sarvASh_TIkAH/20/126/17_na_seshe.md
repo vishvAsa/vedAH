@@ -8,10 +8,10 @@ title = "१७ न सेशे"
 Indra speaks. Non fortis est ille cujus, quum sederit, membrum pilosum se extendit: fortis vero est ille cujus mentula laxe inter femora dependet. Super omnia est Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न सेशे॒ यस्य॑ रोम॒शं नि॑षे॒दुषो॑ वि॒जृम्भ॑ते।  
-सेदी॑शे॒ यस्य॒ रम्ब॑तेऽन्त॒रा क्थ्या॒३॒॑ कपृ॒द्विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+न᳓ से᳓शे य᳓स्य रोमशं᳓ निषेदु᳓षो विजृ᳓म्भते ।  
+से᳓दीशे य᳓स्य र᳓म्बते ऽन्तरा᳓ सक्थ्या᳙३ क᳓पृत् वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

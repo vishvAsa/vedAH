@@ -17,10 +17,10 @@ me, in order to length of life, O girdle.
 Thou whom primeval Rishis girt about them, they who made the world, As such do thou encircle me, O Girdle, for long days of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां त्वा॒ पूर्वे॑ भूत॒कृत॒ ऋष॑यः परिबेधि॒रे।  
-सा त्वं परि॑ ष्वजस्व॒ मां दी॑र्घायु॒त्वाय॑ मेखले ॥
+यां᳓ त्वा पू᳓र्वे भूतकृ᳓त ऋ᳓षयः परिबेधिरे᳓ ।  
+सा᳓ त्वं᳓ प᳓रि ष्वजस्व मां᳓ दीर्घायुत्वा᳓य मेखले ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

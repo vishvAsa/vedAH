@@ -21,9 +21,9 @@ hail!' See my note, p. 770, ¶3.⌋
 Hail to the two Vratya hymns!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्रा॒त्याभ्यां॒ स्वाहा॑ ॥
+व्रात्या᳓भ्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

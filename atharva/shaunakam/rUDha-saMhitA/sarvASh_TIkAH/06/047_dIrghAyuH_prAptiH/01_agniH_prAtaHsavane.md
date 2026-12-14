@@ -45,10 +45,10 @@ May he, the purifier, grant us wealth [1];
 May we that share the draught be long-lived.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः प्रा॑तःसव॒ने पा॑त्व॒स्मान्वै॑श्वान॒रो वि॑श्व॒कृद्वि॒श्वशं॑भूः।  
-स नः॑ पाव॒को द्रवि॑णे दधा॒त्वायु॑ष्मन्तः स॒हभ॑क्षाः स्याम ॥
+अग्निः᳓ प्रातःसवने᳓ पात्व् अस्मा᳓न् वैश्वानरो᳓ विश्वकृ᳓द् विश्व᳓शंभूः ।  
+स᳓ नः पावको᳓ द्र᳓विणे दधात्व् आ᳓युष्मन्तः सह᳓भक्षाः स्याम ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

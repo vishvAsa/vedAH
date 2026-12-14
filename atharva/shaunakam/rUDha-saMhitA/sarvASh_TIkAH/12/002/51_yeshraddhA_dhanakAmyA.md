@@ -28,10 +28,10 @@ authorize the resolution *ṣa-ām* in **c**.
 The faithless, who from lust of wealth abide with him who feeds on flesh, For ever set upon the fire an alien caldron, not their own.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये᳡श्र॒द्धा ध॑नका॒म्या क्र॒व्यादा॑ स॒मास॑ते।  
-ते वा अ॒न्येषां॑ कु॒म्भीं प॒र्याद॑धति सर्व॒दा ॥
+ये᳓ ऽश्रद्धा᳓ धनकाम्या᳓ क्रव्या᳓दा समा᳓सते ।  
+ते᳓ वा᳓ अन्ये᳓षां कुम्भीं᳓ पर्या᳓दधति सर्वदा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

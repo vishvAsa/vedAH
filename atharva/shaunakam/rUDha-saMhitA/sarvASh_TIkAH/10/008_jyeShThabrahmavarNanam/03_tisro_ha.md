@@ -30,10 +30,10 @@ defective fourth pāda. Ppp. reads *na* (for *ha*) and *vimānaṁ* in
 Three generations have gone by and vanished and others near have entered into sunlight. There stood on high he who metes out the region into green, plants hath passed the Golden-coloured.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो ह॑ प्र॒जा अ॑त्या॒यमा॑य॒न्न्य१॒॑न्या अ॒र्कम॒भितो॑ऽविशन्त।  
-बृ॒हन्ह॑ तस्थौ॒ रज॑सो वि॒मानो॒ हरि॑तो॒ हरि॑णी॒रा वि॑वेश ॥
+तिस्रो᳓ ह प्रजा᳓ अत्याय᳓म् आयन् न्य् अ᳙न्या᳓ अर्क᳓म् अभि᳓तो ऽविशन्त ।  
+बृह᳓न् ह तस्थौ र᳓जसो विमा᳓नो ह᳓रितो ह᳓रिणीर् आ᳓ विवेश ॥
 </details>
 
 <details><summary>पदपाठः</summary>

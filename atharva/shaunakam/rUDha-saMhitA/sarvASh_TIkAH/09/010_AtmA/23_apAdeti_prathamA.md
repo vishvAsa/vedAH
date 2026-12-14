@@ -24,10 +24,10 @@ reads *ād ṛtasya*.
 The footless Maid precedeth footed creatures. Who marketh, Mitra Varuna! this your doing? The Babe unborn supporteth this world's burthen, supporteth Right and watcheth Wrong and Falsehood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पादे॑ति प्रथ॒मा प॒द्वती॑नां॒ कस्तद्वां॑ मित्रावरु॒णा चि॑केत।  
-गर्भो॑ भा॒रं भ॑र॒त्या चि॑दस्या ऋ॒तं पिप॑र्त्यनृ॑तं॒ नि पा॑ति ॥
+अपा᳓द् एति प्रथमा᳓ पद्व᳓तीनां क᳓स् त᳓द् वां मित्रावरुणा᳓ चिकेत ।  
+ग᳓र्भो भारं᳓ भरत्य् आ᳓ चिद् अस्या ऋतं᳓ पि᳓पर्ति अ᳓नृतं नि᳓ पाति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

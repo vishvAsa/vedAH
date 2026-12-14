@@ -24,10 +24,10 @@ neither there nor here. The three following verses are the same with ii.
 I kill you, worms, as Atri, as Kanva and Jamadagni killed. I crush the worms to pieces with a spell that erst Agastya used.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रि॑शी॒र्षाणं॑ त्रिक॒कुदं॒ क्रिमिं॑ सा॒रङ्ग॒मर्जु॑नम्।  
-शृ॒णाम्य॑स्य पृ॒ष्टीरपि॑ वृश्चामि॒ यच्छिरः॑ ॥
+त्रिशीर्षा᳓णं त्रिककु᳓दं क्रि᳓मिं सार᳓ङ्गम् अ᳓र्जुनम् ।  
+शृणा᳓म्य् अस्य पृष्टी᳓र् अ᳓पि वृश्चामि य᳓च् छि᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -27,10 +27,10 @@ suggests that *śavarta* may be for *śavavarta* 'Aaswurm, Made.'⌋
 They gave the hooves to tortoises, to Sarama scraps of the feet: His undigested food they gave to worms and things that creep and crawl.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ते कुष्ठि॑काः स॒रमा॑यै कु॒र्मेभ्यो॑ अदधुः श॒फान्।  
-ऊब॑ध्यमस्य की॒टेभ्यः॑ श्वव॒र्तेभ्यो॑ अधारयन् ॥
+ते᳓ कु᳓ष्ठिकाः सर᳓मायै कुर्मे᳓भ्यो अदधुः शफा᳓न् ।  
+ऊ᳓बध्यम् अस्य कीते᳓भ्यः श्ववर्ते᳓भ्यो अधारयन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

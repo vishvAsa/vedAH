@@ -24,10 +24,10 @@ is a misreading for this.
 Thy firm and triply-barred protection, Kama! thy spell, made weapon-proof extended armour With that drive thou my foemen to a distance. May cattle, vital breath, and life forsake them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ काम॒ शर्म॑ त्रि॒वरू॑थमु॒द्भु ब्रह्म॒ वर्म॒ वित॑तमनतिव्या॒ध्यं᳡ कृ॒तम्।  
-तेन॑ स॒पत्ना॒न्परि॑ वृङ्ग्धि॒ ये मम॒ पर्ये॑नान्प्रा॒णः प॒शवो॒ जीव॑नं वृणक्तु ॥
+य᳓त् ते काम श᳓र्म त्रिव᳓रूथम् उद्भु᳓ ब्र᳓ह्म व᳓र्म वि᳓ततम् अनतिव्याध्यं᳙ कृत᳓म् ।  
+ते᳓न सप᳓त्नान् प᳓रि वृङ्ग्धि ये᳓ म᳓म प᳓र्य् एनान् प्राणः᳓ पशा᳓वो जी᳓वनं वृणक्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

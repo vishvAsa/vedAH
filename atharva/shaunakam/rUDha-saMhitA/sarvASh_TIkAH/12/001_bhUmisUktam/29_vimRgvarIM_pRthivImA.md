@@ -24,10 +24,10 @@ a cushion.
 I speak to Prithivi the purifier, to patient Earth who groweth strong through Brahma. O Earth, may we recline on thee who bearest strength, increase, portioned share of food, and fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒मृग्व॑रीं पृथि॒वीमा व॑दामि क्ष॒मां भूमिं॒ ब्रह्म॑णा वावृधा॒नाम्।  
-ऊर्जं॑ पु॒ष्टं बिभ्र॑तीमन्नभा॒गं घृ॒तं त्वा॑भि॒ नि षी॑देम भूमे ॥
+विमृ᳓ग्वरीं पृथिवी᳓म् आ᳓ वदामि क्षमां᳓ भू᳓मिं ब्र᳓ह्मणा वावृधाना᳓म् ।  
+ऊ᳓र्जं पुष्टं᳓ बि᳓भ्रतीम् अन्नभागं᳓ घृतं᳓ त्वाभि नि᳓ षीदेम भूमे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

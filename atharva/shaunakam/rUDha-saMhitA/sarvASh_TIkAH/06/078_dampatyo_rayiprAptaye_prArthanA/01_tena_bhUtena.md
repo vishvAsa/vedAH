@@ -26,10 +26,10 @@ verse by the very different reading *jāyāṁ yām asmā ’vidaṁ sā rasenā
 Let this man be again bedewed with this presented sacrifice. And comfort with the sap of life the bride whom they have brought to him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेन॑ भू॒तेन॑ ह॒विषा॒यमा प्या॑यतां॒ पुनः॑।  
-जा॒यां याम॑स्मा॒ आवा॑क्षु॒स्तां रसे॑ना॒भि व॑र्धताम् ॥
+ते᳓न भूते᳓न हवि᳓षाय᳓म् आ᳓ प्यायतां पु᳓नः ।  
+जाया᳓म् या᳓म् अस्मा आ᳓वाक्षुस् ता᳓म् र᳓सेनाभि᳓ वर्धताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

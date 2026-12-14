@@ -19,10 +19,10 @@ An accent-mark under the *nya* of *rājanya* in **c** has been lost.
 The Gods, O Prince, have not bestowed this cow on thee to eat thereof. Seek not, Rajanya, to devour the Brahman's cow which none may eat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैतां ते॑ दे॒वा अ॑ददु॒स्तुभ्यं॑ नृपते॒ अत्त॑वे।  
-मा ब्रा॑ह्म॒णस्य॑ राजन्य॒ गां जि॑घत्सो अना॒द्याम् ॥
+नै᳓तां᳓ ते देवा᳓ अददुस् तु᳓भ्यं नृपते अ᳓त्तवे ।  
+मा᳓ ब्राह्मण᳓स्य राजन्य गां᳓ जिघत्सो अनाद्या᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

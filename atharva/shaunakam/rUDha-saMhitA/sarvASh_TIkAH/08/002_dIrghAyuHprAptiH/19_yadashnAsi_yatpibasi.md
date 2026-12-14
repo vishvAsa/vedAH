@@ -19,10 +19,10 @@ The comm. reads strangely *kṛchrāt* instead of *kṣsyās* in **b**.
 Thy food, thy drink, whate'er they be corn grown by cultivation, milk, Food eatable, uneatable, I make all poisonless for thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒श्नासि॒ यत्पि॑बसि धा॒न्यं᳡ कृ॒ष्याः पयः॑।  
-यदा॒द्यं१॒॑ यद॑ना॒द्यं सर्वं॑ ते॒ अन्न॑मवि॒षं कृ॑णोमि ॥
+य᳓द् अश्ना᳓सि य᳓त् पिबसि धान्यं᳙ कृष्याः᳓ प᳓यः ।  
+य᳓द् आद्य᳙१ं य᳓द् अनाद्यं᳓ स᳓र्वं ते अ᳓न्नम् अविषं᳓ कृणोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

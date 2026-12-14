@@ -24,9 +24,9 @@ triṣṭubh; 73. āsury uṣṇih.*\]
 Let Agni burn the spiteful wretch when crushed to death and slain by thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वया॒ प्रमू॑र्णं मृदि॒तम॒ग्निर्द॑हतु दु॒श्चित॑म् ॥
+त्व᳓या प्र᳓मूर्णं मृदित᳓म् अग्नि᳓र् दहतु दुश्चि᳓तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

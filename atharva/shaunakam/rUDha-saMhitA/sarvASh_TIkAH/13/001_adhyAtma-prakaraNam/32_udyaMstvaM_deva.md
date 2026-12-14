@@ -19,10 +19,10 @@ taṁ hantv adhamaṁ tamaḥ*. ⌊We had our **d** at x. 3. 9 **d**.⌋
 Ascending up on high, O God. O Surya, drive my foes away. Yea, beat them backward with the stone: to deepest darkness let them go.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒द्यंस्त्वं दे॑व सूर्य स॒पत्ना॒नव॑ मे जहि।  
-अवै॑ना॒नश्म॑ना जहि॒ ते य॑न्त्वध॒मं तमः॑ ॥
+उद्यं᳓स् त्वं᳓ देव सूर्य सप᳓त्नान् अ᳓व मे जहि ।  
+अ᳓वैनान् अ᳓श्मना जहि ते᳓ यन्त्व् अधमं᳓ त᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

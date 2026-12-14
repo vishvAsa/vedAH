@@ -17,9 +17,9 @@ ones, the *sadā́nvās*,—
 Carry away to Such-an-one niggard fiends, hostile demons, and Sadanvas,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ते॒३॒॑ऽमुष्मै॒परा॑ वहन्त्व॒राया॑न्दु॒र्णाम्नः॑ स॒दान्वाः॑ ॥
+ते᳙३ ऽमु᳓ष्मै प᳓रा वहन्त्व् अरा᳓यान् दुर्णा᳓म्नः सदा᳓न्वाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

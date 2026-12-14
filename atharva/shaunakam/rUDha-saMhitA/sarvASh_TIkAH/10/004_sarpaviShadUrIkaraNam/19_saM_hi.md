@@ -20,10 +20,10 @@ would be equally correct here. Ppp. reads *pāuñjiṣṭhī ’va*.
 Their heads have I seized firmly as a fisher grasps the spotted prey, Waded half through the stream and washed the poison of the serpents off.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं हि शी॒र्षाण्यग्र॑भं पौञ्जि॒ष्ठ इ॑व॒ कर्व॑रम्।  
-सिन्धो॒र्मध्यं॑ प॒रेत्य॒ व्य᳡निज॒महे॑र्वि॒षम् ॥
+सं᳓ हि᳓ शीर्षा᳓ण्य् अ᳓ग्रभं पौञ्जिष्ठ᳓ इव क᳓र्वरम् ।  
+सि᳓न्धोर् म᳓ध्यं परे᳓त्य व्य् अ᳙निजम् अ᳓हेर् विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

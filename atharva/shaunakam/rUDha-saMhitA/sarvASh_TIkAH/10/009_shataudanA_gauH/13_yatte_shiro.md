@@ -19,10 +19,10 @@ part of **b** *yāu ca te akṣāu* ⌊cf. vs. 14⌋.
 Let thy head, let thy mouth, let both thine ears, and those two jaws of thine. Pour for the giver mingled curd, and flowing butter, milk, and mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ शिरो॒ यत्ते॒ मुखं॒ यौ कर्णौ॒ ये च॑ ते॒ हनू॑।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓त् ते शि᳓रो य᳓त् ते मु᳓खं यौ᳓ क᳓र्णौ ये᳓ च ते ह᳓नू ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

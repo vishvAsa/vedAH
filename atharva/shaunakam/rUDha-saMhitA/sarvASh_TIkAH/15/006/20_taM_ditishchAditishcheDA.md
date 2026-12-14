@@ -14,9 +14,9 @@ and Iḍā and Indrāṇī.
 Diti and Aditi and Ida and Indrani followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं दिति॒श्चादि॑ति॒श्चेडा॑ चेन्द्रा॒णी चा॑नु॒व्य᳡चलन् ॥
+त᳓म् दि᳓तिश् चा᳓दितिश् चे᳓डा चेन्द्राणी᳓ चानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

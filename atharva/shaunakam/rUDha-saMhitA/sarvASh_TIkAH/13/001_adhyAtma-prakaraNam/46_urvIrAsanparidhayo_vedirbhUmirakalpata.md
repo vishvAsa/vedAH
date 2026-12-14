@@ -18,10 +18,10 @@ cold and heat.
 The earth was made his altar, and the wide expanses were the fence. There Rohita established both these Agnis, fervent heat and cold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒र्वीरा॑सन्परि॒धयो॒ वेदि॒र्भूमि॑रकल्पत।  
-तत्रै॒ताव॒ग्नी आध॑त्त हि॒मं घ्रं॒सं च॒ रोहि॑तः ॥
+उर्वी᳓र् आसन् परिध᳓यो वे᳓दिर् भू᳓मिर् अकल्पत ।  
+त᳓त्रैता᳓व् अग्नी᳓ आ᳓धत्त हिमं᳓ घ्रंसं᳓ च रो᳓हितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

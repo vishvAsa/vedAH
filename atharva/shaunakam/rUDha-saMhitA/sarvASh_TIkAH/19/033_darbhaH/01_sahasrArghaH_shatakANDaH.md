@@ -25,10 +25,10 @@ is identical with 32. 10 **c**.⌋ \*⌊Other forms like *sṛjātu* under 7.
 Hundred stemmed, succulent, and worth a thousand, the Royal Rite of plants, the Water's Agni, Let this same Darbha guard us from all quarters. This Godlike Amulet shall with life endow us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑हस्रा॒र्घः श॒तका॑ण्डः॒ पय॑स्वान॒पाम॒ग्निर्वी॒रुधां॑ राज॒सूय॑म्।  
-स नो॒ऽयं द॒र्भः परि॑ पातु वि॒श्वतो॑ दे॒वो म॒णिरायु॑षा॒ सं सृ॑जाति नः ॥
+सहस्रार्घः᳓ शत᳓काण्डः प᳓यस्वान् अपा᳓म् अग्नि᳓र् वीरु᳓धां राजसू᳓यम् ।  
+स᳓ नो ऽयं᳓ दर्भः᳓ प᳓रि पातु विश्व᳓तो देवो᳓ मणि᳓र् आ᳓युषा सं᳓ सृजाति नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

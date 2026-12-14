@@ -24,10 +24,10 @@ notice of the irregularity.
 Through whom doth he abide with Gods? Through whom with the Celestial Tribes? Why is this other called a star? Why is this called the Real Power?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केन॑ दे॒वाँ अनु॑ क्षियति॒ केन॒ दैव॑जनीर्विशः।  
-केने॒दम॒न्यन्नक्ष॑त्रं॒ केन॒ सत्क्ष॒त्रमु॑च्यते ॥
+के᳓न देवाँ᳓ अ᳓नु क्षियति के᳓न दै᳓वजनीर् विशः ।  
+के᳓नेद᳓म् अन्य᳓न् न᳓क्षत्रं के᳓न स᳓त् क्षत्र᳓म् उच्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

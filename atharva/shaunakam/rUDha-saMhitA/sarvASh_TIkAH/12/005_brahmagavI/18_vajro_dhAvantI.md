@@ -17,9 +17,9 @@ title = "१८ वज्रो धावन्ती"
 Running she is a thunderbolt, when driven away she is Vaisva- nara;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वज्रो॒ धाव॑न्ती वैश्वान॒र उद्वी॑ता ॥
+व᳓ज्रो धा᳓वन्ती वैश्वानर᳓ उ᳓द्वीता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

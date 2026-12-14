@@ -35,10 +35,10 @@ any known rule. \*⌊So Keśava to Kāuś. 50. 16.⌋
 What time the heavenly bodies chose the Weather Prophet as their King, They brought him favouring weather, and, Let this be his do- main, they said.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॑क॒धूमं॒ नक्ष॑त्राणि॒ यद्राजा॑न॒मकु॑र्वत।  
-भ॑द्रा॒हम॑स्मै॒ प्राय॑च्छन्नि॒दं रा॒ष्ट्रमसा॒दिति॑ ॥
+शकधू᳓मं न᳓क्षत्राणि य᳓द् रा᳓जानम् अ᳓कुर्वत ।  
+भद्राह᳓म् अस्मै प्रा᳓यछन् इदं᳓ राष्ट्र᳓म् अ᳓साद् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

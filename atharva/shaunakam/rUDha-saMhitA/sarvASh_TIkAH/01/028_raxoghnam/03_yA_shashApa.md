@@ -28,10 +28,10 @@ intrusion, but completes the sense.
 She who hath cursed us with a curse, or hath conceived a murderous sin; Or seized our son to take his blood, let her devour the child she bare.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या श॒शाप॒ शप॑नेन॒ याघं मूर॑माद॒धे।  
-या रस॑स्य॒ हर॑णाय जा॒तमा॑रे॒भे तो॒कम॑त्तु॒ सा ॥
+या᳓ शशा᳓प श᳓पनेन या᳓घं᳓ मू᳓रम् आदधे᳓ ।  
+या᳓ र᳓सस्य ह᳓रणाय जात᳓म् आरेभे᳓ तोक᳓म् अत्तु सा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

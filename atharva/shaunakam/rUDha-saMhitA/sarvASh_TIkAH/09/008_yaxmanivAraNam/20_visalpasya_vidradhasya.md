@@ -19,10 +19,10 @@ vātīkālasya.
 Of piercing pain, of abscesses, rheumatic ache, ophthalmia-- I have evoked the poison-taint of all Consumptions out of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑स॒ल्पस्य॑ विद्र॒धस्य॑ वातीका॒रस्य॑ वाल॒जेः।  
-यक्ष्मा॑णां॒ सर्वे॑षां वि॒षं निर॑वोचम॒हं त्वत् ॥
+विसल्प᳓स्य विद्रध᳓स्य वातीकार᳓स्य वालजेः᳓ ।  
+य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓र् अवोचम् अहं᳓ त्व᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

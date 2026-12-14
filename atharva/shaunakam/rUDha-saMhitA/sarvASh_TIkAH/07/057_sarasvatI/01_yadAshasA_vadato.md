@@ -26,10 +26,10 @@ and one (E.) has correspondingly *pṛṇa*. Both verses are irregular
 Whatever trouble hath disturbed and shaken me--I speak with hope, I move, imploring, 'mid the folk What harm my body in myself hath suffered, now let Sarasvati relieve with fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॒शसा॒ वद॑तो मे विचुक्षु॒भे यद्याच॑मानस्य॒ चर॑तो॒ जनाँ॒ अनु॑।  
-यदा॒त्मनि॑ त॒न्वो᳡ मे॒ विरि॑ष्टं॒ सर॑स्वती॒ तदा पृ॑णद्घृ॒तेन॑ ॥
+य᳓द् आश᳓सा व᳓दतो मे विचुक्षुभे᳓ य᳓द् या᳓चमानस्य च᳓रतो ज᳓नाँ अ᳓नु ।  
+य᳓द् आत्म᳓नि तन्वो᳙ मे वि᳓रिष्टं स᳓रस्वती त᳓द् आ᳓ पृणद् घृते᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>

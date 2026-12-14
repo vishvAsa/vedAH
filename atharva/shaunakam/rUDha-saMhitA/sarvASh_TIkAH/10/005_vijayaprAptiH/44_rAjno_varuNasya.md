@@ -22,10 +22,10 @@ present verse (prose) reads most naturally as 10: 12 + 7 = 29 syllables.
 Thou art the bound of Varuna the King. Bind, such an one, the son of such a woman, in vital breath and in the food that feeds him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-राज्ञो॒ वरु॑णस्य ब॒न्धो᳡सि॑।  
-सो॒३॒॑मुमा॑मुष्याय॒णम॒मुष्याः॑ पु॒त्रमन्ने॑ प्रा॒णे ब॑धान ॥
+रा᳓ज्ञो व᳓रुणस्य बन्धो᳓ ऽसि ।  
+सो᳓ ऽमु᳓म् आमुष्यायण᳓म् अमु᳓ष्याः पुत्र᳓म् अ᳓न्ने प्राणे᳓ बधान ॥
 </details>
 
 <details><summary>पदपाठः</summary>

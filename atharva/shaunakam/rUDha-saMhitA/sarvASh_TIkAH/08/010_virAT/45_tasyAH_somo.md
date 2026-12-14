@@ -13,9 +13,9 @@ title = "४५ तस्याः सोमो"
 तस्याः॒ सोमो॒ राजा॑ व॒त्स आसी॒च्छन्दः॒ पात्र॑म् ॥१४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्याः॒ सोमो॒ राजा॑ व॒त्स आसी॒च्छन्दः॒ पात्र॑म्।
+त᳓स्याः सो᳓मो रा᳓जा वत्स᳓ आ᳓सीच् छ᳓न्दः पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

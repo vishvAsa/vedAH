@@ -25,10 +25,10 @@ which the Anukr. gives a different name.
 Be reverence paid to him, that highest Brahma, whose base is Earth, his belly Air, who made the sky to be his head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ भूमिः॑ प्र॒मान्तरि॑क्षमु॒तोदर॑म्।  
-दिवं॒ यश्च॒क्रे मू॒र्धानं॒ तस्मै॑ ज्ये॒ष्ठाय॒ ब्रह्म॑णे॒ नमः॑ ॥
+य᳓स्य भू᳓मिः प्रमा᳓न्त᳓रिक्षम् उतो᳓द᳓रम् ।  
+दि᳓वं य᳓श् चक्रे᳓ मूर्धा᳓नं त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

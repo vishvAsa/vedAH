@@ -8,9 +8,9 @@ title = "१३ शृङ्ग उत्पन्न"
 When the horn s blast hath sounded forth
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शृङ्ग॑ उत्पन्न ॥
+शृ᳓ङ्ग उत्पन्न ॥
 </details>
 
 <details><summary>पदपाठः</summary>

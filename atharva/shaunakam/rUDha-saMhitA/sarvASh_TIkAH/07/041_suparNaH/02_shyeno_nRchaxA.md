@@ -21,10 +21,10 @@ That is, probably, 'a pleasant life.' Ppp. makes *nṛcakṣās* and
 The heavenly Falcon, viewing men, well-pinioned, strength-giver, hundred-footed, hundred-nested, Shall give us treasure which was taken from us. May it be rich in food among our Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्ये॒नो नृ॒चक्षा॑ दि॒व्यः सु॑प॒र्णः स॒हस्र॑पाच्छ॒तयो॑निर्वयो॒धाः।  
-स नो॒ नि य॑च्छा॒द्वसु॒ यत्परा॑भृतम॒स्माक॑मस्तु पि॒तृषु॑ स्व॒धाव॑त् ॥
+श्येनो᳓ नृच᳓क्षा दिव्यः᳓ सुपर्णः᳓ सह᳓स्रपाच् छत᳓योनिर् वयोधाः᳓ ।  
+स᳓ नो नि᳓ यछाद् व᳓सु य᳓त् प᳓राभृतम् अस्मा᳓कम् अस्तु पितृ᳓षु स्वधा᳓वत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

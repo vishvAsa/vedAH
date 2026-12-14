@@ -8,9 +8,9 @@ title = "१७ व्याप पूरुषः"
 The man pervaded thoroughly
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्याप॒ पूरु॑षः ॥
+व्या᳓प पू᳓रुषः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

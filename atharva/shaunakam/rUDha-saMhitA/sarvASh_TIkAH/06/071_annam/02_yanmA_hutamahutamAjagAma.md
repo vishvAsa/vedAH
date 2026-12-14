@@ -26,10 +26,10 @@ of TA's **c** given under vs. 1 above) *yad devānāṁ cakṣuṣākaśīnā*,
 Whatever, sacrificed or not, hath reached me, bestowed by men and sanctioned by the Fathers, Whereby my heart seems to leap up, may Agni the Hotar make that sacrifice well-offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मा॑ हु॒तमहु॑तमाज॒गाम॑ द॒त्तं पि॒तृभि॒रनु॑मतं मनु॒ष्यैः᳡।  
-यस्मा॑न्मे॒ मन॒ उदि॑व॒ रार॑जीत्य॒ग्निष्टद्धोता॒ सुहु॑तं कृणोतु ॥
+य᳓न् मा हुत᳓म् अ᳓हुतम् आजगा᳓म दत्तं᳓ पितृ᳓भिर् अ᳓नुमतं मनुष्यैः᳓ ।  
+य᳓स्मान् मे म᳓न उ᳓द् इव रा᳓रजीत्य् अग्नि᳓ष् ट᳓द् धो᳓ता सु᳓हुतं कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

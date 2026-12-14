@@ -19,9 +19,9 @@ summer months guardians, and *yajñāyajñíya* and *vāmadevyá* attendants.
 वा॒स॒न्तौ मासौ॑ गो॒प्तारा॒वकु॑र्वन् बृ॒हच्च॑ रथंत॒रं चा॑नुष्ठा॒तारौ॑ ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॑स॒न्तौ मासौ॑गो॒प्तारा॒वकु॑र्वन्बृ॒हच्च॑ रथन्त॒रं चा॑नुष्ठा॒तारौ॑ ॥
+वासन्तौ᳓ मा᳓सौ गोप्ता᳓राव् अ᳓कुर्वन् बृह᳓च् च रथंतरं᳓ चानुष्ठाता᳓रौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

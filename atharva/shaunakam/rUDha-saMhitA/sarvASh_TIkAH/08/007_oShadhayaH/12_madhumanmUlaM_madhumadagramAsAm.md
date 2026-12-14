@@ -23,10 +23,10 @@ sambhūtās* 'originated,' which is easier.
 Sweet is their root, sweet are these Plants' top branches, sweet also is their intermediate portion; Sweet is their foliage, and sweet their blossom, combined with sweetness is their taste of Amrit: food, fatness let them yield, with kine preceding.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मधु॑म॒न्मूलं॒ मधु॑म॒दग्र॑मासां॒ मधु॑म॒न्मध्यं॑ वी॒रुधां॑ बभूव।  
-मधु॑मत्प॒र्णं मधु॑म॒त्पुष्प॑मासां॒ मधोः॒ सम्भ॑क्ता अ॒मृत॑स्य भ॒क्षो घृ॒तमन्नं॑ दुह्रतां॒ गोपु॑रोगवम् ॥
+म᳓धुमन् मू᳓लं म᳓धुमद् अ᳓ग्रम् आसाम् म᳓धुमन् म᳓ध्यं वीरु᳓धां बभूव ।  
+म᳓धुमत् पर्णं᳓ म᳓धुमत् पु᳓ष्पम् आसां म᳓धोः स᳓म्भक्ता अमृ᳓तस्य भक्षो᳓ घृत᳓म् अ᳓न्नं दुह्रतां गो᳓पुरोगवम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

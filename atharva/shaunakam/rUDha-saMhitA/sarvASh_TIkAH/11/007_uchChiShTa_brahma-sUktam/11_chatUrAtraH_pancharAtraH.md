@@ -23,10 +23,10 @@ Prāt. iv. 80.
 Sacrifice of four nights, of five, of six nights, day and night conjoined, Shodai, seven-night sacrifice, all these sprang from the Residue, these which the Immortal One contains.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चतूरा॒त्रः प॑ञ्चरा॒त्रः ष॑ड्रा॒त्रश्चो॒भयः॑ स॒ह।  
-षो॑ड॒शी स॑प्तरा॒त्रश्चोच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॒ ये य॒ज्ञा अ॒मृते॑ हि॒ताः ॥
+चतूरात्रः᳓ पञ्चरात्रः᳓ षड्रात्र᳓श् चोभ᳓यः सह᳓ ।  
+षोडशी᳓ सप्तरात्र᳓श् चो᳓च्छिष्टाज् जज्ञिरे स᳓र्वे ये᳓ यज्ञा᳓ अमृ᳓ते हिताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

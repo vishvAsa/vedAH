@@ -18,9 +18,9 @@ Sūryā-hymn (xiv.).
 Hail to the two Surya hymns!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॒र्याभ्यां॒ स्वाहा॑ ॥
+सूर्या᳓भ्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

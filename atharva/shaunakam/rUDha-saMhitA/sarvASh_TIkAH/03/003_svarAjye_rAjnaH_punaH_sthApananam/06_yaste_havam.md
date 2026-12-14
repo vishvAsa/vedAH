@@ -22,10 +22,10 @@ would fairly rectify it. ⌊For *ava-gam*, see note to vs. 4.⌋
 He who disputes our calling thee, be he a stranger or akin. Drive him, O Indra, far away, and do thou bring this man to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ हवं॑ वि॒वद॑त्सजा॒तो यश्च॒ निष्ट्यः॑।  
-अपा॑ञ्चमिन्द्र॒ तं कृ॒त्वाथे॒ममि॒हाव॑ गमय ॥
+य᳓स् ते ह᳓वं विव᳓दत् सजातो᳓ य᳓श् च नि᳓ष्ट्यः ।  
+अ᳓पाञ्चम् इन्द्र तं᳓ कृत्वा᳓थेम᳓म् इहा᳓व गमय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

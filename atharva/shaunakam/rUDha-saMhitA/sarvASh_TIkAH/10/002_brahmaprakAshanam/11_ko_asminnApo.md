@@ -21,10 +21,10 @@ is very stupidly defined as *jagatī* by the Anukr.
 Who stored in him floods turned in all directions, moving diverse and formed to flow in rivers, Hasty, red, copper-hued, and purple, running all ways in Purusha, upward and downward?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मि॒न्नापो॒ व्य᳡दधात्विषू॒वृतः॑ पुरू॒वृतः॑ सिन्धु॒सृत्या॑य जा॒ताः।  
-ती॒व्रा अ॑रु॒णा लोहि॑नीस्ताम्रधू॒म्रा ऊ॒र्ध्वा अवा॑चीः॒ पुरु॑षे ति॒रश्चीः॑ ॥
+को᳓ अस्मिन्न् आ᳓पो व्य् अ᳙दधात् विषूवृ᳓तः पुरूवृ᳓तः सिन्धुसृ᳓त्याय जाताः᳓ ।  
+तीव्रा᳓ अरुणा᳓ लो᳓हिनीस् ताम्रधूम्रा᳓ ऊर्ध्वा᳓ अ᳓वाचीः पु᳓रुषे तिर᳓श्चीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

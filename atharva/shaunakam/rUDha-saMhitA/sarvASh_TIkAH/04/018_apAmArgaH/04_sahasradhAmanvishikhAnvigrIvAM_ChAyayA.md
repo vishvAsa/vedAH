@@ -29,10 +29,10 @@ he regards as addressed to the *sahadevī*.
 Endowed with thousand powers! adjure the bald and those with necks awry. Back to its author turn the spell like a dear damsel to her friend!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सह॑स्रधाम॒न्विशि॑खा॒न्विग्री॑वां छायया॒ त्वम्।  
-प्रति॑ स्म च॒क्रुषे॑ कृ॒त्यां प्रि॒यां प्रि॒याव॑ते हर ॥
+स᳓हस्रधामन् वि᳓शिखान् वि᳓ग्रीवां छायया त्व᳓म् ।  
+प्र᳓ति स्म चक्रु᳓षे कृत्यां᳓ प्रियां᳓ प्रिया᳓वते हर ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

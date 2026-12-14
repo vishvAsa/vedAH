@@ -20,9 +20,9 @@ b.
 Dark-kneed, invested with a fiery mantle, Prithivi sharpen me and give me splendour!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निवा॑साः पृथि॒व्य᳡सित॒ज्ञूस्त्विषी॑मन्तं॒ संशि॑तं मा कृणोतु ॥
+अग्नि᳓वासाः पृथिव्य् अ᳙सितज्ञू᳓स् त्वि᳓षीमन्तं सं᳓शितं मा कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

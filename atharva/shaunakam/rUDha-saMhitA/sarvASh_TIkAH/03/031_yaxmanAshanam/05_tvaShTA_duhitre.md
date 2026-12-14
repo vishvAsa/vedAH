@@ -30,10 +30,10 @@ use of *íti*, reckon it here to pāda **a**.
 Tvashtar prepares the bridal of his daughter; then all this world of life departs and leaves him. I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वष्टा॑ दुहि॒त्रे व॑ह॒तुं यु॑न॒क्तीती॒दं विश्वं॒ भुव॑नं॒ वि या॑ति।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+त्व᳓ष्टा दुहित्रे᳓ वहतुं᳓ युनक्ती᳓तीदं᳓ वि᳓श्वं भु᳓वनं वि᳓ याति ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

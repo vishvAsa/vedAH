@@ -24,10 +24,10 @@ amuses himself with etymologizing *svasṛ* as *svayant eva sāriṇī*.
 Dawn drives away her sister's gloom, and through her excellence makes her retrace her path. Through her may we gain God-appointed treasure, and with brave sons be glad through hundred winters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒षा अप॒ स्वसु॒स्तमः॒ सं व॑र्तयति वर्त॒निं सु॑जा॒तता॑।  
-अ॒या वाजं॑ दे॒वहि॑तं सनेम॒ मदे॑म श॒तहि॑माः सु॒वीराः॑ ॥
+उषा᳓ अ᳓प स्व᳓सुस् त᳓मः सं᳓ वर्तयति वर्तनिं᳓ सुजात᳓ता ।  
+अया᳓ वा᳓जं देव᳓हितं सनेम म᳓देम शत᳓हिमाः सुवी᳓राः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

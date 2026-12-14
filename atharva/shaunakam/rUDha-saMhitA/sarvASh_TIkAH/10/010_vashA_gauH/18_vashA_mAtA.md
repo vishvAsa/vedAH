@@ -20,10 +20,10 @@ The translation implies the obvious emendation of *yajñé* in **c** to
 The Kshatriya's mother is the Cow, thy mother, Svadha! is the Cow. Sacrifice is the weapon of the Cow: the thought arose from, her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा मा॒ता रा॑ज॒न्य᳡स्य व॒शा मा॒ता स्व॑धे॒ तव॑।  
-व॒शाया॑ य॒ज्ञ आयु॑धं॒ तत॑श्चि॒त्तम॑जायत ॥
+वशा᳓ माता᳓ राजन्य᳙स्य वशा᳓ माता᳓ स्वधे त᳓व ।  
+वशा᳓या यज्ञ᳓ आ᳓युधं त᳓तश् चित्त᳓म् अजायत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

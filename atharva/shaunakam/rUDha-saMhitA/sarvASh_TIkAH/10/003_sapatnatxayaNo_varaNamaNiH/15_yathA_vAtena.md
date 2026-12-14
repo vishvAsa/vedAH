@@ -19,11 +19,11 @@ variant. *Prá kṣiṇīhi* properly ought to be divided in our text.
 As, shattered by the tempest, trees lie withering ruined on the ground. Thus over throw my rivals thou, so crush them down and ruin. them, those born before and after. Let this Varana protect thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वाते॑न॒ प्रक्षी॑णा वृ॒क्षाः शेरे॒ न्य᳡र्पिताः।  
-ए॒वा स॒पत्नां॒स्त्वं मम॒ प्र क्षि॑णीहि॒ न्य᳡र्पय।  
-पूर्वा॑ञ्जा॒ताँ उ॒ताप॑रान्वर॒णस्त्वा॒भि र॑क्षतु ॥
+य᳓था वा᳓तेन प्र᳓क्षीणा वृक्षाः᳓ शे᳓रे न्य᳙र्पिताः ।  
+एवा᳓ सप᳓त्नांस् त्वं᳓ म᳓म प्र᳓ क्षिणीहि न्य् अ᳙र्पय ।  
+पू᳓र्वान् जाताँ᳓ उता᳓परान् वरण᳓स् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

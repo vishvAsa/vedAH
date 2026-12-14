@@ -85,10 +85,10 @@ iva svadhā́bhiḥ*.⌋
 Over all depths hath she gone up, and mounted, most mighty One, the sky's exalted summit. Over me now the loving Night is spreading with her auspicious. Godlike ways like Mitra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॒ विश्वा॑न्यरुहद्गम्भी॒रो वर्षि॑ष्ठमरुहन्त॒ श्रवि॑ष्ठाः।  
-उ॑श॒ती रात्र्यनु॒ सा भ॑द्रा॒भि ति॑ष्ठते मि॒त्र इ॑व स्व॒धाभिः॑ ॥
+अ᳓ति वि᳓श्वान्य् अरुहद् गम्भिरो᳓ व᳓र्षिष्ठम् अरुहन्त श्र᳓विष्ठाः ।  
+उशती᳓ रा᳓त्र्य् अ᳓नु सा᳓ भद्राभि᳓ तिष्ठते मित्र᳓ इव स्वधा᳓भिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

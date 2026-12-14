@@ -8,10 +8,10 @@ title = "०१ यदस्या अंहुभेद्याः"
 Si quis in hujus tenui rima praeditae feminae augustias fascinum intromittit, vaccae ungularum et Sakula. rum pisci- um more pudenda ejus agitantur.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑स्या अंहु॒भेद्याः॑ कृ॒धु स्थू॒लमु॒पात॑सत्।  
-मु॒ष्काविद॑स्या एज॒तो गो॑श॒फे श॑कु॒लावि॑व ॥
+य᳓द् अस्या अंहुभे᳓द्याः कृधु᳓ स्थूल᳓म् उपा᳓तसत् ।  
+मुष्का᳓वि᳓दस्या एजतो᳓ गोशफे᳓ शकुला᳓व् इव ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

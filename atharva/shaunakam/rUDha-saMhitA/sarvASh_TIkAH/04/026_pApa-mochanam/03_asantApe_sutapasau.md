@@ -20,10 +20,10 @@ reading *vām* for *aham* at end of **a**.
 I call on you who warm and cause no sorrow, deep, spacious, meet to be adored by poets. To me, O Heaven and Earth, be ye auspicious. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑सन्ता॒पे सु॒तप॑सौ हुवे॒ऽहमु॒र्वी ग॑म्भी॒रे क॒विभि॑र्नम॒स्ये॑।  
-द्यावा॑पृथिवी॒ भव॑तं मे स्यो॒ने ते नो॑ मुञ्चत॒मंह॑सः ॥
+असन्तापे᳓ सुत᳓पसौ हुवे ऽह᳓म् उर्वी᳓ गम्भीरे᳓ कवि᳓भिर् नमस्ये᳙ ।  
+द्या᳓वापृथिवी भ᳓वतं मे स्योने᳓ ते᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

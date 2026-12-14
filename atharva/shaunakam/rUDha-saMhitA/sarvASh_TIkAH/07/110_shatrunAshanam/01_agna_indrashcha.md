@@ -26,10 +26,10 @@ vs. 2.⌋
 Resistless, Agni, Indra, smite his foemen for the worshipper, For best foe-slayers are ye both.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्न॒ इन्द्र॑श्च दा॒शुषे॑ ह॒तो वृ॒त्राण्य॑प्र॒ति।  
-उ॒भा हि वृ॑त्र॒हन्त॑मा ॥
+अ᳓ग्न इ᳓न्द्रश् च दाशु᳓षे हतो᳓ वृत्रा᳓ण्य् अप्रति᳓ ।  
+उभा᳓ हि᳓ वृत्रह᳓न्तमा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

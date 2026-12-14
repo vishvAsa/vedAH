@@ -21,10 +21,10 @@ the **c, d** of a vs. which is immediately followed by our next vs.⌋
 I seize thine arms and draw them back, I bind a bandage on thy mouth. I with the anger of the God Agni have killed thy sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपा॑ञ्चौ त उ॒भौ बा॒हू अपि॑ नह्याम्या॒स्य᳡म्।  
-अ॒ग्नेर्दे॒वस्य॑ म॒न्युना॒ तेन॑ तेऽवधिषं ह॒विः ॥
+अ᳓पाञ्चौ त उभौ᳓ बाहू᳓ अ᳓पि नह्याम्य् आस्य᳙म् ।  
+अग्ने᳓र् देव᳓स्य मन्यु᳓ना ते᳓न ते ऽवधिषं हविः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

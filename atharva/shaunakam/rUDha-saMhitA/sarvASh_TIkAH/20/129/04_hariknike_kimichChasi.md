@@ -8,9 +8,9 @@ title = "०४ हरिक्निके किमिच्छसि"
 One of them is Hariknika. Hariknika, what seekest thou? (with previous verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हरि॑क्नि॒के किमि॑च्छसि ॥
+ह᳓रिक्निके᳓ कि᳓म् इछासि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

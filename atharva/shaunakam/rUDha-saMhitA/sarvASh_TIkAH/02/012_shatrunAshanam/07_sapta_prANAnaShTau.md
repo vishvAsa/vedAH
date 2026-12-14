@@ -33,10 +33,10 @@ reads for **c** *yamasya gacha sādanam.* ⌊In many parts of India today
 Thy sevenfold vital breath, thine eight marrows I rend away with prayer. With Agni as thine envoy, go, prepared, to Yama's dwelling place.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त प्रा॒णान॒ष्टौ म॒न्यस्तांस्ते॑ वृश्चामि॒ ब्रह्म॑णा।  
-अया॑ य॒मस्य॒ साद॑नम॒ग्निदू॑तो॒ अरं॑कृतः ॥
+सप्त᳓ प्राणा᳓न् अष्टौ᳓ मन्य᳓स् तां᳓स् ते वृश्चामि ब्र᳓ह्मणा ।  
+अ᳓या यम᳓स्य सा᳓दनम् अग्नि᳓दूतो अ᳓रंकृतः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

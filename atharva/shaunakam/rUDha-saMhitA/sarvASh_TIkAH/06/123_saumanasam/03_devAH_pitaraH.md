@@ -19,10 +19,10 @@ the accent of the first *asmi*.
 Gods are the Fathers, and the Fathers Gods. I am the very man I am.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देवाः॒ पित॑रः॒ पित॑रो॒ देवाः॑।  
-यो अस्मि॒ सो अ॑स्मि ॥
+दे᳓वाः पि᳓तरः पि᳓तरो दे᳓वाः ।  
+यो᳓ अ᳓स्मि सो᳓ अस्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

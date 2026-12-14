@@ -22,10 +22,10 @@ me ‘hīn ajambhayat*, and ⌊for **d**⌋ *kuśirṇīlaṁ naśonaśīṁ*.
 Indra hath given him up to me, the female viper and the male, The adder, him with stripes athwart. Kasarnila, Dasonasi.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॒ मेऽहि॑मरन्धय॒त्पृदा॑कुं च पृदा॒क्व᳡म्।  
-स्व॒जं तिर॑श्चिराजिं कस॒र्णीलं॒ दशो॑नसिम् ॥
+इ᳓न्द्रो मे᳓ ऽहिम् अरन्धयत् पृ᳓दाकुं च पृदाक्व᳓म् ।  
+स्वजं᳓ ति᳓रश्चिराजिं कसर्णी᳓लं द᳓शोनसिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

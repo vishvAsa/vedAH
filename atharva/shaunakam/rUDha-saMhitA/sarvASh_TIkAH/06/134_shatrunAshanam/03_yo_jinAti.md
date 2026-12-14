@@ -25,10 +25,10 @@ in the Anukr.
 Seek out the fierce oppressor, yea, strike only the oppressor dead. Down on the fierce oppressor's head strike at full length, O Thunderbolt!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो जि॒नाति॒ तमन्वि॑च्छ॒ यो जि॒नाति॒ तमिज्ज॑हि।  
-जि॑न॒तो व॑ज्र॒ त्वं सी॒मन्त॑म॒न्वञ्च॒मनु॑ पातय ॥
+यो᳓ जिना᳓ति त᳓म् अ᳓न्विछ यो᳓ जिना᳓ति त᳓म् इ᳓ज् जहि ।  
+जिनतो᳓ वज्र त्वं᳓ सीम᳓न्तम् अन्व᳓ञ्चम् अ᳓नु पातय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

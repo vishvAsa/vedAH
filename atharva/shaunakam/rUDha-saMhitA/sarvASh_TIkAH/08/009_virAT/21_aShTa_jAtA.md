@@ -23,10 +23,10 @@ and, in **d**, *api* for *abhi*.
 Eight Elements sprang up, first born of Order: the Priests divine are eight in number, Indra! Eight are the wombs of Aditi, eight her children; for the eighth night is the libation destined.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ष्ट जा॒ता भू॒ता प्र॑थम॒जर्तस्या॒ष्टेन्द्र॒र्त्विजो॒ दैव्या॒ ये।  
-अ॒ष्टयो॑नि॒रदि॑तिर॒ष्टपु॑त्राष्ट॒मीं रात्रि॑म॒भि ह॒व्यमे॑ति ॥
+अष्ट᳓ जाता᳓ भूता᳓ प्रथमजा᳓ ऋत᳓स्याष्टे᳓न्द्र ऋत्वि᳓जो दै᳓व्या ये᳓ ।  
+अष्ट᳓योनिर् अ᳓दितिर् अष्ट᳓पुत्रास्तमीं᳓ रा᳓त्रिम् अभि᳓ हव्य᳓म् एति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

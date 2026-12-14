@@ -28,10 +28,10 @@ kumbho ’horātramāsartusaṁvatsarādirūpo ‘vacchinno janyaḥ kālaḥ*.
 On Time is laid an overflowing beaker: this we behold in many a place appearing. He carries from us all these worlds of creatures. They call him Kala in the loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॒र्णः कु॒म्भोऽधि॑ का॒ल आहि॑त॒स्तं वै पश्या॑मो बहु॒धा नु सन्तः॑।  
-स इ॒मा विश्वा॒ भुव॑नानि प्र॒त्यङ्का॒लं तमा॒हुः प॑र॒मे व्यो᳡मन् ॥
+पूर्णः᳓ कुम्भो᳓ ऽधि काल᳓ आ᳓हितस् तं᳓ वै᳓ प᳓श्यामो बहुधा᳓ नु᳓ स᳓न्तम् ।  
+स᳓ इमा᳓ वि᳓श्वा भु᳓वनानि प्रत्य᳓ङ् कालं᳓ त᳓म् आहुः᳓ परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

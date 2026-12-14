@@ -21,10 +21,10 @@ Prāt. iii. 27. Ppp. reads *prācyaṁ* in **b**.
 Sprung, northward, from the Snowy Hill thou art conveyed to eastern men. There they deal out among themselves Kushtha's most noble qualities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑ङ्जा॒तो हि॒मव॑तः॒ स प्रा॒च्यां नी॑यसे॒ जन॑म्।  
-तत्र॒ कुष्ठ॑स्य॒ नामा॑न्युत्त॒मानि॒ वि भे॑जिरे ॥
+उ᳓दङ् जातो᳓ हिम᳓वतः स᳓ प्राच्यां᳓ नीयसे ज᳓नम् ।  
+त᳓त्र कु᳓ष्ठस्य ना᳓मान्य् उत्तमा᳓नि वि᳓ भेजिरे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ those of *-yuj* in vs. 25: *āśāsanāni*, *praśāsanāni*, *saṁśāsanāni*
 All earnest wishes, all commands, directions, and admonish- ments. Reflections, all deliberate plans entered the body as a home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒शिष॑श्च प्र॒शिष॑श्च सं॒शिषो॑ वि॒शिष॑श्च॒ याः।  
-चि॒त्तानि॒ सर्वे॑ संक॒ल्पाः शरी॑र॒मनु॒ प्रावि॑शन् ॥
+आशि᳓षश् च प्रशि᳓षश् च संशि᳓षो विशि᳓षश् च याः᳓ ।  
+चित्ता᳓नि स᳓र्वे संकल्पाः᳓ श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

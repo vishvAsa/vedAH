@@ -21,10 +21,10 @@ sky in general.
 Butter to thee in heaven thy home, O Agni! Manu this day hath kindled thee with butter. Let the Celestial Daughters bring thee butter: Let cows pour butter forth for thee, O Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तं ते॑ अग्ने दि॒व्ये स॒धस्थे॑ घृ॒तेन॒ त्वां मनु॑र॒द्या समि॑न्धे।  
-घृ॒तं ते॑ दे॒वीर्न॒प्त्य१॒॑ आ व॑हन्तु घृ॒तं तुभ्यं॑ दुह्रतां॒ गावो॑ अग्ने ॥
+घृतं᳓ ते अग्ने दिव्ये᳓ सध᳓स्थे घृते᳓न त्वां᳓ म᳓नुर् अद्या᳓ स᳓म् इन्धे ।  
+घृतं᳓ ते देवी᳓र् नप्त्य᳙१ आ᳓ वहन्तु घृतं᳓ तु᳓भ्यं दुह्रतां गा᳓वो अग्ने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ in this verse as *karśayitā śatrūṇāṁ tanūkartā*. Ppp. has in **c**
 Child of the wind firmament, sprung from the lightning and the light, May this the gold-born Shell that bears the pearl preserve us from distress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाता॑ज्जा॒तो अ॒न्तरि॑क्षाद्वि॒द्युतो॒ ज्योति॑ष॒स्परि॑।  
-स नो॑ हिरण्य॒जाः श॒ङ्खः कृश॑नः पा॒त्वंह॑सः ॥
+वा᳓ताज् जातो᳓ अन्त᳓रिक्षाद् विद्यु᳓तो ज्यो᳓तिषस् प᳓रि ।  
+स᳓ नो हिरण्यजाः᳓ शङ्खः᳓ कृ᳓शनः पात्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

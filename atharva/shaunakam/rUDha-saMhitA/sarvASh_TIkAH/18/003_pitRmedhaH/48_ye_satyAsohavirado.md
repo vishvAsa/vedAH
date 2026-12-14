@@ -27,10 +27,10 @@ see.
 Come, Agni, come with countless ancient Fathers, dwellers in light, primeval, God-adorers, Eaters and drinkers of oblation, truthful, who travel with the Deities and Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये स॒त्यासो॑हवि॒रदो॑ हवि॒ष्पा इन्द्रे॑ण दे॒वैः स॒रथं॑ तु॒रेण॑।  
-आग्ने॑ याहिसुवि॒दत्रे॑भिर॒र्वाङ्परैः॒ पूर्वै॒रृषि॑भिर्घर्म॒सद्भिः॑ ॥
+ये᳓ सत्या᳓सो हविर᳓दो हविष्पा᳓ इ᳓न्द्रेण देवैः᳓ सर᳓थं तुरे᳓ण ।  
+आ᳓ग्ने याहि सुविद᳓त्रेभिर् अर्वा᳓ङ् प᳓रैः पू᳓र्वैर् ऋ᳓षिभिर् घर्मस᳓द्भिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

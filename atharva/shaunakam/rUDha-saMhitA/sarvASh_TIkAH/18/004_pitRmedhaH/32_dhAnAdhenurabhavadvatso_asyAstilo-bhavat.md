@@ -23,10 +23,10 @@ bones. The first pāda is one syllable short.
 The grains of corn have now become a cow, the Sesamum her calf. He in the realm of Yama lives on her the inexhaustible.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒नाधे॒नुर॑भवद्व॒त्सो अ॑स्यास्ति॒लो᳡ऽभ॑वत्।  
-तां वै य॒मस्य॒ राज्ये॒ अक्षि॑ता॒मुप॑जीवति ॥
+धाना᳓ धेनु᳓र् अभवद् वत्सो᳓ अस्यास् तिलो᳓ ऽभवत् ।  
+तां᳓ वै᳓ यम᳓स्य रा᳓ज्ये अ᳓क्षिताम् उ᳓प जीवति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

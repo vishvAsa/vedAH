@@ -20,10 +20,10 @@ Ppp. is corrupt, mixing up our verses 6 and 7. It combines *pratīcīnā
 Against her comes the Angirasa, the Priest whose eye is over us. Turn back all witcheries and slay those practisers of magic arts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑ती॒चीन॑ आङ्गिर॒सोऽध्य॑क्षो नः पु॒रोहि॑तः।  
-प्र॒तीचीः॑ कृ॒त्या आ॒कृत्या॒मून्कृ॑त्या॒कृतो॑ जहि ॥
+प्रतीची᳓न आङ्गिरसो᳓ ऽध्यक्षो नः पुरो᳓हितः ।  
+प्रती᳓चीः कृत्या᳓ आकृ᳓त्यामू᳓न् कृत्याकृ᳓तो जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

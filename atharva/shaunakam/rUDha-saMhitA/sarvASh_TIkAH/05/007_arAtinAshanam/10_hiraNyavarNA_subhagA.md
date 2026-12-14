@@ -19,10 +19,10 @@ which this book is divided, ends here.
 Auspicious, with her golden hue, pillowed on gold, the mighty one To this Arati clad in robes of gold mine homage have I paid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यवर्णा सु॒भगा॒ हिर॑ण्यकशिपुर्म॒ही।  
-तस्यै॒ हिर॑ण्यद्राप॒येऽरा॑त्या अकरं॒ नमः॑ ॥
+हि᳓रण्यवर्णा सुभ᳓गा हि᳓रण्यकशिपुर् मही᳓ ।  
+त᳓स्यै हि᳓रण्यद्रापये᳓ ऽरात्या अकरं न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

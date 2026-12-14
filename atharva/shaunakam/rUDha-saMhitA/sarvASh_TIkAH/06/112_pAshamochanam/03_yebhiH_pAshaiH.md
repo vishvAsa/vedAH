@@ -31,10 +31,10 @@ te cṛtyantāṁ vicṛtām hi santi* etc. (**d** as in our text).
 The elder brother's bonds, still left unwedded, fettered in every limb and bound securely, Loose these, for they are bonds for loosing: Pushan, turn woes away upon the babe-destroyer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येभिः॒ पाशैः॒ परि॑वित्तो॒ विब॒द्धोऽङ्गेअ॑ङ्ग॒ आर्पि॑त॒ उत्सि॑तश्च।  
-वि ते मु॑च्यन्तं वि॒मुचो॒ हि सन्ति॑ भ्रूण॒घ्नि पू॑षन्दुरि॒तानि॑ मृक्ष्व ॥
+ये᳓भिः पा᳓शैः प᳓रिवित्तो वि᳓बद्धो᳓ ऽङ्गेअङ्ग आ᳓र्पित उ᳓त्सितश् च ।  
+वि᳓ ते᳓ मुच्यन्तं विमु᳓चो हि᳓ स᳓न्ति भ्रूणघ्नि᳓ पूषन् दुरिता᳓नि मृक्ष्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

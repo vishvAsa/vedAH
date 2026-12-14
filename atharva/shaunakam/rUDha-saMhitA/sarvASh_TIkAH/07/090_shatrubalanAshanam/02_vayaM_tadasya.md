@@ -27,10 +27,10 @@ both.
 May we with Indra's help divide the gathered treasure of the foe. I, by the law of Varuna, bring down thy pride and wantonness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒यं तद॑स्य॒ सम्भृ॑तं॒ वस्विन्द्रे॑ण॒ वि भ॑जामहै।  
-म्ला॒पया॑मि भ्र॒जः शि॒भ्रं वरु॑णस्य व्र॒तेन॑ ते ॥
+वयं᳓ त᳓द् अस्य स᳓म्भृतं व᳓स्व् इ᳓न्द्रेन वि᳓ भजामहै ।  
+म्लाप᳓यामि भ्रजः᳓ शिभ्रं᳓ व᳓रुणस्य व्रते᳓न ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

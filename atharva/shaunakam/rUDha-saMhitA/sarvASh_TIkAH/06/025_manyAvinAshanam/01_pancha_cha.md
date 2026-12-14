@@ -33,10 +33,10 @@ comm. renders *vākā́s* by *vākyāni*.
 May all the five-and-fifty which meet round the tendons of the neck. Depart and vanish hence away like plaguing insects buzz and hum!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्च॑ च॒ याः प॑ञ्चा॒शच्च॑ सं॒यन्ति॒ मन्या॑ अ॒भि।  
-इ॒तस्ताः सर्वा॑ नश्यन्तु वा॒का अ॑प॒चिता॑मिव ॥
+प᳓ञ्च च याः᳓ पञ्चाश᳓च् च संय᳓न्ति म᳓न्या अभि᳓ ।  
+इत᳓स् ताः᳓ स᳓र्वा नश्यन्तु वाका᳓ अपचि᳓ताम् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

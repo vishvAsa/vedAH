@@ -19,10 +19,10 @@ Ppp. reads for **b** *jaradaṣṭir bhaviṣyasi*.
 Be not alarmed: thou wilt not die. I give thee lengthened years of life. Forth from thy members have I charmed Decline that caused the fever there.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा बि॑भे॒र्न म॑रिष्यसि ज॒रद॑ष्टिं कृणोमि त्वा।  
-निर॑वोचम॒हं यक्ष्म॒मङ्गे॑भ्यो अङ्गज्व॒रं तव॑ ॥
+मा᳓ बिभेर् न᳓ मरिष्यसि जर᳓दष्टिं कृणोमि त्वा ।  
+नि᳓र् अवोचम् अहं᳓ य᳓क्ष्मम् अ᳓ङ्गेभ्यो अङ्गज्वरं᳓ त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

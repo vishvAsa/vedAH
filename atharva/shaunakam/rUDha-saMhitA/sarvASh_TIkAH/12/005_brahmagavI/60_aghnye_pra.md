@@ -18,9 +18,9 @@ This verse also is wanting in Ppp. ⌊Pādas **b, c** recur below, vs. 65.⌋
 O Cow, break thou the head of him who wrongs the Brahmans, criminal, niggard, blasphemer of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अघ्न्ये॒ प्र शिरो॑ जहि ब्रह्म॒ज्यस्य॑ कृ॒ताग॑सो देवपी॒योर॑रा॒धसः॑ ॥
+अ᳓घ्न्ये प्र᳓ शि᳓रो जहि ब्रह्मज्य᳓स्य कृता᳓गसो देवपीयो᳓र् अराध᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

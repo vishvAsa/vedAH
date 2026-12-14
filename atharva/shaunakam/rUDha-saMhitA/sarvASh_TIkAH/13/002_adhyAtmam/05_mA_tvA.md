@@ -22,10 +22,10 @@ in **b**. We have to make the, in its situation, awkward resolution
 Let them not snare thee speeding on thy journey: pass safely, swiftly places hard to traverse, While measuring out the day and night thou movest--O Surya, even Heaven and Earth the Goddess.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा त्वा॑ दभन्परि॒यान्त॑मा॒जिं स्व॒स्ति दु॒र्गाँ अति॑ याहि॒ शीभ॑म्।  
-दिवं॑ च सूर्य पृथि॒वीं च॑ दे॒वीम॑होरा॒त्रे वि॒मिमा॑नो॒ यदेषि॑ ॥
+मा᳓ त्वा दभन् परिया᳓न्तम् आजिं᳓ स्वस्ति᳓ दुर्गाँ᳓ अ᳓ति याहि शी᳓भम् ।  
+दि᳓वं च सूर्य पृथिवीं᳓ च देवी᳓म् अहोरात्रे᳓ विमि᳓मानो य᳓द् ए᳓षि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ By nearest way let him be gone. Let Indra slay him with his
 bolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒द्य स्ते॒न आय॑ति॒ स संपि॑ष्टो॒ अपा॑यति।  
-प॒थाम॑पध्वं॒सेनै॒त्विन्द्रो॒ वज्रे॑ण हन्तु॒ तम् ॥
+यो᳓ अद्य᳓ स्तेन᳓ आ᳓यति स᳓ सं᳓पिष्टो अ᳓पायति ।  
+पथा᳓म् अपध्वंसे᳓नैत्व् इ᳓न्द्रो व᳓ज्रेण हन्तु त᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

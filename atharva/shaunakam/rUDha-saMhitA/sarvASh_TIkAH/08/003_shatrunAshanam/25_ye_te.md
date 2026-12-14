@@ -30,10 +30,11 @@ this is a root-class imperative, *nikṣ-ṣva*.⌋
 Thy two unwasting horns, O Jatavedas, keen-pointed weapons, sharpened by devotion With these transfix the wicked-souled Kimidin, with fierce flame, Jatavedas! when he meets thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॒ शृङ्गे॑ अ॒जरे॑ जातवेदस्ति॒ग्महे॑ती॒ ब्रह्म॑संशिते।  
-ताभ्यां॑ दु॒र्हार्द॑मभि॒दास॑न्तं किमी॒दिनं॑ प्र॒त्यञ्च॑म॒र्चिषा॑ जातवेदो॒ वि नि॑क्ष्व ॥
+ये᳓ ते शृ᳓ङ्गे अज᳓रे जातवेदस् तिग्म᳓हेती ब्र᳓ह्मसंशिते ।  
+ता᳓भ्यां दुर्हा᳓र्दम् अभिदा᳓सन्तं किमीदि᳓नं ।  
+प्रत्य᳓ञ्चम् अर्चि᳓षा जातवेदो वि᳓ निक्ष्व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

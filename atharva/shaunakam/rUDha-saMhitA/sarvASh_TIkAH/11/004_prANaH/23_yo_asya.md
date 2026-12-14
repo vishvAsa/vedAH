@@ -25,10 +25,10 @@ us.
 Homage, O Prana unto thee armed with swift bow among the rest, In whose dominion is this All of varied sort that stirs and works!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒स्य वि॒श्वज॑न्मन॒ ईशे॒ विश्व॑स्य॒ चेष्ट॑तः।  
-अन्ये॑षु क्षि॒प्रध॑न्वने॒ तस्मै॑ प्राण॒ नमो॑ऽस्तु ते ॥
+यो᳓ अस्य᳓ विश्व᳓जन्मन ई᳓शे वि᳓श्वस्य चे᳓ष्टतः ।  
+अ᳓न्येषु क्षिप्र᳓धन्वने त᳓स्मै प्राण न᳓मो ऽस्तु ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

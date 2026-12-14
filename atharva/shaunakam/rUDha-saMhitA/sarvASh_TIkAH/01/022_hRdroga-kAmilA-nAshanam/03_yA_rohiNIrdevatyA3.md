@@ -24,10 +24,10 @@ Rohiṇī, our Aldebaran. Ppp. reads *rohiṇīr devatyā*, and in **b**
 रू॒पंरू॑पं वयो॑वय॒स्ताभि॑ष्ट्वा॒ परि॑ दध्मसि ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या रोहि॑णीर्देव॒त्या॑३ गावो॒ या उ॒त रोहि॑णीः।  
-रू॒पंरू॑पं॒ वयो॑वय॒स्ताभि॑ष्ट्वा॒ परि॑ दध्मसि ॥
+या᳓ रो᳓हिणीर् देवत्या᳙३ गा᳓वो या᳓ उत᳓ रो᳓हिणीः ।  
+रूपं᳓रूपं व᳓योवयस् ता᳓भिष् ट्वा प᳓रि दध्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

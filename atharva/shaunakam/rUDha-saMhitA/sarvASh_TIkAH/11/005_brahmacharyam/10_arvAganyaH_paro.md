@@ -23,10 +23,10 @@ out the play of the original, one might render *nidhī́* by 'deposits.'⌋
 Both treasuries of sacred lore lie hidden, one hitherward, beyond heaven's ridge the other. The Brahmachari with his Fervour guards them. He makes this all his own as knowing Brahma.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒र्वाग॒न्यः प॒रो अ॒न्यो दि॒वस्पृ॒ष्ठाद्गुहा॑ नि॒धी निहि॑तौ॒ ब्राह्म॑णस्य।  
-तौ र॑क्षति॒ तप॑सा ब्रह्मचा॒री तत्केव॑लं कृणुते॒ ब्रह्म॑ वि॒द्वान् ॥
+अर्वा᳓ग् अन्यः᳓ परो᳓ अन्यो᳓ दिव᳓स् पृष्ठा᳓द् गु᳓हा निधी᳓ नि᳓हितौ ब्रा᳓ह्मणस्य ।  
+तौ᳓ रक्षति त᳓पसा ब्रह्मचारी᳓ त᳓त् के᳓वलं कृणुते ब्र᳓ह्म विद्वा᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

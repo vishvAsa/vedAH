@@ -23,10 +23,10 @@ a pāda division after *śā́lām*.
 Within the house constructed with two side-posts, or with four, or six. Built with eight side-posts, or with ten, lies Agni like a babe unborn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या द्विप॑क्षा॒ चतु॑ष्पक्षा॒ षट्प॑क्षा॒ या नि॑मी॒यते॑।  
-अ॒ष्टाप॑क्षां॒ दश॑पक्षां॒ शालां॒ मान॑स्य॒ पत्नी॑म॒ग्निर्गर्भ॑ इ॒वा श॑ये ॥
+या᳓ द्वि᳓पक्षा च᳓तुष्पक्षा ष᳓ट्पक्षा या᳓ निमीय᳓ते ।  
+अष्टा᳓पक्षां द᳓शपक्षां शा᳓लां मा᳓नस्य प᳓त्नीम् अग्नि᳓र् ग᳓र्भ इवा᳓ शये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

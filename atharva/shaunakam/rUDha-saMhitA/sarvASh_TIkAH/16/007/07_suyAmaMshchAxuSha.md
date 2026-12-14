@@ -18,9 +18,9 @@ accentless.
 Suyaman son of Chakshus.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सुया॑मंश्चाक्षुष॥
+सु᳓यामंश् चाक्षुष ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,9 +17,9 @@ life-time.
 Ye remain alive. I fain would remain alive. I fain would live my complete term of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑जी॒वा स्थ॒ सं जी॑व्यासं॒ सर्व॒मायु॑र्जीव्यासम् ॥
+संजीवा᳓ स्थ सं᳓ जीव्यासं स᳓र्वम् आ᳓युर् जीव्यासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

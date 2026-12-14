@@ -25,10 +25,10 @@ much an *āstārapan̄kti* as vs. 2; ⌊both are doubtless to be scanned as 8
 For conquering strength and energy and vigour I fasten thee for chieftainship, for bearing royal dominion through a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्जे त्वा॒ बला॑य॒ त्वौज॑से॒ सह॑से त्वा।  
-अ॑भि॒भूया॑य त्वा राष्ट्र॒भृत्या॑य॒ पर्यू॑हामि श॒तशा॑रदाय ॥
+ऊर्जे᳓ त्वा ब᳓लाय त्वौ᳓जसे स᳓हसे त्वा ।  
+अभिभू᳓याय त्वा राष्ट्रभृ᳓त्याय प᳓र्य् ऊहामि शत᳓शारदाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

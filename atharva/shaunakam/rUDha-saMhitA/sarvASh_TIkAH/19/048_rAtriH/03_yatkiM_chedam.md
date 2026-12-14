@@ -35,10 +35,10 @@ reads *yadi kim* three times.
 Whatever flying thing be here, whatever thing that creeps and. crawls. Whatever fastens on a joint, therefrom do thou protect us, Night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्किं चे॒दं प॒तय॑ति॒ यत्किं चे॒दं स॑रीसृ॒पम्।  
-यत्किं च॒ पर्व॑ताया॒सत्वं॒ तस्मा॒त्त्वं रा॑त्रि पाहि नः ॥
+य᳓त् किं᳓ चेदं᳓ पत᳓यति य᳓त् किं᳓ चेदं᳓ सरीसृप᳓म् ।  
+य᳓त् किं᳓ च प᳓र्वतायास᳓त्वं त᳓स्मात् त्वं᳓ रात्रि पाहि नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

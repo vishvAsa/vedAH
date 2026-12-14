@@ -22,9 +22,9 @@ hymns.
 I am the head of riches. Fain would I be the head of mine equals.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒र्धाहंर॑यी॒णां मू॒र्धा स॑मा॒नानां॑ भूयासम् ॥
+मूर्धा᳓हं᳓ रयीणां᳓ मूर्धा᳓ समाना᳓नां भूयासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,9 +17,9 @@ father and the grandfather and the waters and faith, becoming rain.
 Prajapati and Parameshthin and the Father and the Great Father and the Waters and Faith, turned into rain, followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं प्र॒जाप॑तिश्चपरमे॒ष्ठी च॑ पि॒ता च॑ पिताम॒हश्चाप॑श्च श्र॒द्धा च॑ व॒र्षंभू॒त्वानु॒व्य᳡वर्तयन्त ॥
+तं᳓ प्रजा᳓पतिश् च परमेष्ठी᳓ च पिता᳓ च पितामह᳓श् चा᳓पश् च श्रद्धा᳓ च वर्षं᳓ भूत्वा᳓नुव्य᳙वर्तयन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ reading *uvakta*, treating it as for *uvaktha*, which all the mss. give.
 Whatever falsehood thou hast told, much evil spoken with the tongue, I liberate thee from the noose of Varuna the righteous King.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदु॒वक्थानृ॑तम्जि॒ह्वया॑ वृजि॒नं ब॒हु।  
-राज्ञ॑स्त्वा स॒त्यध॑र्मणो मु॒ञ्चामि॒ वरु॑णाद॒हम् ॥
+य᳓द् उव᳓क्था᳓नृतम् जिह्व᳓या वृजिनं᳓ बहु᳓ ।  
+रा᳓ज्ञस् त्वा सत्य᳓धर्मणो मुञ्चा᳓मि व᳓रुणाद् अह᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

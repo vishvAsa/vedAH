@@ -20,10 +20,10 @@ doubtless corrupt; we ought to read *síndhavaḥ sapta pātána*.
 Guard us the Maruts! Guard us well, O Indra, Piishan, Aditi. Guard us, O Waters' Child, and Rivers Seven. May Vishnu guard us, and the Sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒तं न॑ इन्द्रापूष॒णादि॑तिः पान्तु म॒रुतः॑।  
-अपां॑ नपात्सिन्धवः स॒प्त पा॑तन॒ पातु॑ नो॒ विष्णु॑रु॒त द्यौः ॥
+पातं᳓ न इन्द्रापूषणा᳓दितिः पान्तु मरु᳓तः ।  
+अ᳓पां नपात् सिन्धवः सप्त᳓ पातन पा᳓तु नो वि᳓ष्णुर् उत᳓ द्यौः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

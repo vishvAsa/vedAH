@@ -27,10 +27,10 @@ quotes TS. v. 6. 7¹ as to the twelve nights of consecration.
 Assigned are these twelve nights, they say, as holy to Prajapati: Whoever knows their proper prayer performs the service of the Ox.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वाद॑श॒ वा ए॒ता रात्री॒र्व्रत्या॑ आहुः प्र॒जाप॑तेः।  
-तत्रोप॒ ब्रह्म॒ यो वेद॒ तद्वा अ॑न॒डुहो॑ व्र॒तम् ॥
+द्वा᳓दश वा᳓ एता᳓ रा᳓त्रीर् व्र᳓त्या आहुः प्रजा᳓पतेः ।  
+त᳓त्रो᳓प ब्र᳓ह्म यो᳓ वे᳓द त᳓द् वा᳓ अनडु᳓हो व्रत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

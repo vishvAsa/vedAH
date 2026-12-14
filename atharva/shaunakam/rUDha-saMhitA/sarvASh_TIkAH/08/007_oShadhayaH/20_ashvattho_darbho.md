@@ -18,10 +18,10 @@ Ppp. reads *yavasya bheṣajo* in **c**.
 Asvattha, Darbha, King of Plants, is Soma, deathless sacrifice Barley and Rice are healing balms, the sons of Heaven who never die.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्व॒त्थो द॒र्भो वी॒रुधां॒ सोमो॒ राजा॒मृतं॑ ह॒विः।  
-व्री॒हिर्यव॑श्च भेष॒जौ दि॒व॒स्पु॒त्रावम॑र्त्यौ ॥
+अश्वत्थो᳓ दर्भो᳓ वीरु᳓धां सो᳓मो रा᳓जामृ᳓तं हविः᳓ ।  
+व्रीहि᳓र् य᳓वश् च भेषजौ᳓ दिव᳓सि पुत्रा᳓व् अ᳓मर्त्यौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

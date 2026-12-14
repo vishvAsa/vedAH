@@ -32,10 +32,10 @@ House! let not those who dwell within thee suffer. Live we with
 all our men, a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तेन॒ स्थूणा॒मधि॑ रोह वंशो॒ग्रो वि॒राज॒न्नप॑ वृङ्क्ष्व॒ शत्रू॑न्।  
-मा ते॑ रिषन्नुपस॒त्तारो॑ गृ॒हाणां॑ शाले श॒तं जी॑वेम श॒रदः॒ सर्व॑वीराः ॥
+ऋते᳓न स्थू᳓णाम् अ᳓धि रोह वंशोग्रो᳓ विरा᳓जन्न् अ᳓प वृङ्क्ष्व श᳓त्रून् ।  
+मा᳓ ते रिषन्न् उपसत्ता᳓रो गृहा᳓णां शाले शतं᳓ जीवेम शर᳓दः स᳓र्ववीराः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

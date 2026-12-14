@@ -26,10 +26,10 @@ Zimmer, p. 392.⌋
 Hither and onward! Well! Come on! Among thy hundred remedies Most excellent of all art thou, curing disease and morbid flow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आद॒ङ्गा कु॒विद॒ङ्गा श॒तं या भे॑ष॒जानि॑ ते।  
-तेषा॑मसि॒ त्वमु॑त्त॒मम॑नास्रा॒वमरो॑गणम् ॥
+आ᳓द् अङ्गा᳓ कुवि᳓द् अङ्गा᳓ शतं᳓ या᳓ भेषजा᳓नि ते ।  
+ते᳓षाम् असि त्व᳓म् उत्तम᳓म् अनास्राव᳓म् अ᳓रोगणम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

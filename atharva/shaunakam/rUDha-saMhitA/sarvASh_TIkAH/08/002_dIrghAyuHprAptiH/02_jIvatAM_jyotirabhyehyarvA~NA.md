@@ -25,10 +25,10 @@ the order of **c** and **d**, and reads *lokam* for *arvān̄* in **a**.
 Come to the light of living men, come hither: I draw thee to a life of hundred autumns. Loosing the bonds of Death, the curse that holds thee, I give thee age of very long duration.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जीव॑तां॒ ज्योति॑र॒भ्येह्य॒र्वाङा त्वा॑ हरामि श॒तशा॑रदाय।  
-अ॑वमु॒ञ्चन्मृ॑त्युपा॒शानश॑स्तिं॒ द्राघी॑य॒ आयुः॑ प्रत॒रं ते॑ दधामि ॥
+जी᳓वतां ज्यो᳓तिर् अभ्ये᳓ह्य् अर्वा᳓ङ् आ᳓ त्वा हरामि शत᳓शारदाय ।  
+अवमुञ्च᳓न् मृत्युपाशा᳓न् अ᳓शस्तिं द्रा᳓घीय आ᳓युः प्रतरं᳓ ते दधामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

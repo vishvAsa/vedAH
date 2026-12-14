@@ -23,10 +23,10 @@ have the false reading *múkhyān* in **b**, but SPP. also emends to
 We draw thine obstinacy forth, set in thy mouth and in thy jaw: So dost thou yield thee to my will. to speak no more rebelli- ously.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ते॑ हन॒व्यां᳡ श॒रणिं॒ वि ते॒ मुख्यां॑ नयामसि।  
-यथा॑व॒शो न वादि॑षो॒ मम॑ चि॒त्तमु॒पाय॑सि ॥
+वि᳓ ते हनव्यां᳙ शर᳓णिं वि᳓ ते मु᳓ख्यां नयामसि ।  
+य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

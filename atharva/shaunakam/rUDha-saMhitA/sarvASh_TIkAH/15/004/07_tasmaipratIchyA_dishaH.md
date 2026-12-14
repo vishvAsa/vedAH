@@ -13,9 +13,9 @@ title = "०७ तस्मैप्रतीच्या दिशः"
 तस्मै॑ प्र॒तीच्या॑ दि॒शः ॥७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॑प्र॒तीच्या॑ दि॒शः ॥
+त᳓स्मै प्रती᳓च्या दिशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

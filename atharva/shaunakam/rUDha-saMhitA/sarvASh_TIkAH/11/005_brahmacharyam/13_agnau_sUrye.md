@@ -24,10 +24,10 @@ meter-disturbing⌋ *apsu* ' waters ') was feminine—which is possible.
 The Brahmachari stores with fuel Waters, and Fire, and Sun, and Moon, and Matarisvan. The Water's lights move separate in the rain-cloud, Man, rain, and water are their molten butter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नौ सूर्ये॑ च॒न्द्रम॑सि मात॒रिश्व॑न्ब्रह्मचा॒र्य१॒॑प्सु स॒मिध॒मा द॑धाति।  
-तासा॑म॒र्चींषि॒ पृथ॑ग॒भ्रे च॑रन्ति॒ तासा॒माज्यं॒ पुरु॑षो व॒र्षमापः॑ ॥
+अग्नौ᳓ सू᳓र्ये चन्द्र᳓मसि मातरि᳓श्वन् ब्रह्मचार्य् अ᳙प्सु᳓ समि᳓धम् आ᳓ दधाति ।  
+ता᳓साम् अर्ची᳓षि पृ᳓थग् अभ्रे᳓ चरन्ति ता᳓साम् आ᳓ज्यं पु᳓रुषो वर्ष᳓म् आ᳓पः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

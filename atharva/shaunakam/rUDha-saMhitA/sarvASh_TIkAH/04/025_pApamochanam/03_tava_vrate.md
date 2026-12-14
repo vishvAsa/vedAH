@@ -21,10 +21,10 @@ word of remark, with *pālayathas*.
 Beauteously bright! men rest in thy dominion when thou hast risen up and hastened onward. Ye, Vayu, Savitar, preserve all creatures. Deliver us, ye, twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तव॑ व्र॒ते नि वि॑शन्ते॒ जना॑स॒स्त्वय्युदि॑ते॒ प्रेर॑ते चित्रभानो।  
-यु॒वं वा॑यो सवि॒ता च॒ भुव॑नानि रक्षथ॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+त᳓व व्रते᳓ नि᳓ विशन्ते ज᳓नासस् त्व᳓य्य् उ᳓दिते प्रे᳓रते चित्रभानो ।  
+युवं᳓ वायो सविता᳓ च भु᳓वनानि रक्षथस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

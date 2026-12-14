@@ -23,10 +23,10 @@ dressed in the same garment.' ⌊With **a**, cf. 46 **c**.⌋
 Whatever thou may say at dice, in meeting, whatever falsehood through desire of riches, Ye two, about one common warp uniting, deposit all impurity within it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒क्षेषु॒ वदा॒ यत्समि॑त्यां॒ यद्वा॒ वदा॒ अनृ॑तं वित्तका॒म्या।  
-स॑मा॒नं तन्तु॑म॒भि सं॒वसा॑नौ॒ तस्मि॒न्त्सर्वं॒ शम॑लं सादयाथः ॥
+य᳓द् अक्षे᳓षु व᳓दा य᳓त् स᳓मित्यां य᳓द् वा व᳓दा अ᳓नृतं वित्तकाम्या᳓ ।  
+समानं᳓ त᳓न्तुम् अभि᳓ सम्व᳓सानौ त᳓स्मिन्त् स᳓र्वं श᳓मलं सादयाथः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

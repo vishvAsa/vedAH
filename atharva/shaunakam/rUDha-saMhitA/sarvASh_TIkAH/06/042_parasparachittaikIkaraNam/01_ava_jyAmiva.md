@@ -25,10 +25,10 @@ abbreviation *’va* after *sákhāyāu*.
 I loose the anger from thy heart as 'twere the bowstring from a bow, That we, one-minded now, may walk together as familiar friends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॒ ज्यामि॑व॒ धन्व॑नो म॒न्युं त॑नोमि ते हृ॒दः।  
-यथा॒ संम॑नसौ भू॒त्वा सखा॑याविव॒ सचा॑वहै ॥
+अ᳓व ज्या᳓म् इव ध᳓न्वनो मन्युं᳓ तनोमि ते हृदः᳓ ।  
+य᳓था सं᳓मनसौ भूत्वा᳓ स᳓खायाव् इव स᳓चावहै ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

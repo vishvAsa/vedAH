@@ -58,10 +58,10 @@ set the *avāsana*-mark next before *pathás*.
 Uplifted be this sacrificer's fuel: lofty and brilliant be the flames of Agni! Splendidly bright, fair-faced, with all his offspring, Tanunapat the Asura, many-handed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वा अ॑स्य स॒मिधो॑ भवन्त्यू॒र्ध्वा शु॒क्रा शो॒चींष्य॒ग्नेः।  
-द्यु॒मत्त॑मा सु॒प्रती॑कः॒ ससू॑नु॒स्तनू॒नपा॒दसु॑रो॒ भूरि॑पाणिः ॥
+ऊर्ध्वा᳓ अस्य समि᳓धो भवन्त्य् ऊर्ध्वा᳓ शुक्रा᳓ शोची᳓ष्य् अग्नेः᳓ ।  
+द्युम᳓त्तमा सुप्र᳓तीकः स᳓सूनुस् त᳓नून᳓पाद् अ᳓सुरो भू᳓रिपाणिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

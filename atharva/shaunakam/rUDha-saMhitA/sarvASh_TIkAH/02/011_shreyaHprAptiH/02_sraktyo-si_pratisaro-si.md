@@ -22,10 +22,10 @@ amulet—⌊such as a bracelet? For *re-entrant*, Whitney has interlined
 Sraktya art thou, an Amulet art thou, a counter-charm of spells, Reach thy superior, thou; surpass thine equal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्र॒क्त्योऽसि॑ प्रतिस॒रोऽसि॑ प्रत्यभि॒चर॑णोऽसि।  
-आ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं क्रा॑म ॥
+स्रक्त्यो᳓ ऽसि प्रतिषरो᳓ ऽसि प्रत्यभिच᳓रणो ऽसि ।  
+आप्नुहि᳓ श्रे᳓यांसम् अ᳓ति समं᳓ क्राम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ is taught in Prāt. iv. 46.
 Whatever rupture I have had that injured eyes or heels or toes. All this the Waters, skilfullest physicians, shall make well again,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मे॑ अ॒क्ष्योरा॑दि॒द्योत॒ पार्ष्ण्योः॒ प्रप॑दोश्च॒ यत्।  
-आप॒स्तत्सर्वं॒ निष्क॑रन्भि॒षजां॒ सुभि॑षक्तमाः ॥
+य᳓न् मे अक्ष्यो᳓र् आदिद्यो᳓त पा᳓र्ष्ण्योः प्र᳓पदोश् च य᳓त् ।  
+आ᳓पस् त᳓त् स᳓र्वं नि᳓ष् करन् भिष᳓जां सु᳓भिषक्तमाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

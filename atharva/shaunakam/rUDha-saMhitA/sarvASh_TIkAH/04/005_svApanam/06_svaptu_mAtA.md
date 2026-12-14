@@ -25,10 +25,10 @@ by the comm. ⌊For *asyāi*, cf. iii. 25. 6.⌋
 Sleep mother, let the father sleep, sleep dog, and master of the home. Let all her kinsmen sleep, sleep all the people who are round about.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वप्तु॑ मा॒ता स्वप्तु॑ पि॒ता स्वप्तु॒ श्वा स्वप्तु॑ वि॒श्पतिः॑।  
-स्वप॑न्त्वस्यै ज्ञा॒तयः॒ स्वप्त्व॒यम॒भितो॒ जनः॑ ॥
+स्व᳓प्तु माता᳓ स्व᳓प्तु पिता᳓ स्व᳓प्तु श्वा᳓ स्व᳓प्तु विश्प᳓तिः ।  
+स्व᳓पन्त्व् अस्यै ज्ञात᳓यः स्व᳓प्त्व् अय᳓म् अभि᳓तो ज᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

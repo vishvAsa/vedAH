@@ -21,10 +21,10 @@ x. 381. Correct the Berlin edition, and also that of SPP., who has
 The Amulet, etc.. That Amulet here hath come to me with splendour and a blaze of light, with honour and illustrious fame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑म॒त्तेज॑सा॒ त्विष्या॑ स॒ह यश॑सा की॒र्त्या᳡ स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमत् ते᳓जसा त्वि᳓ष्या सह᳓ य᳓शसा कीर्त्या᳙ सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

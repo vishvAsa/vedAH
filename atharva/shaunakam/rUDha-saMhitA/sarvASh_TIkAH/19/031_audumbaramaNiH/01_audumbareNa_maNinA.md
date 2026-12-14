@@ -22,10 +22,10 @@ the anomaly without remark.
 Savitar make all cattle grow and prosper in my stable with. Amulet of Udumbara, helper of him who longs for wealth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-औदु॑म्बरेण म॒णिना॒ पुष्टि॑कामाय वे॒धसा॑।  
-प॑शू॒णां सर्वे॑षां स्फा॒तिं गो॒ष्ठे मे॑ सवि॒ता क॑रत् ॥
+औ᳓दुम्बरेण मणि᳓ना पु᳓ष्टिकामाय वेध᳓सा ।  
+पशूणां᳓ स᳓र्वेषां स्फातिं᳓ गोष्ठे᳓ मे सविता᳓ करत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

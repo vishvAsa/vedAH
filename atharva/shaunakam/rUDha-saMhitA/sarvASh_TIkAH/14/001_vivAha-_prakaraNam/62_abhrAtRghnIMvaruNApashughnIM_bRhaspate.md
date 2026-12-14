@@ -24,10 +24,10 @@ in Ppp.
 To us, O Varuna, bring her, kind to brothers; bring her, Brihas- pati, gentle to the cattle. Bring her, O Indra, gentle to her husband: bring her to us, O Savitar, blest with children.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभ्रा॑तृघ्नींवरु॒णाप॑शुघ्नीं बृहस्पते।  
-इ॒न्द्राप॑तिघ्नीं पु॒त्रिणी॒मास्मभ्यं॑ सवितर्वह॥
+अ᳓भ्रातृघ्नीं वरुणा᳓पशुघ्नीं बृहस्पते ।  
+इन्द्रा᳓पतिघ्नीम् पुत्रि᳓णीम् आ᳓स्म᳓भ्यं सवितर् वह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

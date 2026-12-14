@@ -18,10 +18,10 @@ chief thing; he may know the great *bráhmaṇa* ⌊neut.⌋.
 The sage who knows the kindling-sticks whence by attrition wealth is drawn, Will comprehend what is most high, will know the mighty Brahmana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वै ते वि॒द्याद॒रणी॒ याभ्यां॑ निर्म॒थ्यते॒ वसु॑।  
-स वि॒द्वाञ्ज्ये॒ष्ठं म॑न्येत॒ स वि॑द्या॒द्ब्राह्म॑णं म॒हत् ॥
+यो᳓ वै᳓ ते᳓ विद्या᳓द् अर᳓णी या᳓भ्यां निर्मथ्य᳓ते व᳓सु ।  
+स᳓ विद्वा᳓न् ज्येष्ठं᳓ मन्येत स᳓ विद्याद् ब्रा᳓ह्मणं मह᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

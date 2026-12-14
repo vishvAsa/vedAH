@@ -20,10 +20,10 @@ as dual.
 Prana, communicate to us thy dear, thy very dearest form. Whatever healing balm thou hast, give us thereof that we may live.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ते॑ प्राण प्रि॒या त॒नूर्यो ते॑ प्राण॒ प्रेय॑सी।  
-अथो॒ यद्भे॑ष॒जं तव॒ तस्य॑ नो धेहि जी॒वसे॑ ॥
+या᳓ ते प्राण प्रिया᳓ तनू᳓र् यो᳓ ते प्राण प्रे᳓यसी ।  
+अ᳓थो य᳓द् भेषजं᳓ त᳓व त᳓स्य नो धेहि जीव᳓से ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

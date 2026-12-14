@@ -29,11 +29,11 @@ than a proper *prakṛti*.
 Grant us protection, Indra, with that body of thine that is on earth, in fire, in waters, That dwells within light-finding Pavamana, wherewith thou hast pervaded air's mid region. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या त॑ इन्द्रत॒नूर॒प्सु या पृ॑थि॒व्यां यान्तर॒ग्नौ या त॑ इन्द्र॒ पव॑माने स्व॒र्विदि॑।  
-यये॑न्द्र त॒न्वा॒३॒॑न्तरि॑क्षं व्यापि॒थ तया॑ न इन्द्र त॒न्वा॒३॒॑ शर्म॒ यच्छ॒तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैःसु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+या᳓ त इन्द्र तनू᳓र् अप्सु᳓ या᳓ पृथिव्यां᳓ या᳓न्त᳓र् अग्नौ᳓ या᳓ ते इन्द्र प᳓वमाने स्वर्वि᳓दि ।  
+य᳓येन्द्र तन्वा᳙३ ऽन्त᳓रिक्षं व्यापिथ᳓ त᳓या न इन्द्र तन्वा᳙३ श᳓र्म य᳓छ त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ ubhā́*⌋.
 Indra, Mitra and Varuna, and Vata and Parjanya both have given the serpent up to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॒ मेऽहि॑मरन्धयन्मि॒त्रश्च॒ वरु॑णश्च।  
-वा॑तापर्ज॒न्यो॒३॒॑भा ॥
+इ᳓न्द्रो मे᳓ ऽहिम् अरन्धयन् मित्र᳓श् च व᳓रुणश् च ।  
+वातापर्जन्यो᳓भा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

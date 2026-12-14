@@ -23,10 +23,10 @@ does not note the deficiency in **c**.
 In me be strength, in me be fame, in me the power of sacrifice: Prajapati establish this in me as firm as light in heaven!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मयि॒ वर्चो॒ अथो॒ यशोऽथो॑ य॒ज्ञस्य॒ यत्पयः॑।  
-तन्मयि॑ प्र॒जाप॑तिर्दि॒वि द्यामि॑व दृंहतु ॥
+म᳓यि व᳓र्चो अ᳓थो य᳓शो᳓ ऽथो यज्ञ᳓स्य य᳓त् प᳓यः ।  
+त᳓न् म᳓यि प्रजा᳓पतिर् दिवि᳓ द्या᳓म् इव दृंहतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

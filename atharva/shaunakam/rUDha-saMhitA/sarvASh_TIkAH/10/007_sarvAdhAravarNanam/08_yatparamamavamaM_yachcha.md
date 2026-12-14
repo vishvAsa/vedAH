@@ -20,10 +20,10 @@ redundant syllable (in **a**).
 That universe which Prajapati created, wearing all forms,, the highest, midmost, lowest, How far did Skambha penetrate within it? What portion did he leave unpenetrated?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प॑र॒मम॑व॒मं यच्च॑ मध्य॒मं प्र॒जाप॑तिः ससृ॒जे वि॒श्वरू॑पम्।  
-किय॑ता स्क॒म्भः प्र वि॑वेश॒ तत्र॒ यन्न प्रावि॑श॒त्किय॒त्तद्ब॑भूव ॥
+य᳓त् परम᳓म् अवम᳓म् य᳓च् च मध्यमं᳓ प्रजा᳓पतिः ससृजे᳓ विश्व᳓रूपम् ।  
+कि᳓यता स्कम्भः᳓ प्र᳓ विवेश त᳓त्र य᳓न् न᳓ प्रा᳓विशत् कि᳓यत् त᳓द् बभूव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

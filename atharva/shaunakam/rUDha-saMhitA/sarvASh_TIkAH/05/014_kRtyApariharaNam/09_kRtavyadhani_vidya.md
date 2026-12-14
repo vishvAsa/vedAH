@@ -22,10 +22,10 @@ sort of fennel or anise" (Pet. Lex.).
 Thou who hast piercing weapons, pierce him who hath wrought it; conquer him. We do not sharpen thee to slay the man who hath not practised it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृत॑व्यधनि॒ विद्य॒ तं यश्च॒कार॒ तमिज्ज॑हि।  
-न त्वामच॑क्रुषे व॒यं व॒धाय॒ सं शि॑शीमहि ॥
+कृ᳓तव्यधनि वि᳓द्य तं᳓ य᳓श् चका᳓र त᳓म् इ᳓ज् जहि ।  
+न᳓ त्वा᳓म् अ᳓चक्रुषे वयं᳓ वधा᳓य सं᳓ शिशीमहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

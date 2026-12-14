@@ -24,10 +24,10 @@ Anukr. ignores the first pāda as a *jagatī*.
 This Lord is the Gods' ruler; for the wishes of Varuna the King must be accomplished. Therefore, triumphant with the prayer I utter, I rescue this man from the Fierce One's anger.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं दे॒वाना॒मसु॑रो॒ वि रा॑जति॒ वशा॒ हि स॒त्या वरु॑णस्य॒ राज्ञः॑।  
-तत॒स्परि॒ ब्रह्म॑णा॒ शाश॑दान उ॒ग्रस्य॑ म॒न्योरुदि॒मं न॑यामि ॥
+अयं᳓ देवा᳓नाम् अ᳓सुरो वि᳓ राजति व᳓शा हि᳓ सत्या᳓ व᳓रुणस्य रा᳓ज्ञः ।  
+त᳓तस् प᳓रि ब्र᳓ह्मणा शा᳓शदान उग्र᳓स्य मन्यो᳓र् उ᳓द् इमं᳓ नयामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

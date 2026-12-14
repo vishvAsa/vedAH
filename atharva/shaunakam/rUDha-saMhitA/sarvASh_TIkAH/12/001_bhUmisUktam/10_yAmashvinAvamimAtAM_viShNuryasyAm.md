@@ -23,11 +23,11 @@ harsh change from pl. to sing, which W. seems to have overlooked.⌋
 She whom the Asvins measured out, o'er whom the foot of Vishnu strode, Whom Indra, Lord of Power and Might, freed from all foemen for himself, May Earth pour out her milk for us, a mother unto me her son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याम॒श्विना॒वमि॑मातां॒ विष्णु॒र्यस्यां॑ विचक्र॒मे।  
-इन्द्रो॒ यां च॒क्र आ॒त्मने॑ऽनमि॒त्रां शची॒पतिः॑।  
-सा नो॒ भूमि॒र्वि सृ॑जतां मा॒ता पु॒त्राय॑ मे॒ पयः॑ ॥
+या᳓म् अश्वि᳓नाव् अ᳓मिमातां वि᳓ष्णुर् य᳓स्यां विचक्रमे᳓ ।  
+इ᳓न्द्रो यां᳓ चक्र᳓ आत्म᳓ने ऽनमित्रां᳓ श᳓चीप᳓तिः ।  
+सा᳓ नो भू᳓मिर् वि᳓ सृजतां माता᳓ पुत्रा᳓य मे प᳓यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

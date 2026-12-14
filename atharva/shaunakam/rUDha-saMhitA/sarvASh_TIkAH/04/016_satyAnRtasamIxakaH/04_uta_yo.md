@@ -23,10 +23,10 @@ The comm. has *purastāt* in **a**.
 If one should flee afar beyond the heaven, King Varuna would still be round about him. Proceeding hither from the sky his envoys look, thousand-eyed, over the earth beneath them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त यो द्याम॑ति॒सर्पा॑त्प॒रस्ता॒न्न स मु॑च्यातै॒ वरु॑णस्य॒ राज्ञः॑।  
-दि॒व स्पशः॒ प्र च॑रन्ती॒दम॑स्य सहस्रा॒क्षा अति॑ पश्यन्ति॒ भूमि॑म् ॥
+उत᳓ यो᳓ द्या᳓म् अतिस᳓र्पात् पर᳓स्तान् न᳓ स᳓ मुच्यातै व᳓रुणस्य रा᳓ज्ञः ।  
+दिव᳓ स्प᳓शः प्र᳓ चरन्तीद᳓म् अस्य सहस्राक्षा᳓ अ᳓ति पश्यन्ति भू᳓मिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

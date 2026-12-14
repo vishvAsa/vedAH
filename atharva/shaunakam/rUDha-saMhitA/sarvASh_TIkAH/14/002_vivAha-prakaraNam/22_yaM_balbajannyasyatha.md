@@ -27,10 +27,10 @@ order the succession of the acts as given in Kāuś.
 Let her who shall be blest with sons, the maid who finds a. husband, step Upon the rough grass that ye spread and on the skin ye lay beneath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं बल्ब॑जं॒न्यस्य॑थ॒ चर्म॑ चोपस्तृणी॒थन॑।  
-तदा रो॑हतु सुप्र॒जा या क॒न्या᳡ वि॒न्दते॒पति॑म् ॥
+यं᳓ ब᳓ल्बजं न्य᳓स्यथ च᳓र्म चोपस्तृणीथ᳓न ।  
+त᳓द् आ᳓ रोहतु सुप्रजा᳓ या᳓ कन्या᳙ विन्द᳓ते प᳓तिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

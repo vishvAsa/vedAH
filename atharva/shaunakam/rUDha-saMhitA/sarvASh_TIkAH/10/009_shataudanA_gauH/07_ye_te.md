@@ -19,10 +19,10 @@ Ppp. puts this verse before our 5.
 Thine Immolators, Goddess! and the men who dress thee for the feast, all these will guard thee, Hundredfold Oblation! Have no fear of them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॑ देवि शमि॒तारः॑ प॒क्तारो॒ ये च॑ ते॒ जनाः॑।  
-ते त्वा॒ सर्वे॑ गोप्स्यन्ति॒ मैभ्यो॑ भैषीः शतौदने ॥
+ये᳓ ते देवि शमिता᳓रः पक्ता᳓रो ये᳓ च ते ज᳓नाः ।  
+ते᳓ त्वा स᳓र्वे गोप्स्यन्ति मै᳓भ्यो भैषीः शतौदने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

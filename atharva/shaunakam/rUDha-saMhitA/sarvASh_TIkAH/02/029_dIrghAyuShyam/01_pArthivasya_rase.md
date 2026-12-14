@@ -27,10 +27,10 @@ takes *devās* in **a** for a nominative.
 Gods, give him all that earth hath best with bodily strength and happy fate. Agni and Surya grant him life, Brihaspati give him eminence!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पार्थि॑वस्य॒ रसे॑ देवा॒ भग॑स्य त॒न्वो॑३ बले॑।  
-आ॑यु॒ष्य॑म॒स्मा अ॒ग्निः सूर्यो॒ वर्च॒ आ धा॒द्बृह॒स्पतिः॑ ॥
+पा᳓र्थिवस्य र᳓से देवा भ᳓गस्य तन्वो᳙३ ब᳓ले ।  
+आयुष्य᳙म् अस्मा᳓ अग्निः᳓ सू᳓र्यो व᳓र्च आ᳓ धाद् बृ᳓हस्प᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

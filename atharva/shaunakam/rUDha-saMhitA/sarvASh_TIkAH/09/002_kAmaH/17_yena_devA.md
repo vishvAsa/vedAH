@@ -14,10 +14,10 @@ title = "१७ येन देवा"
 Far from the world wherein we live, O Kama, drive thou my foemen with that selfsame weapon Wherewith the Gods repelled the fiends, and Indra cast down the Dasyus into deepest darkness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ दे॒वा असु॑रा॒न्प्राणु॑दन्त॒ येनेन्द्रो॒ दस्यू॑नध॒मं तमो॑ नि॒नाय॑।  
-तेन॒ त्वं का॑म॒ मम॒ ये स॒पत्ना॒स्तान॒स्माल्लो॒कात्प्र णु॑दस्व दू॒रम् ॥
+ये᳓न देवा᳓ अ᳓सुरान् प्रा᳓णुदन्त ये᳓ने᳓न्द्रो द᳓स्यून् अधमं᳓ त᳓मो निना᳓य ।  
+ते᳓न त्वं᳓ काम म᳓म ये᳓ सप᳓त्नास् ता᳓न् अस्मा᳓ल् लोका᳓त् प्र᳓ णुदस्व दूर᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

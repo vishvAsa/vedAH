@@ -21,10 +21,10 @@ naturally enough, spelled with a *la*. Our *pada*-mss. read in **d**
 The ancient plants surpass thee not, nor any herbs of recent days. A potent charm is Jangida, a most felicitous defence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न त्वा॒ पूर्वा॒ ओष॑धयो॒ न त्वा॑ तरन्ति॒ या नवाः॑।  
-विबा॑ध उ॒ग्रो ज॑ङ्गि॒डः प॑रि॒पाणः॑ सुम॒ङ्गलः॑ ॥
+न᳓ त्वा पू᳓र्वा ओ᳓षधयो न᳓ त्वा तरन्ति या᳓ न᳓वाः ।  
+वि᳓बाध उग्रो᳓ जङ्गिडः᳓ परिपा᳓णः सुमङ्ग᳓लः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

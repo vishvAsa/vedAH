@@ -19,10 +19,10 @@ for consistency, read *ójasvānt s-*.
 Verily let this Amulet, circular, potent, conquering, Happy and fortunate defence, preserve thy children and thy wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यमिद्वै प्र॑तीव॒र्त ओज॑स्वान्संज॒यो म॒णिः।  
-प्र॒जां धनं॑ च रक्षतु परि॒पाणः॑ सुम॒ङ्गलः॑ ॥
+अय᳓म् इ᳓द् वै᳓ प्रतीवर्त᳓ ओ᳓जस्वान् संजयो᳓ मणिः᳓ ।  
+प्रजां᳓ ध᳓नं च रक्षतु परिपा᳓णः सुमङ्ग᳓लः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

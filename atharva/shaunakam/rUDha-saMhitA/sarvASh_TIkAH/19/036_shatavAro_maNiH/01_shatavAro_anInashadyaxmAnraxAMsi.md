@@ -29,10 +29,10 @@ of the person on whom it is "bound"—so Griffith.⌋
 The Hundred-haired hath banished hence fiends and Consump- tions by its might. With splendour hath the charm that scares demons of ill-name mounted up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तवा॑रो अनीनश॒द्यक्ष्मा॒न्रक्षां॑सि॒ तेज॑सा।  
-आ॒रोह॒न्वर्च॑सा स॒ह म॒णिर्दु॑र्णाम॒चात॑नः ॥
+शत᳓वारो अनीनशद् य᳓क्ष्मान् र᳓क्षांसि ते᳓जसा ।  
+आरो᳓हन् व᳓र्चसा सह᳓ मणि᳓र् दुर्णामचा᳓तनः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

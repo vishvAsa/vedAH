@@ -21,10 +21,10 @@ pṛthvi vibhyāsaṁ mayu satva ca*.
 In hamlets and in woodland, and in all assemblages on earth, In gatherings, meeting of the folk, we will speak glorious things of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ग्रामा॒ यदर॑ण्यं॒ याः स॒भा अधि॒ भूम्या॑म्।  
-ये सं॑ग्रा॒माः समि॑तय॒स्तेषु॒ चारु॑ वदेम ते ॥
+ये᳓ ग्रा᳓मा य᳓द् अ᳓रण्यं याः᳓ सभा᳓ अ᳓धि भू᳓म्याम् ।  
+ये᳓ संग्रामाः᳓ स᳓मितयस् ते᳓षु चा᳓रु वदेम ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -58,10 +58,10 @@ also has *pīvarīm* (= *sthūlām*); *prapharvī* he explains as
 The keen-shared plough that bringeth bliss, furnished with traces and with stilts, Shear out for me a cow, a sheep, a rapid drawer of the car, a blooming woman, plump and strong!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-लाङ्ग॑लं पवी॒रव॑त्सु॒शीमं॑ सोम॒सत्स॑रु।  
-उदिद्व॑पतु॒ गामविं॑ प्र॒स्थाव॑द्रथ॒वाह॑नं॒ पीब॑रीं च प्रफ॒र्व्य॑म् ॥
+ला᳓ङ्गलं पवीर᳓वत् सुशी᳓मं सोमस᳓त्सरु ।  
+उ᳓द् इ᳓द् वपतु गा᳓म् अ᳓विं प्रस्था᳓वद् रथवा᳓हनं पी᳓बरीं च प्रफर्व्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

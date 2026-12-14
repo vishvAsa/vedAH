@@ -26,10 +26,10 @@ interlines "run against" as alternative for "come upon."⌋
 Let those who vex me from the eastern region, sinners, praise Agni followed by the Vasus.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निं ते वसु॑वन्तमृच्छन्तु।  
-ये मा॑ऽघा॒यवः॒ प्राच्या॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+अग्निं᳓ ते᳓ व᳓सुवन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓वः प्रा᳓च्या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

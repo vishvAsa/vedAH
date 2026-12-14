@@ -8,10 +8,10 @@ title = "२२ यदुदञ्चो वृषाकपे"
 When, Indra and Vrishakapi, ye travelled upward to your home, Where was that noisome beast, to whom went it, the beast that troubles man? Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदुद॑ञ्चो वृषाकपे गृ॒हमि॒न्द्राज॑गन्तन।  
-क्व१॒॑ स्य पु॑ल्व॒घो मृ॒गः कम॑गं जन॒योप॑नो॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+य᳓द् उ᳓दञ्चो वृषाकपे गृह᳓म् इन्द्रा᳓जगन्तन ।  
+क्व᳙१ स्य᳓ पुल्वघो᳓ मृगः᳓ क᳓म् अगं जनयो᳓पनो वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ Note 417, would read *krávyādaḥ*, as voc.⌋
 When ye have left the household fire, with the Corpse-eater southward go. Do that which is delightful to the Fathers, Brahmans, and your- selves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पा॒वृत्य॒ गार्ह॑पत्यात्क्र॒व्यादा॒ प्रेत॑ दक्षि॒णा।  
-प्रि॒यं पि॒तृभ्य॑ आ॒त्मने॑ ब्र॒ह्मभ्यः॑ कृणुता प्रि॒यम् ॥
+अपावृ᳓त्य गा᳓र्हपत्यात् क्रव्या᳓दा प्रे᳓त दक्षिणा᳓ ।  
+प्रियं᳓ पितृ᳓भ्य आत्म᳓ने ब्रह्म᳓भ्यः कृणुता प्रिय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

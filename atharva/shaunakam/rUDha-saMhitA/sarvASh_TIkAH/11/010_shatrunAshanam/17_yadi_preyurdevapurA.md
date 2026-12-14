@@ -21,10 +21,10 @@ his explanation there given—which, however, is not in our hands.
 If they have issued forth strongholds of Gods, and made their shields of prayer, Gaining protection for their lives, protection round about, make all their instigation powerless
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ प्रे॒युर्दे॑वपु॒रा ब्रह्म॒ वर्मा॑णि चक्रि॒रे।  
-त॑नू॒पानं॑ परि॒पाणं॑ कृण्वा॒ना यदु॑पोचि॒रे सर्वं॒ तद॑र॒सं कृ॑धि ॥
+य᳓दि प्रेयु᳓र् देवपुरा᳓ ब्र᳓ह्म व᳓र्माणि चक्रिरे᳓ ।  
+तनूपा᳓नं परिपा᳓णं कृण्वाना᳓ य᳓द् उपोचिरे᳓ स᳓र्वं त᳓द् अरसं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

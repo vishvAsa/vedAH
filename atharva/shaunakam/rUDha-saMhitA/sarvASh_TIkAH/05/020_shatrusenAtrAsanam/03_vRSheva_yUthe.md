@@ -23,10 +23,10 @@ analogy.
 Like a bull marked by strength among the cattle, roar seeking kine and gathering up the booty. Pierce through our adversaries' heart with sorrow, and let our routed foes desert their hamlets.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषे॑व यू॒थे सह॑सा विदा॒नो ग॒व्यन्न॒भि रु॑व संधनाजित्।  
-शु॒चा वि॑ध्य॒ हृद॑यं॒ परे॑षां हि॒त्वा ग्रामा॒न्प्रच्यु॑ता यन्तु॒ शत्र॑वः ॥
+वृ᳓षेव यूथे᳓ स᳓हसा विदानो᳓ गव्य᳓न्न् अभि᳓ रुव संधनाजित् ।  
+शुचा᳓ विध्य हृ᳓दयं प᳓रेषां हित्वा᳓ ग्रा᳓मान् प्र᳓च्युता यन्तु श᳓त्रवः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

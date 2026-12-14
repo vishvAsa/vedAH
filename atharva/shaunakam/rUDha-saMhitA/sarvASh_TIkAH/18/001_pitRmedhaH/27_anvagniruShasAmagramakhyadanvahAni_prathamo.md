@@ -18,10 +18,10 @@ heaven-and-earth he entered.
 Agni hath looked upon the van of Mornings, and on the days. the earliest Jatavedas. After the Dawns, after their rays of brightness, Surya hath enter- ed into earth and heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्व॒ग्निरु॒षसा॒मग्र॑मख्य॒दन्वहा॑नि प्रथ॒मो जा॒तवे॑दाः।  
-अनु॒ सूर्य॑ उ॒षसो॒अनु॑ र॒श्मीननु॒ द्यावा॑पृथि॒वी आ वि॑वेश ॥
+अ᳓न्व् अग्नि᳓र् उष᳓साम् अ᳓ग्रम् अख्यद् अ᳓न्व् अ᳓हानि प्रथमो᳓ जात᳓वेदाः ।  
+अ᳓नु सू᳓र्य उष᳓सो अ᳓नु रश्मी᳓न् द्या᳓वापृथिवी᳓ आ᳓ विवेश ॥
 </details>
 
 <details><summary>पदपाठः</summary>

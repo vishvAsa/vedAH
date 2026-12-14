@@ -73,10 +73,10 @@ x. 26. 8; and the occurrences of *ajā́śva*) consists of goats.⌋
 Ye have prepared, pathmakers, Agni-Soma, a fair world for the Gods to be the it treasure. Go to that world and send us Pushan hither to bear us on the paths the goat hath trodden.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्नी॑षोमा॒पथि॑कृता स्यो॒नं दे॒वेभ्यो॒ रत्नं॑ दधथु॒र्वि लो॒कम्।  
-उप॒ प्रेष्य॑न्तंपू॒षणं॒ यो वहा॑त्यञ्जो॒यानैः॑ प॒थिभि॒स्तत्र॑ गच्छतम् ॥
+अ᳓ग्नीषोमा प᳓थिकृता स्योनं᳓ देवे᳓भ्यो र᳓त्नं दधथुर् वि᳓ लोक᳓म् ।  
+उ᳓प प्रे᳓ष्यन्तं पूष᳓णं यो᳓ व᳓हात्य् अञ्जोया᳓नैः पथि᳓भिस् त᳓त्र गछतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

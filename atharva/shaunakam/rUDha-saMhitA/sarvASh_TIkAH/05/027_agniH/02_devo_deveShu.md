@@ -13,9 +13,9 @@ title = "०२ देवो देवेषु"
 God among Gods, the God bedews the paths with fatness and' with mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वो दे॒वेषु॑ दे॒वः प॒थो अ॑नक्ति॒ मध्वा॑ घृ॒तेन॑ ॥
+देवो᳓ देवे᳓षु देवः᳓ पथो᳓ अनक्ति म᳓ध्वा घृते᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>

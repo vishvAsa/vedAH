@@ -29,10 +29,10 @@ noted.
 Come hither, to this place, O Cows: here thrive as though ye were manured. Even here increase and multiply; let us be friendly, you and me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव गा॑व॒ एत॑ने॒हो शके॑व पुष्यत।  
-इ॒हैवोत प्र जा॑यध्वं॒ मयि॑ सं॒ज्ञान॑मस्तु वः ॥
+इहै᳓व᳓ गाव ए᳓तनेहो᳓ श᳓केव पुष्यत ।  
+इहै᳓वो᳓त᳓ प्र᳓ जायध्वं म᳓यि संज्ञा᳓नम् अस्तु वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

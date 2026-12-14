@@ -31,10 +31,10 @@ by *śarīre, śrayasva* by *āssva.*
 The tribesmen shall elect thee for the Kingship, these five celestial regions shall elect thee. Rest on the height and top of kingly power: thence as a mighty man award us treasures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वां विशो॑ वृणतां रा॒ज्या॑य॒ त्वामि॒माः प्र॒दिशः॒ पञ्च॑ दे॒वीः।  
-वर्ष्म॑न्रा॒ष्ट्रस्य॑ क॒कुदि॑ श्रयस्व॒ ततो॑ न उ॒ग्रो वि भ॑जा॒ वसू॑नि ॥
+त्वां᳓ वि᳓शो वृणतां राज्या᳙य त्वा᳓म् इमाः᳓ प्रदि᳓शः प᳓ञ्च देवीः᳓ ।  
+व᳓र्ष्मन् राष्ट्र᳓स्य ककु᳓दि श्रयस्व त᳓तो न उग्रो᳓ वि᳓ भजा व᳓सूनि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

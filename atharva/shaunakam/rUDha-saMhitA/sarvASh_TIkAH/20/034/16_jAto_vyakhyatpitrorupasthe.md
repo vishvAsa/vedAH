@@ -8,10 +8,10 @@ title = "१६ जातो व्यख्यत्पित्रोरुप
 Born, manifested in his Parents' bosom, He knoweth as a son the Highest Father. He who with vigorous energy assisted the companies of Gods, He, men, is Indra
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जा॒तो व्य᳡ख्यत्पि॒त्रोरु॒पस्थे॒ भुवो॒ न वे॑द जनि॒तुः पर॑स्य।  
-स्त॑वि॒ष्यमा॑णो॒ नो यो अ॒स्मद्व्र॒ता दे॒वानां॒ स ज॑नास॒ इन्द्रः॑ ॥
+जातो᳓ व्य् अ᳙ख्यत् पित्रो᳓र् उप᳓स्थे भु᳓वो न᳓ वेद जनितुः᳓ प᳓रस्य ।  
+स्तविष्य᳓माणो नो᳓ यो᳓ अस्म᳓द् व्रता᳓ देवा᳓नां स᳓ जनास इ᳓न्द्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ defaced.
 I kill Alandus with a mighty weapon: burnt or not burnt they now have lost their vigour . Left or not left, I with the spell subdue them: let not a single worm remain uninjured.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ल्गण्डू॑न्हन्मि मह॒ता व॒धेन॑ दू॒ना अदू॑ना अर॒सा अ॑भूवन्।  
-शि॒ष्टानशि॑ष्टा॒न्नि ति॑रामि वा॒चा यथा॒ क्रिमी॑णां॒ नकि॑रु॒च्छिषा॑तै ॥
+अल्ग᳓ण्डून् हन्मि महता᳓ वधे᳓न दूना᳓ अ᳓दूना अरसा᳓ अभूवन् ।  
+शिष्टा᳓न् अ᳓शिष्टान् नि᳓ तिरामि वाचा᳓ य᳓था क्रि᳓मीणां न᳓किर् उछि᳓षातै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

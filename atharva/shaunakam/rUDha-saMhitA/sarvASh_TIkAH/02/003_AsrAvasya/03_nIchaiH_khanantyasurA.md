@@ -27,10 +27,10 @@ our text in 4 **d**).
 The Asuras bury deep in earth this mighty thing that healeth wounds. This is the cure for morbid flow, this driveth malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नी॒चैः ख॑न॒न्त्यसु॑रा अरु॒स्राण॑मि॒दं म॒हत्।  
-तदा॑स्रा॒वस्य॑ भेष॒जं तदु॒ रोग॑मनीनशत् ॥
+नीचैः᳓ खनन्त्य् अ᳓सुरा अरुस्रा᳓णम् इदं᳓ मह᳓त् ।  
+त᳓द् आस्राव᳓स्य भेषजं᳓ त᳓द् उ रो᳓गम् अनीनशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

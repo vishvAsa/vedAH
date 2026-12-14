@@ -24,10 +24,10 @@ falls under rule iv. 58 of the AV. Prāt.
 Thou art a Bull that mounts to heaven: to Rishis and their off- spring go. Rest in the world of pious men: there is the place prepared for us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृ॑ष॒भो᳡सि॑ स्व॒र्ग ऋषी॑नार्षे॒यान्ग॑च्छ।  
-सु॒कृतां॑ लो॒के सी॑द॒ तत्र॑ नौ संस्कृ॒तम् ॥
+वृषभो᳓ ऽसि स्वर्ग᳓ ऋ᳓षीन् आर्षेया᳓न् गछ ।  
+सुकृ᳓तां लोके᳓ सीद त᳓त्र नौ संस्कृत᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

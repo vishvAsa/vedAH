@@ -21,10 +21,10 @@ The comm. explains *āsanvat* to mean *āsyayuktaṁ: teno
 With this, discovered in the days of old by Brahmans, Rishis, Gods, With this I ward thy poison off, thou Biter! formed and form- ing now.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्ब्र॒ह्मभि॒र्यदृषि॑भि॒र्यद्दे॒वैर्वि॑दि॒तं पु॒रा।  
-यद्भू॒तं भव्य॑मास॒न्वत्तेना॑ ते वारये वि॒षम् ॥
+य᳓द् ब्रह्म᳓भिर् य᳓द् ऋ᳓षिभिर् य᳓द् देवै᳓र् विदितं᳓ पुरा᳓ ।  
+य᳓द् भूतं᳓ भ᳓व्यम् आसन्व᳓त् ते᳓ना ते वारये विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

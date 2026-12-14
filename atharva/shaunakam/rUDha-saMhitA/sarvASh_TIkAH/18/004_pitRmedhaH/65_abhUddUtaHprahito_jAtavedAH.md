@@ -29,10 +29,10 @@ sṛjati*, and by śśS. at iv. 5. 9, *ulmukam agnāu kṛtvā*.⌋
 Meet for men's praises, Agni Jatavedas was sent as envoy when the day was closing. Thou gavest to the Fathers with oblation. They ate; eat, God, our offered sacrifices.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभू॑द्दू॒तःप्रहि॑तो जा॒तवे॑दाः सा॒यं न्यह्न॑ उप॒वन्द्यो॒ नृभिः॑।  
-प्रादाः॑ पि॒तृभ्यः॑स्व॒धया॒ ते अ॑क्षन्न॒द्धि त्वं दे॑व॒ प्रय॑ता ह॒वींषि॑ ॥
+अ᳓भूद् दूतः᳓ प्र᳓हितो जात᳓वेदाः सायं᳓ न्य᳓ह्न उपव᳓न्द्यो नृ᳓भिः ।  
+प्रा᳓दाः पितृ᳓भ्यः स्वध᳓या ते᳓ अक्षन्न् अद्धि᳓ त्वं᳓ देव प्र᳓यता हवीं᳓षि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

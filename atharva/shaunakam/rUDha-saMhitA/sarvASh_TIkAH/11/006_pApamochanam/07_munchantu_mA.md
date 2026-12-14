@@ -19,10 +19,10 @@ Ppp. reads at end of **b** *vṛṣā* for *uṣāḥ*, and in **c** *ādityas* 
 From all that brings a curse may Day and Night and Dawn deliver me, May Soma free me, God to whom they give the name of Chan- dramas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॒ञ्चन्तु॑ मा शप॒थ्या᳡दहोरा॒त्रे अथो॑ उ॒षाः।  
-सोमो॑ मा दे॒वो मु॑ञ्चतु॒ यमा॒हुश्च॒न्द्रमा॒ इति॑ ॥
+मुञ्च᳓न्तु मा शपथ्या᳙द् अहोरात्रे᳓ अ᳓थो उषाः᳓ ।  
+सो᳓मो मा देवो᳓ मुञ्चतु य᳓म् आहु᳓श् चन्द्र᳓मा इ᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

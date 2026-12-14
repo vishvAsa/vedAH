@@ -30,10 +30,10 @@ reported as dividing *grāma॰nyàḥ.*⌋
 The kings and makers of the kings, troop-leaders, masters of the horse, Make all the men on every side, Parna, obedient to my will.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये राजा॑नो राज॒कृतः॑ सू॒ता ग्रा॑म॒ण्य॑श्च॒ ये।  
-उ॑प॒स्तीन्प॑र्ण॒ मह्यं॒ त्वं सर्वा॑न्कृण्व॒भितो॒ जना॑न् ॥
+ये᳓ रा᳓जानो राजकृ᳓तः सूता᳓ ग्रामण्य᳙श् च ये᳓ ।  
+उपस्ती᳓न् पर्ण म᳓ह्यं त्वं᳓ स᳓र्वान् कृण्व् अभि᳓तो ज᳓नान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

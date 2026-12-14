@@ -27,10 +27,10 @@ it has again *pāuruṣasya*.
 Whence did they make the ankles that are under, and the knee- bones of Purusha above them? What led them onward to the legs' construction? Who planned and formed the knees' articulations?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कस्मा॒न्नु गु॒ल्फावध॑रावकृण्वन्नष्ठी॒वन्ता॒वुत्त॑रौ॒ पूरु॑षस्य।  
-जङ्घे॑ नि॒रृत्य॒ न्य᳡दधुः॒ क्व᳡ स्वि॒ज्जानु॑नोः स॒न्धी क उ॒ तच्चि॑केत ॥
+क᳓स्मान् नु᳓ गुल्फा᳓व् अ᳓धराव् अकृण्वन्न् अष्ठीव᳓न्ताव् उ᳓त्तरौ पु᳓रुषस्य ।  
+ज᳓ङ्घे निरृ᳓त्य न्य् अ᳙दधुः क्व᳙ स्विज् जा᳓नुनोः संधी᳓ क᳓ उ त᳓च् चिकेत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

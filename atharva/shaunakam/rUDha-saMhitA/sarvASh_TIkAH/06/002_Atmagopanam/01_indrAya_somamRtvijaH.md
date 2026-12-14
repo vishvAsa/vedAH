@@ -24,10 +24,10 @@ seem like secondary appendages.
 For Indra, ministering priests! run ye and press the Soma juice, That he may hear his praiser's word, and this my call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑य॒ सोम॑मृत्विजः सु॒नोता च॑ धावत।  
-स्तो॒तुर्यो वचः॑ शृ॒णव॒द्धवं॑ च मे ॥
+इ᳓न्द्राय सो᳓मम् ऋत्विजः सुनो᳓ता᳓ च धावत ।  
+स्तोतु᳓र् यो᳓ व᳓चः शृण᳓वद् ध᳓वं च मे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

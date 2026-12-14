@@ -26,10 +26,10 @@ Anukr. does not heed the deficiency in our verse.
 He gave her not to us, so spake the Gods, in anger, of the Cow. With these same verses they addressed Bheda: this brought him to his death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा व॒शां पर्य॑वद॒न्न नो॑ऽदा॒दिति॑ हीडि॒ताः।  
-ए॒ताभि॑रृ॒ग्भिर्भे॒दं तस्मा॒द्वै स परा॑भवत् ॥
+देवा᳓ वशां᳓ प᳓र्य् अवदन् न᳓ नो ऽदाद् इ᳓ति हीडिताः᳓ ।  
+एता᳓भिर् ऋग्भि᳓र् भेदं᳓ त᳓स्माद् वै᳓ स᳓ प᳓राभवत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

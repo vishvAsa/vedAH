@@ -24,10 +24,10 @@ have instead *ariṣata* ⌊or *arīṣata;* K. *riṣatu*⌋.
 These men have strengthened Agni's might, these men have brought the kine to us. They have sung glory to the Gods. Who is the man that con- quers them?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परी॒मे॒३॒॑ग्निम॑र्षत॒ परी॒मे गाम॑नेषत।  
-दे॒वेष्व॑क्रत॒ श्रवः॒ क इ॒माँ आ द॑धर्षति ॥
+प᳓रीमे᳓ ऽग्नि᳓म् अर्षत प᳓रीमे᳓ गा᳓म् अनेषत ।  
+देवे᳓ष्व् अक्रत श्र᳓वः क᳓ इमाँ᳓ आ᳓ दधर्षति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

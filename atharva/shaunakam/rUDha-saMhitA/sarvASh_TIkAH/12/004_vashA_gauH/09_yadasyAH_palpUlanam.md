@@ -23,10 +23,10 @@ the meter of **a**.
 What time the Dasi woman throws lye on the droppings of the Cow, Misshapen birth arises thence, inseparable from that sin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑स्याः॒ पल्पू॑लनं॒ शकृ॑द्दा॒सी स॒मस्य॑ति।  
-ततोऽप॑रूपं जायते॒ तस्मा॒दव्ये॑ष्य॒देन॑सः ॥
+य᳓द् अस्याः प᳓ल्पूलनं श᳓कृद् दासी᳓ सम᳓स्यति ।  
+त᳓तो᳓ ऽपरूपं जायते त᳓स्माद् अ᳓व्येष्यद् ए᳓नसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

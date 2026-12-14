@@ -25,10 +25,10 @@ for the *ājyatantra;* ⌊cf. also note to 137. 4⌋.
 Prepare the Milky One who teems with fatness: she is the Gods' never-reluctant milch-cow. Indra drink Soma: ours be peace and safety. Let Agni lead the laud, and chase our foemen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि मि॑मीष्व॒ पय॑स्वतीं घृ॒ताचीं॑ दे॒वानां॑ धे॒नुरन॑पस्पृगे॒षा।  
-इन्द्रः॒ सोमं॑ पिबतु॒ क्षेमो॑ अस्त्व॒ग्निः प्र स्तौ॑तु॒ वि मृधो॑ नुदस्व ॥
+वि᳓ मिमीष्व प᳓यस्वतीं घृता᳓चीं देवा᳓नां धेनु᳓र् अ᳓नपस्पृग् एषा᳓ ।  
+इ᳓न्द्रः सो᳓मं पिबतु क्षे᳓मो अस्त्व् अग्निः᳓ प्र᳓ स्तौतु वि᳓ मृ᳓धो नुदस्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

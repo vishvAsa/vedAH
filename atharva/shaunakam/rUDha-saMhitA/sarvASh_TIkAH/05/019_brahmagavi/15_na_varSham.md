@@ -19,10 +19,10 @@ Ppp. reads in **b** *-jyām*. With **c** compare vi. 88. 3 **d**.
 The rain of Mitra-Varuna falls not on him who wrongs the priest. To him no counsel brings success: he wins, no friend to do his will.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न व॒र्षं मै॑त्रावरु॒णं ब्र॑ह्म॒ज्यम॒भि व॑र्षति।  
-नास्मै॒ समि॑तिः कल्पते॒ न मि॒त्रं न॑यते॒ वश॑म् ॥
+न᳓ वर्षं᳓ मैत्रावरुणं᳓ ब्रह्मज्य᳓म् अभि᳓ वर्षति ।  
+ना᳓स्मै स᳓मितिः कल्पते न᳓ मित्रं᳓ नयते व᳓शम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

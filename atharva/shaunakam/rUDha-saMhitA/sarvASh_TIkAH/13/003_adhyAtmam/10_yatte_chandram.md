@@ -30,12 +30,11 @@ division-sign of rocaná॰vat in **a**.
 What silver. Kasyapa, thou hast refulgent, what brightly-shining lotus-flower collected, Wherein are gathered seven Suns together, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ च॒न्द्रं क॑श्यप रोच॒नाव॒द्यत्सं॑हि॒तं पु॑ष्क॒लं चि॒त्रभा॑नु॒।  
-यस्मि॒न्त्सूर्या॒ आर्पि॑ताः स॒प्त सा॒कम्।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓त् ते चन्द्रं᳓ कश्यप रोचना᳓वद् य᳓त् संहितं᳓ पुष्कलं᳓ चित्र᳓भानु य᳓स्मिन्त् सू᳓र्या आ᳓र्पिताः सप्त᳓ साक᳓म् ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

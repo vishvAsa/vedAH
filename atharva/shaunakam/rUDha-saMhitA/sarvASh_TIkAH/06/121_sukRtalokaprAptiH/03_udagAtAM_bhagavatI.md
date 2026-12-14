@@ -22,10 +22,10 @@ for **a**, *amī́* ⌊AV. iii. 7. 4, *amū́*⌋*yé subháge diví*, and, in *
 The two auspicious stars whose name is called Releasers have gone up. Send Amrit hither, let it come freeing the captive from his bonds!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑गातां॒ भग॑वती वि॒चृतौ॒ नाम॒ तार॑के।  
-प्रेहामृत॑स्य यच्छतां॒ प्रैतु॑ बद्धक॒मोच॑नम् ॥
+उ᳓द् अगातां भ᳓गवती विचृ᳓तौ ना᳓म ता᳓रके ।  
+प्रे᳓हा᳓मृ᳓तस्य यछतां प्रै᳓तु बद्धकमो᳓चनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

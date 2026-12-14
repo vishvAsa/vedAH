@@ -33,10 +33,10 @@ not defined together, to make repetition needless, does not appear. ⌊in
 The worm that lives within the ribs, within the bowels, in the head. Avaskava and Borer, these we bruise to pieces with the spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्वा॑न्त्र्यं॒ शीर्ष॒ण्य॑१मथो॒ पार्ष्टे॑यं॒ क्रिमी॑न्।  
-अ॑वस्क॒वं व्य॑ध्व॒रं क्रिमी॒न्वच॑सा जम्भयामसि ॥
+अ᳓न्वान्त्र्यं शी᳓र्षण्य᳙१म् अ᳓थो पा᳓र्ष्टेयं क्रि᳓मीन् ।  
+अवस्कवं᳓ व्यध्वरं᳓ क्रि᳓मीन् व᳓चसा जम्भयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

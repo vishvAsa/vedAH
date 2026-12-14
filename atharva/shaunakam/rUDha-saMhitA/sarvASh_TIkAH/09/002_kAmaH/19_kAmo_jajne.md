@@ -21,10 +21,10 @@ no ’ta martyāḥ;* and it combines in **d** *namāi ’t*. The verse (9 ⌊10
 First before all sprang Kama into being. Gods, Fathers, mortal men have never matched him. Stronger than these art thou, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कामो॑ जज्ञे प्रथ॒मो नैनं॑ दे॒वा आ॑पुः पि॒तरो॒ न मर्त्याः॑।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+का᳓मो जज्ञे प्रथमो᳓ नै᳓नं देवा᳓ आपुः पित᳓रो न᳓ म᳓र्त्याः ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृनोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

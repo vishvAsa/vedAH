@@ -26,10 +26,10 @@ water is conducted in.
 इ॒हेत्थमेत॑ शक्वरी॒र्यत्रे॒दं वे॒शया॑मि वः ॥७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं व॑ आपो॒ हृद॑यम॒यं व॒त्स ऋ॑तावरीः।  
-इ॒हेत्थमेत॑ शक्वरी॒र्यत्रे॒दं वे॒शया॑मि वः ॥
+इदं᳓ व आपो हृ᳓दयम् अयं᳓ वत्स᳓ ऋतावरीः ।  
+इहे᳓त्थ᳓म् ए᳓त शक्वरीर् य᳓त्रेदं᳓ वेश᳓यामि वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

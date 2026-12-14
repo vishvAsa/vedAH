@@ -27,10 +27,10 @@ the superlative in **d**, cf. the punning lampoon on the name of Gotama,
 The Gods considered her in doubt whether she were a Cow or not. Mirada spake of her and said, The veriest Cow of cows is she.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां दे॒वा अ॑मीमांसन्त व॒शेया३मव॒शेति॑।  
-ताम॑ब्रवीन्नार॒द ए॒षा व॒शानां॑ व॒शत॒मेति॑ ॥
+तां᳓ देवा᳓ अमीमांसन्त वशे᳓या᳓३म् अ᳓वशे᳓ति ।  
+ता᳓म् अब्रवीन् नारद᳓ एषा᳓ वशा᳓नां वश᳓तमे᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

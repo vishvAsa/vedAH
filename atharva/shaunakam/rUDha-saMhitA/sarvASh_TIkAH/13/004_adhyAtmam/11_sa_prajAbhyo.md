@@ -18,9 +18,9 @@ Cf. vs. 19, below; 'for,' apparently 'for the advantage of.'
 He keeppeth watch o'er creatures, all that breatheth and that breatheth not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स प्र॒जाभ्यो॒ वि प॑श्यति॒ यच्च॑ प्रा॒णति॒ यच्च॒ न ॥
+स᳓ प्रजा᳓भ्यो वि᳓ पश्यति य᳓च् च प्राण᳓ति य᳓च् च न᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

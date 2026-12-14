@@ -28,10 +28,10 @@ is of especial weight, and they (his K. and V.) gave *yāhi*⌋.
 The Asuras with iron nets, magicians, who roam about with hooks and bonds of iron, With wrath I make thy thralls, O Jatavedas. Come as a bolt foe- quelling, thousand pointed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अयो॑जाला॒ असु॑रा मा॒यिनो॑ऽय॒स्मयैः॒ पाशै॑र॒ङ्किनो॒ ये चर॑न्ति।  
-तांस्ते॑ रन्धयामि॒ हर॑सा जातवेदः स॒हस्रऋ॑ष्टिः स॒पत्ना॑न्प्रमृ॒णन्पा॑हि॒ वज्रः॑ ॥
+अ᳓योजाला अ᳓सुरा मायि᳓नो ऽयस्म᳓यैः पा᳓शैर् अङ्कि᳓नो ये᳓ च᳓रन्ति ।  
+तां᳓स् ते रन्धयामि ह᳓रसा जातवेदः सह᳓स्रऋष्टिः सप᳓त्नान् प्रमृण᳓न् पाहि व᳓ज्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

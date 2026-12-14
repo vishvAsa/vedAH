@@ -19,9 +19,9 @@ natural accent on the final, there is no discordance as to *odanā́3ḥ*.
 Thou hast eaten the Odana and the Odana will eat thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमो॑द॒नं प्राशी३स्त्वामो॑द॒ना३ इति॑ ॥
+त्व᳓म् ओदनं᳓ प्रा᳓शी᳓३स् त्वा᳓म् ओदना᳓३ इ᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>

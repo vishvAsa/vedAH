@@ -19,10 +19,10 @@ That is, I set my uttered charms like a sea between me and them.
 Guarded am I by Order and the Seasons, protected by the past and by the future. Let not distress, yea, let not Death come nigh me: with water of my speech have I o'erwhelmed them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तेन॑ गु॒प्तऋ॒तुभि॑श्च॒ सर्वै॑र्भू॒तेन॑ गु॒प्तो भव्ये॑न चा॒हम्।  
-मा मा॒ प्राप॑त्पा॒प्मामोत मृ॒त्युर॒न्तर्द॑धे॒ऽहं स॑लि॒लेन॑ वा॒चः ॥
+ऋते᳓न गुप्त᳓ ऋतु᳓भिश् च स᳓र्वैर् भूते᳓न गुप्तो᳓ भ᳓व्येन चाह᳓म् ।  
+मा᳓ मा प्रा᳓पत् पाप्मा᳓ मो᳓त᳓ मृत्यु᳓र् अन्त᳓र् दधे ऽहं᳓ सलिले᳓न वाचः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

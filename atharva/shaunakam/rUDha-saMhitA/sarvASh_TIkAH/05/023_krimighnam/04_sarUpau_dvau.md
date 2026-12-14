@@ -22,10 +22,10 @@ gives *te;* the translation above implies *té*. Ppp. makes *sarūpāu* and
 Worms that are white about the sides, those that are black with black-hued arms, All that show various tints and hues, these worms we utterly destroy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सरू॑पौ॒ द्वौ विरू॑पौ॒ द्वौ कृ॒ष्णौ द्वौ रोहि॑तौ॒ द्वौ।  
-ब॒भ्रुश्च॑ ब॒भ्रुक॑र्णश्च॒ गृध्रः॒ कोक॑श्च॒ ते ह॒ताः ॥
+स᳓रूपौ द्वौ᳓ वि᳓रूपौ द्वौ᳓ कृष्णौ᳓ द्वौ᳓ रो᳓हितौ द्वौ᳓ ।  
+बभ्रु᳓श् च बभ्रु᳓कर्णश् च गृ᳓ध्रः को᳓कश् च ते᳓ हताः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

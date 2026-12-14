@@ -23,10 +23,10 @@ very seldom used by our Anukr. as name of a whole verse ⌊8 + 12: 8⌋.
 इ॒ह पुष्टि॑रि॒ह रस॑ इ॒ह स॒हस्र॑सातमा भव । प॒शून् य॑मिनि पोषय ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ह पुष्टि॑रि॒ह रस॑ इ॒ह स॑हस्र॒सात॑मा भव।  
-प॒शून्य॑मिनि पोषय ॥
+इह᳓ पु᳓ष्टिर् इह᳓ र᳓स इह᳓ सहस्रसा᳓तमा भव ।  
+पशू᳓न् यमिनि पोषय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

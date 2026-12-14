@@ -23,9 +23,9 @@ has *ádhi॰śṛte*.
 The man, to whose house, when the fires have been taken up from the hearth and the oblation to Agni placed therein, the Vratya possessing this knowledge comes as a guest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्यस्यै॒वंवि॒द्वान्व्रात्य॒ उद्धृ॑तेष्व॒ग्निष्वधि॑श्रितेऽग्निहो॒त्रेऽति॑थिर्गृ॒हाना॒गच्छे॑त् ॥
+त᳓द् य᳓स्यैवं᳓ विद्वा᳓न् व्रा᳓त्य उ᳓द्धृतेष्व् अग्नि᳓षु अ᳓धिश्रिते ऽग्निहोत्रे᳓ ऽतिथिर् गृहा᳓न् आग᳓छेत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

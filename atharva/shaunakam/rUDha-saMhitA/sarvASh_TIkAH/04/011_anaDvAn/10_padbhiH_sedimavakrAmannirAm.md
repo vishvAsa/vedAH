@@ -28,10 +28,10 @@ added, he glosses with *bhūmim!*
 With feet subduing weariness, with legs extracting freshening draughts, Through toil the plougher and the Ox approach the honeyed beverage.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒द्भिः से॒दिम॑व॒क्राम॒न्निरां॒ जङ्घा॑भिरुत्खि॒दन्।  
-श्रमे॑णान॒ड्वान्की॒लालं॑ की॒नाश॑श्चा॒भि ग॑छतः ॥
+पद्भिः᳓ सेदि᳓म् अवक्रा᳓मन्न् इ᳓रां ज᳓ङ्घाभिर् उत्खिद᳓न् ।  
+स्र᳓मेणानड्वा᳓न् कीला᳓लं कीना᳓शश् चाभि᳓ गछतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

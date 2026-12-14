@@ -25,10 +25,10 @@ corruption. The comm. explains it in two alternative ways: as kings that
 Mine be the glory in the hill, in vales, in cattle, and in gold, Mine be the sweetness that is found in nectar and in flowing wine!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गि॒राव॑र॒गरा॑टेषु॒ हिर॑ण्ये॒ गोषु॒ यद्यशः॑।  
-सुरा॑यां सि॒च्यमा॑नायां की॒लाले॒ मधु॒ तन्मयि॑ ॥
+गिरा᳓व् अरग᳓राटेषु हि᳓रन्ये गो᳓षु य᳓द् य᳓शः ।  
+सु᳓रायां सिच्य᳓मानायां कीला᳓ले म᳓धु त᳓न् म᳓यि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

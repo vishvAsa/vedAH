@@ -28,10 +28,10 @@ the resolution *ma-ā́m* in **c**.
 I've girt thee with the conquering Plant, beneath thee laid the mightiest one. As a cow hastens to her calf, so let thy spirit speed to me, hasten like water on its way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि ते॑ऽधां॒ सह॑माना॒मुप॑ तेऽधां॒ सही॑यसीम्।  
-मामनु॒ प्र ते॒ मनो॑ व॒त्सं गौरि॑व धावतु प॒था वारि॑व धावतु ॥
+अभि᳓ ते ऽधां स᳓हमानाम् उ᳓प ते ऽधां स᳓हीयसीम् ।  
+मा᳓म् अ᳓नु प्र᳓ ते म᳓नो वत्सं᳓ गौ᳓र् इव धावतु पथा᳓ वा᳓र् इव धावतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

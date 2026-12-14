@@ -20,10 +20,10 @@ gacchantāu;* Henry renders "that watch one another." ⌊He would reject
 I verily have stirred them up like oxen resting after toil. Like two loud-snarling curs, or like two wolves who watch to make their spring:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हमे॑ना॒वुद॑तिष्ठिपं॒ गावौ॑ श्रान्त॒सदा॑विव।  
-कु॑र्कु॒रावि॑व॒ कूज॑न्तावु॒दव॑न्तौ॒ वृका॑विव ॥
+अह᳓म् एनाव् उ᳓द् अतिष्ठिपं गा᳓वौ श्रान्तस᳓दाव् इव ।  
+कुर्कुरा᳓व् इव कू᳓जन्ताव् उद᳓वन्तौ वृ᳓काव् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

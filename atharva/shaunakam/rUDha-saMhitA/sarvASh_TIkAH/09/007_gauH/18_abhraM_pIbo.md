@@ -18,9 +18,9 @@ paśūnāṁ bhavati ya evaṁ veda*.
 The rain-cloud is her fat, her resting-place her marrow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भ्रं पीबो॑ म॒ज्जा नि॒धन॑म् ॥
+अभ्रं᳓ पी᳓बो मज्जा᳓ निध᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

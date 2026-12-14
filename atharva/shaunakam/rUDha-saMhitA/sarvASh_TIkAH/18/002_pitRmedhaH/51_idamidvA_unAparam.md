@@ -25,10 +25,10 @@ simply silly. The Anukr. pays no attention to the redundant syllable
 This once,,and at no other time hereafter in a lengthened life: Cover him, as a wife, O Earth, covers her husband with her robe!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमिद्वा उ॒नाप॑रं ज॒रस्य॒न्यदि॒तोऽप॑रम्।  
-जा॒या पति॑मिव॒ वास॑सा॒भ्ये᳡नं भूम ऊर्णुहि॥
+इद᳓म् इ᳓द् वा᳓ उ ना᳓परं जर᳓स्य् अन्य᳓द् इतो᳓ ऽपरम् ।  
+जाया᳓ प᳓तिम् इव वा᳓ससाभ्य् ए᳙नं भूम ऊर्णुहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

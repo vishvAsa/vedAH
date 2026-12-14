@@ -19,12 +19,12 @@ etc.
 The man who knows the season called the Working takes to himself the active fame, his hated rival's active fame. The Goat Panchaudana is this Working season. He lives himself, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वै कु॒र्वन्तं॒ नाम॒र्तुं वेद॑।  
-कु॑र्व॒तींकु॑र्वतीमे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रिय॒मा द॑त्ते।  
-ए॒ष वै कु॒र्वन्नाम॒र्तुर्यद॒जः पञ्चौ॑दनः।  
-निरे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रियं॑ दहति॒ भव॑त्या॒त्मना॒ यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+यो᳓ वै᳓ कुर्व᳓न्तं ना᳓म र्तुं᳓ वे᳓द ।  
+कुर्वतीं᳓कुर्वतीम् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं आ᳓ दत्ते ।  
+एष᳓ वै᳓ कुर्व᳓न् ना᳓म र्तु᳓र् य᳓द् अजः᳓ प᳓ञ्चौदनः ।  
+नि᳓र् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं दहति भ᳓वत्य् आत्म᳓ना यो᳙३ ऽजं᳓ प᳓ञ्चौदनं द᳓क्षिनाज्योतिषं द᳓दाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

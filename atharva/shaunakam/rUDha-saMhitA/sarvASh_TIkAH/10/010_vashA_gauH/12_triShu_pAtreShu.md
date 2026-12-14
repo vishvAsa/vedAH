@@ -18,10 +18,10 @@ Ppp. reads *hitaṁ* for *tam* in **a**, and *ādyevy abharad* in **b**.
 The Cow Celestial received that Soma in three vessels, where. Atharvan, consecrated, sate upon the Sacred Grass of gold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रि॒षु पात्रे॑षु॒ तं सोम॒मा दे॒व्य᳡हरद्व॒शा।  
-अथ॑र्वा॒ यत्र॑ दीक्षि॒तो ब॒र्हिष्यास्त॑ हिर॒ण्यये॑ ॥
+त्रिषु᳓ पा᳓त्रेषु तं᳓ सो᳓मम् आ᳓ देव्य् अ᳙हरद् वशा᳓ ।  
+अ᳓थर्वा य᳓त्र दीक्षितो᳓ बर्हि᳓ष्य् आ᳓स्त हिरण्य᳓ये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

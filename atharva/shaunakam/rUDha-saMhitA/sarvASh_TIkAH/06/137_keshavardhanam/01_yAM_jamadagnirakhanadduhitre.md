@@ -20,10 +20,10 @@ name, as also *ásitasya* (=*kṛṣṇakeśasyāi ’tatsaṁjñasya muneḥ*).
 The Plant which Jamadagni dug to make his daughter's locks. grow long, This same hath Vitahavya brought to us from Asita's abode.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ज॒मद॑ग्नि॒रख॑नद्दुहि॒त्रे के॑श॒वर्ध॑नीम्।  
-तां वी॒तह॑व्य॒ आभ॑र॒दसि॑तस्य गृ॒हेभ्यः॑ ॥
+यां᳓ जम᳓दग्निर् अ᳓खनद् दुहित्रे᳓ केशव᳓र्धनीम् ।  
+तां᳓ वीत᳓हव्य आ᳓भरद् अ᳓सितस्य गृहे᳓भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

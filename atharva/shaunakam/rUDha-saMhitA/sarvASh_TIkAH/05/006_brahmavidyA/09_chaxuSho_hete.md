@@ -23,10 +23,10 @@ regard it as included under the general definition "*trāiṣṭubham.*"⌋
 O missile of the eye, missile of spirit, thou missile of devotion and of fervour! Thou art the weapon shot against the weapon. Let those be weaponless who sin against us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चक्षु॑षो हेते॒ मन॑सो हेते॒ ब्रह्म॑णो हेते॒ तप॑सश्च हेते।  
-मे॒न्या मे॒निर॑स्यमे॒नय॒स्ते स॑न्तु॒ ये॒३॒॑स्माँ अ॑भ्यघा॒यन्ति॑ ॥
+च᳓क्षुषो हेते म᳓नसो हेते ब्र᳓ह्मणो हेते त᳓पसश् च हेते ।  
+मेन्या᳓ मेनि᳓र् अस्य् अमेन᳓यस् ते᳓ सन्तु ये᳓ ऽस्माँ᳓ अभ्यघाय᳓न्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

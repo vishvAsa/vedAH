@@ -26,10 +26,10 @@ quoted under Prāt. iv. 18 as an example of a word made with a
 Whoever causeth her to lose her child or bear untimely fruit,-- Destroy him, O thou Plant, destroy the slippery fiend who lusts for her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कृ॒णोति॑ मृ॒तव॑त्सा॒मव॑तोकामि॒मां स्त्रिय॑म्।  
-तमो॑षधे॒ त्वं ना॑शया॒स्याः क॒मल॑मञ्जि॒वम् ॥
+यः᳓ कृणो᳓ति मृत᳓वत्साम् अ᳓वतोकाम् इमां᳓ स्त्रि᳓यम् ।  
+त᳓म् ओषधे त्वं᳓ नाशयास्याः᳓ कम᳓लम् अञ्जिव᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

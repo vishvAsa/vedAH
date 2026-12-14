@@ -36,10 +36,10 @@ cf. iv. 7. 1.⌋ ⌊Correct *ūdhnó* to *udnó*.⌋
 Burst open, Prithvi, and cleave asunder this celestial cloud. Untie, O Dhatar--for thou canst--the bottle of the breast of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र न॑भस्व पृथिवि भि॒न्द्धी॒३॒॑दं दि॒व्यं नभः॑।  
-उ॒द्नो दि॒व्यस्य॑ नो धात॒रीशा॑नो॒ वि ष्या॒ दृति॑म् ॥
+प्र᳓ नभस्व पृथिवि भिन्द्धी᳙३दं᳓ दिव्यं᳓ न᳓भः ।  
+उद्नो᳓ दिव्य᳓स्य नो धातर् ई᳓शानो वि᳓ ष्या दृ᳓तिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

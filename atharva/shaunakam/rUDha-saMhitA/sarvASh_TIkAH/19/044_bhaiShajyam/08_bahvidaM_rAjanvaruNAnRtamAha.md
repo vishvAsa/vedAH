@@ -25,10 +25,10 @@ mss. ⌊save W's I.⌋, as here, ought not to count. Ppp. reads in **b**
 Full many a falsehood, O thou King Varuna, man hath uttered here: Do thou who hast a thousand powers preserve us from that misery.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॒ह्वि॒३॒॑दं रा॑जन्वरु॒णानृ॑तमाह॒ पूरु॑षः।  
-तस्मा॑त्सहस्रवीर्य मु॒ञ्च नः॒ पर्यंह॑सः ॥
+बह्व् इ᳙३दं᳓ राजन् वरुणा᳓नृतम् आह पू᳓रुषः ।  
+त᳓स्मात् सहस्रवीर्य मुञ्च᳓ नः प᳓र्य् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

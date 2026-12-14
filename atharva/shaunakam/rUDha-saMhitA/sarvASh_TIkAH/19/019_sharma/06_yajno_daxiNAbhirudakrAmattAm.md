@@ -17,10 +17,10 @@ stronghold etc. etc.
 Ocean arose with the Rivers. To that fort, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञो दक्षि॑णाभि॒रुद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+यज्ञो᳓ द᳓क्षिणाभिर् उ᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

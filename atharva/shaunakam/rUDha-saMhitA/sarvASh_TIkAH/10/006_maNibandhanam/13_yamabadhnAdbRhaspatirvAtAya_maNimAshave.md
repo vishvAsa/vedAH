@@ -18,11 +18,11 @@ to him pleasantness (*sūnṛ́tā*), more and more etc. etc.
 Savitar wore this Amulet: herewith he won this lucid heaven. This yields him glory and delight, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तं बिभ्र॑त्सवि॒ता म॒णिं तेने॒दम॑जय॒त्स्वः᳡।  
-सो अ॑स्मै सू॒नृतां॑ दुहे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+त᳓म् बि᳓भ्रत् सविता᳓ मणिं᳓ ते᳓नेद᳓म् अजयत् स्वः᳙ ।  
+सो᳓ अस्मै सूनृ᳓तां दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

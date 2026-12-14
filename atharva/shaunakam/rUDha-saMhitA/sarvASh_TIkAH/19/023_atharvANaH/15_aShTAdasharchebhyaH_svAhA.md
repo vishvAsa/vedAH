@@ -16,9 +16,9 @@ title = "१५ अष्टादशर्चेभ्यः स्वाहा
 Hail to the eighteen-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ष्टादश॒र्चेभ्यः॒ स्वाहा॑ ॥
+अष्टादशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

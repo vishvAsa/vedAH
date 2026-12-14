@@ -18,10 +18,10 @@ Ppp. reads *saṁvatsarasya* instead of *vāiśvānarasya*.
 Let the shot missile catch him with Vaisvanara's two mighty fangs. This offering, and the mightiest Goddess, the Fuel, eat him up!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रस्य॒ दंष्ट्रा॑भ्यां हे॒तिस्तं सम॑धाद॒भि।  
-इ॒यं तं प्सा॒त्वाहु॑तिः स॒मिद्दे॒वी सही॑यसी ॥
+वैश्वानर᳓स्य दं᳓ष्ट्राभ्यां हेति᳓स् तं᳓ स᳓म् अधात् अभि᳓ ।  
+इयं᳓ तं᳓ प्सात्व् आ᳓हुतिः समि᳓द् देवी᳓ स᳓हीयसी ॥
 </details>
 
 <details><summary>पदपाठः</summary>

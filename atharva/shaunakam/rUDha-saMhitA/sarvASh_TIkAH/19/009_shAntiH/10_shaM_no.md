@@ -28,10 +28,10 @@ pyre?⌋.
 Kind be the Powers who seize the Moon, with Rahu be Adityas kind! Favour us Death and Cornet, and Rudras with penetrating. might!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॒ ग्रहा॑श्चान्द्रम॒साः शमा॑दि॒त्यश्च॑ राहु॒णा।  
-शं नो॑ मृ॒त्युर्धू॒मके॑तुः॒ शं रु॒द्रास्ति॒ग्मते॑जसः ॥
+शं᳓ नो ग्र᳓हाश् चान्द्रमसाः᳓ श᳓म् आदित्य᳓श् च राहुणा᳓ ।  
+शं᳓ नो मृत्यु᳓र् धूम᳓केतुः शं᳓ रुद्रा᳓स् तिग्म᳓तेजसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

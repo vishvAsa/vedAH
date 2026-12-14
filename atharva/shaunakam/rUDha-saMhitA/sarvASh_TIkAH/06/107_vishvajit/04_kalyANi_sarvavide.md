@@ -19,10 +19,10 @@ of *no rakṣa*. *Sarvavíd* might, of course, mean 'all-knower.'
 To Sarvavid entrust me, O Kalyani. O Sarvavid, guard all our men, guard all our wealth of quadrupeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कल्या॑णि सर्व॒विदे॑ मा॒ परि॑ देहि।  
-सर्व॑विद्द्वि॒पाच्च॒ सर्वं॑ नो॒ रक्ष॒ चतु॑ष्पा॒द्यच्च॑ नः॒ स्वम् ॥
+क᳓ल्याणि सर्ववि᳓दे मा प᳓रि देहि ।  
+स᳓र्वविद् द्विपा᳓च् च स᳓र्वं नो र᳓क्ष च᳓तुष्पाड् य᳓च् च नः स्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -18,9 +18,9 @@ The Pet. Lexx. interpret *saṁvíd* as 'possessions.'
 The man who eats before the guest eats up the glory and the understanding of the house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रियं॒ च॒ वा ए॒ष सं॒विदं॑ च गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+श्रि᳓यं वा᳓ एष᳓ संवि᳓दं च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

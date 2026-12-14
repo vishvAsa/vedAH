@@ -23,10 +23,10 @@ This prose bit is a queer *kakubh:* ⌊the *kakubh* calls for 8 + 12 + 8 =
 Bright art thou, and refulgent: as thou shinest with splendour so I fain would shine with splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒क्रोऽसि॑भ्रा॒जोऽसि॑।  
-स यथा॒ त्वं भ्राज॑ता भ्रा॒जोऽस्ये॒वाहं भ्राज॑ता भ्राज्यासम्॥
+शुक्रो᳓ ऽसि भ्राजो᳓ ऽसि ।  
+स᳓ य᳓था त्वं᳓ भ्रा᳓जता भ्राजो᳓ ऽस्य् एवा᳓हं᳓ भ्रा᳓जता भ्राज्यासम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

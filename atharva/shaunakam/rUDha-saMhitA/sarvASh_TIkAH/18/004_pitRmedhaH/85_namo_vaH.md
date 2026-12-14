@@ -25,9 +25,9 @@ Kāuś. (88. 26) they accompany in the *piṇḍapitṛyajña* the reverence
 Homage to you Fathers! Hail to you, Fathers!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ वः पितरःस्व॒धा वः॑ पितरः ॥
+न᳓मो वः पितरः स्वधा᳓ वः पितरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

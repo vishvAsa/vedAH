@@ -21,10 +21,10 @@ identical with iii. 19, 2 **c, d**, above.
 The shaft for handless fiends which, Gods! ye cast against the handless ones, With this, in shape of sacrifice, I rend the arms of enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्ह॑स्तेभ्यो नैर्ह॒स्तं यं दे॑वाः॒ शरु॒मस्य॑थ।  
-वृ॒श्चामि॒ शत्रू॑णां बा॒हून॒नेन॑ ह॒विषा॒ऽहम् ॥
+नि᳓र्हस्तेभ्यो नैर्हस्त᳓म् यं᳓ देवाः श᳓रुम् अ᳓स्यथ ।  
+वृश्चा᳓मि श᳓त्रूणां बाहू᳓न् अने᳓न हवि᳓षा ऽह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

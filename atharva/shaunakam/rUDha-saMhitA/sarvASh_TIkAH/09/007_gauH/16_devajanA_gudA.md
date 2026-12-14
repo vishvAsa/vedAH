@@ -20,9 +20,9 @@ at-*.
 The hosts of Gods are her entrails, man are her bowels, and demons her abdomen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑वज॒ना गुदा॑ मनु॒ष्या᳡ आ॒न्त्राण्य॒त्रा उ॒दर॑म् ॥
+देवजना᳓ गु᳓दा मनुष्या᳙ आन्त्रा᳓ण्य् अत्रा᳓ उद᳓रम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

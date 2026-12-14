@@ -27,10 +27,10 @@ to sanction the resolutions to *tu-ā* which would fill out **a** and
 I, free from stiffness, serve thee with oblation, not lame I sacri- fice with oil and fatness. Let the strong Warder God, who keeps the regions bring to us hither safety and well-being.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्रा॑मस्त्वा ह॒विषा॑ यजा॒म्यश्लो॑णस्त्वा घृ॒तेन॑ जुहोमि।  
-य आशा॑नामाशापा॒लस्तु॒रीयो॑ दे॒वः स नः॑ सुभू॒तमे॒ह व॑क्षत् ॥
+अ᳓स्रामस् त्वा हवि᳓षा यजाम्य् अ᳓श्लोणस् त्वा घृते᳓न जुहोमि ।  
+य᳓ आ᳓शानाम् आशापाल᳓स् तुरी᳓यो देवः᳓ स᳓ नः सुभूत᳓म् एह᳓ वक्षत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

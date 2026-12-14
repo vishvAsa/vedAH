@@ -21,10 +21,10 @@ easy emendations would make both good *triṣṭubh*.
 Here may we dwell, O Heaven and Earth, in safety. May Savitar and Soma send us safety. Our safety be the wide air: ours be safety through the oblation of the Seven Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभ॑यं द्यावापृथिवी इ॒हास्तु॒ नोऽभ॑यं॒ सोमः॑ सवि॒ता नः॑ कृणोतु।  
-अभ॑यं नोऽस्तू॒र्व१॒॑न्तरि॑क्षं सप्तऋषी॒णां च॑ ह॒विषाभ॑यं नो अस्तु ॥
+अ᳓भयं द्यावापृथिवी इहा᳓स्तु नो᳓ ऽभयं सो᳓मः सविता᳓ नः कृणोतु ।  
+अ᳓भयं नो ऽस्तूर्व् अ᳙न्त᳓रिक्षं सप्तऋषीणां᳓ च हवि᳓षा᳓भयं नो अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

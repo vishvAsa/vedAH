@@ -19,10 +19,10 @@ Lit. 'among the gods' (p. *deva॰trā́*).
 The animal is happy when it is bestowed upon the priests: But happy is the Cow when she is made a sacrifice to Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रि॒यं प॑शू॒नां भ॑वति॒ यद्ब्र॒ह्मभ्यः॑ प्रदी॒यते॑।  
-अथो॑ व॒शाया॒स्तत्प्रि॒यं यद्दे॑व॒त्रा ह॒विः स्यात् ॥
+प्रियं᳓ पशूनां᳓ भवति य᳓द् ब्रह्म᳓भ्यः प्रदीय᳓ते ।  
+अ᳓थो वशा᳓यास् त᳓त् प्रियं᳓ य᳓द् देवत्रा᳓ हविः᳓ स्या᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

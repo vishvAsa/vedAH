@@ -24,10 +24,10 @@ and, in **c, d**, *cātaṁ tebhyo tu mām avidaṁ bhū-.*
 The Gods, the Brahman-priests, and plants observed the way to gather thee: All deities described the way men gather thee upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वास्ते॑ ची॒तिम॑विदन्ब्र॒ह्माण॑ उ॒त वी॒रुधः॑।  
-ची॒तिं ते॒ विश्वे॑ दे॒वा अवि॑द॒न्भूम्या॒मधि॑ ॥
+देवा᳓स् ते चीति᳓म् अविदन् ब्रह्मा᳓ण उत᳓ वीरु᳓धः ।  
+चीतिं᳓ ते वि᳓श्वे देवा᳓ अ᳓विदन् भू᳓म्याम् अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

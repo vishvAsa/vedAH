@@ -18,9 +18,9 @@ and cattle:—
 Milk and flavour, and food and nourishment, and right and truth, and action and fulfilment, and children and cattle;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पय॑श्च॒ रस॒श्चान्नं॑ चा॒न्नाद्यं॑ च॒र्तं च॑ स॒त्यं चे॒ष्टं च॑ पू॒र्तं च॑ प्र॒जा च॑ प॒शव॑श्च ॥
+प᳓यश् च र᳓सश् चा᳓न्नं चान्ना᳓द्यं च र्तं᳓ च सत्यं᳓ चेष्टं᳓ च पूर्तं᳓ च प्रजा᳓ च पश᳓वश् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ The comm. changes all the three verbs to 3d dual. The Anukr. forbids in
 Suna and Sira, welcome ye this laud, and with the milk that ye have made in heaven, Bedew ye both this earth of ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शुना॑सीरे॒ह स्म॑ मे जुषेथाम्।  
-यद्दि॒वि च॒क्रथुः॒ पय॒स्तेनेमामुप॑ सिञ्चतम् ॥
+शु᳓नासीरेह᳓ स्म मे जुषेथाम् ।  
+य᳓द् दिवि᳓ चक्र᳓थुः प᳓यस् ते᳓ने᳓मा᳓म् उ᳓प सिञ्चतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

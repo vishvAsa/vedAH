@@ -39,10 +39,9 @@ intensive value to *sam* ('very dear').⌋
 As this lair, Maghavan! that is fair to look on was dear to wild things as a pleasant dwelling, So may this woman here be Bhaga's darling. Loved by her lord and prizing his affection.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ख॒रो म॑घवं॒श्चारु॑रे॒ष प्रि॒यो मृ॒गाणां॑ सु॒षदा॑ ब॒भूव॑।  
-ए॒वा भग॑स्य जु॒ष्टेयम॑स्तु॒ नारी॒ संप्रि॑या॒ पत्यावि॑राधयन्ती ॥
+य᳓थाखरो᳓ मघवंश् चा᳓रुर् एष᳓ प्रियो᳓ मृगा᳓णां सुष᳓दा बभू᳓व । एवा᳓ भ᳓गस्य जुष्टे᳓य᳓म् अस्तु ना᳓री सं᳓प्रिया प᳓त्या᳓विराधयन्ती ॥
 </details>
 
 <details><summary>पदपाठः</summary>

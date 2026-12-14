@@ -20,9 +20,9 @@ be capable of being read as 9 + 9 + 7 (being *bhurij*).
 He, when he went away to the Gods, went away having become Isana and having made Passion an eater of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स यद्दे॒वाननु॒व्यच॑ल॒दीशा॑नो भू॒त्वानु॒व्य᳡चलन्म॒न्युम॑न्ना॒दं कृ॒त्वा ॥
+स᳓ य᳓द् देवा᳓न् अ᳓नु व्य᳓चलद् ई᳓शानो भूत्वा᳓नुव्य᳙चलन् मन्यु᳓म् अन्नादं᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

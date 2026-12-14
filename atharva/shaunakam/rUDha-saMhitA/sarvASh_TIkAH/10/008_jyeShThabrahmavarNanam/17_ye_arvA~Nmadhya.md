@@ -25,10 +25,10 @@ in **c**.
 Those who in recent times, midmost, or ancient, on all sides. greet the sage who knows the Veda, One and all, verily discuss Aditya, the second Agni, and the threefold Hansa.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अ॒र्वाङ्मध्य॑ उ॒त वा॑ पुरा॒णं वेदं॑ वि॒द्वांस॑म॒भितो॒ वद॑न्ति।  
-आ॑दि॒त्यमे॒व ते परि॑ वदन्ति॒ सर्वे॑ अ॒ग्निं द्वि॒तीयं॑ त्रि॒वृतं॑ च हं॒सम् ॥
+ये᳓ अर्वा᳓ङ् म᳓ध्य उत᳓ वा पुराणं᳓ वे᳓दं विद्वां᳓सम् अभि᳓तो व᳓दन्ति ।  
+आदित्य᳓म् एव᳓ ते᳓ प᳓रि वदन्ति स᳓र्वे अग्निं᳓ द्विती᳓यं त्रिवृ᳓तं च हंस᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

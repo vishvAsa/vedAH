@@ -20,9 +20,9 @@ Bp. reads *vā́sya-*. Vss. 19 and 20 were perhaps intended as metrical (8
 Sharp as a razor when she beholdeth, she thundereth when she belloweth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षु॒रप॑वि॒रीक्ष॑माणा॒ वाश्य॑माना॒भि स्फू॒र्जति ॥
+क्षुर᳓पविर् ई᳓क्षमाणा वा᳓श्यमानाभि᳓ स्फूर्जति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

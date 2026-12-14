@@ -19,10 +19,10 @@ Anukr. says *ṣaḍviṅśat* (*ṣaḍviṅśa?*).⌋
 Born is the darksome Mother's Son, the whitely shining Calf of Night. He, Rohita, ascendeth up to heaven, hath mounted to the heights.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒ष्णायाः॑ पु॒त्रो अर्जु॑नो॒ रात्र्या॑ व॒त्सो᳡जा॑यत।  
-स ह॒ द्यामधि॑ रोहति॒ रुहो॑ रुरोह॒ रोहि॑तः ॥
+कृष्णा᳓यः पुत्रो᳓ अ᳓र्जुनो रा᳓त्र्या वत्सो᳓ ऽजायत ।  
+स᳓ ह द्या᳓म् अ᳓धि रोहति रु᳓हो रुरोह रो᳓हितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

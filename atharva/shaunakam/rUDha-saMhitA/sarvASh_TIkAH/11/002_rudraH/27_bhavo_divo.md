@@ -24,10 +24,10 @@ kā cane ’ha;* it also combines *bhavā ”papra* ⌊*urv*⌋ in **b**.
 Ruler of heaven and Lord of earth is Bhava: Bhava hath filled the spacious air's mid-region. Where'er he be, to him be paid our homage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒वो दि॒वो भ॒व ई॑शे पृथि॒व्या भ॒व आ प॑प्र उ॒र्व१॒॑न्तरि॑क्षम्।  
-तस्मै॒ नमो॑ यत॒मस्यां॑ दि॒शी॒३॒॑तः ॥
+भवो᳓ दिवो᳓ भव᳓ ईशे पृथिव्या᳓ भव᳓ आ᳓ पप्र उर्व् अ᳙न्त᳓रिक्षम् ।  
+त᳓स्मै न᳓मो यतम᳓स्यां दिशी᳓तः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

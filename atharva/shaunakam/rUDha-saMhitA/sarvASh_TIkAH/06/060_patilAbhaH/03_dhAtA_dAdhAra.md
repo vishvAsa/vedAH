@@ -19,10 +19,10 @@ Ppp. combines *asyā ’gruvāi* in **c**, and reads *dadātu* in **d**.
 Dhatar upholds the spacious earth, upholds the sky, upholds the Sun. Dhatar bestow upon this maid a husband suited to her wish!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता दा॑धार पृथि॒वीं धा॒ता द्यामु॒त सूर्य॑म्।  
-धा॒तास्या अ॒ग्रुवै॒ पतिं॒ दधा॑तु प्रतिका॒म्य᳡म् ॥
+धाता᳓ दाधार पृथिवी᳓म् धाता᳓ द्या᳓म् उत᳓ सू᳓र्यम् ।  
+धाता᳓स्या᳓ अग्रु᳓वै प᳓तिम् द᳓धातु प्रतिकाम्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

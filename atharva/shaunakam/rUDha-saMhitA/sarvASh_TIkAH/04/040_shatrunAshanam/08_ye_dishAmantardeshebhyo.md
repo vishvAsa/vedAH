@@ -30,10 +30,10 @@ when it should be 9.⌋
 Those from all points assail us, Jatavedas, who sacrifice from intermediate regions. For wronging Prayer let them be turned and troubled, I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दि॒शाम॑न्तर्दे॒शेभ्यो॒ जुह्व॑ति जातवेदः॒ सर्वा॑भ्यो दि॒ग्भ्योऽभि॒दास॑न्त्य॒स्मान्।  
-ब्रह्म॒र्त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+ये᳓ दिशा᳓म् अन्तर्देशे᳓भ्यो जु᳓ह्वति जातवेदः स᳓र्वाभ्यो दिग्भ्यो᳓ ऽभिदा᳓सन्ति अस्मा᳓न् ।  
+ब्र᳓ह्म र्त्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

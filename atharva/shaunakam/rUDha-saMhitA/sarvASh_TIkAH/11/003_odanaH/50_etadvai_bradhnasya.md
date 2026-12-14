@@ -19,9 +19,9 @@ The comm. explains *bradhna* as *sūryamaṇḍalamadhyavartī ”śvaraḥ*, an
 ताभ्या॑मेनं॒ प्राशि॑षं॒ ताभ्या॑मेनमजीगमम् ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्वै ब्र॒ध्नस्य॑ वि॒ष्टपं॒ यदो॑द॒नः ॥
+एत᳓द् वै᳓ ब्रध्न᳓स्य विष्ट᳓पं य᳓द् ओदनः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>

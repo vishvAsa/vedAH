@@ -8,10 +8,10 @@ title = "१० संहोत्रं स्म"
 From olden time the matron goes to feast and general sacrifice. Mother of heroes, Indra's Queen, the rite's ordainer is extolled. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑हो॒त्रं स्म॑ पु॒रा नारी॒ सम॑नं॒ वाव॑ गच्छति।  
-वे॒धा ऋ॒तस्य॑ वी॒रिणीन्द्र॑पत्नी महीयते॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+संहोत्रं᳓ स्म पुरा᳓ ना᳓री स᳓मनं वा᳓व गछति ।  
+वेधा᳓ ऋत᳓स्य वीरि᳓णी᳓न्द्रपत्नी महीयते वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

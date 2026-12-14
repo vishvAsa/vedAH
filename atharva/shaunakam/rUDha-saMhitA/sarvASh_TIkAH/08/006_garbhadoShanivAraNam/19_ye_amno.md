@@ -23,10 +23,10 @@ as being *amnár*.
 Those who kill infants unawares, and near the new-made mothers lie, Let Pinga chase the amorous Gandharvas as wind chases cloud.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अ॒म्नो ज॒तान्मा॒रय॑न्ति॒ सूति॑का अनु॒शेर॑ते।  
-स्त्रीभा॑गान्पि॒ङ्गो ग॑न्ध॒र्वान्वातो॑ अ॒भ्रमि॑वाजतु ॥
+ये᳓ अम्नो᳓ जता᳓न् मार᳓यन्ति सू᳓तिका अनुशे᳓रते ।  
+स्त्री᳓भागान् पिङ्गो᳓ गन्धर्वा᳓न् वा᳓तो अभ्र᳓म् इवाजतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

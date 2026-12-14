@@ -19,10 +19,10 @@ cases.
 Go with a resonant cry, depart, like a she-ass whose cords are loosed. Go to thy makers: hence! away! Go driven by the potent spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑ क्राम॒ नान॑दती॒ विन॑द्धा गर्द॒भीव॑।  
-क॒र्तॄन्न॑क्षस्वे॒तो नु॒त्ता ब्रह्म॑णा वी॒र्या᳡वता ॥
+अ᳓प क्राम ना᳓नदती वि᳓नद्धा गर्दभी᳓व ।  
+कर्तॄ᳓न् नक्षस्वेतो᳓ नुत्ता᳓ ब्र᳓ह्मणा वीर्या᳙वता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

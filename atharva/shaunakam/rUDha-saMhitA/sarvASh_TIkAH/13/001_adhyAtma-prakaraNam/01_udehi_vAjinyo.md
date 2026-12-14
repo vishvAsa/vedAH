@@ -33,10 +33,10 @@ Kāuś. 49. 18, to be used in the witchcraft ceremony of the
 Rise, Mighty One, who liest in the waters, and enter this thy fair and glorious kingdom. Let Rohita who made this All uphold thee carefully nurtured for supreme dominion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒देहि॑ वाजि॒न्यो अ॒प्स्व१॒॑न्तरि॒दं रा॒ष्ट्रं प्र वि॑श सू॒नृता॑वत्।  
-यो रोहि॑तो॒ विश्व॑मि॒दं ज॒जान॒ स त्वा॑ रा॒ष्ट्राय॒ सुभृ॑तं बिभर्तु ॥
+उदे᳓हि वाजिन् यो᳓ अप्स्व् अ᳙१न्त᳓र् इदं᳓ राष्ट्रं᳓ प्र᳓ विश सूनृ᳓तावत् ।  
+यो᳓ रो᳓हितो वि᳓श्वम् इदं᳓ जजा᳓न स᳓ त्वा राष्ट्रा᳓य सु᳓भृतं बिभर्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

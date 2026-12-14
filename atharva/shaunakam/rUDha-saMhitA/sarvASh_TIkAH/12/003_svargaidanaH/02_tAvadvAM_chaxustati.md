@@ -26,10 +26,10 @@ burnt together?? and born anew and alike out of the cremation?"⌋
 So strong your sight, so many be your powers, so great your force, your energies so many, When fire attends the body as its fuel, then may, ye gain full chargers, O ye couple.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ताव॑द्वां॒ चक्षु॒स्तति॑ वी॒र्या᳡णि॒ ताव॒त्तेज॑स्तति॒धा वाजि॑नानि।  
-अ॒ग्निः शरी॑रं सचते य॒दैधो॑ऽधा प॒क्वान्मि॑थुना॒ सं भ॑वाथः ॥
+ता᳓वद् वां च᳓क्षुस् त᳓ति वीर्या᳙णि ता᳓वत् ते᳓जस् ततिधा᳓ वा᳓जिनानि ।  
+अग्निः᳓ श᳓रीरं सचते यदै᳓धो ऽधा पक्वा᳓न् मिथुना सं᳓ भवाथः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

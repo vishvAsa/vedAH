@@ -20,10 +20,10 @@ interlines "attend" as a rendering of *anu-sthā*.⌋
 May he who rules this Universe of varied sort, that stirs and works, Prana, alert and resolute, assist me through the prayer I pray.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒स्य स॒र्वज॑न्मन॒ ईशे॒ सर्व॑स्य॒ चेष्ट॑तः।  
-अत॑न्द्रो॒ ब्रह्म॑णा॒ धीरः॑ प्रा॒णो मानु॑ तिष्ठतु ॥
+यो᳓ अस्य᳓ सर्व᳓जन्मन ई᳓शे स᳓र्वस्य चे᳓ष्टतः ।  
+अ᳓तन्द्रो ब्र᳓ह्मणा धी᳓रः प्राणो᳓ मा᳓नु तिष्ठातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

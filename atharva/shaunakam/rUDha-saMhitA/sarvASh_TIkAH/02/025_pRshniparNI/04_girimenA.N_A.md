@@ -23,10 +23,10 @@ Anukr. refuses to sanction the common abbreviation to *agnir ’va* in
 The hateful fiend who drinks the blood, and him who take away the growth, The Kanva who devours the germ, quell, Prisniparni! and! destroy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गि॒रिमे॑नाँ॒ आ वे॑शय॒ कण्वा॑ञ्जीवित॒योप॑नान्।  
-तांस्त्वं दे॑वि॒ पृश्नि॑पर्ण्य॒ग्निरि॑वानु॒दह॑न्निहि ॥
+गिरि᳓म् एनाँ आ᳓ वेशय क᳓ण्वान् जीवितयो᳓पनान् ।  
+तां᳓स् त्वं᳓ देवि पृ᳓श्निपर्ण्य् अग्नि᳓र् इवानुद᳓हन्न् इहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

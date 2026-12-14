@@ -19,10 +19,10 @@ This verse is wanting in Ppp.
 Even if ten former husbands--none a Brahman--had espoused a dame, And then a Brahman took her hand, he is her husband, only he,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त यत्पत॑यो॒ दश॑ स्त्रि॒याः पूर्वे॒ अब्रा॑ह्मणाः।  
-ब्र॒ह्मा चे॒द्धस्त॒मग्र॑ही॒त्स ए॒व पति॑रेक॒धा ॥
+उत᳓ य᳓त् प᳓तयो द᳓श स्त्रियाः᳓ पू᳓र्वे अ᳓ब्राह्मणाः ।  
+ब्रह्मा᳓ चेद् ध᳓स्तम् अ᳓ग्रहीत् स᳓ एव᳓ प᳓तिर् एकधा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

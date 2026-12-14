@@ -18,10 +18,10 @@ Prajāpati.
 All Waters, all the Deities. Viraj with Brahma at her side: Brahma into the body passed: Prajapati is Lord thereof.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या आपो॒ याश्च॑ दे॒वता॒ या वि॒राड्ब्रह्म॑णा स॒ह।  
-शरी॑रं॒ ब्रह्म॒ प्रावि॑श॒च्छरी॒रेऽधि॑ प्र॒जाप॑तिः ॥
+या᳓ आ᳓पो या᳓श् च देव᳓ता या᳓ विरा᳓ट् ब्र᳓ह्मणा सह᳓ ।  
+श᳓रीरं ब्र᳓ह्म प्रा᳓विशच् छ᳓रीरे᳓ ऽधि प्रजा᳓पतिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

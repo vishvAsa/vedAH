@@ -21,10 +21,10 @@ supplies to it *snehaviśeṣeṣa*. ⌊Whitney's O. combines *tátas pári*.⌋
 This strength that Soma hath bestowed, the head of her who gladdeneth,-- With that which thence hath been produced we make thy spirit sorrowful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं यत्प्रे॒ण्यः शिरो॑ द॒त्तं सोमे॑न॒ वृष्ण्य॑म्।  
-ततः॒ परि॒ प्रजा॑तेन॒ हार्दिं॑ ते शोचयामसि ॥
+इदं᳓ य᳓त् प्रेण्यः᳓ शि᳓रो दत्तं᳓ सो᳓मेन वृ᳓ष्ण्यम् ।  
+त᳓तः प᳓रि प्र᳓जातेन हा᳓र्दिं ते शोचयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

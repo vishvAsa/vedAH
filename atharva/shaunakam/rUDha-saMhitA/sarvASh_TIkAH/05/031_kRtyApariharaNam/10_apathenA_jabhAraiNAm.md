@@ -25,10 +25,10 @@ hiṇmaḥ*) after* pra*, here as elsewhere.*
 He brought this by no proper path, by the right path we drive it back. The fool in folly brought it to those who observe established bounds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑थे॒ना ज॑भारैणां॒ तां प॒थेतः प्र हि॑ण्मसि।  
-अधी॑रो मर्या॒धीरे॑भ्यः॒ सं ज॑भा॒राचि॑त्त्या ॥
+अ᳓पथेना᳓ जभारैनां तां᳓ पथे᳓तः᳓ प्र᳓ हिण्मसि ।  
+अ᳓धीरो मर्याधी᳓रेभ्यः सं᳓ जभारा᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

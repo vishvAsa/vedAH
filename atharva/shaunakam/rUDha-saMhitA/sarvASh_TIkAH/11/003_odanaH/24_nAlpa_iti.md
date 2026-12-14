@@ -19,9 +19,9 @@ like, that is poured on'—we might render by 'sauce.'
 Would say, Not small, nor devoid of moistening sauce; not this, nor any- thing whatever.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाल्प॒ इति॑ ब्रूया॒न्नानु॑पसेच॒न इति॒ नेदं च॒ किं चेति॑ ॥
+ना᳓ल्प इ᳓ति ब्रूयान् ना᳓नुपसेचन᳓ इ᳓ति ने᳓दं᳓ च किं᳓ चे᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>

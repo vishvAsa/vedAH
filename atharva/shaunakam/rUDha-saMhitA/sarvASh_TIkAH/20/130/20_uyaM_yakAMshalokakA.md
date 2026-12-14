@@ -8,9 +8,9 @@ title = "२० उयं यकांशलोकका"
 A splinter so diminutive!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒यं य॒कांश॑लोक॒का ॥
+उयं᳓ यकां᳓शलोकका᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

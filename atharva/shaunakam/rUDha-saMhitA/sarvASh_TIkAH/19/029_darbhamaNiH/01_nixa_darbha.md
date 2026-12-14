@@ -20,10 +20,10 @@ rather the root *cumb* 'harm,' *hiṅsāyām*, not *cumb, vaktrasaṁyoge.*⌋
 Pierce thou my rivals, Darbha, pierce the men who fain would fight with me. Pierce all who wish me evil, pierce the men who hate me,. Amulet!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निक्ष॑ दर्भ स॒पत्ना॑न्मे॒ निक्ष॑ मे पृतनाय॒तः।  
-निक्ष॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ निक्ष॑ मे द्विष॒तो म॑णे ॥
+नि᳓क्ष दर्भ सप᳓त्नान् मे नि᳓क्ष मे पृतनायतः᳓ ।  
+नि᳓क्ष मे स᳓र्वान् दुर्हा᳓र्दो नि᳓क्ष मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ in (our) **c**, VS.TS. read *saṁtarā́m;* in **d**, MS. inserts *ca* after
 Increase this man Brihaspati! Illume him, O Savitar, for high and happy fortune. Sharpen him thoroughly though already sharpened: with glad acclaim let all the Gods receive him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॑स्पते॒ सवि॑तर्व॒र्धयै॑नं ज्यो॒तयै॑नं मह॒ते सौभ॑गाय।  
-संशि॑तं चित्संत॒रं सं शि॑शाधि॒ विश्व॑ एन॒मनु॑ मदन्तु दे॒वाः ॥
+बृ᳓हस्पते स᳓वितर् वर्ध᳓यैनं ज्योत᳓यैनं महते᳓ सौ᳓भगाय ।  
+सं᳓शितं चित् संतरं᳓ सं᳓ शिशाधि वि᳓श्व एनम् अ᳓नु मदन्तु देवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

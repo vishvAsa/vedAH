@@ -16,9 +16,9 @@ title = "१६ तामुपाह्वयन्त"
 For him who knoweth this, Rathantara poureth out Plants, and Brihat yieldeth wide expansion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तामुपा॑ह्वयन्त ॥
+ता᳓म् उ᳓पाह्वयन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>

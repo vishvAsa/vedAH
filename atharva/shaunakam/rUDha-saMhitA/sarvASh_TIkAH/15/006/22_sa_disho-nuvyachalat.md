@@ -21,9 +21,9 @@ the second *ánu*.
 He went away to the regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स दिशोऽनु॒व्य᳡चल॒त्।
+स᳓ दि᳓शो᳓ ऽनु व्य् अ᳙चलत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

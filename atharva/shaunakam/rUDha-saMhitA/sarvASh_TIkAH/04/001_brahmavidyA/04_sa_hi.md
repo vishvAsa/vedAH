@@ -34,10 +34,10 @@ viṣkabhāyati*, and as giving *jitaḥ* for *sádma* in **d**.⌋
 For he, true to the law of Earth and Heaven, established both the mighty worlds securely. Mighty when born, he propped apart the mighty, the sky, our earthly home, and air's mid-region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स हि दि॒वः स पृ॑थि॒व्या ऋ॑त॒स्था म॒ही क्षेमं॒ रोद॑सी अस्कभायत्।  
-म॒हान्म॒ही अस्क॑भाय॒द्वि जा॒तो द्यां सद्म॒ पार्थि॑वं च॒ रजः॑ ॥
+स᳓ हि᳓ विदः᳓ स᳓ पृथिव्या᳓ ऋतस्था᳓ मही᳓ क्षे᳓मं रो᳓दसी अस्कभायत् ।  
+महा᳓न् मही᳓ अ᳓स्कभायद् वि᳓ जातो᳓ द्यां᳓ स᳓द्म पा᳓र्थिवं च र᳓जः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

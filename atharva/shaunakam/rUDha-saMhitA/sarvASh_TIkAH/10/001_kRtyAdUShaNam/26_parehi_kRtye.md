@@ -21,10 +21,10 @@ down.
 Kritya, begone, stay not. Pursue as 'twere the wounded crea- ture's track. He is the chase, the hunter thou he may not slight or humble thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परे॑हि कृत्ये॒ मा ति॑ष्ठो वि॒द्धस्ये॑व प॒दं न॑य।  
-मृ॒गः स मृ॑ग॒युस्त्वं न त्वा॒ निक॑र्तुमर्हति ॥
+प᳓रेहि कृत्ये मा᳓ तिष्ठो विद्ध᳓स्येव पदं᳓ नय ।  
+मृगः᳓ स᳓ मृगयु᳓स् त्वं᳓ न᳓ त्वा नि᳓कर्तुम् अर्हति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

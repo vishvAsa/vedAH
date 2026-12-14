@@ -29,10 +29,10 @@ First among all the deities, come forward, thou who art eye of Gods and men, O A
 Foremost of those who seek the Gods come forward, thou who art eye of Gods and men, O Agni. Accordant with the Bhrigus, fain to worship, to heaven in safety go the Sacrificers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ प्रेहि॑ प्रथ॒मो दे॒वता॑नां॒ चक्षु॑र्दे॒वाना॑मु॒त मानु॑षाणाम्।  
-इय॑क्षमाणा॒ भृगु॑भिः स॒जोषाः॒ स्व॑र्यन्तु॒ यज॑मानाः स्व॒स्ति ॥
+अ᳓ग्ने प्रे᳓हि प्रथमो᳓ देव᳓तानां च᳓क्षुर् देवा᳓नाम् उत᳓ मा᳓नुषानाम् ।  
+इ᳓यक्षमाणा भृ᳓गुभिः सजो᳓षाः स्व᳙र् यन्तु य᳓जमानाः स्वस्ति᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

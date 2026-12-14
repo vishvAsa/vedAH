@@ -25,10 +25,10 @@ verse reads as five good *triṣṭubh* pādas⌋.
 Carefully look on Sacrifice's pathway whereon the Angirases, the righteous, travel. By those same pathways go thou up to Svarga where the Adityas take their fill of sweetness, There make thy home in the third vault of heaven,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तस्य॒पन्था॒मनु॑ पश्य सा॒ध्वङ्गि॑रसः सु॒कृतो॒ येन॒ यन्ति॑।  
-तेभि॒र्याहि॑ प॒थिभिः॑स्व॒र्गं यत्रा॑दि॒त्या मधु॑ भ॒क्षय॑न्ति तृ॒तीये॒ नाके॒ अधि॒ वि श्र॑यस्व॥
+ऋत᳓स्य प᳓न्थाम् अ᳓नु पश्य साध्व् अ᳓ङ्गिरसः सुकृ᳓तो ये᳓न य᳓न्ति ।  
+ते᳓भिर् या᳓हि पथि᳓भिः स्वर्गं᳓ य᳓त्रादित्या᳓ म᳓धु भक्ष᳓यन्ति तृती᳓ये ना᳓के अ᳓धि वि᳓ श्रयस्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

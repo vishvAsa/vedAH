@@ -16,9 +16,9 @@ the rough vehicle (*vipathá*),
 Present and Future are his running footmen, mind is his war-chariot,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भू॒तं च॑भवि॒ष्यच्च॑ परिष्क॒न्दौ मनो॑ विप॒थम् ॥
+भूतं᳓ च भविष्य᳓च् च परिष्कन्दौ᳓ म᳓नो विपथ᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -34,10 +34,10 @@ anyān upāyatī;* but the last pāda favors SPP's conjecture.
 If dealing treasure thou hast come to-day, O highly favoured Night. Cause thou us to enjoy it all so that this may not pass away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒द्या रा॑त्रि सुभगे वि॒भज॒न्त्ययो॒ वसु॑।  
-यदे॒तद॒स्मान्भोज॑य॒ यथेद॒न्यानु॒पाय॑सि ॥
+य᳓द् अद्य᳓ रात्रि सुभगे विभ᳓जन्त्य् अ᳓यो व᳓सु ।  
+य᳓द् एत᳓द् अस्मा᳓न् भो᳓जय य᳓थे᳓द् अन्या᳓न् उपा᳓यसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

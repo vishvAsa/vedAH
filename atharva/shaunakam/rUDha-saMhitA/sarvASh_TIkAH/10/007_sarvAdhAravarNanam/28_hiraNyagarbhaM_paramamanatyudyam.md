@@ -19,10 +19,10 @@ Ppp. puts this verse after our 30.
 Men know Hiranyagarbha as supreme and inexpressible: In the beginning, in the midst of the world, Skambha poured that gold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑रण्यग॒र्भं प॑र॒मम॑नत्यु॒द्यं जना॑ विदुः।  
-स्क॒म्भस्तदग्रे॒ प्रासि॑ञ्च॒द्धिर॑ण्यं लो॒के अ॑न्त॒रा ॥
+हिरण्यगर्भ᳓म् परम᳓म् अनत्युद्यं᳓ ज᳓ना विदुः ।  
+स्कम्भ᳓स् त᳓द् अ᳓ग्रे प्रा᳓सिञ्चद् धि᳓रण्यं लोके᳓ अन्तरा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

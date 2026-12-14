@@ -54,10 +54,10 @@ easily confused in *nāgarī*.⌋
 When he hath made of thee a cake, broad, steaming, swelling up with fat, And even in hunger eaten thee, then gripe him not, thou hideous one!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॑र॒म्भं कृ॒त्वा ति॒र्यं॑ पीबस्पा॒कमु॑दार॒थिम्।  
-क्षु॒धा किल॑ त्वा दुष्टनो जक्षि॒वान्त्स न रू॑रुपः ॥
+करम्भं᳓ कृत्वा᳓ तिर्यं᳙ पीबस्पाक᳓म् उदारथि᳓म् ।  
+क्षुधा᳓ कि᳓ल त्वा दुष्टनो जक्षिवा᳓न्त् स᳓ न᳓ रूरुपः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

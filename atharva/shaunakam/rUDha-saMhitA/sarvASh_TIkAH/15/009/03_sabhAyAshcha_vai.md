@@ -17,9 +17,9 @@ of strong drink doth he become the dear abode who knoweth thus.
 He who hath this knowledge becomes the dear home of Meeting, Assembly, Army, and Wine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒भाया॑श्च॒ वै ससमि॑तेश्च॒ सेना॑याश्च॒ सुरा॑याश्च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ॥
+सभा᳓याश् च वै᳓ स᳓ स᳓मितेश् च से᳓नायाश् च सु᳓रायाश् च प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ the second half, and combines *maṇis sahasravīryaṣ pari naṣ p-.*
 Amulet of a thousand powers, Jangida save us, all around. From Jambha, and from Viara, Vishkandha, and tormenting pain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॑ङ्गि॒डो ज॒म्भाद्वि॑श॒राद्विष्क॑न्धादभि॒शोच॑नात्।  
-म॒णिः स॒हस्र॑वीर्यः॒ परि॑ णः पातु वि॒श्वतः॑ ॥
+जङ्गिडो᳓ जम्भा᳓द् विशरा᳓द् वि᳓ष्कन्धाद् अभिशो᳓चनात् ।  
+मणिः᳓ सह᳓स्रवीर्यः प᳓रि णः पातु विश्व᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

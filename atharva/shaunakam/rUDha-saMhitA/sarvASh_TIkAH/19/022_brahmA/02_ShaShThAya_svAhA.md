@@ -16,9 +16,9 @@ title = "०२ षष्ठाय स्वाहा"
 To the sixth, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ष॒ष्ठाय॒ स्वाहा॑ ॥
+षष्ठा᳓य स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

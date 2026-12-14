@@ -19,10 +19,10 @@ long-lived, attaining old age.
 In this let Indra lay a store of valour: approach ye Gods, and enter it together, For his long life, to last a hundred autumns, that to full age his days may be extended.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मिन्निन्द्रो॒ नि द॑धातु नृ॒म्णमि॒मं दे॑वासो अभि॒संवि॑शध्वम्।  
-दी॑र्घायु॒त्वाय॑ श॒तशा॑रदा॒यायु॑ष्माञ्ज॒रद॑ष्टि॒र्यथास॑त् ॥
+अस्मि᳓न्न् इ᳓न्द्रो नि᳓ दधातु नृम्ण᳓म् इमं᳓ देवासो अभिसं᳓विशध्वम् ।  
+दीर्घायुत्वा᳓य शत᳓शारदाया᳓युष्मान् जर᳓दष्टिर् य᳓था᳓सत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

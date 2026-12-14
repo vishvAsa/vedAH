@@ -25,10 +25,10 @@ ii. 18. 2 m.⌋ The verse is used several times in Kāuś.: at 71. 11, 21;
 Go onward, Death, pursue thy special pathway apart from that which Gods are wont to travel. To thee I say it who hast eyes and hearest: great grow the number of these men around us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परं॑ मृत्यो॒ अनु॒ परे॑हि॒ पन्थां॒ यस्त॑ ए॒ष इत॑रो देव॒याना॑त्।  
-चक्षु॑ष्मते शृण्व॒ते ते॑ ब्रवीमी॒हेमे वी॒रा ब॒हवो॑ भवन्तु ॥
+प᳓रं मृत्यो अ᳓नु प᳓रेहि प᳓न्थां य᳓स् त एष᳓ इ᳓तरो देवया᳓नात् ।  
+च᳓क्षुष्मते शृण्वते᳓ ते ब्रवीमीहे᳓मे᳓ वीरा᳓ बह᳓वो भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,10 +22,10 @@ is not divided by any one of the authorities.
 I pierce the foremost one of these, I perforate the middlemost, And here I cut the hindermost asunder like a lock of hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विध्या॑म्यासां प्रथ॒मां वि॑ध्याम्यु॒त म॑ध्य॒माम्।  
-इ॒दं ज॑घ॒न्या᳡मासा॒मा छि॑नद्मि॒ स्तुका॑मिव ॥
+वि᳓ध्याम्य् आसां प्रथमां᳓ विध्यामि उत᳓ मध्यमा᳓म् ।  
+इदं᳓ जघन्या᳙म् आसाम् आ᳓ छिनद्मि स्तु᳓काम् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

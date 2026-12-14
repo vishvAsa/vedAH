@@ -28,10 +28,10 @@ as simple *jagatī;* the true reading in **b** would seem to be
 Surya hath harnessed to his car to draw him seven stately bay steeds gay with wolden housings. The Bright One started from the distant region: dispelling gloom the God hath climbed the heavens.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त सूर्यो॑ ह॒रितो॒ यात॑वे॒ रथे॒ हिर॑ण्यत्वचसो बृह॒तीर॑युक्त।  
-अमो॑चि शु॒क्रो रज॑सः प॒रस्ता॑द्वि॒धूय॑ दे॒वस्तमो॒ दिव॒मारु॑हत् ॥
+सप्त᳓ सू᳓र्यो हरि᳓तो या᳓तवे र᳓थे हि᳓रण्यत्वचसो बृहती᳓र् अयुक्त ।  
+अ᳓मोचि शुक्रो᳓ र᳓जसः पर᳓स्ताद् विधू᳓य देव᳓स् त᳓मो दि᳓वम् आ᳓रुहत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

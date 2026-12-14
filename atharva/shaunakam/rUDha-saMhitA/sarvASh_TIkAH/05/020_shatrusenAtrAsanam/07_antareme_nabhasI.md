@@ -23,10 +23,10 @@ at the end *śraddhī*. ⌊Bloomfield discusses *utpípāna*, AJP. xii. 441.⌋
 Loud be thy roar between the earth and heaven. Swift let thy sounds go forth in all directions. Neigh at them, thunder, set in opposition, song-maker, good ally that friends may conquer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न्त॒रेमे नभ॑सी॒ घोषो॑ अस्तु॒ पृथ॑क्ते ध्व॒नयो॑ यन्तु॒ शीभ॑म्।  
-अ॒भि क्र॑न्द स्त॒नयो॒त्पिपा॑नः श्लोक॒कृन्मि॑त्र॒तूर्या॑य स्व॒र्धी ॥
+अन्तरे᳓मे᳓ न᳓भसी घो᳓षो अस्तु पृ᳓थक् ते ध्वन᳓यो यन्तु शी᳓भम् ।  
+अभि᳓ क्रन्द स्तन᳓योत्पि᳓पानः श्लोककृ᳓न् मित्रतू᳓र्याय स्वर्धी᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

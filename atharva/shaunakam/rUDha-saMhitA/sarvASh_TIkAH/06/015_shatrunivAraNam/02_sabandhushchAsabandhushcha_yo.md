@@ -20,10 +20,10 @@ and its **c** is *sambandhūn sarvāṅs tīn tvā*.
 Whoever seeks to injure us, with kinsmen or no kin to aid, May I be uppermost of all, even as this Plant is queen of trees.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सब॑न्धु॒श्चास॑बन्धुश्च॒ यो अ॒स्माँ अ॑भि॒दास॑ति।  
-तेषां॒ सा वृ॒क्षाणा॑मिवा॒हं भू॑यासमुत्त॒मः ॥
+स᳓बन्धुश् चा᳓सबन्धुश् च यो᳓ अस्माँ᳓ अभिदा᳓सति ।  
+ते᳓षां सा᳓ वृक्षा᳓णाम् इवाहं᳓ भूयासम् उत्तमः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

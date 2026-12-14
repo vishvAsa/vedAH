@@ -18,10 +18,10 @@ Ppp. reads *śiṣaṁ* for *śakan* in **d**.
 Down fall their weapons on the ground: no strength be theirs to point a shaft: Then in their dreadful terror let their arrows wound their vital parts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ पद्यन्तामेषा॒मायु॑धानि॒ मा श॑कन्प्रति॒धामिषु॑म्।  
-अथै॑षां ब॒हु बिभ्य॑ता॒मिष॑वः घ्नन्तु॒ मर्म॑णि ॥
+अ᳓व पद्यन्ताम् एषाम् आ᳓युधानि मा᳓ शकन् प्रतिधा᳓म् इ᳓षुम् ।  
+अ᳓थैषां बहु᳓ बि᳓भ्यताम् इ᳓षवः घ्नन्तु म᳓र्मणि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

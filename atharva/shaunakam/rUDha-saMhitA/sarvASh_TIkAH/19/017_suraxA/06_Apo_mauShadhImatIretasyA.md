@@ -17,10 +17,10 @@ quarter: in them I...; let them defend...; to them I etc. etc.
 May Waters joined with Plants protect me from this region. To them I go, in them I rest: this fort I seek for refuge. May they protect me, may they be my guardians. I give my soul--All hail! --into their keeping.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ मौष॑धीमतीरे॒तस्या॑ दि॒शः पा॑न्तु॒ तासु॑ क्रमे॒ तासु॑ श्रये॒ तां पुरं॒ प्रैमि॑।  
-ता मा॑ रक्षन्तु॒ ता मा॑ गोपायन्तु॒ ताभ्य॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+आ᳓पो मौ᳓षधीमतीर् एत᳓स्या दिशः᳓ पान्तु ता᳓सु क्रमे ता᳓सु श्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+ता᳓ मा रक्षन्तु ता᳓ मा गोपायन्तु ता᳓भ्य आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

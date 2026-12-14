@@ -26,11 +26,11 @@ Kāuś. 25. 36).
 O Prithivi, auspicious be thy woodlands, auspicious be thy hills and snow-clad mountains. Unslain, unwounded, unsubdued, I have set foot upon the Earth, On earth brown, black, ruddy and every-coloured, on the firm earth that Indra guards from danger.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गि॒रय॑स्ते॒ पर्व॑ता हि॒मव॒न्तोऽर॑ण्यं ते पृथिवि स्यो॒नम॑स्तु।  
-ब॒भ्रुं कृ॒ष्णां रोहि॑णीं वि॒श्वरू॑पां ध्रु॒वां भूमिं॑ पृथि॒वीमिन्द्र॑गुप्ताम्।  
-अजी॒तोऽह॑तो॒ अक्ष॒तोऽध्य॑ष्ठां पृथि॒वीमह॑म् ॥
+गिर᳓यस् ते प᳓र्वता हिम᳓वन्तो᳓ ऽरण्यं ते पृथिवि स्योन᳓म् अस्तु ।  
+बभ्रुं᳓ कृष्णा᳓म् रो᳓हिणीं विश्व᳓रूपां ध्रुवां᳓ भू᳓मिं पृथिवी᳓म् इ᳓न्द्रगुप्ताम् ।  
+अ᳓जीतो᳓ ऽहतो अ᳓क्षतो᳓ ऽध्य् अष्ठाम् पृथिवी᳓म् अ᳓हम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

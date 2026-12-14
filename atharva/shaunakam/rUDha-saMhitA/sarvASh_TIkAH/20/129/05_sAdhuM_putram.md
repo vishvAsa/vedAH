@@ -8,9 +8,9 @@ title = "०५ साधुं पुत्रम्"
 The excellent, the golden son: where now hast thou aban- doned him? (with next verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा॒धुं पु॒त्रं हि॑र॒ण्यय॑म् ॥
+साधुं᳓ पुत्रं᳓ हिरण्य᳓यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

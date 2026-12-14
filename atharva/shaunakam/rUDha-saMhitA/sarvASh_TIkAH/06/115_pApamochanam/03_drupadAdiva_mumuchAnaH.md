@@ -29,10 +29,10 @@ snātvó*.⌋ ⌊As to *śumbh*, see BR. vii. 261 top.⌋
 As one unfastened from a stake, or cleansed by bathing after toil, As butter which the sieve hath cleansed, so all shall purge me from the sin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्रु॑प॒दादि॑व मुमुचा॒नः स्वि॒न्नः स्ना॒त्वा मला॑दिव।  
-पू॒तं प॒वित्रे॑णे॒वाज्यं॒ विश्वे॑ शुम्भन्तु॒ मैन॑सः ॥
+द्रुपदा᳓द् इव मुमुचानः᳓ स्विन्नः᳓ स्नात्वा᳓ म᳓लाद् इव ।  
+पूतं᳓ पवि᳓त्रेणेवा᳓ज्यं वि᳓श्वे शुम्भन्तु मै᳓नसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,10 +17,10 @@ thinking me barren, let him be bound in the fetters of death.
 Enraged against her owner roams the Cow when she hath been impregned. He deemed me fruitless is her thought; let him be bound in, snares of Death!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑वी॒यमा॑ना चरति क्रु॒द्धा गोप॑तये व॒शा।  
-वे॒हतं॑ मा॒ मन्य॑मानो मृ॒त्योः पाशे॑षु बध्यताम् ॥
+प्रवीय᳓माना चरति क्रुद्धा᳓ गो᳓पतये वशा᳓ ।  
+वेह᳓तं मा म᳓न्यमानो मृत्योः᳓ पा᳓शेषु बध्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

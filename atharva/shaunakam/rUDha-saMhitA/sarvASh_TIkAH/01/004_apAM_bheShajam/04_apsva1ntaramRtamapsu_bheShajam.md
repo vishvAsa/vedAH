@@ -27,10 +27,10 @@ of **b** *práśastiṣu;* for **c**, VS. has áśvā bhávata vājínaḥ*, TS.
 Amrit is in the Waters, in the Waters balm. Yea, through our praises of the Floods, O horses, be ye fleet and strong, and, O ye kine, be full of strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒प्स्व॑१न्तर॒मृत॑म॒प्सु भे॑ष॒जम्।  
-अ॒पामु॒त प्रश॑स्तिभि॒रश्वा॒ भव॑थ वा॒जिनो॒ गावो॑ भवथ वा॒जिनीः॑ ॥
+अप्स्व् अ᳙१न्त᳓र् अमृ᳓तम् अप्सु᳓ भेषज᳓म् ।  
+अपा᳓म् उत᳓ प्र᳓शस्तिभिर् अ᳓श्वा भ᳓वथ वाजि᳓नो गा᳓वो भवथ वाजि᳓नीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

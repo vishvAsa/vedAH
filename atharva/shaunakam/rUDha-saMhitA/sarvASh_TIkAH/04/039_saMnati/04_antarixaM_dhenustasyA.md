@@ -19,11 +19,11 @@ The comm. has *tasya* 'of it (i.e. the atmosphere),' instead of
 Air is the Cow, her calf is Vayu. May she with her calf Vayu yield me food, strength, all my wish, life first of all, and off- spring, plenty, wealth. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षं धे॒नुस्तस्या॑ वायुर्व॒त्सः।  
-सा मे॑ वा॒युना॑ व॒त्सेनेष॒मूर्जं॒ कामं॑ दुहाम्।  
-आयुः॑ प्रथ॒मं प्र॒जां पोषं॑ र॒यिं स्वाहा॑ ॥
+अन्त᳓रिक्षं धेनु᳓स् त᳓स्या वत्सः᳓ ।  
+सा᳓ मे वायु᳓ना वत्से᳓ने᳓षम् ऊ᳓र्जं का᳓मं दुहाम् ।  
+आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓षं रयिं᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

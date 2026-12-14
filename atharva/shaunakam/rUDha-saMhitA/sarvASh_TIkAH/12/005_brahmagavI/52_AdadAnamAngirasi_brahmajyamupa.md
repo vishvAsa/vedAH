@@ -18,9 +18,9 @@ Ppp. reads *ādadhānam*.
 Destroy Angirasi! the wretch who robs and wrongs the Brah- mans, born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒ददा॑नमाङ्गिरसि ब्रह्म॒ज्यमुप॑ दासय ॥
+आद᳓दानम् आङ्गिरसि ब्रह्मज्य᳓म् उ᳓प दासय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

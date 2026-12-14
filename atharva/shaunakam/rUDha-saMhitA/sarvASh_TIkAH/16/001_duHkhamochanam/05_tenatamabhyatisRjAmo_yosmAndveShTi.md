@@ -26,9 +26,9 @@ such connection only for xvi. 2. 1.
 With this we let him loose who hates us and whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेन॒तम॒भ्यति॑सृजामो॒ यो॒३॒॑स्मान्द्वे॑ष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+ते᳓न त᳓म् अभ्य᳓तिसृजामो यो᳙३ ऽस्मा᳓न् द्वेष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

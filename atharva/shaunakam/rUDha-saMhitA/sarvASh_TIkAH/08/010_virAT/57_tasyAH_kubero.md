@@ -13,9 +13,9 @@ title = "५७ तस्याः कुबेरो"
 तस्याः॒ कुबे॑रो वैश्रव॒णो व॒त्स आसी॑दामपा॒त्रं पात्र॑म् ॥१०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्याः॒ कुबे॑रो वैश्रव॒णो व॒त्स आसी॑दामपा॒त्रं पात्र॑म्।
+त᳓स्याः कु᳓बेरो वैश्रवणो᳓ वत्स᳓ आ᳓सीद् आमपात्रं᳓ पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

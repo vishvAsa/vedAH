@@ -20,10 +20,10 @@ at the same place.
 He who bestows a white-hooved ram, adequate to the place he holds. Ascends to the celestial height, the heaven where tribute is not paid to one more mighty by the weak.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो ददा॑ति शिति॒पाद॒मविं॑ लो॒केन॒ संमि॑तम्।  
-स नाक॑म॒भ्यारो॑हति॒ यत्र॑ शु॒ल्को न क्रि॒यते॑ अब॒लेन॒ बली॑यसे ॥
+यो᳓ द᳓दाति शितिपा᳓दम् अ᳓विं लोके᳓न सं᳓मितम् ।  
+स᳓ ना᳓कम् अभ्या᳓रोहति य᳓त्र शुल्को᳓ न᳓ क्रिय᳓ते अबले᳓न ब᳓लीयसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -43,10 +43,10 @@ From every rule of thine, O King Varuna, set us free;
 From whatever oath by the waters, by the kine, by Varuna, we have sworn, From that, O Varuna, set us free.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धाम्नो॑धाम्नो राजन्नि॒तो व॑रुण मुञ्च नः।  
-यदापो॑ अ॒घ्न्या इति॒ वरु॒णेति॒ यदू॑चि॒म ततो॑ वरुण मुञ्च नः ॥
+दा᳓म्नोदाम्नो राजन्न् इतो᳓ वरुण मुञ्च नः ।  
+य᳓द् आ᳓पो अघ्न्या᳓ इ᳓ति व᳓रुणे᳓ति य᳓द् ऊचिम᳓ त᳓तो वरुण मुञ्च नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

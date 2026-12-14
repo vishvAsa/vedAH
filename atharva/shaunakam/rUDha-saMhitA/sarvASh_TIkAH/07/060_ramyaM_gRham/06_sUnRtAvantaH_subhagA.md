@@ -23,10 +23,10 @@ its occupants.
 Full of refreshment, full of charms, of laughter and felicity, Be ever free from hunger, free from thirst! Ye Houses, fear us not. Stay here, and come not after me: prosper in every form and shape. With happy fortune will I come! Grow more abundant still through me!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॒नृता॑वन्तः सु॒भगा॒ इरा॑वन्तो हसामु॒दाः।  
-अ॑तृ॒ष्या अ॑क्षु॒ध्या स्त॒ गृहा॒ मास्मद्बि॑भीतन ॥
+सूनृ᳓तावन्तः सुभ᳓गा इ᳓रावन्तो हसामुदाः᳓ ।  
+अतृष्या᳓ अक्षुध्या᳓ स्त गृ᳓हा मा᳓स्म᳓द् बिभीतन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

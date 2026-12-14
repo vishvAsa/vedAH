@@ -31,10 +31,10 @@ address to śalya, MBh. viii. 40. 33 = 1848.⌋
 Powerless are the serpents here, those that are near and those afar. I kill the scorpion with a club, and with a staff the new-come snake.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र॒सास॑ इ॒हाह॑यो॒ ये अन्ति॒ ये च॑ दूर॒के।  
-घ॒नेन॑ हन्मि॒ वृश्चि॑क॒महिं॑ द॒ण्डेनाग॑तम् ॥
+अरसा᳓स इहा᳓हयो ये᳓ अ᳓न्ति ये᳓ च दूरके᳓ ।  
+घने᳓न हन्मि वृ᳓श्चिकम् अ᳓हिं दण्डे᳓ना᳓गतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

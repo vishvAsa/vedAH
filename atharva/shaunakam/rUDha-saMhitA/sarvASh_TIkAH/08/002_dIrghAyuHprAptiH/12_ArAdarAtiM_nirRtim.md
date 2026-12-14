@@ -22,10 +22,10 @@ and 'away' in **a, b** anticipate as it were the 'we smite away' of
 Far off we drive Malignity, Destruction, Pisachas banqueters on flesh, and Grahi. And all the demon kind, the brood of sin, like darkness, we dispel.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒रादरा॑तिं॒ निरृ॑तिं प॒रो ग्राहिं॑ क्र॒व्यादः॑ पिशा॒चान्।  
-रक्षो॒ यत्सर्वं॑ दुर्भू॒तं तत्तम॑ इ॒वाप॑ हन्मसि ॥
+आरा᳓द् अ᳓रातिं नि᳓रृतिं परो᳓ ग्रा᳓हिं क्रव्या᳓दः पिशाचा᳓न् ।  
+र᳓क्षो य᳓त् स᳓र्वं दुर्भूतं᳓ त᳓त् त᳓म इवा᳓प हन्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

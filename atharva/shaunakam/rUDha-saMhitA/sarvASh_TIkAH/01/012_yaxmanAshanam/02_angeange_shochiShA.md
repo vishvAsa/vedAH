@@ -29,10 +29,10 @@ which reads simply *dvitīyā* before *antyā 'nuṣṭubh.*
 Bending to thee who clingest to each limb with heat, fain would we worship thee with offered sacrifice, Worship with sacrifice the bends and curves of thee who with a vigorous grasp hast seized on this one's limbs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गेअ॑ङ्गे शो॒चिषा॑ शिश्रिया॒णं न॑म॒स्यन्त॑स्त्वा ह॒विषा॑ विधेम।  
-अ॒ङ्कान्त्स॑म॒ङ्कान्ह॒विषा॑ विधेम॒ यो अग्र॑भी॒त्पर्वा॑स्या॒ ग्रभी॑ता ॥
+अ᳓ङ्गेअङ्गे शोचि᳓षा शिश्रियाणं᳓ नमस्य᳓न्तस् त्वा हवि᳓षा विधेम ।  
+अङ्का᳓न्त् समङ्का᳓न् हवि᳓षा विधेम यो᳓ अ᳓ग्रभीत् प᳓र्वास्या ग्र᳓भीता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

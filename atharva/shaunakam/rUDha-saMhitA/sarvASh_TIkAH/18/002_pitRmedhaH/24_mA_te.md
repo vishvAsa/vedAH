@@ -24,10 +24,10 @@ after cremation; with the same, and further with 3. 25-37, in connection
 Let not thy soul be left behind: here let not aught of thee remain, Of spirit, body, members, sap.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा ते॒ मनो॒मासो॒र्माङ्गा॑नां॒ मा रस॑स्य ते।  
-मा ते॑ हास्त त॒न्वः१॒॑ किं च॒नेह ॥
+मा᳓ ते म᳓नो मा᳓सोर् मा᳓ङ्गानां मा᳓ र᳓सस्य ते ।  
+मा᳓ ते हास्त तन्व᳙१ः किं᳓ चने᳓ह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

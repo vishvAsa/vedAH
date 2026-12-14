@@ -20,10 +20,10 @@ three have *-yasi* at end of **c**.
 Indra, Foe-Slayer, drive him forth into the distance most remote, Whence never more shall be return in all the years that are to come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑र॒मां तं प॑रा॒वत॒मिन्द्रो॑ नुदतु वृत्र॒हा।  
-यतो॒ न पुन॒राय॑ति शश्व॒तीभ्यः॒ समा॑भ्यः ॥
+परमां᳓ तं᳓ पराव᳓तम् इ᳓न्द्रो नुदतु वृत्रहा᳓ ।  
+य᳓तो न᳓ पु᳓नर् आ᳓यति शश्वती᳓भ्यः स᳓माभ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ avṛtan*. The Anukr. takes no notice of the redundant syllable in **a**.
 Tame beasts have parted from wild beasts, water and thirst have gone apart I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ग्रा॒म्याः प॒शव॑ आर॒ण्यैर्व्याप॒स्तृष्ण॑यासरन्।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+वि᳓ ग्राम्याः᳓ पश᳓व आरण्यै᳓र् व्य् आ᳓पस् तृ᳓ष्णयासरन् ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

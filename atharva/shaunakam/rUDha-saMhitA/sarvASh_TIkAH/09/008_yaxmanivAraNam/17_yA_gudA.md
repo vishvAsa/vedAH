@@ -21,10 +21,10 @@ bowels) to move,' i.e. 'produce diarrhœa'?⌋
 The pains that through the bowels creep, disordering the inward parts, Let them depart and pass away, free from disease and harming not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या गुदा॑ अनु॒सर्प॑न्त्या॒न्त्राणि॑ मो॒हय॑न्ति च।  
-अहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ॥
+या᳓ गु᳓दा अनुस᳓र्पन्त्य् आन्त्रा᳓णि मोह᳓यन्ति च ।  
+अ᳓हिंसन्तीर् अनामया᳓ नि᳓र् द्रवन्तु बहि᳓र् बि᳓लम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

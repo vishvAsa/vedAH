@@ -26,10 +26,10 @@ plant to be addressed in **c, d**—which is plainly wrong.
 My tongue hath honey at the tip, and sweetest honey at the root: Thou yieldest to my wish and will, and shalt be mine and only mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जि॒ह्वाया॒ अग्रे॒ मधु॑ मे जिह्वामू॒ले म॒धूल॑कम्।  
-ममेदह॒ क्रता॒वसो॒ मम॑ चि॒त्तमु॒पाय॑सि ॥
+जिह्वा᳓या अ᳓ग्रे म᳓धु मे जिह्वामूले᳓ मधू᳓लकम् ।  
+म᳓मे᳓द् अ᳓ह क्र᳓ताव् अ᳓सो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ verse our 27 **a, b** (combining *devāṣ pit-*).
 Verses, and Songs, and magic hymns, Purana, sacrificial text. All the celestial Gods whose home is heaven sprang from the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋचः॒ सामा॑नि॒ च्छन्दां॑सि पुरा॒णं यजु॑षा स॒ह।  
-उच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ॥
+ऋ᳓चः सा᳓मानि छ᳓न्दांसि पुराणं᳓ य᳓जुषा सह᳓ ।  
+उ᳓च्छिष्टाज् जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

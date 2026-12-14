@@ -24,10 +24,10 @@ is *bṛhatī* ⌊possibly because one can count its **d** as 9 syllables:
 Come, Yama, with Angirases, the holy; rejoice thee here with children of Virupa. Seated on sacred grass at this oblation: I call Vivasvan too, thy father, hither.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गि॑रोभिर्य॒ज्ञियै॒रा ग॑ही॒ह यम॑ वैरू॒पैरि॒ह मा॑दयस्व।  
-विव॑स्वन्तं हुवे॒ यःपि॒ता ते॒ऽस्मिन्ब॒र्हिष्या नि॒षद्य॑ ॥
+अ᳓ङ्गिरोभिर् यज्ञि᳓यैर् आ᳓ गहीह᳓ य᳓म वैरूपै᳓र् इह᳓ मादयस्व ।  
+वि᳓वस्वन्तं हुवे यः᳓ पिता᳓ ते ऽस्मि᳓न् बर्हि᳓ष्य् आ᳓ निष᳓द्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -24,10 +24,10 @@ which this hymn has been increased beyond the norm of the book.
 May the Apsarases release, Indra and Bhaga let thee go. May all the Gods deliver thee that thou no longer mayst be mad.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुन॑स्त्वा दुरप्स॒रसः॒ पुन॒रिन्द्रः॒ पुन॒र्भगः॑।  
-पुन॑स्त्वा दु॒र्विश्वे॑ दे॒वा यथा॑नुन्मदि॒तोऽस॑सि ॥
+पु᳓नस् त्वा दुर् अप्सर᳓सः पु᳓नर् इ᳓न्द्रः पु᳓नर् भ᳓गः ।  
+पु᳓नस् त्वा दुर् वि᳓श्वे देवा᳓ य᳓थानुन्मदितो᳓ ऽससि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

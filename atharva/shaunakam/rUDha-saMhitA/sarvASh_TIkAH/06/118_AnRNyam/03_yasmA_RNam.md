@@ -24,10 +24,10 @@ paraphrases *adhī ’tam* with *madvijñāpanaṁ citte ‘vadhārayatam*.
 My creditor, the man whose wife I visit, he, Gods! whom I approach with supplication, Let not these men dominate me in speaking. Mind this, ye two Apsarases, Gods' Consorts!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॑ ऋ॒णं यस्य॑ जा॒यामु॒पैमि॒ यं याच॑मानो अ॒भ्यैमि॑ देवाः।  
-ते वाचं॑ वादिषु॒र्मोत्त॑रां॒ मद्देव॑पत्नी॒ अप्स॑रसा॒वधी॑तम् ॥
+य᳓स्मा ऋणं᳓ य᳓स्य जाया᳓म् उपै᳓मि यं᳓ या᳓चमानो अभ्यै᳓मि देवाः ।  
+ते᳓ वा᳓चं वादिषुर् मो᳓त्तरां म᳓द् दे᳓वपत्नी अ᳓प्सरसाव् अ᳓धीतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

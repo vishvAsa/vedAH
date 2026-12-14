@@ -23,10 +23,10 @@ Védique*, iii. 155 n.⌋
 Go forward, feet, press quickly on, bring to the house of him who pays. Unconquered and unplundered, let Indranf, foremost, lead the way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रेतं॑ पादौ॒ प्र स्फु॑रतं॒ वह॑तं पृण॒तो गृ॒हान्।  
-इ॑न्द्रा॒ण्ये॑तु प्रथ॒माजी॒तामु॑षिता पु॒रः ॥
+प्रे᳓तं पादौ प्र᳓ स्फुरतं व᳓हतं पृणतो᳓ गृहा᳓न् ।  
+इन्द्रान्य् ए᳙तु प्रथमा᳓जीता᳓मुषिता पुरः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

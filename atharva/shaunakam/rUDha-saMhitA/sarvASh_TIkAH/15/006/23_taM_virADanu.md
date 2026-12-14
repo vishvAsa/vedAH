@@ -14,9 +14,9 @@ moved out the *virā́j* and all the gods and all the deities.
 Viraj and all the Gods and all the Deities followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं वि॒राडनु॒ व्य᳡चल॒त्सर्वे॑ च दे॒वाः सर्वा॑श्च दे॒वताः॑ ॥
+तं᳓ विरा᳓ड् अ᳓नु व्य् अ᳙चलत् स᳓र्वे च देवाः᳓ स᳓र्वाश् च देव᳓ताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

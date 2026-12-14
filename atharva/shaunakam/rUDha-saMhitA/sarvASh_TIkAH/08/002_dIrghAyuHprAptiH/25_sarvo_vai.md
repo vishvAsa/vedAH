@@ -20,10 +20,10 @@ first pāda: TA. makes it *nā vāí tátra prá mīyate* (nearly as our 24
 Here verily all creatures live, the cow, the horse, the man, the beast, Here where this holy prayer is used, a rampart that protecteth life. Let it preserve thee from thy peers, from incantation, from thy friends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वो॒ वै तत्र॑ जीवति॒ गौरश्वः॒ पुरु॑षः प॒शुः।  
-यत्रे॒दं ब्रह्म॑ क्रि॒यते॑ परि॒धिर्जीव॑नाय॒ कम् ॥
+स᳓र्वो वै᳓ त᳓त्र जीवति गौ᳓र् अ᳓श्वः पु᳓रुषः पशुः᳓ ।  
+य᳓त्रेदं᳓ ब्र᳓ह्म क्रिय᳓ते परिधि᳓र् जी᳓वनाय क᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ counting **b** as 10 and balancing it with the 12 of **c**⌋.
 Not even Vata is the peer of Kama, not Agni, Chandramas the Moon, nor Surya. Stronger than these art thou, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न वै वात॑श्च॒न काम॑माप्नोति॒ नाग्निः सूर्यो॒ नोत च॒न्द्रमाः॑।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+न᳓ वै᳓ वा᳓तश् चन᳓ का᳓मम् आप्नोति ना᳓ग्निः᳓ सू᳓र्यो नो᳓त᳓ चन्द्र᳓माः ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृणोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

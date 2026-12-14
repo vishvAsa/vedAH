@@ -22,10 +22,10 @@ has *rājyā̀ni*. The comm. calls *saha* simply 'a kind of herb.'
 To the five kingdoms of the plants which Soma rules as Lord we speak. Darbha, hemp, barley, mighty power: may these deliver us from woe,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्च॑ रा॒ज्यानि॑ वी॒रुधां॒ सोम॑श्रेष्ठानि ब्रूमः।  
-द॒र्भो भ॒ङ्गो यवः॒ सह॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+प᳓ञ्च राज्या᳓नि वीरु᳓धां सो᳓मश्रेष्ठानि ब्रूमः ।  
+दर्भो᳓ भङ्गो᳓ य᳓वः स᳓हस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

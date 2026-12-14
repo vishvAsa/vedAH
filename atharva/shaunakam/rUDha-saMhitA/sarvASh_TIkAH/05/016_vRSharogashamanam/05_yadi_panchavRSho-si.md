@@ -16,9 +16,9 @@ title = "०५ यदि पञ्चवृषोऽसि"
 यदि॑ पञ्चवृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ पञ्चवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि पञ्चवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

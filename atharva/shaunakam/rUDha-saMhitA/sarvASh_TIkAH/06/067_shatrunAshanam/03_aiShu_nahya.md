@@ -28,10 +28,10 @@ marginal note, W. compares *mitra-tū́rya*, v. 20. 7.⌋
 Gird thou a bullock's hide on these, make those as timid as the deer. Let the foe flee away, and let his kine come hither-ward to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐषु॑ नह्य॒ वृषा॒जिनं॑ हरि॒णस्या॒ भियं॑ कृधि।  
-परा॑ङ॒मित्र॒ एष॑त्व॒र्वाची॒ गौरुपे॑षतु ॥
+ऐ᳓षु नह्य वृ᳓षाजि᳓नं हरिण᳓स्य भि᳓यं कृधि ।  
+प᳓राङ् अमि᳓त्र ए᳓षत्व् अर्वा᳓ची गौ᳓र् उ᳓पेषतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

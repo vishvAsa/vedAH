@@ -14,9 +14,9 @@ title = "०९ स यद्ध्रुवान्दिशमनु"
 He, when he went away to the stedfast region, went away having become Vishnu and having made Viraj an eater of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स यद्ध्रु॒वांदिश॒मनु॒ व्यच॑ल॒द्विष्णु॑र्भू॒त्वानु॒व्य᳡चलद्वि॒राज॑मन्ना॒दीं कृ॒त्वा ॥
+स᳓ य᳓द् ध्रुवां᳓ दि᳓शम् अ᳓नु व्य᳓चलद् वि᳓ष्णुर् भूत्वा᳓नुव्य᳙चलद् विरा᳓जम् अन्नादीं᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

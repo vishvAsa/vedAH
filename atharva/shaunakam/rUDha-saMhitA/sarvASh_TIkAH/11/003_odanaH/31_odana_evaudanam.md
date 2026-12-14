@@ -90,9 +90,9 @@ but of the Old Anukr. or *Pañcapaṭalikā*. as well.⌋
 The Odana has just eaten the Odana. 2
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओ॑द॒न ए॒वौद॒नं प्राशी॑त् ॥
+ओदन᳓ एवौ᳓दनं᳓ प्रा᳓शीत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

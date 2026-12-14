@@ -17,9 +17,9 @@ oblation,—
 But he who sacrifices without the permission of the Vratya who- possesses this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथ॒ य ए॒वंवि॒दुषा॒ व्रात्ये॒नान॑तिसृष्टो जु॒होति॑ ॥
+अ᳓थ य᳓ एवं᳓ विदु᳓षा व्रा᳓त्येना᳓नतिसृष्टो जुहो᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

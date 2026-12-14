@@ -32,10 +32,10 @@ has *-tiṣṭhet.*
 I have gone forth around the earth and heaven, I have approached the first-born Son of Order. He, putting voice, as 'twere, within the speaker, stands in the world, he, verily is Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ द्यावा॑पृथि॒वी स॒द्य आ॑य॒मुपा॑तिष्ठे प्रथम॒जामृ॒तस्य॑।  
-वाच॑मिव व॒क्तरि॑ भुवने॒ष्ठा धा॒स्युरे॒ष न॒न्वे॑३षो अ॒ग्निः ॥
+प᳓रि द्या᳓वापृथिवी᳓ सद्य᳓ आयम् उ᳓पातिष्ठे प्रथमजा᳓म् ऋत᳓स्य ।  
+वा᳓चम् इव वक्त᳓रि भुवनेष्ठा᳓ धास्यु᳓र् एष᳓ नन्व् ए᳙३षो᳓ अग्निः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

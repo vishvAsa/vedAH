@@ -21,10 +21,10 @@ the end *śīrṣṇaḥ*.
 Together, with his needle hath Atharvan sewn his head and heart. And Pavamana hovered from his head on high above his brain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒र्धान॑मस्य सं॒सीव्याथ॑र्वा॒ हृद॑यं च॒ यत्।  
-म॒स्तिष्का॑दू॒र्ध्वः प्रैर॑य॒त्पव॑मा॒नोऽधि॑ शीर्ष॒तः ॥
+मूर्धा᳓नम् अस्य संसी᳓व्या᳓थर्वा हृ᳓दयं च य᳓त् ।  
+मस्ति᳓ष्काद् ऊर्ध्वः᳓ प्रै᳓रयत् प᳓वमानो᳓ ऽधि शीर्षतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

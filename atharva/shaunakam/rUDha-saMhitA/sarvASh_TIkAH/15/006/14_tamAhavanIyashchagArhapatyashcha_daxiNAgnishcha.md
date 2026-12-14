@@ -15,9 +15,9 @@ southern fire and the sacrifice and the sacrificer and the cattle.
 The Ehavaniya, Garha- patya, and Southern Fires, and Sacrifice, and Sacrificer, and sacrificial victims followed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमा॑हव॒नीय॑श्च॒गार्ह॑पत्यश्च दक्षिणा॒ग्निश्च॑ य॒ज्ञश्च॒ यज॑मानश्च प॒शव॑श्चानु॒व्य᳡चलन्॥
+त᳓म् आहवनी᳓यश् च गा᳓र्हपत्यश् च दक्षिणाग्नि᳓श् च यज्ञ᳓श् च य᳓जमानश् च पश᳓वश् चानुव्य᳙चलन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

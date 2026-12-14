@@ -29,10 +29,10 @@ are justified, the vs. would scan smoothly as 8 + 11: 11 + 11.⌋
 Prajapati Angirasa with favour regard this word and this my settled purpose! May he, whence Gods and Deities had being Kama attend us with his gentle guidance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॑र्म॒ आकू॑तिमाङ्गिर॒सः प्रति॑ जानातु॒ वाच॑मे॒ताम्।  
-यस्य॑ दे॒वा दे॒वताः॑ संबभू॒वुः स सु॒प्रणी॑ताः॒ कामो॒ अन्वे॑त्व॒स्मान् ॥
+बृ᳓हस्प᳓तिर् म आ᳓कूतिम् आङ्गिरसः᳓ प्र᳓ति जानातु वा᳓चम् एता᳓म् ।  
+य᳓स्य देवा᳓ देव᳓ताः संबभूवुः᳓ स᳓ सुप्र᳓णीताः का᳓मो अ᳓न्व् एत्व् अस्मा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

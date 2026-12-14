@@ -33,10 +33,10 @@ only one ms. reads *jīvaṅs t-*, and most of the rest *jīvaṁ t-*).
 In the free amplitude of earth take roomy space to lodge thee in. Let all oblations which in life thou paidest drop thee honey now.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑संबा॒धेपृ॑थि॒व्या उ॒रौ लो॒के नि धी॑यस्व।  
-स्व॒धा याश्च॑कृ॒षे जीव॒न्तास्ते॑ सन्तुमधु॒श्चुतः॑ ॥
+असंबाधे᳓ पृथिव्या᳓ उरौ᳓ लोके᳓ नि᳓ धीयस्व ।  
+स्वधा᳓ या᳓श् चकृषे᳓ जी᳓वन् ता᳓स् ते सन्तु मधुश्चु᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

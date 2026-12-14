@@ -51,10 +51,10 @@ noticed above under vs. 36.⌋
 The royal Parna is the caldrons' cover: strength have we gained, force, power, and might, and vigour. Bestowing length of life upon the living, for long existence through a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒र्णोराजा॑पि॒धानं॑ चरू॒णामू॒र्जो बलं॒ सह॒ ओजो॑ न॒ आग॑न्।  
-आयु॑र्जी॒वेभ्यो॒विद॑धद्दीर्घायु॒त्वाय॑ श॒तशा॑रदाय ॥
+पर्णो᳓ रा᳓जापिधा᳓नं चरूणा᳓म् ऊर्जो᳓ ब᳓लं स᳓ह ओ᳓जो न आ᳓गन् ।  
+आ᳓युर् जीवे᳓भ्यो वि᳓दधद् दीर्घायुत्वा᳓य शत᳓शारदाय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

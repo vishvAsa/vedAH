@@ -19,10 +19,10 @@ the mss. except Bp.²
 This Agni must be waited on. Here let the Sun mount up for thee. Rise from deep death and come away, yea, from black darkness rise thou up!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यम॒ग्निरु॑प॒सद्य॑ इ॒ह सूर्य॒ उदे॑तु ते।  
-उ॒देहि॑ मृ॒त्योर्ग॑म्भी॒रात्कृ॒ष्णाच्चि॒त्तम॑स॒स्परि॑ ॥
+अय᳓म् अग्नि᳓र् उपस᳓द्य इह᳓ सू᳓र्य उ᳓द् एतु ते ।  
+उदे᳓हि मृत्यो᳓र् गम्भीरा᳓त् कृष्णा᳓च् चित् त᳓मसस् प᳓रि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

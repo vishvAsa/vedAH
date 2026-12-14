@@ -17,10 +17,10 @@ these the Brahmans ask her; under their wrath falls he who gives not.
 For Agni and for Soma, for Kama, Mitra and Varuna, For these the Brahmans ask: from these is he who giveth not estranged.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नीषो॑माभ्यां॒ कामा॑य मि॒त्राय॒ वरु॑णाय च।  
-तेभ्यो॑ याचन्ति ब्राह्म॒णास्तेष्वा वृ॑श्च॒तेऽद॑दत् ॥
+अग्नी᳓षोमाभ्यां का᳓माय मित्रा᳓य व᳓रुणाय च ।  
+ते᳓भ्यो याचन्ति ब्राह्मणा᳓स् ते᳓ष्व् आ᳓ वृश्चते᳓ ऽददत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

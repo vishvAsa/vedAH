@@ -26,10 +26,10 @@ perhaps we ought to read *puro-bṛhatī* for *parā-*.⌋
 By holy wisdom I a sage, Far-Strider! offer to thee this lofty adoration. This worship both the mighty eddying rivers, coming together to this station, heighten.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तदू॒ षु ते॑ म॒हत्पृ॑थुज्म॒न्नमः॑ क॒विः काव्ये॑ना कृणोमि।  
-यत्स॒म्यञ्चा॑वभि॒यन्ता॑व॒भि क्षामत्रा॑ म॒ही रोध॑चक्रे वावृ॒धेते॑ ॥
+त᳓द् ऊ षु᳓ ते मह᳓त् पृथुज्मन् न᳓मः कविः᳓ का᳓व्येन कृणोमि ।  
+य᳓त् सम्य᳓ञ्चाव् अभिय᳓न्ताव् अभि᳓ क्षा᳓म् अ᳓त्रा मही᳓ रो᳓धचक्रे वावृधे᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

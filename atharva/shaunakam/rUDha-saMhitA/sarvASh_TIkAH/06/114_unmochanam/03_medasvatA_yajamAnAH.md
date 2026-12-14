@@ -32,10 +32,10 @@ offering with the ladle with clarified butter,
 involuntarily, O All-Gods,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मेद॑स्वता॒ यज॑मानाः स्रु॒चाज्या॑नि॒ जुह्व॑तः।  
-अ॑का॒मा वि॑श्वे वो देवाः॒ शिक्ष॑न्तो॒ नोप॑ शेकिम ॥
+मे᳓दस्वता य᳓जमानाः स्रुचा᳓ज्यानि जु᳓ह्वतः ।  
+अकामा᳓ विश्वे वो देवाः शि᳓क्षन्तो नो᳓प शेकिम ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

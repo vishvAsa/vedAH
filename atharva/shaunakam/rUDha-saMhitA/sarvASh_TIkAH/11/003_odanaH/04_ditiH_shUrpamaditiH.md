@@ -17,9 +17,9 @@ winnowed (*apa-vic*).
 Diti is the winnowing basket, Aditi is she who holds it, Vata is the sifter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दितिः॒ शूर्प॒मदि॑तिः शूर्पग्रा॒ही वातोऽपा॑विनक् ॥
+दि᳓तिः शू᳓र्पम् अ᳓दितिः शूर्पग्राही᳓ वा᳓तो᳓ ऽपाविनक् ।
 </details>
 
 <details><summary>पदपाठः</summary>

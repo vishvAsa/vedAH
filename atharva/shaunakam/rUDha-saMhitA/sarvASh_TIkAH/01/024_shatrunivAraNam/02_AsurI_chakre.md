@@ -20,10 +20,10 @@ Ppp. has again (as in 23. 4) *anenaśat* in **c**; in **d** it reads
 The Asuri made, first of all, this medicine for leprosy, this banisher of leprosy. She banished leprosy, and gave one general colour to the skin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑सु॒री च॑क्रे प्रथ॒मेदं कि॑लासभेष॒जमि॒दं कि॑लास॒नाश॑नम्।  
-अनी॑नशत्कि॒लासं॒ सरू॑पामकर॒त्त्वच॑म् ॥
+आसुरी᳓ चक्रे प्रथमे᳓दं᳓ किलासभेषज᳓म् इदं᳓ किलासना᳓शनम् ।  
+अ᳓नीनशत् किला᳓सं स᳓रूपाम् अकरत् त्व᳓चम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

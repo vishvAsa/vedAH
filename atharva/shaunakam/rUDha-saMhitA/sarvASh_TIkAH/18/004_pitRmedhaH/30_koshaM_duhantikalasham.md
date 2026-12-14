@@ -36,10 +36,10 @@ not heed that the first two pādas are *jagatī*.
 They for their weal drain out the cask, the beaker four-holed,. the milch-cow Ida full of sweetness, Injure not, Agni, in the loftiest heaven Aditi heightening strength among the people.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कोशं॑ दुहन्तिक॒लशं॒ चतु॑र्बिल॒मिडां॑ धे॒नुं मधु॑मतीं स्व॒स्तये॑।  
-ऊर्जं॒ मद॑न्ती॒मदि॑तिं॒जने॒ष्वग्ने॒ मा हिं॑सीः पर॒मे व्यो᳡मन् ॥
+को᳓शं दुहन्ति कल᳓शं च᳓तुर्बिलम् इ᳓डां धेनुं᳓ म᳓धुमतीं स्वस्त᳓ये ।  
+ऊ᳓र्जं म᳓दन्तीम् अ᳓दितिं ज᳓नेष्व् अ᳓ग्ने मा᳓ हिंसीः परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

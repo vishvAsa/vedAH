@@ -20,10 +20,10 @@ in **c** *-jambhanā*.
 On thee I bind this Amulet for lengthened life and brilliancy. The rival-quelling Darbha grass that burns the spirit of a foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं ब॑ध्नामि ते म॒णिं दी॑र्घायु॒त्वाय॒ तेज॑से।  
-द॒र्भं स॑पत्न॒दम्भ॑नं द्विष॒तस्तप॑नं हृ॒दः ॥
+इम᳓म् बध्नामि ते मणिं᳓ दीर्घायुत्वा᳓य ते᳓जसे ।  
+दर्भं᳓ सपत्नद᳓म्भनं द्विषत᳓स् त᳓पनं हृदः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

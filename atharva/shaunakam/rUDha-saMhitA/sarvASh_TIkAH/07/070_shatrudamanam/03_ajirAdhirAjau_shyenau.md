@@ -22,10 +22,10 @@ however, reads *-yáti*, as do, by emendation, both the edited texts.
 Let the two Sovrans, swift to come, like falcons swooping on their prey, Destroy the butter of the foe whoever plots to injure us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑जिराधिरा॒जौ श्ये॒नौ सं॑पा॒तिना॑विव।  
-आज्यं॑ पृतन्य॒तो ह॑तां॒ यो नः॒ कश्चा॑भ्यघा॒यति॑ ॥
+अजिराधिराजौ᳓ श्येनौ᳓ संपाति᳓नाव् इव ।  
+आ᳓ज्यं पृतन्यतो᳓ हतां यो᳓ नः क᳓श्चाभ्यघाय᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

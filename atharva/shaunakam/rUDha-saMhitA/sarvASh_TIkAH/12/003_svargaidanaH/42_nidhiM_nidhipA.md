@@ -22,10 +22,10 @@ reason for calling it *bhurij*, as the Anukr. does.
 The Lord of Treasures may desire this treasure: lordless on. every side be all the others. Our mess, presented seeking heaven, hath mounted in three divisions all three realms of Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि॒धिं नि॑धि॒पा अ॒भ्ये᳡नमिच्छा॒दनी॑श्वरा अ॒भितः॑ सन्तु॒ ये॒३॒॑न्ये।  
-अ॒स्माभि॑र्द॒त्तो निहि॑तः स्व॒र्गस्त्रि॒भिः काण्डै॒स्त्रीन्त्स्व॒र्गान॑रुक्षत् ॥
+निधिं᳓ निधिपा᳓ अभ्य् ए᳙नम् इछाद् अ᳓नीश्वरा अभि᳓तः सन्तु ये᳓ ऽन्ये᳓ ।  
+अस्मा᳓भिर् दत्तो᳓ नि᳓हितः स्वर्ग᳓स् त्रिभिः᳓ का᳓ण्डैस् त्री᳓न्त् स्वर्गा᳓न् अरुक्षत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

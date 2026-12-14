@@ -20,10 +20,10 @@ seven forms of the sun, as given in TA. i. 7. 1.
 The seven bright beams of Surya bring the waters downward from the sky, The streams of ocean: these have made the sting that pained thee drop away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ दि॒वस्ता॑रयन्ति स॒प्त सूर्य॑स्य र॒श्मयः॑।  
-आपः॑ समु॒द्रिया॒ धारा॒स्तास्ते॑ श॒ल्यम॑सिस्रसन् ॥
+अ᳓व दिव᳓स् तारयन्ति सप्त᳓ सू᳓र्यस्य रश्म᳓यः ।  
+आ᳓पः समुद्रि᳓या धा᳓रास् ता᳓स् शल्य᳓म् असिस्रसन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

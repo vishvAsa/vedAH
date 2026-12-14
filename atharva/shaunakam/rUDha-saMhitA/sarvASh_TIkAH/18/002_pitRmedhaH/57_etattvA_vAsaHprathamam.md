@@ -33,10 +33,10 @@ funeral pile. The verse, as a *triṣṭubh*, is rather *svarāj* than
 This is the robe that first was wrapped about thee: cast off the robe thou worest here among us. Go, knowing, to the meed of virtuous action, thy many gifts. bestowed upon the friendless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तत्त्वा॒ वासः॑प्रथ॒मं न्वाग॒न्नपै॒तदू॑ह॒ यदि॒हाबि॑भः पु॒रा।  
-इ॑ष्टापू॒र्तम॑नु॒संक्रा॑मवि॒द्वान्यत्र॑ ते द॒त्तं ब॑हु॒धा विब॑न्धुषु ॥
+एत᳓त् त्वा वा᳓सः प्रथमं᳓ न्व् आ᳓गन्न् अ᳓पैत᳓द् ऊह य᳓द् इहा᳓बिभः पुरा᳓ ।  
+इष्टापूर्त᳓म् अनुसं᳓क्राम विद्वा᳓न् य᳓त्र ते दत्तं᳓ बहुधा᳓ वि᳓बन्धुषु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

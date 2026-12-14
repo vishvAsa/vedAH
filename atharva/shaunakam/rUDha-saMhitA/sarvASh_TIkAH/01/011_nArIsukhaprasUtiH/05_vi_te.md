@@ -22,10 +22,10 @@ version nearly accordant with this, but with *takarī́m, gavīnyāù*, and
 Diffindo tuum urinae ductum, diffindo vaginam, diffindo inguina. Matrem natumque divido, puerum a placenta divido: decidat placenta.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ते॑ भिनद्मि॒ मेह॑नं॒ वि योनिं॒ वि ग॒वीनि॑के।  
-वि मा॒तरं॑ च पु॒त्रं च॒ वि कु॑मा॒रं ज॒रायु॒णाव॑ ज॒रायु॑ पद्यताम् ॥
+वि᳓ ते भिनद्मि मे᳓हनं वि᳓ यो᳓निं वि᳓ गवी᳓निके ।  
+वि᳓ मात᳓रं च पुत्रं᳓ च वि᳓ कुमारं᳓ जरा᳓युणा᳓व जरा᳓यु पद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

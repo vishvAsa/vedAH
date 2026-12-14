@@ -22,10 +22,10 @@ translates the vs., *Ved. Stud.* ii. 76.⌋
 When he, unwearied, fain to go, hath mounted his bays, he makes two colours, brightly shining. Rising with banners, conquering the regions, thou sendest light through all the floods, Aditya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अत॑न्द्रो या॒स्यन्ह॒रितो॒ यदास्था॒द्द्वे रू॒पे कृ॑णुते॒ रोच॑मानः।  
-के॑तु॒मानु॒द्यन्त्सह॑मानो॒ रजां॑सि॒ विश्वा॑ आदित्य प्र॒वतो॒ वि भा॑सि ॥
+अ᳓तन्द्रो यास्य᳓न् हरि᳓तो य᳓द् आ᳓स्थाद् द्वे᳓ रूपे᳓ कृणुते रो᳓चमानः ।  
+केतुमा᳓न् उद्य᳓न्त् स᳓हमानो र᳓जांसि वि᳓श्वा आदित्य प्रव᳓तो वि᳓ भासि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ W. interlines "bride?"⌋
 Lay thou no cord or noose on us: a weighty burthen, still be light! Withersoever be our will, O House, we bear thee like a bride.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नः॒ पाशं॒ प्रति॑ मुचो गु॒रुर्भा॒रो ल॒घुर्भ॑व।  
-व॒धूमि॑व त्वा शाले यत्र॒कामं॑ भरामसि ॥
+मा᳓ नः पा᳓शं प्र᳓ति मुचो गुरु᳓र् भारो᳓ लघु᳓र् भव ।  
+वधू᳓म् इव त्वा शाले यत्रका᳓मं भरामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

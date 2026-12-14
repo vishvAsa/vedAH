@@ -22,10 +22,10 @@ prescribed by Prāt. iii. 84.
 Durnama and Sunama both are eager to converse with her. We drive away Arayas: let Sunama seek the women-folk,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॒र्णामा॑ च सु॒नामा॑ चो॒भा सं॒वृत॑मिच्छतः।  
-अ॒राया॒नप॑ हन्मः सु॒नामा॒ स्त्रैण॑मिच्छताम् ॥
+दुर्णा᳓मा च सुना᳓मा चोभा᳓ सम्वृ᳓तम् इछतः ।  
+अरा᳓यान् अ᳓प हन्मः सुना᳓मा स्त्रै᳓णम् इछताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

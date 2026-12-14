@@ -19,10 +19,10 @@ Ppp. reads for **a** *ko vāsasā pari dadhāt*, and elides *ko ‘syā-* in
 Who wrapped a garment round him? Who arranged the life he hath to live? Who granted him the boon of speech? Who gave this fleetness to his feet?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मै॒ वासः॒ पर्य॑दधा॒त्को अ॒स्यायु॑रकल्पयत्।  
-बलं॒ को अ॑स्मै॒ प्राय॑च्छ॒त्को अ॑स्याकल्पयज्ज॒वम् ॥
+को᳓ अस्मै वा᳓सः प᳓र्य् अदधात् को᳓ अस्या᳓युर् अकल्पयत् ।  
+ब᳓लं को᳓ अस्मै प्रा᳓यछत् को᳓ अस्याकल्पयज् जव᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

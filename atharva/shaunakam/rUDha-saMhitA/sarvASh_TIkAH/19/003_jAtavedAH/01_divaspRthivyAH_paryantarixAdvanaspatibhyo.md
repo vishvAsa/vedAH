@@ -33,10 +33,10 @@ agrees with TB. ⌊precisely: reading *sambabhūtha*⌋.
 Whithersoe'er, from sky, earth, air's mid-regions from plants ands herbs, from tall trees, Jatavedas. Is carried here and there to divers places, even thence come thou to us with loving-kindness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वस्पृ॑थि॒व्याः पर्य॒न्तरि॑क्षा॒द्वन॒स्पति॑भ्यो॒ अध्योष॑धीभ्यः।  
-यत्र॑यत्र॒ विभृ॑तो जा॒तवे॑दा॒स्तत॑ स्तु॒तो जु॒षमा॑णो न॒ एहि॑ ॥
+दिव᳓स् पृथिव्याः᳓ प᳓र्य् अन्त᳓रिक्षाद् व᳓नस्प᳓तिभ्यो अ᳓ध्य् ओ᳓षधीभ्यः ।  
+य᳓त्रयत्र वि᳓भृतो जात᳓वेदास् त᳓त स्तुतो᳓ जुष᳓माणो न ए᳓हि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

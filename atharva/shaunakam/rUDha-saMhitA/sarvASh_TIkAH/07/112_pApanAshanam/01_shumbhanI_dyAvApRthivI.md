@@ -24,10 +24,10 @@ elsewhere.⌋ †⌊BR. conjecture *śúndhanī:* cf. note to vi. 115. 3.⌋
 Radiant with light are Heaven and Earth, whose grace is nigh, whose sway is vast. Seven Goddesses have flowed to us: may they deliver us from woe;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शुम्भ॑नी॒ द्यावा॑पृथि॒वी अन्ति॑सुम्ने॒ महि॑व्रते।  
-आपः॑ स॒प्त सु॑स्रुवुर्दे॒वीस्ता नो॑ मुञ्च॒न्त्वंह॑सः ॥
+शु᳓म्भनी द्या᳓वापृथिवी᳓ अ᳓न्तिसुम्ने म᳓हिव्रते ।  
+आ᳓पः सप्त᳓ सुस्रुवुर् देवी᳓स् ता᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

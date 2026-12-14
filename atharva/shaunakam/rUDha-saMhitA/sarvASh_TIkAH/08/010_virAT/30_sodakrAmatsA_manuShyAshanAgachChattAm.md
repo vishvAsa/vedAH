@@ -23,9 +23,9 @@ the beginning in our text.
 One would ward off, for him who hath this knowledge, if with a bottle-gourd he sprinkled water.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा म॑नु॒ष्याश॒३॒॑नाग॑च्छ॒त्तां म॑नु॒ष्या᳡ अघ्नत॒ सा स॒द्यः सम॑भवत्।
+सो᳓द् अक्रामत् सा᳓ मनुष्या᳙३न् आ᳓गछत् तां᳓ मनुष्या᳙ अघ्नत सा᳓ सद्यः᳓ स᳓म् अभवत् ।
 </details>
 
 <details><summary>पदपाठः</summary>

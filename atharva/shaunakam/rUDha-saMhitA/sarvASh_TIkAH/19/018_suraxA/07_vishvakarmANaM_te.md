@@ -19,10 +19,10 @@ In our text there has dropped out an accent-sign under *va* before
 Let those who from the north side vex me, sinners, praise Visvakarman with the Seven Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वक॑र्माणं॒ ते स॑प्तऋ॒षिव॑न्तमृच्छन्तु।  
-ये मा॑ऽघा॒यव॒ उदी॑च्या दि॒शो᳡ऽभि॒दासा॑त् ॥
+विश्व᳓कर्माणं ते᳓ सप्तऋषि᳓वन्तम् ऋछन्तु ।  
+ये᳓ मा ऽघाय᳓व उ᳓दीच्या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

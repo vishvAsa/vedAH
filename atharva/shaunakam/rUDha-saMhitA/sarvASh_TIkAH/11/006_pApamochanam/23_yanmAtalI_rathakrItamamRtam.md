@@ -31,10 +31,10 @@ there are three \[over twenty\].'⌋
 The deathless balm that Matali knows, purchased at a chariot's price, Indra effused into the floods. Waters, give us that healing balm!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मात॑ली रथक्री॒तम॒मृतं॒ वेद॑ भेष॒जम्।  
-तदिन्द्रो॑ अ॒प्सु प्रावे॑शय॒त्तदा॑पो दत्त भेष॒जम् ॥
+य᳓न् मा᳓तली रथक्रीत᳓म् अमृ᳓तं वे᳓द भेषज᳓म् ।  
+त᳓द् इ᳓न्द्रो अप्सु᳓ प्रा᳓वेशयत् त᳓द् आपो दत्त भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

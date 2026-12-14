@@ -38,10 +38,10 @@ Pāda **a** can be made full only by the unacceptable resolution
 I looked and saw the youthful dame escorted, the living to the dead: I saw them, bear her. When she with blinding darkness was enveloped, then did I turn her back and lead her homeward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑श्यं युव॒तिंनी॒यमा॑नां जी॒वां मृ॒तेभ्यः॑ परिणी॒यमा॑नाम्।  
-अ॒न्धेन॒ यत्तम॑सा॒प्रावृ॒तासी॑त्प्रा॒क्तो अपा॑चीमनयं॒ तदे॑नाम् ॥
+अ᳓पश्यं युवतिं᳓ नीय᳓मानां जीवां᳓ मृते᳓भ्यः परिणीय᳓मानाम् ।  
+अन्धे᳓न य᳓त् त᳓मसा प्रा᳓वृता᳓सीत् प्राक्तो᳓ अ᳓पाचीम् अनयं त᳓द् एनाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

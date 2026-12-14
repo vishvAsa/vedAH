@@ -15,9 +15,9 @@ discernment the garment, day the turban, night the hair, yellow the two
 In the northern region Lightning is his leman, thunder his panegyrist, etc. as above.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्युत्पुं॑श्च॒ली स्त॑नयि॒त्नुर्मा॑ग॒धो वि॒ज्ञानं॒ वासोऽह॑रु॒ष्णीषं॒रात्री॒ केशा॒ हरि॑तौ प्रव॒र्तौ क॑ल्म॒लिर्म॒णिः ॥
+विद्यु᳓त् पुंश्चली᳓ स्तनयित्नु᳓र् मागधो᳓ विज्ञा᳓नं वा᳓सो᳓ ऽहर् उष्णी᳓षं रा᳓त्री के᳓शा ह᳓रितौ प्रवर्तौ᳓ कल्मलि᳓र् मणिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

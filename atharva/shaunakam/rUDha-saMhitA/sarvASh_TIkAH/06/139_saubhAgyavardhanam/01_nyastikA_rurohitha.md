@@ -30,11 +30,11 @@ ends vs. 1 with the fourth pāda, adding the other two to vs. 2.
 Thou hast grown up, a source of joy to bless me with pros- perity. A hundred are thy tendrils, three-and-thirty thy descending shoots. With this that bears a thousand leaves I dry thy heart and wither it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न्य॑स्ति॒का रु॑रोहिथ सुभगं॒कर॑णी॒ मम॑।  
-श॒तं तव॑ प्रता॒नास्त्रय॑स्त्रिंशन्निता॒नाः।  
-तया॑ सहस्रप॒र्ण्या हृद॑यं शोषयामि ते ॥
+न्यस्तिका᳓ रुरोहिथ सुभगंक᳓रणी म᳓म ।  
+शतं᳓ त᳓व प्रताना᳓स् त्र᳓यस्त्रिंशन् नितानाः᳓ ॥  
+त᳓या सहस्रपर्ण्या᳓ हृ᳓दयं शोषयामि ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ All the *saṁhitā*-mss. read *-va rbhur* in **b**.
 He who composed thy limbs with thought as a deft joiner builds a car, Go to him: thither lies thy way. This man is all unknown to thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ परूं॑षि संद॒धौ रथ॑स्येव॒र्भुर्धि॒या।  
-तं ग॑च्छ॒ तत्र॒ तेऽय॑न॒मज्ञा॑तस्ते॒ऽयं जनः॑ ॥
+य᳓स् ते प᳓रूंषि संदधौ᳓ र᳓थस्येव र्भु᳓र् धिया᳓ ।  
+तं᳓ गछ त᳓त्र ते᳓ ऽयनम् अ᳓ज्ञातस् ते ऽयं᳓ ज᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

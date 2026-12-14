@@ -16,9 +16,9 @@ title = "०९ इन्द्रस्य वइन्द्रियेणा
 May he anoint you with Indra's own mighty power!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य वइन्द्रि॒येणा॒भि षि॑ञ्चेत् ॥
+इ᳓न्द्रस्य व इन्द्रिये᳓णाभि᳓ षिञ्चेत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

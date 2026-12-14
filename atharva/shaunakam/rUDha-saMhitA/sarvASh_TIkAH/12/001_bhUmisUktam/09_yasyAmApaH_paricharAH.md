@@ -20,10 +20,10 @@ verse precedes our 7.⌋
 On whom the running universal waters flow day and night with never-ceasing motion, May she with many streams pour milk to feed us, may she bedew us with a flood of splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्या॒मापः॑ परिच॒राः स॑मा॒नीर॑होरा॒त्रे अप्र॑मादं॒ क्षर॑न्ति।  
-सा नो॒ भूमि॒र्भूरि॑धारा॒ पयो॑ दुहा॒मथो॑ उक्षतु॒ वर्च॑सा ॥
+य᳓स्याम् आ᳓पः परिचराः᳓ समानी᳓र् अहोरात्रे᳓ अ᳓प्रमादं क्ष᳓रन्ति ।  
+सा᳓ नो भू᳓मिर् भू᳓रिधारा प᳓यो दुहाम् अ᳓थो उक्षतु व᳓र्चसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

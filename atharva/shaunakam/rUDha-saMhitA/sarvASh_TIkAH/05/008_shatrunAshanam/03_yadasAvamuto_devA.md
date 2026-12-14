@@ -21,10 +21,10 @@ sanction it.
 Whatever plot from yonder, O ye Gods, that godless man would frame, Let not the Gods come to his call, nor Agni bear his offering up. Come, ye, come hither to my call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒साव॒मुतो॑ देवा अदे॒वः संश्चिकी॑र्षति।  
-मा तस्या॒ग्निर्ह॒व्यं वा॑क्षी॒द्धवं॑ दे॒वा अ॑स्य॒ मोप॒ गुर्ममै॒व हव॒मेत॑न ॥
+य᳓द् असा᳓व् अमु᳓तो देवा अदेवः᳓ सं᳓श् चि᳓कीर्षति ।  
+मा᳓ त᳓स्याग्नि᳓र् हव्यं᳓ वाक्षीद् ध᳓वं देवा᳓ अस्य मो᳓प गु᳓र् म᳓मैव᳓ ह᳓वम् ए᳓तन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

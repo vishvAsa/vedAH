@@ -31,10 +31,10 @@ counts six syllables in **d**.
 As from the tree a wreath, have I assumed her fortune and her fame: Among her kinsfolk long may she dwell, like a mountain broadly- based.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॑मस्या॒ वर्च॒ आदि॒ष्यधि॑ वृ॒क्षादि॑व॒ स्रज॑म्।  
-म॒हाबु॑ध्न इव॒ पर्व॑तो॒ ज्योक्पि॒तृष्वा॑स्ताम् ॥
+भ᳓गम् अस्या व᳓र्च आ᳓दिष्य् अ᳓धि वृक्षा᳓द् इव स्र᳓जम् ।  
+महा᳓बुध्न इव प᳓र्वतो ज्यो᳓क् पितृ᳓ष्व् आस्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

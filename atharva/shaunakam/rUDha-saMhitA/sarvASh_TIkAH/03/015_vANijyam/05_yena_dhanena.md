@@ -23,10 +23,10 @@ mechanically correct definition of the verse as it stands.
 The wealth wherewith I carry on my traffic, seeking, ye Gods! wealth with the wealth I offer, May this grow more for me, not less: O Agni, through sacrifice chase those who hinder profit!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॒ धने॑न प्रप॒णं चरा॑मि॒ धने॑न देवा॒ धन॑मि॒च्छमा॑नः।  
-तन्मे॒ भूयो॑ भवतु॒ मा कनी॒योऽग्ने॑ सात॒घ्नो दे॒वान्ह॒विषा॒ नि षे॑ध ॥
+ये᳓न ध᳓नेन प्रपणं᳓ च᳓रामि ध᳓नेन देवा ध᳓नम् इछ᳓मानः ।  
+त᳓न् मे भू᳓यो भवतु मा᳓ क᳓नीयो᳓ ऽग्ने सातघ्नो᳓ देवा᳓न् हवि᳓षा नि᳓ षेध ॥
 </details>
 
 <details><summary>पदपाठः</summary>

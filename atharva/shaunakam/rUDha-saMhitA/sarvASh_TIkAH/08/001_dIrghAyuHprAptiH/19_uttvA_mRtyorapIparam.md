@@ -24,10 +24,10 @@ below. ⌊For *agha-rúd*, see Bloomfield, AJP. xi. 339; Caland,
 I have delivered thee from Death. Strength-givers smelt and fashion thee! Let not she-fiends with wild loose locks, or fearful howlers yell at thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त्वा॑ मृ॒त्योर॑पीपरं॒ सं ध॑मन्तु वयो॒धसः॑।  
-मा त्वा॑ व्यस्तके॒श्यो॒३॒॑ मा त्वा॑घ॒रुदो॑ रुदन् ॥
+उ᳓त् त्वा मृत्यो᳓र् अपीपरं सं᳓ धमन्तु वयोध᳓सः ।  
+मा᳓ त्वा व्यस्तकेश्यो᳙३ मा᳓ त्वाघरु᳓दो रुदन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

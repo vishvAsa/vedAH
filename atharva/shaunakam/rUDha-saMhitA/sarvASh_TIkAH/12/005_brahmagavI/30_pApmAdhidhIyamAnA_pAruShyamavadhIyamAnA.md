@@ -16,9 +16,9 @@ title = "३० पाप्माधिधीयमाना पारुष्
 Misery while being additionally acquired, contumely and abuse while being put in the stall;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒प्माधि॑धी॒यमा॑ना॒ पारु॑ष्यमवधी॒यमा॑ना ॥
+पाप्मा᳓धिधीय᳓माना पा᳓रुष्यम् अवधीय᳓माना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

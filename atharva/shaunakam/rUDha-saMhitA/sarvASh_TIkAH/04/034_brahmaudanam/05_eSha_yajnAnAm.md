@@ -48,11 +48,11 @@ vs. 5 with *mulālī́*, and begins vs. 6 with the following refrain.
 Strongest is this, performed, of sacrifices: he hath reached heaven who hath prepared Vishtari. The oval-fruited lotus spreads his fibre: there bloom the nelo- phar and water-lilies. Abundant with their overflow of sweetness, these streams shall reach thee in the world of Svarga, whole lakes with lotus- blossom shall approach thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ष य॒ज्ञानां॒ वित॑तो॒ वहि॑ष्ठो विष्टा॒रिणं॑ प॒क्त्वा दिव॒मा वि॑वेश।  
-आ॒ण्डीकं॒ कुमु॑दं॒ सं त॑नोति॒ बिसं॑ शा॒लूकं॒ शफ॑को मुला॒ली।  
-ए॒तास्त्वा॒ धारा॒ उप॑ यन्तु॒ सर्वाः॑ स्व॒र्गे लो॒के मधु॑म॒त्पिन्व॑माना॒ उप॑ त्वा तिष्ठन्तु पुष्क॒रिणीः॒ सम॑न्ताः ॥
+एष᳓ यज्ञा᳓नां वि᳓ततो व᳓हिष्ठो विष्टारि᳓णं पक्त्वा᳓ दि᳓वम् आ᳓ विवेश ।  
+आण्डी᳓कं कु᳓मुदं सं᳓ तनोति बि᳓सं शालू᳓कं श᳓फको मुलाली᳓ ।  
+एता᳓स् त्वा धा᳓रा उ᳓प यन्तु स᳓र्वाः स्वर्गे᳓ लोके᳓ म᳓धुमत् पि᳓न्वमाना उ᳓प त्वा तिष्ठन्तु पुष्करि᳓णीः स᳓मन्ताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

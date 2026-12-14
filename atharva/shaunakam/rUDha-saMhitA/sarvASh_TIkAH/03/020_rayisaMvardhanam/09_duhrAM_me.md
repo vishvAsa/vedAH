@@ -22,10 +22,10 @@ waters and herbs.
 May heaven's five spacious regions pour their milk for me with all their might. May I obtain each wish and hope formed by my spirit and my heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॒ह्रां मे॒ पञ्च॑ प्र॒दिशो॑ दु॒ह्रामु॒र्वीर्य॑थाब॒लम्।  
-प्रापे॑यं॒ सर्वा॒ आकू॑ती॒र्मन॑सा॒ हृद॑येन च ॥
+दुह्रा᳓म् मे प᳓ञ्च प्रदि᳓षो दुह्रा᳓म् उर्वी᳓र् यथाबल᳓म् ।  
+प्रा᳓पेयं स᳓र्वा आ᳓कूतीर् म᳓नसा हृ᳓दयेन च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -20,10 +20,10 @@ with the two clauses inverted.⌋
 Thou, still uninjured, shalt not die: be not afraid; thou shalt not die. Here where I am men do not die or go to lowest depths of gloom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो᳡रि॑ष्ट॒ न म॑रिष्यसि॒ न म॑रिष्यसि॒ मा बि॑भेः।  
-न वै तत्र॑ म्रियन्ते॒ नो य॑न्ति अध॒मं तमः॑ ॥
+सो᳓ ऽरिष्ट न᳓ मरिष्यसि न᳓ मरिष्यसि मा᳓ बिभेः ।  
+न᳓ वै᳓ त᳓त्र म्रियन्ते नो᳓ यन्ति अधमं᳓ त᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

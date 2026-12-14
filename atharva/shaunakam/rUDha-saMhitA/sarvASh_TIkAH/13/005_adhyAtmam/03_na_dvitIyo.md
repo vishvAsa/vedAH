@@ -16,9 +16,9 @@ title = "०३ न द्वितीयो"
 न द्वि॒तीयो॒ न तृ॒तीय॑श्चतु॒र्थो नाप्यु॑च्यते। य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥१६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न द्वि॒तीयो॒ न तृ॒तीय॑श्चतु॒र्थो नाप्यु॑च्यते ॥
+न᳓ द्विती᳓यो न᳓ तृती᳓यश् चतुर्थो᳓ ना᳓प्य् उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

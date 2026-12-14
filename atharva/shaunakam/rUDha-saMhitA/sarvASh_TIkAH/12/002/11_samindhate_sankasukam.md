@@ -24,10 +24,10 @@ interlined 'crushing' in three instances.⌋
 They being cleansed and bright, the purifiers, kindle Sankasuka for our well-being. Impurity leaveth us and sin departeth: lighted by the good cleanser Agni cleanseth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑न्धते॒ संक॑सुकं स्व॒स्तये॑ शु॒द्धा भव॑न्तः॒ शुच॑यः पाव॒काः।  
-जहा॑ति रि॒प्रमत्येन॑ एति॒ समि॑द्धो अ॒ग्निः सु॒पुना॑ पुनाति ॥
+स᳓म् इन्धते सं᳓कसुकं स्वस्त᳓ये शुद्धा᳓ भ᳓वन्तः शु᳓चयः पावकाः᳓ ।  
+ज᳓हाति रिप्र᳓म् अ᳓त्य् ए᳓न एति स᳓मिद्धो अग्निः᳓ सुपु᳓ना पुनाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

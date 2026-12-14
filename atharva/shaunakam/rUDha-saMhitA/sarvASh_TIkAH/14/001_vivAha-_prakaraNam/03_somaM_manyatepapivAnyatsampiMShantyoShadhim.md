@@ -20,10 +20,10 @@ Bs.P.M.W.T. read *-piṣanti*, D. *-pīṣanti;* Ppp. has *-piśanti*. The
 One thinks, when men have brayed the plant, that he hath drunk the Soma's juice. Of him whom Brahmans truly know as Soma never mortal eats.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमं॑ मन्यतेपपि॒वान्यत्सं॑पिं॒षन्त्योष॑धिम्।  
-सोमं॒ यं ब्र॒ह्माणो॑ वि॒दुर्न तस्या॑श्नाति॒पार्थि॑वः ॥
+सो᳓मं मन्यते पपिवा᳓न् य᳓त् संपिंष᳓न्त्य् ओ᳓षधिम् ।  
+सो᳓मं यं᳓ ब्रह्मा᳓णो विदु᳓र् न᳓ त᳓स्याश्नाति पा᳓र्थिवः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

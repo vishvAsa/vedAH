@@ -22,10 +22,10 @@ but doubtless *udāpyàm* is the true form.
 Whoever said to thee, Go forth against the foeman up the stream, To him, O Kritya, go thou back. Pursue not us, the sinless ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वो॒वाच॒ परे॒हीति॑ प्रति॒कूल॑मुदा॒य्य᳡म्।  
-तं कृ॑त्येऽभि॒निव॑र्तस्व॒ मास्मानि॑च्छो अना॒गसः॑ ॥
+य᳓स् त्वोवा᳓च प᳓रेही᳓ति प्रतिकू᳓लम् उदाय्य᳙म् ।  
+तं᳓ कृत्ये ऽभिनि᳓वर्तस्व मा᳓स्मा᳓न् इछो अनाग᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

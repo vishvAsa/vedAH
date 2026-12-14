@@ -22,10 +22,10 @@ understood as a prayer: cf. vss. 5, 14.⌋
 Pratihara and Nidhanam, the Visvajit, the Abhijit, The two Sahnatiratras and Twelve-day rite are stored therein.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑तीहा॒रो नि॒धनं॑ विश्व॒जिच्चा॑भि॒जिच्च॒ यः।  
-सा॑ह्नातिरा॒त्रावुच्छि॑ष्टे द्वादशा॒होऽपि॒ तन्मयि॑ ॥
+प्रतीहारो᳓ निध᳓नं विश्वजि᳓च् चाभिजि᳓च् च यः᳓ ।  
+साह्नातिरात्रा᳓व् उ᳓च्छिष्टे द्वादशाहो᳓ ऽपि त᳓न् म᳓यि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

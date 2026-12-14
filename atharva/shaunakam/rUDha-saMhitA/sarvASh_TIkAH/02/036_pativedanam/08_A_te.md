@@ -30,10 +30,9 @@ This is the end also of the fourth *prapāṭhaka.*
 May Savitar lead and bring to thee the husband whom thy heart desires. O Plant, be this thy gift to her!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॑ नयतु सवि॒ता न॑यतु॒ पति॒र्यः प्र॑तिका॒म्यः॑।  
-त्वम॑स्यै धेहि ओषधे ॥
+आ᳓ ते नयतु सविता᳓ नयतु प᳓तिर् यः᳓ प्रतिकाम्यः᳙ । त्व᳓म् अस्यै धेहि ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

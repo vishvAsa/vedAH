@@ -22,10 +22,10 @@ has in **d** *saṁgṛhya;* he explains *muhur ācarikrat* by *atyartham
 Lighted by fuel goes the Brahmachari, clad in black-buck skin, consecrate, long-bearded. Swiftly he goes from east to northern ocean, grasping the worlds, oft bringing them anear him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मचा॒र्ये᳡ति स॒मिधा॒ समि॑द्धः॒ कार्ष्णं॒ वसा॑नो दीक्षि॒तो दी॒र्घश्म॑श्रुः।  
-स स॒द्य ए॑ति॒ पूर्व॑स्मा॒दुत्त॑रं समु॒द्रं लो॒कान्त्सं॒गृभ्य॒ मुहु॑रा॒चरि॑क्रत् ॥
+ब्रह्मचार्य् ए᳙ति समि᳓धा स᳓मिद्धः का᳓र्ष्णं व᳓सानो दीक्षितो᳓ दीर्घ᳓श्मश्रुः ।  
+स᳓ सद्य᳓ एति पू᳓र्वस्माद् उ᳓त्तरं समुद्रं᳓ लोका᳓न्त् सम्गृ᳓भ्य मु᳓हुर् आच᳓रिक्रत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

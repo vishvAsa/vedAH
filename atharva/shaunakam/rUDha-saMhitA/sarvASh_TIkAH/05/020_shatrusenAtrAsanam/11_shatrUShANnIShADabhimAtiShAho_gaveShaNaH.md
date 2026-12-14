@@ -24,10 +24,10 @@ syllable.
 Foe-conqueror, victor, vanquishing opponents, seeker of booty, mastering, destroying. Speak out as a skilled speaker tells his counsel, speak strength to us that we may win the battle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शत्रू॑षाण्नी॒षाड॑भिमातिषा॒हो ग॒वेष॑णः॒ सह॑मान उ॒द्भित्।  
-वा॒ग्वीव॒ मन्त्रं॒ प्र भ॑रस्व॒ वाचं सांग्रा॑मजित्या॒येष॒मुद्व॑दे॒ह ॥
+श᳓त्रूषाण् नीषा᳓द् अभिमातिषाहो᳓ गवे᳓षणः स᳓हमान उद्भि᳓त् ।  
+वाग्वी᳓व म᳓न्त्रं प्र᳓ भरस्व वा᳓चम् सां᳓ग्रामजित्याये᳓षम् उ᳓द् वदेह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

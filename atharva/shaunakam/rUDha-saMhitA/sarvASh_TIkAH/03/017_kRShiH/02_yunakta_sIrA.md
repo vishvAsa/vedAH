@@ -56,10 +56,10 @@ Yoke the plows, stretch the yokes apart; the womb is made, sow here the seed!
 And by our song may there be hearing, full of yield for us; nearer indeed let the sickles come to the ripe [grain]!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒नक्त॒ सीरा॒ वि यु॒गा त॑नोत कृ॒ते योनौ॑ वपते॒ह बीज॑म्।  
-वि॒राजः॒ श्नुष्टिः॒ सभ॑रा असन्नो॒ नेदी॑य॒ इत्सृ॒ण्यः॑ प॒क्वमा य॑वन् ॥
+युन᳓क्त सी᳓रा वि᳓ युगा᳓ तनोत कृते᳓ यो᳓नौ वपतेह᳓ बी᳓जम् ।  
+विरा᳓जः श्नु᳓ष्टिः स᳓भरा असन् नो ने᳓दीय इ᳓त् सृण्यः᳙ पक्व᳓म् आ᳓ यवन् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

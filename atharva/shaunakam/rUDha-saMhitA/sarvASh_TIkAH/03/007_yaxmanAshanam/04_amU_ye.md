@@ -24,10 +24,10 @@ its end and part of vs. 6 (which next follows) are defaced.
 May those twin stars, auspicious, named Releasers, up in yonder sky. Loose of the chronic malady the uppermost and lowest bond.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मू ये दि॒वि सु॒भगे॑ वि॒चृतौ॒ नाम॒ तार॑के।  
-वि क्षे॑त्रि॒यस्य॑ मुञ्चतामध॒मं पाश॑मुत्त॒मम् ॥
+अमू᳓ ये᳓ दिवि᳓ सुभ᳓गे विचृ᳓तौ ना᳓म ता᳓रके ।  
+वि᳓ क्षेत्रिय᳓स्य मुञ्चताम् अधमं᳓ पा᳓शम् उत्तम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

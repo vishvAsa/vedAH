@@ -13,9 +13,9 @@ title = "५९ स उपहूतो"
 He, having been invited in the worlds, regales, invited, in that which wears all various forms in the worlds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूतो लो॒केषु॑ भक्षय॒त्युप॑हूत॒स्तस्मि॒न्यल्लो॒केषु॑ विश्वरू॑पम् ॥
+स᳓ उ᳓पहूतो लोके᳓षु भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓द् दिवि᳓ वि᳓श्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

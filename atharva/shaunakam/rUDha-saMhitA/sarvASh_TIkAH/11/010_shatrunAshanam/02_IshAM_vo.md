@@ -29,11 +29,11 @@ beginning *trisandhe tve* ("= *tava*"); explaining *upāsatām* by
 Let those who bear an evil name, in air, in heaven on earth, and men, After Trishandhi's will, revere your power, the sway that Know- ledge gives, together with your ruddy flags.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॒शां वो॑ वेद॒ राज्यं॒ त्रिष॑न्धे अरु॒णैः के॒तुभिः॑ स॒ह।  
-ये अ॒न्तरि॑क्षे॒ ये दि॒वि पृ॑थि॒व्यां ये च॑ मान॒वाः।  
-त्रिष॑न्धे॒स्ते चेत॑सि दु॒र्णामा॑न॒ उपा॑सताम् ॥
+ईशां᳓ वो वेद रा᳓ज्यं त्रि᳓षन्धे अरुणैः᳓ केतु᳓भिः सह᳓ ।  
+ये᳓ अन्त᳓रिक्षे ये᳓ दिवि᳓ पृथिव्यां᳓ ये᳓ च मनवाः᳓ ।  
+त्रि᳓षन्धेस् ते᳓ चे᳓तसि दुर्णा᳓मान उ᳓पासताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

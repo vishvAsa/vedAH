@@ -20,10 +20,10 @@ change places in **c**.
 Thou hast poured oil and made the worlds: let heaven, unequal- led, be spread out in wide extension. Herein be cooked the buffalo, strong-pinioned: the Gods shall give the Deities this oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उपा॑स्तरी॒रक॑रो लो॒कमे॒तमु॒रुः प्र॑थता॒मस॑मः स्व॒र्गः।  
-तस्मि॑ञ्छ्रयातै महि॒षः सु॑प॒र्णो दे॒वा ए॑नं दे॒वता॑भ्यः॒ प्र य॑च्छान् ॥
+उ᳓पास्तरीर् अ᳓करो लोक᳓म् एत᳓म् उरुः᳓ प्रथताम् अ᳓समः स्वर्गः᳓ ।  
+त᳓स्मिं छ्रयातै महिषः᳓ सुपर्णो᳓ देवा᳓ एनं देव᳓ताभ्यः प्र᳓ यछान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

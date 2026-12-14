@@ -20,10 +20,10 @@ Ppp. combines *yo ‘krand-* at the beginning, and reads in **b**
 He who prepared a threefold home, and lying there made the water bellow through his greatness, Calf of Viraj, giving each wish fulfilment, made bodies for him- self far off, in secret.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अक्र॑न्दयत्सलि॒लं म॑हि॒त्वा योनिं॑ कृ॒त्वा त्रि॒भुजं॒ शया॑नः।  
-व॒त्सः का॑म॒दुघो॑ वि॒राजः॒ स गुहा॑ चक्रे त॒न्वः᳡ परा॒चैः ॥
+यो᳓ अ᳓क्रन्दयत् सलिलं᳓ महित्वा᳓ यो᳓निं कृत्वा᳓ त्रिभु᳓जं श᳓यानः ।  
+वत्सः᳓ कामदु᳓घो विरा᳓जः स᳓ गु᳓हा चक्रे तन्वः᳙ पराचैः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

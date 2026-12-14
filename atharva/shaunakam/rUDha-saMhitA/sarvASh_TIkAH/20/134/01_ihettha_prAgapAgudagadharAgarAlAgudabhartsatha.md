@@ -8,9 +8,9 @@ title = "०१ इहेत्थ प्रागपागुदगधराग
 Here are we sitting east and west and north and south, with waters. Bottle-gourd vessels.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हेत्थ प्रागपा॒गुद॑ग॒धरा॒गरा॑ला॒गुद॑भर्त्सथ ॥
+इहे᳓त्थ᳓ प्रा᳓ग᳓पागु᳓दगध᳓राग् अ᳓रालागु᳓दभर्त्सथ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

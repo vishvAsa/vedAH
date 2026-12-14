@@ -17,9 +17,9 @@ sacrifice.
 तत॑श्चैनम॒न्येन॒ मुखे॑न॒ प्राशी॒र्येन॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न् ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेषां॑ प्र॒ज्ञाना॑य य॒ज्ञम॑सृजत ॥
+ते᳓षां प्रज्ञा᳓नाय यज्ञ᳓म् असृजत ।
 </details>
 
 <details><summary>पदपाठः</summary>

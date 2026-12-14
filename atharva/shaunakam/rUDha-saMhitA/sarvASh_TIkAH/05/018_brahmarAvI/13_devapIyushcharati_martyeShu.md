@@ -23,10 +23,10 @@ doubtful; it is so interpreted by the comm. to AśS. ix. 5. 1;
 Among mankind the Gods' despiser moveth: he hath drunk poison, naught but bone is left him. Who wrongs the kinsman of the Gods, the Brahman, gains not the sphere to which the Fathers travelled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑वपी॒युश्च॑रति॒ मर्त्ये॑षु गरगी॒र्णो भ॑व॒त्यस्थि॑भूयान्।  
-यो ब्रा॑ह्म॒णं दे॒वब॑न्धुं हि॒नस्ति॒ न स पि॑तृ॒याण॒मप्ये॑ति लो॒कम् ॥
+देवपीयु᳓श् चरति म᳓र्त्येषु गरगीर्णो᳓ भवत्य् अ᳓स्थिभूयान् ।  
+यो᳓ ब्राह्मणं᳓ देव᳓बन्धुं हिन᳓स्ति न᳓ स᳓ पितृया᳓णम् अ᳓प्य् एति लोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

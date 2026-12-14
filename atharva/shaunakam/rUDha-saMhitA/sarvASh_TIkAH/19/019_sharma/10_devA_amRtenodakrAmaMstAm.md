@@ -17,10 +17,10 @@ etc. etc.
 Prajapati arose with Creatures. To that fort I lead you: enter it, occupy it give you protection and defence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा अ॒मृते॒नोद॑क्रामं॒स्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+देवा᳓ अमृ᳓तेनो᳓द् अक्रामंस् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

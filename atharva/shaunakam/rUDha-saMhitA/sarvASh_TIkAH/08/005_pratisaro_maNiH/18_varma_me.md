@@ -27,10 +27,10 @@ xix. 20. 4 **a, b**.
 My coat of mail is Heaven and Earth, my coat of mail is Day and Sun: A coat of mail may Indra and Agni and Dhatar grant to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्म॑ मे॒ द्यावा॑पृथि॒वी वर्माह॒र्वर्म॒ सूर्यः॑।  
-वर्म॑ म॒ इन्द्र॑श्चा॒ग्निश्च॒ वर्म॑ धा॒ता द॑धातु मे ॥
+व᳓र्म मे द्या᳓वापृथिवी᳓ व᳓र्मा᳓हर् व᳓र्म सू᳓र्यः ।  
+व᳓र्म म इ᳓न्द्रश् चाग्नि᳓श् च व᳓र्म धाता᳓ दधातु मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

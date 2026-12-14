@@ -22,10 +22,10 @@ two more pādas: *ape ’te ’to ‘psaraso gandharvā yatra vo gṛhāḥ.*
 Let Ajasringi penetrate, Ara4aki with sharpened horn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एयम॑ग॒न्नोष॑धीनां वी॒रुधां॑ वी॒र्या॑वती।  
-अ॑जशृ॒ङ्ग्य॑राट॒की ती॑क्ष्णशृ॒ङ्गी व्यृ॑षतु ॥
+ए᳓य᳓म् अगन्न् ओ᳓षधीनां वीरु᳓धाम् वीर्या᳙वती ।  
+अजशृङ्ग्य् अ᳙राटकी᳓ तीक्ष्णशृङ्गी᳓ व्यृ᳙षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

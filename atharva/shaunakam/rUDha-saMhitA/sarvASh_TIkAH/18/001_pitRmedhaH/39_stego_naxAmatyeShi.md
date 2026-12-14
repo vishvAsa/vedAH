@@ -52,10 +52,10 @@ below, under xviii. 1. 42.) Whitney's Bp. follows the RV. in giving *ví:
 O'er the broad land thou goest like a Stega: here on vast earth let breezes blow upon us, Here hath our dear Friend Varuna, united, like Agni in the wood, shot forth his splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्ते॒गो नक्षामत्ये॑षि पृथि॒वीं म॒ही नो॒ वाता॑ इ॒ह वा॑न्तु॒ भूमौ॑।  
-मि॒त्रो नो॒ अत्र॒वरु॑णो यु॒ज्यमा॑नो अ॒ग्निर्वने॒ न व्य॑सृष्ट॒ शोक॑म् ॥
+स्तेगो᳓ न᳓ क्षा᳓म् अ᳓त्य् एषि पृथिवीं᳓ मही᳓ नो वा᳓ता इह᳓ वान्तु भू᳓मौ ।  
+मित्रो᳓ नो अ᳓त्र व᳓रुणो युज᳓मानो अग्नि᳓र् व᳓ने न᳓ व्य् अ᳙सृष्ट शो᳓कम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

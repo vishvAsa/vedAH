@@ -24,10 +24,10 @@ b**: *hatas te atriṇā krimir hatas te jainadagninā.* SPP. writes in
 Like Atri I destroy you, Worms! in Kanva's, Jamadagni's way: I bray and bruise the creeping things to pieces with Agastya's* spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑त्रि॒वद्वः॑ क्रिमयो हन्मि कण्व॒वज्ज॑मदग्नि॒वत्।  
-अ॒गस्त्य॑स्य॒ ब्रह्म॑णा॒ सं पि॑नष्म्य॒हं क्रिमी॑न् ॥
+अत्रिव᳓द् वः क्रिमयो हन्मि कण्वव᳓ज् जमदग्निव᳓त् ।  
+अग᳓स्त्यस्य ब्र᳓ह्मणा सं᳓ पिनष्म्य् अहं᳓ क्रि᳓मीन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

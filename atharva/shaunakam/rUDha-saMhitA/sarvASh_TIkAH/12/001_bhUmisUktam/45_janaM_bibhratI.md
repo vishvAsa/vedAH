@@ -23,10 +23,10 @@ with the preceding: cf. note to vs. 44.⌋
 Earth, bearing folk of many a varied language with divers rites as suits their dwelling-places, Pour, like a constant cow that never faileth, a thousand streams of treasure to enrich me!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जनं॒ बिभ्र॑ती बहु॒धा विवा॑चसं॒ नाना॑धर्माणं पृथि॒वी य॑थौक॒सम्।  
-स॒हस्रं॒ धारा॒ द्रवि॑णस्य मे दुहां ध्रु॒वेव॑ धे॒नुरन॑पस्फुरन्ती ॥
+ज᳓नं बि᳓भ्रती बहुधा᳓ वि᳓वाचसं ना᳓नाधर्माणं पृथिवी᳓ यथौकस᳓म् ।  
+सह᳓स्रं धा᳓रा द्र᳓विणस्य मे दुहां ध्रुवे᳓व धेनु᳓र् अ᳓नपस्फुरन्ती ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -17,10 +17,10 @@ poison of all *yákṣmas* have I exorcised from thee.
 Let wasting malady turn to dust, become the water of disease. I have evoked the poison-taint of all Consumptions out of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आसो॑ ब॒लासो॒ भव॑तु॒ मूत्रं॑ भवत्वा॒मय॑त्।  
-यक्ष्मा॑णां॒ सर्वे॑षां वि॒षं निर॑वोचम॒हं त्वत् ॥
+आ᳓सो बला᳓सो भ᳓वतु मू᳓त्रं भवत्व् आम᳓यत् ।  
+य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓र् अवोचम् अहं᳓ त्व᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

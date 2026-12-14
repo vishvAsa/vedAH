@@ -17,9 +17,9 @@ title = "३१ तस्मान्मनुष्येभ्य उभयद
 And did he not repel, if in his spirit he said, I drive thee back, he would repel it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑न्मनु॒ष्ये᳡भ्य उभय॒द्युरुप॑ हर॒न्त्युपा॑स्य गृ॒हे ह॑रन्ति॒ य ए॒वं वेद॑ ॥
+त᳓स्मान् मनुष्ये᳙भ्य उभयद्यु᳓र् उ᳓प हरन्त्य् उ᳓पास्य गृहे᳓ हरन्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

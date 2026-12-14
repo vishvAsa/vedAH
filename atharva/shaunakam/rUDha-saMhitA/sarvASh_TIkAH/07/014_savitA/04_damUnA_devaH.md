@@ -26,10 +26,10 @@ second line, where they read *amadann enam iṣṭayaḥ*, and *ramate* for
 Savitar, God, our household friend, most precious, hath sent our fathers life and power and riches. Let him drink Soma and rejoice when worshipped. Under his law even the Wanderer travels.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दमू॑ना दे॒वः स॑वि॒ता वरे॑ण्यो॒ दध॒द्रत्नं॑ पि॒तृभ्य॒ आयूं॑षि।  
-पिबा॒त्सोमं॑ म॒मद॑देनमि॒ष्टे परि॑ज्मा चित्क्रमते अस्य॒ धर्म॑णि ॥
+द᳓मूना देवः᳓ सविता᳓ व᳓रेण्यो द᳓धद् र᳓त्नं पितृ᳓भ्य आ᳓यूंषि ।  
+पि᳓बात् सो᳓मं मम᳓दद् एनम् इष्टे᳓ प᳓रिज्मा चित् क्रमते अस्य ध᳓र्मणि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

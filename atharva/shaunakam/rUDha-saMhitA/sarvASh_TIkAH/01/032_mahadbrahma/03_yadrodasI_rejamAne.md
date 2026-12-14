@@ -25,10 +25,10 @@ as vocatives, and then supplies *dyāus*, vocative ⌊JAOS. xi. 66⌋‎, in
 What the two trembling hemispheres and ground produced and fashioned forth. This All, is ever fresh to-day, even as the currents of the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्रोद॑सी॒ रेज॑माने॒ भूमि॑श्च नि॒रत॑क्षतम्।  
-आ॒र्द्रं तद॒द्य स॑र्व॒दा स॑मु॒द्रस्ये॑व स्रो॒त्याः ॥
+य᳓द् रो᳓दसी रे᳓जमाने भू᳓मिश् च निर᳓तक्षतम् ।  
+आर्द्रं᳓ त᳓द् अद्य᳓ सर्वदा᳓ समुद्र᳓स्येव श्रोत्याः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

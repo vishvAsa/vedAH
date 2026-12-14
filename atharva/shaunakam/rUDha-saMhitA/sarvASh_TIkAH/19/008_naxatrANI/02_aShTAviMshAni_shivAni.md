@@ -30,10 +30,10 @@ see introduction to hymn 7.⌋
 Propitious, mighty, let the eight-and-twenty together deal me out my share of profit. Profit and wealth be mine, and wealth and profit! To Day and Night be adoration rendered!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ष्टाविं॒शानि॑ शि॒वानि॑ श॒ग्मानि॑ स॒ह योगं॑ भजन्तु मे।  
-योगं॒ प्र प॑द्ये॒ क्षेमं॑ च॒ क्षेमं॒ प्र प॑द्ये॒ योगं॑ च॒ नमो॑ऽहोरा॒त्राभ्या॑मस्तु ॥
+अष्टाविंशा᳓नि शिवा᳓नि शग्मा᳓नि सह᳓ यो᳓गं भजन्तु मे ।  
+यो᳓गं प्र᳓ पद्ये क्षे᳓मं च क्षे᳓मं प्र᳓ पद्ये यो᳓गं च न᳓मो ऽहोरात्रा᳓भ्याम् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

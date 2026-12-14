@@ -20,9 +20,9 @@ syllables, we must resolve *ca ápare* (or else *camasá-adh-*).
 When the attendants with vessels in their hands, foremost and hindmost, come in, they are just the priests who manage the Soma cups.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प॑रिवे॒ष्टारः॒ पात्र॑हस्ताः॒ पूर्वे॒ चाप॑रे च प्र॒पद्य॑न्ते चम॒साध्व॑र्यव ए॒व ते ॥
+य᳓त् परिवेष्टा᳓रः पा᳓त्रहस्ताः पू᳓र्वे चा᳓परे च प्रप᳓द्यन्ते चमसा᳓ध्वर्यव एव᳓ ते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,10 +21,10 @@ pleasure in the *navarātra* ceremony.
 Vaisvanara's image is the sky above us, so far as Agni forced both spheres asunder. Thence from that region as the sixth come praise-songs, and every sixth day hence again go upward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रस्य॑ प्रति॒मोपरि॒ द्यौर्याव॒द्रोद॑सी विबबा॒धे अ॒ग्निः।  
-ततः॑ ष॒ष्ठादामुतो॑ यन्ति॒ स्तोमा॒ उदि॒तो य॑न्त्य॒भि ष॒ष्ठमह्नः॑ ॥
+वैश्वानर᳓स्य प्रतिमो᳓प᳓रि द्यौ᳓र् या᳓वद् रो᳓दसी विबबाधे᳓ अग्निः᳓ ।  
+त᳓तः षष्ठा᳓द् आ᳓मु᳓तो यन्ति स्तो᳓मा उ᳓द् इतो᳓ यन्त्य् अभि᳓ षष्ठ᳓म् अ᳓ह्नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

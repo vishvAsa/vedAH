@@ -32,12 +32,12 @@ have it.
 Born thrice from the Adityas, thrice from Bhrigus, thrice from Angiras' sons, born from the Visve Devas thrice, Healer of every malady, that Kushtha stands by Soma's side. Banish thou all Consumption, drive all sorceresses far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिः शाम्बु॑भ्यो॒ अङ्गि॑रेभ्य॒स्त्रिरा॑दि॒त्येभ्य॒स्परि॑।  
-त्रिर्जा॒तो वि॒श्वदे॑वेभ्यः।  
-स कुष्ठो॑ वि॒श्वभे॑षजः सा॒कं सोमे॑न तिष्ठति।  
-त॒क्मानं॒ सर्वं॑ नाशय॒ सर्वा॑श्च यातुधा॒न्यः᳡ ॥
+त्रिः᳓ शा᳓म्बुभ्यो अ᳓ङ्गिरेभ्यस् त्रि᳓र् आदित्ये᳓भ्यस् प᳓रि ।  
+त्रि᳓र् जतो᳓ विश्व᳓देवेभ्यः ।  
+स᳓ कु᳓ष्ठो विश्व᳓भेषजः साकं᳓ सो᳓मेन तिष्ठति ।  
+तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

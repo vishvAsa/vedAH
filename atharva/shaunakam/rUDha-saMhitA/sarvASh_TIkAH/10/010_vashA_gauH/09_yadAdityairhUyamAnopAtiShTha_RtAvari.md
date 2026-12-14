@@ -20,10 +20,10 @@ resolution (*pā́-tṛ-ān*) as vs. 8.
 When, Holy One, thou camest nigh invited by the Adityas' call, Indra gave thee to drink, O cow, a thousand bowls of Soma juice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑दि॒त्यैर्हू॒यमा॑नो॒पाति॑ष्ठ ऋतावरि।  
-इन्द्रः॑ स॒हस्रं॒ पात्रा॒न्त्सोमं॑ त्वापाययद्वशे ॥
+य᳓द् आदित्यै᳓र् हूय᳓मानोपा᳓तिष्ठ ऋतवरि ।  
+इ᳓न्द्रः सह᳓स्रं पा᳓त्रान्त् सो᳓मं त्वापाययद् वशे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -28,10 +28,10 @@ regards both meter and sense; perhaps it has blundered in here out of
 Fix on the skin these two joined press-stones, duly rending the fibres for the sacrificer. Strike down and slay those who assail this woman, and elevating raise on high her offspring.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तौ ग्रावा॑णौ स॒युजा॑ युङ्ग्धि॒ चर्म॑णि॒ निर्भि॑न्ध्यं॒शून्यज॑मानाय सा॒धु।  
-अ॒व॒घ्न॒ती नि ज॑हि॒ य इ॒मां पृ॑त॒न्यव॑ ऊ॒र्ध्वं प्र॒जामु॑द्भर॒न्त्युदू॑ह ॥
+एतौ᳓ ग्रा᳓वाणौ सयु᳓जा युङ्ग्धि च᳓र्मणि नि᳓र्बिन्ध्य् अंशू᳓न् य᳓जमानाय साधु᳓ ।  
+नि᳓र् अवघ्नती᳓ नि᳓ जहि य᳓ इमां᳓ पृतन्य᳓व ऊर्ध्वं᳓ प्रजा᳓म् उद्भरन्त्य् उ᳓द् ऊह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

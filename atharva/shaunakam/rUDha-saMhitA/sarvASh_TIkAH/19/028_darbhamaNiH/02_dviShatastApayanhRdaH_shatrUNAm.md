@@ -39,10 +39,10 @@ and 3 **d**, Ppp. combines to suit the meter, *gharme ’va, indrāi ’va*.
 Burning the spirit of the foe, vexing the heart of enemies. Darbha, on every side, like heat, inflame all evil-hearted men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वि॑ष॒तस्ता॒पय॑न्हृ॒दः शत्रू॑णां ता॒पय॒न्मनः॑।  
-दु॒र्हार्दः॒ सर्वां॒स्त्वं द॑र्भ घ॒र्म इ॑वा॒भीन्त्सं॑ता॒पय॑न् ॥
+द्विषत᳓स् ताप᳓यन् हृदः᳓ श᳓त्रूणां ताप᳓यन् म᳓नः ।  
+दुर्हा᳓र्दः स᳓र्वांस् त्वं᳓ दर्भ घर्म᳓ इवाभी᳓न्त् संताप᳓यन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ restraining: cf. vss. 7, 8, 9 and note to iii. 11. 8.⌋
 Air was the net; the poles thereof were the great quarters of the sky: Sakra therewith enveloped and cast on the ground the Dasyus' host.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षं॒ जाल॑मासीज्जालद॒ण्डा दिशो॑ म॒हीः।  
-तेना॑भि॒धाय॒ दस्यू॑नां श॒क्रः सेना॒मपा॑वपत् ॥
+अन्त᳓रिक्षं जा᳓लम् आसीज् जालदण्डा᳓ दि᳓शो महीः᳓ ।  
+ते᳓नाभिधा᳓य द᳓स्यूनां शक्रः᳓ से᳓नाम् अ᳓पावपत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

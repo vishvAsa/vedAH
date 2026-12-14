@@ -16,9 +16,9 @@ title = "६२ वृश्च प्र"
 Rend, rend to bits, rend through and through, scorch and con- sume and burn to dust,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृ॒श्च प्र वृ॑श्च॒ सं वृ॑श्च॒ दह॒ प्र द॑ह॒ सं द॑ह ॥
+वृश्च᳓ प्र᳓ वृश्च सं᳓ वृश्च द᳓ह प्र᳓ दह सं᳓ दह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

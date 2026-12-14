@@ -30,10 +30,10 @@ not in natural sequence with the verses that precede and follow.
 Hither these Dames have come in radiant beauty. Arise and seize= upon thy strength, O woman. To thee hath sacrifice come: take the pitcher, blest with a good lord, children, children's children.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एमा अ॑गुर्यो॒षितः॒ शुम्भ॑माना॒ उत्ति॑ष्ठ नारि त॒वसं॑ रभस्व।  
-सु॒पत्नी॒ पत्या॑ प्र॒जया॑ प्र॒जाव॒त्या त्वा॑गन्य॒ज्ञः प्रति॑ कु॒म्भं गृ॑भाय ॥
+ए᳓मा᳓ अगुर् योषि᳓तः शु᳓म्भमाना उ᳓त् तिष्ठ नारि तव᳓सं रभस्व ।  
+सुप᳓त्नी प᳓त्या प्रज᳓या प्रजा᳓वत्य् आ᳓ त्वागन् यज्ञः᳓ प्र᳓ति कुम्भं᳓ गृभाय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

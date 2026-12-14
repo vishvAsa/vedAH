@@ -23,10 +23,10 @@ really mixed *triṣṭubh* and *jagatī*; ⌊**a** is *jagatī* only by count;
 She hath become, Faith's daughter, sprung from Fervour, the sister of the world-creating Rishis; As such, O Girdle, give us thought and wisdom, give us religious zeal and mental vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्र॒द्धाया॑ दुहि॒ता तप॒सोऽधि॑ जा॒ता स्वसा॒ ऋषी॑णां भूत॒कृतां॑ ब॒भूव॑।  
-सा नो॑ मेखले म॒तिमा धे॑हि मे॒धामथो॑ नो धेहि॒ तप॑ इन्द्रि॒यं च॑ ॥
+श्रद्धा᳓या दुहिता᳓ त᳓पसो᳓ ऽधि जाता᳓ स्व᳓सा ऋ᳓षीणां भूतकृ᳓तां बभू᳓व ।  
+सा᳓ नो मेखले मति᳓म् आ᳓ धेहि मेधा᳓म् अ᳓थो नो धेहि त᳓प इन्द्रियं᳓ च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -16,10 +16,10 @@ title = "४० ब्रह्माभ्यावर्ते तन्मे
 I turn me unto Prayer. May that, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्मा॒भ्याव॑र्ते।  
-तन्मे॒ द्रवि॑णं यच्छन्तु॒ तन्मे॑ ब्राह्मणवर्च॒सम् ॥
+ब्र᳓ह्माभ्या᳓वर्ते ।  
+त᳓न् मे द्र᳓विणं यछन्तु त᳓न् मे ब्राह्मणवर्चस᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ oṣadhir apak-;* and *apā sarasvatī jyeṣṭhaṁ trāy-*.
 Let purchased Plants of mightier power, Plants that are praised for excellence. Here in this village safely keep cattle and horses, man and beast.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपक्री॒ताः सही॑यसीर्वी॒रुधो॒ या अ॒भिष्टु॑ताः।  
-त्राय॑न्ताम॒स्मिन्ग्रामे॒ गामश्वं॒ पुरु॑षं प॒शुम् ॥
+अपक्रीताः᳓ स᳓हीयसीर् वीरु᳓धो या᳓ अभि᳓ष्टुताः ।  
+त्रा᳓यन्ताम् अस्मि᳓न् ग्रा᳓मे गा᳓म् अ᳓श्वं पु᳓रुषं पशु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

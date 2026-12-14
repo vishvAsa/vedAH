@@ -18,9 +18,9 @@ Ppp. adds after this verse *yat khātam āharanti puroḍāśā eva te*.
 The libation which they bring; the sacrificial victim dedicated to Agni and Soma which is tied to the post, that, verily, is this man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्तर्प॑णमा॒हर॑न्ति॒ य ए॒वाग्नी॑षो॒मीयः॑ प॒शुर्ब॒ध्यते॒ स ए॒व सः ॥
+य᳓त् त᳓र्पणम् आह᳓रन्ति य᳓ एवा᳓ग्नीषोमी᳓यः पशु᳓र् बध्य᳓ते स᳓ एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

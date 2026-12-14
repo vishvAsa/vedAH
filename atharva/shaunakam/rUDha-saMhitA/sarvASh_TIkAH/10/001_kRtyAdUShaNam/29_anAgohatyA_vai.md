@@ -27,10 +27,10 @@ very badly defined by the Anukr. Ppp. reads in **a** *-hatyam* and
 The slaughter of an innocent, O Kritya, is an awful deed. Slay not cow, horse, or man of ours. In whatsoever place thou art concealed we rouse thee up there- from: become thou lighter than a leaf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नागोह॒त्या वै भी॒मा कृ॑त्ये॒ मा नो॒ गामश्वं॒ पुरु॑षं वधीः।  
-यत्र॑य॒त्रासि॒ निहि॑ता॒ तत॒स्त्वोत्था॑पयामसि प॒र्णाल्लघी॑यसी भव ॥
+अनागोहत्या᳓ वै᳓ भीमा᳓ कृत्ये मा᳓ नो गा᳓म् अ᳓श्वं पु᳓रुषं वधीः ।  
+य᳓त्रयत्रा᳓सि नि᳓हिता त᳓तस् त्वो᳓त् थापयामसि पर्णा᳓ल् ल᳓घीयसी भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

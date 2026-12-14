@@ -16,9 +16,9 @@ title = "२१ तेषामासन्नानामतिथिरात�
 As the guest of the seated company he himself offers up sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेषा॒मास॑न्नाना॒मति॑थिरा॒त्मञ्जु॑होति ॥
+ते᳓षाम् आ᳓सन्नानाम् अ᳓तिथिर् आत्म᳓न् जुहोति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

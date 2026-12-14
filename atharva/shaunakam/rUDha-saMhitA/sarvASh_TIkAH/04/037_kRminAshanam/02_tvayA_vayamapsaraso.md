@@ -23,10 +23,10 @@ instead of *-mahe*.
 With thee we scare and drive away Gandharvas and Apsarases. O Ajasringi, chase the fiends. Cause all to vanish with thy smell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वया॑ व॒यम॑प्स॒रसो॑ गन्ध॒र्वांश्चा॑तयामहे।  
-अज॑शृ॒ङ्ग्यज॒ रक्षः॒ सर्वा॑न् ग॒न्धेन॑ नाशय ॥
+त्व᳓या वय᳓म् अप्सर᳓सो गन्धर्वां᳓स् चातयामहे ।  
+अ᳓जशृङ्ग्य् अ᳓ज र᳓क्षः स᳓र्वान् गन्धे᳓न नाशय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

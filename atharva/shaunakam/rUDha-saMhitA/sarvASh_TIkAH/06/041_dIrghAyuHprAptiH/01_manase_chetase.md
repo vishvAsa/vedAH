@@ -20,10 +20,10 @@ to i. 1. 1, W. took *śruta* here as 'sense of hearing.'⌋
 For mind, for intellect, for thought, for purpose, for intelligence,. For sense, for hearing, and for sight, let us adore with sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन॑से॒ चेत॑से धि॒य आकू॑तय उ॒त चित्त॑ये।  
-म॒त्यै श्रु॒ताय॒ चक्ष॑से वि॒धेम॑ ह॒विषा॑ व॒यम् ॥
+म᳓नसे चे᳓तसे धिय᳓ आ᳓कूतय उत᳓ चि᳓त्तये ।  
+मत्यै᳓ श्रुता᳓य च᳓क्षसे विधे᳓म हवि᳓षा वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

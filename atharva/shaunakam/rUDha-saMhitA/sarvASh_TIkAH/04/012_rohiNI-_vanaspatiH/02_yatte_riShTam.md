@@ -26,10 +26,10 @@ which seems acceptable.
 Whatever bone of thine within thy body hath been wrenched or cracked, May Dhatar set it properly and join together limb by limb.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ रि॒ष्टं यत्ते॑ द्यु॒त्तमस्ति॒ पेष्ट्रं॑ त आ॒त्मनि॑।  
-धा॒ता तद्भ॒द्रया॒ पुनः॒ सं द॑ध॒त्परु॑षा॒ परुः॑ ॥
+य᳓त् ते रिष्टं᳓ य᳓त् ते द्युत्त᳓म् अ᳓स्ति पे᳓ष्ट्रं त आत्म᳓नि ।  
+धाता᳓ त᳓द् भद्र᳓या पु᳓नः सं᳓ दधत् प᳓रुषा प᳓रुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

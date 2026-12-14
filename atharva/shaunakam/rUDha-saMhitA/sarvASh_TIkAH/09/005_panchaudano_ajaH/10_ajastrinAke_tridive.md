@@ -23,10 +23,10 @@ spite of its irregularity, is by the Anukr. reckoned simply a *jagatī*
 The Goat Panchaudana, given to a Brahman, sets the bestower on the pitch of heaven, In the third vault, third sky, third ridge. One only Cow omni- form art thou, that yields all wishes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒जस्त्रि॑ना॒के त्रि॑दि॒वे त्रि॑पृ॒ष्ठे नाक॑स्य पृ॒ष्ठे द॑दि॒वांसं॑ दधाति।  
-पञ्चौ॑दनो ब्र॒ह्मणे॑ दी॒यमा॑नो वि॒श्वरू॑पा धे॒नुः का॑म॒दुघा॒स्येका॑ ॥
+अज᳓स् त्रिनाके᳓ त्रिदिवे᳓ त्रिपृष्ठे᳓ ना᳓कस्य पृष्ठे᳓ ददिवां᳓सं दधाति ।  
+प᳓ञ्चौदनो ब्रह्म᳓णे दीय᳓मानो विश्व᳓रूपा धेनुः᳓ कामदु᳓घास्य् ए᳓का ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -19,10 +19,10 @@ adhādadhi*.⌋
 Who put together both his arms and said, Let him show manly strength? Who and what God was he who set the shoulderblades upon the trunk?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्य बा॒हू सम॑भरद्वी॒र्यं᳡ करवा॒दिति॑।  
-अंसौ॒ को अ॑स्य॒ तद्दे॒वः कुसि॑न्धे॒ अध्या द॑धौ ॥
+को᳓ अस्य बाहू᳓ स᳓म् अभरद् वीर्यां᳙ करवाद् इ᳓ति ।  
+अं᳓सौ को᳓ अस्य त᳓द् देवः᳓ कु᳓सिन्धे अ᳓ध्य् आ᳓ दधौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

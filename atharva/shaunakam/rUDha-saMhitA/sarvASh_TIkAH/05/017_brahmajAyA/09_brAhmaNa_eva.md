@@ -21,10 +21,10 @@ are to syllabize *bṛ-āh-*, which is very harsh). Ppp. combines *brāhmaṇe
 Not Vaisya, not Rajanya, no, the Brahman is indeed her lord: This Surya in his course proclaims to the Five Races of man- kind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒ण ए॒व पति॒र्न रा॑ज॒न्यो॒३॒॑ न वैश्यः॑।  
-तत्सूर्यः॑ प्रब्रु॒वन्ने॑ति प॒ञ्चभ्यो॑ मान॒वेभ्यः॑ ॥
+ब्राह्मण᳓ एव᳓ प᳓तिर् न᳓ राजन्यो᳙३ न᳓ वै᳓श्यः ।  
+त᳓त् सू᳓र्यः प्रब्रुव᳓न्न् एति पञ्च᳓भ्यो मानवे᳓भ्यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

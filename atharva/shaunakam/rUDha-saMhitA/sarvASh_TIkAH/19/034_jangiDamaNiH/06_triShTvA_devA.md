@@ -22,10 +22,10 @@ gives *niṣ ṭvā*. The comm. reads *tiṣṭhantam* in **b** instead of
 Three times the Gods engendered thee fixt on the surface of the earth; The Brahmans of the olden time knew that thy name was Angiras;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिष्ट्वा॑ दे॒वा अ॑जनय॒न्निष्ठि॑तं॒ भूम्या॒मधि॑।  
-तमु॒ त्वाङ्गि॑रा॒ इति॑ ब्राह्म॒णाः पू॒र्व्या वि॑दुः ॥
+त्रि᳓ष् ट्वा देवा᳓ अजनयन् नि᳓ष्ठितं भू᳓म्याम् अ᳓धि ।  
+त᳓म् उ त्वा᳓ङ्गिरा इ᳓ति ब्राह्मणाः᳓ पूर्व्या᳓ विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

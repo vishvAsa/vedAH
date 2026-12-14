@@ -18,10 +18,10 @@ come upon the sun with heaven-and-earth.
 Let those who vex me from the western quarter, sinners, praise Surya linked with Earth and Heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्यं॒ ते द्यावा॑पृथि॒वीव॑न्तमृच्छन्तु।  
-ये मा॑ऽघा॒यव॑ प्र॒तीच्याः॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+सू᳓र्यं ते᳓ द्या᳓वापृथिवी᳓वन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓व प्रती᳓च्याः दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

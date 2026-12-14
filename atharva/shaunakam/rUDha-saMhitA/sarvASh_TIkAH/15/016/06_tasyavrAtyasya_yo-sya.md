@@ -16,10 +16,10 @@ title = "०६ तस्यव्रात्यस्य योऽस्य"
 His sixth downward breath is Sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ ष॒ष्ठो᳡ऽपा॒नः स य॒ज्ञः ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य षष्टो᳓ ऽपानः᳓ स᳓ यज्ञः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

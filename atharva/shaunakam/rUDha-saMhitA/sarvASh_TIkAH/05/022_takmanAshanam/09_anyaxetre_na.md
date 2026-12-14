@@ -23,10 +23,10 @@ instead *sahasrākṣo ‘martyaḥ;* in **d** it reads *bahlikaṁ*.
 In a strange land thou joyest not; subdued, thou wilt be kind to us. Fever is eager to depart, and to the Bahlikas will go,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न्यक्षे॒त्रे न र॑मसे व॒शी सन्मृ॑डयासि नः।  
-अभू॑दु॒ प्रार्थ॑स्त॒क्मा स ग॑मिष्यति॒ बल्हि॑कान् ॥
+अन्यक्षेत्रे᳓ न᳓ रमसे वशी᳓ स᳓न् मृडयासि नः ।  
+अ᳓भूद् उ प्रा᳓र्थस् तक्मा᳓ स᳓ गमिष्यति ब᳓ल्हिकान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

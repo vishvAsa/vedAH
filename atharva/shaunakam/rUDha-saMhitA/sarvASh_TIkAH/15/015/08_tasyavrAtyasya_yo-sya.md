@@ -16,10 +16,10 @@ title = "०८ तस्यव्रात्यस्य योऽस्य"
 His sixth vital breath, called Dear, are these domestic animals.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य।  
-यो᳡ऽस्य॑ ष॒ष्ठः प्रा॒णः प्रि॒यो नाम॒ त इ॒मे प॒शवः॑ ॥
+त᳓स्य व्रा᳓त्यस्य ।  
+यो᳓ ऽस्य षष्ठः᳓ प्राणः᳓ प्रियो᳓ ना᳓म त᳓ इमे᳓ पश᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

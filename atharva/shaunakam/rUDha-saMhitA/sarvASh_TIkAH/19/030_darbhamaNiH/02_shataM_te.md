@@ -23,10 +23,10 @@ and by the comm.
 Darbha, thou hast a hundred shields, thou hast a thousand. manly powers. All Gods have given thee to him to bear thee till extreme old age.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं ते॑ दर्भ॒ वर्मा॑णि स॒हस्रं॑ वी॒र्या᳡णि ते।  
-तम॒स्मै विश्वे॒ त्वां दे॑वा ज॒रसे॒ भर्त॒वा अ॑दुः ॥
+शतं᳓ ते दर्भ व᳓र्माणि सह᳓स्रं वीर्या᳙णि ते ।  
+त᳓म् अस्मै᳓ वि᳓श्वे त्वां᳓ देवा जर᳓से भ᳓र्तवा᳓ अदुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

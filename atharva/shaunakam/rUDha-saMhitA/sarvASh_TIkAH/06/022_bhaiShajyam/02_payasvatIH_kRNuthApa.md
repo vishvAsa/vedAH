@@ -23,10 +23,10 @@ better). Ppp. further reads *yamās* for *śivās*, and *ejati* for *-thā*;
 Ye make floods rich in milk, make plants propitious, what time ye stir, O golden-breasted Maruts! Pour down your showers of vigorous strength and favour there where ye sprinkle mead, O Maruts, heroes!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पय॑स्वतीः कृणुथा॒प ओष॑धीः शि॒वा यदेज॑था मरुतो रुक्मवक्षसः।  
-ऊर्जं॑ च॒ तत्र॑ सुम॒तिं च॑ पिन्वत॒ यत्रा॑ नरो मरुतः सि॒ञ्चथा॒ मधु॑ ॥
+प᳓यस्वतीः कृणुथाप᳓ ओ᳓षधीः शिवा᳓ य᳓द् ए᳓जथा मरुतो रुक्मवक्षसः ।  
+ऊ᳓र्जं च त᳓त्र सुमतिं᳓ च पिन्वत य᳓त्रा नरो मरुतः सिञ्च᳓था म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

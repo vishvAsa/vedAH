@@ -21,9 +21,9 @@ them; ours makes the necessary emendation to *bhávati*. We might expect
 मु॒ख॒तस्ते॑ प्र॒जा म॑रिष्य॒तीत्ये॑नमाह ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒दुष॑ उपद्र॒ष्टा भव॑ति प्रा॒णं रु॑णद्धि ॥
+स᳓ य᳓ एवं᳓ विदु᳓ष उपद्रष्टा᳓ भ᳓वति प्राणं᳓ रुणद्धि ।
 </details>
 
 <details><summary>पदपाठः</summary>

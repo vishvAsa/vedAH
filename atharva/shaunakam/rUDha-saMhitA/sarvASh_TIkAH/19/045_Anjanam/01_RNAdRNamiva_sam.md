@@ -32,10 +32,10 @@ ends **d** with *āñjanam*.
 As debt from debt repay and send sorcery to the sorcerer's house. Split, Salve! the cruel villain's ribs whose evil eye bewitches us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒णादृ॒णमि॑व॒ सं न॑यन् कृ॒त्यां कृ॑त्या॒कृतो॑ गृ॒हम्।  
-चक्षु॑र्मन्त्रस्य दु॒र्हार्दः॑ पृ॒ष्टीरपि॑ शृणाञ्जन ॥
+ऋणा᳓द् ऋण᳓म् इव सं᳓ नय कृत्यां᳓ कृत्याकृ᳓तो गृह᳓म् ।  
+च᳓क्षुर्मन्त्रस्य दुर्हा᳓र्दः पृष्टी᳓र् अ᳓पि शृणाञ्जन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -24,10 +24,10 @@ under that name later. The second half-verse was found above as 2. 32
 Men versed in sacred knowledge know that living Being that abides. In the nine-portalled Lotus Flower, enclosed with triple bands and bonds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒ण्डरी॑कं॒ नव॑द्वारं त्रि॒भिर्गु॒णेभि॒रावृ॑तम्।  
-तस्मि॒न्यद्य॒क्षमा॑त्म॒न्वत्तद्वै ब्र॑ह्म॒विदो॑ विदुः ॥
+पुण्ड᳓रीकं न᳓वद्वारं त्रिभि᳓र् गुणे᳓भिर् आ᳓वृतम् ।  
+त᳓स्मिन् य᳓द् यक्ष᳓म् आत्मन्व᳓त् त᳓द् वै᳓ ब्रह्मवि᳓दो विदुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

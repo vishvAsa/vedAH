@@ -26,9 +26,9 @@ these are supported, *pro tanto*, by nine others that read *-ścè*.⌋
 Brihat and Rathantara were the two long boards, Yajnayajniya and Vamadevya the two cross-boards.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हच्च॑ रथंत॒रंचा॑नू॒च्ये॒३॒॑ आस्तां॑ यज्ञाय॒ज्ञियं॑ च वामदे॒व्यं च॑ तिर॒श्च्ये᳡ ॥
+बृह᳓च् च रथंतरं᳓ चानूच्ये᳙३ आ᳓स्तां यज्ञायज्ञि᳓यं च वामदेव्यं᳓ च तिरश्च्ये᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,9 +20,9 @@ bṛhatī*), without heeding the fact that each contains a *triṣṭubh* pāda.
 May Savitar the God--All hail!--foreknowing, chief in this sacrifice, employ them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒नक्तु॑ दे॒वः स॑वि॒ता प्र॑जा॒नन्न॒स्मिन्य॒ज्ञे म॑हि॒षः स्वाहा॑ ॥
+युन᳓क्तु देवः᳓ सविता᳓ प्रजान᳓न्न् अस्मि᳓न् यज्ञे᳓ महिषः᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

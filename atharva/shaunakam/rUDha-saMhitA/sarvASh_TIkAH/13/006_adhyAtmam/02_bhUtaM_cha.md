@@ -21,9 +21,9 @@ evidently called for.
 भू॒तं च॒ भव्यं॑ च श्र॒द्धा च॒ रुचि॑श्च स्व॒र्गश्च॑ स्व॒धा च॑। य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥२३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भू॒तं च॒ भव्यं॑ च श्र॒द्धा च॒ रुचि॑श्च स्व॒र्गश्च॑ स्व॒धा च॑ ॥
+भूतं᳓ च भ᳓व्यं च श्रद्धा᳓ च रु᳓चिश् च स्वर्ग᳓श् च स्वधा᳓ च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

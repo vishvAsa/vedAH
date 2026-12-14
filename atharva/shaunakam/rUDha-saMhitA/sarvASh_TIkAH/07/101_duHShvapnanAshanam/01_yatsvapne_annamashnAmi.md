@@ -25,10 +25,10 @@ of *me* in **c**.
 The food that in a dream I eat is not perceived at early morn. May all that food be blest to me because it is not seen by day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्स्वप्ने॒ अन्न॑म॒श्नामि॒ न प्रा॒तर॑धिग॒म्यते॑।  
-सर्वं॒ तद॑स्तु मे शि॒वं न॒हि तद्दृ॒ष्यते॒ दिवा॑ ॥
+य᳓त् स्व᳓प्ने अ᳓न्नम् अश्ना᳓मि न᳓ प्रात᳓र् अधिगम्य᳓ते ।  
+स᳓र्वं त᳓द् अस्तु मे शिवं᳓ नहि᳓ त᳓द् दृष्य᳓ते दि᳓वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

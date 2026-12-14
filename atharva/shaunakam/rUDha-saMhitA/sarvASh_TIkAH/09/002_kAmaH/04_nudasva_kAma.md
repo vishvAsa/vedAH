@@ -23,10 +23,10 @@ a branch.
 Drive them away, drive them afar, O Kama; indigence fall on those who are my foemen! When they have been cast down to deepest darkness, consume their dwellings with thy fire, O Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नु॒दस्व॑ काम॒ प्र णु॑दस्व का॒माव॑र्तिं यन्तु॒ मम॒ ये स॒पत्नाः॑।  
-तेषां॑ नु॒त्ताना॑मध॒मा तमां॒स्यग्ने॒ वास्तू॑नि॒ निर्द॑ह॒ त्वम् ॥
+नुद᳓स्व काम प्र᳓ णुदस्व कामा᳓वर्तिं यन्तु म᳓म ये᳓ सप᳓त्नाः ।  
+ते᳓षां नुत्ता᳓नाम् अधमा᳓ त᳓मांस्य् अ᳓ग्ने वा᳓स्तूनि नि᳓र् दह त्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

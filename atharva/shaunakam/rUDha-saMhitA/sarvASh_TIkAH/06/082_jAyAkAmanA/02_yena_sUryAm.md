@@ -20,10 +20,10 @@ In **b**, *aśvíno ”hátus* is perhaps better to be taken apart to
 Thus Bhaga spake to me: Let him bring thee a consort by the path. Whereon the Asvins brought the bride Surya the child of Savitar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ सू॒र्यां सा॑वि॒त्रीम॒श्विनो॒हतुः॑ प॒था।  
-तेन॒ माम॑ब्रवी॒द्भगो॑ जा॒यामा व॑हता॒दिति॑ ॥
+ये᳓न सूर्यां᳓ सावित्री᳓म् अश्वि᳓नोह᳓तुः पथा᳓ ।  
+ते᳓न मा᳓म् अब्रवीद् भ᳓गो जया᳓म् आ᳓ वहताद् इ᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

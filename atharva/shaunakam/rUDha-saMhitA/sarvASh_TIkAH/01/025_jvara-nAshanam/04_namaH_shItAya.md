@@ -21,10 +21,10 @@ rhythmical fevers—tertian, quartan, etc., see Grohmann, l.c., 387, 3S8.⌋
 I offer homage to the chilly Fever, to his fierce burning glow I offer homage. Be adoration paid to Fever coming each other day, the third, of two days running.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमः॑ शी॒ताय॑ त॒क्मने॒ नमो॑ रू॒राय॑ शो॒चिषे॑ कृणोमि।  
-यो अ॑न्ये॒द्युरु॑भय॒द्युर॒भ्येति॒ तृती॑यकाय॒ नमो॑ अस्तु त॒क्मने॑ ॥
+न᳓मः शीता᳓य तक्म᳓ने न᳓मो रूरा᳓य शोचि᳓षे कृणोमि ।  
+यो᳓ अन्येद्यु᳓र् उभयद्यु᳓र् अभ्ये᳓ति तृ᳓तीयकाय न᳓मो अस्तु तक्म᳓ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

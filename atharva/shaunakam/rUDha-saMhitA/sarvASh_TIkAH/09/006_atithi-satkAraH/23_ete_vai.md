@@ -20,9 +20,9 @@ a slip of Roth's pen for *cartvijas*⌋.
 Now these guests, as priests beloved or not beloved, bring one to the world of Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ते वै प्रि॒याश्चाप्रि॑याश्च॒र्त्विजः॑ स्व॒र्गं लो॒कं ग॑मयन्ति॒ यदति॑थयः ॥
+एते᳓ वै᳓ प्रिया᳓श् चा᳓प्रियाश् च र्त्वि᳓जः स्वर्गं᳓ लोकं᳓ गमयन्ति य᳓द् अ᳓तिथयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

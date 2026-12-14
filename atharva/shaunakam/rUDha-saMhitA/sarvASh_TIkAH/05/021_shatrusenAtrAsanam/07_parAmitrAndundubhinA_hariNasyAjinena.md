@@ -17,10 +17,10 @@ of the gazelle—\[the gods\] who are masters of the host.
 May all the deities whose might controls the fortune of the fray Frighten away our enemies with Drum and skin of antelope.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॒मित्रा॑न्दुन्दु॒भिना॑ हरि॒णस्या॒जिने॑न च।  
-सर्वे॑ दे॒वा अ॑तित्रस॒न्ये सं॑ग्रा॒मस्येश॑ते ॥
+प᳓रामि᳓त्रान् दुन्दुभि᳓ना हरिण᳓स्याजि᳓नेन च ।  
+स᳓र्वे देवा᳓ अतित्रसन् ये᳓ संग्राम᳓स्ये᳓षते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

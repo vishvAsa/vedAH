@@ -20,11 +20,11 @@ should be, of course, *-trè*.
 To the northern region, to Soma the Regent, to Svaja the Protec- tor, to Thunderbolt the Archer, we present, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदी॑च्यै त्वा दि॒शे सोमा॒याधि॑पतये स्व॒जाय॑ रक्षि॒त्रेऽशन्या॒ इषु॑मत्यै।  
-ए॒तं परि॑ दद्म॒स्तं नो॑ गोपाय॒तास्माक॒मैतोः॑।  
-दि॒ष्टं नो॒ अत्र॑ ज॒रसे॒ नि ने॑षज्ज॒रा मृ॒त्यवे॒ परि॑ णो ददा॒त्वथ॑ प॒क्वेन॑ स॒ह सं भ॑वेम ॥
+उ᳓दीच्यै त्वा दिशे᳓ सो᳓माया᳓धिपतये स्वजा᳓य रक्षित्रे᳓ ऽश᳓न्या इ᳓षुमत्यै ।  
+एतं᳓ प᳓रि दद्मस् तं᳓ नो गोपायता᳓स्मा᳓कम् ऐ᳓तोः ।  
+दिष्टं᳓ नो अ᳓त्र जर᳓से नि᳓ नेषज् जरा᳓ मृत्य᳓वे प᳓रि णो ददात्व् अ᳓थ पक्वे᳓न सह᳓ सं᳓ भवेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

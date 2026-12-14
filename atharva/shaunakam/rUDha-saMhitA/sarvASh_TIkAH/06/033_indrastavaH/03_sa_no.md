@@ -25,10 +25,10 @@ be noted in the Anukr. ⌊śśS. omits **a** at the end.⌋
 May he bestow on us that wealth, far-spreading, bright with yellow hue. Indra is mightiest Lord among the folk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स नो॑ ददातु॒ तां र॒यिमु॒रुं पि॒शङ्ग॑संदृशम्।  
-इन्द्रः॒ पति॑स्तु॒विष्ट॑मो॒ जने॒ष्वा ॥
+स᳓ नो ददातु तां᳓ रयि᳓म् उरुं᳓ पिश᳓ङ्गसंदृशम् ।  
+इ᳓न्द्रः प᳓तिस् तुवि᳓ष्टमो ज᳓नेष्व् आ᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

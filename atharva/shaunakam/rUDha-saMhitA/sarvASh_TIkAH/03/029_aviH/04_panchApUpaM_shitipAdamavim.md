@@ -21,10 +21,10 @@ somalokākhye sthāne.*
 He who bestows a white-hooved ram, adequate to the place he holds. Offered with five cakes, lives on that, unwasting, in the Fathers' world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्चा॑पूपं शिति॒पाद॒मविं॑ लो॒केन॒ संमि॑तम्।  
-प्र॑दा॒तोप॑ जीवति पितॄ॒णां लो॒केऽक्षि॑तम् ॥
+प᳓ञ्चापूपं शितिपा᳓दम् अ᳓विं लोके᳓न सं᳓मितम् ।  
+प्रदातो᳓प जीवति पितॄणां᳓ लोके᳓ ऽक्षितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,10 @@ vs. is misprinted.⌋
 He whosoever knows the seven exhaustless pourings of the Ox, Wins himself offspring and the world: the great Seven Rishis know this well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वेदा॑न॒डुहो॒ दोहा॑न्स॒प्तानु॑पदस्वतः।  
-प्र॒जां च॑ लो॒कं चा॑प्नोति॒ तथा॑ सप्तऋ॒षयो॑ विदुः ॥
+यो᳓ वे᳓दानदु᳓हो दो᳓हान् सप्ता᳓नुपदस्वतः ।  
+प्रजां᳓ च लोकं᳓ चाप्नोति त᳓था सप्तऋष᳓यो विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

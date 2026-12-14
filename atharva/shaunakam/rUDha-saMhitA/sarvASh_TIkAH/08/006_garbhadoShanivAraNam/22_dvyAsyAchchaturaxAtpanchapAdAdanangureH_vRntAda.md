@@ -22,10 +22,10 @@ adhi pra-*. SPP. seems to regard the comm. as reading *abhiprasarpataḥ*.
 From the five-footed, fingerless, from the four-eyed, the double- faced, From the Close-creeper, from the Worm, from the Quick-roller guard her well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्व्या᳡स्याच्चतुर॒क्षात्पञ्च॑पादादनङ्गु॒रेः।  
-वृन्ता॑द॒भि प्र॒सर्प॑तः॒ परि॑ पाहि वरीवृ॒तात् ॥
+द्व्या᳙स्याच् चतुरक्षा᳓त् प᳓ञ्चपदाद् अनङ्गुरेः᳓ ।  
+वृ᳓न्ताद् अभि᳓ प्रस᳓र्पतः प᳓रि पाहि वरीवृता᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

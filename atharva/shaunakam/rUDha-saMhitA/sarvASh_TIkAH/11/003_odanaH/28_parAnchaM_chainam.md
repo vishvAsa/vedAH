@@ -17,9 +17,9 @@ thee: so one says to him.
 Thou hast eaten this averted; thy inward breath will leave thee; so he said to this one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑ञ्चं चैनं॒ प्राशीः॑ प्रा॒णास्त्वा॑ हास्य॒न्तीत्ये॑नमाह ॥
+प᳓राञ्चं चैनम् प्रा᳓शीः प्राणा᳓स् त्वा हास्यन्ती᳓त्य् एनम् आह ।
 </details>
 
 <details><summary>पदपाठः</summary>

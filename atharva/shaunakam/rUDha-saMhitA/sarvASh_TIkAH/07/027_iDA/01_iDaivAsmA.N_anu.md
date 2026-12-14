@@ -23,10 +23,10 @@ in **d**.
 May Ida with her statute dwell beside us, she in whose place the pious purge and cleanse them. She, mighty, Soma-decked, whose foot drops fatness, meet for All-Gods, hath come to aid our worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इडै॒वास्माँ अनु॑ वस्तां व्र॒तेन॒ यस्याः॑ प॒दे पु॒नते॑ देव॒यन्तः॑।  
-घृ॒तप॑दी॒ शक्व॑री॒ सोम॑पृ॒ष्ठोप॑ य॒ज्ञम॑स्थित वैश्वदे॒वी ॥
+इ᳓डैवा᳓स्माँ᳓ अ᳓नु वस्तां व्रते᳓न य᳓स्याः पदे᳓ पुन᳓ते देवय᳓न्तः ।  
+घृत᳓पदी श᳓क्वरी सो᳓मपृष्ठो᳓प यज्ञ᳓म् अस्थित वैश्वदेवी᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

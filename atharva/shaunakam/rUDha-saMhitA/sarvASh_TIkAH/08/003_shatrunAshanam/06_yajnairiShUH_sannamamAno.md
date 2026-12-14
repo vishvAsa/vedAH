@@ -20,10 +20,10 @@ RV. (vs. 4) offers no variant; Ppp. (vs. 5) reads *śalyam* in **b**.
 Bending thy shafts through sacrifices, Agni! dipping thine arrows in the hymn to point them, Pierce to the heart therewith the Yatudhanas, and break their arms uplifted to attack thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञैरिषूः॑ सं॒नम॑मानो अग्ने वा॒चा श॒ल्याँ अ॒शनि॑भिर्दिहा॒नः।  
-ताभि॑र्विध्य॒ हृद॑ये यातु॒धाना॑न्प्रती॒चो बा॒हून्प्रति॑ भङ्ग्ध्येषाम् ॥
+यज्ञै᳓र् इ᳓षूः संन᳓ममानो अग्ने इवाचा᳓ शल्याँ᳓ अश᳓निभिर् दिहानः᳓ ।  
+ता᳓भिर् विध्य हृ᳓दये यातुधा᳓नान् प्रतीचो᳓ बाहू᳓न् प्र᳓ति भङ्ग्ध्य् एषाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

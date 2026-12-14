@@ -26,10 +26,10 @@ ours.
 While their lips uttered Indra's name the Rishis gave us Jangida.. Which in the earliest time Gods made a remedy, Vishkandha's- cure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ नाम॑ गृ॒ह्णन्त॒ ऋष॑यो जङ्गि॒डं द॑दुः।  
-दे॒वा यं च॒क्रुर्भे॑ष॒जमग्रे॑ विष्कन्ध॒दूष॑णम् ॥
+इ᳓न्द्रस्य ना᳓म गृह्ण᳓न्त ऋ᳓सयो जङ्गिदं᳓ ददुः ।  
+देवा᳓ यं᳓ चक्रु᳓र् भेषज᳓म् अ᳓ग्रे विष्कन्धदू᳓षणम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

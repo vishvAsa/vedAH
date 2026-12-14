@@ -17,10 +17,10 @@ Indra do I encircle all yon men with darkness.
 This world so mighty was the net of Sakra, of the Mighty One: With this, the net of Indra, I envelop all those men with gloom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं लो॒को जाल॑मासीच्छ॒क्रस्य॑ मह॒तो म॒हान्।  
-तेना॒हमि॑न्द्रजा॒लेना॒मूंस्तम॑सा॒भि द॑धामि॒ सर्वा॑न् ॥
+अयं᳓ लोको᳓ जा᳓लम् आसीच् छक्र᳓स्य महतो᳓ महा᳓न् ।  
+ते᳓नाह᳓म् इन्द्रजाले᳓नामूं᳓स् त᳓मसाभि᳓ दधामि स᳓र्वान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

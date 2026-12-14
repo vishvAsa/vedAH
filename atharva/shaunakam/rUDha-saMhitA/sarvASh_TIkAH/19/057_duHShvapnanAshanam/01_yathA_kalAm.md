@@ -22,10 +22,10 @@ to vi. 46. 3. The comm., in fact, reads *āptye*.
 As men discharge the utmost debt, collect the eighth and sixteenth part, So to the foeman we transfer together all the evil dream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ क॒लां यथा॑ श॒फं यथ॒र्णं सं॒नय॑न्ति।  
-ए॒वा दुः॒ष्वप्न्यं॒ सर्व॒मप्रि॑ये॒ सं न॑यामसि ॥
+य᳓था कलां᳓ य᳓था शफं᳓ य᳓था र्णं᳓ सम्न᳓यन्ति ।  
+एवा᳓ दुष्व᳓प्न्यं स᳓र्वम् अ᳓प्रिये सं᳓ नयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

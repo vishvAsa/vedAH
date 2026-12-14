@@ -24,10 +24,10 @@ reads *enam* at end of **a**, *pratiraṁ dhehy enam* at end of **b**,
 Rise to the altar: bless this dame with offspring. Promote this woman; drive away the demons. May we surpass in glory all our rivals. I cast beneath my feet the men who hate us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒देहि॒ वेदिं॑ प्र॒जया॑ वर्धयैनां नु॒दस्व॒ रक्षः॑ प्रत॒रं धे॑ह्येनाम्।  
-श्रि॒या स॑मा॒नानति॒ सर्वा॑न्त्स्यामाधस्प॒दं द्वि॑ष॒तस्पा॑दयामि ॥
+उदे᳓हि वे᳓दिं प्रज᳓या वर्धयैनां नुद᳓स्व र᳓क्षः प्रतरं᳓ धेह्य् एनाम् ।  
+श्रिया᳓ समाना᳓न् अ᳓ति स᳓र्वान्त् स्यामाधस्पदं᳓ द्विषत᳓स् पादयामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

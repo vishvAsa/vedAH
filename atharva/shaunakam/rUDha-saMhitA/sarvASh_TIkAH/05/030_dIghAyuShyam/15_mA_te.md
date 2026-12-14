@@ -18,10 +18,10 @@ Ppp. reads *mā ’pāno* in **b**, and *-yachati* in **d**.
 Let not thine inward breathing fail, let not thine outward breath be lost. Let Surya who is Lord Supreme raise thee from death with beams of light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा ते॑ प्रा॒ण उप॑ दस॒न्मो अ॑पा॒नोऽपि॑ धायि ते।  
-सूर्य॒स्त्वाधि॑पतिर्मृ॒त्योरु॒दाय॑च्छतु र॒श्मिभिः॑ ॥
+मा᳓ ते प्राण᳓ उ᳓प दसन् मो᳓ अपानो᳓ ऽपि धायि ते ।  
+सू᳓र्यस् त्वा᳓धिपतिर् मृत्यो᳓र् उदा᳓यछतु रश्मि᳓भिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

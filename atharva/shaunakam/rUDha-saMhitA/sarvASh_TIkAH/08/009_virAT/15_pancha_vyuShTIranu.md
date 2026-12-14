@@ -42,10 +42,10 @@ Along the five dawnings are the five milkings, the seasons five along the five-n
 the five quarters arranged by the fifteenfold [stoma], having a common summit toward one world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्च॒ व्यु᳡ष्टी॒रनु॒ पञ्च॒ दोहा॒ गां पञ्च॑नाम्नीमृ॒तवोऽनु॒ पञ्च॑।  
-पञ्च॒ दिशः॑ पञ्चद॒शेन॒ क्लृप्तास्ता एक॑मूर्ध्नीर॒भि लो॒कमेक॑म् ॥
+प᳓ञ्च व्यु᳙ष्टीर् अ᳓नु प᳓ञ्च दो᳓हा गां᳓ प᳓ञ्चनाम्नीम् ऋत᳓वो᳓ ऽनु प᳓ञ्च ।  
+प᳓ञ्च दि᳓शः पञ्चदशे᳓न क्ळ्प्ता᳓स् ता᳓ ए᳓कमूर्ध्नीर् अभि᳓ लोक᳓म् ए᳓कम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

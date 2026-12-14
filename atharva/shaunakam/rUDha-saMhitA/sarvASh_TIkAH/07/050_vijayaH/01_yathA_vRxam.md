@@ -20,10 +20,10 @@ below. The Anukr. overlooks the deficiency in **a**.
 As evermore the lightning flash strikes, irresistible, the tree, So, irresistible, may I conquer the gamblers with the dice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ वृ॒क्षं अ॒शनि॑र्वि॒श्वाहा॒ हन्त्य॑प्र॒ति।  
-ए॒वाहम॒द्य कि॑त॒वान॒क्षैर्ब॑ध्यासमप्र॒ति ॥
+य᳓था वृक्षं᳓ अश᳓निर् विश्वा᳓हा ह᳓न्त्य् अप्रति᳓ ।  
+एवा᳓ह᳓म् अद्य᳓ कितवा᳓न् अक्षै᳓र् बध्यासम् अप्रति᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

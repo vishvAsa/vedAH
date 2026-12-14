@@ -23,10 +23,10 @@ the Gandharva as the sun and the Apsarases as his rays.
 I came, I met these faultless, blameless beings: among the Apsarases was the Gandharva. Their home is in the sea--so men have told me,--whence they come quickly hitherward and vanish.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नव॒द्याभिः॒ समु॑ जग्म आभिरप्स॒रास्वपि॑ गन्ध॒र्व आ॑सीत्।  
-स॑मु॒द्र आ॑सां॒ सद॑नं म आहु॒र्यतः॑ स॒द्य आ च॒ परा॑ च॒ यन्ति॑ ॥
+अनवद्या᳓भिः स᳓म् उ जग्म आभिर् अप्सरा᳓स्व् अ᳓पि गन्धर्व᳓ आसीत् ।  
+समुद्र᳓ आसां स᳓दनं म आहुर् य᳓तः सद्य᳓ आ᳓ च प᳓रा च य᳓न्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

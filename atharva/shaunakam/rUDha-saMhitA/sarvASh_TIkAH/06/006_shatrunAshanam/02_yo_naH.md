@@ -22,10 +22,10 @@ note, Ppp. again reads *abhidāsati* at end of **b**. In **d**, SPP's
 If, Soma, any spiteful man hath aimed at us whose thoughts are kind, Smite with thy bolt upon his face: he, crushed to pieces, vani- sheth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॑ सोम सुशं॒सिनो॑ दुः॒शंस॑ आ॒दिदे॑शति।  
-वज्रे॑णास्य॒ मुखे॑ जहि॒ स संपि॑ष्टो॒ अपा॑यति ॥
+यो᳓ नः सोम सुशंसि᳓नो दुःशं᳓स आदि᳓देशति ।  
+व᳓ज्रेणास्य मु᳓खे जहि स᳓ सं᳓पिष्टो अ᳓पायति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,10 +21,10 @@ Stud.* i. 178; Bloomfield, ZDMG. xlviii. 574.⌋
 Gold-coloured, bringing happy fate, odorous, hairy-bodied one, The sister of the Waters art thou, Laksha! and thy soul is Wind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यवर्णे॒ सुभ॑गे॒ शुष्मे॒ लोम॑शवक्षणे।  
-अ॒पाम॑सि॒ स्वसा॑ लाक्षे॒ वातो॑ हा॒त्मा ब॑भूव ते ॥
+हि᳓रण्यवर्णे सु᳓भगे शु᳓ष्मे लो᳓मशवक्षने ।  
+अपा᳓म् असि स्व᳓सा लाक्षे वा᳓तो हात्मा᳓ बभूव ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -37,11 +37,11 @@ Agni is regent of the East, its warder is Asita, the Adityas are the arrows.
 Worship to these the regents, these the warders, and to the arrows, yea, to these be worship! Within your jaws we lay the man who hateth us and whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राची॒ दिग॒ग्निरधि॑पतिरसि॒तो र॑क्षि॒तादि॒त्या इष॑वः।  
-तेभ्यो॒ नमोऽधि॑पतिभ्यो॒ नमो॑ रक्षि॒तृभ्यो॒ नम॒ इषु॑भ्यो॒ नम॑ एभ्यो अस्तु।  
-यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तं वो॒ जम्भे॑ दध्मः ॥
+प्रा᳓ची दि᳓ग् अग्नि᳓र् अ᳓धिपतिर् असितो᳓ रक्षिता᳓दित्या᳓ इ᳓षवः ।  
+ते᳓भ्यो न᳓मो᳓ ऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु ।  
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स् तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

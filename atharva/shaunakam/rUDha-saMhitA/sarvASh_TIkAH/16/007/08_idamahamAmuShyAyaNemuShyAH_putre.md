@@ -17,9 +17,9 @@ lineage, son of such-and-such a mother.
 Here I wipe away the evil dream on the descendant of Such-an- one, son of Such-a-woman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दम॒हमा॑मुष्याय॒णे॒३॒॑मुष्याः॑ पु॒त्रे दुः॒ष्वप्न्यं॑ मृजे ॥
+इद᳓म् अह᳓म् आमुष्यायणे᳙३ ऽमु᳓ष्याः पुत्रे᳓ दुष्व᳓प्न्यं मृजे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

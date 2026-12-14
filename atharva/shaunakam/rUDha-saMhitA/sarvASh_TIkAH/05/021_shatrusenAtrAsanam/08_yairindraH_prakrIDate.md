@@ -18,10 +18,10 @@ The playful tactics of Indra here are not very clear.
 Let those our enemies who go yonder in their battalions shake. In fear at shadows and the sounds of feet which Indra sporteth with.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यैरिन्द्रः॑ प्र॒क्रीड॑ते पद्घो॒षैश्छा॒यया॑ स॒ह।  
-तैर॒मित्रा॑स्त्रसन्तु नो॒ऽमी ये यन्त्य॑नीक॒शः ॥
+यै᳓र् इ᳓न्द्रः प्रक्री᳓डते पद्घोषै᳓श् छाय᳓या सह᳓ ।  
+तै᳓र् अमि᳓त्रास् त्रसन्तु नो ऽमी᳓ ये᳓ य᳓न्त्य् अनीकशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

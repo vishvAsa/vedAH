@@ -22,10 +22,10 @@ man-:* Ppp. combines in **b** *aparaṣ p-*. ⌊Cf. MP. i. 3. 1.⌋
 She was the wife of Soma first: next the Gandharva was thy lord. Agni was the third husband: now one born of woman is thy fourth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑स्य जा॒याप्र॑थ॒मं ग॑न्ध॒र्वस्तेऽप॑रः॒ पतिः॑।  
-तृ॒तीयो॑ अ॒ग्निष्टे॒ पति॑स्तु॒रीय॑स्तेमनुष्य॒जाः ॥
+सो᳓मस्य जाया᳓ प्रथमं᳓ गन्धर्व᳓स् ते᳓ ऽपरः प᳓तिः ।  
+तृती᳓यो अग्नि᳓ष् टे प᳓तिस् तुरी᳓यस् ते मनुष्यजाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

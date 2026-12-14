@@ -13,9 +13,9 @@ title = "१३ ऋतं हस्तावनेजनम्"
 Law is its water for the hands and family custom its aspersion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तं ह॑स्ताव॒नेज॑नं कु॒ल्यो᳡प॒सेच॑नम् ॥
+ऋतं᳓ हस्तावने᳓जनं कुल्यो᳙पसे᳓चनम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

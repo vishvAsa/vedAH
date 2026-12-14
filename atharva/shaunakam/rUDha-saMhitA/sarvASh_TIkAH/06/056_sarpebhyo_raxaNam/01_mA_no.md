@@ -24,10 +24,10 @@ mouth, doubtless correctly. MB. (ii. 1. 5) has a parallel phrase:
 Let not the serpent slay us, O Gods, with our children and our folk. Let it not close the opened mouth nor open that which now is closed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ देवा॒ अहि॑र्वधी॒त्सतो॑कान्त्स॒हपू॑रुषान्।  
-संय॑तं॒ न वि ष्प॑र॒द्व्यात्तं॒ न सं य॑म॒न्नमो॑ देवज॒नेभ्यः॑।
+मा᳓ नो देवा अ᳓हिर् वधीत् स᳓तोकान्त् सह᳓पुरुषान् ।  
+स᳓म्यतं न᳓ वि᳓ ष्परद् व्या᳓त्तं न᳓ सं᳓ यमन् न᳓मो देवजने᳓भ्यः ।
 </details>
 
 <details><summary>पदपाठः</summary>

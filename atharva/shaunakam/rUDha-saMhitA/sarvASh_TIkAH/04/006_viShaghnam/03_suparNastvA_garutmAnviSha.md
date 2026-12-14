@@ -29,10 +29,10 @@ aorists and the imperfect in **c-d** alike as imperatives (*nā ’rūrupas*
 The strong-winged Bird Garutman first of all, O Poison fed on thee: Thou didst not gripe or make him drunk: aye, thou becamest food for him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑प॒र्णस्त्वा॑ ग॒रुत्मा॒न्विष॑ प्रथ॒ममा॑वयत्।  
-नामी॑मदो॒ नारू॑रुप उ॒तास्मा॑ अभवः पि॒तुः ॥
+सुपर्ण᳓स् त्वा गरु᳓त्मान् वि᳓ष प्रथम᳓म् आवयत् ।  
+ना᳓मीमदो ना᳓रूरुप उता᳓स्मा अभवः पितुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

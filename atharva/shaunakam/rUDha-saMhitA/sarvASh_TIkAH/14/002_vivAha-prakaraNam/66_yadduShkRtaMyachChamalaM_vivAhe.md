@@ -26,10 +26,10 @@ then carried to the woods and fastened to a tree.
 Whatever fault or error was in marriage or in bridal pomp. This woe we wipe away upon the cloak the interceder wears.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दु॑ष्कृ॒तंयच्छम॑लं विवा॒हे व॑ह॒तौ च॒ यत्।  
-तत्सं॑भ॒लस्य॑ कम्ब॒ले मृ॒ज्महे॑ दुरि॒तंव॒यम् ॥
+य᳓द् दुष्कृतं᳓ य᳓च् छ᳓मलं विवाहे᳓ वहतौ᳓ च य᳓त् ।  
+त᳓त् संभल᳓स्य कम्बले᳓ मृज्म᳓हे दुरितं᳓ वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

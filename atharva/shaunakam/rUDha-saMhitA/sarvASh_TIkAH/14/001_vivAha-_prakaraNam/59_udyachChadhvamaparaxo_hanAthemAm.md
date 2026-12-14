@@ -23,10 +23,10 @@ the Ppp. variant *bhūmyaṁ* for *bhū́mim*, xiii. 2. 40, 41.⌋
 Lift up your weapons. Drive away the demons. Transport this woman to the world of virtue. Dilator, most wise, hath found for her a husband. Let him who knows, King Bhaga, go before her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद्य॑च्छध्व॒मप॒रक्षो॑ हनाथे॒मां नारीं॑ सुकृ॒ते द॑धात।  
-धा॒ता वि॑प॒श्चित्पति॑मस्यै विवेद॒ भगो॒राजा॑ पु॒र ए॑तु प्रजा॒नन् ॥
+उ᳓द् यछध्वम् अ᳓प र᳓क्षो हनाथेमं᳓ ना᳓रीं सुकृते᳓ दधात ।  
+धाता᳓ विपश्चि᳓त् प᳓तिम् अस्यै विवेद भ᳓गो रा᳓जा पुर᳓ एतु प्रजान᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

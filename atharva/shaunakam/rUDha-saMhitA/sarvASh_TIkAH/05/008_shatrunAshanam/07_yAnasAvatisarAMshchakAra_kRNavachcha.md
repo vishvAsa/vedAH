@@ -19,10 +19,10 @@ Wanting (as noted above) in Ppp. ⌊for *tṛṇáhān*, see *Gram.* §687.⌋
 Exertions which that man hath made, Exertions which he yet will make Turn them, O Indra, back again, O Vritra-slayer, back again on him that they may kill that man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यान॒साव॑तिस॒रांश्च॒कार॑ कृ॒णव॑च्च॒ यान्।  
-त्वं तानि॑न्द्र वृत्रहन्प्र॒तीचः॒ पुन॒रा कृ॑धि॒ यथा॒मुं तृ॒णहा॒ञ्जन॑म् ॥
+या᳓न् असा᳓व् अतिसरां᳓श् चका᳓र कृण᳓वच् च या᳓न् ।  
+त्वं᳓ ता᳓न् इन्द्र वृत्रहन् प्रती᳓चः पु᳓नर् आ᳓ कृधि य᳓थामुं᳓ तृण᳓हां ज᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

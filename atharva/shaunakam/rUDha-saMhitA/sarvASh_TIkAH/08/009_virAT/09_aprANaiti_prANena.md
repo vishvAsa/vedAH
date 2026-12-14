@@ -25,10 +25,10 @@ locative of the 2d pers. pronoun (as in v. 2. 3).
 Breathless, she moves by breath of living creatures, Svaraj pre- cedes, Viraj comes closely after. Some men behold her not, and some behold her, Viraj meet- shaped, who thinks of all existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प्रा॒णैति॑ प्रा॒णेन॑ प्राण॒तीनां॑ वि॒राट् स्व॒राज॑म॒भ्य᳡ति प॒श्चात्।  
-विश्वं॑ मृ॒शन्ती॑म॒भिरू॑पां वि॒राजं॒ पश्य॑न्ति॒ त्वे न॒ त्वे प॑श्यन्त्येनाम् ॥
+अप्राणै᳓ति प्राणे᳓न प्राणती᳓नां विरा᳓ट् स्वरा᳓जम् अभ्य् ए᳙ति पश्चा᳓त् ।  
+वि᳓श्वं मृश᳓न्तीम् अभि᳓रूपां विरा᳓जं प᳓श्यन्ति त्वे᳓ न त्वे᳓ पश्यन्त्य् एनाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

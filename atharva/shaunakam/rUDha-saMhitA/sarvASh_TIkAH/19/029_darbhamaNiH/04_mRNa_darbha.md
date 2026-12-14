@@ -16,10 +16,10 @@ title = "०४ मृण दर्भ"
 Crush thou, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒ण द॑र्भ स॒पत्ना॑न्मे मृ॒ण मे॑ पृतनाय॒तः।  
-मृ॒ण मे॒ सर्वा॑न्दु॒र्हार्दो॑ मृ॒ण मे॑ द्विष॒तो म॑णे ॥
+मृण᳓ दर्भ सप᳓त्नान् मे मृण᳓ मे पृतनायतः᳓ ।  
+मृण᳓ मे स᳓र्वान् दुर्हा᳓र्दो मृण᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

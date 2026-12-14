@@ -17,10 +17,10 @@ title = "१४ अग्निमन्तश्छादयसि पुरु
 Agni thou shelterest within, and people with domestic beasts. We loose the bonds that fasten thee, mother of multitudes to come!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निम॒न्तश्छा॑दयसि॒ पुरु॑षान्प॒शुभिः॑ स॒ह।  
-विजा॑वति॒ प्रजा॑वति॒ वि ते॒ पाशां॑श्चृतामसि ॥
+अग्नि᳓म् अन्त᳓श् छादयसि पु᳓रुषान् पशु᳓भिः सह᳓ ।  
+वि᳓जावति प्र᳓जावति वि᳓ ते पा᳓शांश् चृतामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

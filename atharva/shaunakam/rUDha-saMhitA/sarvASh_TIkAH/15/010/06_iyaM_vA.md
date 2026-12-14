@@ -16,9 +16,9 @@ title = "०६ इयं वा"
 Now this Earth is Brihaspati, and Heaven is Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं वा उ॑पृथि॒वी बृह॒स्पति॒र्द्यौरे॒वेन्द्रः॑ ॥
+इयं᳓ वा᳓ उ पृथिवी᳓ बृ᳓हस्प᳓तिर् द्यौ᳓र् एवे᳓न्द्रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

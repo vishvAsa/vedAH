@@ -27,10 +27,10 @@ although all the mss. happen to agree here in lengthening the *i*.
 The cunning men, the sorcerers who fashioned thee and held thee fast,-- This cures and mars their witchery, this, repellent, drives it back the way it came. With this we make thee swim.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त्वा॑ कृ॒त्वाले॑भि॒रे वि॑द्व॒ला अ॑भिचा॒रिणः॑।  
-शं॒भ्वी॒३॒॑दं कृ॑त्या॒दूष॑णं प्रतिव॒र्त्म पु॑नःस॒रं तेन॑ त्वा स्नपयामसि ॥
+ये᳓ त्वा कृत्वा᳓लेभिरे᳓ विद्वला᳓ अभिचारि᳓णः ।  
+शंभ्व् इ᳙३दं᳓ कृत्यादू᳓षणं प्रतिवर्त्म᳓ पुनःसरं᳓ ते᳓न त्वा स्नपयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

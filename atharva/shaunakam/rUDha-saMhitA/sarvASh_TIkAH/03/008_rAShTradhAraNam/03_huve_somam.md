@@ -30,10 +30,10 @@ and Prāt. iii. 22 and iv. 89 deal with its conversion to *dīdāyat* in
 Soma I call, and Savitar with homage, and all the Adityas in the time of contest. Long may this fire send forth its splendour, lighted by kinsmen uttering no word against me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हु॒वे सोमं॑ सवि॒तारं॒ नमो॑भि॒र्विश्वा॑नादि॒त्याँ अ॒हमु॑त्तर॒त्वे।  
-अ॒यम॒ग्निर्दी॑दायद्दी॒र्घमे॒व स॑जा॒तैरि॒द्धोऽप्र॑तिब्रुवद्भिः ॥
+हुवे᳓ सो᳓मं सविता᳓रं न᳓मोभिर् वि᳓श्वान् आदित्याँ᳓ अह᳓म् उत्तरत्वे᳓ ।  
+अय᳓म् अग्नि᳓र् दीदायद् दीर्घ᳓म् एव᳓ सजातै᳓र् इद्धो᳓ ऽप्रतिब्रुवद्भिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

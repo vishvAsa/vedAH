@@ -32,11 +32,11 @@ for *udumbalaṁ tuṇḍelam, adaraṁ sulatuṇḍenam*.
 The Bristly-haired, the Maniac-haired, the Biter, and the Groper-fiend, The Creeper-near, the Copper-hued, the Snouty, and the Saluda, With foot and heel kick over, as a hasty cow her milking-pan.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑द्ध॒र्षिणं॒ मुनि॑केशं ज॒म्भय॑न्तं मरी॒मृशम्।  
-उ॒पेष॑न्तमुदु॒म्बलं॑ तु॒ण्डेल॑मु॒त शालु॑डम्।  
-प॒दा प्र वि॑ध्य॒ पार्ष्ण्या॑ स्था॒लीं गौरि॑व स्पन्द॒ना ॥
+उद्धर्षि᳓णं मु᳓निकेशं जम्भ᳓यन्तं मरीमृ᳓श᳓म् ।  
+उपे᳓षन्तम् उदुम्ब᳓लं तुण्डे᳓लम् उत᳓ शा᳓लुडम् ।  
+पदा᳓ प्र᳓ विध्य पा᳓र्ष्ण्या स्थालीं᳓ गौ᳓र् इव स्पन्दना᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

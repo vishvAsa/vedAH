@@ -26,11 +26,11 @@ intolerable. Cf. JAOS. xix., 2d half, p. 154.⌋
 Plants of Angirases which hawks, celestial Plants which eagles. know; Plants known to swans and lesser fowl, Plants known to all the birds that fly. Plants that are known to sylvan beasts,--I call them all to aid this man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याः सु॑प॒र्णा आ॑ङ्गिर॒सीर्दि॒व्या या र॒घटो॑ वि॒दुः।  
-वयां॑सि हं॒सा या वि॒दुर्याश्च॒ सर्वे॑ पत॒त्त्रिणः॑।  
-मृ॒गा या वि॒दुरोष॑धी॒स्ता अ॒स्मा अव॑से हुवे ॥
+याः᳓ सुपर्णा᳓ आङ्गिरसी᳓र् दिव्या᳓ या᳓ रघ᳓तो विदुः᳓ ।  
+व᳓यांसि हंसा᳓ या᳓ विदु᳓र् या᳓स् च स᳓र्वे पतत्रि᳓णः ।  
+मृगा᳓ या᳓ विदु᳓र् ओ᳓षधीस् ता᳓ अस्मा᳓ अ᳓वसे हुवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -23,10 +23,10 @@ One would like to emend to *apāk-* 'standing aloof.'
 Those, bearing horns upon their hands, who first of all approach the brides; Standing in ovens, laughing loud, those who in bushes flash forth light, all these we banish hence away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पूर्वे॑ व॒ध्वो॒३॒॑ यन्ति॒ हस्ते॒ शृङ्गा॑णि॒ बिभ्र॑तः।  
-आ॑पाके॒स्थाः प्र॑हा॒सिन॑ स्त॒म्बे ये कु॒र्वते॒ ज्योति॒स्तानि॒तो ना॑शयामसि ॥
+ये᳓ पू᳓र्वे बध्वो᳙३ य᳓न्ति ह᳓स्ते शृ᳓ङ्गानि बि᳓भ्रतः ।  
+आपाकेस्थाः᳓ प्रहासि᳓न स्तम्बे᳓ ये᳓ कुर्व᳓ते ज्यो᳓तिस् ता᳓न् इतो᳓ नाशयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

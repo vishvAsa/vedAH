@@ -27,9 +27,9 @@ has but 23 syllables (unless we analyze *jihu-ā́*).
 Lightning is the tongue, the Maruts are the teeth, Revati is the neck, the Krittikas are the shoulders, the Gharma s the shoulder-bar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्युज्जि॒ह्वा म॒रुतो॒ दन्ता॑ रे॒वती॑र्ग्री॒वाः कृत्ति॑का स्क॒न्धा घ॒र्मो वहः॑ ॥
+विद्यु᳓ज् जिह्वा᳓ मरु᳓तो द᳓न्ता रेव᳓तिर् ग्रीवाः᳓ कृ᳓त्तिका स्कन्धा᳓ घर्मो᳓ व᳓हः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

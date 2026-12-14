@@ -21,10 +21,10 @@ unintelligible. The verse is with no propriety called a *jagatī* (11 +
 A beaker filled with Soma juice thou bearest. framer of forms, begetter of the cattle. Kindly to us be these thy wombs here present, and stay for us, O Axe, those that are yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमे॑न पू॒र्णं क॒लशं॑ बिभर्षि॒ त्वष्टा॑ रू॒पाणां॑ जनि॒ता प॑शू॒नाम्।  
-शि॒वास्ते॑ सन्तु प्रज॒न्व᳡ इ॒ह या इ॒मा न्य१॒॑स्मभ्यं॑ स्वधिते यच्छ॒ या अ॒मूः ॥
+सो᳓मेन पूर्णं᳓ कल᳓शं बिभर्षि त्व᳓स्ता रुपा᳓णां जनिता᳓ पशूना᳓म् ।  
+शिवा᳓स् ते सन्तु प्रजन्व᳙ इह᳓ या᳓ इमा᳓ न्य् अ᳙स्म᳓भ्यं स्वधिते यछ या᳓ अमूः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -29,10 +29,10 @@ explains *acarkṛṣus* by *kṛtavantas*, as if it came from root *kṛ!*
 Over a magic stone, beside Sarasvati, the Gods Ploughed in this barley that was blent with mead. Lord of the plough was Indra, strong with hundred powers: the ploughers were the Maruts they who give rich gifts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा इ॒मं मधु॑ना॒ संयु॑तं॒ यवं॒ सर॑स्वत्या॒मधि॑ म॒णाव॑चर्कृषुः।  
-इन्द्र॑ आसी॒त्सीर॑पतिः श॒तक्र॑तुः की॒नाशा॑ आसन्म॒रुतः॑ सु॒दान॑वः ॥
+देवा᳓ इमं᳓ म᳓धुना सं᳓युतं य᳓वं स᳓रस्वत्याम् अ᳓धि मणा᳓व् अचर्कृषुः ।  
+इ᳓न्द्र आसीत् सी᳓रपतिः शत᳓क्रतुः कीना᳓शा आसन् मरु᳓तः सुदा᳓नवः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

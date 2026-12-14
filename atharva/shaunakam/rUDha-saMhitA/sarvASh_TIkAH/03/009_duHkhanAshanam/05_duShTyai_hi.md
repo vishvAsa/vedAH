@@ -26,10 +26,10 @@ raised for going."
 Yea, I will chide thee to thy shame, I will disgrace the Kabava. Under our impracations ye, like rapid cars, shall pass away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दुष्ट्यै॒ हि त्वा॑ भ॒र्त्स्यामि॑ दूषयि॒ष्यामि॑ काब॒वम्।  
-उदा॒शवो॒ रथा॑ इव श॒पथे॑भिः सरिष्यथ ॥
+दु᳓ष्ट्यै हि᳓ त्वा भत्स्या᳓मि दूषयिष्या᳓मि काबव᳓म् ।  
+उ᳓द् आश᳓वो र᳓था इव शप᳓थेभिः सरिष्यथ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

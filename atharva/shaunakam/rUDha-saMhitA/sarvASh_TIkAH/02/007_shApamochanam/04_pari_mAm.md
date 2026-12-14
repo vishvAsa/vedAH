@@ -27,10 +27,10 @@ that our **c** is in disorder.⌋
 Guard on all sides this woman, guard my children, us, and all our wealth! Let not malignity o'ercome, nor adversaries conquer us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ मां परि॑ मे प्र॒जां परि॑ णः पाहि॒ यद्धन॑म्।  
-अरा॑तिर्नो॒ मा ता॑री॒न्मा न॑स्तारि॒शुर॒भिमा॑तयः ॥
+प᳓रि मां᳓ प᳓रि मे प्रजां᳓ प᳓रि णः पाहि य᳓द् ध᳓नम् ।  
+अ᳓रातिर् नो मा᳓ तारीन् मा᳓ नस् तारिशु᳓र् अभि᳓मातयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

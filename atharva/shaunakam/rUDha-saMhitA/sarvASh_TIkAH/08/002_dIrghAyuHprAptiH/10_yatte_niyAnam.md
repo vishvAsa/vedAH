@@ -24,10 +24,10 @@ combines *pathāi ’maṁ* (satisfying the meter).
 Saving him from that misty path of thine which cannot be defined. From that descent of thine, O Death, we make for him a shield of prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ नि॒यानं॑ रज॒सं मृत्यो॑ अनवध॒र्ष्य᳡म्।  
-प॒थ इ॒मं तस्मा॒द्रक्ष॑न्तो॒ ब्रह्मा॑स्मै॒ वर्म॑ कृण्मसि ॥
+य᳓त् ते निया᳓नं रजसं᳓ मृ᳓त्यो अनवधर्ष्य᳙म् ।  
+पथ᳓ इमं᳓ त᳓स्माद् र᳓क्षन्तो ब्र᳓ह्मास्मै व᳓र्म कृण्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -22,10 +22,10 @@ meaning here.
 Here will we serve with sacrifice the great Controllers of the world, The four immortal Warders who protect the regions of the sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आशा॑नामाशापा॒लेभ्य॑श्च॒तुर्भ्यो॑ अ॒मृते॑भ्यः।  
-इ॒दं भू॒तस्याध्य॑क्षेभ्यो वि॒धेम॑ ह॒विषा॑ व॒यम् ॥
+आ᳓शानाम् आशापाले᳓भ्यश् चतु᳓र्भ्यो अमृ᳓तेभ्यः ।  
+इदं᳓ भूत᳓स्या᳓ध्यक्षेभ्यो विधे᳓म हवि᳓षा वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

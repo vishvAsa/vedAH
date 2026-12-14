@@ -23,10 +23,10 @@ universal manuscript usage.
 You, claiming Anuyajas or Prayajas, sharers, or not consumers, of oblation, You, to whom heaven's five regions are apportioned, I make companions at his sacred sessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येषां॑ प्रया॒जा उ॒त वा॑नुया॒जा हु॒तभा॑गा अहु॒ताद॑श्च दे॒वाः।  
-येषां॑ वः॒ पञ्च॑ प्र॒दिशो॒ विभ॑क्ता॒स्तान्वो॑ अ॒स्मै स॑त्र॒सदः॑ कृणोमि ॥
+ये᳓षां प्रयाजा᳓ उत᳓ वानुयाजा᳓ हुत᳓भागा अहुता᳓दश् च देवाः᳓ ।  
+ये᳓षां वः प᳓ञ्च प्रदि᳓शो वि᳓भक्तास् ता᳓न् वो अस्मै᳓ सत्रस᳓दः कृणोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

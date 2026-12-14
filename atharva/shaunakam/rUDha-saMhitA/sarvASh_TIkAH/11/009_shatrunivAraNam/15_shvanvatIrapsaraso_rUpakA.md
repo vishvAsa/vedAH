@@ -31,11 +31,11 @@ prescribe the *pada*-reading *durnihita-*.
 Apsarases with dog-like mates, and Rupakas, O Arbudi, And her who licks the cup inside, and seeks to wound in ill- kept place, All these, O Arbudi, do thou make visible to our enemies and let them look on mists and fog.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्व᳡न्वतीरप्स॒रसो॑ रूपका उ॒तार्बु॑दे।  
-अ॑न्तःपा॒त्रे रेरि॑हतीं रि॒शां दु॑र्णिहितै॒षिणी॑म्।  
-सर्वा॒स्ता अ॑र्बुदे॒ त्वम॒मित्रे॑भ्यो दृ॒शे कु॑रूदा॒रांश्च॒ प्र द॑र्शय ॥
+श्व᳙न्वतीर् अप्सर᳓सो रू᳓पका उता᳓र्बुदे ।  
+अन्तःपात्रे᳓ रे᳓रिहतीं रिशां᳓ दुर्णिहितैषि᳓णीम् ।  
+स᳓र्वास् ता᳓ अर्बुदे त्व᳓म् अमि᳓त्रेभ्यो दृशे᳓ कुरूदारां᳓श् च प्र᳓ दर्शय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

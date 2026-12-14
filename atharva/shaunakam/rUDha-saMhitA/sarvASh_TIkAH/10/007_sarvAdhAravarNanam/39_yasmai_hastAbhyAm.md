@@ -24,10 +24,10 @@ redundant syllable in **d**.
 Who out of many, tell me, is that Skambha. To whom the Deities with hands, with feet, and voice, and ear, and eye. Present unmeasured tribute in the measured hall of sacrifice?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मै॒ हस्ता॑भ्यां॒ पादा॑भ्यां वा॒चा श्रोत्रे॑ण॒ चक्षु॑षा।  
-यस्मै॑ दे॒वाः सदा॑ ब॒लिं प्र॒यच्छ॑न्ति॒ विमि॒तेऽमि॑तं स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्मै ह᳓स्ताभ्यां पा᳓दाभ्यां वाचा᳓ श्रो᳓त्रेण च᳓क्षुषा ।  
+य᳓स्मै देवाः᳓ स᳓दा बलिं᳓ प्रय᳓छन्ति वि᳓मिते᳓ ऽमितं स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

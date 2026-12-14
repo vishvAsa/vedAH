@@ -8,10 +8,10 @@ title = "१४ उप नो"
 Oft and again we glorify the hero with our hymn of praise, with prayer, with our auspicious prayer. Take pleasure in the songs we sing: let evil never fall on us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ नो न रमसि॒ सूक्ते॑न॒ वच॑सा व॒यं भ॒द्रेण॒ वच॑सा व॒यम्।  
-वना॑दधिध्व॒नो गि॒रो न रि॑ष्येम क॒दा च॒न ॥
+उ᳓प नो न रमसि सू᳓क्तेन व᳓चसा वयं᳓ भद्रे᳓ण व᳓चसा वय᳓म् ।  
+व᳓नाद् अधिध्वनो᳓ गिरो᳓ न᳓ रिष्येम कदा᳓ चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

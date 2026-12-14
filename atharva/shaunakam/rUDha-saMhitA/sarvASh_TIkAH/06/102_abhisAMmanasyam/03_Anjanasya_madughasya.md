@@ -33,10 +33,10 @@ Here ends also the fourteenth *prapāṭhaka*.
 Swiftly from Bhaga's hands I bear away a love-compelling charm Of ointment and of sugar-cane, of Spikenard and the Kushtha plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आञ्ज॑नस्य म॒दुघ॑स्य॒ कुष्ठ॑स्य॒ नल॑दस्य च।  
-तु॒रो भग॑स्य॒ हस्ता॑भ्यामनु॒रोध॑न॒मुद्भ॑रे ॥
+आ᳓ञ्जनस्य मदु᳓घस्य कु᳓ष्ठस्य न᳓लदस्य च ।  
+तुरो᳓ भ᳓गस्य ह᳓स्ताभ्याम् अनुरो᳓धनम् उ᳓द् भरे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

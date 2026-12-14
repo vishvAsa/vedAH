@@ -18,9 +18,9 @@ Prāt. iii. 36.
 स स्त॑नयति॒ स वि द्यो॑तते॒ स उ॒ अश्मा॑नमस्यति ॥४१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स स्त॑नयति॒ स वि द्यो॑तते॒ स उ॒ अश्मा॑नमस्यति ॥
+स᳓ स्तनयति स᳓ वि᳓ द्योतते स᳓ उ अ᳓श्मानम् अस्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

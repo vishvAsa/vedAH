@@ -25,10 +25,10 @@ have (after the fashion of MS.) *-mitráṅ* or *-mítraṅ;* ⌊cf. note to 27.
 Brihaspati, fly with thy chariot hither, slayer of demons, driving. off our foemen. Be thou protector of our bodies, crushing our enemies, destroy- ing those who hate us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॑स्पते॒ परि॑ दीया॒ रथे॑न रक्षो॒हामित्राँ॑ अप॒बाध॑मानः।  
-प्र॑भ॒ञ्जञ्छत्रू॑न्प्रमृ॒णन्न॒मित्रा॑न॒स्माक॑मेध्यवि॒ता त॒नूना॑म् ॥
+बृ᳓हस्पते प᳓रि दीया र᳓थेन रक्षोहा᳓मि᳓त्राम् अपबा᳓धमानः ।  
+प्रभञ्जं᳓ छ᳓त्रून् प्रमृण᳓न्न् अमि᳓त्रान् अस्मा᳓कम् एध्य् अविता᳓ तनू᳓नाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

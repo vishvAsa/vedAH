@@ -33,10 +33,10 @@ becomes a regular *triṣṭubh*.⌋
 The Bull supports the wide-spread earth and heaven, the Bull supports the spacious air between them. The Bull supports the sky's six spacious regions: the universal world hath he pervaded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒ड्वान्दा॑धार पृथि॒वीमु॒त द्याम॑न॒ड्वान्दा॑धारो॒र्व१॒॑न्तरि॑क्षम्।  
-अ॑न॒ड्वान्दा॑धार प्र॒दिशः॒ षडु॒र्वीर॑न॒ड्वान्विश्वं॒ भुव॑न॒मा वि॑वेश ॥
+अनड्वा᳓न् दाधार पृथिवी᳓म् उत᳓ द्या᳓म् अनड्वा᳓न् दाधारोर्व् अ᳙१न्त᳓रिक्षम् ।  
+अनड्वा᳓न् दाधार प्रदि᳓शः ष᳓ड् उर्वी᳓र् अनड्वा᳓न् वि᳓श्वं भु᳓वनम् आ᳓ विवेश ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

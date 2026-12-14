@@ -31,10 +31,10 @@ have *ví* for *sám* in **c**, and TS. *ketúṁ kṛṇvāné* for *ketumátī
 Both Dawns on wings of song, with rich adornment, move on together to their common dwelling. Surya's two wives, unwasting, most prolific, knowing their way, move, rich in light, together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-छन्दः॑पक्षे उ॒षसा॒ पेपि॑शाने समा॒नं योनि॒मनु॒ सं च॑रेते।  
-सूर्य॑पत्नी॒ सं च॑रतः प्रजान॒ती के॑तु॒मती॑ अ॒जरे॒ भूरि॑रेतसा ॥
+छ᳓न्दःपक्षे उष᳓सा पे᳓पिशाने समानं᳓ यो᳓निम् अ᳓नु सं᳓ चरेमे ।  
+सू᳓र्यपत्नी सं᳓ चरतः प्रजानती᳓ केतुम᳓ती अज᳓रे भू᳓रिरेतसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

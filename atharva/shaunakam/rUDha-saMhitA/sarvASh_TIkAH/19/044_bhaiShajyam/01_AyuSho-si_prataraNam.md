@@ -32,10 +32,10 @@ which is too corrupt to be of any assistance.
 Thou art the lengthening of life, thy name is Universal Cure: Then, Ointment! send felicity; Waters, send happiness and peace.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑षोऽसि प्र॒तर॑णं॒ विप्रं॑ भेष॒जमु॑च्यसे।  
-तदा॑ञ्जन॒ त्वं श॑न्ताते॒ शमापो॒ अभ॑यं कृतम् ॥
+आ᳓युषो ऽसि प्रत᳓रणं वि᳓प्रं भेषज᳓म् उच्यसे ।  
+त᳓द् आञ्जन त्वं᳓ शंताते श᳓म् आ᳓पो अ᳓भयं कृतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

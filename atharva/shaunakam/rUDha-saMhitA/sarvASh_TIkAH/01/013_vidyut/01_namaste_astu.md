@@ -26,10 +26,10 @@ of *áśmane*.
 Homage to thee, the Lightning's flash, homage to thee, the Thunder's roar! Homage to thee, the Stone which thou hurlest against the undevout!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते अस्तु वि॒द्युते॒ नम॑स्ते स्तनयि॒त्नवे॑।  
-नम॑स्ते अ॒स्त्वश्म॑ने॒ येना॑ दू॒डाशे॒ अस्य॑सि ॥
+न᳓मस् ते अस्तु विद्यु᳓ते न᳓मस् ते स्तनयित्न᳓वे ।  
+न᳓मस् ते अस्त्व् अ᳓श्मने ये᳓ना दूडा᳓शे अ᳓स्यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -36,10 +36,10 @@ implies the division 9 + 7: 8 + 10 = 34 syllables.
 Swift-conquering Indra, Mitra like, smote, as a Yati, Vritra dead. Like Bhrigu he cleft Vala through, and quelled his foes in Soma's rapturous joy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्तुरा॒षाण्मि॒त्रो वृ॒त्रं यो ज॒घान॑ य॒तीर्न।  
-बि॒भेद॑ व॒लं भृगु॒र्न स॑सहे॒ शत्रू॒न्मदे॒ सोम॑स्य ॥
+इ᳓न्द्रस् तुराषा᳓ण् मित्रो᳓ वृत्रं᳓ यो᳓ जघा᳓न यती᳓र् न᳓ ।  
+बिभे᳓द वलं᳓ भृ᳓गुर् न᳓ ससहे श᳓त्रून् म᳓दे सो᳓मस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

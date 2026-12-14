@@ -17,10 +17,10 @@ Vivasvant we address: let them free us from distress.
 We call on Vishnu, Bhaga, on Mitra and Varuna the King, Ansa Vivasvan we address: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रू॒मो राजा॑नं॒ वरु॑णं मि॒त्रं विष्णु॒मथो॒ भग॑म्।  
-अंशं॒ विव॑स्वन्तं ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ब्रूमो᳓ रा᳓जानं व᳓रुणं मित्रं᳓ वि᳓ष्णुम् अ᳓थो भ᳓गम् ।  
+अं᳓शं वि᳓वस्वन्तं ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

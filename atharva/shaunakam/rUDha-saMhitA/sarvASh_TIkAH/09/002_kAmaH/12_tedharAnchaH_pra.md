@@ -19,10 +19,10 @@ The verse is nearly identical with iii. 6. 7 above. ⌊Ppp. reads in **c**
 Let them drift downward like a boat torn from the rope that held it fast. There is no turning back for those whom our keen arrows have repelled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ते᳡ध॒राञ्चः॒ प्र प्ल॑वन्तां छि॒न्ना नौरि॑व॒ बन्ध॑नात्।  
-न साय॑कप्रणुत्तानां॒ पुन॑रस्ति नि॒वर्त॑नम् ॥
+ते᳓ ऽधरा᳓ञ्चः प्र᳓ प्लवन्तां छिन्ना᳓ नौ᳓र् इव ब᳓न्धनात् ।  
+न᳓ सा᳓यकप्रणुत्तानां पु᳓नर् अस्ति निव᳓र्तनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

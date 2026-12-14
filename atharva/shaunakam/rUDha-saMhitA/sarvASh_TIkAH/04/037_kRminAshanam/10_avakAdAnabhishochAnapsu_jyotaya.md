@@ -35,10 +35,10 @@ to ii. 3. 1.⌋
 O Plant, be thou victorious, crush the Pisachas, one and all, Blyxa-fed, shining in the floods, illumining the selfish ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑वका॒दान॑भिशो॒चान॒प्सु ज्यो॑तय माम॒कान्।  
-पि॑शा॒चान्त्सर्वा॑नोषधे॒ प्र मृ॑णीहि॒ सह॑स्व च ॥
+अवकादा᳓न् अभिशोचा᳓न् अप्सु᳓ ज्योतय मामका᳓न् ।  
+पिशाचा᳓न्त् स᳓र्वान् ओषधे प्र᳓ मृणीहि स᳓हस्व च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

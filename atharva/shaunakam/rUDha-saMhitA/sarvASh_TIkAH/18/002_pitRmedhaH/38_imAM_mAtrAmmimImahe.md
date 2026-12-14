@@ -24,10 +24,10 @@ the bone-relics. ⌊See Caland, *Todtengebräuche*, p. 145 and note 534.⌋
 This date we settle once for all, that it may ne'er be fixt again_ A hundred autumns; not before.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मां मात्रां॑मिमीमहे॒ यथाप॑रं॒ न मासा॑तै।  
-श॒ते श॒रत्सु॑ नो पु॒रा ॥
+इमां᳓ मा᳓त्रां मिमीमहे य᳓था᳓परं न᳓ मा᳓सातै ।  
+शते᳓ शर᳓त्सु नो पुरा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

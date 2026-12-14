@@ -19,9 +19,9 @@ veda*⌋.
 He, having been invited among the gods, regales, invited in that which wears all various forms among the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूतो दे॒वेषु॑ भक्षय॒त्युप॑हूत॒स्तस्मि॒न्यद्दे॒वेषु॑ वि॒श्वरू॑पम् ॥
+स᳓ उ᳓पहूतो देवे᳓षु भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓द् दिवि᳓ विश्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

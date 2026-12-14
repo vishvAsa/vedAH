@@ -22,10 +22,10 @@ make a normal pāda. Ppp. rectifies the meter of **a** by reading instead
 From all the Gods enthroned in heaven, in air, from those who dwell on earth, Draw forth for evermore a stream of milk, of butter, and of mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॒वा दि॑वि॒षदो॑ अन्तरिक्ष॒सद॑श्च॒ ये ये चे॒मे भूम्या॒मधि॑।  
-तेभ्य॒स्त्वं धु॑क्ष्व सर्व॒दा क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+ये᳓ देवा᳓ दिविष᳓दो अन्तरिक्षस᳓दश् च ये᳓ ये᳓ चेमे᳓ भू᳓म्याम् अ᳓धि ।  
+ते᳓भ्यस् त्वं᳓ धुक्ष्व सर्वदा᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

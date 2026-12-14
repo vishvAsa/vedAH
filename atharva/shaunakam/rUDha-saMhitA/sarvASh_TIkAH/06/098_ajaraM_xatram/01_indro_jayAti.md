@@ -25,10 +25,10 @@ through the hymn. ⌊MS. has *jayati* for *jayāti*.⌋
 Indra be victor, never to be vanquished, to reign among the Kings as sovran ruler! Here be thou meet for praise and supplication, to be revered and waited on and worshipped.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ जयाति॒ न परा॑ जयाता अधिरा॒जो राज॑सु राजयातै।  
-च॒र्कृत्य॒ ईड्यो॒ वन्द्य॑श्चोप॒सद्यो॑ नमस्यो᳡ भवे॒ह ॥
+इ᳓न्द्रो जयाति न᳓ प᳓रा जयाता अधिराजो᳓ रा᳓जसु राजयातै ।  
+चर्कृ᳓त्य ई᳓ड्यो व᳓न्द्यश् चोपस᳓द्यो नमस्य्श् भवेह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

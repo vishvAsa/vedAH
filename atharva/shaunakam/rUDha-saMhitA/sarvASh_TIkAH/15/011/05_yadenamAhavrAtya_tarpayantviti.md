@@ -18,9 +18,9 @@ makes his breath (*prāṇá*) longer.
 When he says to him, Let them refresh thee, he thereby wins vital breath to exceeding old age.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदे॑न॒माह॒व्रात्य॑ त॒र्पय॒न्त्विति॑ प्रा॒णमे॒व तेन॒ वर्षी॑यांसं कुरुते ॥
+य᳓द् एनम् आ᳓ह व्रा᳓त्य तर्प᳓यन्त्व् इ᳓ति प्राण᳓म् एव᳓ ते᳓न व᳓र्षीयांसं कुरुते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

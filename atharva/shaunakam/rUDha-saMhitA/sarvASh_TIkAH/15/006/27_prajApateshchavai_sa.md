@@ -15,9 +15,9 @@ the dear abode who knoweth thus.
 He who possesses this knowledge becomes the beloved home of Prajapati and Parameshthin and the Father and the Great Father.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तेश्च॒वै स प॑रमे॒ष्ठिन॑श्च पि॒तुश्च॑ पिताम॒हस्य॑ च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑॥
+प्रजा᳓पतेश् च वै᳓ परमेष्ठि᳓नश् च पितु᳓श् च पितामह᳓स्य च प्रियं᳓ धा᳓म भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

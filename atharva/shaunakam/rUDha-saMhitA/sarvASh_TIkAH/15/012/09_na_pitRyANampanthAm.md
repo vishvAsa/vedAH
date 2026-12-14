@@ -18,9 +18,9 @@ The same mss. accent *jānā́ti* here as in vs. 5.
 Knows not the path that leads to the Fathers nor the way that leads to the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न पि॑तृ॒याणं॒पन्थां॑ जानाति॒ न दे॑व॒यान॑म् ॥
+न᳓ पितृया᳓णं प᳓न्थां जानाति न᳓ देवया᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

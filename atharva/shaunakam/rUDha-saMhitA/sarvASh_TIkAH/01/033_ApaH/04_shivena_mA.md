@@ -26,10 +26,10 @@ in **b**.
 Ye Waters, with auspicious eye behold me: touch ye my skin with your auspicious body. May they, the bright and pure, distilling fatness, those Waters, bring felicity and bless us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वेन॑ मा॒ चक्षु॑षा पश्यतापः शि॒वया॑ त॒न्वोप॑ स्पृशत॒ त्वचं॑ मे।  
-घृ॑त॒श्चुतः॒ शुच॑यो॒ याः पा॑व॒कास्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ॥
+शिवे᳓न मा च᳓क्षुषा पश्यतापः शिव᳓या तन्वो᳓प स्पृशत त्व᳓चं मे ।  
+घृतश्चु᳓तः शु᳓चयो याः᳓ पावका᳓स् ता᳓ न आ᳓पः शं᳓ स्योना᳓ भवन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

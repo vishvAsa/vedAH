@@ -23,10 +23,10 @@ an *urobṛhatī* or a *prastārapan̄kti*. It is quoted in Kāuś. 39. 18.
 Anointed, balmed, and well adorned, bearing all trouble with thee, go. Even as a daughter knows her sire, so know thy marker, Kritya, thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भ्य१॒॑क्ताक्ता॒ स्व॑रंकृता॒ सर्वं॒ भर॑न्ती दुरि॒तं परे॑हि।  
-जा॑नीहि कृत्ये क॒र्तारं॑ दुहि॒तेव॑ पि॒तरं॒ स्वम् ॥
+अभ्य᳙क्ता᳓क्ता स्व᳙रंकृता स᳓र्वं भ᳓रन्ती दुरितं᳓ प᳓रेहि ।  
+जानीहि कृत्ये कर्ता᳓रं दुहिते᳓व पित᳓रं स्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

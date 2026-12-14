@@ -22,10 +22,10 @@ it⌋.
 Unholy, splendour-reft is he, his sacrifice unfit to eat. Krayad deprives of tilth of cow, of riches him whom he pursues,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑यज्ञि॒यो ह॒तव॑र्चा भवति॒ नैने॑न ह॒विरत्त॑वे।  
-छि॒नत्ति॑ कृ॒ष्या गोर्धना॒द्यं क्र॒व्याद॑नु॒वर्त॑ते ॥
+अयज्ञियो᳓ हत᳓वर्चा भवति नै᳓नेन हवि᳓र् अ᳓त्तवे ।  
+छिन᳓त्ति कृष्या᳓ गो᳓र् ध᳓नाद् यं᳓ क्रव्या᳓द् अनुव᳓र्तते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

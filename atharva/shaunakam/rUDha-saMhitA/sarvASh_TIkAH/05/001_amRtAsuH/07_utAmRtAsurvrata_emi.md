@@ -27,10 +27,10 @@ up by reading either *śakrás* or *rátnam* as trisyllabic. ⌊A barytone
 Working, I go my way with deathless spirit: life, spirit, bodies have gone gladly thither. Aye, Sakra also gives his gift of treasure as when the sacrificer meets with power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तामृता॑सु॒र्व्रत॑ एमि कृ॒ण्वन्नसु॑रा॒त्मा त॒न्व१॒॑स्तत्सु॒मद्गुः॑।  
-उ॒त वा॑ श॒क्रो रत्नं॒ दधा॑त्यू॒र्जया॑ वा॒ यत्सच॑ते हवि॒र्दाः ॥
+उता᳓मृ᳓तासुर् व्र᳓त एमि कृन्व᳓न्न् अ᳓सुर् आत्मा᳓ तन्व᳙१स् त᳓त् सुम᳓द्गुः ।  
+उत᳓ वा शक्रो᳓ र᳓त्नं द᳓धात्य् ऊर्ज᳓या वा य᳓त् स᳓चते हविर्दाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

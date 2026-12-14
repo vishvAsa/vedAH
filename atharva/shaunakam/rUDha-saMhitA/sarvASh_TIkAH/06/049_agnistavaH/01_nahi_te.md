@@ -29,10 +29,10 @@ For no mortal has reached the raw nature of your body, O Agni;
 the ape chews the reed, like a cow its own placenta.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒हि ते॑ अग्ने त॒न्वः॑᳡ क्रू॒रमा॒नंश॒ मर्त्यः॑।  
-क॒पिर्ब॑भस्ति॒ तेज॑नं॒ स्वं ज॒रायु॒ गौरि॑व ॥
+नहि᳓ ते अग्ने तन्वः᳙ क्रूर᳓म् आनं᳓श म᳓र्त्यः ।  
+कपि᳓र् बभस्ति ते᳓जनं स्वं᳓ जरा᳓यु गौ᳓र् इव ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

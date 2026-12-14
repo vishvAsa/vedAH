@@ -27,10 +27,10 @@ the difficulty. ⌊On *kūṭá*, see von Bradke, KZ. xxxiv. 157.⌋
 They perish through a hornless cow, a lame cow sinks them in a pit. Through a maimed cow his house is burnt: a one-eyed cow destroys his wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कू॒टया॑स्य॒ सं शी॑र्यन्ते श्लो॒णया॑ का॒टम॑र्दति।  
-ब॒ण्डया॑ दह्यन्ते गृ॒हाः का॒णया॑ दीयते॒ स्वम् ॥
+कूट᳓यास्य सं᳓ शीर्यन्ते श्लोण᳓या कात᳓म् अर्दति ।  
+बण्ड᳓या दह्यन्ते गृहाः᳓ काण᳓या दीयते स्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

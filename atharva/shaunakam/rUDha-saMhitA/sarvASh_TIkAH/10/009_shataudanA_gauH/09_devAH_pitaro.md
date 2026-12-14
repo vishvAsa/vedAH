@@ -20,10 +20,10 @@ Ppp. reads *gandharvāpsaraso devā rudrān̄girasas tvā*. ⌊Cf. note to vs.
 The Gods, the Fathers, mortal men, Gandharvas, and Apsara- ses, All these will be the guards: o'ertake and pass the Atiratra, thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वाः पि॒तरो॑ मनु॒ष्या᳡ गन्धर्वाप्स॒रस॑श्च॒ ये।  
-ते त्वा॒ सर्वे॑ गोप्स्यन्ति॒ साति॑रा॒त्रमति॑ द्रव ॥
+देवाः᳓ पित᳓रो मनुष्या᳙ गन्धर्वाप्सर᳓सश् च ये᳓ ।  
+ते᳓ त्वा स᳓र्वे गोप्स्यन्ति सा᳓तिरात्र᳓म् अ᳓ति द्रव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

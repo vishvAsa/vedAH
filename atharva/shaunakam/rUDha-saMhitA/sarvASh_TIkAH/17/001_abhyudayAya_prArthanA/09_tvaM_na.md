@@ -19,10 +19,10 @@ The comm. takes *aktúbhis* in its sense of 'night.' Ppp. reads
 Do thou, O Indra, for our great good fortune, with thine in- violable rays protect us. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं न॑ इन्द्रमह॒ते सौभ॑गा॒याद॑ब्धेभिः॒ परि॑ पाह्य॒क्तुभि॒स्तवेद्वि॑ष्णो बहु॒धा वी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्विश्वरूपैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+त्वं᳓ न इन्द्र महते᳓ सौ᳓भगाया᳓दब्धेभिः प᳓रि पाह्य् अक्तु᳓भिस् त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙नि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्वरूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -40,10 +40,10 @@ water without touching earth! The verse does not need to be scanned as
 The speed of rivers craving heaven and cane, thou, Agni, art the waters' gall.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॒ द्यामुप॑वेत॒समव॑त्तरो न॒दीना॑म्।  
-अग्ने॑ पि॒त्तम॒पाम॑सि ॥
+उ᳓प द्या᳓म् उ᳓प वेतस᳓म् अ᳓वत्तरो नदी᳓नाम् ।  
+अ᳓ग्ने पित्त᳓म् अपा᳓म् असि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

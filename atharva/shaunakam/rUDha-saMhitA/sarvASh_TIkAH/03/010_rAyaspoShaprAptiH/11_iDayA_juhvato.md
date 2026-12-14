@@ -25,10 +25,10 @@ anacoluthon in **a, b** by declaring *yaje* = *yajāmahe*, and takes
 With fatness and libation we sacrifice and adore the Gods. Wealthy in kine may we retire to rest us in our modest homes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इड॑या॒ जुह्व॑तो व॒यं दे॒वान्घृ॒तव॑ता यजे।  
-गृ॒हानलु॑भ्यतो व॒यं सं॑ विशे॒मोप॒ गोम॑तः ॥
+इ᳓डया जु᳓ह्वतो वयं᳓ देवा᳓न् घृत᳓वता यजे ।  
+गृहा᳓न् अ᳓लुभ्यतो वयं᳓ सं विशेमो᳓प गो᳓मतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

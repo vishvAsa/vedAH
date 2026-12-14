@@ -22,10 +22,10 @@ But a note in his copy of the printed text here seems to prefer
 There moved through heaven a golden ship, a ship with cordage wrought of gold. There Gods obtained the Kushtha plant, the flower of immor- tality.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑र॒ण्ययी॒ नौर॑चर॒द्धिर॑ण्यबन्धना दि॒वि।  
-तत्रा॒मृत॑स्य॒ पुष्पं॑ दे॒वाः कुष्ठ॑मवन्वत ॥
+हिरण्य᳓यी नौ᳓र् अचरद् धि᳓रण्यबन्धना दिवि᳓ ।  
+त᳓त्रामृ᳓तस्य पु᳓ष्पं देवाः᳓ कु᳓ष्ठम् अवन्वत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

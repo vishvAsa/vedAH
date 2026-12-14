@@ -18,10 +18,10 @@ The other texts associate Bṛhaspati with this quarter.
 The sacrificers from above assail us, O Jatavedas, from the lofty quarter. For wronging Surya be they turned and troubled! I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य उ॒परि॑ष्टा॒ज्जुह्व॑ति जातवेद ऊ॒र्ध्वाया॑ दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-सूर्य॑मृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+य᳓ उप᳓रिष्टाज् जु᳓ह्वति जातवेद ऊर्ध्वा᳓या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+सू᳓र्यम् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -48,10 +48,10 @@ emendation to *-hyāḥ*. \*⌊But SPP's S^(m)., *ākṣvā́ikam*.⌋
 Make one thy salve, thine amulet another, drink one, and with another bathe thy body. So let the Chaturvira keep us guarded from the four bonds of Nirriti and Grahi.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आक्ष्वैकं॑ म॒णिमेकं॑ कृणुष्व स्ना॒ह्येके॒ना पि॒बैक॑मेषाम्।  
-चतु॑र्वीरं नैरृ॒तेभ्य॑श्च॒तुर्भ्यो॒ ग्राह्या॑ ब॒न्धेभ्यः॒ परि॑ पात्व॒स्मान् ॥
+आ᳓क्ष्वै᳓कं मणि᳓म् ए᳓कं क्र्णुष्व स्नाह्य् ए᳓केना᳓ पिबै᳓कम् एषाम् ।  
+च᳓तुर्वीरं नैरृते᳓भ्यश् चतु᳓र्भ्यो ग्रा᳓ह्या बन्धे᳓भ्यः प᳓रि पात्व् अस्मा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

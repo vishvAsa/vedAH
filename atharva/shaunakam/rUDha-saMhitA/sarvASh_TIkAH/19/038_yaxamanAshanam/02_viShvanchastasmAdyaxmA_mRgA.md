@@ -52,10 +52,10 @@ text of the comm. has *’py asi*.⌋ \*⌊But W's P.M.W., *mṛgā́ṁ*.⌋
 Consumptions flee apart from it as from a wild beast fly the deer. If thou, O Bdellium, art produced from Sindhu or hast come from sea, The quality of both have I taken to keep this man unscathed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्व॑ञ्च॒स्तस्मा॒द्यक्ष्मा॑ मृ॒गा अश्वा॑ इवेरते।  
-यद्गु॑ल्गु॒लु सै॑न्ध॒वं यद्वाप्यसि॑ समु॒द्रिय॑म् ॥
+वि᳓ष्वञ्चस् त᳓स्माद् य᳓क्ष्मा मृगा᳓ अ᳓श्वा इवेरते ।  
+य᳓द् गुल्गुलु᳓ सैन्धवं᳓ य᳓द् वा᳓प्य् अ᳓सि समुद्रि᳓यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,10 +22,10 @@ mānuṣeṣu riprā*. *Dikṣu* is read in Prāt. iv. 34 c.
 Let not men call me an illiberal giver. I give thee back the brindled cow, O singer. Attend in every place where men inhabit, with all thy powers, the hymn that tells my praises.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा मा॑ वोचन्नरा॒धसं॒ जना॑सः॒ पुन॑स्ते॒ पृश्निं॑ जरितर्ददामि।  
-स्तो॒त्रं मे॒ विश्व॒मा या॑हि॒ शची॑भिर॒न्तर्विश्वा॑सु॒ मानु॑षीषु दि॒क्षु ॥
+मा᳓ मा वोचन्न् अराध᳓सं ज᳓नासः पु᳓नस् ते पृ᳓श्निं जरितर् ददामि ।  
+स्तोत्रं᳓ मे वि᳓श्वम् आ᳓ याहि श᳓चीभिर् अन्त᳓र् वि᳓श्वासु मा᳓नुषीषु दिक्षु᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -27,10 +27,10 @@ akṣatam*.
 Open the well with hundred streams, exhaustless, with a thousand streams. So cause this corn of ours to be exhaustless, with a thousand streams.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदुत्सं॑ श॒तधा॑रं स॒हस्र॑धार॒मक्षि॑तम्।  
-ए॒वास्माके॒दं धा॒न्यं॑ स॒हस्र॑धार॒मक्षि॑तम् ॥
+उ᳓द् उ᳓त्सं शत᳓धारं सह᳓स्रधारम् अ᳓क्षितम् ।  
+एवा᳓स्मा᳓केदं᳓ धान्यं᳙ सह᳓स्रधारम् अ᳓क्षितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

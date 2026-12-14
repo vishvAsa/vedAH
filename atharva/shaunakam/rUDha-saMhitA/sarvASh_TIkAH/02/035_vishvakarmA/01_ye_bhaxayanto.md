@@ -48,10 +48,10 @@ That is their offering to expiate the ill sacrifice
 A good sacrifice for us may Viśvakarman make it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये भ॒क्षय॑न्तो॒ न वसू॑न्यानृ॒धुर्यान॒ग्नयो॑ अ॒न्वत॑प्यन्त॒ धिष्ण्याः॑।  
-या तेषा॑मव॒या दुरि॑ष्टिः॒ स्वि॑ष्टिं न॒स्तां कृ॑णवद्वि॒श्वक॑र्मा ॥
+ये᳓ भक्ष᳓यन्तो न᳓ व᳓सून्य् आनृधु᳓र् या᳓न् अग्न᳓यो अन्व᳓तप्यन्त धि᳓ष्ण्याः ।  
+या᳓ ते᳓षाम् अवया᳓ दु᳓रिष्टिः स्वि᳙ष्टिं नस् तां᳓ कृणवद् विश्व᳓कर्मा ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

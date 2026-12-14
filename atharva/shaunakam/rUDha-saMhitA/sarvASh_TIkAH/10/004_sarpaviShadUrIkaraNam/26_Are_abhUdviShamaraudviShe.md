@@ -26,11 +26,11 @@ prathamaḥ*" (see vs. i).⌋
 The bane hath fled afar. It wept, and asked the poison how it fared.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒रे अ॑भूद्वि॒षम॑रौद्वि॒षे वि॒षम॑प्रा॒गपि॑।  
-अ॒ग्निर्वि॒षमहे॒र्निर॑धा॒त्सोमो॒ निर॑णयीत्।  
-दं॒ष्टार॒मन्व॑गाद्वि॒षमहि॑रमृत ॥
+आरे᳓ अभूद् विष᳓म् अरौद् विषे᳓ विष᳓म् अप्राग् अ᳓पि ।  
+अग्नि᳓र् विष᳓म् अ᳓हेर् नि᳓र् अधात् सो᳓मो नि᳓र् अणयीत् ।  
+दंष्टा᳓रम् अ᳓न्व् अगाद् विष᳓म् अ᳓हिर् अमृत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

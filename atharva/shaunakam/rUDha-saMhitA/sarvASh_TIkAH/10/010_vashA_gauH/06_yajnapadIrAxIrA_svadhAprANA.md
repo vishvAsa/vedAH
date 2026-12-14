@@ -21,10 +21,10 @@ nowhere else). There is no need of calling the verse *virāj*.
 Her foot is sacrifice, her milk libation, Svadha her breath, Mahi- luka the mighty: To the God goes with prayer the Cow who hath Parjanya for her lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॑ज्ञप॒दीरा॑क्षीरा स्व॒धाप्रा॑णा म॒हीलु॑का।  
-व॒शा प॒र्जन्य॑पत्नी दे॒वाँ अप्ये॑ति॒ ब्रह्म॑णा ॥
+यज्ञपदी᳓राक्षीरा स्वधा᳓प्राणा मही᳓लुका ।  
+वशा᳓ पर्ज᳓न्यपत्नी देवाँ᳓ अ᳓प्य् एति ब्र᳓ह्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

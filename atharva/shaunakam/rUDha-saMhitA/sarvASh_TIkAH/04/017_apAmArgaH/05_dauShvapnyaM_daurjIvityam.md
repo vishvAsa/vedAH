@@ -25,10 +25,10 @@ special kind of demon or demoniac (quoting RV. i. 185. 2); and the
 Ill dream and wretchedness of life, Rakshasa, monster, stingy hags, All the she-fiends of evil name and voice, we drive away from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दौष्व॑प्न्यं॒ दौर्जी॑वित्यं॒ रक्षो॑ अ॒भ्व॑मरा॒य्यः॑।  
-दु॒र्णाम्नीः॒ सर्वा॑ दु॒र्वाच॒स्ता अ॒स्मन्ना॑शयामसि ॥
+दौ᳓ष्वप्न्यं दौ᳓र्जीवित्यं र᳓क्षो अभ्व᳙म् अराय्यः᳙ ।  
+दुर्णा᳓म्नीः स᳓र्वा दुर्वा᳓चस् ता᳓ अस्म᳓न् नाशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ The verse is quoted in Kāuś. 61. 3, next after the four preceding ones.
 This stedfast realm is Queen. To her be homage! To me and to my sons may she be gracious. Guard thou, O Goddess Aditi, all-bounteous, our cooked oblation as an active warder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वेयं वि॒राण्नमो॑ अस्त्व॒स्यै शि॒वा पु॒त्रेभ्य॑ उ॒त मह्य॑मस्तु।  
-सा नो॑ देव्यदिते विश्ववार॒ इर्य॑ इव गो॒पा अ॒भि र॑क्ष प॒क्वम् ॥
+ध्रुवे᳓यं᳓ विरा᳓ण् न᳓मो अस्त्व् अस्यै᳓ शिवा᳓ पुत्रे᳓भ्य उत᳓ म᳓ह्यम् अस्तु ।  
+सा᳓ नो देव्य् अदिते विश्ववार इ᳓र्य इव गोपा᳓ अभि᳓ रक्ष पक्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

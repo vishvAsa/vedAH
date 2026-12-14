@@ -28,9 +28,9 @@ tṛtīyaḥ saptako dṛṣṭo "bṛhaspatiḥ śirasy" api:
 ब्रह्म॑णा॒ मुखे॑न ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न च॑ सर्वज्या॒निं जी॒यते॑ पु॒रैनं॑ ज॒रसः॑ प्रा॒णो ज॑हाति ॥
+न᳓ च सर्वज्यानिं᳓ जीय᳓ते पुरै᳓नं जर᳓सः प्राणो᳓ जहाति ।
 </details>
 
 <details><summary>पदपाठः</summary>

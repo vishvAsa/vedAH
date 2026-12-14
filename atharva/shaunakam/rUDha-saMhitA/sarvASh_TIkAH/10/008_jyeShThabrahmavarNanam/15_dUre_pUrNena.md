@@ -20,10 +20,10 @@ The verse, as noted above, is wanting in Ppp. ⌊Pāda **c** occurs as x.
 With the full vase he dwells afar, is left far off what time it fails, A mighty Being in creation's centre: to him the rulers of the realms bring tribute.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दू॒रे पू॒र्णेन॑ वसति दू॒र ऊ॒नेन॑ हीयते।  
-म॒हद्य॒क्षं भुव॑नस्य॒ मध्ये॒ तस्मै॑ ब॒लिं रा॑ष्ट्र॒भृतो॑ भरन्ति ॥
+दूरे᳓ पूर्णे᳓न वसति दूर᳓ ऊने᳓न हीयते ।  
+मह᳓द् यक्षं᳓ भु᳓वनस्य म᳓ध्ये त᳓स्मै बलिं᳓ राष्ट्रभृ᳓तो भरन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

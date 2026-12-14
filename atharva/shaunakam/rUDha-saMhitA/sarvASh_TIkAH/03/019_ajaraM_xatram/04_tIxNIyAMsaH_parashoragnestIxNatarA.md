@@ -20,10 +20,10 @@ deficiency in **a**.
 Keener than is the axe's edge, keener than Agni's self are they, Keener than Indra's bolt are they whose Priest and President am I.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तीक्ष्णी॑यांसः पर॒शोर॒ग्नेस्ती॒क्ष्णत॑रा उ॒त।  
-इन्द्र॑स्य॒ वज्रा॒त्तीक्ष्णी॑यांसो॒ येषा॒मस्मि॑ पु॒रोहि॑तः ॥
+ती᳓क्ष्णीयांसः परशो᳓र् अग्ने᳓स् तीक्ष्ण᳓तरा उत᳓ ।  
+इ᳓न्द्रस्य व᳓ज्रात् ती᳓क्ष्णीयांसो ये᳓षाम् अ᳓स्मि पुरो᳓हितः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

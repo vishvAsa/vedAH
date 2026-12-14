@@ -27,10 +27,10 @@ caturdaśa ca:* that is 14 over 20.⌋
 In the primeval waters cold the body is deposited. In this there is the power of growth: from this is power of growth declared.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒प्सु स्ती॒मासु॑ वृ॒द्धासु॒ शरी॑रमन्त॒रा हि॒तम्।  
-तस्मि॒ञ्छवोऽध्य॑न्त॒रा तस्मा॒च्छवोऽध्यु॑च्यते ॥
+अप्सु᳓ स्तीमा᳓सु वृद्धा᳓सु श᳓रीरम् अन्तरा᳓ हित᳓म् ।  
+त᳓स्मिं छ᳓वो᳓ ऽधि अन्तरा᳓ त᳓स्माच् छ᳓वो᳓ ऽध्य् उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

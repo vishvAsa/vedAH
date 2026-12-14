@@ -27,10 +27,10 @@ into Vedic study; both also (35, 36) are reckoned as belonging to the
 Whatever lustre is in dice, whatever lustre is in wine, Whatever lustre is in cows, Asvins, endue this dame therewith.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यच्च॒ वर्चो॑अ॒क्षेषु॒ सुरा॑यां च॒ यदाहि॑तम्।  
-यद्गोष्व॑श्विना॒ वर्च॒स्तेने॒मांवर्च॑सावतम् ॥
+य᳓च् च व᳓र्चो अक्षे᳓षु सु᳓रायां च य᳓द् आ᳓हितम् ।  
+य᳓द् गो᳓ष्व् अश्विना व᳓र्चस् ते᳓नेमां᳓ व᳓र्चसावतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -42,11 +42,11 @@ mulalaṁ sulapāyati sa saṁpiṣṭyo upāyati*. We had **d** above as iv. 3.
 His feet that he may walk no more, his hands that he may do no harm. The robber who comes hitherward goes crushed and mutilated hence, Goes hence, goes far away from us, goes hence and bears no spoil away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र पा॑दौ॒ न यथाय॑ति॒ प्र हस्तौ॒ न यथाशि॑षत्।  
-यो म॑लि॒म्लुरु॒पाय॑ति॒ स संपि॑ष्टो॒ अपा॑यति।  
-अपा॑यति॒ स्वपा॑यति॒ शुष्के॑ स्था॒णावपा॑यति ॥
+प्र᳓ पादौ न᳓ य᳓था᳓यति प्र᳓ ह᳓स्तौ न᳓ य᳓था᳓शिषत् ।  
+यो᳓ मलिम्लु᳓र् उपा᳓यति स᳓ सं᳓पिष्टो अ᳓पायति ।  
+अ᳓पायति स्व᳓पायति शु᳓ष्के स्थाणा᳓व् अ᳓पायति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

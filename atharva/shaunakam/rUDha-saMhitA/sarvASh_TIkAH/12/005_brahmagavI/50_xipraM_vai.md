@@ -22,9 +22,9 @@ ataṁ nu dā*.
 Quickly they ask about him, What is this? What thing hath happened here?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षि॒प्रं वै तस्य॑ पृच्छन्ति॒ यत्तदासी॑३दि॒दं नु ता३दिति॑ ॥
+क्षिप्रं᳓ वै᳓ त᳓स्य पृछन्ति य᳓त् त᳓द् आ᳓सी३द् इदं᳓ नु᳓ ता᳓३द् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

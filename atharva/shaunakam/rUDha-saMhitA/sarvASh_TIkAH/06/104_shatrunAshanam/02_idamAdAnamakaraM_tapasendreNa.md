@@ -19,10 +19,10 @@ dviṣato mama*.
 This bond, made keen by Indra, I have formed with heat of holy zeal. Securely bind our enemies, O Agni, who are standing here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमा॒दान॑मकरं॒ तप॒सेन्द्रे॑ण॒ संशि॑तम्।  
-अ॒मित्रा॒ येऽत्र॑ नः॒ सन्ति॒ तान॑ग्न॒ आ द्या॒ त्वम् ॥
+इद᳓म् आदा᳓नम् अकरं त᳓पसे᳓न्द्रेण सं᳓शितम् ।  
+अमि᳓त्रा ये᳓ ऽत्र नः स᳓न्ति ता᳓न् अग्न आ᳓ द्या त्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

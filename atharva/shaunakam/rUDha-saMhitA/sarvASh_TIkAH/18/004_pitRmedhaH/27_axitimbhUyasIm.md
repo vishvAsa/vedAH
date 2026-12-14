@@ -18,9 +18,9 @@ Anukr. and the mss. reckon it as an independent verse.
 More immortality!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अक्षि॑तिं॒भूय॑सीम् ॥
+अ᳓क्षितिं भू᳓यसीम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

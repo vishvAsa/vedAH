@@ -8,10 +8,10 @@ title = "०६ त्रिंशद्धामा वि"
 Song is bestowed upon the Bird. It reigns supreme throughout thirty realms Throughout the days at break of morn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिं॒शद्धामा॒ वि रा॑जति॒ वाक्प॑त॒ङ्गो अ॑शिश्रियत्।  
-प्रति॒ वस्तो॒रह॒र्द्युभिः॑ ॥
+त्रिंश᳓द् धा᳓मा वि᳓ राजति वा᳓क् पतङ्गो᳓ अशिश्रियत् ।  
+प्र᳓ति व᳓स्तोर् अ᳓हर् द्यु᳓भिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

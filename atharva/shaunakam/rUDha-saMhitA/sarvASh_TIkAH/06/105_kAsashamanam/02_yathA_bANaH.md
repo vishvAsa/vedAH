@@ -14,10 +14,10 @@ title = "०२ यथा बाणः"
 Rapidly as an arrow flies away with keenly-sharpened point, So swiftly flee away, O Cough, over the region of the earth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ बाणः॒ सुसं॑शितः परा॒पत॑त्याशु॒मत्।  
-ए॒वा त्वं का॑से॒ प्र प॑त पृथि॒व्या अनु॑ सं॒वत॑म् ॥
+य᳓था बा᳓णः सु᳓संशितः पराप᳓तत्य् आशुम᳓त् ।  
+एवा᳓ त्वं᳓ कासे प्र᳓ पत पृथिव्या᳓ अ᳓नु संव᳓तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

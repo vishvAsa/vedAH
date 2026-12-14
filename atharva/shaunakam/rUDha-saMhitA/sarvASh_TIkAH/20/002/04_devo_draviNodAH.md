@@ -8,9 +8,9 @@ title = "०४ देवो द्रविणोदाः"
 Let the God, Granter of Wealth, from the Potar's cup drink Trishtups, according to the season Soma from heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वो द्र॑विणो॒दाः पो॒त्रात्सु॒ष्टुभः॑ स्व॒र्कादृ॒तुना॒ सोमं॑ पिबतु ॥
+देवो᳓ द्रविणोदाः᳓ पोत्रा᳓त् सुष्टु᳓भः स्वर्का᳓द् ऋतु᳓ना सो᳓मं पिबतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

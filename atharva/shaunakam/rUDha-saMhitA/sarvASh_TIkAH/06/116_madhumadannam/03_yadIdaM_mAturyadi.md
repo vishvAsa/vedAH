@@ -26,10 +26,10 @@ api parijanāt!*
 Whether this sin into our heart hath entered regarding mother, father, son or brother, Auspicious be to us the zeal and spirit of all the fathers who are here among us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदी॒दं मा॒तुर्यदि॑ पि॒तुर्नः॒ परि॒ भ्रातुः॑ पु॒त्राच्चेत॑स॒ एन॒ आग॑न्।  
-याव॑न्तो अ॒स्मान्पि॒तरः॒ सच॑न्ते॒ तेषां॒ सर्वे॑षां शि॒वो अ॑स्तु म॒न्युः ॥
+य᳓दीदं᳓ मातु᳓र् य᳓दि पितु᳓र् नः प᳓रि भ्रा᳓तुः पुत्रा᳓च् चे᳓तस ए᳓न आ᳓गन् ।  
+या᳓वन्तो अस्मा᳓न् पित᳓रः स᳓चन्ते ते᳓षां स᳓र्वेषां शिवो᳓ अस्तु मन्युः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

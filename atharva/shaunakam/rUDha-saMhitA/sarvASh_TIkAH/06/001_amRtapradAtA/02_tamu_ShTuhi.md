@@ -28,10 +28,10 @@ the sun is seen rising," and foolishly gives as alternative sense of
 Yea, praise him whose home is in the river, Son of Truth, the youthful, gracious friend whose word is guileless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमु॑ ष्टुहि॒ यो अ॒न्तः सिन्धौ॑ सू॒नुः स॒त्यस्य॒ युवा॑न॒म्।  
-अद्रो॑घवाचं सु॒शेव॑म् ॥
+त᳓म् उ ष्टुहि यो᳓ अन्तः᳓ सि᳓न्धौ सूनुः᳓ ।  
+सत्य᳓स्य यु᳓वानम् अ᳓द्रोघवाचं सुशे᳓वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

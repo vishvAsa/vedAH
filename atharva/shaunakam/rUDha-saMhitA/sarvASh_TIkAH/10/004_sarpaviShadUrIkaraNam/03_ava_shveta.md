@@ -29,10 +29,10 @@ called *upariṣṭād bṛhatī*.
 Strike out, white courser! with thy foot, strike both with fore and hinder foot, Stay the dire poison of the Snakes, and make it weak as soaking wood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ श्वेत प॒दा ज॑हि॒ पूर्वे॑ण॒ चाप॑रेण च।  
-उ॑दप्लु॒तमि॑व॒ दार्वही॑नामर॒सं वि॒षं वारु॒ग्रम् ॥
+अ᳓व श्वेत पदा᳓ जहि पू᳓र्वेण चा᳓परेण च ।  
+उदप्लुत᳓म् इव दा᳓र्व् अ᳓हीनाम् अरसं᳓ विषं᳓ वा᳓र् उग्र᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

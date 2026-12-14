@@ -21,10 +21,10 @@ the second definition of it in the Anukr. notices this.
 May Indra-Agni, Heaven-Earth, Matarisvan, may Mitra-Varuna, Bhaga, both the Asvins, Brihaspati, the host of Maruts, Brahma, and Soma magnify this dame with offspring.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑न्द्रा॒ग्नीद्यावा॑पृथि॒वी मा॑त॒रिश्वा॑ मि॒त्रावरु॑णा॒ भगो॑ अ॒श्विनो॒भा।  
-बृह॒स्पति॑र्म॒रुतो॒ ब्रह्म॒ सोम॑ इ॒मां नारीं॑ प्र॒जया॑ वर्धयन्तु ॥
+इन्द्राग्नी᳓ द्या᳓वापृथिवी᳓ मातरि᳓श्वा मित्रा᳓व᳓रुणा भ᳓गो अश्वि᳓नोभा᳓ ।  
+बृ᳓हस्प᳓तिर् मरु᳓तो ब्र᳓ह्म सो᳓म इमां᳓ ना᳓रिं प्रज᳓या वर्धयन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

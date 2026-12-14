@@ -23,10 +23,10 @@ quite different; it reads for **a** *ye ’to bhūmiṣ pūrvā ”sit;* and, fo
 He may account himself well versed in ancient time who knows by name. The earth that was before this earth, which only wisest Sages know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येत आसी॒द्भूमिः॒ पूर्वा॒ याम॑द्धा॒तय॒ इद्वि॒दुः।  
-यो वै तां॑ वि॒द्यान्ना॒मथा॒ स म॑न्येत पुराण॒वित् ॥
+ये᳓त᳓ आ᳓सीद् भू᳓मिः पू᳓र्वा या᳓म् अद्धात᳓य इ᳓द् विदुः᳓ ।  
+यः᳓ वै᳓ तां विद्या᳓न् नाम᳓था स᳓ मन्येत पुराणवि᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

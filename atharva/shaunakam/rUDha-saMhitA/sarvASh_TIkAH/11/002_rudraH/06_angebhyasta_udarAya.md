@@ -19,10 +19,10 @@ Ppp. (omitting the first *te*) combines *an̄gebhyo ’darāya* and *jihvāyā
 We offer homage to thy limbs, thy belly, and thy tongue, and mouth we offer homage to thy smell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गे॑भ्यस्त उ॒दरा॑य जि॒ह्वाया॑ आ॒स्या᳡य ते।  
-द॒द्भ्यो ग॒न्धाय॑ ते॒ नमः॑ ॥
+अ᳓ङ्गेभ्यस् त उद᳓राय जिह्वा᳓या आस्या᳙य ते ।  
+दद्भ्यो᳓ गन्धा᳓य ते न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

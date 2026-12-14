@@ -21,10 +21,10 @@ i. 12. 34 and Āp. ix. 2. 9, in both with *rudra* for *astu* in **b**.
 Be homage, Rudra, unto thee approaching and departing hence! Homage to thee when standing still, to thee when seated and at rest!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्तेऽस्त्वाय॒ते नमो॑ अस्तु पराय॒ते।  
-नम॑स्ते रुद्र॒ तिष्ठ॑त॒ आसी॑नायो॒त ते॒ नमः॑ ॥
+न᳓मस् ते ऽस्त्व् आयते᳓ न᳓मो अस्तु परायते᳓ ।  
+न᳓मस् ते रुद्र ति᳓ष्ठत आ᳓सीनायोत᳓ ते न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

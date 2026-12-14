@@ -27,10 +27,10 @@ reads, for **b**, *mā jihvacaryaḥ prasuyuṣ kathāsya*.
 Let not the fiend with snapping jaws, nor darkness find thee: tongue, holy grass: how shouldst thou perish? May the Adityas and the Vasus, Indra and Agni raise thee and to health restore thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा त्वा॑ ज॒म्भः संह॑नु॒र्मा तमो॑ विद॒न्मा जि॒ह्वा ब॒र्हिः प्र॑म॒युः क॒था स्याः॑।  
-उत्त्वा॑दि॒त्या वस॑वो भर॒न्तूदि॑न्द्रा॒ग्नी स्व॒स्तये॑ ॥
+मा᳓ त्वा जम्भः᳓ सं᳓हनुर् मा᳓ त᳓मो विदन् मा᳓ जिह्वा᳓ बर्हि᳓स् प्रमयुः᳓ कथा᳓ स्याः ।  
+उ᳓त् त्वादित्या᳓ व᳓सवो भरन्तू᳓द् इन्द्राग्नी᳓ स्वस्त᳓ये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

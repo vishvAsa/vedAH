@@ -20,10 +20,10 @@ Or *aṅśumant* means 'rich in rays,' Soma having its secondary sense of
 Bhaga hath lifted up this man, and Soma with his filaments, Indra and Agni, and the Gods the Maruts, raised him up to health.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदे॑नं॒ भगो॑ अग्रभी॒दुदे॑नं॒ सोमो॑ अंशु॒मान्।  
-उदे॑नं म॒रुतो॑ दे॒वा उदि॑न्द्रा॒ग्नी स्व॒स्तये॑ ॥
+उ᳓द् एनं भ᳓गो अग्रभीद् उ᳓द् एनं सो᳓मो अंशुमा᳓न् ।  
+उ᳓द् एनं मरु᳓तो देवा᳓ उ᳓द् इन्द्राग्नी᳓ स्वस्त᳓ये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ pan̄kti*, as if it had 30 syllables.
 Accepting this oblation rich with fatness, be joyful here, ye Gods whose chief is Kama, Giving me freedom from mine adversaries.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमाज्यं॑ घृ॒तव॑ज्जुषा॒णाः काम॑ज्येष्ठा इ॒ह मा॑दयध्वम्।  
-कृ॒ण्वन्तो॒ मह्य॑मसप॒त्नमे॒व ॥
+इद᳓म् आ᳓ज्यं घृत᳓वज् जुषाणाः᳓ का᳓मज्येष्ठा इह᳓ मादयध्वम् ।  
+कृण्व᳓न्तो म᳓ह्यम् असपत्न᳓म् एव᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

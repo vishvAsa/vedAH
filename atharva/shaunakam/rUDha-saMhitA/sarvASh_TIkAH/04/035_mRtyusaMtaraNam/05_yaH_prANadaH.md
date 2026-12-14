@@ -73,10 +73,10 @@ attempt at emendation) reads
 Which hath become breath-giver, life-bestower; to which the worlds flow full of oil and fatness, To whom belong all the refulgent regions,--I with this Odana will conquer Mrityu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः प्रा॑ण॒दः प्रा॑ण॒दवा॑न्ब॒भूव॒ यस्मै॑ लो॒का घृ॒तव॑न्तः॒ क्षर॑न्ति।  
-ज्योति॑ष्मतीः प्र॒दिशो॒ यस्य॒ सर्वा॒स्तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ॥
+यः᳓ प्राणदः᳓ प्राणद᳓वान् बभू᳓व य᳓स्मै लोका᳓ घृत᳓वन्तः क्ष᳓रन्ति ।  
+ज्यो᳓तिष्मतीः प्रदि᳓शो य᳓स्य स᳓र्वास् ते᳓नौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

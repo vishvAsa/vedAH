@@ -23,10 +23,10 @@ etena haviṣā juhomi*.
 He flieth in the firmament observing all the things that be: We with this offering will adore the greatness of the Heavenly Hound.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षेण पतति॒ विश्वा॑ भू॒ताव॒चाक॑शत्।  
-शुनो॑ दि॒व्यस्य॒ यन्मह॒स्तेना॑ ते ह॒विषा॑ विधेम ॥
+अन्त᳓रिक्षेण पतति वि᳓श्वा भूता᳓वचा᳓कशत् ।  
+शु᳓नो दिव्य᳓स्य य᳓न् म᳓हस् ते᳓ना ते हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

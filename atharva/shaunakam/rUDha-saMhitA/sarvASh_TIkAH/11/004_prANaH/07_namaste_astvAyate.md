@@ -20,10 +20,10 @@ the verse after our 8, and reads *te ‘stu* in **a**, and *namo ‘stu* in
 Homage to thee when coming nigh, homage to thee departing hence! Homage, O Prana, be to thee when standing and when sitting still.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते अस्त्वाय॒ते नमो॑ अस्तु पराय॒ते।  
-नम॑स्ते प्राण॒ तिष्ठ॑त॒ आसी॑नायो॒त ते॒ नमः॑ ॥
+न᳓मस् ते अस्त्व् आयते᳓ न᳓मो अस्तु परायते᳓ ।  
+न᳓मस् ते प्राण ति᳓ष्ठत आ᳓सीनायोत᳓ ते न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

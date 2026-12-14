@@ -26,10 +26,10 @@ combines to *tā "huḥ.* ⌊Cf. Grohmann's interpretation. l.c., 403, 404.⌋
 When Agni blazed when he had pierced the Waters, whereat the Law-observers paid him homage, There, men assever, was thy loftiest birthplace: O Fever, yield- ing to our prayer avoid us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒ग्निरापो॒ अद॑हत्प्र॒विश्य॒ यत्राकृ॑ण्वन्धर्म॒धृतो॒ नमां॑सि।  
-तत्र॑ त आहुः पर॒मं ज॒नित्रं॒ स नः॑ संवि॒द्वान्परि॑ वृङ्ग्धि तक्मन् ॥
+य᳓द् अग्नि᳓र् आ᳓पो अ᳓दहत् प्रवि᳓श्य य᳓त्रा᳓कृण्वन् धर्मधृ᳓तो न᳓मांसि ।  
+त᳓त्र त आहुः परमं᳓ जनि᳓त्रं स᳓ नः संविद्वा᳓न् प᳓रि वृङ्ग्धि तक्मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

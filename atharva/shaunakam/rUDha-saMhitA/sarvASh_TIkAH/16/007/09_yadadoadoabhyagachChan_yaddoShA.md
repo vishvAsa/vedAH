@@ -21,9 +21,9 @@ vol. iii., p. 352.⌋
 Whatsoever I have met with, whether at dusk or during early night,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यददोअदोअ॒भ्यग॑च्छ॒न् यद्दोषा यत्पूर्वां॒ रात्रि॑म् ॥
+य᳓द् अदो᳓अदो अभ्य᳓गछं य᳓द् दो᳓षा᳓ य᳓त् पू᳓र्वां रा᳓त्रिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

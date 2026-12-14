@@ -24,10 +24,10 @@ comm. explains *krimīn* by *śarīrāntargatān sarvān kṣudrajantūn.*
 With Indra's mighty millstone, that which crushes worms of every sort, I bray and bruise the worms to bits like vetches on the grinding stone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ या म॒ही दृ॒षत्क्रिमे॒र्विश्व॑स्य॒ तर्ह॑णी।  
-तया॑ पिनष्मि॒ सं क्रिमी॑न्दृ॒षदा॒ खल्वाँ॑ इव ॥
+इ᳓न्द्रस्य या᳓ मही᳓ दृष᳓त् क्रि᳓मेर् वि᳓श्वस्य त᳓र्हणी ।  
+त᳓या पिनष्मि सं᳓ क्रि᳓मीन् दृष᳓दा ख᳓ल्वाँ इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

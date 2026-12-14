@@ -38,10 +38,10 @@ IFA. vi. 184.⌋
 When, with a very keen and cleasing razor, our hair and beards thou shavest as a barber, Smoothing our face steal not our vital forces.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्क्षु॒रेण॑ म॒र्चय॑ता सुते॒जसा॒ वप्ता॒ वप॑सि केशश्म॒श्रु।  
-शुभं॒ मुखं॒ मा न॒ आयुः॒ प्र मो॑षीः ॥
+य᳓त् क्षुरे᳓ण मर्च᳓यता सुतेज᳓सा व᳓प्ता व᳓पसि केशश्मश्रु᳓ ।  
+शु᳓भं मु᳓खं मा᳓ न आ᳓युः प्र᳓ मोषीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

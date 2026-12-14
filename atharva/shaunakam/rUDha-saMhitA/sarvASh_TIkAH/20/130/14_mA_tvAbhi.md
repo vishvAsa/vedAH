@@ -8,9 +8,9 @@ title = "१४ मा त्वाभि"
 let not our friend discover thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा त्वा॑भि॒ सखा॑ नो विदन् ॥
+मा᳓ त्वाभि स᳓खा नो विदन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -36,10 +36,10 @@ Slack be thy bowstring: downward go the wild beast that
 pursues the hare!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒र्णा मृ॒गस्य॒ दन्ता॒ अपि॑शीर्णा उ पृ॒ष्टयः॑।  
-नि॒म्रुक्ते॑ गो॒धा भ॑वतु नी॒चाय॑च्छश॒युर्मृ॒गः ॥
+मूर्णा᳓ मृग᳓स्य द᳓न्ता अ᳓पिशीर्णा उ पृष्ट᳓यः ।  
+निम्रु᳓क् ते गोधा᳓ भवतु नीचा᳓यच् छशयु᳓र् मृगः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

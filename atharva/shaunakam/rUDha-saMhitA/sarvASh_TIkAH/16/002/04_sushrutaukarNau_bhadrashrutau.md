@@ -19,9 +19,9 @@ ears' etc.
 Quick of hearing are mine ears; mine ears hear what is good- Fain would I hear a pleasant sound.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॒श्रुतौ॒कर्णौ॑ भद्र॒श्रुतौ॒ कर्णौ॑ भ॒द्रं श्लोकं॑ श्रूयासम् ॥
+सुश्रु᳓तौ क᳓र्णौ भद्रश्रु᳓तौ क᳓र्णौ भद्रं᳓ श्लो᳓कं श्रूयासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

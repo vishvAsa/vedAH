@@ -23,10 +23,10 @@ Prāt. iv. 3, note.⌋
 Water that kills Consumption, free from all Consumption, here I bring. With Agni, the immortal one, I enter and possess the house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा आपः॒ प्र भ॑राम्यय॒क्ष्मा य॑क्ष्म॒नाश॑नीः।  
-गृ॒हानुप॒ प्र सी॑दाम्य॒मृते॑न स॒हाग्निना॑ ॥
+इमा᳓ आ᳓पः प्र᳓ भराम्य् अयक्ष्मा᳓ यक्ष्मना᳓शनीः ।  
+गृहा᳓न् उ᳓प प्र᳓ सीदाम्य् अमृ᳓तेन सहा᳓ग्नि᳓ना ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

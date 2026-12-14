@@ -21,10 +21,10 @@ protection.' ⌊Ppp. combines *tataṣ k-* in **c**.⌋
 If, while her master owneth her, a carrion crow hath harmed her hair, His young boys die thereof, Decline o'ertakes them after fell disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑स्या॒ गोप॑तौ स॒त्या लोम॒ ध्वाङ्क्षो॒ अजी॑हिडत्।  
-ततः॑ कुमा॒रा म्रि॑यन्ते॒ यक्ष्मो॑ विन्दत्यनाम॒नात् ॥
+य᳓द् अस्या गो᳓पतौ सत्या᳓ लो᳓म ध्वा᳓ङ्क्षो अ᳓जीहिडत् ।  
+त᳓तः कुमारा᳓ म्रियन्ते य᳓क्ष्मो विन्दत्य् अनामना᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

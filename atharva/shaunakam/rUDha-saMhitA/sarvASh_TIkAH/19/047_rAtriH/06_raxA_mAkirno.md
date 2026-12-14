@@ -68,10 +68,10 @@ comm. reads the masculine, *-nās*.⌋
 Let not a fiends or spiteful man, let no ill-wisher master us. Let not the robber seize our cows, nor the wolf take our sheep today.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रक्षा॒ माकि॑र्नो अ॒घशं॑स ईशत॒ मा नो॑ दुः॒शंस॑ ईशत।  
-मा नो॑ अ॒द्य गवां॑ स्ते॒नो मावी॑नां॒ वृक॑ ईशत ॥
+र᳓क्षा मा᳓किर् नो अध᳓शंस ईशत मा᳓ नो दुःशं᳓स ईशत ।  
+मा᳓ नो अद्य᳓ ग᳓वां स्तेनो᳓ मा᳓वीनां वृ᳓क ईशत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

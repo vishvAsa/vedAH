@@ -22,10 +22,10 @@ three translators take it as nom.⌋.
 Strong art thou, Agni, conquering, all-surpassing. Crush down our foemen, ruin those who hate us. So let this measure, measured, being measured, make all our kin thy tributary vassals.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ सह॑स्वानभि॒भूर॒भीद॑सि॒ नीचो॒ न्यु᳡ब्ज द्विष॒तः स॒पत्ना॑न्।  
-इ॒यं मात्रा॑ मी॒यमा॑ना मि॒ता च॑ सजा॒तांस्ते॑ बलि॒हृतः॑ कृणोतु ॥
+अ᳓ग्ने स᳓हस्वान् अभिभू᳓र् अभी᳓द् असि नी᳓चो न्य् उ᳙ब्ज द्विषतः᳓ सप᳓त्नान् ।  
+इयं᳓ मा᳓त्रा मीय᳓माना मिता᳓ च सजातां᳓स् ते बलिहृ᳓तः कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

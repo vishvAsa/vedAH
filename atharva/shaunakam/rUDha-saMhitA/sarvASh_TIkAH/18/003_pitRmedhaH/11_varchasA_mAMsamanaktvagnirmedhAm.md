@@ -21,10 +21,10 @@ the comm. regards it as sharing with that verse.
 May Agni balm me thoroughly with splendour; may Vishnu. touch my lips with understanding. May all the Deities vouchsafe me riches, and pleasant Waters purify and cleanse me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्च॑सा॒ मांसम॑नक्त्व॒ग्निर्मे॒धां मे॒ विष्णु॒र्न्य᳡नक्त्वा॒सन्।  
-र॒यिं मे॒ विश्वे॒ निय॑च्छन्तु दे॒वाः स्यो॒ना मापः॒ पव॑नैः पुनन्तु ॥
+व᳓र्चसा मां᳓ स᳓म् अनक्त्व् अग्नि᳓र् मेधां᳓ मे वि᳓ष्णुर् न्य् अ᳙नक्त्व् आस᳓न् ।  
+रयिं᳓ मे वि᳓श्वे नि᳓ यछन्तु देवाः᳓ स्योना᳓ मा᳓पः प᳓वनैः पुनन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

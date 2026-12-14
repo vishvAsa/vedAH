@@ -18,10 +18,10 @@ know the great *brā́hmaṇa*.
 The man who knows the drawn-out string on which these crea- tures all are strung, The man who knows the thread's thread, he may know the mighty Brahmana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वि॒द्यात्सूत्रं॒ वित॑तं॒ यस्मि॒न्नोताः॑ प्र॒जा इ॒माः।  
-सूत्रं॒ सूत्र॑स्य॒ यो वि॒द्याद्स वि॑द्या॒द्ब्राह्म॑णं म॒हत् ॥
+यो᳓ विद्या᳓त् सू᳓त्रं वि᳓ततं य᳓स्मिन्न् ओ᳓ताः प्रजा᳓ इमाः᳓ ।  
+सू᳓त्रं सू᳓त्रस्य यो᳓ विद्या᳓द् स᳓ विद्याद् ब्रा᳓ह्मणं मह᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

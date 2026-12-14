@@ -19,10 +19,10 @@ Some of the mss. (including our W.) combine *manyús te* in **c**.
 With spell that Tvashtar sent to us I have dispelled thy jealousy. We mitigate and pacify the anger that thou feltest, Lord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वा॒ष्ट्रेणा॒हं वच॑सा॒ वि त॑ ई॒र्ष्याम॑मीमदम्।  
-अथो॒ यो म॒न्युष्टे॑ पते॒ तमु॑ ते शमयामसि ॥
+त्वाष्ट्रे᳓णाहं᳓ व᳓चसा वि᳓ त ईर्ष्या᳓म् अमीमदम् ।  
+अ᳓थो यो᳓ मन्यु᳓ष् टे पते त᳓म् उ ते शमयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

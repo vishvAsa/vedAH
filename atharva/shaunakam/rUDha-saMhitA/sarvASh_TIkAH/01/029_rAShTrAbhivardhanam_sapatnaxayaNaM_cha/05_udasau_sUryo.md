@@ -20,10 +20,10 @@ ungrammatically, *ayam* with *vacas.* ⌊Cf. also MP. i. 16. 5.⌋
 Yon Sun hath mounted up on high, and this my word hath mounted up That I may smite my foes and be slayer of rivals, rivalless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॒सौ सूर्यो॑ अगा॒दुदि॒दं मा॑म॒कं वचः॑।  
-यथा॒हं श॑त्रु॒हो ऽसा॑न्यसप॒त्नः स॑पत्न॒हा ॥
+उ᳓द् असौ᳓ सू᳓र्यो अगाद् उ᳓द् इदं᳓ मामकं᳓ व᳓चः ।  
+य᳓थाहं᳓ शत्रुहो᳓ ऽसान्य् असपत्नः᳓ सपत्नहा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

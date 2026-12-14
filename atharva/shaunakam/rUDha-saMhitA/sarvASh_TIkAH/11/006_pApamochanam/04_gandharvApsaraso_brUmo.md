@@ -18,10 +18,10 @@ distress.
 Gandharvas and Apsarases; the Asvins, Brahmanaspati, Aryaman, God, by name we call: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग॑न्धर्वाप्स॒रसो॑ ब्रूमो अ॒श्विना॒ ब्रह्म॑ण॒स्पति॑म्।  
-अ॑र्य॒मा नाम॒ यो दे॒वस्ते॑ नो मुञ्च॒न्त्वंह॑सः ॥
+गन्धर्वाप्सर᳓सो ब्रूमो अश्वि᳓ना ब्र᳓ह्मणस् प᳓तिम् ।  
+अर्यमा᳓ ना᳓म यो᳓ देव᳓स् ते नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

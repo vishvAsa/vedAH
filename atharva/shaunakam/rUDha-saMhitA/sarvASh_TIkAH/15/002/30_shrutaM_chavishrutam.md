@@ -14,9 +14,9 @@ is heard abroad the two footmen, mind the ⌊rough vehicle,
 Revelation and Tradition are his running attendants, Mind, etc., as above.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रु॒तं च॒विश्रु॑तं च परिष्क॒न्दौ मनो॑ विप॒थम् ॥
+श्रुतं᳓ च वि᳓श्रुतं च परिष्कन्दौ᳓ म᳓नो विपथ᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

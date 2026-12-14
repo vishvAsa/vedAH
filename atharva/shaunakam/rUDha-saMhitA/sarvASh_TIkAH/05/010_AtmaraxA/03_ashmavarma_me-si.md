@@ -17,10 +17,10 @@ etc.
 Thou art my wall of stone against the sinner who fights against me from the western quarter. May he encounter it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒श्म॒व॒र्म मे॑ऽसि॒ यो मा॒ प्र॒तीच्या॑ दि॒शोऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत् स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मा प्रती᳓च्या दिशो᳓ ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

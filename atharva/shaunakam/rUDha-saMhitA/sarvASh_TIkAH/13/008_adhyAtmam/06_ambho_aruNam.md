@@ -24,9 +24,9 @@ gāyatrī.*\]
 अम्भो॑ अरु॒णं र॑ज॒तं रजः॒ सह॒ इति॒ त्वोपा॑स्महे व॒यम्। नम॑स्ते॰ । अ॒न्नाद्ये॑न॒॰॥५१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अम्भो॑ अरु॒णं र॑ज॒तं रजः॒ सह॒ इति॒ त्वोपा॑स्महे व॒यम् ॥
+अ᳓म्भो अरुणं᳓ रजतं᳓ र᳓जः स᳓ह इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

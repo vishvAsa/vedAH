@@ -25,10 +25,10 @@ regular close. Ppp. has at end of **b** the more manageable reading
 The grief that pains me here, whoever caused it, not sent by fate, hath sprung from human action. I, suppliant, praise Heaven, Earth, and oft invoke them. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मेदम॑भि॒शोच॑ति॒ येन॑येन वा कृ॒तं पौरु॑षेया॒न्न दैवा॑त्।  
-स्तौमि॒ द्यावा॑पृथि॒वी ना॑थि॒तो जो॑हवीमि॒ ते नो॑ मुञ्चत॒मंह॑सः ॥
+य᳓न् मे᳓द᳓म् अभिशो᳓चति ये᳓नयेन वा कृतं᳓ पौ᳓रुषेयान् न᳓ दै᳓वात् ।  
+स्तौ᳓मि द्या᳓वापृथिवी᳓ नाथितो᳓ जोहवीमि ते᳓ नो मुञ्चतम् अँ᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

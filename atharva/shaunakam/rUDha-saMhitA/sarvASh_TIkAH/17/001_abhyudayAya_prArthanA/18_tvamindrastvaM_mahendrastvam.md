@@ -25,11 +25,11 @@ Indra, in the *darśapūrṇamāsa* ceremony. In our edition, the *ṁ* of
 Indra art thou, Mahendra thou, thou art the world, the Lord of Life. To thee is sacrifice performed: worshippers offer gifts to thee. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमिन्द्र॒स्त्वं म॑हे॒न्द्रस्त्वं लो॒कस्त्वं प्र॒जाप॑तिः।  
-तुभ्यं॑ य॒ज्ञो विता॑यते॒ तुभ्यं॑ जुह्वति॒ जुह्व॑त॒स्तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+त्व᳓म् इ᳓न्द्रस् त्व᳓म् महेन्द्र᳓स् त्वं᳓ लोक᳓स् त्वं᳓ प्रजा᳓पतिः ।  
+तु᳓भ्यं यज्ञो᳓ वि᳓ तायते तु᳓भ्यं जुह्वति जु᳓ह्वतस् त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

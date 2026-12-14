@@ -21,9 +21,9 @@ described. Ludwig translates this whole section ⌊and the next⌋, p. 529.
 Quickly, when he is smitten down by death, the clamorous vul- tures cry:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षि॒प्रं वै तस्या॒हन॑ने॒ गृध्राः॑ कुर्वत ऐल॒बम् ॥
+क्षिप्रं᳓ वै᳓ त᳓स्याह᳓नने गृ᳓ध्राः कुर्वत ऐलब᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ above). In our edition, *sūryamāsáyor* is a misprint for *sūryām-*.
 He who bestows a white-hooved ram, adequate to the place he holds, Offered with five cakes, lives on that, wasteless, while Sun and. Moon endure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्चा॑पूपं शिति॒पाद॒मविं॑ लो॒केन॒ संमि॑तम्।  
-प्र॑दा॒तोप॑ जीवति सूर्यामा॒सयो॒रक्षि॑तम् ॥
+प᳓ञ्चापूपं शितिपा᳓दम् अ᳓विं लोके᳓न सं᳓मितम् ।  
+प्रदातो᳓प जीवति सूर्यामास᳓योर् अ᳓क्षितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

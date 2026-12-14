@@ -20,10 +20,10 @@ Ppp. reads, in **a, b**, *palidānāṁ pariṣvañcanadasya ca;* and, for
 We loosen here the ties and bands of straw in bundles, and of clamps, Of all that compasses and binds the Lady Genius of the Home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑दं॒शानां॑ पल॒दानां॒ परि॑ष्वञ्जल्यस्य च।  
-इ॒दं मान॑स्य॒ पत्न्या॑ न॒द्धानि॒ वि चृ॑तामसि ॥
+संदंशा᳓नां पलदा᳓नां प᳓रिष्वञ्जल्यस्य च ।  
+इदं᳓ मा᳓नस्य प᳓त्न्या नद्धा᳓नि वि᳓ चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

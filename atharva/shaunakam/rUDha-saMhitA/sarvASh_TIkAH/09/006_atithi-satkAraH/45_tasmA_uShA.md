@@ -35,11 +35,11 @@ and reads *ūrjā* for *ūrjayā*.
 For him Dawn murmurs, and Savitar sings the prelude; Brihas- pati chants with vigour, and Tvashtar joins in with increase; the Visve Devah take up conclusion. He who hath this know- ledge is the abiding-place of welfare, of progeny, and of cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑ उ॒षा हिङ्कृ॑णोति सवि॒ता प्र स्तौ॑ति ।  
-बृह॒स्पति॑रू॒र्जयोद्गा॑यति॒ त्वष्टा॒ पुष्ट्या॒ प्रति॑ हरति॒ विश्वे॑ दे॒वा नि॒धन॑म्।  
-नि॒धनं॒ भूत्याः॑ प्र॒जायाः॑ पशू॒नां भ॑वति॒ य ए॒वं वेद॑ ।
+त᳓स्मा उषा᳓ हि᳓ङ् कृणोति सविता᳓ प्र᳓ स्तौति ।  
+बृ᳓हस्प᳓तिर् ऊर्ज᳓यो᳓द् गायति त्व᳓ष्टा पु᳓ष्ट्या प्र᳓ति हरति वि᳓श्वे देवा᳓ निध᳓नम् ॥  
+निध᳓नं भू᳓त्याः प्रजा᳓याः पशूनां᳓ भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

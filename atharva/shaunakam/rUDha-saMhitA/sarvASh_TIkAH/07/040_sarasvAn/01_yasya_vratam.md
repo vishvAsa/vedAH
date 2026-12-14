@@ -38,10 +38,10 @@ In whose vow all beasts move, in whose vow the waters stand,
 in whose vow the lord of nourishment is established—that Sarasvant we would invoke for aid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ व्र॒तं प॒शवो॒ यन्ति॒ सर्वे॒ यस्य॑ व्र॒त उ॑पतिष्ठन्त॒ आपः॑।  
-यस्य॑ व्र॒ते पु॑ष्ट॒पति॒र्निवि॑ष्ट॒स्तं सर॑स्वन्त॒मव॑से हवामहे ॥
+य᳓स्य व्रतं᳓ पश᳓वो य᳓न्ति स᳓र्वे य᳓स्य व्रत᳓ उपतिष्ठन्त आ᳓पः ।  
+य᳓स्य व्रते᳓ पुष्टप᳓तिर् नि᳓विष्टस् तं᳓ स᳓रस्वन्तम् अ᳓वसे हवामहे ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

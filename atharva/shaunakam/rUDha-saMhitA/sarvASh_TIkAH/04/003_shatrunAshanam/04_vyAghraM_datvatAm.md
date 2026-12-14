@@ -22,10 +22,10 @@ The robber then, and then the snake, the sorcerer, and then the
 wolf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्या॒घ्रं द॒त्वतां॑ व॒यं प्र॑थ॒मं ज॑म्भयामसि।  
-आदु॑ ष्टे॒नमथो॒ अहिं॑ यातु॒धान॒मथो॒ वृक॑म् ॥
+व्याघ्रं᳓ दत्व᳓तां वयं᳓ प्रथमं᳓ जम्भयामसि ।  
+आ᳓द् उ ष्टेन᳓म् अ᳓थो अ᳓हिं यातुधा᳓नम् अ᳓थो वृ᳓कम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

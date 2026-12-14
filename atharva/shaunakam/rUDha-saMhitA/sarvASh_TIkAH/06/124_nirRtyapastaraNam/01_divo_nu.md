@@ -27,10 +27,10 @@ uncanny and must be atoned for (*ākāśodakaplāvanadoṣaśānti*).
 From the high firmament, yea, out of heaven a water-drop with dew on me hath fallen. I, Agni! share the merit of the pious, with vigour, milk, and hymns and sacrifices.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वो नु मां बृ॑ह॒तो अ॒न्तरि॑क्षाद॒पां स्तो॒को अ॒भ्य᳡पप्त॒द्रसे॑न।  
-समि॑न्द्रि॒येण॒ पय॑सा॒हम॑ग्ने॒ छन्दो॑भिर्य॒ज्ञैः सु॒कृतां॑ कृ॒तेन॑ ॥
+दिवो᳓ नु᳓ मा᳓म् बृहतो᳓ अन्त᳓रिक्षाद् अपां᳓ स्तोको᳓ अभ्य् अ᳙पप्तद् र᳓सेन ।  
+स᳓म् इन्द्रिये᳓न प᳓यसाह᳓म् अग्ने छ᳓न्दोभिर् यज्ञैः᳓ सुकृ᳓तां कृते᳓न ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

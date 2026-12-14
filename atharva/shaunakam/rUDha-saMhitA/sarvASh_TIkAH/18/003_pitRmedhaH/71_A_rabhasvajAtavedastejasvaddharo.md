@@ -21,10 +21,10 @@ pile.
 Seize hold O Jatavedas; let thy flame be full of fervent heat. Consume his body: to the world of pious ones transport this man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ र॑भस्वजातवेद॒स्तेज॑स्व॒द्धरो॑ अस्तु ते।  
-शरी॑रमस्य॒ सं द॒हाथै॑नं धेहि सु॒कृता॑मुलो॒के ॥
+आ᳓ रभस्व जातवेदस् ते᳓जस्वद् ध᳓रो अस्तु ते ।  
+श᳓रीरम् अस्य सं᳓ दहा᳓थैनं देहि सुकृ᳓ताम् उ लोके᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

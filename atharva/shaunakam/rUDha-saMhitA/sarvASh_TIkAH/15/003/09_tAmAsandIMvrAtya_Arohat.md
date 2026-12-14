@@ -16,9 +16,9 @@ title = "०९ तामासन्दींव्रात्य आरोह
 The Vratya ascended that couch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तामा॑स॒न्दींव्रात्य॒ आरो॑हत् ॥
+ता᳓म् आसन्दीं᳓ व्रा᳓त्य आ᳓रोहत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

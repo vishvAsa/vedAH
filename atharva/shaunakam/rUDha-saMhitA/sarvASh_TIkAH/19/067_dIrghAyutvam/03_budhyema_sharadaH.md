@@ -16,9 +16,9 @@ title = "०३ बुध्येम शरदः"
 A hundred autumns may we know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बुध्ये॑म श॒रदः॑ श॒तम् ॥
+बु᳓ध्येम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

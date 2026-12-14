@@ -36,10 +36,10 @@ diesem, dem Hausherrn, *kāmāya* zu Liebe; oder gehört *asmāi* zu
 Here, verily, may you stay: go ye no farther. The strong Herd, Lord of Increase, drive you hither! To please this man may all the Gods together come unto you and be as dames who love him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हेद॑साथ॒ न प॒रो ग॑मा॒थेर्यो॑ गो॒पाः पु॑ष्ट॒पति॑र्व॒ आज॑त्।  
-अ॒स्मै कामा॒योप॑ का॒मिनी॒र्विश्वे॑ वो दे॒वा उ॑प॒संय॑न्तु ॥
+इहे᳓द् असाथ न᳓ परो᳓ गमाथे᳓र्यो गोपाः᳓ पुष्टप᳓तिर् व आ᳓जत् ।  
+अस्मै᳓ का᳓मायो᳓प कामि᳓नीर् वि᳓श्वे वो देवा᳓ उपसं᳓यन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

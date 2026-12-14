@@ -17,9 +17,9 @@ R. is the only ms. that has the last two words.
 All creatures become the worshippers of him who possesses this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्वा॑न्ये॒वास्य॑ भू॒तान्यु॑प॒सदो॑ भवन्ति॒ य ए॒वं वेद॑ ॥
+वि᳓श्वान्य् एवा᳓स्य भूता᳓न्य् उपस᳓दो भवन्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

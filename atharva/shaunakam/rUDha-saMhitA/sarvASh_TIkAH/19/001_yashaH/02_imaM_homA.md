@@ -22,10 +22,9 @@ last half of vs. 3 as refrain, instead of that of vs. 1.
 O Burnt Oblations, aid, and ye, Blent Offerings, this my sacrifice. Strengthen this sacrifice of mine, ye singers. I offer up a duly mixt oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं हो॑मा य॒ज्ञम॑वते॒मं सं॑स्रावणा उ॒त।  
-य॒ज्ञमि॒मं व॑र्धयता गिरः संस्रा॒व्ये᳡ण ह॒विषा॑ जुहोमि ॥
+इमं᳓ होमा यज्ञ᳓म् अवतेमं᳓ संस्रावणा उत᳓ यज्ञ᳓म् इमं᳓ वर्धयता गिरः संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

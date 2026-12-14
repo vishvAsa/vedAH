@@ -22,10 +22,10 @@ in fact, *ā ’ruham;* and, in **c**, *ahar ṇo ‘ty*.
 Thou for our weal, Aditya, hast mounted thy ship with hundred oars. Thou hast transported me to day: so bear me evermore to night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदि॑त्य॒नाव॒मारु॑क्षः श॒तारि॑त्रां स्व॒स्तये॑।  
-अह॒र्मात्य॑पीपरो॒ रात्रिं॑ स॒त्राति॑पारय ॥
+आ᳓दित्य ना᳓वम् आ᳓रुक्षः शता᳓रित्रां स्वस्त᳓ये ।  
+अ᳓हर् मा᳓त्य् अपीपरो रा᳓त्रिं सत्रा᳓ति पारय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

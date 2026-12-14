@@ -13,9 +13,9 @@ title = "१३ स परमान्दिशमनु"
 He went away to the supreme region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स प॑र॒मांदिश॒मनु॒ व्य᳡चलत् ॥
+स᳓ परमां᳓ दि᳓शम् अ᳓नु व्य् अ᳙चलत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

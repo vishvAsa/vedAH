@@ -25,10 +25,10 @@ regarding *iva* as dissyllabic, and therefore reckons the verses as
 As 'twere a strip cut round from skin of a white-footed an- telope, Bind, like a golden chain, O God, his witchcraft on the sorcerer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रि॑श्यस्येव परीशा॒सं प॑रि॒कृत्य॒ परि॑ त्व॒चः।  
-कृ॒त्यां कृ॑त्या॒कृते॑ देवा नि॒ष्कमि॑व॒ प्रति॑ मुञ्चत ॥
+रिश्यस्येव परीशासं᳓ परिकृ᳓त्य प᳓रि त्वचः᳓ ।  
+कृत्यां᳓ कृत्याकृ᳓ते देवा निष्क᳓म् इव प्र᳓ति मुञ्चत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

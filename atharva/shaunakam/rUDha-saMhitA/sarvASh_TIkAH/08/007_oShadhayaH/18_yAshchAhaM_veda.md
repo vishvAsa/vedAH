@@ -22,10 +22,10 @@ we are not acquainted with,' to correspond with W's version of
 The Plants I know myself, the plants that with mine eye I look upon, Plants yet unknown, and those we know, wherein we find that power is stored,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याश्चा॒हं वेद॑ वी॒रुधो॒ याश्च॒ पश्या॑मि॒ चक्षु॑षा।  
-अज्ञा॑ता जानी॒मश्च॒ या यासु॑ वि॒द्म च॒ संभृ॑तम् ॥
+या᳓श् चाहं᳓ वे᳓द वीरु᳓धो या᳓श् च प᳓श्यामि च᳓क्षुषा ।  
+अ᳓ज्ञाता जानीम᳓श् च या᳓ या᳓सु विद्म᳓ च सं᳓भृतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

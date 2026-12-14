@@ -26,10 +26,10 @@ cadence?⌋.
 Of these two, dancing round as 'twere, I cannot distinguish whether ranks before the other. A Male in weaves this web, a Male divides it: a Male hath stretched it to the cope of heaven
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तयो॑र॒हं प॑रि॒नृत्य॑न्त्योरिव॒ न वि जा॑नामि यत॒रा प॒रस्ता॑त्।  
-पुमा॑नेनद्वय॒त्युद्गृ॑णत्ति॒ पुमा॑नेन॒द्वि ज॑भा॒राधि॒ नाके॑ ॥
+त᳓योर् अहं᳓ परिनृ᳓त्यन्त्योर् इव न᳓ वि᳓ जानामि यतरा᳓ पर᳓स्तात् ।  
+पु᳓मान् एनद् वयत्य् उ᳓द् गृणन्ति पु᳓मान् एनद् वि᳓ जभारा᳓धि ना᳓के ॥
 </details>
 
 <details><summary>पदपाठः</summary>

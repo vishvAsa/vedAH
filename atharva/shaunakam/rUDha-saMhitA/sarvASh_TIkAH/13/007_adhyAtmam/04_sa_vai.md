@@ -16,9 +16,9 @@ title = "०४ स वै"
 स वै वा॒योर॑जायत॒ तस्मा॑द् वा॒युर॑जायत ॥३२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै वा॒योर॑जायत॒ तस्मा॑द्वा॒युर॑जायत ॥
+स᳓ वै᳓ वायो᳓र् अजायत त᳓स्माद् वायु᳓र् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

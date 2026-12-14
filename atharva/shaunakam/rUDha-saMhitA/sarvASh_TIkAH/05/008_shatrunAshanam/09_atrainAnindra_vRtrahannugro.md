@@ -23,11 +23,11 @@ as in **b**.
 Here, Indra Vritra-slayer, in thy strength pierce thou their vital. parts. Here, even here, attack them, O Indra. Thine own dear friend am I. Indra, we closely cling to thee. May we be in thy favouring grace.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अत्रै॑नानिन्द्र वृत्रहन्नु॒ग्रो मर्म॑णि विध्य।  
-अत्रै॒वैना॑न॒भि ति॒ष्ठेन्द्र॑ मे॒द्य१॒॑हं तव॑।  
-अनु॑ त्वे॒न्द्रा र॑भामहे॒ स्याम॑ सुम॒तौ तव॑ ॥
+अ᳓त्रैनान् इन्द्र वृत्रहन्न् उग्रो᳓ म᳓र्मणि विध्य ।  
+अ᳓त्रैवै᳓नान् अभि᳓ तिष्ठे᳓न्द्र मेद्य् अ᳙१हं᳓ त᳓व ।  
+अ᳓नु त्वेन्द्रा᳓ रभामहे स्या᳓म सुमतौ᳓ त᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

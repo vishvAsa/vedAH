@@ -28,10 +28,10 @@ which is doubtful. The comm. takes *mādhvī* as *madhuvidyāveditārāu*.
 Milk, molten butter offered when the mornings break,--this is your portion, Asvins! Come ye hitherward. Lords of the brave, balm-lovers, guards of sacrifice, drink ye the warm libation in the light of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदु॒स्रिया॒स्वाहु॑तं घृ॒तं पयो॒ऽयं स वा॑मश्विना भा॒ग आ ग॑तम्।  
-माध्वी॑ धर्तारा विदथस्य सत्पती त॒प्तं घ॒र्मं पि॑बतं रोचने दि॒वः ॥
+य᳓द् उस्रि᳓यास्व् आ᳓हुतं घृतं᳓ प᳓यो ऽयं᳓ स᳓ वाम् अश्विना भाग᳓ आ᳓ गतम् ।  
+मा᳓ध्वी धर्तारा विदथस्य सत्पती तप्तं᳓ घर्मं᳓ पिबतं रोचने᳓ दिवः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

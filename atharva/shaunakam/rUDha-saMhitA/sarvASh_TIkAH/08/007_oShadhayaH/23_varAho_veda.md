@@ -21,10 +21,10 @@ after *gandharvās* in **c**, and has for **d** *tā ihā ”yantv oṣadhīḥ*
 Well doth the wild boar know a Plant, the mungoose knows the Healing Herb. I call, to aid this man, the Plants which Serpents and Gandhar- vas know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॑रा॒हो वे॑द वी॒रुधं॑ नकु॒लो वे॑द भेष॒जीम्।  
-स॒र्पा ग॑न्ध॒र्वा या वि॒दुस्ता अ॒स्मा अव॑से हुवे ॥
+वराहो᳓ वेद वीरु᳓धं नकुलो᳓ वेद भेषजी᳓म् ।  
+सर्पा᳓ गन्धर्वा᳓ या᳓ विदु᳓स् ता᳓ अस्मा᳓ अ᳓वसे हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

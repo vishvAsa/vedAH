@@ -22,10 +22,10 @@ it is closely akin in sense. ⌊The comm. reads *tanvas* in **b**.⌋
 Burn gently, Agni, burn not up the body with too fervent heat. Let all thy force and fury be expended on the woods and earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं त॑प॒ माति॑तपो॒ अग्ने॒ मा त॒न्वं१॒॑ तपः॑।  
-वने॑षु॒ शुष्मो॑ अस्तु ते पृथि॒व्याम॑स्तु॒यद्धरः॑ ॥
+शं᳓ तप मा᳓ति तपो अ᳓ग्ने मा᳓ तन्व᳙१ं त᳓पः ।  
+व᳓णेषु शु᳓ष्मो अस्तु ते पृथिव्या᳓म् अस्तु य᳓द् ध᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

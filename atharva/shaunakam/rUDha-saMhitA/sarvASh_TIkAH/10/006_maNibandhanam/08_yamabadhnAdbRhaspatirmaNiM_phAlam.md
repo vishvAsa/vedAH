@@ -18,11 +18,11 @@ more and more etc. etc.
 The Charin Brihaspati, etc. This Charm hath Soma put on him for might, for hearing, and for sight. This yields him energy indeed, again, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्म॒णिं फालं॑ घृत॒श्चुत॑मु॒ग्रं ख॑दि॒रमोज॑से।  
-तं सोमः॒ प्रत्य॑मुञ्चत म॒हे श्रोत्रा॑य॒ चक्ष॑से।  
-सो अ॑स्मै॒ वर्च॒ इद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् मणिं᳓ फा᳓लं घृतश्चु᳓तम् उग्र᳓म् कधिर᳓म् ओ᳓जसे ।  
+तं᳓ सो᳓मः प्र᳓त्य् अमुञ्चत महे᳓ श्रो᳓त्राय च᳓क्षसे ।  
+सो᳓ अस्मै व᳓र्च इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्व᳓म् द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

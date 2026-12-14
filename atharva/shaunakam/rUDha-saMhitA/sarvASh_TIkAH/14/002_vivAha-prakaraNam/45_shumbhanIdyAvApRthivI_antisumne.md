@@ -26,10 +26,10 @@ use is evidently the one which gives the verse its place here.
 Splendid are Heaven and Earth, still near to bless us, mighty in their power; The seven streams have flowed: may they, Goddesses, free us from distress
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शुम्भ॑नी॒द्यावा॑पृथि॒वी अन्ति॑सुम्ने॒ महि॑व्रते।  
-आपः॑ स॒प्त सु॑स्रुवुर्दे॒वीस्ता नो॑मुञ्च॒न्त्वंह॑सः ॥
+शु᳓म्भनी द्या᳓वापृथिवी᳓ अ᳓न्तिसुम्ने म᳓हिव्रते ।  
+आ᳓पः सप्त᳓ सुस्रुवुर् देवी᳓स् ता᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

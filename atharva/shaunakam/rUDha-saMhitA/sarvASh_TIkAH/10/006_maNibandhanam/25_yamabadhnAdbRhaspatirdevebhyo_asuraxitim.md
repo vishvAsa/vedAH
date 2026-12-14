@@ -17,10 +17,10 @@ together with sweet drink—the amulet.
 The Amulet, etc. That Amulet here hath come to me with streams of butter and of mead, with sweet delicious beverage.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑म॒न्मधो॑र्घृ॒तस्य॒ धार॑या की॒लाले॑न म॒णिः स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमन् म᳓धोर् घृत᳓स्य धा᳓रया कीला᳓लेन मणिः᳓ सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

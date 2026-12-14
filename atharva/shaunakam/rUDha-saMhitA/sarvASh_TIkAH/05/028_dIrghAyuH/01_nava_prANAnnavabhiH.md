@@ -24,10 +24,10 @@ intended in it.
 For lengthened life, to last through hundred autumns, they equalize with nine the nine aspirations. Three in gold, three in silver, three in iron by heat are stablished in their several places.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नव॑ प्रा॒णान्न॒वभिः॒ सं मि॑मीते दीर्घायु॒त्वाय॑ श॒तशा॑रदाय।  
-हरि॑ते॒ त्रीणि॑ रज॒ते त्रीण्यय॑सि॒ त्रीणि॒ तप॒सावि॑ष्ठितानि ॥
+न᳓व प्राणा᳓न् नव᳓भिः सं᳓ मिमीते दीर्घायुत्वा᳓य शत᳓शारदाय ।  
+ह᳓रिते त्री᳓णि रजते᳓ त्री᳓ण्य् अ᳓यसि त्री᳓णि त᳓पसा᳓विष्ठितानि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

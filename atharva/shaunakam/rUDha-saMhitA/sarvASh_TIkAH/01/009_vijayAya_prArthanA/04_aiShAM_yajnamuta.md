@@ -23,10 +23,10 @@ with *buddhim*. The text is defaced in Ppp.; but in **d** can be read
 I have assumed their sacrifice, O Agni, their hopes, their glory,. and their riches' fulness. Prostrate beneath our feet his foes and rivals. Uplift him to the- loftiest cope of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐषां॑ य॒ज्ञमु॒त वर्चो॑ ददे॒ऽहं रा॒यस्पोष॑मु॒त चि॒त्तान्य॑ग्ने।  
-स॒पत्ना॑ अ॒स्मदध॑रे भवन्तूत्त॒मं नाक॒मधि॑ रोहये॒मम् ॥
+ऐ᳓षां यज्ञ᳓म् उत᳓ व᳓र्चो ददे ऽहं᳓ राय᳓स् पो᳓षम् उत᳓ चित्ता᳓न्य् अग्ने ।  
+सप᳓त्ना अस्म᳓द् अ᳓धरे भवन्तूत्तमं᳓ ना᳓कम् अ᳓धि रोहयेम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

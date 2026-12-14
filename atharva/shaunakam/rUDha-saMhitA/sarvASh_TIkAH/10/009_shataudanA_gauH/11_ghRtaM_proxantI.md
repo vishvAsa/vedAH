@@ -19,10 +19,10 @@ Ppp. reads in **b** *devāṅ devī*.
 Sprinkling down fatness, to the Gods will the beneficent God- dess go. Harm not thy dresser, Cow! To heaven, O Hundredfold Obla- tion, speed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तं प्रो॒क्षन्ती॑ सु॒भगा॑ दे॒वी दे॒वान्ग॑मिष्यति।  
-प॒क्तार॑मघ्न्ये॒ मा हिं॑सी॒र्दिवं॒ प्रेहि॑ शतौदने ॥
+घृतं᳓ प्रोक्ष᳓न्ती सुभ᳓गा देवी᳓ देवा᳓न् गमिष्यति ।  
+पक्ता᳓रम् अघ्न्ये मा᳓ हिंसीर् दि᳓वं प्रे᳓हि शतौदने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

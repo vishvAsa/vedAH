@@ -23,10 +23,10 @@ as "join" (*saṁyojayāmi*) ⌊BR. vi. 138, 'festhalten'⌋: RV. i. 24. 11
 Lord of the World, divine Gandharva, only he should be honoured in the Tribes and worshipped. Fast with my spell, celestial God, I hold thee. Homage to thee! Thy home is in the heavens.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒व्यो ग॑न्ध॒र्वो भुव॑नस्य॒ यस्पति॒रेक॑ ए॒व न॑म॒स्यो॑ वि॒क्ष्वीड्यः॑।  
-तं त्वा॑ यौमि॒ ब्रह्म॑णा दिव्य देव॒ नम॑स्ते अस्तु दि॒वि ते॑ स॒धस्थ॑म् ॥
+दिव्यो᳓ गन्धर्वो᳓ भु᳓वनस्य य᳓स् प᳓तिर् ए᳓क एव᳓ नमस्यो᳙ विक्ष्व् ई᳓ड्यः ।  
+तं᳓ त्वा यौमि ब्र᳓ह्मणा दिव्य देव न᳓मस् ते अस्तु दिवि᳓ ते सध᳓स्थम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

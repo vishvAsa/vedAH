@@ -16,10 +16,10 @@ title = "०६ छिन्द्धि दर्भ"
 Wound thou, my rivals, Darbha, etc. (as in 5, substituting. 'wound' for cleave.)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-छि॒न्द्धि द॑र्भ स॒पत्ना॑न्मे छि॒न्द्धि मे॑ पृतनाय॒तः।  
-छि॒न्द्धि मे॒ सर्वा॑न्दु॒र्हार्दो॑ छि॒न्द्धि मे॑ द्विष॒तो म॑णे ॥
+छिन्द्धि᳓ दर्भ सप᳓त्नान् मे छिन्द्धि᳓ मे पृतनायतः᳓ ।  
+छिन्द्धि᳓ मे स᳓र्वान् दुर्हा᳓र्दो छिन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

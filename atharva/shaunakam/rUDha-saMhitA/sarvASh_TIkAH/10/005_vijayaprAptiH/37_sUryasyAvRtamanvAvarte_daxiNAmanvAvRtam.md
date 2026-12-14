@@ -21,10 +21,10 @@ a turn to the right (vss. 25-35 were quoted in the next preceding rule).
 I follow Surya's course in heaven, the course that takes him to the South. May that bestow upon me wealth and glory of a Brahman's rank.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॑स्या॒वृत॑म॒न्वाव॑र्ते॒ दक्षि॑णा॒मन्वा॒वृत॑म्।  
-सा मे॒ द्रवि॑णं यच्छतु॒ सा मे॑ ब्राह्मणवर्च॒सम् ॥
+सू᳓र्यस्यावृ᳓तम् अन्वा᳓वर्ते द᳓क्षिणाम् अ᳓न्व् आवृ᳓तम् ।  
+सा᳓ मे द्र᳓विणं यछतु सा᳓ मे ब्राह्मणवर्चस᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

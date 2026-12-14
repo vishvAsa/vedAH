@@ -17,9 +17,9 @@ me; let both him of wet drops (*-dā́nu*) and Mātariśvan not desert me.
 Let not Unyoking and the Moist-fellied car desert me: let not the Sender of Moisture and Matarisvan forsake me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑मो॒कश्च॑मा॒र्द्रप॑विश्च॒ मा हा॑सिष्टामा॒र्द्रदा॑नुश्च मा मात॒रिश्वा॑ च॒ माहा॑सिष्टाम् ॥
+विमोक᳓श् च मार्द्र᳓पविश् च मा᳓ हासिष्टाम् आर्द्र᳓दानुश् च मा मातरि᳓श्वा च मा᳓ हासिष्टाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

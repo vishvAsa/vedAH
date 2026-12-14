@@ -22,10 +22,10 @@ has a curious **d**: *ādityāṣ putraṁ nāthagām abhayām atītā*.
 With lofty banner hath the God gone upward, and introduced the light, expelling darkness. He hath looked round on all the worlds, the Hero, the son of Aditi, Celestial Eagle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्के॒तुना॑ बृह॒ता दे॒व आग॒न्नपा॑वृ॒क्तमो॒ऽभि ज्योति॑रश्रैत्।  
-दि॒व्यः सु॑प॒र्णः स वी॒रो व्य᳡ख्य॒ददि॑तेः पु॒त्रो भुव॑नानि॒ विश्वा॑ ॥
+उ᳓त् केतु᳓ना बृहता᳓ देव᳓ आ᳓गन्न् अ᳓पावृक् त᳓मो ऽभि᳓ ज्यो᳓तिर् अश्रैत् ।  
+दिव्यः᳓ सुपर्णः᳓ स᳓ वीरो᳓ व्य् अ᳙ख्यद् अ᳓दितेः पुत्रो᳓ भु᳓वनानि वि᳓श्वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -21,9 +21,9 @@ brackets is called for by the sense.
 With dark-blue he envelops a detested rival, with red he pierces the man who hates him: so the theologians say.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नीले॑नै॒वाप्रि॑यं॒ भ्रातृ॑व्यं॒ प्रोर्णो॑ति॒ लोहि॑तेन द्वि॒षन्तं॑ विध्य॒तीति॑ब्रह्मवा॒दिनो॑ वदन्ति ॥
+नी᳓लेनैवा᳓प्रियं भ्रा᳓तृव्यं प्रो᳓र्णोति लो᳓हितेन द्विष᳓न्तं विध्यती᳓ति ब्रह्मवादि᳓नो वदन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

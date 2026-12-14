@@ -56,11 +56,11 @@ us in emending the accent to *paribrávīmi*. The comm. repeats *nadyā
 Kushtha, three several names hast thou, Naghamara, Nagharisha: let not mishap befall this man, For whom I make a charm of thee at eve, at morning, and by day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीणि॑ ते कुष्ठ॒ नामा॑नि नद्यमा॒रो न॒द्यारि॑षः।  
-नद्या॒यं पुरु॑सो रिषत्।  
-यस्मै॑ परि॒ब्रवी॑मि त्वा सा॒यंप्रा॑त॒रथो॒ दिवा॑ ॥
+त्री᳓णि ते कुष्ठ ना᳓मानि नद्यमारो᳓ नद्या᳓रिषः ।  
+न᳓द्यायं᳓ पु᳓रुसो रिषत् ।  
+य᳓स्मै परिब्र᳓वीमि त्वा सायं᳓प्रातर् अ᳓थो दि᳓वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

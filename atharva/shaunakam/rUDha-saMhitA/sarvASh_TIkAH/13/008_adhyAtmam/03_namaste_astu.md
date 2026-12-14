@@ -20,9 +20,9 @@ combination *te astu*.
 नम॑स्ते अस्तु पश्यत॒ पश्य॑ मा पश्यत ॥४८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते अस्तु पश्यत॒ पश्य॑ मा पश्यत ॥
+न᳓मस् ते अस्तु पश्यत प᳓श्य मा पश्यत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -27,10 +27,10 @@ norm of 30).—Here ends the first *anuvaka*, with 2 hymns and 65 verses.⌋
 Brahma hath passed within the fort, the golden castle; ne'er subdued, Bright with excessive brilliancy, compassed with glory round about.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒भ्राज॑मानां॒ हरि॑णीं॒ यश॑सा सं॒परी॑वृताम्।  
-पुरं॑ हिर॒ण्ययीं॒ ब्रह्मा वि॑वे॒शाप॑राजिताम् ॥
+प्रभ्रा᳓जमानां ह᳓रिणीं य᳓शसा संप᳓रीवृताम् ।  
+पु᳓रं हिरण्य᳓यीं ब्र᳓ह्मा᳓ विवेशा᳓पराजिताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

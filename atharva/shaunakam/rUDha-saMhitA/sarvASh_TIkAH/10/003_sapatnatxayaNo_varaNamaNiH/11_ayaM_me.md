@@ -20,10 +20,10 @@ authorize. Ppp. also exchanges the second halves of vss. 11 and 12.
 This Varana is on my breast, the sovran, the celestial Plant. Let it afflict my foemen as Indra quelled fiends and Asuras.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं मे॑ वर॒ण उर॑सि॒ राजा॑ दे॒वो वन॒स्पतिः॑।  
-स मे॒ शत्रू॒न्वि बा॑धता॒मिन्द्रो॒ दस्यू॑नि॒वासु॑रान् ॥
+अयं᳓ मे वरण᳓ उ᳓रसि रा᳓जा देवो᳓ व᳓नस्प᳓तिः ।  
+स᳓ मे श᳓त्रून् वि᳓ बाधताम् इ᳓न्द्रो द᳓स्यून् इवा᳓सुरान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

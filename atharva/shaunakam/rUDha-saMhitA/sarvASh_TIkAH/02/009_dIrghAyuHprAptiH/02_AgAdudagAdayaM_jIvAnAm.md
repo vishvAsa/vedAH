@@ -20,10 +20,10 @@ Ppp. has in **c** *abhūta* (for *abhūd u*), and in **d** *nṛṇām.*
 He hath arisen and come once more, rejoined the band of those who live. May he become the sire of sons, and of all men most fortunate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आगा॒दुद॑गाद॒यं जी॒वानां॒ व्रात॒मप्य॑गात्।  
-अभू॑दु पु॒त्राणां॑ पि॒ता नृ॒णां च॒ भग॑वत्तमः ॥
+आ᳓गाद् उ᳓द् अगाद् अयं᳓ जीवा᳓नां व्रा᳓तम् अ᳓प्य् अगात् ।  
+अ᳓भूद् उ पुत्रा᳓णां पिता᳓ नृणां᳓ च भ᳓गवत्तमः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -38,10 +38,10 @@ vi. 59 b, *vā́ta-dhrajās* is suggested—by R.?⌋
 Born from the womb, brought forth from wind and from the cloud, the first red bull comes onward thundering with the rain. Our bodies may he spare who, cleaving, goes straight on; he who, a single force, divides himself in three.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॑रायु॒जः प्र॑थ॒म उ॒स्रियो॒ वृषा॑ वातभ्र॒जा स्त॒नय॑न्नेति वृ॒ष्ट्या।  
-स नो॑ मृडाति त॒न्व॑ ऋजु॒गो रु॒जन्य एक॒मोज॑स्त्रे॒धा वि॑चक्र॒मे ॥
+जरायुजः᳓ प्रथम᳓ उस्रि᳓यो वृ᳓षा वाताभ्रजा᳓ स्तन᳓यन्न् एति वृष्ट्या᳓ ।  
+स᳓ नो मृडाति तन्व᳙ ऋजुगो᳓ रुज᳓न् य᳓ ए᳓कम् ओ᳓जस् त्रेधा᳓ विचक्रमे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

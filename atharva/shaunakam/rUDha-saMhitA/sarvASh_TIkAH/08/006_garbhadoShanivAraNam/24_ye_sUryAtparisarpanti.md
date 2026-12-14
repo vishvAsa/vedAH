@@ -21,10 +21,10 @@ that of *śváśurāt*. ⌊Cf. Geldner, *Ved. Stud.* i. 270.⌋
 Shy slinkers from the Sun, as slinks a woman from her husband's sire, Deep down into the heart of these let Baja and let Pinga pierce.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये सूर्या॑त्परि॒सर्प॑न्ति स्नु॒षेव॒ श्वशु॑रा॒दधि॑।  
-ब॒जश्च॒ तेषां॑ पि॒ङ्गश्च॒ हृद॒येऽधि॒ नि वि॑ध्यताम् ॥
+ये᳓ सू᳓र्यात् परिस᳓र्पन्ति स्नुषे᳓व श्व᳓शुराद् अ᳓धि ।  
+बज᳓श् च ते᳓षां पिङ्ग᳓श् च हृ᳓दये᳓ ऽधि नि᳓ विध्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -31,10 +31,10 @@ regards as alluding to the three kinds of fetter specified in vii. 83. 3
 Those fatal snares of thine which stand extended, threefold, O Varuna, seven by seven, May they all catch the man who tells a falsehood, and pass un- harmed the man whose words are truthful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॒ पाशा॑ वरुण स॒प्तस॑प्त त्रे॒धा तिष्ठ॑न्ति॒ विषि॑ता॒ रुष॑न्तः।  
-छि॒नन्तु॒ सर्वे॒ अनृ॑तं॒ वद॑न्तं॒ यः स॑त्यवा॒द्यति॒ तं सृ॑जन्तु ॥
+ये᳓ ते पा᳓शा वरुण सप्त᳓सप्त त्रेधा᳓ ति᳓ष्ठन्ति वि᳓षिता रु᳓षन्तः ।  
+छिन᳓न्तु स᳓र्वे अ᳓नृतं व᳓दन्तं यः᳓ सत्यवाद्य् अ᳓ति तं᳓ सृजन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

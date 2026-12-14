@@ -19,10 +19,10 @@ door. ⌊Bergaigne has a note on the vs., *Rel. Véd.* iii. 122.⌋
 I loosen and remove from thee thy covering formed by mats of reed. What Varuna hath firmly closed Mitra shall ope at early morn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इट॑स्य ते॒ वि चृ॑ता॒म्यपि॑नद्धमपोर्णु॒वन्।  
-वरु॑णेन॒ समु॑ब्जितां मि॒त्रः प्रा॒तर्व्यु᳡ब्जतु ॥
+इ᳓तस्य ते वि᳓ चृताम्य् अ᳓पिनद्धम् अपोर्णुव᳓न् ।  
+व᳓रुणेन स᳓मुब्जितां मित्रः᳓ प्रात᳓र् व्य् उ᳙ब्जतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

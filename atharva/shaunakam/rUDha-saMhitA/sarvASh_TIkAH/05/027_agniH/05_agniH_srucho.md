@@ -13,9 +13,9 @@ title = "०५ अग्निः स्रुचो"
 At holy rites and offerings Agni loveth the scoops: let this man worship Agni's greatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः स्रुचो॑ अध्व॒रेषु॑ प्र॒यक्षु॒ स य॑क्षदस्य महि॒मान॑म॒ग्नेः ॥
+अग्निः᳓ स्रु᳓चो अध्वरे᳓षु प्रय᳓क्षु स᳓ यक्षद् अस्य महिमा᳓नम् अग्नेः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

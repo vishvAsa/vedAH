@@ -28,10 +28,10 @@ combination when *ā* comes between two vowels (*upa-ā-itana* like
 Moving together, free from fear, with plenteous droppings in this pen, Bearing sweet milk-like Soma-juice, come hither free from all disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑जग्मा॒ना अबि॑भ्युषीर॒स्मिन्गो॒ष्ठे क॑री॒षिणीः॑।  
-बिभ्र॑तीः सो॒म्यं मध्व॑नमी॒वा उ॒पेत॑न ॥
+संजग्माना᳓ अ᳓बिभ्युषीर् अस्मि᳓न् गोष्ठे᳓ करीषि᳓णीः ।  
+बि᳓भ्रतीः सोम्यं᳓ म᳓ध्व् अनमीवा᳓ उपे᳓तन ॥
 </details>
 
 <details><summary>पदपाठः</summary>

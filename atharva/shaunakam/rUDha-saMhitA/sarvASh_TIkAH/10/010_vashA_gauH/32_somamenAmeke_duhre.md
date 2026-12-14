@@ -21,10 +21,10 @@ of RV. x. 154. 1 (= AV. xviii. 2. 14).⌋
 For Soma some have milked her: some worship the fatness she hath poured. They who have given a cow to him who hath this knowledge have gone up to the third region of the sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑मेना॒मेके॑ दुह्रे घृ॒तमेक॒ उपा॑सते।  
-य ए॒वं वि॒दुषे॑ व॒शां द॒दुस्ते॑ ग॒तास्त्रि॑दि॒वं दि॒वः ॥
+सो᳓मम् एनाम् ए᳓के दुह्रे घृत᳓म् ए᳓क उ᳓पासते ।  
+य᳓ एवं᳓ विदु᳓षे वशां᳓ ददु᳓स् ते गता᳓स् त्रिदिवं᳓ दिवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

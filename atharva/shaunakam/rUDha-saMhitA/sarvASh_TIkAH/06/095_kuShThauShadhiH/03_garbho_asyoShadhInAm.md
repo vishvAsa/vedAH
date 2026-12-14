@@ -27,10 +27,10 @@ c** are nearly v. 25. 7 **a, b, c**; and **d** is nearly v. 4. 6 **c**.⌋
 Thou art the infant of the plants, the infant of the Snowy Hills: The germ of every thing that is: free this my friend from his disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गर्भो॑ अ॒स्योष॑धीनां॒ गर्भो॑ हि॒मव॑तामु॒त।  
-गर्भो॒ विश्व॑स्य भू॒तस्ये॒मं मे॑ अग॒दं कृ॑धि ॥
+ग᳓र्भो अस्य् ओ᳓षधीनां ग᳓र्भो हिम᳓वताम् उत᳓ ।  
+ग᳓र्भो वि᳓श्वस्य भूत᳓स्येमं᳓ मे अगदं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

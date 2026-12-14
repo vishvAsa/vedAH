@@ -18,10 +18,10 @@ Ppp. reads for **d** *ud dharāmi sa mā mṛta* ⌊intending *mṛthās?*⌋.
 Death is the lord of bipeds, Death is sovran lord of quadrupeds. Away I bear thee from that: Death the ruler: be not thou afraid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्युरी॑शे द्वि॒पदां॑ मृ॒त्युरी॑शे॒ चतु॑ष्पदाम्।  
-तस्मा॒त्त्वां मृ॒त्योर्गोप॑ते॒रुद्भ॑रामि॒ स मा बि॑भेः ॥
+मृत्यु᳓र् ईशे द्विप᳓दां मृत्यु᳓र् ईशे च᳓तुष्पदाम् ।  
+त᳓स्मात् त्वां᳓ मृत्यो᳓र् गो᳓पतेर् उ᳓द् भरामि स᳓ मा᳓ बिभेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

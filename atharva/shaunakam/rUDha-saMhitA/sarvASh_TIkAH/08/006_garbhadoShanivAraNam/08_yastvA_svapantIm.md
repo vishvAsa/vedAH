@@ -26,10 +26,10 @@ authorities.
 Whoever steals to thee asleep or thinks to harm thee when awake,-- These hath it banished, as the Sun travelling round drives shade away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॑ स्व॒पन्तीं॒ त्सर॑ति॒ यस्त्वा॒ दिप्स॑ति॒ जाग्र॑तीम्।  
-छा॒यामि॑व॒ प्र तान्त्सूर्यः॑ परि॒क्राम॑न्ननीनशत् ॥
+य᳓स् त्वा स्वप᳓न्तीं त्स᳓रति य᳓स् त्वा दि᳓प्सति जा᳓ग्रतीम् ।  
+छाया᳓म् इव प्र᳓ ता᳓न्त् सू᳓र्यः परिक्रा᳓मन्न् अनीनशत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

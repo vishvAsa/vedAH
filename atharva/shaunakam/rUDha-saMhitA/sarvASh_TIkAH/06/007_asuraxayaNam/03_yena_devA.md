@@ -23,10 +23,10 @@ sambhaktavantaḥ*. ⌊Ppp. has for **c** *tebhir na adhi vocata*.⌋
 तेना॑ नः॒ शर्म॑ यच्छत ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ देवा॒ असु॑राणा॒मोजां॒स्यवृ॑णीध्वम्।  
-तेना॑ नः॒ शर्म॑ यच्छत ॥
+ये᳓न देवा अ᳓सुराणाम् ओ᳓जांस्य् अ᳓वृणीध्वम् ।  
+ते᳓ना नः श᳓र्म यछत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

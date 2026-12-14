@@ -28,10 +28,10 @@ Long-lived, speaking what is pleasing to them,
 May we enjoy the favour of the gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्वे॑ दे॒वा म॒रुत॒ इन्द्रो॑ अ॒स्मान॒स्मिन्द्वि॒तीये॒ सव॑ने॒ न ज॑ह्युः।  
-आयु॑ष्मन्तः प्रि॒यमे॑षां॒ वद॑न्तो व॒यं दे॒वानां॑ सुम॒तौ स्या॑म ॥
+वि᳓श्वे देवा᳓ मरु᳓त इ᳓न्द्रो अस्मा᳓न् अस्मि᳓न् द्विती᳓ये स᳓वने न᳓ जह्युः ।  
+आ᳓युष्मन्तः प्रिय᳓म् एषां व᳓दन्तो वयं᳓ देवा᳓नां सुमतौ᳓ स्याम ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

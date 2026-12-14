@@ -17,9 +17,9 @@ Here again the Anukr. requires us to read *divò ‘j-*.
 स वै दि॒वोऽजायत॒ तस्मा॒द् द्यौरध्य॑जायत ॥३३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै दि॒वो᳡जा॑यत॒ तस्मा॒द्द्यौरधि॑ अजायत ॥
+स᳓ वै᳓ दिवो᳓ ऽजायत त᳓स्माद् द्यौ᳓र् अ᳓धि अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

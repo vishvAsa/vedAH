@@ -22,10 +22,10 @@ pomegranate rind and mustard oil take the place of *arka*.⌋
 Taurum age, palpita, incresce et teipsum extende: per totum membrum increscat penis: hoc tu caede feminam.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ वृ॑षायस्व श्वसिहि॒ वर्ध॑स्व प्र॒थय॑स्व च।  
-य॑था॒ङ्गं व॑र्धतां॒ शेप॒स्तेन॑ यो॒षित॒मिज्ज॑हि ॥
+आ᳓ वृषायस्व श्वसिहि व᳓र्धस्व प्रथ᳓यस्व च ।  
+यथाङ्गं᳓ वर्धतां शे᳓पस् ते᳓न योषि᳓तम् इ᳓ज् जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

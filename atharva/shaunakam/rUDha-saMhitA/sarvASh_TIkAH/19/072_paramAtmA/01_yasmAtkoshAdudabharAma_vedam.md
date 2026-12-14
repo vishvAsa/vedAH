@@ -30,10 +30,10 @@ colophon.⌋
 Within the chest whence we before extracted the bunch of grass, this do we now deposit. Wrought is the sacrifice by power of Brahma. Through this assist me here, ye God, with Fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॒त्कोशा॑दु॒दभ॑राम॒ वेदं॒ तस्मि॑न्न॒न्तरव॑ दध्म एनम्।  
-कृ॒तमि॒ष्टं ब्रह्म॑णो वी॒र्ये᳡ण॒ तेन॑ मा देवा॒स्तप॑सावते॒ह ॥
+य᳓स्मात् को᳓शाद् उद᳓भराम वे᳓दं त᳓स्मिन्न् अन्त᳓र् अ᳓व दध्म एनम् ।  
+कृत᳓म् इष्टं᳓ ब्र᳓ह्मणो वीर्ये᳙ण ते᳓न मा देवास् त᳓पसावतेह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

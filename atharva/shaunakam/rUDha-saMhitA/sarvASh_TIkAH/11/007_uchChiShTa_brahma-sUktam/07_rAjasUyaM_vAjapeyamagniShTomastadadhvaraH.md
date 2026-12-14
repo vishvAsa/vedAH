@@ -20,10 +20,10 @@ Ppp. has in **b** the preferable reading *tato ‘dhvaraḥ*.
 The Vajapeya, Royal Rite, the Agnishoma and its forms, Hymns, joyfullest with living grass the Asvamedha, are therein,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रा॑ज॒सूयं॑ वाज॒पेय॑मग्निष्टो॒मस्तद॑ध्व॒रः।  
-अ॑र्काश्वमे॒धावुच्छि॑ष्टे जी॒वब॑र्हिर्म॒दिन्त॑मः ॥
+राजसू᳓यं वाजपे᳓यम् अग्निष्टोमः᳓ त᳓द् अध्वरः᳓ ।  
+अर्काश्वमेधा᳓व् उ᳓च्छिष्टे जीव᳓बर्हिर् मदि᳓न्तमः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

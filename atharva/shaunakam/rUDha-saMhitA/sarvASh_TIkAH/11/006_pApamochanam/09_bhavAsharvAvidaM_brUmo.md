@@ -21,10 +21,10 @@ refrain *te no muñcantv aṅhasaḥ*. The comm. has *vidmas* for *-ma* in
 Bhava and Sarva we address, and Rudra who is Lord of Beasts, Their arrows which we feel and know: may they be ever kind to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॑वाश॒र्वावि॒दं ब्रू॑मो रु॒द्रं प॑शु॒पति॑श्च॒ यः।  
-इषू॒र्या ए॑षां संवि॒द्म ता नः॑ सन्तु॒ सदा॑ शि॒वाः ॥
+भवाशर्वा᳓व् इदं᳓ ब्रूमो रुद्रं᳓ पशुप᳓तिश् च यः᳓ ।  
+इ᳓षूर् या᳓ एषां संविद्म᳓ ता᳓ नः सन्तु स᳓दा शिवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

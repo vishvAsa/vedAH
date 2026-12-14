@@ -28,10 +28,10 @@ else *aprayātar*, i.e. *sarvadā dhāryamāṇa.*
 This Parna-Amulet hath come, strong and destroying with its strength my rivals. The power of the Gods, the plants' sweet essence, may it incite me ceaselessly with vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयम॑गन्पर्णम॒णिर्ब॒ली बले॑न प्रमृ॒णन्त्स॒पत्ना॑न्।  
-ओजो॑ दे॒वानां॒ पय॒ ओष॑धीनां॒ वर्च॑सा मा जिन्व॒त्वप्र॑यावन् ॥
+आ᳓य᳓म् अगन् पर्णमणि᳓र् बली᳓ ब᳓लेन प्रमृण᳓न्त् सप᳓त्नान् ।  
+ओ᳓जो देवा᳓नां प᳓य ओ᳓षधीनां व᳓र्चसा मा जिन्वन्त्व् अ᳓प्रयावन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

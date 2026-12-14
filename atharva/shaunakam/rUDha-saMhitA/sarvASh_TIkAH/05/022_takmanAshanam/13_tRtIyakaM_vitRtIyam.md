@@ -23,10 +23,10 @@ of *śāradam;* and in **c** *viśvaśāradam* instead of *śītaṁ rūram*.
 Chase Fever whether cold or hot, brought by the summer or the rains, Tertian, intermittent, or autumnal, or continual.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृती॑यकं वितृती॒यं स॑द॒न्दिमु॒त शा॑र॒दम्।  
-त॒क्मानं॑ शी॒तं रू॒रं ग्रैष्मं॑ नाशय॒ वार्षि॑कम् ॥
+तृ᳓तीयकं वितृतीयं᳓ सदन्दि᳓म् उत᳓ शारद᳓म् ।  
+तक्मा᳓नं शीतं᳓ रूरं᳓ ग्रै᳓ष्मं नाशय वा᳓र्षिकम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

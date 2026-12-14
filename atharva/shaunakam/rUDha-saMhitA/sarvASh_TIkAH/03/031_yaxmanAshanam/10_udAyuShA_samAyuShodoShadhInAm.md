@@ -23,10 +23,10 @@ is to be understood from vs. 11.
 Rise up with life, conjoined with life. Up, with the sap of growing plants! I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदायु॑षा॒ समायु॒षोदोष॑धीनां॒ रसे॑न।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+उ᳓द् आ᳓युषा स᳓म् आ᳓युषो᳓द् ओ᳓षधीनां र᳓सेन ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

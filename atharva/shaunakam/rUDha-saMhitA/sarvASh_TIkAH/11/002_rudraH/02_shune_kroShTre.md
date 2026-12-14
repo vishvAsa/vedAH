@@ -29,10 +29,10 @@ mā viśyantu*.
 Cast not our bodies to the dog or jackal, nor, Lord of Beasts! to carrion-kites or vultures. Let not thy black voracious flies attack them; let not thy birds obtain them for their banquet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शुने॑ क्रो॒ष्ट्रे मा शरी॑राणि॒ कर्त॑म॒लिक्ल॑वेभ्यो॒ गृध्रे॑भ्यो॒ ये च॑ कृ॒ष्णा अ॑वि॒ष्यवः॑।  
-मक्षि॑कास्ते पशुपते॒ वयां॑सि ते विघ॒से मा वि॑दन्त ॥
+शु᳓ने क्रोष्ट्रे᳓ मा᳓ श᳓रीराणि क᳓र्तम् अलि᳓क्लवेभ्यो गृ᳓ध्रेभ्यो ये᳓ च कृष्णा᳓ अविष्य᳓वः ।  
+म᳓क्षिकास् ते पशुपते व᳓यांसि ते विघसे᳓ मा᳓ विदन्त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

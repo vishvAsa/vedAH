@@ -21,10 +21,10 @@ cf. introd.⌋
 I give those foemen up to Death: bound in the bonds of Death are they. I bind and carry them away to meet Death's wicked messengers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्यवे॒ऽमून्प्र य॑च्छामि मृत्युपा॒शैर॒मी सि॒ताः।  
-मृ॒त्योर्ये अ॑घ॒ला दू॒तास्तेभ्य॑ एना॒न्प्रति॑ नयामि ब॒द्ध्वा ॥
+मृत्य᳓वे ऽमू᳓न् प्र᳓ यछामि मृत्युपाशै᳓र् अमी᳓ सिताः᳓ ।  
+मृत्यो᳓र् ये᳓ अघला᳓ दूता᳓स् ते᳓भ्य एनान् प्र᳓ति नयामि बद्ध्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

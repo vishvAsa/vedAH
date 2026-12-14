@@ -20,10 +20,10 @@ equivalently.
 Let their hearts burst asunder, let their breath fly up and pass away. Let dryness of the mouth o'ertake our foemen, not the friendly ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्क॑सन्तु॒ हृद॑यान्यू॒र्ध्वः प्रा॒ण उदी॑षतु।  
-शौ॑ष्का॒स्यमनु॑ वर्तताम॒मित्रा॒न्मोत मि॒त्रिणः॑ ॥
+उ᳓त् कसन्तु हृ᳓दयान्य् ऊर्ध्वः᳓ प्राण᳓ उ᳓द् ईषतु ।  
+शौष्कास्य᳓म् अ᳓नु वर्तताम् अमि᳓त्रान् मो᳓त᳓ मित्रि᳓णः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

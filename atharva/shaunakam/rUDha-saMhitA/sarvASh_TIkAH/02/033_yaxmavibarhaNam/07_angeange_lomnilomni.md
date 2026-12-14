@@ -24,10 +24,10 @@ accent-mark has fallen out under *-ñcam* in **e**.
 In every member, every hair, in every joint wherein it lies, We with the exorcising spell of Kasyapa drive far away Con- sumption settled in thy skin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गेअ॑ङ्गे॒ लोम्नि॑लोम्नि॒ यस्ते॒ पर्व॑णिपर्वणि।  
-यक्ष्मं॑ त्वच॒स्यं॑ ते व॒यं क॒श्यप॑स्य वीब॒र्हेण॒ विष्व॑ञ्चं॒ वि वृ॑हामसि ॥
+अ᳓ङ्गेअङ्गे लो᳓म्निलोम्नि य᳓स् ते प᳓र्वणिपर्वणि ।  
+य᳓क्ष्मं त्वचस्यं᳙ ते वयं᳓ कश्य᳓पस्य वीबर्हे᳓ण वि᳓ष्वञ्चं वि᳓ वृहामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ to the naming of the names, see Weber's note, p. 73.⌋
 I bind and hold thee fast with all these nooses, thou son of such a man and such a mother. All these do I assign thee as thy portion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तैस्त्वा॒ सर्वै॑र॒भि ष्या॑मि॒ पाशै॑रसावामुष्यायणामुष्याः पुत्र।  
-तानु॑ ते॒ सर्वा॑ननु॒संदि॑शामि ॥
+तै᳓स् त्वा स᳓र्वैर् अभि᳓ ष्यामि पा᳓शैर् असाव् आमुष्यायणामुष्याः पुत्र ।  
+ता᳓न् उ ते स᳓र्वान् अनुसं᳓दिशामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

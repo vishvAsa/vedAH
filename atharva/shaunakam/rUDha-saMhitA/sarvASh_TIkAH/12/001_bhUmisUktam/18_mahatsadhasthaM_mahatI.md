@@ -23,11 +23,11 @@ etc.): probably an accidental omission. The verse (12 + 11: 8 + 8 + 8 =
 A vast abode hast thou become, the Mighty. Great stress is on thee, press and agitation, but with unceasing care great Indra guards thee. So make us shine, O Earth, us with the splendour of gold. Let no man look on us with hatred.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हत्स॒धस्थं॑ मह॒ती ब॒भूवि॑थ म॒हान्वेग॑ ए॒जथु॑र्वे॒पथु॑ष्टे।  
-म॒हांस्त्वेन्द्रो॑ रक्ष॒त्यप्र॑मादम्।  
-सा नो॑ भूमे॒ प्र रो॑चय॒ हिर॑ण्यस्येव सं॒दृशि॒ मा नो॑ द्विक्षत॒ कश्च॒न ॥
+मह᳓त् सध᳓स्थं महती᳓ बभू᳓विथ महा᳓न् वे᳓ग एज᳓थुर् वेप᳓थुष् टे ।  
+महां᳓स् त्वे᳓न्द्रो रक्षत्य् अ᳓प्रमादम् ।  
+सा᳓ नो भूमे प्र᳓ रोचय हि᳓रण्यस्येव संदृ᳓शि मा᳓ नो द्विक्षत क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

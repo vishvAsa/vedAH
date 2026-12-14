@@ -8,10 +8,10 @@ title = "०२ परा हीन्द्र"
 Thou, Indra, heedless passest by the ill Vrishakapi hath wrought; Yet nowhere else thou findest place wherein to drink the Soma juice. Supreme is Indra over all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॒ हीन्द्र॒ धाव॑सि वृ॒षाक॑पे॒रति॒ व्यथिः॑।  
-नो अह॒ प्र वि॑न्दस्य॒न्यत्र॒ सोम॑पीतये॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+प᳓रा ही᳓न्द्र धा᳓वसि वृषा᳓कपेर् अ᳓ति व्य᳓थिः ।  
+नो᳓ अ᳓ह प्र᳓ विन्दस्य् अन्य᳓त्र सो᳓मपीतये वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

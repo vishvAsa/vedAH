@@ -21,10 +21,10 @@ With **b** compare ii. 13. 4 **b**. Pāda **d** is RV. iii. 16. 5 **d**.
 Do thou, O Bowstring, bend thyself around us: make my body stone. Firm in thy strength drive far away malignities and hateful things.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्या॑के॒ परि॑ णो न॒माश्मा॑नं त॒न्वं कृधि।  
-वी॒डुर्वरी॒यो ऽरा॑ती॒रप॒ द्वेषां॒स्या कृ॑धि ॥
+ज्या᳙के प᳓रि णो नमा᳓श्मानं तन्वं᳙ कृधि ।  
+वीडु᳓र् व᳓रीयो᳓ ऽरातीर् अ᳓प द्वे᳓षांस्य् आ᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

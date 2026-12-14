@@ -25,10 +25,10 @@ for our **b** *śáṁ no víṣṇur urukramáḥ*.
 Favour us Mitra, Varuna, and Vishnu, and Prajapati! Gracious* to us be Indra and Brihaspati and Aryaman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ मि॒त्रः शं वरु॑णः॒ शं विष्णुः॒ शं प्र॒जाप॑तिः।  
-शं न॒ इन्द्रो॒ बृह॒स्पतिः॒ शं नो॑ भवत्वर्य॒मा ॥
+शं᳓ नो मित्रः᳓ शं᳓ व᳓रुणः शं᳓ वि᳓ष्णुः शं᳓ प्रजा᳓पतिः ।  
+शं᳓ न इ᳓न्द्रो बृ᳓हस्प᳓तिः शं᳓ नो भवत्व् अर्यमा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

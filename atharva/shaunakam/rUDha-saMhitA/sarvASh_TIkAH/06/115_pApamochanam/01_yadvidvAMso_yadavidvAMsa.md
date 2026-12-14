@@ -22,10 +22,10 @@ redundant syllable in **a** is ignored by the Anukr.
 Whatever wrong we wittingly or in our ignorance have done, Do ye deliver us therefrom, O all ye Gods, of one accord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वि॒द्वांसो॒ यदवि॑द्वांस॒ एनां॑सि चकृ॒मा व॒यम्।  
-यू॒यं न॒स्तस्मा॑न्मुञ्चत॒ विश्वे॑ देवाः सजोषसः ॥
+य᳓द् विद्वा᳓म्सो य᳓द् अ᳓विद्वांस ए᳓नांसि चकृमा᳓ वय᳓म् ।  
+यूयं᳓ नस् त᳓स्मान् मुञ्चत वि᳓श्वे देवाः सजोषसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

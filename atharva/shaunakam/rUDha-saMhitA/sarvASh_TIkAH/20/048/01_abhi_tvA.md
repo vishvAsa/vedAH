@@ -8,10 +8,10 @@ title = "०१ अभि त्वा"
 The swiftly-moving songs of praise pour on thee streams of vital strength As mother cows refresh the calf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वा॒ वर्च॑सा॒ गिरः॑ सि॒ञ्चन्ती॒राच॑र॒ण्यवः॑।  
-अ॒भि व॒त्सं न धे॒नवः॑ ॥
+अभि᳓ त्वा व᳓र्चसा गि᳓रः सिञ्च᳓न्त्य् आ᳓ चरण्यु᳓वः ।  
+अभि᳓ वत्सं᳓ न᳓ धेन᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

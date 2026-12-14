@@ -26,9 +26,9 @@ are especially difficult.
 He when he went away to the eastern region, went away having become the Marut host, and having made Mind an eater of food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स यत्प्राचीं॒दिश॒मनु॒ व्यच॑ल॒न्मारु॑तं॒ शर्धो॑ भू॒त्वानु॒व्य᳡चल॒न्मनो॑ऽन्ना॒दं कृ॒त्वा॥
+स᳓ य᳓त् प्रा᳓चीं दि᳓शम् अ᳓नु व्य᳓चलन् मा᳓रुतं श᳓र्धो भूत्वा᳓नुव्य᳙चलन् म᳓नो ऽन्नादं᳓ कृत्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

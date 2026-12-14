@@ -19,9 +19,9 @@ is common later, but rather in a sense suggested by its etymology.
 I summon him with the awful cruel orders of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वाना॑मेनंघो॒रैः क्रू॒रैः प्रै॒षैर॑भि॒प्रेष्या॑मि ॥
+देवा᳓नाम् एनं घोरैः᳓ क्रूरैः᳓ प्रैषै᳓र् अभिप्रे᳓ष्यामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

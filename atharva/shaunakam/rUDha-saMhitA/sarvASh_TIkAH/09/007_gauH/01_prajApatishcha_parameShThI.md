@@ -20,9 +20,9 @@ translation. Ppp. omits *yamaḥ kṛkāṭam*. The verse has only 26 syllables
 Prajapati and Parameshthin are the two horns, Indra is the head, Agni the forehead, Yama the joint of the neck.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिश्च परमे॒ष्ठी च॒ शृङ्गे॒ इन्द्रः॒ शिरो॑ अ॒ग्निर्ल॒लाटं॑ य॒मः कृका॑टम् ॥
+प्रजा᳓पतिश् च परमेष्ठी᳓ च शृ᳓ङ्गे इ᳓न्द्रः शि᳓रो अग्नि᳓र् लला᳓टं यमः᳓ कृ᳓काटम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

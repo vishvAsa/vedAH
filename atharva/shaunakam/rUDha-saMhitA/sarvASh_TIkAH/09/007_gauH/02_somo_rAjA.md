@@ -19,9 +19,9 @@ nāmivate*, and reads *adharā* for *-rahanuḥ*, adding after it *agnir
 King Soma is the brain, Sky is the upper jaw, Earth is the lower jaw.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमो॒ राजा॑ म॒स्तिष्को॒ द्यौरु॑त्तरह॒नुः पृ॑थि॒व्य᳡धरह॒नुः ॥
+सो᳓मो रा᳓जा मस्ति᳓ष्को द्यौ᳓र् उत्तरहनुः᳓ पृथिव्य् अ᳙धरहनुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

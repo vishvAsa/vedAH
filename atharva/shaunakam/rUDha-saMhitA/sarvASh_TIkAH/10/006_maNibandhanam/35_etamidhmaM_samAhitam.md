@@ -32,10 +32,10 @@ Anukr. intends us to divide 8 + 11 (or 11 + 8): 8 + 8 + 11 = 46, a
 Love thou, O Agni, pleased with burnt oblations, this sacred fuel that is ranged in order. In him may we find grace and loving-kindness, happiness, progeny, and sight and cattle, in Jatavedas kindled with devotion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तमि॒ध्मं स॒माहि॑तं जुष॒णो अग्ने॒ प्रति॑ हर्य॒ होमैः॑।  
-तस्मि॑न्विधेम सुम॒तिं स्व॒स्ति प्र॒जां चक्षुः॑ प॒शून्त्समि॑द्धे जा॒तवे॑दसि॒ ब्रह्म॑णा ॥
+एत᳓म् इध्मं᳓ समा᳓हितं जुषणो᳓ अ᳓ग्ने प्र᳓ति हर्य हो᳓मैः ।  
+त᳓स्मिन् विधेम सुमतिं᳓ स्वस्ति᳓ प्रजा᳓म् च᳓क्षुः पशू᳓न्त् स᳓मिद्धे जात᳓वेदसि ब्र᳓ह्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

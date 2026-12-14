@@ -49,11 +49,11 @@ RV. i. 123. 5 **c**; vii. 56. 21 **b**.⌋ †⌊Cf. SPP's notes to xviii. 4.
 Never may I come short of food to feed me. Glory to Agni, Rudra, the consumer and the Lord of food!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑श्चा द॒ग्धान्न॑स्य भूयासम्।  
-अ॑न्ना॒दाया॑न्नपतये रु॒द्राय॒ नमो॑ अ॒ग्नये॑।  
-स॒भ्यः स॒भां मे॑ पाहि॒ ये च॑ स॒भ्याः स॑भा॒सदः॑ ॥
+अ᳓पश्चा दग्धा᳓न्नस्य भूयासम् ।  
+अन्नादा᳓यान्नपतये रुद्रा᳓य न᳓मो अग्न᳓ये ।  
+सभ्यः᳓ सभां᳓ मे पाहि ये᳓ च सभ्याः᳓ सभास᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -8,9 +8,9 @@ title = "०२ तस्य अनु"
 crush it and let it be destroyed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॑ अनु॒ निभ॑ञ्जनम् ॥
+त᳓स्य अनु नि᳓भञ्जनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

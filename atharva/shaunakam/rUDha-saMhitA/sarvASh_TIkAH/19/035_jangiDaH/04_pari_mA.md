@@ -21,10 +21,10 @@ but also as little for calling it *nicṛt* as a *triṣṭubh*.
 Guard me from earth and guard me from the heavens, guard me from middle air, from plants protect me. Protect me from the present and the future. From every region Jangida preserve us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ मा दि॒वः परि॑ मा पृथि॒व्याः पर्य॒न्तरि॑क्षा॒त्परि॑ मा वी॒रुद्भ्यः॑।  
-परि॑ मा भू॒तात्परि॑ मो॒त भव्या॑द्दि॒शोदि॑शो जङ्गि॒डः पा॑त्व॒स्मान् ॥
+प᳓रि मा दिवः᳓ प᳓रि मा पृथिव्याः᳓ प᳓र्य् अन्त᳓रिक्षात् प᳓रि मा वीरु᳓द्भ्यः ।  
+प᳓रि मा भूता᳓त् प᳓रि मोत᳓ भ᳓व्याद् दिशो᳓दिशो जङ्गिडः᳓ पात्व् अस्मा᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

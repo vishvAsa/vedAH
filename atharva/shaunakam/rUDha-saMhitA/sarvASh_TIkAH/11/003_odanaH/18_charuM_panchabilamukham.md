@@ -17,9 +17,9 @@ title = "१८ चरुं पञ्चबिलमुखम्"
 The caldron flames round the oblation (charu) whose mouth consists of five openings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒रुं पञ्च॑बिलमु॒खं घ॒र्मो॒३॒॑भीन्धे॑ ॥
+चरुं᳓ प᳓ञ्चबिलम् उखं᳓ घर्मो᳙ ऽभी᳓न्धे ।
 </details>
 
 <details><summary>पदपाठः</summary>

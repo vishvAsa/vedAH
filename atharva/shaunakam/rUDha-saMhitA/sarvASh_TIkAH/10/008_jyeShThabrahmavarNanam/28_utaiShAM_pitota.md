@@ -23,10 +23,10 @@ reads, for **a, b**, *ute ’va jyeṣṭho ’ta vā kaniṣṭho ’tāi ’�
 Either the sire or son of these, the eldest or the youngest child. As sole God dwelling in the mind, first born, he still is in the womb.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तैषां॑ पि॒तोत वा॑ पु॒त्र ए॑षामु॒तैषां॑ ज्ये॒ष्ठ उ॒त वा॑ कनि॒ष्ठः।  
-एको॑ ह दे॒वो मन॑सि॒ प्रवि॑ष्टः प्रथ॒मो जा॒तः स उ॒ गर्भे॑ अ॒न्तः ॥
+उतै᳓षां पितो᳓त᳓ वा पुत्र᳓ एषाम् उतै᳓षां ज्येष्ठ᳓ उत᳓ वा कनिष्ठः᳓ ।  
+ए᳓को ह देवो᳓ म᳓नसि प्र᳓विष्टः प्रथमो᳓ जातः᳓ स᳓ उ ग᳓र्भे अन्तः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

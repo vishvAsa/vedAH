@@ -31,10 +31,10 @@ i. 109. 5⌋; the comm. gives it an alternative explanation: either
 Agni I call, and Indra, foe-destroyers, swift moving, heroes, Gods who wield the thunder, Through whom they won the light in the beginning, these who have made all worlds their habitation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याभ्या॒मज॑य॒न्त्स्व१॒॑रग्र॑ ए॒व यावा॑त॒स्थतु॒र्भुव॑नानि॒ विश्वा॑।  
-प्र च॑र्ष॒णी वृष॑णा॒ वज्र॑बाहू अ॒ग्निमिन्द्रं॑ वृत्र॒हणा॑ हुवे॒ऽहम् ॥
+या᳓भ्याम् अ᳓जयन्त् स्व᳙१र् अ᳓ग्र एव᳓ या᳓व् आतस्थ᳓तुर् भु᳓वनानि वि᳓श्वा ।  
+प्र᳓ चर्षणी᳓वृ᳓षणा व᳓ज्रबाहू अग्नि᳓म् इ᳓न्द्रम् वृत्रह᳓णा हुवे ऽह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

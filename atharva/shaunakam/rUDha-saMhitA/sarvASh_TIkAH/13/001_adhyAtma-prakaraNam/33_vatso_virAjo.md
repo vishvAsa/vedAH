@@ -26,10 +26,10 @@ one's wishes.
 Calf of Viraj, the Bull of prayers and worship, whitebacked, he hath gone up to air's mid-region. Singing, they hymn the Calf, with gifts of butter: him who is Brahma they exalt with Brahma.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒त्सो वि॒राजो॑ वृष॒भो म॑ती॒नामा रु॑रोह शु॒क्रपृ॑ष्ठो॒ऽन्तरि॑क्षम्।  
-घृ॒तेना॒र्कम॒भ्य᳡र्चन्ति व॒त्सं ब्रह्म॒ सन्तं॒ ब्रह्म॑णा वर्धयन्ति ॥
+वत्सो᳓ विरा᳓जो वृषभो᳓ मतीना᳓म् आ᳓ रुरोह शुक्र᳓पृष्ठो ऽन्त᳓रिक्षम् ।  
+घृते᳓नार्क᳓म् अभ्य् अ᳙र्चन्ति वत्सं᳓ ब्र᳓ह्म स᳓न्तं ब्र᳓ह्मणा वर्धयन्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

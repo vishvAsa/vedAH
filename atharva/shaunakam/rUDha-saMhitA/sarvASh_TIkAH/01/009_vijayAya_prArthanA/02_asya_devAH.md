@@ -24,10 +24,10 @@ sapatnān* (**d** = ii. 29. 3 **d**).
 May light, O Gods, be under his dominion, Agni, the Sun, all; that is bright and golden. Prostrate beneath our feet his foes and rivals. Uplift him to the. loftiest cope of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्य दे॑वाः प्र॒दिशि॒ ज्योति॑रस्तु॒ सूर्यो॑ अ॒ग्निरु॒त वा॒ हिर॑ण्यम्।  
-स॒पत्ना॑ अ॒स्मदध॑रे भवन्तूत्त॒मं नाक॒मधि॑ रोहये॒मम् ॥
+अस्य᳓ देवाः प्रदि᳓शि ज्यो᳓तिर् अस्तु सू᳓र्यो अग्नि᳓र् उत᳓ वा हि᳓रण्यम् ।  
+सप᳓त्ना अस्म᳓द् अ᳓धरे भवन्तूत्तमं᳓ ना᳓कम् अ᳓धि रोहयेम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

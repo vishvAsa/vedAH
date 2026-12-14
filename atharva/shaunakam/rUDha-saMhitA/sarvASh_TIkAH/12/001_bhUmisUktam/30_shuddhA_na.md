@@ -23,10 +23,10 @@ connection with easing nature.
 Purified for our bodies flow the waters: we bring distress on him who would attack us. I cleanse myself, O Earth, with that which cleanseth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒द्धा न॒ आप॑स्त॒न्वे᳡ क्षरन्तु॒ यो नः॒ सेदु॒रप्रि॑ये॒ तं नि द॑ध्मः।  
-प॒वित्रे॑ण पृथिवि॒ मोत्पु॑नामि ॥
+शुद्धा᳓ न आ᳓पस् तन्वे᳙ क्षरन्तु यो᳓ नः से᳓दुर् अ᳓प्रिये तं᳓ नि᳓ दध्मः ।  
+पवि᳓त्रेण पृथिवि मो᳓त् पुनामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

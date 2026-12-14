@@ -31,10 +31,10 @@ cadence⌋. Ppp. reads *mṛtyodyena* at end of **b**, and *ṣumbhalo* in
 Prepare, ye twain, happy and prosperous fortune, speaking the truth in faithful utterances. Dear unto her, Brihaspati, make the husband, and pleasant be these words the wooer speaketh.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒वं भगं॒ संभ॑रतं॒ समृ॑द्धमृ॒तं वद॑न्तावृ॒तोद्ये॑षु।  
-ब्रह्म॑णस्पते॒ पति॑म॒स्यै रो॑चय॒चारु॑ संभ॒लो व॑दतु॒ वाच॑मे॒ताम् ॥
+युवं᳓ भ᳓गं सं᳓ भरतं स᳓मृद्धम् ऋतं᳓ व᳓दन्ताव् ऋतो᳓द्येषु ।  
+ब्र᳓ह्मणस् पते प᳓तिम् अस्यै᳓ रोचय चा᳓रु संभलो᳓ वदतु वा᳓चम् एता᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

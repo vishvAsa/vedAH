@@ -16,9 +16,9 @@ title = "०४ इदं तमतिसृजामि"
 Here I let him go: thou washest me clean of him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं तमति॑सृजामि॒ तं माभ्यव॑निक्षि ॥
+इदं᳓ त᳓म् अ᳓ति सृजामि तं᳓ मा᳓भ्य᳓वनिक्षि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ Ppp. has *sṛjantām* at end of **b**.
 Take up these rice-grains lying at the bottom: led them be blent and mingled with the waters. This water I have measured in the vessel, if as mid-points the rice-grains have been meted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्था॑पय॒ सीद॑तो बु॒ध्न ए॑नान॒द्भिरा॒त्मान॑म॒भि सं स्पृ॑शन्ताम्।  
-अमा॑सि॒ पात्रै॑रुद॒कं यदे॒तन्मि॒तास्त॑ण्डु॒लाः प्र॒दिशो॒ यदी॒माः ॥
+उ᳓त् थापय सी᳓दतो बुध्न᳓ एनान् अद्भि᳓र् आत्मा᳓नम् अभि᳓ सं᳓ स्पृशन्ताम् ।  
+अ᳓मासि पा᳓त्रैर् उदकं᳓ य᳓द् एत᳓न् मिता᳓स् तण्डुलाः᳓ प्रदि᳓शो य᳓दीमाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

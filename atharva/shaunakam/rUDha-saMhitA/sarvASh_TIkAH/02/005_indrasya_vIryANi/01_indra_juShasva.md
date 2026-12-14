@@ -32,10 +32,10 @@ the second half-verse scans as 8 + 11 syllables, instead of 9 + 10.
 Indra, be gracious, drive thou forth, come, Hero, with thy two bay steeds. Taste the libation, hither, enjoying meath and the hymn, come, fair, to the banquet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ जु॒षस्व॒ प्र व॒हा या॑हि शूर॒ हरि॑भ्याम्।  
-पिबा॑ सु॒तस्य॑ म॒तेरि॒ह म॒धोश्च॑का॒नश्चारु॒र्मदा॑य ॥
+इ᳓न्द्र जुष᳓स्व प्र᳓ वहा᳓ याहि शूर ह᳓रिभ्याम् ।  
+पि᳓बा सुत᳓स्य मते᳓र् इह᳓ मधो᳓श् चकान᳓श् चा᳓रुर् म᳓दाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

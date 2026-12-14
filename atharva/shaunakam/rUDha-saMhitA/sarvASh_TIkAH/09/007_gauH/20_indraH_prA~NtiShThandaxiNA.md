@@ -16,9 +16,9 @@ title = "२० इन्द्रः प्राङ्तिष्ठन्द
 Standing east-wards he is Indra, standing southwards, Yama.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रः॒ प्राङ्तिष्ठ॑न्दक्षि॒णा तिष्ठ॑न्य॒मः ॥
+इ᳓न्द्रः प्रा᳓ङ् ति᳓ष्ठन् दक्षिणा᳓ ति᳓ष्ठन् यमः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

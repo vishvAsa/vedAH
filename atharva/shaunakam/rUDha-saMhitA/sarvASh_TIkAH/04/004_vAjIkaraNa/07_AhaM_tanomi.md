@@ -14,10 +14,10 @@ title = "०७ आहं तनोमि"
 Velut nervum in arcu ego tuum fascinum extendo. Aggredere (mulierem) semper indefessus velut cervus damam.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आहं त॑नोमि ते॒ पसो॒ अधि॒ ज्यामि॑व॒ धन्व॑नि।  
-क्रम॒स्वर्श॑ इव रो॒हित॒मन॑वग्लायता॒ सदा॑ ॥
+आ᳓हं᳓ तनोमि ते प᳓सो अ᳓धि ज्या᳓म् इव ध᳓न्वनि ।  
+क्र᳓मस्व᳓र्श इव रोहि᳓तम् अ᳓नवग्लायता स᳓दा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

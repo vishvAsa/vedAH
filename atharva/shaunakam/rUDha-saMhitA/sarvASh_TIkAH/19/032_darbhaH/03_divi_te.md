@@ -22,10 +22,10 @@ wrong emendation of the Berlin text.⌋ In **b**, the comm. has
 O Plant, thy root is in the sky, and thou art stationed on the earth: With thee who hast a thousand stalks we strengthen all the powers of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वि ते॒ तूल॑मोषधे पृथिव्यामसि॒ निष्ठि॑तः।  
-त्वया॑ स॒हस्र॑काण्डे॒नायुः॒ प्र व॑र्धयामहे ॥
+दिवि᳓ ते तू᳓लम् ओषधे पृथिव्याम् असि नि᳓ष्ठितः ।  
+त्व᳓या सह᳓स्रकाण्डेना᳓युः प्र᳓ वर्धयामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

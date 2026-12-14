@@ -25,10 +25,10 @@ combination.
 O Soma-drinker, strike and bring the Yatudhana's progeny: Make the confessing sinner's eyes fall from his head, both right and left.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या॑तु॒धान॑स्य सोमप ज॒हि प्र॒जां नय॑स्व च।  
-नि स्तु॑वा॒नस्य॑ पातय॒ पर॒मक्ष्यु॒ताव॑रम् ॥
+यातुधा᳓नस्य सोमप जहि᳓ प्रजां᳓ न᳓यस्व च ।  
+नि᳓ स्तुवान᳓स्य पातय प᳓रम् अ᳓क्ष्य् उता᳓वरम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

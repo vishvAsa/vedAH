@@ -24,10 +24,10 @@ elides *‘nāvayo*⌋.
 O Abayu, non-Abayu, dire is thy juice, O Abayu; we eat the gruel made of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आब॑यो॒ अना॑बयो॒ रस॑स्त उ॒ग्र आ॑बयो।  
-आ ते॑ कर॒म्भम॑द्मसि ॥
+आ᳓बयो अ᳓नाबयो र᳓सस् त उग्र᳓ आबयो ।  
+आ᳓ ते करम्भ᳓म् अद्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

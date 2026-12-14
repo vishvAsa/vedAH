@@ -22,10 +22,10 @@ in Kāuś. 77. 20 as the bride enters her new abode.
 Bliss-bringer, furthering thy household's welfare, dear gladdening thy husband and his father, enter this home, mild to thy hus- band's mother.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑मङ्ग॒लीप्र॒तर॑णी गृ॒हाणां॑ सु॒शेवा॒ पत्ये॒ श्वशु॑राय शं॒भूः।  
-स्यो॒ना श्व॒श्र्वै प्रगृ॒हान्वि॑शे॒मान् ॥
+सुमङ्गली᳓ प्रत᳓रणी गृहा᳓णां सुशे᳓वा प᳓त्ये श्व᳓शुराय शंभूः᳓ ।  
+स्योना᳓ श्वश्र्वै᳓ प्र᳓ गृहा᳓न् विशेमा᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ combination *utá ṛ́ṣin* as in the printed text.
 The Heifer, all his own, poured forth for Indra control and milk at her first time of milking; And he then satisfied the four divisions, the Gods and men and Asuras and Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केव॒लीन्द्रा॑य दुदु॒हे हि गृ॒ष्टिर्वशं॑ पी॒यूषं॑ प्रथ॒मं दुहा॑ना।  
-अथा॑तर्पयच्च॒तुर॑श्चतु॒र्धा दे॒वान्म॑नु॒ष्याँ॒३॒॑ असु॑रानु॒त ऋषी॑न् ॥
+के᳓वली᳓न्द्राय दुदुहे᳓ हि᳓ गृष्टि᳓र् व᳓शम् पीयू᳓षं प्रथमं᳓ दु᳓हाना ।  
+अ᳓थातर्पयच् चतु᳓रश् चतुर्धा᳓ देवा᳓न् मनुष्या᳙३ँ अ᳓सुरान् उत᳓ ऋ᳓षीन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

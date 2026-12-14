@@ -18,9 +18,9 @@ This is a repetition of vs. 2; all the mss. give it in full.
 To misty cloud filled with his rays Mahendra goes encompassed round,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-र॒श्मिभि॒र्नभ॒ आभृ॑तं महे॒न्द्र ए॒त्यावृ॑तः ॥
+रश्मि᳓भिर् न᳓भ आ᳓भृतं महेन्द्र᳓ एत्य् आ᳓वृतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

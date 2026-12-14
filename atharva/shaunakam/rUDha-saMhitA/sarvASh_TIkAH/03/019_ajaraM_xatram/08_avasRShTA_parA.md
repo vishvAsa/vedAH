@@ -34,10 +34,10 @@ chiṣaḥ* (nearly as RV.). Correct the accent-mark in **d** so as to read
 Loosed from the bowstring fly away, thou Arrow, sharpened by our prayer. Assail the foemen, vanquish them, conquer each bravest man of theirs, and let not one of them escape.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑सृष्टा॒ परा॑ पत॒ शर॑व्ये॒ ब्रह्म॑संशिते।  
-जया॒मित्रा॒न्प्र प॑द्यस्व ज॒ह्ये॑षां॒ वरं॑वरं॒ मामीषां॑ मोचि॒ कश्च॒न ॥
+अ᳓वसृष्टा प᳓रा पत श᳓रव्ये ब्र᳓ह्मसंशिते ।  
+ज᳓य अमि᳓त्रान् प्र᳓ पद्यस्व जह्य् ए᳙षां व᳓रंवरं मा᳓मी᳓षां मोचि क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

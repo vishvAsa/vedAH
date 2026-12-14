@@ -30,10 +30,10 @@ The comm. explains it as *abhi* and *ruṇa* for *ṛṇa* 'debt.'
 Ye Waters, wash away this stain and whatsoever taint be here, Each sinful wrong that I have done and every harmless curse of mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमा॑पः॒ प्र व॑हताव॒द्यं च॒ मलं॑ च॒ यत्।  
-यच्चा॑भिदु॒द्रोहानृ॑तं॒ यच्च॑ शे॒पे अ॒भीरु॑णम् ॥
+इद᳓म् आपः प्र᳓ वहतावद्यं᳓ च म᳓लं च य᳓त् ।  
+य᳓च् चाभिदुद्रो᳓हा᳓नृतं य᳓च् च शेपे᳓ अभी᳓रुणम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

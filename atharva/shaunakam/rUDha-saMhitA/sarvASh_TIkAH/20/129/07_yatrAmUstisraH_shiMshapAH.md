@@ -8,9 +8,9 @@ title = "०७ यत्रामूस्तिस्रः शिंशपा
 There where around those distant trees, three Sisus that are standing there, (with next verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रा॒मूस्तिस्रः॑ शिंश॒पाः ॥
+य᳓त्रामू᳓स् ति᳓स्रः शिंशपाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,10 +23,10 @@ nominative, "we the Angirases." The Anukr. notes that **c** is *jagatī*.
 The golden-handed Savitar and Indra, Brihaspati, Varuna, Mitra, and Agni, The Angirases we call, the Visve Devas: let them appease this Agni, Flesh-devourer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यपाणिं सवि॒तार॒मिन्द्रं॒ बृह॒स्पतिं॒ वरु॑णं मि॒त्रम॒ग्निम्।  
-विश्वा॑न्दे॒वानङ्गि॑रसो हवामह इ॒मं क्र॒व्यादं॑ शमयन्त्व॒ग्निम् ॥
+हि᳓रण्यपाणिं सविता᳓रम् इ᳓न्द्रं बृ᳓हस्प᳓तिं व᳓रुणं मित्र᳓म् अग्नि᳓म् ।  
+वि᳓श्वान् देवा᳓न् अ᳓ङ्गिरसो हवामहे इमं᳓ क्रव्या᳓दं शमयन्त्व् अग्नि᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

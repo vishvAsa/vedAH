@@ -34,10 +34,10 @@ as *keśahantrī* and of its fruit as *keśanāśana*.⌋
 Thy joy in hair that falleth or is scattered, wherewith thou sub- jectest a man to laughter To other trees, far from thee will I drive it. Grow up, thou Sami, with a hundred branches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ मदो॑ऽवके॒शो वि॑के॒शो येना॑भि॒हस्यं॒ पुरु॑षं कृ॒णोषि॑।  
-आ॒रात्त्वद॒न्या वना॑नि वृक्षि॒ त्वं श॑मि श॒तव॑ल्शा॒ वि रो॑ह ॥
+य᳓स् ते म᳓दो ऽवकेशो᳓ विकेशो᳓ ये᳓नाभिह᳓स्यं पु᳓रुषं कृणो᳓षि ।  
+आरा᳓त् त्व᳓द् अन्या᳓ व᳓नानि वृक्षि त्वं᳓ शमि शत᳓वल्शा वि᳓ रोह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

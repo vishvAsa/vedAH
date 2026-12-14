@@ -20,10 +20,10 @@ reads *vāi* for *tās* in **a**, and *bhūmir yā* in **b**.
 One and a hundred were the folk, those whom the earth shook off from her: When they had wronged the Brahman race they perished incon- ceivably.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑शतं॒ ता ज॒नता॒ या भूमि॒र्व्य॑धूनुत।  
-प्र॒जां हिं॑सि॒त्वा ब्राह्म॑णीमसंभ॒व्यं परा॑भवन् ॥
+ए᳓कशतं ता᳓ जन᳓ता या᳓ भू᳓मिर् व्य᳙धूनुत ।  
+प्रजां᳓ हिंसित्वा᳓ ब्रा᳓ह्मणीम् असंभव्यं᳓ प᳓राभवन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

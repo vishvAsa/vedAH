@@ -31,10 +31,10 @@ it accompanies the coming out of the bath in the *agniṣṭoma*. \*⌊And ii.
 From out the depth of darkness, we, ascending to the highest heaven, Have come to the sublimest light, to Surya, God among the. Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद्व॒यं तम॑स॒स्परि॒ रोह॑न्तो॒ नाक॑मुत्त॒मम्।  
-दे॒वं दे॑व॒त्रा सूर्य॒मग॑न्म॒ ज्योति॑रुत्त॒मम् ॥
+उ᳓द् वयं᳓ त᳓मसस् प᳓रि रो᳓हन्तो ना᳓कम् उत्तम᳓म् ।  
+देवं᳓ देवत्रा᳓ सू᳓र्यम् अ᳓गन्म ज्यो᳓तिर् उत्तम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,10 +17,10 @@ breath he breathes crosswise—he on whom rests (*śritá*) the chief thing.
 By truth he blazes up aloft by Brahma, he looks down below: He breathes obliquely with his breath, he on whom what is. highest rests.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒त्येनो॒र्ध्वस्त॑पति॒ ब्रह्म॑णा॒र्वाङ्वि प॑श्यति।  
-प्रा॒णेन॑ ति॒र्यङ्प्राण॑ति॒ यस्मि॑ञ्ज्ये॒ष्ठमधि॑ श्रि॒तम् ॥
+सत्ये᳓नोर्ध्व᳓स् तपति ब्र᳓ह्मणार्वा᳓ङ् वि᳓ पश्यति ।  
+प्राणे᳓न तिर्य᳓ङ् प्रा᳓णति य᳓स्मिन् ज्येष्ठ᳓म् अ᳓धि श्रित᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

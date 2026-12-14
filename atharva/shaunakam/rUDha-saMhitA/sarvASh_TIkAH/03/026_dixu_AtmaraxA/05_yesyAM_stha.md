@@ -21,10 +21,10 @@ in Ppp.) "food." The comm. explains *nilimpās* as *nitarāṁ liptāḥ*.
 Ye Gods whose home is in this firm-set region--Nilimpas is your name--Plants are your arrow. Be kind, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्यां स्थ ध्रु॒वायां॑ दि॒शि नि॑लि॒म्पा नाम॑ दे॒वास्तेषां॑ व॒ ओष॑धी॒रिष॑वः।  
-ते नो॑ मृडत॒ ते नोऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ॥
+ये᳙३ ऽस्यां᳓ स्थ᳓ ध्रुवा᳓यां दिशि᳓ निलिम्पा᳓ ना᳓म देवा᳓स् ते᳓षां व ओ᳓षधीर् इ᳓षवः ।  
+ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

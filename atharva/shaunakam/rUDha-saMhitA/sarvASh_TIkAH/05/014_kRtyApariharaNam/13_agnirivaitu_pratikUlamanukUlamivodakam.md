@@ -14,10 +14,10 @@ title = "१३ अग्निरिवैतु प्रतिकूलमन
 Let it go contrary like flame, like water following its course. Let witchcraft, like a well-naved car, roll back upon the sorcerer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निरि॑वैतु प्रति॒कूल॑मनु॒कूल॑मिवोद॒कम्।  
-सु॒खो रथ॑ इव वर्ततां कृ॒त्या कृ॑त्या॒कृतं॒ पुनः॑ ॥
+अग्नि᳓र् इवैतु प्रतिकू᳓लम् अनुकू᳓लम् इवोदक᳓म् ।  
+सुखो᳓ र᳓थ इव वर्ततां कृत्या᳓ कृत्याकृ᳓तं पु᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -27,10 +27,10 @@ thus approving the division made in our edition.
 उ॒द्यन्त्सूर्य॑ इव सु॒प्तानां॑ द्विष॒तां वर्च॒ आ द॑दे ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑न्तो मा स॒पत्ना॑नामा॒यन्तं॑ प्रति॒पश्य॑थ।  
-उ॒द्यन्त्सूर्य॑ इव सु॒प्तानां॑ द्विष॒तां वर्च॒ आ द॑दे ॥
+या᳓वन्तो मा सप᳓त्नानाम् आय᳓न्तं प्रतिप᳓श्यथ ।  
+उद्य᳓न्त् सू᳓र्य इव सुप्ता᳓नां द्विषता᳓म् व᳓र्च आ᳓ ददे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

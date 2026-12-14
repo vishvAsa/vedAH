@@ -30,10 +30,10 @@ two alternatives both for *kṣipta-* and for *atividdha-*: for the former
 The Berry heals the missile's rent, it heals the deeply-piercing wound. The Gods prepared and fashioned it. This hath sufficient power for life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॑प्प॒ली क्षि॑प्तभेष॒ज्यु॒३॒॑ताति॑विद्धभेष॒जी।  
-तां दे॒वाः सम॑कल्पयन्नि॒यं जीवि॑त॒वा अल॑म् ॥
+पिप्पली᳓ क्षिप्तभेषज्य् उ᳙३ता᳓तिविद्धभेषजी᳓ ।  
+तां᳓ देवाः᳓ स᳓म् अकल्पयन्न् इयं᳓ जी᳓वितवा᳓ अ᳓लम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

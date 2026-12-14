@@ -31,10 +31,10 @@ cf. iv. 10. 7 **c, d**.⌋
 For manly strength Prajapati bound thee on first, invincible. This for long life on thee I bind for splendour, strength, and energy. Invincible, let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिष्ट्वा बध्नात्प्रथ॒ममस्तृ॑तं वी॒र्या᳡य॒ कम्।  
-तत्ते॑ बध्ना॒म्यायु॑षे॒ वर्च॑स॒ ओज॑से च॒ बला॑य॒ चास्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+प्रजा᳓पतिष् ट्वा बध्नात् प्रथम᳓म् अ᳓स्तृतं वीर्या᳙य क᳓म् ।  
+त᳓त् ते बध्नाम्य् आ᳓युषे व᳓र्चस ओ᳓जसे च ब᳓लाय चा᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

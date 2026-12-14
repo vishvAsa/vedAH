@@ -21,10 +21,10 @@ mātáram?*—As to *minīt*, see *Gram.* §726.⌋
 Born on the Tiger's day was he, a hero, the Constellations' child, born brave and manly. Let him not wound, when grown in strength, his father, nor disregard his mother, her who bare him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्या॒घ्रेऽह्न्य॑जनिष्ट वी॒रो न॑क्षत्र॒जा जाय॑मानः सु॒वीरः॑।  
-स मा व॑धीत्पि॒तरं॒ वर्ध॑मानो॒ मा मा॒तरं॒ प्र मि॑नी॒ज्जनि॑त्रीम् ॥
+व्याघ्रे᳓ ऽह्न्य् अजनिष्ट वीरो᳓ नक्षत्रजा᳓ जा᳓यमानः सुवी᳓रः ।  
+स᳓ मा᳓ वधीत् पित᳓रं व᳓र्धमानो मा᳓ मात᳓रं प्र᳓ मिनीज् ज᳓नित्रीम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,11 +26,11 @@ has interlined "humped?" As for *sríma*, cf. *sṛ́ma* in OB.⌋
 Those who at evening, with the bray of asses, dance around the house, Kukshilas, and Kusfilas, and Kakubhas, Srimas, Karumas, These with thine odour, O thou Plant, drive far away to every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये शालाः॑ परि॒नृत्य॑न्ति सा॒यं ग॑र्दभना॒दिनः॑।  
-कु॒सूला॒ ये च॑ कुक्षि॒लाः क॑कु॒भाः क॒रुमाः॒ स्रिमाः॑।  
-तानो॑षधे॒ त्वं ग॒न्धेन॑ विषू॒चीना॒न्वि ना॑शय ॥
+ये᳓ शा᳓लाः परिनृ᳓त्यन्ति सायं᳓ गर्दभनादि᳓नः ।  
+कुसू᳓ला ये᳓ च कुक्षिलाः᳓ ककुभाः᳓ करु᳓माः स्रि᳓माः ।  
+ता᳓न् ओषधे त्वं᳓ गन्धे᳓न विषूची᳓नान् वि᳓ नाशय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,10 +25,10 @@ verse (13 + 11: 11 + 12 = 47) is but a poor *jagatī*.
 I look upon the house and bride's procession with prayer and with the gentle eye of friendship. All that is covered there in perfect beauty may Savitar make pleasant to the husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं का॑शयामिवह॒तुं ब्रह्म॑णा गृ॒हैरघो॑रेण॒ चक्षु॑षा मि॒त्रिये॑ण।  
-प॒र्याण॑द्धंवि॒श्वरू॑पं॒ यदस्ति॑ स्यो॒नं पति॑भ्यः सवि॒ता तत्कृ॑णोतु ॥
+सं᳓ काशयामि वहतुं᳓ ब्र᳓ह्मणा गृहै᳓र् अ᳓घोरेण च᳓क्षुषा मित्रि᳓येण ।  
+पर्या᳓णद्धं विश्व᳓रूपं य᳓द् अ᳓स्ति स्योनं᳓ प᳓तिभ्यः सविता᳓ त᳓त् कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

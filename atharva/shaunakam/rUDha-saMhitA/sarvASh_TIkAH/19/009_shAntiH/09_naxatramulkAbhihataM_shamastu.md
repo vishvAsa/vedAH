@@ -34,10 +34,10 @@ as bad as possible.
 Gracious be meteor-stricken constellation, gracious to us be magic spells and witchcraft! Gracious to us be buried charms, and gracious the meteors and the portents of the region!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नक्ष॑त्रमु॒ल्काभिह॑तं॒ शम॑स्तु नः॒ शं नो॑ऽभिचा॒राः शमु॑ सन्तु कृ॒त्याः।  
-शं नो॒ निखा॑ता व॒ल्गाः शमु॒ल्का दे॑शोपस॒र्गाः शमु॑ नो भवन्तु ॥
+न᳓क्षत्रम् उल्का᳓भि᳓हतं श᳓म् अस्तु नः शं᳓ नो ऽभिचाराः᳓ श᳓म् उ सन्तु कृत्याः᳓ ।  
+शं᳓ नो नि᳓खाता वल्गाः᳓ श᳓म् उल्का᳓ देशोपसर्गाः᳓ श᳓म् उ नो भवन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

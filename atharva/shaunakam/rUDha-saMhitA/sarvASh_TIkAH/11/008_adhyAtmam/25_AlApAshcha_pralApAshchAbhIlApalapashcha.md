@@ -21,10 +21,10 @@ it were a change rung on 24 **a, b**.
 Discourse and conversation, and the shrill-resounding cries of woe, All entered in, the motives and the purposes combined there- with.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑ला॒पाश्च॑ प्रला॒पाश्चा॑भीलाप॒लप॑श्च॒ ये।  
-शरी॑रं॒ सर्वे॒ प्रावि॑शन्ना॒युजः॑ प्र॒युजो॒ युजः॑ ॥
+आलापा᳓श् च प्रलापा᳓श् चाभिलापल᳓पश् च ये᳓ ।  
+श᳓रीरं स᳓र्वं प्रा᳓विशन्न् आयु᳓जः प्रयु᳓जो यु᳓जः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

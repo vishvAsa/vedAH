@@ -29,10 +29,10 @@ so: but *trivṛ́tā* of 3 is here *tṛvátā*.⌋
 The secret treasure of the Gods which Indra, by pathways travelled by the Gods, discovered, That gold the Waters with the triplets guarded. May they keep thee with threebold hymn and triplets.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वानां॒ निहि॑तं नि॒धिं यमिन्द्रो॒ऽन्ववि॑न्दत्प॒थिभि॑र्देव॒यानैः॑।  
-आपो॒ हिर॑ण्यं जुगुपुस्त्रि॒वृद्भि॒स्तास्त्वा॑ रक्षन्तु त्रि॒वृता॑ त्रि॒वृद्भिः॑ ॥
+देवा᳓नां नि᳓हितं निधिं᳓ य᳓म् इ᳓न्द्रो ऽन्व᳓विन्दत् पथि᳓भिर् देवया᳓नैः ।  
+आ᳓पो हि᳓रण्यं जुगुपुस् त्रिवृ᳓द्भिस् ता᳓स् त्वा रक्षन्तु त्रिवृ᳓ता त्रिवृ᳓द्भिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

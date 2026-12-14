@@ -22,10 +22,10 @@ ends with *vār id ugram*⌋.
 Loud neighing he hath dived below, and rising up again replied, Stayed the dire poison of the Snakes, and made it weak as soaking wood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑रंघु॒षो नि॒मज्यो॒न्मज॒ पुन॑रब्रवीत्।  
-उ॑दप्लु॒तमि॑व॒ दार्वही॑नामर॒सं वि॒षं वारु॒ग्रम् ॥
+अरंघुषो᳓ निम᳓ज्योन्म᳓ज पु᳓नर् अब्रवीत् ।  
+उदप्लुत᳓म् इव दा᳓र्व् अ᳓हीनाम् अरसं᳓ विषं᳓ वा᳓र् उग्र᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

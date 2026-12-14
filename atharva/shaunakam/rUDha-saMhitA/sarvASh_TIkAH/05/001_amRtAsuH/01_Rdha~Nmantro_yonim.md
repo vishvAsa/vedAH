@@ -25,10 +25,10 @@ taking no notice of the deficiency.
 He who with special plans and deathless spirit, waxing, well- born, hath come unto his birth-place, As he who shines upholds the days, thus Trita, of pure life, bears the Three as their supporter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋध॑ङ्मन्त्रो॒ योनिं॒ य आ॑ब॒भूव॒मृता॑सु॒र्वर्ध॑मानः सु॒जन्मा॑।  
-अद॑ब्धासु॒र्भ्राज॑मा॒नोऽहे॑व त्रि॒तो ध॒र्ता दा॑धार॒ त्रीणि॑ ॥
+ऋ᳓धङ्मन्त्रो यो᳓निं य᳓ आबभू᳓वमृ᳓तासुर् व᳓र्धमानः सुज᳓न्मा ।  
+अ᳓दब्धासुर् भ्रा᳓जमानो᳓ ऽहेव त्रितो᳓ धर्ता᳓ दाधार त्री᳓णि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

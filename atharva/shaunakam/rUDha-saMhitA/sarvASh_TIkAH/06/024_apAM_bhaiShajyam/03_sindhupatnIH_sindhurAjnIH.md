@@ -20,10 +20,10 @@ final *ḥ*, as usual; SPP. does not note anything as to his authorities.
 All Rivers who have Sindhu for your Lady, Sindhu for your Queen, Give us the balm that heals this ill: this boon let us enjoy from you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सि॑न्धुपत्नीः॒ सिन्धु॑राज्ञीः॒ सर्वा॒ या न॒द्य१॒॑ स्थन॑।  
-द॒त्त न॒स्तस्य॑ भेष॒जं तेना॑ वो भुनजामहै ॥
+सिन्धुपत्नीः सि᳓न्धुराज्ञीः स᳓र्वा या᳓ नद्य᳙१ स्थ᳓न ।  
+दत्त᳓ नस् त᳓स्य भेषजं᳓ ते᳓ना वो भुनजामहै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

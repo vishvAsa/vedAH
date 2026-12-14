@@ -20,10 +20,10 @@ written with the *anunāsika*-sign or *candrabindu* inverted⌋.
 Let the Yevashas, Kaskashas, Ejatkas, Sipavitnukas, Let both the worm that we can see, and that we see not, be destroyed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्पु॒रस्ता॒त्सूर्य॑ एति वि॒श्वदृ॑ष्टो अदृष्ट॒हा।  
-दृ॒ष्टांश्च॒ घ्नन्न॒दृष्टां॑श्च॒ सर्वां॑श्च प्रमृ॒णन्क्रिमी॑न् ॥
+उ᳓त् पुर᳓स्तात् सू᳓र्य एति विश्व᳓दृष्टो अदृष्टहा᳓ ।  
+दृष्टां᳓श् च घ्न᳓न्न् अदृ᳓ष्टांश् च स᳓र्वांश् च प्रमृण᳓न् क्रि᳓मीन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

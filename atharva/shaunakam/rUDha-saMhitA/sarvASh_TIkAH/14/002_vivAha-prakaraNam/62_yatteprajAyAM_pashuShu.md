@@ -17,10 +17,10 @@ title = "६२ यत्तेप्रजायां पशुषु"
 If any evil have been wrought by mischief-makers that affects thy cattle progeny or house, May Agni free thee from the woe, may Savitar deliver thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑प्र॒जायां॑ प॒शुषु॒ यद्वा॑ गृ॒हेषु॒ निष्ठि॑तमघ॒कृद्भि॑र॒घं कृ॒तम्।  
-अ॒ग्निष्ट्वा॒ तस्मा॒देन॑सः सवि॒ता च॒ प्र मु॑ञ्चताम् ॥
+य᳓त् ते प्रजा᳓यां पशु᳓षु य᳓द् वा गृहे᳓षु नि᳓ष्ठितम् अघकृ᳓द्भिर् अघं᳓ कृत᳓म् ।  
+अग्नि᳓ष् ट्वा त᳓स्माद् ए᳓नसः सविता᳓ च प्र᳓ मुञ्चताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

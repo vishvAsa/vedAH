@@ -25,10 +25,10 @@ and *svadhāvān* as 'joined with food in the form of oblation."
 The man who seeks the friend of Gods, Atharvan the father, and Brihaspati, with worship, Crying to him, Be thou all things' creator! the wise God, self- dependent, never injures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-योऽथ॑र्वाणं पि॒तरं॑ दे॒वब॑न्धुं॒ बृह॒स्पतिं॒ नम॒साव॑ च॒ गच्छा॑त्।  
-त्वं विश्वे॑षां जनि॒ता यथासः॑ क॒विर्दे॒वो न दभा॑यत्स्व॒धावा॑न् ॥
+यो᳓ ऽथर्वाणं पित᳓रं देव᳓बन्धुं बृ᳓हस्प᳓तिं न᳓मसा᳓व च ग᳓छात् ।  
+त्वं᳓ वि᳓श्वेषां जनिता᳓ य᳓था᳓सः कवि᳓र् देवो᳓ न᳓ द᳓भायत् स्वधा᳓वान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

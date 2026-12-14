@@ -29,10 +29,10 @@ combination of *vṛ* 'choose' with *prati* is strange and obscure.
 Let thine opponents call thee back. Thy friends have chosen, thee again. Indra and Agni, all the Gods have kept thy home amid the tribe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह्वय॑न्तु त्वा प्रतिज॒नाः प्रति॑ मि॒त्रा अ॑वृषत।  
-इ॑न्द्रा॒ग्नी विश्वे॑ दे॒वास्ते॑ वि॒शि क्षेम॑मदीधरन् ॥
+ह्व᳓यन्तु त्वा प्रतिजनाः᳓ प्र᳓ति मित्रा᳓ अवृषत ।  
+इन्द्राग्नी᳓ वि᳓श्वे देवा᳓स् ते विशि᳓ क्षे᳓मम् अदीधरन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

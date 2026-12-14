@@ -24,10 +24,10 @@ so the meter indicates. The comm. gives in **c** *varṣantas*.
 Apart, Parjanya! let the troops of Maruts, roaring, swell the song. Let pouring torrents of the rain that raineth rain upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग॒णास्त्वोप॑ गायन्तु॒ मारु॑ताः पर्जन्य घो॒षिणः॒ पृथ॑क्।  
-सर्गा॑ व॒र्षस्य॒ वर्ष॑तो॒ वर्ष॑न्तु पृथि॒वीमनु॑ ॥
+गणा᳓स् त्वो᳓प गायन्तु मा᳓रुताः पर्जन्य घोषि᳓णः पृ᳓थक् ।  
+स᳓र्गा वर्ष᳓स्य व᳓र्षतो व᳓र्षन्तु पृथिवी᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -19,10 +19,10 @@ the *virā́j* in the highest firmament.
 She whom, advancing, sacrifices follow, and when she takes her station stand beside her, By whose control and hest the spirit moveth, she is Viraj, in highest heaven, O Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां प्रच्यु॑ता॒मनु॑ य॒ज्ञाः प्र॒च्यव॑न्त उप॒तिष्ठ॑न्त उप॒तिष्ठ॑मानाम्।  
-यस्या॑ व्र॒ते प्र॑स॒वे य॒क्षमेज॑ति॒ सा वि॒राडृ॑षयः पर॒मे व्यो॑मन् ॥
+यां᳓ प्र᳓च्युताम् अ᳓नु यज्ञाः᳓ प्रच्य᳓वन्त उपति᳓ष्ठन्त उपति᳓ष्ठमानाम् ।  
+य᳓स्या व्रते᳓ प्रसवे᳓ यक्ष᳓म् ए᳓जति सा᳓ विरा᳓ट् ऋषयः परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

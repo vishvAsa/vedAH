@@ -23,10 +23,10 @@ renders *dhriyatām* by *dhārayatu*, and **d** by
 Vayu collected these: to find their sustenance be Tvashtar's care: May Indra bless and comfort them, and Rudra look that they increase.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒युरे॑नाः स॒माक॑र॒त्त्वष्टा॒ पोषा॑य ध्रियताम्।  
-इन्द्र॑ आभ्यो॒ अधि॑ ब्रवद्रु॒द्रो भू॒म्ने चि॑कित्सतु ॥
+वायु᳓र् एनाः समा᳓करत् त्व᳓ष्टा पो᳓षाय ध्रियताम् ।  
+इ᳓न्द्र आभ्यो अ᳓धि ब्रवद् रुद्रो᳓ भूम्ने᳓ चिकित्सतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -28,10 +28,10 @@ accordingly retained here.
 By Kala freshly blows the wind, mighty through Kala is the Earth: on Kala rests the mighty Sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लेन॒ वातः॑ पवते का॒लेन॑ पृथि॒वी म॒ही।  
-द्यौर्म॒ही का॒ल आहि॑ता ॥
+काले᳓न वा᳓तः पवते काले᳓न पृथिवी᳓ मही᳓ ।  
+द्यौ᳓र् मही᳓ काल᳓ आ᳓हिता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

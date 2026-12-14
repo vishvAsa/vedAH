@@ -22,10 +22,10 @@ The verse occurs also in TS. (iii. 3. 9²), MS. (ii. 5. 10), and K.
 The husband of the cows, the young calves' father, father is he of mighty water-eddies. Calf, after-birth, new milk drawn hot, and biestings, curds, butter, that is his best genial humour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒ता व॒त्सानां॒ पति॑र॒घ्न्याना॒मथो॑ पि॒ता म॑ह॒तां गर्ग॑राणाम्।  
-व॒त्सो ज॒रायु॑ प्रति॒धुक्पी॒यूष॑ आ॒मिक्षा॑ घृ॒तं तद्व॑स्य॒ रेतः॑ ॥
+पिता᳓ वत्सा᳓नां प᳓तिर् अघ्न्या᳓नां अ᳓थो पिता᳓ महतां᳓ ग᳓र्गराणाम् ।  
+वत्सो᳓ जरा᳓यु प्रतिधु᳓क् पीयू᳓ष आमि᳓क्षा घृतं᳓ त᳓द् व् अस्य रे᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

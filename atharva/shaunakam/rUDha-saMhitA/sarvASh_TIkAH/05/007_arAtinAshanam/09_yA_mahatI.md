@@ -17,10 +17,10 @@ regions—to her, the golden-haired, to perdition have I paid homage.
 To her the mighty vast in size, who penetrates all points of space, To her mine homage have I paid, Nirriti with her golden hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या म॑ह॒ती म॒होन्मा॑ना॒ विश्वा॒ आशा॑ व्यान॒शे।  
-तस्यै॑ हिरण्यके॒श्यै निरृ॑त्या अकरं॒ नमः॑ ॥
+या᳓ महती᳓ महो᳓न्माना वि᳓श्वा आ᳓शा व्यानशे᳓ ।  
+त᳓स्यै हिरण्यकेश्यै᳓ नि᳓रृत्या अकरं न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

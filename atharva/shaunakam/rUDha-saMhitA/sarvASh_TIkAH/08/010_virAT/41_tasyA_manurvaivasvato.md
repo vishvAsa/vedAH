@@ -13,9 +13,9 @@ title = "४१ तस्या मनुर्वैवस्वतो"
 तस्या॒ मनु॑र्वैवस्व॒तो व॒त्स आसी॑त् पृथि॒वी पात्र॑म् ॥१०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॒ मनु॑र्वैवस्व॒तो व॒त्स आसी॑त्पृथि॒वी पात्र॑म्।
+त᳓स्या म᳓नुर् वैवस्वतो᳓ वत्स᳓ आ᳓सीत् पृथिवी᳓ पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>

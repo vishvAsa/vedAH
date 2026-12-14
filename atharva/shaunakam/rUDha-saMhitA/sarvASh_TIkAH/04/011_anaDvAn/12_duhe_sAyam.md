@@ -23,10 +23,10 @@ beneficiary); *saṁ yanti* he explains by *phalena saṁgacchante*.
 At evening he is milked, is milked at early morn, is milked at noon. We know that streams of milk that flow from him are in- exhaustible.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॒हे सा॒यं दु॒हे प्रा॒तर्दु॒हे म॒ध्यंदि॑नं॒ परि॑।  
-दोहा॒ ये अ॑स्य सं॒यन्ति॒ तान्वि॒द्मानु॑पदस्वतः ॥
+दुहे᳓ सायं᳓ दुहे᳓ प्रात᳓र् दुहे᳓ मध्यं᳓दिनं प᳓रि ।  
+दो᳓हा ये᳓ अस्य संय᳓न्ति ता᳓न् विद्मा᳓नुपदस्वतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

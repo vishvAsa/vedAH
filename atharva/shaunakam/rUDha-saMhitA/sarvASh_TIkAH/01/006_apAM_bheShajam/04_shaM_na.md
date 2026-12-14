@@ -25,11 +25,11 @@ the verses exceed by 9 the assumed norm of the chapters, which is 20.
 The Waters bless us, all that rise in desert lands or marshy pools! Bless us the Waters dug from earth, bless us the Waters brought in jars, bless us the Waters of the Rains!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं न॒ आपो॑ धन्व॒न्या॑३॒॑ शमु॑ सन्त्वनू॒प्याः॑।  
-शं नः॑ खनि॒त्रिमा॒ आपः॒ शमु॒ याः कु॒म्भ आभृ॑ताः।  
-शि॒वा नः॑ सन्तु॒ वार्षि॑कीः ॥
+शं᳓ न आ᳓पो धन्वन्या᳙३ः श᳓म् उ सन्त्व् अनूप्याः᳙ ।  
+शं᳓ नः खनित्रि᳓मा आ᳓पः श᳓म् उ याः᳓ कुम्भ᳓ आ᳓भृताः ।  
+शिवा᳓ नः सन्तु वा᳓र्षिकीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

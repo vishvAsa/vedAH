@@ -26,10 +26,10 @@ explains *drupada*, doubtless correctly, by *pādabandhanārtho drumaḥ*.
 If I, a sinner, when awake or sleeping have committed sin, Free me therefrom as from a stake, from present and from future guilt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ जाग्र॒द्यदि॒ स्वप॒न्नेन॑ एन॒स्योऽक॑रम्।  
-भू॒तं मा॒ तस्मा॒द्भव्यं॑ च द्रुप॒दादि॑व मुञ्चताम् ॥
+य᳓दि जा᳓ग्रद् य᳓दि स्व᳓पन्न् ए᳓न एनस्यो᳓ ऽकरम् ।  
+भूतं᳓ मा त᳓स्माद् भ᳓व्यं च द्रुपदा᳓द् इव मुञ्चताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

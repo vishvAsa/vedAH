@@ -19,10 +19,10 @@ perhaps rather 'one after another.'
 Sleep, specially, Sloth, Nirriti, and deities whose name is Sin, Baldness, old age, and hoary hairs within the body found their way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वप्नो॒ वै त॒न्द्रीर्निरृ॑तिः पा॒प्मानो॒ नाम॑ दे॒वताः॑।  
-ज॒रा खाल॑त्यं॒ पालि॑त्यं॒ शरी॑र॒मनु॒ प्रावि॑शन् ॥
+स्व᳓प्नो वै᳓ तन्द्री᳓र् नि᳓रृतिः पाप्मा᳓नो ना᳓म देव᳓ताः ।  
+जरा᳓ खा᳓लत्यं पा᳓लित्यं श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -24,10 +24,10 @@ in **d**. ⌊Geldner discusses *ákṣu*, Ved. Stud. i. 136.⌋
 Their portion be the fire of Death, hunger, exhaustion, slaughter, fear. With your entangling snares and nets, Sarva and Indra! slay that host.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्योराष॒मा प॑द्यन्तां॒ क्षुधं॑ से॒दिं व॒धं भ॒यम्।  
-इन्द्र॑श्चाक्षुजा॒लाभ्यां॒ शर्व॒ सेना॑म॒मूं ह॑तम् ॥
+मृत्यो᳓र् आ᳓षम् आ᳓ पद्यन्तां क्षु᳓धं सेदिं᳓ वध᳓म् भय᳓म् ।  
+इ᳓न्द्रश् चाक्षुजाला᳓भ्यां श᳓र्व से᳓नाम् अमूं᳓ हतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

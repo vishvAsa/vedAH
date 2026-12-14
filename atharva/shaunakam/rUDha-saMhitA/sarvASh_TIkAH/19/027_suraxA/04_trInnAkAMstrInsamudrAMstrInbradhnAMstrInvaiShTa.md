@@ -32,10 +32,10 @@ Prakrit-sprachen*, §83.⌋
 Three vaults of heaven, and three seas, three bright, three stationary ones, Three Matarisvans, and three suns, protectors, I arrange for thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीन्नाकां॒स्त्रीन्स॑मु॒द्रांस्त्रीन्ब्र॒ध्नांस्त्रीन्वै॑ष्ट॒पान्।  
-त्रीन्मा॑त॒रिश्व॑न॒स्त्रीन्त्सूर्या॑न्गो॒प्तॄन्क॑ल्पयामि ते ॥
+त्री᳓न् ना᳓कांस् त्री᳓न् समुद्रां᳓स् त्री᳓न् ब्रध्नां᳓स् त्री᳓न् वैष्टपा᳓न् ।  
+त्री᳓न् मातरि᳓श्वनस् त्री᳓न्त् सू᳓र्यान् गोप्तॄ᳓न् कल्पयामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -24,10 +24,10 @@ simply a *triṣṭubh*, although its first half is very irregular (8 + 13).
 Seize him and bring him hither. Let him travel. foreknowing, to the regions of the pious. Crossing in many a place the mighty darkness, let the Goat mount to the third heaven above us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ न॑यै॒तमा र॑भस्व सु॒कृतां॑ लो॒कमपि॑ गच्छतु प्रजा॒नन्।  
-ती॒र्त्वा तमां॑सि बहु॒धा म॒हान्त्य॒जो नाक॒मा क्र॑मतां तृ॒तीय॑म् ॥
+आ᳓ नयैत᳓म् आ᳓ रभस्व सुकृ᳓तां लोक᳓म् अ᳓पि गछतु प्रजान᳓न् ।  
+तीर्त्वा᳓ त᳓मांसि बहुधा᳓ महा᳓न्त्य् अजो᳓ ना᳓कम् आ᳓ क्रमतां तृती᳓यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -29,10 +29,10 @@ acāriṣam;* and *tejo ‘si* is at ii. 2. 11 (cf. p. 150).⌋ \*⌊And reading
 Thou art the wood, may I succeed! fuel, may I be glorified! splendour, give splendour unto me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एधो॑ऽस्येधिषी॒य स॒मिद॑सि॒ समे॑धिषीय।  
-तेजो॑ऽसि॒ तेजो॒ मयि॑ धेहि ॥
+ए᳓धो ऽस्य् एधिषीय᳓ समि᳓द् असि स᳓म् एधिषीय ।  
+ते᳓जो ऽसि ते᳓जो म᳓यि धेहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -14,9 +14,9 @@ title = "१६ तस्माऊर्ध्वाया दिशो"
 They made Mahadeva his deliverer from the intermediate space of the region of the zenith, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑ऊ॒र्ध्वाया॑ दि॒शो अ॑न्तर्दे॒शान्म॑हादे॒वमि॑ष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ॥
+त᳓स्मा ऊर्ध्वा᳓या दिशो᳓ अन्तर्देशा᳓न् महादेव᳓म् इष्वास᳓म् अनुष्ठाता᳓रम् अकुर्वन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

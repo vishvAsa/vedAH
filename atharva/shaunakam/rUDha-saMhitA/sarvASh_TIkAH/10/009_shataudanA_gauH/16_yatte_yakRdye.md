@@ -18,10 +18,10 @@ Ppp. reads in **b** *yā ”ntrāṇi*.
 Let liver, and let kidneys, let thine entrails, and the parts within, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ यकृ॒द्ये मत॑स्ने॒ यदा॒न्त्रं याश्च॑ ते॒ गुदाः॑।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓त् ते य᳓कृद् ये᳓ म᳓तस्ने य᳓द् आन्त्र᳓म् या᳓श् च ते गु᳓दाः ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -26,10 +26,10 @@ and obstructing motion (*gatipratibandhaka*): cf. below ii. 4 and iii.
 This overcomes Vishkandha, -this drives the voracious fiends away: By means of this have I, o'erthrown all the Pisachi's demon brood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं विष्क॑न्धं सहत इ॒दं बा॑धते अ॒त्त्रिणः॑।  
-अ॒नेन॒ विश्वा॑ ससहे॒ या जा॒तानि॑ पिशा॒च्याः ॥
+इदं᳓ वि᳓ष्कन्धं सहत इदं᳓ बाधते अत्त्रि᳓णः ।  
+अने᳓न वि᳓श्वा ससहे या᳓ जाता᳓नि पिशाच्याः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

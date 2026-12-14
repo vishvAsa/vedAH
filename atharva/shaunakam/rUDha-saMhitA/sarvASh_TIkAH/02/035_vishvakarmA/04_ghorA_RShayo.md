@@ -32,10 +32,10 @@ interpretation the use in Kāuś. 38. 22, "against faults of vision."
 Awful are Rishis: unto them be homage, and to their eye and truthfulness of spirit! Loud homage to Brihaspati, O mighty! Homage to thee, O Visvakarman! Guard us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घो॒रा ऋष॑यो॒ नमो॑ अस्त्वेभ्य॒श्चक्षु॒र्यदे॑षां॒ मन॑सश्च स॒त्यम्।  
-बृह॒स्पत॑ये महिष द्यु॒मन्नमो॒ विश्व॑कर्म॒न्नम॑स्ते पा॒ह्य१॒॑स्मान् ॥
+घोरा᳓ ऋ᳓षयो न᳓मो अस्त्व् एभ्यश् च᳓क्षुर् य᳓द् एषां म᳓नसश् च सत्य᳓म् ।  
+बृ᳓हस्प᳓तये महिष द्युम᳓न्न् न᳓मो वि᳓श्वकर्मन् न᳓मस् ते पाह्य् अ᳙१स्मा᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

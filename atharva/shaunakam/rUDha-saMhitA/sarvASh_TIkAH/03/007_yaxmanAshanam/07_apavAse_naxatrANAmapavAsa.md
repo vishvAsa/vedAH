@@ -22,10 +22,10 @@ too many, unless we make the double combination *vāsó ’ṣásām.*
 What time the starlight disappears, what time the gleams of Dawn depart, May evil fortune pass from us, the chronic sickness disappear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पवा॒से नक्ष॑त्राणामपवा॒स उ॒षसा॑मु॒त।  
-अपा॒स्मत्सर्वं॑ दुर्भू॒तमप॑ क्षेत्रि॒यमु॑च्छतु ॥
+अपवासे᳓ न᳓क्षत्राणाम् अपवास᳓ उष᳓साम् उत᳓ ।  
+अ᳓पास्म᳓त् स᳓र्वं दुर्भूत᳓म् अ᳓प क्षेत्रिय᳓म् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

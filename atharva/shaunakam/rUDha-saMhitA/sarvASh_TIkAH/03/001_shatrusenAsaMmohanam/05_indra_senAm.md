@@ -22,10 +22,10 @@ gatyā.*
 Indra, bewilder thou the foemen's army. With Agni's, Vata's furious rush drive them away to every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ सेनां॑ मोहया॒मित्रा॑णाम्।  
-अ॒ग्नेर्वात॑स्य॒ ध्राज्या॒ तान्विषू॑चो॒ वि ना॑शय ॥
+इ᳓न्द्र से᳓नां मोहयामि᳓त्राणाम् ।  
+अग्ने᳓र् वा᳓तस्य ध्रा᳓ज्या ता᳓न् वि᳓षूचो वि᳓ नाशय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

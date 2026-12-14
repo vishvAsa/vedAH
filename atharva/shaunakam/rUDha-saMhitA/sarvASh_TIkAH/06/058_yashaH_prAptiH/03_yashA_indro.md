@@ -18,10 +18,10 @@ This verse is a repetition of 39. 3 above.
 Indra and Agni were renowned, famous was Soma at his birth; So too am I illustrious, most glorious of all that is.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒शा इन्द्रो॑ य॒शा अ॒ग्निर्य॒शाः सोमो॑ अजायत।  
-य॒शा विश्व॑स्य भू॒तस्या॒हम॑स्मि य॒शस्त॑मः ॥
+यशा᳓ इ᳓न्द्रो यशा᳓ अग्नि᳓र् यशाः᳓ सो᳓मो अजायत ।  
+यशा᳓ वि᳓श्वस्य भूत᳓स्याह᳓म् अस्मि यश᳓स्तमः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,10 +24,10 @@ water.
 Let him not break the victim's bones, let him not suck the marrow out. Let the man, taking him entire, here, even here deposit him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्यास्थी॑नि भिन्द्या॒न्न म॒ज्ज्ञो निर्ध॑येत्।  
-सर्व॑मेनं समा॒दाये॒दमि॑दं॒ प्र वे॑शयेत् ॥
+ना᳓स्या᳓स्थीनि भिन्द्यान् न᳓ मज्ज्ञो᳓ नि᳓र् धयेत् ।  
+स᳓र्वम् एनं समादा᳓येद᳓मिदं प्र᳓ वेशयेत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -27,10 +27,10 @@ i. 22¹⁴.⌋
 Boneless, cleansed, purified by him who cleanseth, they go res- plendent to the world of splendour. Fire burneth not their organ of enjoyment: much pleasure have they in the world of Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒स्थाः पू॒ताः पव॑नेन शु॒द्धाः शुच॑यः॒ शुचि॒मपि॑ यन्ति लो॒कम्।  
-नैषां॑ शि॒श्नं प्र द॑हति जा॒तवे॑दाः स्व॒र्गे लो॒के ब॒हु स्त्रैण॑मेषाम् ॥
+अनस्थाः᳓ पूताः᳓ प᳓वनेन शुद्धाः᳓ शु᳓चयः शु᳓चिम् अ᳓पि यन्ति लोक᳓म् ।  
+नै᳓षां शिश्नं᳓ प्र᳓ दहति जात᳓वेदाः स्वर्गे᳓ लोके᳓ बहु᳓ स्त्रै᳓णम् एषाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

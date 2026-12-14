@@ -29,10 +29,10 @@ of *’va* in **d**. ⌊Read *’va*, or *akṣā́ñ śvaghnī́va*, or with Pp
 All this the royal Varuna beholdeth, all between heaven and earth and all beyond them. The twinklings of men's eyelids hath he counted. As one who plays throws dice he settles all things.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वं॒ तद्राजा॒ वरु॑णो॒ वि च॑ष्टे॒ यद॑न्त॒रा रोद॑सी॒ यत्प॒रस्ता॑त्।  
-संख्या॑ता अस्य नि॒मिषो॒ जना॑नाम॒क्षानि॑व श्व॒घ्नी नि मि॑नोति॒ तानि॑ ॥
+स᳓र्वं त᳓द् रा᳓जा व᳓रुणो वि᳓ चष्टे य᳓द् अन्तरा᳓ रो᳓दसी य᳓त् पर᳓स्तात् ।  
+सं᳓ख्याता अस्य निमि᳓षो ज᳓नानाम् अक्षा᳓न् इव श्वघ्नी᳓ नि᳓ मिनोति ता᳓नि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

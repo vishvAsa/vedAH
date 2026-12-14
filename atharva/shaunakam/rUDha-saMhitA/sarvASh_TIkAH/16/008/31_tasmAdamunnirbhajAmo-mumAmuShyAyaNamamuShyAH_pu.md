@@ -15,9 +15,9 @@ mother, who is yonder;
 --from all share herein we exclude Such-as-one, descendant of Such- an-one, son of Such-a-woman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑द॒मुंनिर्भ॑जामो॒ऽमुमा॑मुष्याय॒णम॒मुष्याः॑ पु॒त्रम॒सौ यः ॥
+त᳓स्माद् अमुं᳓ नि᳓र् भजामो ऽमु᳓म् आमुष्यायण᳓म् अमु᳓ष्याः पुत्र᳓म् असौ᳓ यः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

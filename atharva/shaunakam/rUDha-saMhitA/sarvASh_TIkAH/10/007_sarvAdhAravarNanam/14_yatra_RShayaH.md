@@ -22,10 +22,10 @@ be meant to apply to is doubtful. All the *saṁhitā*-mss. combine
 Who out of many, tell me, is that Skambha. In whom the Sages earliest born, the Richas, Saman, Yajus, Earth, and the one highest Sage abide?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॒ ऋष॑यः प्रथम॒जा ऋचः॒ साम॒ यजु॑र्म॒ही।  
-ए॑क॒र्षिर्यस्मि॒न्नार्पि॑तः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓त्र ऋ᳓षयः प्रथमजा᳓ ऋ᳓चः सा᳓म य᳓जुर् मही᳓ ।  
+एकर्षि᳓र् य᳓स्मिन्न् आ᳓र्पितः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

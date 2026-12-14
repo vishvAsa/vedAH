@@ -31,10 +31,10 @@ itself mixed up with vs. 5 **c**.
 Quickened is this my priest rank, quickened is manly strength and force, Quickened be changeless power, whereof I am the conquering President!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संशि॑तं म इ॒दं ब्रह्म॒ संशि॑तं वी॒र्यं१॒॑ बल॑म्।  
-संशि॑तं क्ष॒त्रम॒जर॑मस्तु जि॒ष्णुर्येषा॑मस्मि पु॒रोहि॑तः ॥
+सं᳓शितं म इदं᳓ ब्र᳓ह्म सं᳓शितं वीर्य᳙१ं ब᳓लम् ।  
+सं᳓शितं क्षत्र᳓म् अज᳓रम् अस्तु जिष्णु᳓र् ये᳓षाम् अस्मि पुरो᳓हितः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

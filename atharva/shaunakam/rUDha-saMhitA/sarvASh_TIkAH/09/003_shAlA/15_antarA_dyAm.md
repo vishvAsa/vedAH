@@ -25,11 +25,11 @@ good *triṣṭubh*—pāda ⌊such was the case at ix. 2. 7 also⌋), and in **
 All space that lies between the earth and heaven, therewith I take this house for thy possession, And all that measures out the air's mid-region I make a hollow to contain thy treasures. Therewith I take the house for his possession.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न्त॒रा द्यां च॑ पृथि॒वीं च॒ यद्व्यच॒स्तेन॒ शालां॒ प्रति॑ गृह्णामि त इ॒माम्।  
-यद॒न्तरि॑क्षं॒ रज॑सो वि॒मानं॒ तत्कृ॑ण्वे॒ऽहमु॒दरं॑ शेव॒धिभ्यः॑।  
-तेन॒ शालां॒ प्रति॑ गृह्णामि॒ तस्मै॑ ॥
+अन्तरा᳓ द्यां᳓ च पृथिवीं᳓ च य᳓द् व्य᳓चस् ते᳓न शा᳓लां प्र᳓ति गृह्णामि त इमा᳓म् ।  
+य᳓द् अन्त᳓रिक्षं र᳓जसो विमा᳓नं त᳓त् कृण्वे ऽह᳓म् उद᳓रं शेवधि᳓भ्यः ।  
+ते᳓न शा᳓लां प्र᳓ति गृह्णामि त᳓स्मै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

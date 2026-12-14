@@ -27,10 +27,10 @@ who thinks the "drop" refers to pearl: cf. introduction to iv. 10.⌋
 What time Parjanya roared to it with lightning flashes in the sea, Thence came the drop, the golden drop, thence Darbha into being sprang.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्स॑मु॒द्रो अ॒भ्यक्र॑न्दत्प॒र्जन्यो॑ वि॒द्युता॑ स॒ह।  
-ततो॑ हिर॒ण्ययो॑ बि॒न्दुस्ततो॑ द॒र्भो अ॑जायत ॥
+य᳓त् समुद्रो᳓ अभ्य᳓क्रन्दत् पर्ज᳓न्यो विद्यु᳓ता सह᳓ ।  
+त᳓तो हिरन्य᳓यो बिन्दु᳓स् त᳓तो दर्भो᳓ अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

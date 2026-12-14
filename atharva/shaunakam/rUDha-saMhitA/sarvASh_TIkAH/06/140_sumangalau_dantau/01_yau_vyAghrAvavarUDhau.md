@@ -20,10 +20,10 @@ refrain of 2, 3: *mā hiṅs-* etc.
 Two tigers have grown up who long to eat the mother and the sire: Soothe, Brahmanaspati, and thou, O Jatavedas, both these teeth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ व्या॒घ्रावव॑रूढौ॒ जिघ॑त्सतः पि॒तरं॑ मा॒तरं॑ च।  
-तौ दन्तौ॑ ब्रह्मणस्पते शि॒वौ कृ॑णु जातवेदः ॥
+यौ᳓ व्याघ्रा᳓व् अ᳓वरूधौ जि᳓घत्सतः पित᳓रं मात᳓रं च ।  
+तौ᳓ द᳓न्तं ब्रह्मणस् पते शिवौ᳓ कृणु जातवेदः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

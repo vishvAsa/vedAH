@@ -23,10 +23,10 @@ insert *devā́n* before *marútas*, also ending the verse (as well as vs.
 Potent in battles is the Maruts' army, impetuous train, well- known, exceeding mighty. I, suppliant, praise and oft invoke the Maruts. May they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒ग्ममनी॑कं विदि॒तं सह॑स्व॒न्मारु॑तं॒ शर्धः॒ पृत॑नासू॒ग्रम्।  
-स्तौमि॑ म॒रुतो॑ नाथि॒तो जो॑हवीमि॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+तिग्म᳓म् अ᳓नीकम् विदितं᳓ स᳓हस्वन् मा᳓रुतं श᳓र्धः पृ᳓तनासूग्र᳓म् ।  
+स्तौ᳓मि मरु᳓तो नाथितो᳓ जोहवीमि ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

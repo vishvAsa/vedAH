@@ -21,10 +21,10 @@ note⌋.
 All creatures both of heaven and earth, wild beasts and sylvan animals, And winged birds of air we call: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पार्थि॑वा दि॒व्याः प॒शव॑ आर॒ण्या उ॒त ये मृ॒गाः।  
-श॒कुन्ता॑न्प॒क्षिणो॑ ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+पा᳓र्थिवा दिव्यः᳓ पश᳓व आरण्या᳓ उत᳓ ये᳓ मृगाः᳓ ।  
+शकु᳓न्तान् पक्षि᳓नो ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ book ii. it has the whole half-verse just as it stands here.
 Take thou his sorcery by the hand, and to the sorcerer lead it back. Lay it before him, face to face, that it may kill the sorcerer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुनः॑ कृ॒त्यां कृ॑त्या॒कृते॑ हस्त॒गृह्य॒ परा॑ णय।  
-स॑म॒क्षम॑स्मा॒ आ धे॑हि॒ यथा॑ कृत्या॒कृतं॒ हन॑त् ॥
+पु᳓नः कृत्यां᳓ कृत्याकृ᳓ते हस्तगृ᳓ह्य प᳓रा णय ।  
+समक्ष᳓म् अस्म आ᳓ धेहि य᳓था कृत्याकृ᳓तम् ह᳓नत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

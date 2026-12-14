@@ -26,10 +26,10 @@ end *énasas*.
 I think upon the Maruts: may they bless me, may they assist me to this wealth in battle. I call them like swift well-trained steeds to help us. May they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒रुतां॑ मन्वे॒ अधि॑ मे ब्रुवन्तु॒ प्रेमं वाजं॒ वाज॑साते अवन्तु।  
-आ॒शूनि॑व सु॒यमा॑नह्व ऊ॒तये॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+मरु᳓तां मन्वे अ᳓धि मे ब्रुवन्तु प्रे᳓मं᳓ वा᳓जं वा᳓जसाते अवन्तु ।  
+आशू᳓न् इव सुय᳓मान् अह्व ऊत᳓ये ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

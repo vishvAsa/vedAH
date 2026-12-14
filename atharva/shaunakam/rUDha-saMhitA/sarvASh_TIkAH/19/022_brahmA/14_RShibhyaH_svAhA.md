@@ -20,9 +20,9 @@ and note to xviii. 3. 47.⌋
 To the Rishis, Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒षिभ्यः॒ स्वाहा॑ ॥
+ऋषि᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

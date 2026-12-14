@@ -19,10 +19,10 @@ sun, wind stand fixed (*ā́rpita*), that Skambha etc. etc.
 Who out of many, tell me, is that Skambha On whom as their foundation earth and firmament and sky are set; In whom as their appointed place rest Fire and Moon and Sun and Wind?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॒न्भूमि॑र॒न्तरि॑क्षं॒ द्यौर्यस्मि॒न्नध्याहि॑ता।  
-यत्रा॒ग्निश्च॒न्द्रमाः॒ सूर्यो॒ वात॑स्तिष्ठ॒न्त्यार्पि॑ताः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्मिन् भू᳓मिर् अन्त᳓रिक्षं द्यौ᳓र् य᳓स्मिन्न् अ᳓ध्य् आ᳓हिता ।  
+य᳓त्राग्नि᳓श् चन्द्र᳓माः सू᳓र्यो वा᳓तस् तिष्ठन्त्य् आ᳓र्पिताः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

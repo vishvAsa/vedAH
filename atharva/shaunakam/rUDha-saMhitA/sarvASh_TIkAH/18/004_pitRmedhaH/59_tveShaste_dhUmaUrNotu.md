@@ -22,10 +22,10 @@ uses the verse, with others, in the ceremony of establishing the fires.
 Let thy bright smoke envelop thee, spread forth, O Bright One, in the sky. For, Purifier, like the Sun thou shinest with thy radiant glow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वे॒षस्ते॑ धू॒मऊ॑र्णोतु दि॒वि षं छु॒क्र आत॑तः।  
-सूरो॒ न हि द्यु॒ता त्वं॑ कृ॒पा पा॑वक॒ रोच॑से॥
+त्वेष᳓स् ते धूम᳓ ऊर्णोतु दिवि᳓ षं᳓ छुक्र᳓ आ᳓ततः ।  
+सू᳓रो न᳓ हि᳓ द्युता᳓ त्वं कृपा᳓ पावक रो᳓चसे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

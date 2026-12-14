@@ -30,10 +30,10 @@ connection with the use of a deer's horn.
 With his four feet the vigorous Buck hath bounded in pursuit of thee. Unbind the chronic sickness, Horn! deeply inwoven in the heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑ त्वा हरि॒णो वृषा॑ प॒द्भिश्च॒तुर्भि॑रक्रमीत्।  
-विषा॑णे॒ वि ष्य॑ गुष्पि॒तं यद॑स्य क्षेत्रि॒यं हृ॒दि ॥
+अ᳓नु त्वा हरिणो᳓ वृ᳓षा पद्भि᳓श् चतु᳓र्भिर् अक्रमीत् ।  
+वि᳓षाणे वि᳓ ष्य गुष्पितं᳓ य᳓द् अस्य क्षेत्रियं᳓ हृदि᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

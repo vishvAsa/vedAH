@@ -23,10 +23,10 @@ the refrain added: see introd.⌋
 One and a hundred manly powers, a thousand lives hath this Amulet, unconquered ever. Go forth a tiger, strike down all thy foemen: let him who would oppose fall low beneath thee. Invincible, let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मिन्म॒णावेक॑शतं वी॒र्या᳡णि स॒हस्रं॑ प्रा॒णा अ॑स्मि॒न्नस्तृ॑ते।  
-व्या॒घ्रः शत्रू॑न॒भि ति॑ष्ठ॒ सर्वा॒न्यस्त्वा॑ पृतन्या॒दध॑रः॒ सो अ॒स्त्वस्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+अस्मि᳓न् मणा᳓व् ए᳓कशतं वीर्या᳙णि सह᳓स्रं प्राणा᳓ अस्मिन्न् अ᳓स्तृते ।  
+व्याघ्रः᳓ श᳓त्रून् अभि᳓ तिष्ठ स᳓र्वान् य᳓स् त्वा पृतन्याद् अ᳓धरः सो᳓ अस्त्व् अ᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

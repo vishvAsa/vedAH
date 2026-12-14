@@ -21,10 +21,10 @@ two. Ppp. reads *tathā* instead of *atha* in **c**.
 The Sun and Wind formed, separate, the eye and vital breath of man. His other person have the Gods bestowed on Agni as a gift.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒श्चक्षु॒र्वातः॑ प्रा॒णं पुरु॑षस्य॒ वि भे॑जिरे।  
-अथा॒स्येत॑रमा॒त्मानं॑ दे॒वाः प्राय॑च्छन्न॒ग्नये॑ ॥
+सू᳓र्यश् च᳓क्षुर् वा᳓तः प्राणं᳓ पु᳓रुषस्य वि᳓ भेजिरे ।  
+अ᳓थास्ये᳓तरम् आत्मा᳓नं देवाः᳓ प्रा᳓यछन्न् अग्न᳓ये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

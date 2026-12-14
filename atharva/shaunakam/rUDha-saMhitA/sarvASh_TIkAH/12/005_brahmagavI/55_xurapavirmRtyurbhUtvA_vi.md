@@ -19,9 +19,9 @@ especially to the armed wheels of a battle-chariot.
 Go thou, becoming Mrityu sharp as razor's edge pursue thy course:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षु॒रप॑विर्मृ॒त्युर्भू॒त्वा वि धा॑व॒ त्वम् ॥
+क्षुर᳓पविर् मृत्यु᳓र् भूत्वा᳓ वि᳓ धाव त्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

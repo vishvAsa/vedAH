@@ -18,10 +18,10 @@ The third pāda has a redundant syllable.
 Even as his mouth is parched who finds no water for his burn- ing thirst, So parch and burn with longing, go with lips that love of me hath dried.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथो॑द॒कमप॑पुषोऽप॒शुष्य॑त्या॒स्य᳡म्।  
-ए॒वा नि शु॑ष्य॒ मां कामे॒नाथो॒ शुष्का॑स्या चर ॥
+य᳓थोदक᳓म् अ᳓पपुषो ऽपशु᳓ष्यत्य् आस्य᳙म् ।  
+एवा᳓ नि᳓ शुष्य मां᳓ का᳓मेना᳓थो शु᳓ष्कास्या चर ॥
 </details>
 
 <details><summary>पदपाठः</summary>

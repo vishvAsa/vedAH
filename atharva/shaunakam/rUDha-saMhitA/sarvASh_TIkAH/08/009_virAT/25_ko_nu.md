@@ -23,10 +23,10 @@ adjectives are masculine. 'Which' in **d** is the superlative *katamá*.
 Who is the Cow? Who is the Single Rishi? What is the law, what are the benedictions? What on the earth is the one only Spirit? Which of the number is the Single Season?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को नु गौः क ए॑कऋ॒षिः किमु॒ धाम॒ का आ॒शिषः॑।  
-य॒क्षं पृ॑थि॒व्यामे॑क॒वृदे॑क॒र्तुः क॑त॒मो नु सः ॥
+को᳓ नु᳓ गौः᳓ क᳓ एकऋषिः᳓ कि᳓म् उ धा᳓म का᳓ आशि᳓षः ।  
+यक्ष᳓म् पृथिव्या᳓म् एकवृ᳓द् एकर्तुः᳓ कतमो᳓ नु᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

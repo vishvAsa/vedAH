@@ -8,9 +8,9 @@ title = "०५ कुलायन् कृणवादिति"
 Let him prepare a nest, they say:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कुला॑यन् कृणवा॒दिति॑ ॥
+कु᳓लायं कृणवादि᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -34,10 +34,10 @@ otherwise agrees with RV.
 As we have here elected thee, skilled Hotar! to-day as this our sacrifice proceedeth, Come to the firm place, mightiest! yea, come firmly. Knowing the sacrifice, approach the Soma.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒द्य त्वा॑ प्रय॒ति य॒ज्ञे अ॒स्मिन्होत॑श्चिकित्व॒न्नवृ॑णीमही॒ह।  
-ध्रु॒वम॑यो ध्रु॒वमु॒ता श॑विष्ठैप्रवि॒द्वान्य॒ज्ञमुप॑ याहि॒ सोम॑म् ॥
+य᳓द् अद्य᳓ त्वा प्रयति᳓ यज्ञे᳓ अस्मि᳓न् हो᳓तश् चिकित्वन्न् अ᳓वृणीमहीह᳓ ।  
+ध्रुव᳓म् अयो ध्रुव᳓म् उता᳓ शविष्ठैप्रविद्वा᳓न् यज्ञ᳓म् उ᳓प याहि सो᳓मम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

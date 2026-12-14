@@ -21,10 +21,10 @@ emended to *arít-*. In **a** we may emend to *pánthās* or combine
 They sailed on pathways paved with gold, the oars they piled were wrought of gold: All golden were the ships wherein they carried Kushtha down to earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑र॒ण्ययाः॒ पन्था॑न आस॒न्नरि॑त्राणि हिर॒ण्यया॑।  
-नावो॑ हिर॒ण्ययी॑रास॒न्याभिः॒ कुष्ठं॑ नि॒राव॑हन् ॥
+हिरण्य᳓याः प᳓न्थान आसन्न् अ᳓रित्राणि हिरण्य᳓या ।  
+ना᳓वो हिरण्य᳓यीर् आसन् या᳓भिः कु᳓ष्ठं निरा᳓वहन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

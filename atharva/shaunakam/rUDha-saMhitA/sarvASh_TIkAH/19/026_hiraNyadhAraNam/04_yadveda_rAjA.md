@@ -26,10 +26,10 @@ arhaṇam*.
 What Varuna the King knows well, and what the God Brihaspati, And Indra, Slayer of the Foe, may that bestow long life on thee, may that increase thy splendid strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वेद॒ राजा॒ वरु॑णो॒ वेद॑ दे॒वो बृह॒स्पतिः॑।  
-इन्द्रो॒ यद्वृ॑त्र॒हा वेद॒ तत्त॑ आयु॒ष्यं॑ भुव॒त्तत्ते॑ वर्च॒स्यं॑ भुवत् ॥
+य᳓द् वे᳓द रा᳓जा व᳓रुणो वे᳓द देवो᳓ बृ᳓हस्प᳓तिः ।  
+इ᳓न्द्रो य᳓द् वृत्रहा᳓ वे᳓द त᳓त् त आयुष्यं᳙ भुवत् त᳓त् ते वर्चस्यं᳙ भुवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

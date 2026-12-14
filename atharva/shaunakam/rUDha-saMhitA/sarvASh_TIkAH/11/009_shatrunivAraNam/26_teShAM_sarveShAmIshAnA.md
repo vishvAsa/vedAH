@@ -23,10 +23,10 @@ properly does the same. ⌊Our **b, c** = 2 **a, b**: **b** = 10. 1
 With full dominion over these, rise, stand ye up, prepare your- selves, Ye are our friends, celestial hosts. When ye have won this battle, go, each to his several sphere, apart. HYMN X
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेषां॒ सर्वे॑षा॒मीशा॑ना॒ उत्ति॑ष्ठत॒ सं न॑ह्यध्वं॒ मित्रा॒ देव॑जना यू॒यम्।  
-इ॒मं सं॑ग्रा॒मं सं॒जित्य॑ यथालो॒कं वि ति॑ष्ठध्वम् ॥
+ते᳓षां स᳓र्वेषाम् ई᳓शाना उ᳓त् तिष्ठत सं᳓ नह्यध्वं मि᳓त्रा दे᳓वजना यूय᳓म् ।  
+इमं᳓ संग्रामं᳓ संजि᳓त्य यथालोकं᳓ वि᳓ तिष्ठध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

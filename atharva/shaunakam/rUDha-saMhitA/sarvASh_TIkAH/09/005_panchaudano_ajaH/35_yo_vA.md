@@ -27,12 +27,12 @@ in favor of that between the repetitions. Read in 32 **c** *yád ajáḥ*
 The man who knows the season called the Rising takes to him- self the rising fame, his hated rival's rising fame. The Goat Panchaudana in this Rising season.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वा उ॒द्यन्तं॒ नाम॒र्तुं वेद॑।  
-उ॑द्यतीमु॑द्यतीमे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रिय॒मा द॑त्ते।  
-ए॒ष वा उ॒द्यन्नाम॒र्तुर्यद॒जः पञ्चौ॑दनः।  
-निरे॒वाप्रि॑यस्य॒ भ्रातृ॑व्यस्य॒ श्रियं॑ दहति॒ भव॑त्या॒त्मना॒ यो॒३॒॑जं पञ्चौ॑दनं॒ दक्षि॑णाज्योतिषं॒ ददा॑ति ॥
+यो᳓ वा᳓ उद्य᳓न्तं ना᳓म र्तुं᳓ वे᳓द ।  
+उद्यतीं᳓उद्यतीम् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं आ᳓ दत्ते ।  
+एष᳓ वा᳓ उद्य᳓न्न् ना᳓म र्तु᳓र् य᳓द् अजः᳓ प᳓ञ्चौदनः ।  
+नि᳓र् एवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं दहति भ᳓वत्य् आत्म᳓ना यो᳙३ ऽजं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषम् द᳓दाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

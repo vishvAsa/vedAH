@@ -33,10 +33,10 @@ may she protect this rite with divine protection
 Anumati hath come to this our worship well-formed to give good lands and valiant heroes: For her kind care hath blessed us. God-protected, may she assist the sacrifice we offer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एमं य॒ज्ञमनु॑मतिर्जगाम सुक्षे॒त्रता॑यै सुवी॒रता॑यै॒ सुजा॑तम्।  
-भ॒द्रा ह्य᳡स्याः॒ प्रम॑तिर्ब॒भूव॒ सेमं य॒ज्ञम॑वतु दे॒वगो॑पा ॥
+ए᳓मं᳓ यज्ञ᳓म् अ᳓नुमतिर् जगाम सुक्षेत्र᳓तायै सुवीर᳓तायै सु᳓जातम् ।  
+भद्रा᳓ ह्य् अ᳙स्याः प्र᳓मतिर् बभू᳓व से᳓म᳓म् यज्ञ᳓म् अवतु देव᳓गोपा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

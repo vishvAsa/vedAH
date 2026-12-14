@@ -21,10 +21,10 @@ The comm. takes *alipsata* as impf. of the desiderative of root *labh*
 The kine had settled in their pen, wild animals sought their lairs The wavelets of the brooks had passed away, and were beheld no more.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि गावो॑ गो॒ष्ठे अ॑सद॒न्नि मृ॒गासो॑ अविक्षत।  
-न्यू॒३॒॑र्मयो॑ न॒दीनं॒ न्य१॒॑दृष्टा॑ अलिप्सत ॥
+नि᳓ गा᳓वो गोष्ठे᳓ असदन् नि᳓ मृगा᳓सो अविक्षत ।  
+न्य् ऊ᳙३र्म᳓यो नदी᳓नं न्य् अ᳙दृ᳓ष्टा अलिप्सत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

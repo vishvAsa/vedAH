@@ -26,10 +26,10 @@ The comm. has *āhitās* again instead of *āyattās* in **c**; he supplies
 Real, non-real, both are there, Prajapati, and Death, and strength: Thereon depend the worldly ones: in me are glory Dra and Vra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सन्नुच्छि॑ष्टे॒ असं॑श्चो॒भौ मृ॒त्युर्वाजः॑ प्र॒जाप॑तिः।  
-लौ॒क्या उच्छि॑ष्ट॒ आय॑त्ता॒ व्रश्च॒ द्रश्चापि॒ श्रीर्मयि॑ ॥
+स᳓न्न् उ᳓च्छिष्टे अ᳓संश् च उभौ᳓ मृत्यु᳓र् वा᳓जः प्रजा᳓पतिः ।  
+लैक्या᳓ उ᳓च्छिष्ट आ᳓यत्ता व्र᳓श् च द्र᳓श् चा᳓पि श्री᳓र् म᳓यि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

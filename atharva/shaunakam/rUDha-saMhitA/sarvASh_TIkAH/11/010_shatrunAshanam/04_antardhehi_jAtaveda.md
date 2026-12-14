@@ -23,10 +23,10 @@ corpses of our enemies hide the sun'!
 Omniscient Aditya, make full many a corpse to disappear. Let this devoted army of Trishandhi be in my control.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तर्धे॑हि जातवेद॒ आदि॑त्य॒ कुण॑पं ब॒हु।  
-त्रिष॑न्धेरि॒यं सेना॒ सुहि॑तास्तु मे॒ वशे॑ ॥
+अन्त᳓र् धेहि जातवेद आ᳓दित्य कु᳓णपम् बहु᳓ ।  
+त्रि᳓सन्धेर् इयं᳓ से᳓ना सु᳓हितास्तु मे व᳓शे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

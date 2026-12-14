@@ -16,9 +16,9 @@ title = "११ य आदित्यङ्क्षत्रम्"
 Who knows that Aditya is Royalty and that Heaven is Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॑दि॒त्यंक्ष॒त्रं दिव॒मिन्द्रं॒ वेद॑ ॥
+य᳓ आदित्यं᳓ क्षत्रं᳓ दि᳓वम् इ᳓न्द्रं वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

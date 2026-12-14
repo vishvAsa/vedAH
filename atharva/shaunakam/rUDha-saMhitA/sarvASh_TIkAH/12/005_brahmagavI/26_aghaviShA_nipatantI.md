@@ -16,9 +16,9 @@ title = "२६ अघविषा निपतन्ती"
 Fearfully venomous when falling, darkness when she hath fallen down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒घवि॑षा नि॒पत॑न्ती॒ तमो॒ निप॑तिता ॥
+अघ᳓विषा निप᳓तन्ती त᳓मो नि᳓पतिता ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -20,10 +20,10 @@ Ppp. reads at the beginning *viluptiṁ bṛhaspataye yā ca sū-*, and in
 Vilipti, O Brihaspati, cow, mother of no second calf--Of these none not a Brahman should eat if he hope for eminence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑लि॒प्ती या बृ॑हस्प॒तेऽथो॑ सू॒तव॑शा व॒शा।  
-तस्या॒ नाश्नी॑या॒दब्रा॑ह्मणो॒ य आ॒शंसे॑त॒ भूत्या॑म् ॥
+विलिप्ती᳓ या᳓ बृहस्पते᳓ ऽथो सूत᳓वशा वशा᳓ ।  
+त᳓स्या ना᳓श्नीयाद् अ᳓ब्राह्मणो य᳓ आशं᳓सेत भू᳓त्याम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

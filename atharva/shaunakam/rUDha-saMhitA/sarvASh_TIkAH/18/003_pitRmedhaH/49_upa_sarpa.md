@@ -30,10 +30,10 @@ and *mmr*. The verse (according to the comm., vss. 49-51) is used ⌊Kāuś.
 Betake thee to the lap of Earth, our mother, of Earth far-spread- ing, very kind and gracious. May she, wool-soft unto the guerdon-giver, guard thee in front upon the distant pathway.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ सर्प मा॒तरं॒भूमि॑मे॒तामु॑रु॒व्यच॑सं पृथि॒वीं सु॒शेवा॑म्।  
-ऊर्ण॑म्रदाः पृथि॒वी दक्षि॑णावतए॒षा त्वा॑ पातु॒ प्रप॑थे पु॒रस्ता॑त् ॥
+उ᳓प सर्प मात᳓रं भू᳓मिम् एता᳓म् उरुव्य᳓चसं पृथिवीं᳓ सुशे᳓वाम् ।  
+ऊ᳓र्णम्रदाः पृथिवी᳓ द᳓क्षिणावत एषा᳓ त्वा पातु प्र᳓पथे पुर᳓स्तात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

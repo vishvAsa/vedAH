@@ -8,10 +8,10 @@ title = "०६ महानग्न्युलूखलमतिक्रा�
 Arnica, pilam superans, dixit: Ut tua, Arbor, ! (verbera) pinsunt, sic etiam nunc (hic me permolit).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑हान॒ग्न्यु᳡लूखलमति॒क्राम॑न्त्यब्रवीत्।  
-यथा॒ तव॑ वनस्पते॒ निर॑घ्नन्ति॒ तथै॑वेति ॥
+महानग्न्यु᳙लूखलम् अतिक्रा᳓मन्त्य् अब्रवीत् ।  
+य᳓था त᳓व वनस्पते नि᳓रघ्नन्ति त᳓थैवेति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

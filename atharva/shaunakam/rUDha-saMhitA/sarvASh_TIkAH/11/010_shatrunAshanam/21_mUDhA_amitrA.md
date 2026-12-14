@@ -21,10 +21,10 @@ his variant is perhaps as in 9. 6 above (*nnya* = *nya*). The
 Mazed are the foemen, Nyarbudi! Slay thou each bravest man of them: with this our army slaughter them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒ढा अ॒मित्रा॑ न्यर्बुदे ज॒ह्ये᳡षां॒ वरं॑वरम्।  
-अ॒नया॑ जहि॒ सेन॑या ॥
+मूढा᳓ अमि᳓त्रा न्यर्बुदे जह्य् ए᳙षां व᳓रंवरम् ।  
+अन᳓या जहि से᳓नया ॥
 </details>
 
 <details><summary>पदपाठः</summary>

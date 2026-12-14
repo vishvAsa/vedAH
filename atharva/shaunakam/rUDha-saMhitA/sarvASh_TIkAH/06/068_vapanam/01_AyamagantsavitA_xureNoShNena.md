@@ -27,10 +27,10 @@ may be consulted.⌋
 Savitar hath come hither with the razor: come thou, O Vayu, with the heated water. One-minded let Adityas, Rudras, Vasus moisten the hair: shave ye who know King Soma.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयम॑गन्त्सवि॒ता क्षु॒रेणो॒ष्णेन॑ वाय उद॒केनेहि॑।  
-आ॑दि॒त्या रु॒द्रा वस॑व उन्दन्तु॒ सचे॑तसः॒ सोम॑स्य॒ राज्ञो॑ वपत॒ प्रचे॑तसः ॥
+आ᳓य᳓म् अगन्त् सविता᳓ क्षुरे᳓णोष्णे᳓न वाय उदके᳓ने᳓हि ।  
+आदित्या᳓ रुद्रा᳓ व᳓सव उन्दन्तु स᳓चेतसः सो᳓मस्य रा᳓ज्ञो वपत प्र᳓चेतसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

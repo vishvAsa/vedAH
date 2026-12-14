@@ -23,10 +23,10 @@ also by 'luck' or 'fortune'; the expression is found also in MB. i. 4.
 Hence. Evil Fortune! fly away, vanish from this place and from that. We fix thee with an iron hook unto the man who hateth us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र प॑ते॒तः पा॑पि लक्ष्मि॒ नश्ये॒तः प्रामुतः॑ पत।  
-अ॑य॒स्मये॑ना॒ङ्केन॑ द्विष॒ते त्वा स॑जामसि ॥
+प्र᳓ पतेतः᳓ पापि लक्ष्मि न᳓श्येतः᳓ प्रा᳓मु᳓तः पत ।  
+अयस्म᳓येनाङ्के᳓न द्विषते᳓ त्वा᳓ सजामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

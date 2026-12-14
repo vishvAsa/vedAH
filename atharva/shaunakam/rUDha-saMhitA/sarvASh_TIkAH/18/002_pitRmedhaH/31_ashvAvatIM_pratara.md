@@ -42,10 +42,10 @@ degree to indicate corruption of text.
 Prolong the pleasant Dawn enriched with horses-or bearing us. anew beyond the darkness. Adjudged to die be he, the man who slew thee: this portion let him find, and not another.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्वा॑वतीं॒ प्रत॑र॒ या सु॒शेवा॒र्क्षाकं॑ वा प्रत॒रं नवी॑यः।  
-यस्त्वा॑ ज॒घान॒ वध्यः॒ सोअ॑स्तु॒ मा सो अ॒न्यद्वि॑दत भाग॒धेय॑म् ॥
+अ᳓श्वावतीं प्र᳓ तर या᳓ सुशे᳓वा र्क्षा᳓कं वा प्रतरं᳓ न᳓वीयः ।  
+य᳓स् त्वा जघा᳓न व᳓ध्यः सो᳓ अस्तु मा᳓ सो᳓ अन्य᳓द् विदत भागधे᳓यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

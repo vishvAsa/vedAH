@@ -17,9 +17,9 @@ from evil (*aghá*).
 Become a bolt, an arrow through his sin, be terribly venomous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒निः श॑र॒व्या᳡ भवा॒घाद॒घवि॑षा भव ॥
+मेनिः᳓ शरव्या᳙ भवाघा᳓द् अघ᳓विषा भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

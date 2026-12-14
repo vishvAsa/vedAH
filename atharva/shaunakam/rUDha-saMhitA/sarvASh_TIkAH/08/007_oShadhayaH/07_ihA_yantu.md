@@ -19,10 +19,10 @@ leftward).
 Hitherward let the sapient come, the friendly sharers o f my speech. That we may give this man relief and raise him from his evil plight.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हा य॑न्तु॒ प्रचे॑तसो मे॒दिनी॒र्वच॑सो॒ मम॑।  
-यथे॒मं पा॒रया॑मसि॒ पुरु॑षं दुरि॒तादधि॑ ॥
+इहा᳓ यन्तु प्र᳓चेतसो मेदि᳓नीर् व᳓चसो म᳓म ।  
+य᳓थेमं᳓ पार᳓यामसि पु᳓रुषं दुरिता᳓द् अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -25,10 +25,10 @@ panasyate ‘ddhā́ deva mahā́ṅ asi;* ⌊the vs. is repeated in RV. form at
 Verily, Surya, thou art great: truly, Aditya, thou art great. Great is thy grandeur, Mighty One: thou, O Aditya, thou art great.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बण्म॒हाँ अ॑सि सूर्य॒ बडा॑दित्य म॒हाँ अ॑सि।  
-म॒हांस्ते॑ मह॒तो म॑हि॒मा त्वमा॑दित्य म॒हाँ अ॑सि ॥
+ब᳓ण् महाँ᳓ असि सूर्य ब᳓ड् आदित्य महाँ᳓ असि ।  
+महां᳓स् ते महतो᳓ महिमा᳓ त्व᳓म् आदित्य महाँ᳓ असि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

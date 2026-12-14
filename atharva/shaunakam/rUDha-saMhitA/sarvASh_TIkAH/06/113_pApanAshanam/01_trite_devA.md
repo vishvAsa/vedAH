@@ -31,10 +31,10 @@ meter. \*⌊And *māmṛje*.⌋
 This sin the Gods wiped off and laid on Trita, and Trita wiped it off on human beings. Thence if the female fiend hath made thee captive, the Gods by prayer shall banish her and free thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रि॒ते दे॒वा अ॑मृजतै॒तदेन॑स्त्रि॒त ए॑नन्मनु॒ष्ये᳡षु ममृजे।  
-ततो॒ यदि॑ त्वा॒ ग्राहि॑रान॒शे तां ते॑ दे॒वा ब्रह्म॑णा नाशयन्तु ॥
+त्रिते᳓ देवा᳓ अमृजतैत᳓द् ए᳓नस् त्रित᳓ एनन् मनुष्ये᳙षु ममृजे ।  
+त᳓तो य᳓दि त्वा ग्रा᳓हिर् आनशे᳓ तां᳓ ते देवा᳓ ब्र᳓ह्मणा नाशयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

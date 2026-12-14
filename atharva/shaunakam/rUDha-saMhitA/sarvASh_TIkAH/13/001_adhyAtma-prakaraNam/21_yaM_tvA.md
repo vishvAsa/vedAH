@@ -32,10 +32,10 @@ is given (as sacrificial fee); and the comm. appears to direct that vss.
 Rohita, car-borne by a speckled leader, thou, pouring water,. goest on in triumph.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं त्वा॒ पृष॑ती॒ रथे॒ प्रष्टि॒र्वह॑ति रोहित।  
-शु॒भा या॑सि रि॒णन्न॒पः ॥
+यं᳓ त्वा पृ᳓षती र᳓थे प्र᳓ष्टिर् व᳓हति रोहित ।  
+शुभा᳓ यासि रिण᳓न्न् अपः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

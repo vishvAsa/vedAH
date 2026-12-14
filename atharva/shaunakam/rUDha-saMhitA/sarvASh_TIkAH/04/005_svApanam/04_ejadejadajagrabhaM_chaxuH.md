@@ -19,10 +19,10 @@ Ppp. reads in **d** *uta śarvare;* the comm. explains *atiś-* by
 Each moving thing have I secured, have held and held the eye and breath. Each limb and member have I seized in the deep darkness of the night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एज॑देजदजग्रभं॒ चक्षुः॑ प्रा॒णम॑जग्रभम्।  
-अङ्गा॑न्यजग्रभं॒ सर्वा॒ रात्री॑णामतिशर्व॒रे ॥
+ए᳓जदेजद् अजग्रभं च᳓क्षुः प्राण᳓म् अजग्रभम् ।  
+अ᳓ङ्गान्य् अजग्रभं स᳓र्वा रा᳓त्रीणाम् अतिशर्वरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

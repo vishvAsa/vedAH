@@ -8,10 +8,10 @@ title = "०७ स सुत्रामा"
 May we enjoy his favour, his the holy: may we enjoy his blessed loving-kindness. May this rich Indra, as our good protector, drive off and keep afar all those who hate us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स सु॒त्रामा॒ स्ववाँ॒ इन्द्रो॑ अ॒स्मदा॒राच्चि॒द्द्वेषः॑ सनु॒तर्यु॑योतु।  
-तस्य॑ व॒यं सु॑म॒तौ य॒ज्ञिय॒स्यापि॑ भ॒द्रे सौ॑मन॒से स्या॑म ॥
+स᳓ सुत्रा᳓मा स्व᳓वाँ इ᳓न्द्रो अस्म᳓द् आरा᳓च् चिद् द्वे᳓षः सनुत᳓र् युयोतु ।  
+त᳓स्य वयं᳓ सुमतौ᳓ यज्ञि᳓यस्या᳓पि भद्रे᳓ सौमनसे᳓ स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

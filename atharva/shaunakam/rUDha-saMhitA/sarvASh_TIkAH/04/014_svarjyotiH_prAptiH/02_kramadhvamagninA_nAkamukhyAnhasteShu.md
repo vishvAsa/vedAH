@@ -39,10 +39,10 @@ Do ye eat, mingled with the gods.
 Go ye by Agni to the sky bearing the Ukhya in your hands. Reaching the heights of sky and heaven stay intermingled with the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रम॑ध्वम॒ग्निना॒ नाक॒मुख्या॒न्हस्ते॑षु॒ बिभ्र॑तः।  
-दि॒वस्पृ॒ष्ठं स्व॑र्ग॒त्वा मि॒श्रा दे॒वेभि॑राध्वम् ॥
+क्र᳓मध्वम् अग्नि᳓ना ना᳓कम् उ᳓ख्यान् ह᳓स्तेषु बि᳓भ्रतः ।  
+दिव᳓स् पृष्ठं᳓ स्व᳙र् गत्वा᳓ मिश्रा᳓ देवे᳓भिर् आध्वम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

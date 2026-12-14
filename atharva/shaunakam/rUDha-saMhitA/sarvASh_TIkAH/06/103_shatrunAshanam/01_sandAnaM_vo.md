@@ -19,10 +19,10 @@ Instead of *mitro aryamā*, Ppp. has, in **c**, *indraś cā ’gniś ca*.
 Brihaspati and Savitar prepare a rope to bind you fast! Let Bhaga, Mitra, Aryaman, and both the Asvins make the bond.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒दानं॑ वो॒ बृह॒स्पतिः॑ सं॒दानं॑ सवि॒ता क॑रत्।  
-सं॒दानं॑ मि॒त्रो अ॑र्य॒मा सं॒दानं॒ भगो॑ अ॒श्विना॑ ॥
+संदा᳓नं वो बृ᳓हस्प᳓तिः संदा᳓नं सविता᳓ करत् ।  
+संदा᳓नं मित्रो᳓ अर्यमा᳓ संदा᳓नं भ᳓गो अश्वि᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

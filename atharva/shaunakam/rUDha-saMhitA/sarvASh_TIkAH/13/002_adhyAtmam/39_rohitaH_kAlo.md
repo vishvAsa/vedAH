@@ -20,10 +20,10 @@ Ppp. reads in **a** *loko ‘bhavat* (our 40 **a**), and, for **d**,
 Rohita, in primeval days Prajapati, was, after, Time, Mouth of all sacrifices, he, Rohita, brought celestial light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहि॑तः का॒लो अ॑भव॒द्रोहि॒तोऽग्रे॑ प्र॒जाप॑तिः।  
-रोहि॑तो य॒ज्ञानां॒ मुखं॒ रोहि॑तः॒ स्व१॒॑राभ॑रत् ॥
+रो᳓हितः कालो᳓ अभवद् रो᳓हितो᳓ ऽग्रे प्रजा᳓पतिः ।  
+रो᳓हितो यज्ञा᳓नां मु᳓खं रो᳓हितः स्व᳙१र् आ᳓भरत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

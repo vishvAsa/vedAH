@@ -18,10 +18,10 @@ The comm. explains *bhogébhis* as *ātmīyāiḥ sarpaśarīrāiḥ*.
 Rise with our army stand thou up. O Godlike Being, Arbudi. Breaking the hosts of enemies, surround them with thy winding coils.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठ॒ त्वं दे॑वज॒नार्बु॑दे॒ सेन॑या स॒ह।  
-भ॒ञ्जन्न॒मित्रा॑णां॒ सेनां॑ भो॒गेभिः॒ परि॑ वारय ॥
+उ᳓त् तिष्ठ त्वं᳓ देवजना᳓र्बुदे से᳓नया सह᳓ ।  
+भञ्ज᳓न्न् अमि᳓त्राणां से᳓नाम् भोगे᳓भिः प᳓रि वारय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

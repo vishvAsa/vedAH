@@ -25,10 +25,10 @@ different pun: *varuṇād ābhṛtam;* and for **d** it reads *tac cakārā
 So may this water guard us on the bank of Varanavati. Therein hath Amrit been infused: with that I ward thy poison off.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वारि॒दम्वा॑रयातै वर॒णाव॑त्या॒मधि॑।  
-तत्रा॒मृत॒स्यासि॑क्तं॒ तेना॑ ते वारये वि॒षम् ॥
+वा᳓र् इद᳓म् वारयातै वरणा᳓वत्याम् अ᳓धि ।  
+त᳓त्रामृ᳓तस्या᳓सिक्तं ते᳓ना ते वारये विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

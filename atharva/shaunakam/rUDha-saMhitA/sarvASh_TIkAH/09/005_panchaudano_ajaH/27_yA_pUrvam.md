@@ -21,10 +21,10 @@ strangely accent *anyàm* in **b**. Ppp. reads *pacatas* for *dadātas* in
 When she who hath been wedded finds a second husband after- ward, The twain shall not be parted if they give the Goat Panchaud- ana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या पूर्वं॒ पतिं॑ वि॒त्त्वाऽथा॒न्यं वि॒न्दतेऽप॑रम्।  
-पञ्चौ॑दनं च॒ ताव॒जं ददा॑तो॒ न वि यो॑षतः ॥
+या᳓ पू᳓र्वं प᳓तिं वित्त्वा᳓ ऽथान्यं᳓ विन्द᳓ते᳓ ऽपरम् ।  
+प᳓ञ्चौदनं च ता᳓व् अजं᳓ द᳓दातो न᳓ वि᳓ योषतः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

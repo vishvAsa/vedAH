@@ -22,10 +22,10 @@ Ppp. has *carṣaṇi* instead of *vṛṣabhas* in **a**, and, for **c**,
 Ruler of men, finder of light, the hero: the pressing-stones declare his valour, master. Of sweetest sacrifice with seven Hotars. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॑र्षणि॒प्रो वृ॑ष॒भः स्व॒र्विद्यस्मै॒ ग्रावा॑णः प्र॒वद॑न्ति नृ॒म्णम्।  
-यस्या॑ध्व॒रः स॒प्तहो॑ता॒ मदि॑ष्ठः॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓श् चर्षणिप्रो᳓ वृषभः᳓ स्वर्वि᳓द् य᳓स्मै ग्रा᳓वाणः प्रव᳓दन्ति नृम्ण᳓म् ।  
+य᳓स्याध्वरः᳓ सप्त᳓होता म᳓दिष्ठः स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

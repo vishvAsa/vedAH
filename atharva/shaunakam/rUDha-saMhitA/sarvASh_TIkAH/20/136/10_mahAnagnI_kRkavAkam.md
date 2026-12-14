@@ -8,10 +8,10 @@ title = "१० महानग्नी कृकवाकम्"
 Arnica cum fuste gallum circumcurrit. Nos nescimus quae bestia pudendum muliebre in capite gerat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑हान॒ग्नी कृ॑कवाकं॒ शम्य॑या॒ परि॑ धावति।  
-अ॒यं न॑ वि॒द्म यो मृ॒गः शी॒र्ष्णा ह॑रति॒ धाणि॑काम् ॥
+महानग्नी᳓ कृकवाकं श᳓म्यया प᳓रि धावति ।  
+अयं᳓ न विद्म᳓ यो᳓ मृगः᳓ शीर्ष्णा᳓ हरति धा᳓णिकाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

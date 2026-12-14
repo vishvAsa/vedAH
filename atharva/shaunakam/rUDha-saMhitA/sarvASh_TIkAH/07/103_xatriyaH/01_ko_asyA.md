@@ -24,10 +24,10 @@ of the repeated *ka*, to bring the verse into connection with Prajāpati
 What princely warrior, seeking higher fortune, will free us from this shameful fiend of mischief? What friend of sacrifice? What guerdon-lover? Who winneth: 'mid the Gods a long existence?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॒स्या नो॑ द्रु॒हो᳡व॒द्यव॑त्या॒ उन्ने॑ष्यति क्ष॒त्रियो॒ वस्य॑ इ॒च्छन्।  
-को य॒ज्ञका॑मः॒ क उ॒ पूर्ति॑कामः॒ को दे॒वेषु॑ वनुते दी॒र्घमायुः॑ ॥
+को᳓ अस्या᳓ नो द्रुहो᳓ ऽवद्य᳓वत्या उ᳓न् नेष्यति क्षत्रि᳓यो व᳓स्य इछ᳓न् ।  
+को᳓ यज्ञ᳓कामः क᳓ उ पू᳓र्तिकामः को᳓ देवे᳓षु वनुते दीर्घ᳓म् आ᳓युः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -17,10 +17,10 @@ gods shared, in order to both force and strength.
 The Gods enjoyed Trishandhi for the sake of energy and power, Him under whose protection, both, Indra and yon Aditya stand.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॒सौ गु॒प्त आ॑दि॒त्य उ॒भाविन्द्र॑श्च॒ तिष्ठ॑तः।  
-त्रिष॑न्धिं दे॒वा अ॑भज॒न्तौज॑से च॒ बला॑य च ॥
+ये᳓नासौ᳓ गुप्त᳓ आदित्य᳓ उभा᳓व् इ᳓न्द्रश् च ति᳓ष्ठतः ।  
+त्रि᳓षन्धिं देवा᳓ अभजन्तौ᳓जसे च ब᳓लाय च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

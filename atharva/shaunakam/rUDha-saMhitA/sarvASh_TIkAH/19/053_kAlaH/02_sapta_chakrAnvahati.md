@@ -43,10 +43,10 @@ translation appeared in 1897.⌋
 This Time hath seven rolling wheels and seven naves immorality is the chariot's axle. This Time brings hitherward all worlds about us: as primal Deity is he entreated.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त च॒क्रान्व॑हति का॒ल ए॒ष स॒प्तास्य॒ नाभी॑र॒मृतं॒ न्वक्षः॑।  
-स इ॒मा विश्वा॒ भुव॑नान्यञ्जत्का॒लः स ई॑यते प्रथ॒मो नु दे॒वः ॥
+सप्त᳓ चक्रा᳓न् वहति काल᳓ एष᳓ सप्ता᳓स्य ना᳓भीर् अमृ᳓तं न्व् अ᳓क्षः ।  
+स᳓ इमा᳓ वि᳓श्वा भु᳓वनान्य् अञ्जत् कालः᳓ स᳓ ईयते प्रथमो᳓ नु᳓ देवः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

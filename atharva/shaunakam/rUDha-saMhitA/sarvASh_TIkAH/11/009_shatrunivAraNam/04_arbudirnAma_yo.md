@@ -22,11 +22,11 @@ next verse.
 The God whose name is Arbudi, and Nyarbudi the Mighty One, The two by whom the air and this great earth are compassed and possessed, With these two friends of Indra I go forth to conquer with the host.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अर्बु॑दि॒र्नाम॒ यो दे॒व ईशा॑नश्च॒ न्य᳡र्बुदिः।  
-याभ्या॑म॒न्तरि॑क्ष॒मावृ॑तमि॒यं च॑ पृथि॒वी म॒ही।  
-ताभ्या॒मिन्द्र॑मेदिभ्याम॒हं जि॒तमन्वे॑मि॒ सेन॑या ॥
+अ᳓र्बुदिर् ना᳓म यो᳓ देव᳓ ई᳓शानश् च न्य᳙र्बुदिः ।  
+या᳓भ्याम् अन्त᳓रिक्षम् आ᳓वृतम् इयं᳓ च पृथिवी᳓ मही᳓ ।  
+ता᳓भ्याम् इ᳓न्द्रमेदिभ्याम् अहं᳓ जित᳓म् अ᳓न्व् एमि से᳓नया ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -26,10 +26,11 @@ combines in **f** *nāvyā ’ti;* and in **c** it puts *yās* after
 All witchcraft of Angirases,"all witchcraft wrought by Asuras, All witchcraft self-originate, and all that others have prepared, May these depart to both remotest spaces, past ninety ample water-floods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याः कृ॒त्या आ॑ङ्गिर॒सीर्याः कृ॒त्या आ॑सु॒रीर्याः कृ॒त्याः स्व॒यंकृ॑ता॒ या उ॑ चा॒न्येभि॒राभृ॑ताः।  
-उ॒भयी॒स्ताः परा॑ यन्तु परा॒वतो॑ नव॒तिं ना॒व्या३॒॑ अति॑ ॥
+याः᳓ कृत्या᳓ आङ्गिरसी᳓र् याः᳓ कृत्या᳓ आसुरी᳓र् याः᳓ ।  
+कृत्याः᳓ स्वयं᳓कृता या᳓ उ चान्ये᳓भिर् आ᳓भृताः ।  
+उभ᳓यीस् ताः᳓ प᳓रा यन्तु पराव᳓तो नवतिं᳓ नाव्या᳙३ अ᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

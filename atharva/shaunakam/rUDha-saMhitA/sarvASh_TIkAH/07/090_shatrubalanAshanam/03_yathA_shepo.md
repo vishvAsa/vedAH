@@ -33,11 +33,11 @@ Anukr. says *aṣṭamāu nava*, and *caturviṅśa*. ⌊See p. 1045.⌋
 Ut virga abeat et feminis innocua fiat, (virga) membri humidi, membri quod verberat penetratque, id quod tentum est laxa, id quod sursum tentum est deorsum tende.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ शेपो॑ अ॒पाया॑तै स्त्री॒षु चास॒दना॑वयाः।  
-अ॑व॒स्थस्य॑ क्न॒दीव॑तः शाङ्कु॒रस्य॑ नितो॒दिनः॑।  
-यदात॑त॒मव॒ तत्त॑नु॒ यदुत्त॑तं॒ नि तत्त॑नु ॥
+य᳓था शे᳓पो अपा᳓यातै स्त्रीषु᳓ चा᳓सद् अ᳓नावयाः ।  
+अवस्थ᳓स्य क्नदी᳓वतः शाङ्कुर᳓स्य नितोदि᳓नः ।  
+य᳓द् आ᳓ततम् अ᳓व त᳓त् तनु य᳓द् उ᳓त्ततं नि᳓ त᳓त् तनु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

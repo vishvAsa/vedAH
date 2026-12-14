@@ -8,9 +8,9 @@ title = "०३ वरुणो याति"
 Varuna with the Vasus goes:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वरु॑णो॒ याति॒ वस्व॑भिः ॥
+व᳓रुणो या᳓ति व᳓स्वभिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

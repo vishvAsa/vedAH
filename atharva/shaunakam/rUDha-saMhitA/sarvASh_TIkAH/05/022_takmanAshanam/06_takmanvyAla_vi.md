@@ -26,10 +26,10 @@ under Prāt. ii. 85.
 Fever, snake, limbless one, speak out! Keep thyself far away fi om us. Seek thou a wanton Dast girl and strike her with thy thunder- bolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तक्म॒न्व्या॑ल॒ वि ग॑द॒ व्य॑ङ्ग॒ भूरि॑ यावय।  
-दा॒सीं नि॒ष्टक्व॑रीमिच्छ॒ तां वज्रे॑ण॒ सम॑र्पय ॥
+त᳓क्मन् व्या᳙ल वि᳓ गद व्य᳙ङ्ग भू᳓रि यावय ।  
+दासीं᳓ निष्ट᳓क्वरीम् इछ ता᳓म् व᳓ज्रेण स᳓म् अर्पय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

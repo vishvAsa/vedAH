@@ -31,10 +31,10 @@ his kind.
 As thou, Asvastha!, mountest on the trees and overthrowest them, So do thou break my foeman's head asunder and o'erpower him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑श्वत्थ वानस्प॒त्याना॒रोह॑न्कृणु॒षेऽध॑रान्।  
-ए॒वा मे॒ शत्रो॑र्मू॒र्धानं॒ विष्व॑ग्भिन्द्धि॒ सह॑स्व च ॥
+य᳓थाश्वत्थ वानस्पत्या᳓न् आरो᳓हन् कृणुषे᳓ ऽधरान् ।  
+एवा᳓ मे श᳓त्रोर् मूर्धा᳓नं वि᳓ष्वग् भिन्द्धि स᳓हस्व च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

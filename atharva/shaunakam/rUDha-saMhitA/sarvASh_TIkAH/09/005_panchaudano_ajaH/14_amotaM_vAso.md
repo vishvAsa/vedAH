@@ -17,10 +17,10 @@ he fully obtains the worlds that are heavenly and that are earthly.
 Home-woven raiment let him give, and gold as guerdon to the priests. So he obtains completely all celestial and terrestrial worlds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑मो॒तं वासो॑ दद्या॒द्धिर॑ण्य॒मपि॒ दक्षि॑णाम्।  
-तथा॑ लो॒कान्त्समा॑प्नोति॒ ये दि॒व्या ये च॒ पार्थि॑वाः ॥
+अमोतं᳓ वा᳓सो दद्याद् धि᳓रण्यम् अ᳓पि द᳓क्षिणाम् ।  
+त᳓था लोका᳓न्त् स᳓म् आप्नोति ये᳓ दिव्या᳓ ये᳓ च पा᳓र्थिवाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

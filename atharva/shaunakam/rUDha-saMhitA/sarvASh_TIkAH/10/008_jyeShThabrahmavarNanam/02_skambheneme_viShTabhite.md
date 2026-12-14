@@ -22,10 +22,10 @@ say.
 Upheld by Skambha's power these two, the heaven and the earth, stand fast. Skambha is all this world of life, whatever breathes or shuts an. eye.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्क॒म्भेने॒मे विष्ट॑भिते॒ द्यौश्च॒ भूमि॑श्च तिष्ठतः।  
-स्क॒म्भ इ॒दं सर्व॑मात्म॒न्वद्यत्प्रा॒णन्नि॑मि॒षच्च॒ यत् ॥
+स्कम्भे᳓नेमे᳓ वि᳓ष्टभिते द्यौ᳓श् च भू᳓मिश् च तिष्ठतः ।  
+स्कम्भ᳓ इदं᳓ स᳓र्वम् आत्मन्व᳓द् य᳓त् प्राण᳓न् निमिष᳓च् च य᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

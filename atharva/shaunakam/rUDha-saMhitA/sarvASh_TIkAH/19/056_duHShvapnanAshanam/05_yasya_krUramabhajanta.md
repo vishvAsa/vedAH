@@ -40,10 +40,10 @@ vidhātrā saha*.
 Thou whose severity hath reached ill-doers, and whose reward the good have gained in slumber, Delightest heaven with thy most lofty kinship, born from his spirit who was worn and weary.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ क्रू॒रमभ॑जन्त दु॒ष्कृतो॒ऽस्वप्ने॑न सु॒कृतः॒ पुण्य॒मायुः॑।  
-स्व᳡र्मदसि पर॒मेण॑ ब॒न्धुना॑ त॒प्यमा॑नस्य॒ मन॒सोऽधि॑ जज्ञिषे ॥
+य᳓स्य क्रूर᳓म् अ᳓भजन्त दुष्कृ᳓तो ऽस्व᳓प्नेन सुकृ᳓तः पु᳓ण्यम् आ᳓युः ।  
+स्व᳙र् मदसि परमे᳓ण बन्धु᳓ना तप्य᳓मानस्य म᳓नसो᳓ ऽधि जज्ञिषे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

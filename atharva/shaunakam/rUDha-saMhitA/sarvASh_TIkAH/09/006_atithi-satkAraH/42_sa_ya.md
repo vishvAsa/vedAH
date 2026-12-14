@@ -20,10 +20,10 @@ the resolution *mádhu up-*.
 He who pours out mead and offers it wins for himself thereby as much as he gains by the performance of a very successful Sattrasadya sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वान् मधू॑प॒सिच्यो॑प॒हर॑ति ।  
-याव॑त् सत्त्र॒सद्ये॑ने॒ष्ट्वा सुस॑मृद्धेनावरु॒न्धे ताव॑देने॒नाव॑ रुन्धे ।
+स᳓ य᳓ एवं᳓ विद्वा᳓न् म᳓धूपसि᳓च्योपह᳓रति ।  
+या᳓वद् सत्त्रस᳓द्येनेष्ट्वा᳓ सु᳓समृद्धेनावरुन्द्धे᳓ ता᳓वद् एनेना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

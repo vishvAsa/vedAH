@@ -23,10 +23,10 @@ usual, does not note that **a** is a *jagatī* pāda.
 Enrich this charm, Adityas, with your treasure; magnify this, when magnified, O Agni. Endow it with heroic strength, O Indra: therein be lodged a triple power of increase.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ममा॑दित्या॒ वसु॑ना॒ समु॑क्षते॒मम॑ग्ने वर्धय वावृधा॒नः।  
-इ॒ममि॑न्द्र॒ सं सृ॑ज वी॒र्ये॑णा॒स्मिन्त्रि॒वृच्छ्र॑यतां पोषयि॒ष्णु ॥
+इम᳓म् आदित्या व᳓सुना स᳓म् उक्षतेम᳓म् अग्ने वर्धय ववृधानः᳓ ।  
+इम᳓म् इन्द्र सं᳓ सृज वीर्ये᳙णास्मि᳓न् त्रिवृ᳓च् छ्रयतां पोषयिष्णु᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

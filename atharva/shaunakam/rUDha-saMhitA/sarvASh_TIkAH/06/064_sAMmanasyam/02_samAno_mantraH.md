@@ -27,10 +27,10 @@ and omits **d**. The Anukr. omits to describe the verse, as a
 The rede is common, common the assembly, common the law, so be their thoughts united. I offer up your general oblation: together entertain one common purpose.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मा॒नो मन्त्रः॒ समि॑तिः समा॒नी स॑मा॒नं व्र॒तं स॒ह चि॒त्तमे॑षाम्।  
-स॑मा॒नेन॑ वो ह॒विषा॑ जुहोमि समा॒नं चेतो॑ अभि॒संवि॑शध्वम् ॥
+समानो᳓ म᳓न्त्रः स᳓मितिः समानी᳓ समानं᳓ व्रतं᳓ सह᳓ चित्त᳓म् एषाम् ।  
+समाने᳓न वो हवि᳓षा जुहोमि समानं᳓ चे᳓तो अभिसं᳓विशध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

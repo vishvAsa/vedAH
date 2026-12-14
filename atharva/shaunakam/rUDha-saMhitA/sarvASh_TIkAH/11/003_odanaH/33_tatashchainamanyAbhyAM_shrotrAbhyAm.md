@@ -20,15 +20,15 @@ with them have I made it go etc. etc.
 And thence he said to him, Thou hast eaten this with other ears than those with which the ancient Rishis ate it. Thou wilt be deaf. I have eaten it neither, etc. (as in verse 32). With Heaven and Earth as ears, with these I have eaten it, with these I have come to it. Now this Odana, etc. (as in 32).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्याभ्यां॒ श्रोत्रा॑भ्यां॒ प्राशी॒र्याभ्यां॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-ब॑धि॒रो भ॑विष्य॒सीत्ये॑नमाह।  
-तं वा॑ अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-द्यावा॑पृथि॒वीभ्यां॒ श्रोत्रा॑भ्याम्।  
-ताभ्या॑मेनं॒ प्राशि॑षं॒ ताभ्या॑मेनमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्या᳓भ्यां श्रो᳓त्राभ्यं प्रा᳓शीर् या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+बधिरो᳓ भविष्यसी᳓त्य् एनम् आह ।  
+तं᳓ वा अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+द्या᳓वापृथिवी᳓भ्यां श्रो᳓त्राभ्याम् ।  
+ता᳓भ्याम् एनं प्रा᳓शिषं ता᳓भ्याम् एनम् अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -35,10 +35,10 @@ adjective, either *gantavyam*, from the root *ah* 'go,' or "daily," from
 Let this Queen come in front, her Father's daughter, found in the worlds for earliest generation. For him they set this radiant vault in motion. Let them prepare warm milk for him who first would drink.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं पित्र्या॒ राष्ट्र्ये॒त्वग्रे॑ प्रथ॒माय॑ ज॒नुषे॑ भुवने॒ष्ठाः।  
-तस्मा॑ ए॒तं सु॒रुचं॑ ह्वा॒रम॑ह्यं घ॒र्मं श्री॑णन्तु प्रथ॒माय॑ धा॒स्यवे॑ ॥
+इयं᳓ पि᳓त्र्या रा᳓ष्ट्र्य् एत्व् अ᳓ग्रे प्रथमा᳓य जनु᳓षे भुवनेष्ठाः᳓ ।  
+त᳓स्मा एतं᳓ सुरु᳓चं ह्वार᳓म् अह्यं घर्मं᳓ श्रीणन्तु प्रथमा᳓य धास्य᳓वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

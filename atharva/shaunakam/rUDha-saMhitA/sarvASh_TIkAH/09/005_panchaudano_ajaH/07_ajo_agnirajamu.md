@@ -21,10 +21,10 @@ noticed by the Anukr. ⌊See note under 8.⌋
 The Goat is Agni: light they call him, saying that living man must give him to the Brahman. Given in this world by a devout believer, the Goat dispels and drives afar the darkness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒जो अ॒ग्निर॒जमु॒ ज्योति॑राहुर॒जं जीव॑ता ब्र॒ह्मणे॒ देय॑माहुः।  
-अ॒जस्तमां॒स्यप॑ हन्ति दू॒रम॒स्मिंल्लो॒के श्र॒द्दधा॑नेन द॒त्तः ॥
+अजो᳓ अग्नि᳓र् अज᳓म् उ ज्यो᳓तिर् आहुर् अजं᳓ जी᳓वता ब्रह्म᳓णे दे᳓यम् आहुः ।  
+अज᳓स् त᳓मांस्य् अ᳓प हन्ति दूर᳓म् अस्मिं᳓ल् लोके᳓ श्रद्द᳓धानेन दत्तः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

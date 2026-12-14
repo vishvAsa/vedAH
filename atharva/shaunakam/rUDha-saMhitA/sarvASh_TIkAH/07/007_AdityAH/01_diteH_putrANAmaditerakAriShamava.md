@@ -33,10 +33,10 @@ The testimony of the Anukr. as to *akārṣam* or *-riṣam* is of no value.
 I have sung praise to Diti's sons and Aditi's, those very lofty and invulnerable Gods. For far within the depths of ocean is their home and in the wor- ship paid them none excelleth these.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दितेः॑ पु॒त्राणा॒मदि॑तेरकारिष॒मव॑ दे॒वानां॑ बृह॒ताम॑न॒र्मणा॑म्।  
-तेषां॒ हि धाम॑ गभि॒षक्स॑मु॒द्रियं॒ नैना॒न्नम॑सा प॒रो अ॑स्ति॒ कश्च॒न ॥
+दि᳓तेः पुत्रा᳓णाम् अ᳓दितेर् अकारिषम् अ᳓व देवा᳓नां बृहता᳓म् अनर्म᳓णाम् ।  
+ते᳓षां हि᳓ धा᳓म गभिष᳓क् समुद्रि᳓यं नै᳓नान् न᳓मसा परो᳓ अस्ति क᳓श्चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

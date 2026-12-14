@@ -34,10 +34,10 @@ The quoted Anukr. says *ekaviṅśakam ihā ”dyam ucyate*. It adds, further,
 Life hath breathed on thee; light hath come: darkness hath past away from thee. Far from thee we have buried Death, buried Destruction and: Decline.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्य᳡वात्ते॒ ज्योति॑रभू॒दप॒ त्वत्तमो॑ अक्रमीत्।  
-अप॒ त्वन्मृ॒त्युं निरृ॑ति॒मप॒ यक्ष्मं॒ नि द॑ध्मसि ॥
+व्य् अ᳙वात् ते ज्यो᳓तिर् अभूद् अ᳓प त्व᳓त् त᳓मो अक्रमीत् ।  
+अ᳓प त्व᳓न् मृत्युं᳓ नि᳓रृतिम् अ᳓प य᳓क्ष्मं नि᳓ दध्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

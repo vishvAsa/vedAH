@@ -17,9 +17,9 @@ gains possession of the roads that the gods travel.
 When he says to his guest, Where didst thou pass the night? he reserves for himself thereby the paths that lead to the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदे॑न॒माह॒व्रात्य॒ क्वा᳡वात्सी॒रिति॑ प॒थ ए॒व तेन॑ देव॒याना॒नव॑ रुन्द्धे ॥
+य᳓द् एनम् आ᳓ह व्रा᳓त्य क्वा᳙वात्सीर् इ᳓ति पथ᳓ एव᳓ ते᳓न देवया᳓नान् अ᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

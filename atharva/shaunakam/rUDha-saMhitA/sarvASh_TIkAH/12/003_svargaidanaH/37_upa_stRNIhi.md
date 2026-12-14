@@ -22,10 +22,10 @@ next verse is added in 61. 46 when the operation is completed.
 Pour out the covering butter, spread it eastward: sprinkle this vessel over with the fatness. Greet this, ye Deities, with gentle murmur, as lowing cows wel- come their tender suckling.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ स्तृणीहि प्र॒थय॑ पु॒रस्ता॑द्घृ॒तेन॒ पात्र॑म॒भि घा॑रयै॒तत्।  
-वा॒श्रेवो॒स्रा तरु॑णं स्तन॒स्युमि॒मं दे॑वासो अभि॒हिङ्कृ॑णोत ॥
+उ᳓प स्तृणीहि प्रथ᳓य पुर᳓स्ताद् घृते᳓न पा᳓त्रम् अभि᳓ घारयैत᳓त् ।  
+वाश्रे᳓वोस्रा᳓ त᳓रुणं स्तनस्यु᳓म् इमं᳓ देवासो अभिहि᳓ङ्कृणोत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

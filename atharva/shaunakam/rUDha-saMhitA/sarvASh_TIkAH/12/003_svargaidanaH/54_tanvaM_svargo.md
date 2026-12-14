@@ -26,10 +26,10 @@ form *ajāit*, see the references under vi. 32. 2.⌋
 In many a shape hath heaven transformed its body, as in itself is known, of varied eolour. Cleansing the bright, the dark form hath it banished: the red form in the fire to thee I offer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒न्वं᳡ स्व॒र्गो ब॑हु॒धा वि च॑क्रे॒ यथा॑ वि॒द आ॒त्मन्न॒न्यव॑र्णाम्।  
-अपा॑जैत्कृ॒ष्णां रुश॑तीं पुना॒नो या लोहि॑नी॒ तां ते॑ अ॒ग्नौ जु॑होमि ॥
+तन्वं᳙ स्वर्गो᳓ बहुधा᳓ वि᳓ चक्रे य᳓था विद᳓ आत्म᳓न्न् अन्य᳓वर्णाम् ।  
+अ᳓पाजैत् कृष्णां᳓ रु᳓शतीं पुनानो᳓ या᳓ लो᳓हिनी तां᳓ ते अग्नौ᳓ जुहोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

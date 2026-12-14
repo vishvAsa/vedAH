@@ -17,9 +17,9 @@ sanctity (*brahmavarcasín*),—
 Priesthood comes to him, and he becomes endowed with priestly lustre.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐनं॒ ब्रह्म॑गच्छति ब्रह्मवर्च॒सी भ॑वति ॥
+ऐ᳓नं ब्र᳓ह्म गछति ब्रह्मवर्चसी᳓ भवति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

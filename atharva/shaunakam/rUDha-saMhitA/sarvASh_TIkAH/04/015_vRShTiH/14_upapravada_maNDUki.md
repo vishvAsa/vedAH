@@ -24,10 +24,10 @@ definition of 14, see vs. 8 n.⌋
 Speak forth a welcome, female frog! Do thou O frog, accost the rain. Stretch thy four feet apart, and swim in the middle of the lake.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑प॒प्रव॑द मण्डूकि व॒र्षमा आ व॑द तादुरि।  
-मध्ये॑ ह्र॒दस्य॑ प्लवस्व वि॒गृह्य॑ च॒तुरः॑ प॒दः ॥
+उपप्र᳓वद मण्डूकि वर्षं᳓ आ᳓ वद तादुरि ।  
+म᳓ध्ये ह्रद᳓स्य प्लवस्व विगृ᳓ह्य चतु᳓रः पदः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

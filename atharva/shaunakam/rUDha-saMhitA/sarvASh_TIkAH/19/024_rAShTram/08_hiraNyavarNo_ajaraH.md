@@ -23,10 +23,10 @@ reads in **a** *ajayas suv-*.
 Gold-coloured, undecaying, blest with heroes, dwell, dying in old age, with children round thee. This is the spoken word of Agni, Soma, Brihaspati and Savitar, and Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यवर्णो अ॒जरः॑ सु॒वीरो॑ ज॒रामृ॑त्युः प्र॒जया॒ सं वि॑शस्व।  
-तद॒ग्निरा॑ह॒ तदु॒ सोम॑ आह॒ बृह॒स्पतिः॑ सवि॒ता तदिन्द्रः॑ ॥
+हि᳓रण्यवर्णो अज᳓रः सुवी᳓रो जरा᳓मृत्युः प्रज᳓या सं᳓ विशस्व ।  
+त᳓द् अग्नि᳓र् आह त᳓द् उ सो᳓म आह बृ᳓हस्प᳓तिः सविता᳓ त᳓द् इ᳓न्द्रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

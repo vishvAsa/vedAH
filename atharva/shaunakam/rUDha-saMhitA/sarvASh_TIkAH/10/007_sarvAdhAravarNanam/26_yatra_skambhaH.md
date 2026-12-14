@@ -21,10 +21,10 @@ again (as in 17 **b, f**) *arasaṁ viduḥ* in **d**. Read in our edition
 Where Skambha generating gave the Ancient World its shape and form, They recognized that single part of Skambha as the Ancient World,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ स्क॒म्भः प्र॑ज॒नय॑न्पुरा॒णं व्यव॑र्तयत्।  
-एकं॒ तदङ्गं॑ स्क॒म्भस्य॑ पुरा॒णम॑नु॒संवि॑दुः ॥
+य᳓त्र स्कम्भः᳓ प्रजन᳓यन् पुराणं᳓ व्य᳓वर्तयत् ।  
+ए᳓कं त᳓द् अ᳓ङ्गं स्कम्भ᳓स्य पुराण᳓म् अनुसं᳓विदुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

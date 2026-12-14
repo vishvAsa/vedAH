@@ -20,10 +20,10 @@ of this verse further in the schol. to 19. 22⌋.
 That Amulet may the Deities bestow on me to win success, The conquering, strength-increasing Charm, the damager of enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमि॒मं दे॒वता॑ म॒णिं मह्यं॑ ददतु॒ पुष्ट॑ये।  
-अ॑भि॒भुं क्ष॑त्र॒वर्ध॑नं सपत्न॒दम्भ॑नं म॒णिम् ॥
+त᳓म् इमं᳓ देव᳓ता मणिं᳓ म᳓ह्यं ददतु पु᳓ष्टये ।  
+अभिभुं᳓ क्षत्रव᳓र्धनं सपत्नद᳓म्भनं मणि᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

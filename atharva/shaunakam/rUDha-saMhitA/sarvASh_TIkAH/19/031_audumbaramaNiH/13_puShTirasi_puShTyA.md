@@ -28,10 +28,10 @@ we scan the vs. as 5 × 11.⌋
 Amulet of Udumbara, enrich us: vouchsafe us wealth with all good men about us. I bind thee on for increase of possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒ष्टिर॑सि पु॒ष्ट्या मा॒ सम॑ङ्ग्धि गृहमे॒धी गृ॒हप॑तिं मा कृणु।  
-औदु॑म्बरः॒ स त्वम॒स्मासु॑ धेहि र॒यिं च॑ नः॒ सर्व॑वीरं॒ नि य॑च्छ रा॒यस्पोषा॑य॒ प्रति॑ मुञ्चे अ॒हं त्वाम् ॥
+पुष्टि᳓र् असि पुष्ट्या᳓ मा स᳓म् अङ्ग्धि गृहमेधी᳓ गृह᳓पतिं मा कृणु ।  
+औ᳓दुम्बरः स᳓ त्व᳓म् अस्मा᳓सु धेहि रयिं᳓ च नः स᳓र्ववीरं नि᳓ यछ राय᳓स् पो᳓षाय प्र᳓ति मुञ्चे अहं᳓ त्वा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

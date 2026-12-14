@@ -8,9 +8,9 @@ title = "१० शृङ्गं धमन्त"
 Three adders, breathing angrily, are blowing loud the threatening horn. (with previous verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शृङ्गं॑ ध॒मन्त॑ आसते ॥
+शृ᳓ङ्गं धम᳓न्त आसते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

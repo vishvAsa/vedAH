@@ -8,9 +8,9 @@ title = "१९ श्येनीपती सा"
 Winged with a falcon's pinion is that harmless swelling of thy tongue. (with next verse)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्येनी॒पती॒ सा ॥
+श्ये᳓नीप᳓ती सा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

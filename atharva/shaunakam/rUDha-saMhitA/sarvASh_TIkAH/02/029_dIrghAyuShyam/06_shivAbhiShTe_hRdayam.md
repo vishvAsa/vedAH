@@ -26,10 +26,10 @@ Several of SPP's mss. give *mathám* in **c**.
 With health-bestowing drops thine heart I comfort: all-bright again, and undiseased, enjoy them. Drest in like robes let these two drink the mixture, wearing the Asvins' form as an illusion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वाभि॑ष्टे॒ हृद॑यं तर्पयाम्यनमी॒वो मो॑दिषीष्ठाः सु॒वर्चाः॑।  
-स॑वा॒सिनौ॑ पिबतां म॒न्थमे॒तम॒श्विनो॑ रू॒पं प॑रि॒धाय॑ मा॒याम् ॥
+शिवा᳓भिष् टे हृ᳓दयं तर्पयाम्य् अनमीवो᳓ मोदिषीष्ठाः सुव᳓र्चाः ।  
+सवासि᳓नौ पिबतां मन्थ᳓म् एत᳓म् अश्वि᳓नो रूपं᳓ परिधा᳓य माया᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

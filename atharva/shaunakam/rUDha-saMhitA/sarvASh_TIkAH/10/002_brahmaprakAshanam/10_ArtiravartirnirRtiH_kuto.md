@@ -21,10 +21,10 @@ improve both sense and meter.
 Whence is there found in Purusha want, evil, suffering, dis- tress? Whence come success, prosperity opulence, thought, and utte- rance?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आर्ति॒रव॑र्ति॒र्निरृ॑तिः॒ कुतो॒ नु पुरु॒षेऽम॑तिः।  
-राद्धिः॒ समृ॑द्धि॒रव्यृ॑द्धिर्म॒तिरुदि॑तयः॒ कुतः॑ ॥
+आ᳓र्तिर् अ᳓वर्तिर् नि᳓रृतिः कु᳓तो नु᳓ पु᳓रुषे᳓ ऽमतिः ।  
+रा᳓द्धिः स᳓मृद्धिर् अ᳓व्यृद्धिर् मति᳓र् उ᳓दितयः कु᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

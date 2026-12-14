@@ -20,10 +20,10 @@ Many of the mss. accent in **b** *lóke* and *saptárṣayo*. ⌊In **d**
 May all the Gods protect me, may the Gods united shield me well. May all alleviations in the world which the Seven Rishis know. Be kind and gracious unto me. Bliss and security be mine!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॒ कानि॑ चिच्छा॒न्तानि॑ लो॒के स॑प्तऋ॒षयो॑ वि॒दुः।  
-सर्वा॑णि॒ शं भ॑वन्तु मे॒ शं मे॑ अ॒स्त्वभ॑यं मे अस्तु ॥
+या᳓नि का᳓नि चिच् छान्ता᳓नि लोके᳓ सप्तऋष᳓यो विदुः᳓ ।  
+स᳓र्वाणि शं᳓ भवन्तु मे शं᳓ मे अस्त्व् अ᳓भयं मे अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

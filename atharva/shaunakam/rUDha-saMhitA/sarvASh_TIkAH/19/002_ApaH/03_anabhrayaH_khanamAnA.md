@@ -25,10 +25,10 @@ reads the latter and not the former. Ppp. reads and combines
 To those who delve without a tool to dig, the wise, the deeply moved, To Waters better healers than physicians we address our prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒भ्रयः॒ खन॑माना॒ विप्रा॑ गम्भी॒रे अ॒पसः॑।  
-भि॒षग्भ्यो॑ भि॒षक्त॑रा॒ आपो॒ अच्छा॑ वदामसि ॥
+अनभ्र᳓यः ख᳓नमाना वि᳓प्रा गम्भीरे᳓ अप᳓सः ।  
+भिष᳓ग्भ्यो भिष᳓क्तरा आ᳓पो अ᳓छा वदामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

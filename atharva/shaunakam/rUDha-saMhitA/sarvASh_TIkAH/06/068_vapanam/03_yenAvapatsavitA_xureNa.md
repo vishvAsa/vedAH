@@ -31,10 +31,10 @@ R. notes that **c, d** appears in Ppp. ii.⌋
 The razor used by Savitar, for shaving, who knoweth Varuna and royal Soma, Even with this shave ye this man, O Brahman. Let him be rich in horses, kine, and children.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येनाव॑पत्सवि॒ता क्षु॒रेण॒ सोम॑स्य॒ राज्ञो॒ वरु॑णस्य वि॒द्वान्।  
-तेन॑ ब्रह्माणो वपते॒दम॒स्य गोमा॒नश्व॑वान॒यम॑स्तु प्र॒जावा॑न् ॥
+ये᳓ना᳓वपत् सविता᳓ क्षुरे᳓ण सो᳓मस्य रा᳓ज्ञो व᳓रुणस्य विद्वा᳓न् ।  
+ते᳓न ब्रह्माणो वपतेद᳓म् अस्य᳓ गो᳓मान् अ᳓श्ववान् अय᳓म् अस्तु प्रजा᳓वान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

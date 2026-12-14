@@ -8,9 +8,9 @@ title = "०७ शफेन इव"
 Fat is not reckoned in the hoof.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒फेन॑ इ॒व ओ॑हते ॥
+शफे᳓न इव᳓ ओहते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

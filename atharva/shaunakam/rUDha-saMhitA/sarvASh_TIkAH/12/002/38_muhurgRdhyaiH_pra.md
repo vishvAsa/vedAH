@@ -27,10 +27,10 @@ kravyādam agnir* ⌊intending *kravyād yam ag-*?⌋ *anuvidvān vibhāvati*
 Oft as a greedy beggar speaks the mortal who has brought distress, Those whom Carnivorous Agni close at hand runs after and detects.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मुहु॒र्गृध्यैः॒ प्र व॑द॒त्यार्तिं॒ मर्त्यो॒ नीत्य॑।  
-क्र॒व्याद्यान॒ग्निर॑न्ति॒काद॑नुवि॒द्वान्वि॒ताव॑ति ॥
+मु᳓हुर् गृ᳓ध्यैः प्र᳓ वदत्य् आ᳓र्तिम् म᳓र्त्यो नी᳓त्य ।  
+क्रव्या᳓द् या᳓न् अग्नि᳓र् अन्तिका᳓द् अनुविद्वा᳓न् विता᳓वति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

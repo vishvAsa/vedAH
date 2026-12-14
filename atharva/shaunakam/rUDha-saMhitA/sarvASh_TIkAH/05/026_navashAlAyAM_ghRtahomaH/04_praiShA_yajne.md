@@ -18,9 +18,9 @@ Ppp. reads *prāiṣā nividā priyo yajūṅṣi śiṣṭāḥ* etc.
 Bring Praishas in the rite--All hail!--and Nivids, learned, con- nected, with the Consorts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रै॒षा य॒ज्ञे नि॒विदः॒ स्वाहा॑ शि॒ष्टाः पत्नी॑भिर्वहते॒ह यु॒क्ताः ॥
+प्रैषा᳓ यज्ञे᳓ निवि᳓दः स्वा᳓हा शिष्टाः᳓ प᳓त्नीभिर् वहतेह᳓ युक्ताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

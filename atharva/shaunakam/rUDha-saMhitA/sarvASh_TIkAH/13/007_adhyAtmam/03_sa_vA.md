@@ -19,9 +19,9 @@ make a *gāyatrī*.
 स वा अ॒न्तरि॑क्षादजायत॒ तस्मा॑द॒न्तरि॑क्षमजायत ॥३१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वा अ॒न्तरि॑क्षादजायत॒ तस्मा॑द॒न्तरि॑क्षमजायत ॥
+स᳓ वा᳓ अन्त᳓रिक्षाद् अजायत त᳓स्माद् अन्त᳓रिक्षम् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

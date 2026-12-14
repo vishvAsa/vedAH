@@ -8,9 +8,9 @@ title = "१२ प्रदुद्रुदो मघाप्रति"
 ran forward to the liberal gifts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रदुद्रु॑दो॒ मघा॑प्रति ॥
+प्र᳓दु᳓द्रुदो म᳓घाप्रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

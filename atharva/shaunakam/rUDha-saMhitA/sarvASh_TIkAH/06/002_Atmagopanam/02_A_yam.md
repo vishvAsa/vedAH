@@ -19,10 +19,10 @@ pl., explaining it by *annabhūtās*.
 Thou into whom the drops find way as sap pours life into a tree, Drive off in thine abundant might our demon foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ यं वि॒शन्तीन्द॑वो॒ वयो॒ न वृ॒क्षमन्ध॑सः।  
-विर॑प्शि॒न्वि मृधो॑ जहि रक्ष॒स्विनीः॑ ॥
+आ᳓ यं᳓ विश᳓न्ती᳓न्दवो व᳓यो न᳓ वृक्ष᳓म् अ᳓न्धसः ।  
+वि᳓रप्शिन् वि᳓ मृ᳓धो जहि रक्षस्वि᳓नीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

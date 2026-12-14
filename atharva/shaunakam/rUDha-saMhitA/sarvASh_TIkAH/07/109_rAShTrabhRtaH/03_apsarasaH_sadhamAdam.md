@@ -23,10 +23,10 @@ identical with xiv. 2. 34 **a, b**.
 The Apsarases take pleasure in the banquet between the Sun and. the libation-holder. With butter let them fill my hands, and give me, to be my prey, the man who plays against me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प्स॒रसः॑ सध॒मादं॑ मदन्ति हवि॒र्धान॑मन्त॒रा सूर्यं॑ च।  
-ता मे॒ हस्तौ॒ सं सृ॑जन्तु घृ॒तेन॑ स॒पत्नं॑ मे कित॒वं र॑न्धयन्तु ॥
+अप्सर᳓सः सधमा᳓दं मदन्ति हविर्धा᳓नम् अन्तरा᳓ सू᳓र्यं च ।  
+ता᳓ मे ह᳓स्तौ सं᳓ सृजन्तु घृते᳓न सप᳓त्नं मे कितव᳓म् रन्धयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -29,10 +29,10 @@ dimensions; it has no *jagatī* quality whatever.
 So may the Universal Gods protect thee, whom we divest of raiment worn aforetime. So after thee, well-formed and growing stronger, be born a multitude of thriving brothers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ ते॒ वासः॑ प्रथमवा॒स्यं॑१॒ हरा॑म॒स्तं त्वा॒ विश्वे॑ऽवन्तु दे॒वाः।  
-तं त्वा॒ भ्रात॑रः सु॒वृधा॒ वर्ध॑मान॒मनु॑ जायन्तां ब॒हवः॒ सुजा॑तम् ॥
+य᳓स्य ते वा᳓सः प्रथमवास्य᳙१ं ह᳓रामस् तं᳓ त्वा वि᳓श्वे ऽवन्तु देवाः᳓ ।  
+तं᳓ त्वा भ्रा᳓तरः सुवृ᳓धा व᳓र्धमानम् अ᳓नु जायन्तां बह᳓वः सु᳓जातम् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

@@ -19,10 +19,10 @@ middle, the quarters its (two) sides, the (two) oceans its paunches;
 This Unborn cleft apart in the beginning: his breast became the earth, his back was heaven. His middle was the air, his sides the regions; the hollows of his belly formed both oceans.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒जो वा इ॒दम॑ग्ने॒ व्य᳡क्रमत॒ तस्योर॑ इ॒यम॑भव॒द्द्यौः पृ॒ष्ठम्।  
-अ॒न्तरि॑क्षं॒ मध्यं॒ दिशः॑ पा॒र्श्वे स॑मु॒द्रौ कु॒क्षी ॥
+अजो᳓ वा᳓ इद᳓म् अग्ने व्य् अ᳙क्रमत त᳓स्यो᳓र इय᳓म् अभवद् द्यौः᳓ पृष्टिह᳓म् ।  
+अन्त᳓रिक्षं म᳓ध्यम् दि᳓शः पार्श्वे᳓ समुद्रौ᳓ कुक्षी᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

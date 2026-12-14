@@ -18,9 +18,9 @@ not.
 य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥१९॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स सर्व॑स्मै॒ वि प॑श्यति॒ यच्च॑ प्रा॒णति॒ यच्च॒ न ॥
+स᳓ स᳓र्वस्मै वि᳓ पश्यति य᳓च् च प्राण᳓ति य᳓च् च न᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

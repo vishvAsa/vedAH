@@ -17,10 +17,10 @@ all-footed sacrifice yield milk (*duh*) to the giver, unresisting.
 The man who hath this knowledge may receive the Cow with. welcoming. So for the giver willingly doth perfect sacrifice pour milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य एवं॑ वि॒द्यात्स व॒शां प्रति॑ गृह्णी॒यात्।  
-तथा॒ हि य॒ज्ञः सर्व॑पाद्दु॒हे दा॒त्रेऽन॑पस्फुरन् ॥
+य᳓ ए᳓वं विद्या᳓त् स᳓ वशां᳓ प्र᳓ति गृह्णीया᳓त् ।  
+त᳓था हि᳓ यज्ञः᳓ स᳓र्वपाद् दुहे᳓ दात्रे᳓ ऽनपस्फुरन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

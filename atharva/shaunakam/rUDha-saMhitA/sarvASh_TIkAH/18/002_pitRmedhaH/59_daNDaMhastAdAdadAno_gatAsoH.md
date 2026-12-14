@@ -18,10 +18,10 @@ rich in heroes, conquer all scorners \[and\] evil plotters.
 From his dead hand I take the staff he carried, together with his lore and strength and splendour. There art thou, there; and here with good men round us may we o'ercome all enemies and foemen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒ण्डंहस्ता॑दा॒ददा॑नो ग॒तासोः॑ स॒ह श्रोत्रे॑ण॒ वर्च॑सा॒ बले॑न।  
-अत्रै॒व त्वमि॒हव॒यं सु॒वीरा॒ विश्वा॒ मृधो॑ अ॒भिमा॑तीर्जयेम ॥
+दण्डं᳓ ह᳓स्ताद् आद᳓दानो गता᳓सोः सह᳓ श्रो᳓त्रेण व᳓र्चसा ब᳓लेन ।  
+अ᳓त्रैव᳓ त्व᳓म् इह᳓ वयं᳓ सुवी᳓रा वि᳓श्वा मृ᳓धो अभि᳓मातीर् जयेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

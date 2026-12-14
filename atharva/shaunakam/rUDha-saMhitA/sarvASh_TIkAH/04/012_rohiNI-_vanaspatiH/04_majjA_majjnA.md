@@ -23,10 +23,10 @@ rohatu*.
 Let marrow close with marrow, let skin grow united with the skin. Let blood and bone grow strong in thee, flesh grow together with the flesh.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒ज्जा म॒ज्ज्ञा सं धी॑यतां॒ चर्म॑णा॒ चर्म॑ रोहतु।  
-असृ॑क्ते॒ अस्थि॑ रोहतु मां॒सं मां॒सेन॑ रोहतु ॥
+मज्जा᳓ मज्ञा᳓ सं᳓ धीयतां च᳓र्मणा च᳓र्म रोहतु ।  
+अ᳓सृक् ते अ᳓स्थि रोहतु मांसं᳓ मांसे᳓न रोहतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

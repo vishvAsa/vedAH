@@ -23,10 +23,10 @@ be not too poetic. The second half-verse is nearly identical with 38. 4
 With this my robe, inherited from Manu, I envelop thee, So that thou mayst be all mine own and give no thought to other dames.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वा॒ मनु॑जातेन॒ दधा॑मि॒ मम॒ वास॑सा।  
-यथाऽसो॒ मम॒ केव॑लो॒ नान्यासां॑ की॒र्तया॑श्च॒न ॥
+अभि᳓ त्वा म᳓नुजातेन द᳓धामि म᳓म वा᳓ससा ।  
+या᳓था᳓ ऽसो म᳓म के᳓वलो ना᳓न्या᳓सां कीर्त᳓याश् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
