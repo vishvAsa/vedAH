@@ -4756,7 +4756,7 @@ Rend, rend to bits, rend through and through, scorch and con- sume and burn to d
 
 <details><summary>पदपाठः</summary>
 
-वृ॒श्च॒। प्र। वृ॒श्च॒। सम्। वृ॒श्च॒। दह॑। प्र। द॒ह॒। सम्। द॒ह॒। ११.१।
+वृ॒श्च। प्र। वृ॒श्च॒। सम्। वृ॒श्च॒। दह॑। प्र। द॒ह॒। सम्। द॒ह॒। ११.१।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
