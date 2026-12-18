@@ -15,6 +15,7 @@ title = "०१ नक्षत्रकल्पः"
 </details>
 
 
+
 ## ०१.०२
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -40,6 +41,18 @@ title = "०१ नक्षत्रकल्पः"
 षट् कृत्तिका एका रोहिणी तिस्रो मृगशिर एकार्द्रा द्वे पुनर्वसू एकः पुष्यः षड् आश्लेषाः षण् मघाः चतस्रः फल्गुन्यः पञ्च हस्त एका चित्रा एका स्वातिर् द्वे विशाखे चतस्रो ऽनुराधा एका ज्येष्ठा सप्त मूलम् अष्टाव् अषाढा एको ऽभिजित् तिस्रः श्रवणः पञ्च श्रविष्ठा एका शतभिषा चतस्रः प्रोष्ठपदौ एका रेवती द्वे अश्वयुजौ तिस्रो भरण्यः ॥  
 </details>
 
+
+<details><summary>मानसतरङ्गिणीकृत् - टिप्पनी</summary>
+
+The Weber manuscript fragments exhibit some differences with respect to the atharvavedIya nakShatra-kalpa in terms of the number of stars in each asterism and the associated gotra-s:
+
+> ShaT kR^ittikA ekA rohiNI tisro mR^igashira ekArdrA dve punarvasU ekaH puShyaH ShaD AshleShAH ShaN maghAH chatasraH phalgunyaH pa~ncha hasta ekA chitrA ekA svAtir dve vishAkhe chatasro .anurAdhA ekA jyeShThA sapta mUlam aShTAv aShADhA eko .abhijit tisraH shravaNaH pa~ncha shraviShThA ekA shatabhiShA chatasraH proShThapadau ekA revatI dve ashvayujau tisro bharaNyaH ||
+
+The gotra-s of ArdrA and maghA are given as: 
+
+> ArdrA bArhadgavI 
+maghAH pArAsharyau
+</details>
 
 ## ०२.०२
 
