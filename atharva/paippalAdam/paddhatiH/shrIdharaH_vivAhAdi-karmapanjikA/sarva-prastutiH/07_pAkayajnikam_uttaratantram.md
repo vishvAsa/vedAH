@@ -6,11 +6,14 @@ text_extraction_tools = ["pymupdf 20261220"]
 
 > **Source**: `vv-pdfs:kalpaH/atharva/shrIdharaH_vivAhAdi-karmapanjikA.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:kalpaH/atharva/shrIdharaH_vivAhAdi-karmapanjikA.pdf` (Mitra-Sanskrit-OCR / Surya + Muse digital synthesis; dual machine translation Muse + `mitra-vedic-translate`; Griffiths & Sumant Register 1 & 2).
-> - Done: PyMuPDF Unicode extraction, `doc-curation hyphenate --clause-newlines` + residual token-map cleanup on `विश्वास-प्रस्तुतिः` (preserving `मूलम्` verbatim), `सर्वाष् टीकाः` wrapping, `(यान्त्रिक-पाठः)` tagging on machine translation.
-> - Pending (paid/human): exhaustive contextual Sanskrit OCR proofread against the critical edition, resolution of 19 `[Textual Crux]` passages, human review of English translation and `विश्वास-प्रस्तुतिः` hyphenation.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:kalpaH/atharva/shrIdharaH_vivAhAdi-karmapanjikA.pdf` (Mitra-Sanskrit-OCR / Surya + Muse digital synthesis; dual machine translation Muse + `mitra-vedic-translate`; Griffiths & Sumant Register 1 & 2).
+- Done: PyMuPDF Unicode extraction, `doc-curation hyphenate --clause-newlines` + residual token-map cleanup on `विश्वास-प्रस्तुतिः` (preserving `मूलम्` verbatim), `सर्वाष् टीकाः` wrapping, `(यान्त्रिक-पाठः)` tagging on machine translation.
+- Pending (paid/human): exhaustive contextual Sanskrit OCR proofread against the critical edition, resolution of 19 `[Textual Crux]` passages, human review of English translation and `विश्वास-प्रस्तुतिः` hyphenation.
+</details>
 
 ## ७.१
 
