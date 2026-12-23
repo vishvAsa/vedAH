@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 | **एकाग्निकाण्डम् (EK)** | `vedAH_yajuH/{content,static}/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/` | 488 (179) | 291 / 5,800 | **5.02%** | न |
 | **आश्वलायनी-अधिकमन्त्राः** | `vedAH_Rk/content/AshvalAyanI/shAkala-bhedaH/adhika-mantrAH/sarva-prastutiH/` | 212 (105) | 149 / 3,159 | **4.72%** | न |
 | **काठक-संहिता (KS)** | `vedAH_yajuH/{content,static}/kAThakam/kaTha-kapiShTalAH/saMhitA/` | 2,399 (500) | 715 / 35,137 | **2.03%** | आम् (`KS`, सस्वरांशाः एव) |
-| **माध्यन्दिन-शतपथ-ब्राह्मणम् (ŚB-M)** | `vedAH_yajuH/{content,static}/vAjasaneyam/mAdhyandinam/` | 21,954 (2,100) | 2,797 / 281,097 | **1.00%** | आम् (`SB-M`) |
+| **माध्यन्दिन-शतपथ-ब्राह्मणम् (ŚB-M)** | `vedAH_yajuH/{content,static}/vAjasaneyam/mAdhyandinam/` | 21,954 (2,099) | 2,795 / 281,094 | **0.99%** | आम् (`SB-M`) |
 | **मैत्रायणी-संहिता (MS)** | `vedAH_yajuH/{content,static}/maitrAyaNIyam/saMhitA/` | 23,449 (737) | 766 / 128,829 | **0.59%** | आम् (`MS`, सस्वरांशाः एव) |
 
 - *टिप्पनी*: एतेषां शाखा-विशिष्टाः (`पद-पाठः (यान्त्रिकः - <शाखा>)`) पाठाः `vedAH_Rk`, `vedAH`, `vedAH_yajuH` इत्येतेषां साझेषु `static/.../sarvASh_TIkAH/` सञ्चिकासु अपि आश्रिताः सन्ति; तेऽपि उपरि स्व-स्व-शाखायां गणिताः ।
@@ -29,7 +29,7 @@ unicode_script = "devanagari"
 
 | ग्रन्थः | स्थलम् (Repo / Path) | यन्त्र-स्वर-मन्त्राः | कुल-पदानि |
 |---|---|---:|---:|
-| **पैप्पलाद-संहिता (AV-P)** | `vedAH/{content,static}/atharva/paippalAdam/` (+ साझाश्रित-`पैप्पलादम्`-पाठाः) | 8,911 | 122,005 |
+| **पैप्पलाद-संहिता (AV-P)** | `vedAH/{content,static}/atharva/paippalAdam/` (+ साझाश्रित-`पैप्पलादम्`-पाठाः) | 8,911 | 122,004 |
 | **काठक-संहिता (KS)** | `vedAH_yajuH/{content,static}/kAThakam/kaTha-kapiShTalAH/saMhitA/` | 5,680 | 88,405 |
 | **वैखानस-मन्त्रसंहिता** | `vedAH_yajuH/content/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/` | 61 | 359 |
 | **अथर्व-कल्पजाः (पवित्रं शतधारम्)** | `vedAH/content/atharva/paippalAdam/paddhatiH/mantrAH/kalpajAH_pavitraM_shatadhAram.md` | 24 | 312 |
