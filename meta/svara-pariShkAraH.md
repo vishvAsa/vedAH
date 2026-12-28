@@ -11,8 +11,8 @@ unicode_script = "devanagari"
 
 | ग्रन्थः | स्थलम् (Repo / Path) | परीक्षित-मन्त्राः (व्यत्यस्ताः) | व्यत्यस्त-पदानि / कुल-पदानि | औसत-संशोधनांशः | स्वर-कोशः (`.babylon`) |
 |---|---|---:|---:|---:|---|
-| **तैत्तिरीयारण्यकम् (TA)** | `vedAH_yajuH/{content,static}/taittirIyam/sArasvata-vibhAgaH/AraNyakam/` | 1,618 (772) | 3,037 / 14,389 | **21.11%** | न (सन्दिग्ध-स्वरात्) |
-| **वैखानस-मन्त्रसंहिता** | `vedAH_yajuH/content/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/` | 4,873 (3,206) | 9,071 / 50,997 | **17.79%** | न |
+| **तैत्तिरीयारण्यकम् (TA)** | `vedAH_yajuH/{content,static}/taittirIyam/sArasvata-vibhAgaH/AraNyakam/` | 1,631 (772) | 3,037 / 14,458 | **21.01%** | न (सन्दिग्ध-स्वरात्) |
+| **वैखानस-मन्त्रसंहिता** | `vedAH_yajuH/content/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/` | 4,894 (3,206) | 9,071 / 51,234 | **17.71%** | न |
 | **शाकल-खिलम्** | `vedAH_Rk/content/shAkalam/khilam/sarva-prastutiH/` | 507 (307) | 660 / 8,095 | **8.15%** | न |
 | **काण्व-शतपथ-ब्राह्मणम् (ŚB-K)** | `vedAH_yajuH/{content,static}/vAjasaneyam/kANvam/` | 15,282 (7,682) | 14,789 / 275,317 | **5.37%** | आम् (`SB-K`) |
 | **एकाग्निकाण्डम् (EK)** | `vedAH_yajuH/{content,static}/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/` | 488 (179) | 291 / 5,800 | **5.02%** | न |
@@ -37,4 +37,5 @@ unicode_script = "devanagari"
 | **बौधायन-गृह्य-मन्त्रादि (आयुष्य-घृत-सूक्तम्)** | `vedAH_yajuH/content/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA.md` | 8 | 147 |
 | **मैत्रायणी-संहिता (MS)** | `vedAH_yajuH/{content,static}/maitrAyaNIyam/saMhitA/` | 9 | 12 |
 | **माध्यन्दिन-शतपथ-ब्राह्मणम् (ŚB-M)** | `vedAH_yajuH/{content,static}/vAjasaneyam/mAdhyandinam/` | 3 | 11 |
+| **तैत्तिरीय-ब्राह्मणम् (TB)** | `vedAH*/` | 4 | 7 |
 | **तैत्तिरीयारण्यकम् (TA)** | `vedAH_yajuH/{content,static}/taittirIyam/sArasvata-vibhAgaH/AraNyakam/` | 2 | 3 |
