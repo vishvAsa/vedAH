@@ -2,8 +2,8 @@
 title = "०५३ कालः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/_index.md">
-<details open><summary><h2>०५३ कालः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 53. Praise of time (kālá).
@@ -45,8 +45,8 @@ A hymn to Kama or Time
 त᳓मा᳓ रोहन्ति कव᳓यो विपश्चि᳓तस्त᳓स्य चक्रा᳓ भु᳓वनानि वि᳓श्वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/01_kAlo_ashvo.md">
-<details open><summary><h6>०१ कालो अश्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/01_kAlo_ashvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -166,8 +166,8 @@ Prolific, thousand-eyed, and undecaying, a horse with seven reins Time bears us 
 स᳓ इमा᳓ वि᳓श्वा भु᳓वनान्यञ्जत्कालः᳓ स᳓ ईयते प्रथमो᳓ नु᳓ देवः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/02_sapta_chakrAnvahati.md">
-<details open><summary><h6>०२ सप्त चक्रान्वहति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/02_sapta_chakrAnvahati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -319,8 +319,8 @@ This Time hath seven rolling wheels and seven naves immorality is the chariot's 
 स᳓ इमा᳓ वि᳓श्वा भु᳓वनानि प्रत्य᳓ङ्कालं᳓ त᳓माहुः परमे᳓ व्यो᳙मन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/03_pUrNaH_kumbho-dhi.md">
-<details open><summary><h6>०३ पूर्णः कुम्भोऽधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/03_pUrNaH_kumbho-dhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -455,8 +455,8 @@ On Time is laid an overflowing beaker: this we behold in many a place appearing.
 पिता᳓ स᳓न्नभवत्पुत्र᳓ एषां त᳓स्माद्वै᳓ ना᳓न्य᳓त्प᳓रमस्ति ते᳓जः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/04_sa_eva.md">
-<details open><summary><h6>०४ स एव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/04_sa_eva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -565,8 +565,8 @@ He only made the worlds of life, he only gathered the worlds of living things to
 काले᳓ ह भूतं᳓ भ᳓व्यं चेषितं᳓ ह वि᳓ तिष्ठते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/05_kAlo-mUM_divamajanayatkAla.md">
-<details open><summary><h6>०५ कालोऽमूं दिवमजनयत्काल ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/05_kAlo-mUM_divamajanayatkAla.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -690,8 +690,8 @@ Kala created yonder heaven, and Kala made these realms of earth. By Kala, stirre
 काले᳓ ह वि᳓श्वा भूता᳓नि काले᳓ च᳓क्षुर्वि᳓ पश्यति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/06_kAlo_bhUtimasRjata.md">
-<details open><summary><h6>०६ कालो भूतिमसृजत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/06_kAlo_bhUtimasRjata.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -804,8 +804,8 @@ Kala created land; the Sun in Kala hath his light and heat. In Kala rest all thi
 काले᳓न स᳓र्वा नन्दन्त्या᳓गतेन प्रजा᳓ इमाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/07_kAle_manaH.md">
-<details open><summary><h6>०७ काले मनः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/07_kAle_manaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -889,8 +889,8 @@ In Kala mind, in Kala breath, in Kala name are fixt and joined. These living cre
 कालो᳓ ह स᳓र्वस्येश्वरो᳓ यः᳓ पिता᳓सीत्प्रजा᳓पतेः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/08_kAle_tapaH.md">
-<details open><summary><h6>०८ काले तपः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/08_kAle_tapaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -980,8 +980,8 @@ Kala embraces Holy Fire, the Highest, Brahma in himself. Yea, Kala, who was fath
 कालो᳓ ह ब्र᳓ह्म भूत्वा᳓ बि᳓भर्ति परमेष्ठि᳓नम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/09_teneShitaM_tena.md">
-<details open><summary><h6>०९ तेनेषितं तेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/09_teneShitaM_tena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1065,8 +1065,8 @@ He made, he stirred this universe to motion, and on him it rests. He, Kala, havi
 स्वयंभूः᳓ कश्य᳓पः काला᳓त्त᳓पः काला᳓दजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/10_kAlaH_prajA.md">
-<details open><summary><h6>१० कालः प्रजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/10_kAlaH_prajA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

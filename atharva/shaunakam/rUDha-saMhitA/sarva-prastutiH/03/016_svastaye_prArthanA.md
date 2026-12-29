@@ -2,8 +2,8 @@
 title = "०१६ स्वस्तये प्रार्थना"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/016_svastaye_prArthanA/_index.md">
-<details open><summary><h2>०१६ स्वस्तये प्रार्थना ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/016_svastaye_prArthanA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 16. Morning invocation to various gods, especially Bhaga.
@@ -45,8 +45,8 @@ A Rishi's morning prayer
 प्रात᳓र्भ᳓गं पूष᳓णं ब्र᳓ह्मणस्प᳓तिं प्रातः᳓ सो᳓ममुत᳓ रुद्रं᳓ हवामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/01_prAtaragniM_prAtarindraM.md">
-<details open><summary><h6>०१ प्रातरग्निं प्रातरिन्द्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/01_prAtaragniM_prAtarindraM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - लिङ्गोक्तदेवताः
@@ -551,8 +551,8 @@ Frühmorgens laden Agni wir und Indra ein, frühmorgens Mitra-Varuna, die Ritter
 आध्र᳓श्चिद्यं᳓ म᳓न्यमानस्तुर᳓श्चिद्रा᳓जा चिद्यं᳓ भ᳓गं भक्षी᳓त्या᳓ह ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/02_prAtarjitaM_bhagamugraM.md">
-<details open><summary><h6>०२ प्रातर्जितं भगमुग्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/02_prAtarjitaM_bhagamugraM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भगः
@@ -1170,8 +1170,8 @@ Wir wollen den, der früh gewinnt und austheilt, den mächt'gen Bhaga, den Aditj
 भ᳓ग प्र᳓ नृ᳓भिर् **नृव᳓न्तः स्याम** ॥३॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/03_bhaga_praNetarbhaga.md">
-<details open><summary><h6>०३ भग प्रणेतर्भग ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/03_bhaga_praNetarbhaga.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भगः
@@ -1740,8 +1740,8 @@ O Bhaga, Führer, Bhaga, wahrhaft reicher, begünst'ge, Bhaga, dieses Lied, uns 
 उतो᳓दितौ मघवन्त्सू᳓र्यस्य वयं᳓ देवा᳓नां सुमतौ᳓ स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/04_utedAnIM_bhagavantaH.md">
-<details open><summary><h6>०४ उतेदानीं भगवन्तः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/04_utedAnIM_bhagavantaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भगः
@@ -2272,8 +2272,8 @@ Auch jetzt versorge uns mit reichem Antheil beim Tages Anbruch und in Tages Mitt
 तं᳓ त्वा भग स᳓र्व इ᳓ज्जोहवीमि स᳓ नो भग पुरएता᳓ भवेह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/05_bhaga_eva.md">
-<details open><summary><h6>०५ भग एव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/05_bhaga_eva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भगः
@@ -2878,8 +2878,8 @@ Ja reich an Gaben sei, o Götter, Bhaga, durch ihn auch mögen wir an Gaben reic
 अर्वाचीनं᳓ वसुवि᳓दं भ᳓गं मे र᳓थमिवा᳓श्वा वाजि᳓न आ᳓ वहन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/06_samadhvarAyoShaso_namanta.md">
-<details open><summary><h6>०६ समध्वरायोषसो नमन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/06_samadhvarAyoShaso_namanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भगः
@@ -3392,8 +3392,8 @@ Zum Opfer mögen sich die Morgenröthen, wie Dadhikra zum hellen Orte wenden; Si
 घृतं᳓ दु᳓हाना विश्व᳓तः प्र᳓पीता यूयं᳓ पात स्वस्ति᳓भिः स᳓दा नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/080/03_ashvAvatIrgomatIrna_uShAso.md">
-<details open><summary><h6>०७ अश्वावतीर्गोमतीर्न उषासो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/080/03_ashvAvatIrgomatIrna_uShAso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उषाः

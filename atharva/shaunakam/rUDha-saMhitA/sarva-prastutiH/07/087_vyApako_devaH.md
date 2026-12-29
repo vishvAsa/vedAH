@@ -2,8 +2,8 @@
 title = "०८७ व्यापको देवः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/087_vyApako_devaH/_index.md">
-<details open><summary><h2>०८७ व्यापको देवः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/087_vyApako_devaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 87 (92). Homage to Rudra.
@@ -45,8 +45,8 @@ A prayer to Rudra as Agni
 य᳓ इमा᳓ वि᳓श्वा भु᳓वनानि चाक्लृपे᳓ त᳓स्मै रुद्रा᳓य न᳓मो अस्त्वग्न᳓ये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/087_vyApako_devaH/01_yo_agnau.md">
-<details open><summary><h6>०१ यो अग्नौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/087_vyApako_devaH/01_yo_agnau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

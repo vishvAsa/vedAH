@@ -2,8 +2,8 @@
 title = "०३५ सपत्नीनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/_index.md">
-<details open><summary><h2>०३५ सपत्नीनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 35 (36). Against a rival (woman).
@@ -45,8 +45,8 @@ A prayer for the prosperity of a King and his kingdom
 इदं᳓ राष्ट्रं᳓ पिपृहि सौ᳓भगाय वि᳓श्व एनम᳓नु मदन्तु देवाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/01_prAnyAntsapatnAntsahasA_sahasva.md">
-<details open><summary><h6>०१ प्रान्यान्त्सपत्नान्त्सहसा सहस्व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/01_prAnyAntsapatnAntsahasA_sahasva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -140,8 +140,8 @@ Subdue with conquering might his other rivals, those yet unborn repel, O Jataved
 ता᳓सां ते स᳓र्वासामह᳓म᳓श्मना बि᳓लम᳓प्यधाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/02_imA_yAste.md">
-<details open><summary><h6>०२ इमा यास्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/02_imA_yAste.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -258,8 +258,8 @@ Hae quot tibi sunt venae atque arteriae harum omnium os tibi lapide occlusi.
 अस्वं᳙ त्वा᳓प्रजसं कृणोम्य᳓श्मानं ते अपिधा᳓नं कृणोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/03_paraM_yoneravaram.md">
-<details open><summary><h6>०३ परं योनेरवरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/03_paraM_yoneravaram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

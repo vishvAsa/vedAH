@@ -2,8 +2,8 @@
 title = "०६० पतिलाभः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/_index.md">
-<details open><summary><h2>०६० पतिलाभः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 60. For winning a spouse.
@@ -45,8 +45,8 @@ The wooing of a bride
 अस्या᳓ इच्छ᳓न्नग्रु᳓वै प᳓तिमुत᳓ जाया᳓मजा᳓नये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/01_ayamA_yAtyaryamA.md">
-<details open><summary><h6>०१ अयमा यात्यर्यमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/01_ayamA_yAtyaryamA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -169,8 +169,8 @@ With forelock loosened o'er his brow here comes the wooer of the bride, Seeking 
 अङ्गो᳓ न्व᳙र्यमन्नस्या᳓ अन्याः᳓ स᳓मनमा᳓यति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/02_ashramadiyamaryamannanyAsAM_samanam.md">
-<details open><summary><h6>०२ अश्रमदियमर्यमन्नन्यासां समनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/02_ashramadiyamaryamannanyAsAM_samanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -285,8 +285,8 @@ Wooer! this girl hath toiled in vain, going to others' marriages. Now to her wed
 धाता᳓स्या᳓ अग्रु᳓वै प᳓तिं द᳓धातु प्रतिकाम्य᳙म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/03_dhAtA_dAdhAra.md">
-<details open><summary><h6>०३ धाता दाधार ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/03_dhAtA_dAdhAra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

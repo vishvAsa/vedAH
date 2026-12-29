@@ -2,8 +2,8 @@
 title = "०४८ स्वस्तिवाचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/_index.md">
-<details open><summary><h2>०४८ स्वस्तिवाचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 48. To the deities of the three daily libations.
@@ -45,8 +45,8 @@ Formulas to be used at the three daily libations
 स्वस्ति᳓ मा सं᳓ वहास्य᳓ यज्ञ᳓स्योदृ᳓चि स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/01_shyeno-si_gAyatrachChandA.md">
-<details open><summary><h6>०१ श्येनोऽसि गायत्रच्छन्दा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/01_shyeno-si_gAyatrachChandA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ Thou art the Hawk, Gayatri's lord: I hold thee fast. Happily bear me to the goal
 स्वस्ति᳓ मा सं᳓ वहास्य᳓ यज्ञ᳓स्योदृ᳓चि स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/02_Rbhurasi_jagachChandA.md">
-<details open><summary><h6>०२ ऋभुरसि जगच्छन्दा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/02_Rbhurasi_jagachChandA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -225,8 +225,8 @@ Thou art the Ribhu, lord of Jagati: I hold thee fast. Happily bear me to the goa
 स्वस्ति᳓ मा सं᳓ वहास्य᳓ यज्ञ᳓स्योदृ᳓चि स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/03_vRShAsi_triShTupChandA.md">
-<details open><summary><h6>०३ वृषासि त्रिष्टुप्छन्दा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/03_vRShAsi_triShTupChandA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

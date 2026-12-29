@@ -2,8 +2,8 @@
 title = "१०० विषदूषणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/_index.md">
-<details open><summary><h2>१०० विषदूषणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 100. Against poison.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 511; Griffith, i. 300; Bloomfield, 27, 511.—See also Be
 तिस्रः᳓ स᳓रस्वतिरदुः स᳓चित्ता विषदू᳓षणम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/01_devA_aduH.md">
-<details open><summary><h6>०१ देवा अदुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/01_devA_aduH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -153,8 +153,8 @@ The Gods and Surya gave the gift, the Earth and Heaven best- owed the boon. The 
 ते᳓न देव᳓प्रसूतेनेदं᳓ दूषयता विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/02_yadvo_devA.md">
-<details open><summary><h6>०२ यद्वो देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/02_yadvo_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -269,8 +269,8 @@ That water, Upajikas! which Gods poured for you on thirsty land, With that same 
 दिव᳓स्पृथिव्याः᳓ सं᳓भूता सा᳓ चकर्थारसं᳓ विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/03_asurANAM_duhitAsi.md">
-<details open><summary><h6>०३ असुराणां दुहितासि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/03_asurANAM_duhitAsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

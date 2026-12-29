@@ -2,8 +2,8 @@
 title = "०४७ कुहूः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/047_kuhUH/_index.md">
-<details open><summary><h2>०४७ कुहूः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/047_kuhUH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 47 (49). To Kuhū (goddess of the new moon).
@@ -45,8 +45,8 @@ A prayer for wealth and birth of a son
 सा᳓ नो रयिं᳓ विश्व᳓वारं नि᳓ यच्छाद्द᳓दातु वीरं᳓ शत᳓दायमुक्थ्य᳙म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/047_kuhUH/01_kuhUM_devIm.md">
-<details open><summary><h6>०१ कुहूं देवीम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/047_kuhUH/01_kuhUM_devIm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -142,8 +142,8 @@ Oft in this sacrifice with favoured cry I call Kuhu, beneficent Goddess, skilled
 शृणो᳓तु यज्ञ᳓मुशती᳓ नो अद्य᳓ राय᳓स्पो᳓षं चिकितु᳓षी दधातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/047_kuhUH/02_kuhUrdevAnAmamRtasya_patnI.md">
-<details open><summary><h6>०२ कुहूर्देवानाममृतस्य पत्नी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/047_kuhUH/02_kuhUrdevAnAmamRtasya_patnI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

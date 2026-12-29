@@ -2,8 +2,8 @@
 title = "०६० अङ्गानि"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/060_angAni/_index.md">
-<details open><summary><h2>०६० अङ्गानि ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/060_angAni/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 60. For physical abilities.
@@ -45,8 +45,8 @@ A prayer for perfect bodily and mental health and vigour
 अ᳓पलिताः के᳓शा अ᳓शोणा द᳓न्ता बहु᳓ बाह्वो᳓र्ब᳓लम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/060_angAni/01_vA~Nma_AsannasoH.md">
-<details open><summary><h6>०१ वाङ्म आसन्नसोः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/060_angAni/01_vA~Nma_AsannasoH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -147,8 +147,8 @@ May I have voice in my mouth, breath in my nostrils, sight in mine eyes, hearing
 प्रतिष्ठा᳓ अ᳓रिष्टानि मे स᳓र्वात्मा᳓निभृष्टः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/060_angAni/02_Urvorojo_janghayorjavaH.md">
-<details open><summary><h6>०२ ऊर्वोरोजो जङ्घयोर्जवः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/060_angAni/02_Urvorojo_janghayorjavaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

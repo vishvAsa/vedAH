@@ -2,8 +2,8 @@
 title = "०५० विजयः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/_index.md">
-<details open><summary><h2>०५० विजयः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 50 (52). For success with dice.
@@ -41,8 +41,8 @@ A gambler's prayer for success in gaming
 एवा᳓ह᳓मद्य᳓ कितवा᳓नक्षै᳓र्बध्यासमप्रति᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/01_yathA_vRxam.md">
-<details open><summary><h6>०१ यथा वृक्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/01_yathA_vRxam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -153,8 +153,8 @@ As evermore the lightning flash strikes, irresistible, the tree, So, irresistibl
 समै᳓तु विश्व᳓तो भ᳓गो अन्तर्हस्तं᳓ कृतं᳓ म᳓म ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/02_turANAmaturANAM_vishAmavarjuShINAm.md">
-<details open><summary><h6>०२ तुराणामतुराणां विशामवर्जुषीणाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/02_turANAmaturANAM_vishAmavarjuShINAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -265,8 +265,8 @@ From every side, from hale and sick, impotent to defend them- selves, May all th
 र᳓थैरिव प्र᳓ भरे वाज᳓यद्भिः प्रदक्षिणं᳓ मरु᳓तां स्तो᳓ममृध्याम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/060/01_ILe_agniM.md">
-<details open><summary><h6>०३ ईडे अग्निम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/060/01_ILe_agniM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मरुतो मरुतो वाग्निश्च
@@ -791,8 +791,8 @@ Den güt'gen Agni preis' ich mit Verehrung, hierher gesetzt vertheil er unser Op
 अस्म᳓भ्यमिन्द्र व᳓रीयः सुगं᳓ कृधि प्र᳓ श᳓त्रूणां मघवन्वृ᳓ष्ण्या रुज ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/102/04_vayaM_jayema.md">
-<details open><summary><h6>०४ वयं जयेम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/102/04_vayaM_jayema.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1275,8 +1275,8 @@ Mit dir im Bunde lass besiegen uns den Feind, in jedem Kampfe unterstütze unser
 अ᳓विं वृ᳓को य᳓था म᳓थदेवा᳓ मथ्नामि ते कृत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/05_ajaiShaM_tvA.md">
-<details open><summary><h6>०५ अजैषं त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/05_ajaiShaM_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1358,8 +1358,8 @@ I have completely cleaned thee out, won from thee what thou keptest back. As a w
 यो᳓ देव᳓कामो न᳓ ध᳓नं रुण᳓द्धि स᳓मि᳓त्तं᳓ रायः᳓ सृजति स्वधा᳓भिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/042/09_uta_prahAmatidIvyA.md">
-<details open><summary><h6>०६ उत प्रहामतिदीवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/042/09_uta_prahAmatidIvyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1797,8 +1797,8 @@ Der Spieler auch gewinnt im Spiel den Vorsprung, wenn den Gewinnst zur rechten Z
 वयं᳓ रा᳓जसु प्रथमा᳓ ध᳓नान्य᳓रिष्टासो वृजनी᳓भिर्जयेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/07_gobhiShTaremAmatiM_durevAm.md">
-<details open><summary><h6>०७ गोभिष्टरेमामतिं दुरेवाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/07_gobhiShTaremAmatiM_durevAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1891,8 +1891,8 @@ May we all, much-invoked! repel with cattle want that brings sin, hunger with st
 गोजि᳓द्भूयासमश्वजि᳓द्धनंजयो᳓ हिरण्यजि᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/08_kRtaM_me.md">
-<details open><summary><h6>०८ कृतं मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/08_kRtaM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1975,8 +1975,8 @@ My right hand holds my winnings fast, and in my left is victory. I would that I 
 सं᳓ मा कृत᳓स्य धा᳓रया ध᳓नुः स्ना᳓व्नेव नह्यत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/09_axAH_phalavatIm.md">
-<details open><summary><h6>०९ अक्षाः फलवतीम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/09_axAH_phalavatIm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

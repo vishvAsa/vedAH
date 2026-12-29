@@ -2,8 +2,8 @@
 title = "००१ अध्यात्म-प्रकरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/_index.md">
-<details open><summary><h2>००१ अध्यात्म-प्रकरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. To Rohita (the sun, as ruddy one).
@@ -52,8 +52,8 @@ The glorification of Rohita, a form of Fire and of the Sun
 यो᳓ रो᳓हितो वि᳓श्वमिदं᳓ जजा᳓न स᳓ त्वा राष्ट्रा᳓य सु᳓भृतं बिभर्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/01_udehi_vAjinyo.md">
-<details open><summary><h6>०१ उदेहि वाजिन्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/01_udehi_vAjinyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -193,8 +193,8 @@ Rise, Mighty One, who liest in the waters, and enter this thy fair and glorious 
 सो᳓मं द᳓धानोऽप᳓ ओ᳓षधीर्गा᳓श्च᳓तुष्पदो द्विप᳓द आ᳓ वेशयेह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/02_udvAja_A.md">
-<details open><summary><h6>०२ उद्वाज आ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/02_udvAja_A.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -299,8 +299,8 @@ The strength that was in waters hath ascended. Mount o'er the tribes which thou 
 आ᳓ वो रो᳓हितः शृणवत्सुदानवस्त्रिषप्ता᳓सो मरुतः स्वादुसंमुदः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/03_yUyamugrA_marutaH.md">
-<details open><summary><h6>०३ यूयमुग्रा मरुतः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/03_yUyamugrA_marutaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -425,8 +425,8 @@ Ye Maruts, strong and mighty, sons of Prisni, with Indra for ally crush down our
 ता᳓भिः सं᳓रब्धम᳓न्वविन्दन्ष᳓डुर्वी᳓र्गातुं᳓ प्रप᳓श्यन्निह᳓ राष्ट्र᳓मा᳓हाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/04_ruho_ruroha.md">
-<details open><summary><h6>०४ रुहो रुरोह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/04_ruho_ruroha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -561,8 +561,8 @@ Up to the lap of births, to lofty places, hath Rohita, the germ of Dames, ascend
 त᳓स्मै ते द्यावापृथिवी᳓ रेव᳓तीभिः का᳓मं दुहाथामिह᳓ श᳓क्वरीभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/05_A_te.md">
-<details open><summary><h6>०५ आ ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/05_A_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -703,8 +703,8 @@ For thee hath Rohita obtained dominion, scattered thine ene- mies, become thy sa
 त᳓त्र शिश्रियेऽज᳓ ए᳓कपादो᳓ऽदृंहद्द्या᳓वापृथिवी᳓ ब᳓लेन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/06_rohito_dyAvApRthivI.md">
-<details open><summary><h6>०६ रोहितो द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/06_rohito_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -819,8 +819,8 @@ Rohita gave the Earth and Heavens their being. There Para- meshthin held the cor
 ते᳓नान्त᳓रिक्षं वि᳓मिता र᳓जांसि ते᳓न देवा᳓ अमृ᳓तम᳓न्वविन्दन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/07_rohito_dyAvApRthivI.md">
-<details open><summary><h6>०७ रोहितो द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/07_rohito_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -941,8 +941,8 @@ Rohita firmly stablished Earth and Heaven: by him was ether fixt by him the welk
 दि᳓वं रूढ्वा᳓ महता᳓ महिम्ना᳓ सं᳓ ते राष्ट्र᳓मनक्तु प᳓यसा घृते᳓न ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/08_vi_rohito.md">
-<details open><summary><h6>०८ वि रोहितो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/08_vi_rohito.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1068,8 +1068,8 @@ Arranging shoots, springs, Rohita considered this Universe in all its forms and 
 ता᳓सां ब्र᳓ह्मणा प᳓यसा वावृधानो᳓ विशि᳓ राष्ट्रे᳓ जागृहि रो᳓हितस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/09_yAste_ruhaH.md">
-<details open><summary><h6>०९ यास्ते रुहः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/09_yAste_ruhaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1161,8 +1161,8 @@ Thy risings up, thy mountings and ascensions wherewith thou fillest heaven and a
 ता᳓स्त्वा विशन्तु म᳓नसा शिवे᳓न सं᳓माता वत्सो᳓ अभ्ये᳙तु रो᳓हितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/10_yAste_vishastapasaH.md">
-<details open><summary><h6>१० यास्ते विशस्तपसः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/10_yAste_vishastapasaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1299,8 +1299,8 @@ The tribes thy heat produced have followed hither the Calf and Gayatri, the stra
 तिग्मे᳓नाग्नि᳓र्ज्यो᳓तिषा वि᳓ भाति तृती᳓ये चक्रे र᳓जसि प्रिया᳓णि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/11_Urdhvo_rohito.md">
-<details open><summary><h6>११ ऊर्ध्वो रोहितो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/11_Urdhvo_rohito.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1391,8 +1391,8 @@ Erected, Rohita hath reached the welkin, wise, young, creating every form and fi
 मा᳓ मा हासीन्नाथितो᳓ ने᳓त्त्वा ज᳓हानि गोपोषं᳓ च मे वीरपोषं᳓ च धेहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/12_sahasrashRngo_vRShabho.md">
-<details open><summary><h6>१२ सहस्रशृङ्गो वृषभो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/12_sahasrashRngo_vRShabho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1491,8 +1491,8 @@ Thousand-horned Bull, may Jatavedas, worshipped with butter, balmed with Soma, r
 रो᳓हितं देवा᳓ यन्ति सुमनस्य᳓मानाः स᳓ मा रो᳓हैः सामित्यै᳓ रोहयतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/13_rohito_yajnasya.md">
-<details open><summary><h6>१३ रोहितो यज्ञस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/13_rohito_yajnasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1623,8 +1623,8 @@ Rohita is the sire and mouth of worship: to him with voice, ear, heart I pay obl
 वोचे᳓यं ते ना᳓भिं भु᳓वनस्या᳓धि मज्म᳓नि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/14_rohito_yajnam.md">
-<details open><summary><h6>१४ रोहितो यज्ञम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/14_rohito_yajnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1747,8 +1747,8 @@ Rohita ordered sacrifice for Visvakarman: thence have I obta- ined this strength
 आ᳓ त्वा रुरोहोष्णिहाक्षरो᳓ वषट्कार᳓ आ᳓ त्वा रुरोह रो᳓हितो रे᳓तसा सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/15_A_tvA.md">
-<details open><summary><h6>१५ आ त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/15_A_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1883,8 +1883,8 @@ On thee have mounted Brihati and Pankti. and Kakup with great splendour, Jataved
 अयं᳓ ब्रध्न᳓स्य विष्ट᳓पि स्व᳙र्लोका᳓न्व्या᳙नशे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/16_ayaM_vaste.md">
-<details open><summary><h6>१६ अयं वस्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/16_ayaM_vaste.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2003,8 +2003,8 @@ He goes into the womb of earth, he robes himself in heaven and air. He on the Br
 इहै᳓व᳓ प्राणः᳓ सख्ये᳓ नो अस्तु तं᳓ त्वा परमेष्ठिन्प᳓र्यग्नि᳓रा᳓युषा व᳓र्चसा दधातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/17_vAchaspate_pRthivI.md">
-<details open><summary><h6>१७ वाचस्पते पृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/17_vAchaspate_pRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2152,8 +2152,8 @@ To us, Vachaspati, may Earth be pleasant, pleasant our dwelling, pleasant be our
 इहै᳓व᳓ प्राणः᳓ सख्ये᳓ नो अस्तु तं᳓ त्वा परमेष्ठिन्प᳓रि रो᳓हित आ᳓युषा व᳓र्चसा दधातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/18_vAchaspata_RtavaH.md">
-<details open><summary><h6>१८ वाचस्पत ऋतवः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/18_vAchaspata_RtavaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2242,8 +2242,8 @@ And those, Vachaspati, our own five seasons, sacred to Visva- karman their creat
 इहै᳓व᳓ प्राणः᳓ सख्ये᳓ नो अस्तु तं᳓ त्वा परमेष्ठिन्प᳓र्यह᳓मा᳓युषा व᳓र्चसा दधामि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/19_vAchaspate_saumanasam.md">
-<details open><summary><h6>१९ वाचस्पते सौमनसम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/19_vAchaspate_saumanasam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2379,8 +2379,8 @@ Breed, O Vachaspati, joy and understanding, kine i n our stall and children in o
 स᳓र्वा अ᳓रातीरवक्रा᳓मन्ने᳓हीदं᳓ राष्ट्र᳓मकरः सुनृ᳓तावत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/20_pari_tvA.md">
-<details open><summary><h6>२० परि त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/20_pari_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2471,8 +2471,8 @@ With splendour let God Savitar, and Agni, with splendour Mitra, Varuna invest th
 शुभा᳓ यासि रिण᳓न्नपः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/21_yaM_tvA.md">
-<details open><summary><h6>२१ यं त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/21_yaM_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2568,8 +2568,8 @@ Rohita, car-borne by a speckled leader, thou, pouring water,. goest on in triump
 त᳓या वि᳓श्वाः पृ᳓तना **अभि᳓ ष्याम** ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/22_anuvratA_rohiNI.md">
-<details open><summary><h6>२२ अनुव्रता रोहिणी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/22_anuvratA_rohiNI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2707,8 +2707,8 @@ Golden, refulgent, lofty is the Lady, Rohini, Rohita's devoted Consort. Through 
 तां᳓ गन्धर्वाः᳓ कश्य᳓पा उ᳓न्नयन्ति तां᳓ रक्षन्ति कव᳓यो᳓ऽप्रमादम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/23_idaM_sado.md">
-<details open><summary><h6>२३ इदं सदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/23_idaM_sado.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2795,8 +2795,8 @@ Rohita's seat is Rohini before us: that is the path the speckled Mare pursueth. 
 घृतपा᳓वा रो᳓हितो भ्रा᳓जमानो दि᳓वं देवः᳓ पृ᳓षतीमा᳓ विवेश ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/24_sUryasyAshvA_harayaH.md">
-<details open><summary><h6>२४ सूर्यस्याश्वा हरयः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/24_sUryasyAshvA_harayaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2918,8 +2918,8 @@ Surya's bay steeds refulgent and immortal draw the light-rolling. chariot on for
 त᳓स्माद् देवा᳓ अ᳓धि सृ᳓ष्टीः **सृजन्ते** ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/25_yo_rohito.md">
-<details open><summary><h6>२५ यो रोहितो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/25_yo_rohito.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3015,8 +3015,8 @@ Rohita, Bull whose horns are sharply pointed, superior of Agni and of Surya, He 
 स᳓र्वो रुरोह रो᳓हितो रु᳓हः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/26_rohito_divamAruhanmahataH.md">
-<details open><summary><h6>२६ रोहितो दिवमारुहन्महतः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/26_rohito_divamAruhanmahataH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3120,8 +3120,8 @@ Rohita rose to heaven from mighty ocean, Rohita rose and clomb all steeps and ri
 इ᳓न्द्रः सो᳓मं पिबतु क्षे᳓मो अस्त्वग्निः᳓ प्र᳓ स्तौतु वि᳓ मृ᳓धो नुदस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/27_vi_mimIShva.md">
-<details open><summary><h6>२७ वि मिमीष्व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/27_vi_mimIShva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3216,8 +3216,8 @@ Prepare the Milky One who teems with fatness: she is the Gods' never-reluctant m
 अभीषा᳓ड् विश्वाषा᳓डग्निः᳓ सप᳓त्नान्हन्तु ये᳓ म᳓म ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/28_samiddho_agniH.md">
-<details open><summary><h6>२८ समिद्धो अग्निः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/28_samiddho_agniH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3304,8 +3304,8 @@ Both kindling and inflamed, adored with butter and enhanced thereby. May conquer
 क्रव्या᳓दाग्नि᳓ना वयं᳓ सप᳓त्नान्प्र᳓ दहामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/29_hantvenAnpra_dahatvariryo.md">
-<details open><summary><h6>२९ हन्त्वेनान्प्र दहत्वरिर्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/29_hantvenAnpra_dahatvariryo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3418,8 +3418,8 @@ Let him smite down in death and burn the foeman who attacketh me. Our adversarie
 अ᳓धा सप᳓त्नान्मामका᳓नग्ने᳓स्ते᳓जोभिरा᳓दिषि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/30_avAchInAnava_jahIndra.md">
-<details open><summary><h6>३० अवाचीनानव जहीन्द्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/30_avAchInAnava_jahIndra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3533,8 +3533,8 @@ Beat them down, Indra, with thy bolt, beat them down, mighty with thine arm. I t
 इ᳓न्द्राग्नी मि᳓त्रावरुणाव᳓धरे पद्यन्ताम᳓प्रतिमन्यूयमानाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/31_agne_sapatnAnadharAnpAdayAsmadvyathayA.md">
-<details open><summary><h6>३१ अग्ने सपत्नानधरान्पादयास्मद्व्यथया ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/31_agne_sapatnAnadharAnpAdayAsmadvyathayA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3650,8 +3650,8 @@ Cast down our foes beneath our feet, O Agni. Brihaspati, oppress our rebel kinsm
 अ᳓वैनान᳓श्मना जहि ते᳓ यन्त्वधमं᳓ त᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/32_udyaMstvaM_deva.md">
-<details open><summary><h6>३२ उद्यंस्त्वं देव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/32_udyaMstvaM_deva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3737,8 +3737,8 @@ Ascending up on high, O God. O Surya, drive my foes away. Yea, beat them backwar
 घृते᳓नार्क᳓मभ्य᳙र्चन्ति वत्सं᳓ ब्र᳓ह्म स᳓न्तं ब्र᳓ह्मणा वर्धयन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/33_vatso_virAjo.md">
-<details open><summary><h6>३३ वत्सो विराजो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/33_vatso_virAjo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3863,8 +3863,8 @@ Calf of Viraj, the Bull of prayers and worship, whitebacked, he hath gone up to 
 प्रजां᳓ च रो᳓हामृ᳓तं च रोह रो᳓हितेन तन्वं᳙ सं᳓ स्पृशस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/34_divaM_cha.md">
-<details open><summary><h6>३४ दिवं च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/34_divaM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3962,8 +3962,8 @@ Rise up to earth, rise up to heaven above it; rise up to opulence, rise up to ki
 तै᳓ष्टे रो᳓हितः संविदानो᳓ राष्ट्रं᳓ दधातु सुमनस्य᳓मानः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/35_ye_devA.md">
-<details open><summary><h6>३५ ये देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/35_ye_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4076,8 +4076,8 @@ With all the Gods who circle round the Sun, upholding royal sway, With all of th
 तिरः᳓ समुद्र᳓म᳓ति रोचसेऽर्णव᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/36_uttvA_yajnA.md">
-<details open><summary><h6>३६ उत्त्वा यज्ञा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/36_uttvA_yajnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4164,8 +4164,8 @@ Cleansed by prayer, sacrifices bear thee upward: bay coursers, ever travelling, 
 सह᳓स्रं य᳓स्य ज᳓निमानि सप्त᳓ च वोचे᳓यं ते ना᳓भिं भु᳓वनस्या᳓धि मज्म᳓नि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/37_rohite_dyAvApRthivI.md">
-<details open><summary><h6>३७ रोहिते द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/37_rohite_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4290,8 +4290,8 @@ Rohita, conqueror of cows and riches and gathered spoil, is heaven's and earth's
 यशाः᳓ पृथिव्या᳓ अ᳓दित्या उप᳓स्थेऽहं᳓ भूयासं सविते᳓व चा᳓रुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/38_yashA_yAsi.md">
-<details open><summary><h6>३८ यशा यासि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/38_yashA_yAsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4412,8 +4412,8 @@ A glorious sight to beasts and men, thou goest glorious to the regions and mid-r
 इतः᳓ पश्यन्ति रोचनं᳓ दिवि᳓ सू᳓र्यं विपश्चि᳓तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/39_amutra_sanniha.md">
-<details open><summary><h6>३९ अमुत्र सन्निह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/39_amutra_sanniha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4525,8 +4525,8 @@ Thou, yonder, knowest all things here, when here thou knowest what is there. Fro
 समान᳓मग्नि᳓मिन्धते तं᳓ विदुः कव᳓यः प᳓रे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/40_devo_devAnmarchayasyantashcharasyarNave.md">
-<details open><summary><h6>४० देवो देवान्मर्चयस्यन्तश्चरस्यर्णवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/40_devo_devAnmarchayasyantashcharasyarNave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4639,8 +4639,8 @@ A God, thou injurest the Gods: thou movest in the ocean's depth. Men kindle comm
 सा᳓ कद्री᳓ची कं᳓ स्विद᳓र्धं प᳓रागात्क्व᳙ स्वित्सूते नहि᳓ यूथे᳓ अस्मि᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/17_avaH_pareNa.md">
-<details open><summary><h6>४१ अवः परेण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/17_avaH_pareNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -5160,8 +5160,8 @@ Unter dem höheren Raum [Himmel] über diesem niederen [der Erde], am Fusse das 
 सह᳓स्राक्षरा भु᳓वनस्य पङ्क्ति᳓स्त᳓स्याः समुद्रा᳓ अ᳓धि वि᳓ क्षरन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/42_ekapadI_dvipadI.md">
-<details open><summary><h6>४२ एकपदी द्विपदी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/42_ekapadI_dvipadI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5277,8 +5277,8 @@ She hath become one-footed or two-footed, four-footed, or eight-footed or nine-f
 उ᳓त्त्वा यज्ञा᳓ ब्र᳓ह्मपूता वहन्त्यध्वग᳓तो ह᳓रयस्त्वा वहन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/43_ArohandyAmamRtaH_prAva.md">
-<details open><summary><h6>४३ आरोहन्द्याममृतः प्राव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/43_ArohandyAmamRtaH_prAva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5364,8 +5364,8 @@ Rising to heaven, immortal, hear my calling. Cleansed by prayer, sacrifices bear
 य᳓त्ते सध᳓स्थं परमे᳓ व्यो᳙मन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/44_veda_tatte.md">
-<details open><summary><h6>४४ वेद तत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/44_veda_tatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5456,8 +5456,8 @@ This, O Immortal One, I know of thee, thy progress to the sky thy dwelling-place
 सू᳓र्यो भूत᳓स्यै᳓कं च᳓क्षुरा᳓ रुरोह दि᳓वं मही᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/45_sUryo_dyAm.md">
-<details open><summary><h6>४५ सूर्यो द्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/45_sUryo_dyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5544,8 +5544,8 @@ Beyond the sky, beyond the Earth looks Surya, and beyond the floods. The single 
 त᳓त्रैता᳓वग्नी᳓ आ᳓धत्त हिमं᳓ घ्रंसं᳓ च रो᳓हितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/46_urvIrAsanparidhayo_vedirbhUmirakalpata.md">
-<details open><summary><h6>४६ उर्वीरासन्परिधयो वेदिर्भूमिरकल्पत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/46_urvIrAsanparidhayo_vedirbhUmirakalpata.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5629,8 +5629,8 @@ The earth was made his altar, and the wide expanses were the fence. There Rohita
 वर्षा᳓ज्यावग्नी᳓ ईजाते रो᳓हितस्य स्वर्वि᳓दः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/47_himaM_ghraMsam.md">
-<details open><summary><h6>४७ हिमं घ्रंसम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/47_himaM_ghraMsam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5713,8 +5713,8 @@ He stablished heat and cold, he made the mountains sacrificial posts. Then both 
 त᳓स्माद्घ्रंस᳓स्त᳓स्माद्धिम᳓स्त᳓स्माद्यज्ञो᳙जायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/48_svarvido_rohitasya.md">
-<details open><summary><h6>४८ स्वर्विदो रोहितस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/48_svarvido_rohitasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5824,8 +5824,8 @@ Rohita's Agni-his who found heaven's light-is kindled with the prayer. From him 
 ब्र᳓ह्मेद्धावग्नी᳓ ईजाते रो᳓हितस्य स्वर्वि᳓दः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/49_brahmaNAgnI_vAvRdhAnau.md">
-<details open><summary><h6>४९ ब्रह्मणाग्नी वावृधानौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/49_brahmaNAgnI_vAvRdhAnau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5930,8 +5930,8 @@ Both Agins-Rohita's who found the light of heaven--made strong by prayer, Waxing
 ब्र᳓ह्मेद्धावग्नी᳓ ईजाते रो᳓हितस्य स्वर्वि᳓दः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/50_satye_anyaH.md">
-<details open><summary><h6>५० सत्ये अन्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/50_satye_anyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6013,8 +6013,8 @@ One is deposited in Truth, one kindled in the waters: both Agnis of Rohita who f
 ब्र᳓ह्मेद्धावग्नी᳓ ईजाते रो᳓हितस्य स्वर्वि᳓दः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/51_yaM_vAtaH.md">
-<details open><summary><h6>५१ यं वातः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/51_yaM_vAtaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6120,8 +6120,8 @@ That decked by Wind, and that prepared by Indra Brahman- aspati, Agnis of Rohita
 घ्रंसं᳓ त᳓दग्निं᳓ कृत्वा᳓ चका᳓र वि᳓श्वमात्मन्व᳓द्वर्षे᳓णा᳓ज्येन रो᳓हितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/52_vediM_bhUmim.md">
-<details open><summary><h6>५२ वेदिं भूमिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/52_vediM_bhUmim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6206,8 +6206,8 @@ Rohita made the earth to be his altar, heaven his Dakshina. Then heat he took fo
 त᳓त्रैता᳓न्प᳓र्वतानग्नि᳓र्गीर्भि᳓रूर्ध्वाँ᳓ अकल्पयत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/53_varShamAjyaM_ghraMso.md">
-<details open><summary><h6>५३ वर्षमाज्यं घ्रंसो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/53_varShamAjyaM_ghraMso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6321,8 +6321,8 @@ The earth became an altar, heat was Agni, and the butter rain. There Agni made, 
 त्व᳓यीदं᳓ स᳓र्वं जायतां य᳓द्भूतं᳓ य᳓च्च भाव्य᳙म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/54_gIrbhirUrdhvAnkalpayitvA_rohito.md">
-<details open><summary><h6>५४ गीर्भिरूर्ध्वान्कल्पयित्वा रोहितो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/54_gIrbhirUrdhvAnkalpayitvA_rohito.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6435,8 +6435,8 @@ Then, having made the hills stand up, Rohita spake to Earth, and said: In thee l
 त᳓स्माद्ध जज्ञ इदं᳓ स᳓र्वं य᳓त्किं᳓ चेदं᳓ विरो᳓चते रो᳓हितेन ऋ᳓षिणा᳓भृतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/55_sa_yajnaH.md">
-<details open><summary><h6>५५ स यज्ञः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/55_sa_yajnaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6563,8 +6563,8 @@ This sacrifice, the first of all, the past, the present, had its birth. From tha
 त᳓स्य वृश्चामि ते मू᳓लं न᳓ च्छायां᳓ करवो᳓ऽपरम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/56_yashcha_gAm.md">
-<details open><summary><h6>५६ यश्च गाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/56_yashcha_gAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6665,8 +6665,8 @@ If thou should kick a cow, or by indecent act offend the Sun, Thy root I sever; 
 त᳓स्य वृश्चामि ते मू᳓लं न᳓ च्छायां᳓ करवो᳓ऽपरम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/57_yo_mAbhichChAyamatyeShi.md">
-<details open><summary><h6>५७ यो माभिच्छायमत्येषि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/57_yo_mAbhichChAyamatyeShi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6755,8 +6755,8 @@ Thou who, between the fire and me, passest across the line of shade. Thy root I 
 दुःष्व᳓प्न्यं त᳓स्मिञ्छ᳓मलं दुरिता᳓नि च मृज्महे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/58_yo_adya.md">
-<details open><summary><h6>५८ यो अद्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/58_yo_adya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6871,8 +6871,8 @@ Whoe'er he be who, Surya, God! comes between thee and me to-day, On him we wipe 
 मा᳓न्त᳓ स्थुर् नो अ᳓रातयः
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/057/01_mA_pra.md">
-<details open><summary><h6>५९ मा प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/057/01_mA_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -7210,8 +7210,8 @@ Lass, Indra, nicht vom rechten Pfad, vom Somaopfer weichen uns; Nicht seien Bös
 त᳓मा᳓हुतमशीमहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/057/02_yo_yajnasya.md">
-<details open><summary><h6>६० यो यज्ञस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/057/02_yo_yajnasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः

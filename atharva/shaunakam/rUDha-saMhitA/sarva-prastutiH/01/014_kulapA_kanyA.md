@@ -2,8 +2,8 @@
 title = "०१४ कुलपा कन्या"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/_index.md">
-<details open><summary><h2>०१४ कुलपा कन्या ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 14. Imprecation of spinsterhood on a woman.
@@ -45,8 +45,8 @@ A woman's incantation against a rival
 महा᳓बुध्न इव प᳓र्वतो ज्यो᳓क्पितृ᳓ष्वास्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/01_bhagamasyA_varcha.md">
-<details open><summary><h6>०१ भगमस्या वर्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/01_bhagamasyA_varcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -141,8 +141,8 @@ As from the tree a wreath, have I assumed her fortune and her fame: Among her ki
 सा᳓ मातु᳓र्बध्यतां गृहे᳓ ऽथो भ्रा᳓तुर᳓थो पितुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/02_eShA_te.md">
-<details open><summary><h6>०२ एषा ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/02_eShA_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -264,8 +264,8 @@ King Yama, let this maiden be surrendered as a wife to thee: Bound let her be me
 ज्यो᳓क्पितृ᳓ष्वासाता आ᳓ शीर्ष्णः᳓ समो᳓प्यात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/03_eShA_te.md">
-<details open><summary><h6>०३ एषा ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/03_eShA_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -362,8 +362,8 @@ Queen of thy race is she, O King: to thee do we deliver her. Long with her kinsf
 अन्तःकोश᳓मिव जाम᳓यो᳓ ऽपि नह्यामि ते भ᳓गम्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/04_asitasya_te.md">
-<details open><summary><h6>०४ असितस्य ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/04_asitasya_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "१४२ अन्नसमृद्धिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/_index.md">
-<details open><summary><h2>१४२ अन्नसमृद्धिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 142. For increase of barley.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 463; Zimmer, p. 237; Grill, 66, 177; Griffith, i. 324; Bl
 मृणीहि᳓ वि᳓श्वा पा᳓त्राणि मा᳓ त्वा दिव्या᳓श᳓निर्वधीत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/01_uchChrayasva_bahurbhava.md">
-<details open><summary><h6>०१ उच्छ्रयस्व बहुर्भव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/01_uchChrayasva_bahurbhava.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -159,8 +159,8 @@ Spring high, O Barley, and become much through thine own magnificence: Burst all
 त᳓दु᳓च्छ्रयस्व द्यौ᳓रिव समुद्र᳓ इवैध्य᳓क्षितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/02_AshRNvantaM_yavam.md">
-<details open><summary><h6>०२ आशृण्वन्तं यवम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/02_AshRNvantaM_yavam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -242,8 +242,8 @@ As we invite and call to thee, Barley, a God who heareth us, Raise thyself up li
 पृण᳓न्तो अ᳓क्षिताः सन्त्वत्ता᳓रः सन्त्व᳓क्षिताः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/03_axitAsta_upasado-xitAH.md">
-<details open><summary><h6>०३ अक्षितास्त उपसदोऽक्षिताः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/03_axitAsta_upasado-xitAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

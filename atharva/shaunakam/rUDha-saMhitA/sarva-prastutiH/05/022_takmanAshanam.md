@@ -2,8 +2,8 @@
 title = "०२२ तक्मनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/_index.md">
-<details open><summary><h2>०२२ तक्मनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 22. Against fever (takmán).
@@ -45,8 +45,8 @@ A charm against fever
 वे᳓दिर्बर्हिः᳓ समि᳓धः शो᳓शुचाना अ᳓प द्वे᳓षांस्यमुया᳓ भवन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/01_agnistakmAnamapa_bAdhatAmitaH.md">
-<details open><summary><h6>०१ अग्निस्तक्मानमप बाधतामितः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/01_agnistakmAnamapa_bAdhatAmitaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -169,8 +169,8 @@ Hence, filled with holy strength let Agni, Soma, and Varuna, the Press-stone, an
 अ᳓धा हि᳓ तक्मन्नरसो᳓ हि᳓ भूया᳓ अ᳓धा न्य᳙ङ्ङधरा᳓ङ् वा प᳓रेहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/02_ayaM_yo.md">
-<details open><summary><h6>०२ अयं यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/02_ayaM_yo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -262,8 +262,8 @@ And thou thyself who makest all men yellow, consuming them with burning heat lik
 तक्मा᳓नं विश्वधावीर्याधरा᳓ञ्चं प᳓रा सुवा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/03_yaH_paruShaH.md">
-<details open><summary><h6>०३ यः परुषः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/03_yaH_paruShaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -375,8 +375,8 @@ Endowed with universal power! send Fever down-ward, far away, The spotty, like r
 शकम्भर᳓स्य मुष्टिहा᳓ पु᳓नरेतु महावृषा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/04_adharAnchaM_pra.md">
-<details open><summary><h6>०४ अधराञ्चं प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/04_adharAnchaM_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -485,8 +485,8 @@ When I have paid obeisance to Fever I send him downward forth. So let Sakambhara
 या᳓वज्जात᳓स्तक्मंस्ता᳓वानसि ब᳓ल्हिकेषु न्योचरः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/05_oko_asya.md">
-<details open><summary><h6>०५ ओको अस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/05_oko_asya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -604,8 +604,8 @@ His mansions are the Mujavans, and the Mahavrishas his home, Thou, Fever, ever s
 दासीं᳓ निष्ट᳓क्वरीमिच्छ तां᳓ व᳓ज्रेण स᳓मर्पय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/06_takmanvyAla_vi.md">
-<details open><summary><h6>०६ तक्मन्व्याल वि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/06_takmanvyAla_vi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -696,8 +696,8 @@ Fever, snake, limbless one, speak out! Keep thyself far away fi om us. Seek thou
 शूद्रा᳓मिच्छ प्रपर्व्यं᳙ तां᳓ तक्मन्वी᳓व धूनुहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/07_takmanmUjavato_gachCha.md">
-<details open><summary><h6>०७ तक्मन्मूजवतो गच्छ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/07_takmanmUjavato_gachCha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -781,8 +781,8 @@ Go, Fever, to the Mujavans, or, farther, to the Bahlikas. Seek a lascivious Sara
 प्रै᳓ता᳓नि तक्म᳓ने ब्रूमो अन्यक्षेत्रा᳓णि वा᳓ इमा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/08_mahAvRShAnmUjavato_bandhvaddhi.md">
-<details open><summary><h6>०८ महावृषान्मूजवतो बन्ध्वद्धि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/08_mahAvRShAnmUjavato_bandhvaddhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -895,8 +895,8 @@ Go hence and eat thy kinsmen the Mahavrishas and Mujavans. These or those foreig
 अ᳓भूदु प्रा᳓र्थस्तक्मा᳓ स᳓ गमिष्यति ब᳓ल्हिकान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/09_anyaxetre_na.md">
-<details open><summary><h6>०९ अन्यक्षेत्रे न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/09_anyaxetre_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -984,8 +984,8 @@ In a strange land thou joyest not; subdued, thou wilt be kind to us. Fever is ea
 भीमा᳓स्ते तक्मन्हेत᳓यस्ता᳓भिः स्म प᳓रि वृङ्ग्धि नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/10_yattvaM_shIto-tho.md">
-<details open><summary><h6>१० यत्त्वं शीतोऽथो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/10_yattvaM_shIto-tho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1112,8 +1112,8 @@ Since thou now cold, now burning hot, with cough besides, hast made us shake, Te
 मा᳓ स्मा᳓तोऽर्वा᳓ङैः᳓ पु᳓नस्त᳓त्त्वा तक्मन्नु᳓प ब्रुवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/11_mA_smaitAntsakhInkuruthA.md">
-<details open><summary><h6>११ मा स्मैतान्त्सखीन्कुरुथा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/11_mA_smaitAntsakhInkuruthA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1208,8 +1208,8 @@ Take none of these to be thy friends, Cough, or Consumption or Decline: Never co
 पाप्मा᳓ भ्रा᳓तृव्येण सह᳓ ग᳓च्छामु᳓म᳓रणं ज᳓नम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/12_takmanbhrAtrA_balAsena.md">
-<details open><summary><h6>१२ तक्मन्भ्रात्रा बलासेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/12_takmanbhrAtrA_balAsena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1299,8 +1299,8 @@ Go, Fever, with Consumption, thy brother, and with thy sister, Cough. And with t
 तक्मा᳓नं शीतं᳓ रूरं᳓ ग्रै᳓ष्मं नाशय वा᳓र्षिकम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/13_tRtIyakaM_vitRtIyam.md">
-<details open><summary><h6>१३ तृतीयकं वितृतीयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/13_tRtIyakaM_vitRtIyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1385,8 +1385,8 @@ Chase Fever whether cold or hot, brought by the summer or the rains, Tertian, in
 प्रैष्य᳓न् ज᳓नमिव शेवधिं᳓ तक्मा᳓नं प᳓रि दद्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/14_gandhAribhyo_mUjavadbhyo-ngebhyo.md">
-<details open><summary><h6>१४ गन्धारिभ्यो मूजवद्भ्योऽङ्गेभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/022_takmanAshanam/14_gandhAribhyo_mUjavadbhyo-ngebhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

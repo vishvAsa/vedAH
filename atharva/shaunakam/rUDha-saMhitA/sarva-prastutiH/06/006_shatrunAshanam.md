@@ -2,8 +2,8 @@
 title = "००६ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/_index.md">
-<details open><summary><h2>००६ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 6. Against enemies.
@@ -45,8 +45,8 @@ A prayer to Brahmanaspati for protection from wicked men
 स᳓र्वं तं᳓ रन्धयासि मे य᳓जमानाय सुन्वते᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/01_yosmAnbrahmaNaspate-devo_abhimanyate.md">
-<details open><summary><h6>०१ योस्मान्ब्रह्मणस्पतेऽदेवो अभिमन्यते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/01_yosmAnbrahmaNaspate-devo_abhimanyate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -127,8 +127,8 @@ The godless man whoever plots against us, Brahmanaspati, Thou shalt give up as p
 व᳓ज्रेणास्य मु᳓खे जहि स᳓ सं᳓पिष्टो अ᳓पायति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/02_yo_naH.md">
-<details open><summary><h6>०२ यो नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/02_yo_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -244,8 +244,8 @@ If, Soma, any spiteful man hath aimed at us whose thoughts are kind, Smite with 
 अ᳓प त᳓स्य ब᳓लं तिर मही᳓व द्यौ᳓र्वधत्म᳓ना ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/03_yo_naH.md">
-<details open><summary><h6>०३ यो नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/03_yo_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०८३ पाशमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/_index.md">
-<details open><summary><h2>०८३ पाशमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 83 (88). For release from Varuṇa's fetters.
@@ -45,8 +45,8 @@ A prayer for deliverance from sin and other evils
 त᳓तो धृत᳓व्रतो रा᳓जा स᳓र्वा धा᳓मानि मुञ्चतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/01_apsu_te.md">
-<details open><summary><h6>०१ अप्सु ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/01_apsu_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -171,8 +171,8 @@ Stablished amid the waters is, King Varuna, thy golden home. Thence let the Sovr
 य᳓दा᳓पो अघ्न्या᳓ इ᳓ति व᳓रुणे᳓ति य᳓दूचिम᳓ त᳓तो वरुण मुञ्च नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/02_dhAmnodhAmno_rAjannito.md">
-<details open><summary><h6>०२ धाम्नोधाम्नो राजन्नितो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/02_dhAmnodhAmno_rAjannito.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -286,8 +286,8 @@ From whatever oath by the waters, by the kine, by Varuna, we have sworn, From th
 अ᳓नागसो अ᳓दितये सियाम
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/024/15_uduttamaM_varuNa.md">
-<details open><summary><h6>०३ उदुत्तमं वरुण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/024/15_uduttamaM_varuNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -916,8 +916,8 @@ O Varuna, lös' ab von uns die Stricke, den untersten, den mittelsten und höchs
 दुःष्व᳓प्न्यं दुरितं᳓ निः᳓ ष्वास्म᳓द᳓थ गच्छेम सुकृत᳓स्य लोक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/04_prAsmatpAshAnvaruNa_muncha.md">
-<details open><summary><h6>०४ प्रास्मत्पाशान्वरुण मुञ्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/04_prAsmatpAshAnvaruNa_muncha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "००८ यक्ष्मनिवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/_index.md">
-<details open><summary><h2>००८ यक्ष्मनिवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 8. Against various diseases.
@@ -46,8 +46,8 @@ A charm for the cure of various diseases connected with Consumption
 स᳓र्वं शीर्षण्यं᳙ ते रो᳓गं बहि᳓र्नि᳓र्मन्त्रयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/01_shIrShaktiM_shIrShAmayam.md">
-<details open><summary><h6>०१ शीर्षक्तिं शीर्षामयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/01_shIrShaktiM_shIrShAmayam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -154,8 +154,8 @@ Each pain and ache that racks the head, earache, and erysipelas,. All malady tha
 स᳓र्वं शीर्षर्ण्यं᳙ ते रो᳓गं बहि᳓र्नि᳓र्मन्त्रयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/02_karNAbhyAM_te.md">
-<details open><summary><h6>०२ कर्णाभ्यां ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/02_karNAbhyAM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -238,8 +238,8 @@ From both thine ears, from parts thereof, thine earache, and the throbbing pain,
 स᳓र्वं शीर्षर्ण्यं᳙ ते रो᳓गं बहि᳓र्नि᳓र्मन्त्रयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/03_yasya_hetoH.md">
-<details open><summary><h6>०३ यस्य हेतोः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/03_yasya_hetoH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -349,8 +349,8 @@ So that Consumption may depart forth from thine ears and from. thy mouth, All ma
 स᳓र्वं शीर्षर्ण्यं᳙ ते रो᳓गं बहि᳓र्नि᳓र्मन्त्रयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/04_yaH_kRNoti.md">
-<details open><summary><h6>०४ यः कृणोति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/04_yaH_kRNoti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -461,8 +461,8 @@ The malady that makes one deaf, the malady that makes one blind, All malady that
 स᳓र्वं शीर्षर्ण्यं᳙ ते रो᳓गं बहि᳓र्नि᳓र्मन्त्रयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/05_angabhedamangajvaraM_vishvAngyam.md">
-<details open><summary><h6>०५ अङ्गभेदमङ्गज्वरं विश्वाङ्ग्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/05_angabhedamangajvaraM_vishvAngyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -544,8 +544,8 @@ The throbbing pain in all thy limbs that rends thy frame with fever-throes, All 
 तक्मा᳓नं विश्व᳓शारदं बहि᳓र्नि᳓र्मन्त्रयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/06_yasya_bhImaH.md">
-<details open><summary><h6>०६ यस्य भीमः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/06_yasya_bhImaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -625,8 +625,8 @@ The malady whose awful look makes a man quiver with alarm, Fever whom every Autu
 य᳓क्ष्मं ते अन्त᳓र᳓ङ्गेभ्यो बहि᳓र्नि᳓र्मन्त्रयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/07_ya_UrU.md">
-<details open><summary><h6>०७ य ऊरू ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/07_ya_UrU.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -709,8 +709,8 @@ Disease that creeps about the thighs and, after, reaches both the groins, Consum
 हृदो᳓ बला᳓सम᳓ङ्गेभ्यो बहि᳓र्नि᳓र्मन्त्रयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/08_yadi_kAmAdapakAmAddhRdayAjjAyate.md">
-<details open><summary><h6>०८ यदि कामादपकामाद्धृदयाज्जायते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/08_yadi_kAmAdapakAmAddhRdayAjjAyate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -790,8 +790,8 @@ If the disease originates from love, from hatred, from the heart, Forth from the
 यक्ष्मोधा᳓मन्त᳓रात्म᳓नो बहि᳓र्नि᳓र्मन्त्रयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/09_harimANaM_te.md">
-<details open><summary><h6>०९ हरिमाणं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/09_harimANaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -876,8 +876,8 @@ The yellow Jaundice from thy limbs, and Colic from the parts within, And Phthisi
 य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓रवोचमहं᳓ त्व᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/10_Aso_balAso.md">
-<details open><summary><h6>१० आसो बलासो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/10_Aso_balAso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -958,8 +958,8 @@ Let wasting malady turn to dust, become the water of disease. I have evoked the 
 य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓रवोचमहं᳓ त्व᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/11_bahirbilaM_nirdravatu.md">
-<details open><summary><h6>११ बहिर्बिलं निर्द्रवतु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/11_bahirbilaM_nirdravatu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1074,8 +1074,8 @@ Forth from the hollow let it run, and rumbling sounds from thine inside. I have 
 य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓रवोचमहं᳓ त्व᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/12_udarAtte_klomno.md">
-<details open><summary><h6>१२ उदरात्ते क्लोम्नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/12_udarAtte_klomno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1159,8 +1159,8 @@ Forth from thy belly and thy lungs, forth from thy navel and thy heart. I have e
 अ᳓हिंसन्तीरनामया᳓ नि᳓र्द्रवन्तु बहि᳓र्बि᳓लम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/13_yAH_sImAnam.md">
-<details open><summary><h6>१३ याः सीमानम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/13_yAH_sImAnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1271,8 +1271,8 @@ The penetrating stabs of pain which rend asunder crown and head, Let them depart
 अ᳓हिंसन्तीरनामया᳓ नि᳓र्द्रवन्तु बहि᳓र्बि᳓लम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/14_yA_hRdayamuparShantyanutanvanti.md">
-<details open><summary><h6>१४ या हृदयमुपर्षन्त्यनुतन्वन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/14_yA_hRdayamuparShantyanutanvanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1378,8 +1378,8 @@ The pangs that stab the heart and reach the breast-bone and connected parts, Let
 अ᳓हिंसन्तीरनामया᳓ नि᳓र्द्रवन्तु बहि᳓र्बि᳓लम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/15_yAH_pArshve.md">
-<details open><summary><h6>१५ याः पार्श्वे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/15_yAH_pArshve.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1483,8 +1483,8 @@ The stabs that penetrate the sides and pierce their way along the ribs, Let them
 अ᳓हिंसन्तीरनामया᳓ नि᳓र्द्रवन्तु बहि᳓र्बि᳓लम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/16_yAstirashchIH_uparShantyarShaNIrvaxaNAsu.md">
-<details open><summary><h6>१६ यास्तिरश्चीः उपर्षन्त्यर्षणीर्वक्षणासु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/16_yAstirashchIH_uparShantyarShaNIrvaxaNAsu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1590,8 +1590,8 @@ The penetrating pangs that pierce thy stomach as they shoot across, Let them dep
 अ᳓हिंसन्तीरनामया᳓ नि᳓र्द्रवन्तु बहि᳓र्बि᳓लम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/17_yA_gudA.md">
-<details open><summary><h6>१७ या गुदा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/17_yA_gudA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1701,8 +1701,8 @@ The pains that through the bowels creep, disordering the inward parts, Let them 
 अ᳓हिंसन्तीरनामया᳓ नि᳓र्द्रवन्तु बहि᳓र्बि᳓लम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/18_yA_majjno.md">
-<details open><summary><h6>१८ या मज्ज्ञो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/18_yA_majjno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1812,8 +1812,8 @@ The pains that suck the marrow out, and rend and tear the bones apart, May they 
 य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓रवोचमहं᳓ त्व᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/19_ye_angAni.md">
-<details open><summary><h6>१९ ये अङ्गानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/19_ye_angAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1923,8 +1923,8 @@ Consumptions with their Colic pains which make thy limbs insensible I have evoke
 य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓रवोचमहं᳓ त्व᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/20_visalpasya_vidradhasya.md">
-<details open><summary><h6>२० विसल्पस्य विद्रधस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/20_visalpasya_vidradhasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2032,8 +2032,8 @@ Of piercing pain, of abscesses, rheumatic ache, ophthalmia-- I have evoked the p
 अ᳓नूकादर्षणी᳓रुष्णि᳓हाभ्यः शीर्ष्णो᳓ रो᳓गमनीनशम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/21_pAdAbhyAM_te.md">
-<details open><summary><h6>२१ पादाभ्यां ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/21_pAdAbhyAM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2117,8 +2117,8 @@ I have dispelled the piercing pains from feet, knees, hips, and hinder parts, An
 उद्य᳓न्नादित्य रश्मि᳓भिः शीर्ष्णो᳓ रो᳓गमनीनशोऽङ्गभेद᳓मशीशमः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/22_saM_te.md">
-<details open><summary><h6>२२ सं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/22_saM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

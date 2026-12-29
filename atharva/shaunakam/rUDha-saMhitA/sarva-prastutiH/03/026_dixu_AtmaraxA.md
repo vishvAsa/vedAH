@@ -2,8 +2,8 @@
 title = "०२६ दिक्षु आत्मरक्षा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/_index.md">
-<details open><summary><h2>०२६ दिक्षु आत्मरक्षा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 26. Homage to the gods of the quarters etc. ⌊snake charms?⌋.
@@ -41,8 +41,8 @@ A charm to win the favour of all serpents
 ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/01_yesyAM_stha.md">
-<details open><summary><h6>०१ येस्यां स्थ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/01_yesyAM_stha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -184,8 +184,8 @@ Ye Gods who dwell within this eastward region, entitled Weapons, Agni forms your
 ते᳓ नो मृडत ते᳓ नो᳓ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/02_yesyAM_stha.md">
-<details open><summary><h6>०२ येस्यां स्थ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/02_yesyAM_stha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -319,8 +319,8 @@ Ye Gods who dwell within this southward region, entitled Eager, Kama forms your 
 ते᳓ नो मृडत ते᳓ नो᳓ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/03_yesyAM_stha.md">
-<details open><summary><h6>०३ येस्यां स्थ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/03_yesyAM_stha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -454,8 +454,8 @@ Ye Gods who dwell within this westward region, whose name is Radiant, Water form
 ते᳓ नो मृडत ते᳓ नो᳓ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/04_yesyAM_sthodIchyAm.md">
-<details open><summary><h6>०४ येस्यां स्थोदीच्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/04_yesyAM_sthodIchyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -550,8 +550,8 @@ Ye Gods who dwell within this northward region, whose name is Piercers, Vata for
 ते᳓ नो मृडत ते᳓ नो᳓ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/05_yesyAM_stha.md">
-<details open><summary><h6>०५ येस्यां स्थ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/05_yesyAM_stha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -648,8 +648,8 @@ Ye Gods whose home is in this firm-set region--Nilimpas is your name--Plants are
 ते᳓ नो मृडत ते᳓ नो᳓ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/06_yesyAM_sthordhvAyAm.md">
-<details open><summary><h6>०६ येस्यां स्थोर्ध्वायाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/06_yesyAM_sthordhvAyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०१० पाशमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/_index.md">
-<details open><summary><h2>०१० पाशमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. For release from evils, and for welfare.
@@ -45,8 +45,8 @@ Absolution and benediction
 अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/01_xetriyAttvA_nirRtyA.md">
-<details open><summary><h6>०१ क्षेत्रियात्त्वा निरृत्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/01_xetriyAttvA_nirRtyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -167,8 +167,8 @@ From family sickness, kinsmen's curse, Destruction, from Druh, from Varuna's noo
 अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/02_shaM_te.md">
-<details open><summary><h6>०२ शं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/02_shaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -290,8 +290,8 @@ Gracious to thee be Agni with the Waters, let Soma with the Plants be kind and b
 अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/03_shaM_te.md">
-<details open><summary><h6>०३ शं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/03_shaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -396,8 +396,8 @@ May kind Wind strengthen thee in air's mid-region, to thee may heaven's four qua
 अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/04_imA_yA.md">
-<details open><summary><h6>०४ इमा या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/04_imA_yA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -499,8 +499,8 @@ These Goddesses, four regions of the heavens, on whom the Sun looks kindly, wive
 अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/05_tAsu_tvAntarjarasyA.md">
-<details open><summary><h6>०५ तासु त्वान्तर्जरस्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/05_tAsu_tvAntarjarasyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -602,8 +602,8 @@ For long life, in the midst of these I set thee. Away pass Nirriti, away Consump
 अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/06_amukthA_yaxmAdduritAdavadyAddruhaH.md">
-<details open><summary><h6>०६ अमुक्था यक्ष्माद्दुरितादवद्याद्द्रुहः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/06_amukthA_yaxmAdduritAdavadyAddruhaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -709,8 +709,8 @@ Thou hast been freed from Phthisis and from trouble, from shame, and from the sn
 अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/07_ahA_arAtimavidaH.md">
-<details open><summary><h6>०७ अहा अरातिमविदः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/07_ahA_arAtimavidaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -814,8 +814,8 @@ Joy hast thou found, and left ill-will behind thee: thou hast attained the happy
 अनाग᳓सं ब्र᳓ह्मणा त्वा कृणोमि शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/08_sUryamRtaM_tamaso.md">
-<details open><summary><h6>०८ सूर्यमृतं तमसो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/010_pAshamochanam/08_sUryamRtaM_tamaso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०१८ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/_index.md">
-<details open><summary><h2>०१८ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 18. For relief from demons and foes.
@@ -44,8 +44,8 @@ A charm against enemies, goblins, and other evil creatures
 भ्रातृव्यक्ष᳓यणमसि भ्रातृव्यचा᳓तनं मे दाः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/01_bhrAtRvyaxayaNamasi_bhrAtRvyachAtanam.md">
-<details open><summary><h6>०१ भ्रातृव्यक्षयणमसि भ्रातृव्यचातनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/01_bhrAtRvyaxayaNamasi_bhrAtRvyachAtanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -124,8 +124,8 @@ Destruction of the foe art thou, give me the scaring of my foes. All hail!
 सपत्नक्ष᳓यणमसि सपत्नचा᳓तनं मे दाः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/02_sapatnaxayaNamasi_sapatnachAtanam.md">
-<details open><summary><h6>०२ सपत्नक्षयणमसि सपत्नचातनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/02_sapatnaxayaNamasi_sapatnachAtanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -196,8 +196,8 @@ The rival's ruiner art thou, give me to drive my rivals off. All hail!
 अरायक्ष᳓यणमस्यरायचा᳓तनं मे दाः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/03_arAyaxayaNamasyarAyachAtanaM_me.md">
-<details open><summary><h6>०३ अरायक्षयणमस्यरायचातनं मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/03_arAyaxayaNamasyarAyachAtanaM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -269,8 +269,8 @@ Arayis' ruiner art thou, give me to drive Arayis off. All hail!
 पिशाचक्ष᳓यणमसि पिशाचचा᳓तनं मे दाः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/04_pishAchaxayaNamasi_pishAchachAtanam.md">
-<details open><summary><h6>०४ पिशाचक्षयणमसि पिशाचचातनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/04_pishAchaxayaNamasi_pishAchachAtanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -342,8 +342,8 @@ Pisa-chas' ruiner art thou, give me to drive Pisachas off. All hail!
 सदान्वाक्ष᳓यणमसि सदान्वाचा᳓तनं मे दाः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/05_sadAnvAxayaNamasi_sadAnvAchAtanam.md">
-<details open><summary><h6>०५ सदान्वाक्षयणमसि सदान्वाचातनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/05_sadAnvAxayaNamasi_sadAnvAchAtanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०३७ बलप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/_index.md">
-<details open><summary><h2>०३७ बलप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 37. With an amulet: for various blessings.
@@ -45,8 +45,8 @@ A charm to secure long life and dominion to a prince
 त्र᳓यस्त्रिंशद्या᳓नि च वीर्या᳙णि ता᳓न्यग्निः᳓ प्र᳓ ददातु मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/01_idaM_varcho.md">
-<details open><summary><h6>०१ इदं वर्चो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/01_idaM_varcho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -176,8 +176,8 @@ To me hath come this word given by Agni, fame, force and might, and strength, an
 इन्द्रिया᳓य त्वा क᳓र्मणे वीर्या᳙य प्र᳓ति गृह्णामि शत᳓शारदाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/02_varcha_A.md">
-<details open><summary><h6>०२ वर्च आ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/02_varcha_A.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -274,8 +274,8 @@ For mighty strength, for action, I receive thee, for manly power, to last a hund
 अभिभू᳓याय त्वा राष्ट्रभृ᳓त्याय प᳓र्यूहामि शत᳓शारदाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/03_Urje_tvA.md">
-<details open><summary><h6>०३ ऊर्जे त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/03_Urje_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -364,8 +364,8 @@ For conquering strength and energy and vigour I fasten thee for chieftainship, f
 धात्रे᳓ विधात्रे᳓ समृ᳓धे भूत᳓स्य प᳓तये यजे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/04_RtubhyaShTvArtavebhyo_mAdbhyaH.md">
-<details open><summary><h6>०४ ऋतुभ्यष्ट्वार्तवेभ्यो माद्भ्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/04_RtubhyaShTvArtavebhyo_mAdbhyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

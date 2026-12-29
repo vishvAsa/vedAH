@@ -2,8 +2,8 @@
 title = "०३८ यक्षमनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/_index.md">
-<details open><summary><h2>०३८ यक्षमनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 38. With gúggulu: against disease.
@@ -41,8 +41,8 @@ A protective charm
 यं᳓ भेषज᳓स्य गुल्गुलोः᳓ सुरभि᳓र्गन्धो᳓ अश्नुते᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/01_na_tam.md">
-<details open><summary><h6>०१ न तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/01_na_tam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ Never Consumption, never curse touches the man, Arundhati! Whom the delicious od
 य᳓द्गुल्गुलु᳓ सैन्धवं᳓ य᳓द्वा᳓प्य᳓सि समुद्रि᳓यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/02_viShvanchastasmAdyaxmA_mRgA.md">
-<details open><summary><h6>०२ विष्वञ्चस्तस्माद्यक्ष्मा मृगा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/02_viShvanchastasmAdyaxmA_mRgA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -253,8 +253,8 @@ Consumptions flee apart from it as from a wild beast fly the deer. If thou, O Bd
 उभ᳓योरग्रभं ना᳓मास्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/03_ubhayoragrabhaM_nAmAsmA.md">
-<details open><summary><h6>०३ उभयोरग्रभं नामास्मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/03_ubhayoragrabhaM_nAmAsmA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 उ॒भयो॑रग्रभं॒ नामा॒स्मा अ॑रि॒ष्टता॑तये ॥३॥

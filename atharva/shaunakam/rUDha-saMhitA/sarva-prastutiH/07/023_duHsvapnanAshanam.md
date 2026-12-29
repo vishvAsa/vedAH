@@ -2,8 +2,8 @@
 title = "०२३ दुःस्वप्ननाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/023_duHsvapnanAshanam/_index.md">
-<details open><summary><h2>०२३ दुःस्वप्ननाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/023_duHsvapnanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 23 (24). Against ill conditions and beings.
@@ -45,8 +45,8 @@ A charm to banish fiends and troubles
 दुर्णा᳓म्नीः स᳓र्वा दुर्वा᳓चस्ता᳓ अस्म᳓न्नाशयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/023_duHsvapnanAshanam/01_dauShvapnyaM_daurjIvityam.md">
-<details open><summary><h6>०१ दौष्वप्न्यं दौर्जीवित्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/023_duHsvapnanAshanam/01_dauShvapnyaM_daurjIvityam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

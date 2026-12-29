@@ -2,8 +2,8 @@
 title = "०६६ असुरक्षयणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/066_asuraxayaNam/_index.md">
-<details open><summary><h2>०६६ असुरक्षयणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/066_asuraxayaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 66. To Agni: for aid.
@@ -45,8 +45,8 @@ A hymn to Agni as the Sun
 तां᳓स्ते रन्धयामि ह᳓रसा जातवेदः सह᳓स्रऋष्टिः सप᳓त्नान्प्रमृण᳓न्पाहि व᳓ज्रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/066_asuraxayaNam/01_ayojAlA_asurA.md">
-<details open><summary><h6>०१ अयोजाला असुरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/066_asuraxayaNam/01_ayojAlA_asurA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

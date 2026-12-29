@@ -2,8 +2,8 @@
 title = "०२८ रक्षोघ्नम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/_index.md">
-<details open><summary><h2>०२८ रक्षोघ्नम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 28. Against sorcerers and witches.
@@ -45,8 +45,8 @@ A prayer to Agni for the destruction of evil spirits
 द᳓हन्न᳓प द्वयावि᳓नो यातुधा᳓नान्किमीदि᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/01_upa_prAgAddevo.md">
-<details open><summary><h6>०१ उप प्रागाद्देवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/01_upa_prAgAddevo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -129,8 +129,8 @@ God Agni hath come forth to us, fiend-slayer, chaser of disease, Burning the Yat
 प्रती᳓चीः कृष्णवर्तने सं᳓ दह यातुधान्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/02_prati_daha.md">
-<details open><summary><h6>०२ प्रति दह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/02_prati_daha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -211,8 +211,8 @@ Consume the Yatudhanas, God! meet the Kimidins with thy flame: Burn up the Yatud
 या᳓ र᳓सस्य ह᳓रणाय जात᳓मारेभे᳓ तोक᳓मत्तु सा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/03_yA_shashApa.md">
-<details open><summary><h6>०३ या शशाप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/03_yA_shashApa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -306,8 +306,8 @@ She who hath cursed us with a curse, or hath conceived a murderous sin; Or seize
 अ᳓धा मिथो᳓ विकेश्यो᳙ वि᳓ घ्नतां यातुधान्यो᳙ वि᳓ तृह्यन्तामराय्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/04_putramattu_yAtudhAnIH.md">
-<details open><summary><h6>०४ पुत्रमत्तु यातुधानीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/04_putramattu_yAtudhAnIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

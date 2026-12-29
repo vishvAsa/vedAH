@@ -2,8 +2,8 @@
 title = "०२७ पापमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/_index.md">
-<details open><summary><h2>०२७ पापमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 27. Praise and prayer to the Maruts.
@@ -45,8 +45,8 @@ A hymn to the Maruts
 आशू᳓निव सुय᳓मानह्व ऊत᳓ये ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/01_marutAM_manve.md">
-<details open><summary><h6>०१ मरुतां मन्वे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/01_marutAM_manve.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -172,8 +172,8 @@ I think upon the Maruts: may they bless me, may they assist me to this wealth in
 पुरो᳓ दधे मरु᳓तः पृ᳓श्निमातॄंस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/02_utsamaxitaM_vyachanti.md">
-<details open><summary><h6>०२ उत्समक्षितं व्यचन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/02_utsamaxitaM_vyachanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -295,8 +295,8 @@ Those who surround the never-failing fountain for ever, and bedew the plants wit
 शग्मा᳓ भवन्तु मरु᳓तो नः स्योना᳓स्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/03_payo_dhenUnAm.md">
-<details open><summary><h6>०३ पयो धेनूनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/03_payo_dhenUnAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -419,8 +419,8 @@ Bards, who invigorate the milk of milch-kine, the sap of growing plants, the spe
 ये᳓ अद्भि᳓री᳓शाना मरु᳓तश्च᳓रन्ति ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/04_apaH_samudrAddivamudvahanti.md">
-<details open><summary><h6>०४ अपः समुद्राद्दिवमुद्वहन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/04_apaH_samudrAddivamudvahanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -511,8 +511,8 @@ They who raised water from the sea to heaven and send it from the sky to earth i
 ये᳓ अद्भि᳓री᳓शाना मरु᳓तो वर्ष᳓यन्ति ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/05_ye_kIlAlena.md">
-<details open><summary><h6>०५ ये कीलालेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/05_ye_kIlAlena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -636,8 +636,8 @@ They who delight in nectar and in fatness, they who bestow upon us health and vi
 यूय᳓मीशिध्वे वसवस्त᳓स्य नि᳓ष्कृतेस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/06_yadIdidaM_maruto.md">
-<details open><summary><h6>०६ यदीदिदं मरुतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/06_yadIdidaM_maruto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -736,8 +736,8 @@ Whether with stormy might the Maruts established this All, or Gods with their ce
 स्तौ᳓मि मरु᳓तो नाथितो᳓ जोहवीमि ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/07_tigmamanIkaM_viditam.md">
-<details open><summary><h6>०७ तिग्ममनीकं विदितम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/07_tigmamanIkaM_viditam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०१४ कृत्यापरिहरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/_index.md">
-<details open><summary><h2>०१४ कृत्यापरिहरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 14. Against witchcraft: with a plant.
@@ -45,8 +45,8 @@ A charm against witchcraft
 दि᳓प्सौषधे त्वं᳓ दि᳓प्सन्तम᳓व कृत्याकृ᳓तं जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/01_suparNastvAnvavindatsUkarastvAkhanannasA_dipsau.md">
-<details open><summary><h6>०१ सुपर्णस्त्वान्वविन्दत्सूकरस्त्वाखनन्नसा दिप्सौषधे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/01_suparNastvAnvavindatsUkarastvAkhanannasA_dipsau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -161,8 +161,8 @@ An eagle found thee: with his snout a wild boar dug thee from the earth. Harm th
 अ᳓थो यो᳓ अस्मा᳓न्दि᳓प्सति त᳓मु त्वं᳓ जह्योषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/02_ava_jahi.md">
-<details open><summary><h6>०२ अव जहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/02_ava_jahi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -246,8 +246,8 @@ Beat thou the Yatudhanas back, drive thou away the sorcerer; And chase afar, O P
 कृत्यां᳓ कृत्याकृ᳓ते देवा निष्क᳓मिव प्र᳓ति मुञ्चत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/03_rishyasyeva_parIshAsam.md">
-<details open><summary><h6>०३ रिश्यस्येव परीशासम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/03_rishyasyeva_parIshAsam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -333,8 +333,8 @@ As 'twere a strip cut round from skin of a white-footed an- telope, Bind, like a
 समक्ष᳓मस्मा आ᳓ धेहि य᳓था कृत्याकृ᳓तं ह᳓नत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/04_punaH_kRtyAm.md">
-<details open><summary><h6>०४ पुनः कृत्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/04_punaH_kRtyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -445,8 +445,8 @@ Take thou his sorcery by the hand, and to the sorcerer lead it back. Lay it befo
 सुखो᳓ र᳓थ इव वर्ततां कृत्या᳓ कृत्याकृ᳓तं पु᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/05_kRtyAH_santu.md">
-<details open><summary><h6>०५ कृत्याः सन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/05_kRtyAH_santu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -526,8 +526,8 @@ Back on the wizard fall his craft, upon the curser light his curse! Let witchcra
 ता᳓मु त᳓स्मै नयामस्य᳓श्वमिवाश्वाभिधा᳓न्या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/06_yadi_strI.md">
-<details open><summary><h6>०६ यदि स्त्री ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/06_yadi_strI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -611,8 +611,8 @@ Whoso, for other's harm hath dealt-woman or man-in magic arts, To him we lead th
 तां᳓ त्वा पु᳓नर्णयामसी᳓न्द्रेण सयु᳓जा वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/07_yadi_vAsi.md">
-<details open><summary><h6>०७ यदि वासि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/07_yadi_vAsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -699,8 +699,8 @@ Now whether thou hast been prepared by Gods or been pre- pared by men, We, with 
 पु᳓नः कृत्यां᳓ कृत्याकृ᳓ते प्रतिह᳓रणेन हरामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/08_agne_pRtanAShATpRtanAH.md">
-<details open><summary><h6>०८ अग्ने पृतनाषाट्पृतनाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/08_agne_pRtanAShATpRtanAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -803,8 +803,8 @@ Agni, victorious in fight, subdue the armies of our foes! Back on the sorcerer w
 न᳓ त्वा᳓म᳓चक्रुषे वयं᳓ वधा᳓य सं᳓ शिशीमहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/09_kRtavyadhani_vidya.md">
-<details open><summary><h6>०९ कृतव्यधनि विद्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/09_kRtavyadhani_vidya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -921,8 +921,8 @@ Thou who hast piercing weapons, pierce him who hath wrought it; conquer him. We 
 बन्ध᳓मिवावक्रामी᳓ गच्छ कृ᳓त्ये कृत्याकृ᳓तं पु᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/10_putra_iva.md">
-<details open><summary><h6>१० पुत्र इव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/10_putra_iva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1008,8 +1008,8 @@ Go as a son goes to his sire: bite as a trampled viper bites. As one who flies f
 कृत्या᳓ कर्ता᳓रमृच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/11_udeNIva_vAraNyabhiskandham.md">
-<details open><summary><h6>११ उदेणीव वारण्यभिस्कन्धम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/11_udeNIva_vAraNyabhiskandham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1211,8 +1211,8 @@ Even as the timid antelope or hind from her assailant flees, So swiftly let the 
 सा᳓ तं᳓ मृग᳓मिव गृह्णातु कृत्या᳓ कृत्याकृ᳓तं पु᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/12_iShvA_RjIyaH.md">
-<details open><summary><h6>१२ इष्वा ऋजीयः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/12_iShvA_RjIyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 इष्वा॒ ऋजी॑यः पततु॒ द्यावा॑पृथिवी॒ तं प्रति॑ ।  
@@ -1290,8 +1290,8 @@ Straighter than any arrow let it fly against him, Heaven and Earth. So let that 
 सुखो᳓ र᳓थ इव वर्ततां कृत्या᳓ कृत्याकृ᳓तं पु᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/13_agnirivaitu_pratikUlamanukUlamivodakam.md">
-<details open><summary><h6>१३ अग्निरिवैतु प्रतिकूलमनुकूलमिवोदकम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/014_kRtyApariharaNam/13_agnirivaitu_pratikUlamanukUlamivodakam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 अ॒ग्निरि॑वैतु प्रति॒कूल॑मनु॒कूल॑मिवोद॒कम्।  

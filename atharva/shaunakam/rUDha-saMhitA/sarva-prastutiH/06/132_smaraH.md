@@ -2,8 +2,8 @@
 title = "१३२ स्मरः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/_index.md">
-<details open><summary><h2>१३२ स्मरः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 132. To compel a man's love.
@@ -40,8 +40,8 @@ Translated: Weber, Ind. Stud. v. 245; Griffith, i. 319; Bloomfield, 104, 535.
 तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/01_yaM_devAH.md">
-<details open><summary><h6>०१ यं देवाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/01_yaM_devAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -124,8 +124,8 @@ The Philter, burning with the pangs of yearning love, which Gods have poured wit
 तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/02_yaM_vishve.md">
-<details open><summary><h6>०२ यं विश्वे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/02_yaM_vishve.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -207,8 +207,8 @@ The charm which, burning with the pangs of love, the General Gods have poured wi
 तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/03_yamindrANI_smaramasinchadapsvantaH.md">
-<details open><summary><h6>०३ यमिन्द्राणी स्मरमसिञ्चदप्स्वन्तः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/03_yamindrANI_smaramasinchadapsvantaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -289,8 +289,8 @@ The Philter, burning with the pangs of longing, which Indrani hath effused withi
 तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/04_yamindrAgnI_smaramasinchatAmapsvantaH.md">
-<details open><summary><h6>०४ यमिन्द्राग्नी स्मरमसिञ्चतामप्स्वन्तः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/04_yamindrAgnI_smaramasinchatAmapsvantaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -370,8 +370,8 @@ The charm, aglow with longing, which Indra and Agni have effused within the boso
 तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/05_yaM_mitrAvaruNau.md">
-<details open><summary><h6>०५ यं मित्रावरुणौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/05_yaM_mitrAvaruNau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

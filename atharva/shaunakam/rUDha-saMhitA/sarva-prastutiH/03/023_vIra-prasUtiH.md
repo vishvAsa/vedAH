@@ -2,8 +2,8 @@
 title = "०२३ वीर-प्रसूतिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/_index.md">
-<details open><summary><h2>०२३ वीर-प्रसूतिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 23. For fecundity.
@@ -45,8 +45,8 @@ A charm to remove a woman's sterility, and to assure the birth of boys
 इदं᳓ त᳓दन्य᳓त्र त्व᳓द᳓प दूरे᳓ नि᳓ दध्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/01_yena_vehadbabhUvitha.md">
-<details open><summary><h6>०१ येन वेहद्बभूविथ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/01_yena_vehadbabhUvitha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -159,8 +159,8 @@ From thee we banish and expel the cause of thy sterility. This in another place 
 आ᳓ वीरो᳓ऽत्र जायतां पुत्र᳓स्ते द᳓शमास्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/02_A_te.md">
-<details open><summary><h6>०२ आ ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/02_A_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -249,8 +249,8 @@ As arrow to the quiver, so let a male embryo enter thee. Then from thy side be b
 भ᳓वासि पुत्रा᳓णां माता᳓ जाता᳓नां जन᳓याश्च या᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/03_pumAMsaM_putram.md">
-<details open><summary><h6>०३ पुमांसं पुत्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/03_pumAMsaM_putram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -341,8 +341,8 @@ Bring forth a male, bring forth a son. Another male shall follow him. The mother
 तै᳓स्त्वं᳓ पुत्रं᳓ विन्दस्व सा᳓ प्रसू᳓र्धे᳓नुका भव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/04_yAni_bhadrANi.md">
-<details open><summary><h6>०४ यानि भद्राणि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/04_yAni_bhadrANi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -493,8 +493,8 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 विन्द᳓स्व त्वं᳓ पुत्रं᳓ नारि य᳓स्तु᳓भ्यं श᳓म᳓सच्छ᳓मु त᳓स्मै त्वं᳓ भ᳓व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/05_kRNomi_te.md">
-<details open><summary><h6>०५ कृणोमि ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/05_kRNomi_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -627,8 +627,8 @@ I give thee power to bear a child: within, thee pass the germ of life! Obtain a 
 ता᳓स्त्वा पुत्रवि᳓द्याय दै᳓वीः प्रा᳓वन्त्वो᳓षधयः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/06_yAsAM_dyauShpitA.md">
-<details open><summary><h6>०६ यासां द्यौष्पिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/06_yAsAM_dyauShpitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

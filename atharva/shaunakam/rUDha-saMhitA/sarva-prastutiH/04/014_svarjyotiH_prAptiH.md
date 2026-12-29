@@ -2,8 +2,8 @@
 title = "०१४ स्वर्ज्योतिः प्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/_index.md">
-<details open><summary><h2>०१४ स्वर्ज्योतिः प्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 14. With the sacrifice of a goat.
@@ -41,8 +41,8 @@ Accompanying the sacrifice of a he-goat
 ते᳓न देवा᳓ देव᳓ताम᳓ग्र आयन्ते᳓न रो᳓हान्रुरुहुर्मे᳓ध्यासः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/01_ajo_hyagnerajaniShTa.md">
-<details open><summary><h6>०१ अजो ह्यग्नेरजनिष्ट ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/01_ajo_hyagnerajaniShTa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -146,8 +146,8 @@ The Goat was verily produced from Agni. Through sorrow he beheld, at first, his 
 दिव᳓स्पृष्ठं᳓ स्व᳙र्गत्वा᳓ मिश्रा᳓ देवे᳓भिराध्वम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/02_kramadhvamagninA_nAkamukhyAnhasteShu.md">
-<details open><summary><h6>०२ क्रमध्वमग्निना नाकमुख्यान्हस्तेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/02_kramadhvamagninA_nAkamukhyAnhasteShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -435,8 +435,8 @@ Go ye by Agni to the sky bearing the Ukhya in your hands. Reaching the heights o
 दिवो᳓ ना᳓कस्य पृष्ठा᳓त्स्व᳙र्ज्यो᳓तिरगामह᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/03_pRShThAtpRthivyA.md">
-<details open><summary><h6>०३ पृष्ठात्पृथिव्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/03_pRShThAtpRthivyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -529,8 +529,8 @@ From earth's high ridge to middle air I mounted, and from mid- air ascended up t
 यज्ञं᳓ ये᳓ विश्व᳓तोधारं सु᳓विद्वांसो वितेनिरे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/04_svaryanto_nApexanta.md">
-<details open><summary><h6>०४ स्वर्यन्तो नापेक्षन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/04_svaryanto_nApexanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -837,8 +837,8 @@ who, knowing well, have extended the sacrifice of all-sided stream.
 इ᳓यक्षमाणा भृ᳓गुभिः सजो᳓षाः स्व᳙र्यन्तु य᳓जमानाः स्वस्ति᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/05_agne_prehi.md">
-<details open><summary><h6>०५ अग्ने प्रेहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/05_agne_prehi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1058,8 +1058,8 @@ Foremost of those who seek the Gods come forward, thou who art eye of Gods and m
 ते᳓न गेष्म सुकृत᳓स्य लोकं᳓ स्व᳙रारो᳓हन्तो अभि᳓ ना᳓कमुत्तम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/06_ajamanajmi_payasA.md">
-<details open><summary><h6>०६ अजमनज्मि पयसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/06_ajamanajmi_payasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1159,8 +1159,8 @@ With milk and butter I anoint the mighty, celestial Goat, strong- winged, and fu
 प्रा᳓च्यां दिशि᳓ शि᳓रो अज᳓स्य धेहि द᳓क्षिणायां दिशि᳓ द᳓क्षिणं धेहि पार्श्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/07_panchaudanaM_panchabhirangulibhirdarvyoddhara.md">
-<details open><summary><h6>०७ पञ्चौदनं पञ्चभिरङ्गुलिभिर्दर्व्योद्धर ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/07_panchaudanaM_panchabhirangulibhirdarvyoddhara.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1259,8 +1259,8 @@ Set the Goat's head toward the eastern region, and turn his right side to the so
 ऊर्ध्वा᳓यां दिश्य᳙ज᳓स्या᳓नूकं धेहि दिशि᳓ ध्रुवा᳓यां धेहि पाजस्य᳙मन्त᳓रिक्षे मध्यतो᳓ म᳓ध्यमस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/08_pratIchyAM_dishi.md">
-<details open><summary><h6>०८ प्रतीच्यां दिशि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/08_pratIchyAM_dishi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1360,8 +1360,8 @@ Set the Goat's backbone upmost in the zenith, and lay his belly downward in the 
 स᳓ उ᳓त्तिष्ठेतो᳓ अभि ना᳓कमुत्तमं᳓ पद्भि᳓श्चतु᳓र्भिः प्र᳓ति तिष्ठ दिक्षु᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/09_shRtamajaM_shRtayA.md">
-<details open><summary><h6>०९ शृतमजं शृतया ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/09_shRtamajaM_shRtayA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

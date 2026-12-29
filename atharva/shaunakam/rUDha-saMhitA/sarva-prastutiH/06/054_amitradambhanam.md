@@ -2,8 +2,8 @@
 title = "०५४ अमित्रदम्भनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/_index.md">
-<details open><summary><h2>०५४ अमित्रदम्भनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 54. To secure and increase some one's superiority.
@@ -45,8 +45,8 @@ A benediction on a newly elected King
 अस्य᳓ क्षत्रं᳓ श्रि᳓यं महीं᳓ वृष्टि᳓रिव वर्धया तृ᳓णम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/01_idaM_tadyuja.md">
-<details open><summary><h6>०१ इदं तद्युज ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/01_idaM_tadyuja.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -176,8 +176,8 @@ Win the love of Indra that his friend may reach yet higher state. Increase, as r
 इमं᳓ राष्ट्र᳓स्याभीवर्गे᳓ कृणुतं᳓ युज᳓ उ᳓त्तरम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/02_asmai_xatramagnIShomAvasmai.md">
-<details open><summary><h6>०२ अस्मै क्षत्रमग्नीषोमावस्मै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/02_asmai_xatramagnIShomAvasmai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -289,8 +289,8 @@ Confirm the princely power in him, Agni and Soma! grant him wealth. In all the c
 स᳓र्वं तं᳓ रन्धयासि मे य᳓जमानाय सुन्वते᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/03_sabandhushchAsabandhushcha_yo.md">
-<details open><summary><h6>०३ सबन्धुश्चासबन्धुश्च यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/03_sabandhushchAsabandhushcha_yo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

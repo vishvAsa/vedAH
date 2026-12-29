@@ -2,8 +2,8 @@
 title = "०८९ प्रीतिसंजननम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/_index.md">
-<details open><summary><h2>०८९ प्रीतिसंजननम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 89. To win affection.
@@ -45,8 +45,8 @@ A man's love charm
 त᳓तः प᳓रि प्र᳓जातेन हा᳓र्दिं ते शोचयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/01_idaM_yatpreNyaH.md">
-<details open><summary><h6>०१ इदं यत्प्रेण्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/01_idaM_yatpreNyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -131,8 +131,8 @@ This strength that Soma hath bestowed, the head of her who gladdeneth,-- With th
 वा᳓तं धूम᳓ इव सध्र्य᳙ङ्मा᳓मेवा᳓न्वेतु ये म᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/02_shochayAmasi_te.md">
-<details open><summary><h6>०२ शोचयामसि ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/02_shochayAmasi_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -218,8 +218,8 @@ We make thy spirit sorrowful, we fill thy mind with pain and grief. As smoke acc
 म᳓ह्यं त्वा म᳓ध्यं भू᳓म्या उभा᳓व᳓न्तौ स᳓मस्यताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/03_mahyaM_tvA.md">
-<details open><summary><h6>०३ मह्यं त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/03_mahyaM_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "००९ विजयाय प्रार्थना"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/_index.md">
-<details open><summary><h2>००९ विजयाय प्रार्थना ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 9. For some one's advancement and success.
@@ -45,8 +45,8 @@ Benediction on a King at his inauguration
 इम᳓मादित्या᳓ उत᳓ वि᳓श्वे च देवा᳓ उ᳓त्तरस्मिञ्ज्यो᳓तिषि धारयन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/01_asminvasu_vasavo.md">
-<details open><summary><h6>०१ अस्मिन्वसु वसवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/01_asminvasu_vasavo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -169,8 +169,8 @@ May Indra, Pushan, Varuria, Mitra, Agni, benignant Gods, maintain this man in ri
 सप᳓त्ना अस्म᳓द᳓धरे भवन्तूत्तमं᳓ ना᳓कम᳓धि रोहयेम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/02_asya_devAH.md">
-<details open><summary><h6>०२ अस्य देवाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/02_asya_devAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -263,8 +263,8 @@ May light, O Gods, be under his dominion, Agni, the Sun, all; that is bright and
 ते᳓न त्व᳓मग्न इह᳓ वर्धयेमं᳓ सजाता᳓नां श्रै᳓ष्ठ्य आ᳓ धेह्येनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/03_yenendrAya_samabharaH.md">
-<details open><summary><h6>०३ येनेन्द्राय समभरः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/03_yenendrAya_samabharaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -358,8 +358,8 @@ Through that most mighty prayer, O Jatavedas, wherewith thou. broughtest milk to
 सप᳓त्ना अस्म᳓द᳓धरे भवन्तूत्तमं᳓ ना᳓कम᳓धि रोहयेम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/04_aiShAM_yajnamuta.md">
-<details open><summary><h6>०४ ऐषां यज्ञमुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/04_aiShAM_yajnamuta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

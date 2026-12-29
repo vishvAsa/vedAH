@@ -2,8 +2,8 @@
 title = "०१५ वाणिज्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/_index.md">
-<details open><summary><h2>०१५ वाणिज्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 15. For success in trade.
@@ -45,8 +45,8 @@ A merchant's prayer for success in his business
 नुद᳓न्न᳓रातिं परिपन्थि᳓नं मृगं᳓ स᳓ ई᳓शानो धनदा᳓ अस्तु म᳓ह्यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/01_indramahaM_vaNijam.md">
-<details open><summary><h6>०१ इन्द्रमहं वणिजम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/01_indramahaM_vaNijam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -141,8 +141,8 @@ I stir and animate the merchant Indra; may he approach and be our guide and lead
 ते᳓ मा जुषन्तां प᳓यसा घृते᳓न य᳓था क्रीत्वा᳓ ध᳓नमाह᳓राणि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/02_ye_panthAno.md">
-<details open><summary><h6>०२ ये पन्थानो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/02_ye_panthAno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -239,8 +239,8 @@ The many paths which Gods are wont to travel, the paths which go between the ear
 इमां᳓ धि᳓यं शतसे᳓याय देवी᳓म्
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/018/03_idhmenAgna_ichChamAno.md">
-<details open><summary><h6>०३ इध्मेनाग्न इच्छमानो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/018/03_idhmenAgna_ichChamAno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -632,8 +632,8 @@ Mit Brennholz nahend, Agni, und mit Butter, ergiess ich Trank zur Rüstigkeit un
 इदं᳓ हव्यं᳓ संविदानौ᳓ जुषेथां शुनं᳓ नो अस्तु चरित᳓मु᳓त्थितं च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/04_imAmagne_sharaNim.md">
-<details open><summary><h6>०४ इमामग्ने शरणिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/04_imAmagne_sharaNim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -759,8 +759,8 @@ Pardon this stubbornness of ours. O Agni, the distant pathway which our feet hav
 त᳓न्मे भू᳓यो भवतु मा᳓ क᳓नीयो᳓ऽग्ने सातघ्नो᳓ देवा᳓न्हवि᳓षा नि᳓ षेध ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/05_yena_dhanena.md">
-<details open><summary><h6>०५ येन धनेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/05_yena_dhanena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -854,8 +854,8 @@ The wealth wherewith I carry on my traffic, seeking, ye Gods! wealth with the we
 त᳓स्मिन्म इ᳓न्द्रो रु᳓चिमा᳓ दधातु प्रजा᳓पतिः सविता᳓ सो᳓मो अग्निः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/06_yena_dhanena.md">
-<details open><summary><h6>०६ येन धनेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/06_yena_dhanena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -951,8 +951,8 @@ The wealth wherewith I carry on my traffic, seeking, ye Gods! wealth with the we
 स᳓ नः प्रजा᳓स्वात्म᳓सु गो᳓षु प्राणे᳓षु जागृहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/07_upa_tvA.md">
-<details open><summary><h6>०७ उप त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/07_upa_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1040,8 +1040,8 @@ With reverence we sign thy praise, O Hotar-priest Vaisvanara. Over our children 
 राय᳓स्पो᳓षेण स᳓मिषा᳓ म᳓दन्तो मा᳓ ते अग्ने प्र᳓तिवेशा रिषाम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/08_vishvAhA_te.md">
-<details open><summary><h6>०८ विश्वाहा ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/08_vishvAhA_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

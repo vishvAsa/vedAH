@@ -2,8 +2,8 @@
 title = "१३६ केशदृंहणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/_index.md">
-<details open><summary><h2>१३६ केशदृंहणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 136. To fasten and increase the hair.
@@ -40,8 +40,8 @@ Translated: Zimmer, p. 68; Grill, 50, 176; Griffith, i. 321; Bloomfield, 31, 536
 तां᳓ त्वा नितत्नि के᳓शेभ्यो दृं᳓हणाय खनामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/01_devI_devyAmadhi.md">
-<details open><summary><h6>०१ देवी देव्यामधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/01_devI_devyAmadhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -151,8 +151,8 @@ Born from the bosom of wide Earth the Goddess, godlike Plant, art thou: So we, N
 दृं᳓ह प्रत्ना᳓न् जन᳓या᳓जातान् जाता᳓नु व᳓र्षीयसस्कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/02_dRMha_pratnAn.md">
-<details open><summary><h6>०२ दृंह प्रत्नान् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/02_dRMha_pratnAn.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -230,8 +230,8 @@ Make the old firm, make new hair spring, lengthen what has already grown.
 इदं᳓ तं᳓ विश्व᳓भेषज्याभि᳓ षिञ्चामि वीरु᳓धा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/03_yaste_kesho-vapadyate.md">
-<details open><summary><h6>०३ यस्ते केशोऽवपद्यते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/03_yaste_kesho-vapadyate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

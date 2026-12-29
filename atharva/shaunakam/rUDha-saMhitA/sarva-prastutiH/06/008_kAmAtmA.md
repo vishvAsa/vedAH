@@ -2,8 +2,8 @@
 title = "००८ कामात्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/_index.md">
-<details open><summary><h2>००८ कामात्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 8. To win a woman's love.
@@ -45,8 +45,8 @@ A man's love-charm
 एवा᳓ प᳓रि ष्वजस्व मां᳓ य᳓था मां᳓ कामि᳓न्य᳓सो य᳓था म᳓न्ना᳓पगा अ᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/01_yathA_vRxam.md">
-<details open><summary><h6>०१ यथा वृक्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/01_yathA_vRxam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ Like as the creeper throws, her arms on every side around the tree, So hold thou
 एवा᳓ नि᳓ हन्मि ते म᳓नो य᳓था मां᳓ कामि᳓न्य᳓सो य᳓था म᳓न्ना᳓पगा अ᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/02_yathA_suparNaH.md">
-<details open><summary><h6>०२ यथा सुपर्णः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/02_yathA_suparNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -228,8 +228,8 @@ As, when he mounts, the eagle strikes his pinions downward on the earth, So do I
 एवा᳓ प᳓र्येमि ते म᳓नो य᳓था मां᳓ कामि᳓न्य᳓सो य᳓था म᳓न्ना᳓पगा अ᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/03_yatheme_dyAvApRthivI.md">
-<details open><summary><h6>०३ यथेमे द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/03_yatheme_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

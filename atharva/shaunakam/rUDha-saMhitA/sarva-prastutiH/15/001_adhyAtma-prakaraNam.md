@@ -2,8 +2,8 @@
 title = "००१ अध्यात्म-प्रकरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/_index.md">
-<details open><summary><h2>००१ अध्यात्म-प्रकरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. Paryāya the first.
@@ -45,8 +45,8 @@ The hyperbolical glorification of the Vratya or Aryan Non-conformist
 ई᳓यमान एव᳓ स᳓ **प्रजा᳓पतिं स᳓मैरयत्**॥१॥  
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/01_vrAtyaAsIdIyamAna_eva.md">
-<details open><summary><h6>०१ व्रात्यआसीदीयमान एव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/01_vrAtyaAsIdIyamAna_eva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -122,8 +122,8 @@ There was a roaming Vratya. He roused Prajapati to action.
 त᳓त् **प्रा᳓जनयत्**॥२॥  
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/02_sa_prajApatiHsuvarNamAtmannapashyattatprAjanaya.md">
-<details open><summary><h6>०२ स प्रजापतिःसुवर्णमात्मन्नपश्यत्तत्प्राजनयत् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/02_sa_prajApatiHsuvarNamAtmannapashyattatprAjanaya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -197,8 +197,8 @@ Prajapati beheld gold in himself and engendered it.
 त᳓दे᳓कमभवत्त᳓ल्लला᳓ममभवत्त᳓न्मह᳓दभवत्त᳓ज्ज्येष्ठ᳓मभवत्त᳓द्ब्र᳓ह्माभवत्त᳓त्त᳓पोऽभवत्त᳓त्सत्य᳓मभवत्ते᳓न प्रा᳓जायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/03_tadekamabhavattallalAmamabhavattanmahadabhavatt.md">
-<details open><summary><h6>०३ तदेकमभवत्तल्ललाममभवत्तन्महदभवत्तज्ज्येष्ठमभवत्तद्ब्रह्माभवत्तत्तपोऽभवत्तत्सत्यमभवत्तेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/03_tadekamabhavattallalAmamabhavattanmahadabhavatt.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -293,8 +293,8 @@ That became unique, that became distinguished, that became great, that became ex
 सो᳙ऽवर्धत स᳓महा᳓नभवत्स᳓ महादेवो᳙ऽभवत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/04_so-vardhata_samahAnabhavatsa.md">
-<details open><summary><h6>०४ सोऽवर्धत समहानभवत्स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/04_so-vardhata_samahAnabhavatsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -369,8 +369,8 @@ He grew, he became great, he became Mahadeva.
 स᳓ देवा᳓नामीशां᳓प᳓र्यैत्स᳓ ई᳓शानोऽभवत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/05_sa_devAnAmIshAmparyaitsa.md">
-<details open><summary><h6>०५ स देवानामीशाम्पर्यैत्स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/05_sa_devAnAmIshAmparyaitsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -447,8 +447,8 @@ He gained the lordship of the Gods. He became Lord.
 त᳓द् एवे᳓न्द्र-धनुः᳓ ॥६॥  
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/06_sa_ekavrAtyo-bhavatsa.md">
-<details open><summary><h6>०६ स एकव्रात्योऽभवत्स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/06_sa_ekavrAtyo-bhavatsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -526,8 +526,8 @@ He became Chief Vratya. He held a bow, even that Bow of Indra.
 नी᳓लमस्योद᳓रंलो᳓हितं पृष्ठ᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/07_nIlamasyodaraMlohitaM_pRShTham.md">
-<details open><summary><h6>०७ नीलमस्योदरंलोहितं पृष्ठम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/07_nIlamasyodaraMlohitaM_pRShTham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -599,8 +599,8 @@ His belly is dark-blue, his back is red.
 नी᳓लेनैवा᳓प्रियं भ्रा᳓तृव्यं प्रो᳓र्णोति लो᳓हितेन द्विष᳓न्तं विध्यती᳓तिब्रह्मवादि᳓नो वदन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/08_nIlenaivApriyaM_bhrAtRvyam.md">
-<details open><summary><h6>०८ नीलेनैवाप्रियं भ्रातृव्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/08_nIlenaivApriyaM_bhrAtRvyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "००६ विषघ्नम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/_index.md">
-<details open><summary><h2>००६ विषघ्नम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 6. Against the poison of a poisoned arrow.
@@ -41,8 +41,8 @@ A charm to make a poisoned arrow harmless
 स᳓ सो᳓मं प्रथमः᳓ पपौ स᳓ चकारारसं᳓ विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/01_brAhmaNo_jajne.md">
-<details open><summary><h6>०१ ब्राह्मणो जज्ञे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/01_brAhmaNo_jajne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -128,8 +128,8 @@ The Brahman first was brought to life ten-headed and with faces ten. First drink
 वा᳓चं विष᳓स्य दू᳓षणीं ता᳓मितो᳓ नि᳓रवादिषम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/02_yAvatI_dyAvApRthivI.md">
-<details open><summary><h6>०२ यावती द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/02_yAvatI_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -252,8 +252,8 @@ Far as the heavens and earth are spread in compass, far as the Seven Rivers are 
 ना᳓मीमदो ना᳓रूरुप उता᳓स्मा अभवः पितुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/03_suparNastvA_garutmAnviSha.md">
-<details open><summary><h6>०३ सुपर्णस्त्वा गरुत्मान्विष ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/03_suparNastvA_garutmAnviSha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -347,8 +347,8 @@ The strong-winged Bird Garutman first of all, O Poison fed on thee: Thou didst n
 अपस्कम्भ᳓स्य शल्या᳓न्नि᳓रवोचमहं᳓ विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/04_yasta_AsyatpanchAngurirvakrAchchidadhi.md">
-<details open><summary><h6>०४ यस्त आस्यत्पञ्चाङ्गुरिर्वक्राच्चिदधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/04_yasta_AsyatpanchAngurirvakrAchchidadhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -443,8 +443,8 @@ Whoever with five fingers hath discharged thee from the crooked bow, I from the 
 अपाष्ठा᳓च्छृ᳓ङ्गात्कु᳓ल्मलान्नि᳓रवोचमहं᳓ विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/05_shalyAdviShaM_niravocham.md">
-<details open><summary><h6>०५ शल्याद्विषं निरवोचम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/05_shalyAdviShaM_niravocham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -561,8 +561,8 @@ The poison have I charmed away from shaft, cement, and feather- ed end; Yea, fro
 उता᳓रस᳓स्य वृक्ष᳓स्य ध᳓नुष्टे अरसारस᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/06_arasasta_iSho.md">
-<details open><summary><h6>०६ अरसस्त इषो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/06_arasasta_iSho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -647,8 +647,8 @@ Feeble, O Arrow, is thy shaft, thy poison, too, hath lost its strength. Made of 
 स᳓र्वे ते᳓ व᳓ध्रयः कृता᳓ व᳓ध्रिर्विषगिरिः᳓ कृतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/07_ye_apIShanye.md">
-<details open><summary><h6>०७ ये अपीषन्ये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/07_ye_apIShanye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -767,8 +767,8 @@ The men who brayed it, smeared it on, they who discharged it, sent it forth, All
 व᳓ध्रिः स᳓ प᳓र्वतो गिरि᳓र्य᳓तो जात᳓मिदं᳓ विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/08_vadhrayaste_khanitAro.md">
-<details open><summary><h6>०८ वध्रयस्ते खनितारो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/08_vadhrayaste_khanitAro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

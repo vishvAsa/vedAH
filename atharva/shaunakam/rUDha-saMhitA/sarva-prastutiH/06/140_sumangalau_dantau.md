@@ -2,8 +2,8 @@
 title = "१४० सुमङ्गलौ दन्तौ"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/_index.md">
-<details open><summary><h2>१४० सुमङ्गलौ दन्तौ ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 140. With the first two upper teeth of a child.
@@ -40,8 +40,8 @@ Translated: Zimmer, p. 321; Grill, 49, 176; Griffith, i. 323; Bloomfield, 110, 5
 तौ᳓ द᳓न्तौ ब्रह्मणस्पते शिवौ᳓ कृणु जातवेदः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/01_yau_vyAghrAvavarUDhau.md">
-<details open><summary><h6>०१ यौ व्याघ्राववरूढौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/01_yau_vyAghrAvavarUDhau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -126,8 +126,8 @@ Two tigers have grown up who long to eat the mother and the sire: Soothe, Brahma
 एष᳓ वां भागो᳓ नि᳓हितो रत्नधे᳓याय दन्तौ मा᳓ हिंसिष्टं पित᳓रं मात᳓रं च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/02_vrIhimattaM_yavamattamatho.md">
-<details open><summary><h6>०२ व्रीहिमत्तं यवमत्तमथो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/02_vrIhimattaM_yavamattamatho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -220,8 +220,8 @@ Let rice and barley be your food, eat also beans and sesamum. This is the share 
 अन्य᳓त्र वां घोरं᳓ तन्वः᳙ प᳓रैतु दन्तौ मा᳓ हिंसिष्टं पित᳓रं मात᳓रं च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/03_upahUtau_sayujau.md">
-<details open><summary><h6>०३ उपहूतौ सयुजौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/03_upahUtau_sayujau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

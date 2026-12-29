@@ -2,8 +2,8 @@
 title = "०३३ दीर्घायुः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/033_dIrghAyuH/_index.md">
-<details open><summary><h2>०३३ दीर्घायुः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/033_dIrghAyuH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 33 (34) For blessings: to various gods.
@@ -45,8 +45,8 @@ A prayer for long life, children, and riches
 सं᳓ माय᳓मग्निः᳓ सिञ्चतु प्रज᳓या च ध᳓नेन च दीर्घ᳓मा᳓युः कृणोतु मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/033_dIrghAyuH/01_saM_mA.md">
-<details open><summary><h6>०१ सं मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/033_dIrghAyuH/01_saM_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

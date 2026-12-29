@@ -2,8 +2,8 @@
 title = "०४५ आञ्जनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/_index.md">
-<details open><summary><h2>०४५ आञ्जनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 45. With an ointment etc.: for various objects.
@@ -45,8 +45,8 @@ A curative and protective charm
 च᳓क्षुर्मन्त्रस्य दुर्हा᳓र्दः पृष्टी᳓र᳓पि शृणाञ्जन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/01_RNAdRNamiva_sam.md">
-<details open><summary><h6>०१ ऋणादृणमिव सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/01_RNAdRNamiva_sam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -169,8 +169,8 @@ As debt from debt repay and send sorcery to the sorcerer's house. Split, Salve! 
 अ᳓नामगस्तं᳓ च दुर्हा᳓र्दः प्रियः᳓ प्र᳓ति मुञ्चताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/02_yadasmAsu_duHShvapnyam.md">
-<details open><summary><h6>०२ यदस्मासु दुःष्वप्न्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/02_yadasmAsu_duHShvapnyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -353,8 +353,8 @@ Whatever evil dream we have, what'er befall our kine or home, Be this that is sa
 च᳓तुर्वीरं पर्वती᳓यं य᳓दा᳓ञ्जनं दि᳓शः प्रदि᳓शः करदि᳓च्छिवा᳓स्ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/03_apAmUrja_ojaso.md">
-<details open><summary><h6>०३ अपामूर्ज ओजसो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/03_apAmUrja_ojaso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -446,8 +446,8 @@ Increasing from the Waters' strength and vigour, sprung into life from Agni Jata
 ध्रुव᳓स्तिष्ठासि सविते᳓व चा᳓र्य इमा᳓ वि᳓शो अभि᳓ हरन्तु ते बलि᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/04_chaturvIraM_badhyata.md">
-<details open><summary><h6>०४ चतुर्वीरं बध्यत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/04_chaturvIraM_badhyata.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -584,8 +584,8 @@ On thee is laid the Chaturvira Ointment: let all the regions give thee peace and
 च᳓तुर्वीरं नैरृते᳓भ्यश्चतु᳓र्भ्यो ग्रा᳓ह्या बन्धे᳓भ्यः प᳓रि पात्वस्मा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/05_AxvaikaM_maNimekam.md">
-<details open><summary><h6>०५ आक्ष्वैकं मणिमेकम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/05_AxvaikaM_maNimekam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -734,8 +734,8 @@ Make one thy salve, thine amulet another, drink one, and with another bathe thy 
 अग्नि᳓र्माग्नि᳓नावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/06_agnirmAgninAvatu_prANAyApAnAyAyuShe.md">
-<details open><summary><h6>०६ अग्निर्माग्निनावतु प्राणायापानायायुषे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/06_agnirmAgninAvatu_prANAyApAnAyAyuShe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -861,8 +861,8 @@ May Agni protect me with fire for inspiration and expiration, for strength, for 
 इ᳓न्द्रो मेन्द्रिये᳓णावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/07_indro_mendriyeNAvatu.md">
-<details open><summary><h6>०७ इन्द्रो मेन्द्रियेणावतु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/07_indro_mendriyeNAvatu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 इन्द्रो॑ मेन्द्रि॒येणा॑वतु प्रा॒णाया॑पा॒नायायु॑षे॒ वर्च॑स॒ ओज॑से॒ तेज॑से स्व॒स्तये॑ सुभू॒तये॒ स्वाहा॑॥७॥
@@ -965,8 +965,8 @@ May Indra protect me with his Indra-power for inspiration, etc.
 सो᳓मो मा सौ᳓म्येनावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/08_somo_mA.md">
-<details open><summary><h6>०८ सोमो मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/08_somo_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1075,8 +1075,8 @@ May Soma protect me with Soma-power, etc.
 भ᳓गो म भ᳓गेनावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/09_bhago_ma.md">
-<details open><summary><h6>०९ भगो म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/09_bhago_ma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1184,8 +1184,8 @@ May Bhaga with good fortune protect me, etc.
 मरु᳓तो मा गणै᳓रवन्तु प्राणा᳓यापाना᳓युषे व᳓र्चस ओ᳓जसे ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/10_maruto_mA.md">
-<details open><summary><h6>१० मरुतो मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/10_maruto_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

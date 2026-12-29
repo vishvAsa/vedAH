@@ -2,8 +2,8 @@
 title = "०८५ यक्ष्मनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/_index.md">
-<details open><summary><h2>०८५ यक्ष्मनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 85. For relief from yákṣma.
@@ -45,8 +45,8 @@ A charm against Consumption
 य᳓क्ष्मो यो᳓ अस्मि᳓न्ना᳓विष्टस्त᳓मु देवा᳓ अवीवरन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/01_varaNo_vArayAtA.md">
-<details open><summary><h6>०१ वरणो वारयाता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/01_varaNo_vArayAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -130,8 +130,8 @@ Let Varana the heavenly tree here present keep disease away. The Gods have drive
 देवा᳓नां स᳓र्वेषां वाचा᳓ य᳓क्ष्मं ते वारयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/02_indrasya_vachasA.md">
-<details open><summary><h6>०२ इन्द्रस्य वचसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/02_indrasya_vachasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -211,8 +211,8 @@ We with the speech of Indra and of Mitra and of Varuna. We with the speech of al
 एवा᳓ ते अग्नि᳓ना य᳓क्ष्मं वैश्वानरे᳓ण वारये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/03_yathA_vRtra.md">
-<details open><summary><h6>०३ यथा वृत्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/03_yathA_vRtra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०२३ क्रिमिघ्नम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/_index.md">
-<details open><summary><h2>०२३ क्रिमिघ्नम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 23. Against worms.
@@ -45,8 +45,8 @@ A charm against parasitic worms
 ओ᳓तौ म इ᳓न्द्रश्चाग्नि᳓श्च क्रि᳓मिं जम्भयतामि᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/01_ote_me.md">
-<details open><summary><h6>०१ ओते मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/01_ote_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -168,8 +168,8 @@ I have called Heaven and Earth to aid, have called divine Sarasvati, Indra and A
 हता᳓ वि᳓श्वा अ᳓रातय उग्रे᳓ण व᳓चसा म᳓म ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/02_asyendra_kumArasya.md">
-<details open><summary><h6>०२ अस्येन्द्र कुमारस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/02_asyendra_kumArasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -251,8 +251,8 @@ O Indra, Lord of Treasures, kill the worms that prey upon this boy. All the mali
 दतां᳓ यो᳓ म᳓द्यं ग᳓च्छति तं᳓ क्रि᳓मिं जम्भयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/03_yo_axyau.md">
-<details open><summary><h6>०३ यो अक्ष्यौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/03_yo_axyau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -365,8 +365,8 @@ Two of like colour, two unlike, two coloured black, two coloured red. The tawny 
 बभ्रु᳓श्च बभ्रु᳓कर्णश्च गृ᳓ध्रः को᳓कश्च ते᳓ हताः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/04_sarUpau_dvau.md">
-<details open><summary><h6>०४ सरूपौ द्वौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/04_sarUpau_dvau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -487,8 +487,8 @@ Worms that are white about the sides, those that are black with black-hued arms,
 ये᳓ के᳓ च विश्व᳓रूपास्ता᳓न्क्रि᳓मीन् जम्भयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/05_ye_krimayaH.md">
-<details open><summary><h6>०५ ये क्रिमयः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/05_ye_krimayaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -579,8 +579,8 @@ Eastward the Sun is mounting, seen of all, destroying thing unseen, Crushing and
 दृष्टां᳓श्च घ्न᳓न्नदृ᳓ष्टांश्च स᳓र्वांश्च प्रमृण᳓न्क्रि᳓मीन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/06_utpurastAtsUrya_eti.md">
-<details open><summary><h6>०६ उत्पुरस्तात्सूर्य एति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/06_utpurastAtsUrya_eti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -666,8 +666,8 @@ Let the Yevashas, Kaskashas, Ejatkas, Sipavitnukas, Let both the worm that we ca
 दृष्ट᳓श्च हन्य᳓तां क्रि᳓मिरुता᳓दृ᳓ष्टश्च हन्यताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/07_yevAShAsaH_kaShkaShAsa.md">
-<details open><summary><h6>०७ येवाषासः कष्कषास ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/07_yevAShAsaH_kaShkaShAsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -754,8 +754,8 @@ Slain the Yevasha of the worms, slain too is the Nadaniman. I have reduced them 
 स᳓र्वान्नि᳓ मष्मषा᳓करं दृष᳓दा ख᳓ल्वाँ इव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/08_hato_yevAShaH.md">
-<details open><summary><h6>०८ हतो येवाषः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/08_hato_yevAShaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -848,8 +848,8 @@ The worm Saranga, white of hue, three-headed, with a triple hump, I split and te
 शृणा᳓म्यस्य पृष्टी᳓र᳓पि वृश्चामि य᳓च्छि᳓रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/09_trishIrShANaM_trikakudam.md">
-<details open><summary><h6>०९ त्रिशीर्षाणं त्रिककुदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/09_trishIrShANaM_trikakudam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -936,8 +936,8 @@ I kill you, worms, as Atri, as Kanva and Jamadagni killed. I crush the worms to 
 अग᳓स्त्यस्य ब्र᳓ह्मणा सं᳓ पिनष्म्यहं᳓ क्रि᳓मीन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/10_atrivadvaH_krimayo.md">
-<details open><summary><h6>१० अत्रिवद्वः क्रिमयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/10_atrivadvaH_krimayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1017,8 +1017,8 @@ The King of worms hath been destroyed, he who was lord of these is slain. Slain 
 हतो᳓ हत᳓माता क्रि᳓मिर्हत᳓भ्राता हत᳓स्वसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/11_hato_rAjA.md">
-<details open><summary><h6>११ हतो राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/11_hato_rAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1099,8 +1099,8 @@ Destroyed are his dependants, who those dwell around him are destroyed, And all 
 अ᳓थो ये᳓ क्षुल्लका᳓ इव स᳓र्वे ते᳓ क्रि᳓मयो हताः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/12_hatAso_asya.md">
-<details open><summary><h6>१२ हतासो अस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/12_hatAso_asya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1179,8 +1179,8 @@ Of every worm and insect, of the female and the male alike, I crush the head to 
 भिन᳓द्म्य᳓श्मना शि᳓रो द᳓हाम्यग्नि᳓ना मु᳓खम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/13_sarveShAM_cha.md">
-<details open><summary><h6>१३ सर्वेषां च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/023_krimighnam/13_sarveShAM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

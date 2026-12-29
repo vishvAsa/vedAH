@@ -2,8 +2,8 @@
 title = "००५ आत्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/_index.md">
-<details open><summary><h2>००५ आत्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. Mystic: on the offering or sacrifice.
@@ -46,8 +46,8 @@ A glorification of sacrifice
 य᳓त्र पू᳓र्वे +++(नानापात्रेषु पश्चात्)+++ साध्याः᳓ **स᳓न्ति** देवाः᳓ । १८
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/16_yajnena_yajnamayajanta.md">
-<details open><summary><h6>०१ यज्ञेन यज्ञमयजन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/16_yajnena_yajnamayajanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -521,8 +521,8 @@ dEvAs (celestials) performed yagn^ya, offering the yagn^ya to yagn^ya. Those wer
 स᳓ देवा᳓नाम᳓धिपतिर्बभूव सो᳓ अस्मा᳓सु द्र᳓विणमा᳓ दधातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/02_yajno_babhUva.md">
-<details open><summary><h6>०२ यज्ञो बभूव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/02_yajno_babhUva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -619,8 +619,8 @@ Sacrifice was, was manifest among us: it sprang to life and then in time grew st
 म᳓देम त᳓त्र परमे᳓ व्यो᳙मन्प᳓श्येम त᳓दु᳓दितौ सू᳓र्यस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/03_yaddevA_devAnhaviShA-yajantAmartyAnmanasA.md">
-<details open><summary><h6>०३ यद्देवा देवान्हविषाऽयजन्तामर्त्यान्मनसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/03_yaddevA_devAnhaviShA-yajantAmartyAnmanasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -706,8 +706,8 @@ Where the Gods worshipped Gods with their oblation, worship- ped immortals with 
 अ᳓स्ति नु᳓ त᳓स्मादो᳓जीयो य᳓द्विह᳓व्येनेजिरे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/04_yatpuruSheNa_haviShA.md">
-<details open><summary><h6>०४ यत्पुरुषेण हविषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/04_yatpuruSheNa_haviShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -798,8 +798,8 @@ With their oblation, Purusha, the Gods performed a sacrifice. A sacrifice more p
 य᳓ इमं᳓ यज्ञं᳓ म᳓नसा चिके᳓त प्र᳓ णो वोचस्त᳓मिहे᳓ह᳓ ब्रवः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/05_mugdhA_devA.md">
-<details open><summary><h6>०५ मुग्धा देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/05_mugdhA_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

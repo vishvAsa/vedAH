@@ -2,8 +2,8 @@
 title = "०६१ पूर्णायुः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/061_pUrNAyuH/_index.md">
-<details open><summary><h2>०६१ पूर्णायुः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/061_pUrNAyuH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 61. For length of life etc.
@@ -45,8 +45,8 @@ A prayer for long life prosperity and final happiness in heaven
 स्योनं᳓ मे सीद पुरुः᳓ पृणस्व प᳓वमानः स्वर्गे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/061_pUrNAyuH/01_tanUstanvA_me.md">
-<details open><summary><h6>०१ तनूस्तन्वा मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/061_pUrNAyuH/01_tanUstanvA_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

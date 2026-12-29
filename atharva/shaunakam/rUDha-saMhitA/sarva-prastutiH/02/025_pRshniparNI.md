@@ -2,8 +2,8 @@
 title = "०२५ पृश्निपर्णी"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/_index.md">
-<details open><summary><h2>०२५ पृश्निपर्णी ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 25. Against káṇvas: with a plant.
@@ -45,8 +45,8 @@ A charm against fiends who cause abortion
 उग्रा᳓ हि᳓ कण्वज᳓म्भनी ता᳓मभक्षि स᳓हस्वतीम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/01_shaM_no.md">
-<details open><summary><h6>०१ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/01_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -148,8 +148,8 @@ The Goddess Prisniparni hath blest us, and troubled Nirriti. Fierce crusher of t
 त᳓याहं᳓ दुर्णा᳓म्नां शि᳓रो वृश्चा᳓मि शकु᳓नेरिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/02_sahamAneyaM_prathamA.md">
-<details open><summary><h6>०२ सहमानेयं प्रथमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/02_sahamAneyaM_prathamA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -238,8 +238,8 @@ Victorious in the olden time this Prisniparni was brought forth: With her I clea
 गर्भादं᳓ क᳓ण्वं नाशय पृ᳓श्निपर्णि स᳓हस्व च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/03_arAyamasRkpAvAnaM_yashcha.md">
-<details open><summary><h6>०३ अरायमसृक्पावानं यश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/03_arAyamasRkpAvAnaM_yashcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -348,8 +348,8 @@ One or two of our mss. (W.I.), and several of SPP's, read in **b**
 तां᳓स्त्वं᳓ देवि पृ᳓श्निपर्ण्यग्नि᳓रिवानुद᳓हन्निहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/04_girimenA.N_A.md">
-<details open><summary><h6>०४ गिरिमेनाँ आ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/04_girimenA.N_A.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -436,8 +436,8 @@ The hateful fiend who drinks the blood, and him who take away the growth, The Ka
 त᳓मांसि य᳓त्र ग᳓छन्ति त᳓त्क्रव्या᳓दो अजीगमम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/05_parAcha_enAnpra.md">
-<details open><summary><h6>०५ पराच एनान्प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/05_parAcha_enAnpra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

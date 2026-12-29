@@ -2,8 +2,8 @@
 title = "०२७ अग्निः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/_index.md">
-<details open><summary><h2>०२७ अग्निः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 27. Āprī-hymn: to various divinities.
@@ -48,8 +48,8 @@ An Apri or Propitiatory hymn
 द्युम᳓त्तमा सुप्र᳓तीकः स᳓सूनुस्त᳓नून᳓पाद᳓सुरो भू᳓रिपाणिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/01_UrdhvA_asya.md">
-<details open><summary><h6>०१ ऊर्ध्वा अस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/01_UrdhvA_asya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -171,8 +171,8 @@ Uplifted be this sacrificer's fuel: lofty and brilliant be the flames of Agni! S
 देवो᳓ देवे᳓षु देवः᳓ पथो᳓ अनक्ति म᳓ध्वा घृते᳓न ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/02_devo_deveShu.md">
-<details open><summary><h6>०२ देवो देवेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/02_devo_deveShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 दे॒वो दे॒वेषु॑ दे॒वः प॒थो अ॑नक्ति॒ मध्वा॑ घृ॒तेन॑ ॥२॥
@@ -241,8 +241,8 @@ God among Gods, the God bedews the paths with fatness and' with mead.
 म᳓ध्वा यज्ञं᳓ नक्षति प्रैणानो᳓ न᳓राशं᳓सो अग्निः᳓ सुकृ᳓द्देवः᳓ सविता᳓ विश्व᳓वारः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/03_madhvA_yajnam.md">
-<details open><summary><h6>०३ मध्वा यज्ञम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/03_madhvA_yajnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -504,8 +504,8 @@ The kindly god Savitr, with every boon.
 अ᳓च्छाय᳓मेति श᳓वसा घृता᳓ चिदी᳓डानो व᳓ह्निर्न᳓मसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/04_achChAyameti_shavasA.md">
-<details open><summary><h6>०४ अच्छायमेति शवसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/04_achChAyameti_shavasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -716,8 +716,8 @@ Hither he comes with power and fatness also, the luminous,. implored with adorat
 अग्निः᳓ स्रु᳓चो अध्वरे᳓षु प्रय᳓क्षु स᳓ यक्षदस्य महिमा᳓नमग्नेः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/05_agniH_srucho.md">
-<details open><summary><h6>०५ अग्निः स्रुचो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/05_agniH_srucho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 अ॒ग्निः स्रुचो॑ अध्व॒रेषु॑ प्र॒यक्षु॒ स य॑क्षदस्य महि॒मान॑म॒ग्नेः ॥५॥
@@ -788,8 +788,8 @@ At holy rites and offerings Agni loveth the scoops: let this man worship Agni's 
 तरी᳓ मन्द्रा᳓सु प्रय᳓क्षु व᳓सवश्चा᳓तिष्ठन्वसुधा᳓तरश्च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/06_tarI_mandrAsu.md">
-<details open><summary><h6>०६ तरी मन्द्रासु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/06_tarI_mandrAsu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 त॒री म॒न्द्रासु॑ प्र॒यक्षु॒ वस॑व॒श्चाति॑ष्ठन् वसु॒धात॑रश्च ॥६॥
@@ -859,8 +859,8 @@ He is the furtherer at glad oblations: there stood the Vasus and the treasure-gi
 द्वा᳓रो देवी᳓र᳓न्वस्य वि᳓श्वे व्रतं᳓ रक्षन्ति विश्व᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/07_dvAro_devIranvasya.md">
-<details open><summary><h6>०७ द्वारो देवीरन्वस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/07_dvAro_devIranvasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 द्वारो॑ दे॒वीरन्व॑स्य॒ विश्वे॑ व्र॒तं र॑क्षन्ति वि॒श्वहा॑ ॥७॥
@@ -931,8 +931,8 @@ Ever the Doors divine, and all protect this worshipper's holy work.
 आ᳓ सुष्व᳓यन्ती यजते᳓ उपा᳓के उषा᳓सान᳓क्ते᳓मं᳓ यज्ञ᳓मवतामध्वरं᳓ नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/08_uruvyachasAgnerdhAmnA_patyamAne.md">
-<details open><summary><h6>०८ उरुव्यचसाग्नेर्धाम्ना पत्यमाने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/08_uruvyachasAgnerdhAmnA_patyamAne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 उ॒रु॒व्यच॑सा॒ऽग्नेर्धाम्ना॒ पत्य॑माने ।  
@@ -1011,8 +1011,8 @@ Far-reaching, ruling by the Law of Agni, May Dawn and Night, the holy, speeding 
 तिस्रो᳓ देवी᳓र्बर्हि᳓रे᳓दं᳓ सदन्तामि᳓डा स᳓रस्वती मही᳓ भा᳓रती गृणाना᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/09_daivA_hotAra.md">
-<details open><summary><h6>०९ दैवा होतार ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/09_daivA_hotAra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 दैवा॒ होता॑र ऊ॒र्ध्वम॑ध्व॒रं नो॒ऽग्नेर्जि॒ह्वया॒भि गृ॑णत गृ॒नता॑ नः॒ स्विऽष्टये ।  
@@ -1100,8 +1100,8 @@ Celestial Hotars, with the tongues of Agni praise and extol our lofty ceremony, 
 दे᳓व त्वष्टा राय᳓स्पो᳓षं वि᳓ ष्य ना᳓भिमस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/10_tannasturIpamadbhutaM_puruxu.md">
-<details open><summary><h6>१० तन्नस्तुरीपमद्भुतं पुरुक्षु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/10_tannasturIpamadbhutaM_puruxu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1192,8 +1192,8 @@ Three Goddesses upon this grass, be seated, Ida, Sarasvati, Mahi, and Bharati ad
 त्म᳓ना देवे᳓भ्यो अग्नि᳓र्हव्यं᳓ शमिता᳓ स्वदयतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/11_vanaspate-va_sRjA.md">
-<details open><summary><h6>११ वनस्पतेऽव सृजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/11_vanaspate-va_sRjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1277,8 +1277,8 @@ This our nutritious genial flow, God Tvashtar! and growth of wealth, pour down o
 इ᳓न्द्राय यज्ञं᳓ वि᳓श्वे देवा᳓ हवि᳓रिदं᳓ जुषन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/12_agne_svAhA.md">
-<details open><summary><h6>१२ अग्ने स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/12_agne_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

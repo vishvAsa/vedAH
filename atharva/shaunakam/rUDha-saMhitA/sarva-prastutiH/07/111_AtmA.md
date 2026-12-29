@@ -2,8 +2,8 @@
 title = "१११ आत्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/111_AtmA/_index.md">
-<details open><summary><h2>१११ आत्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/111_AtmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 111 (116). To a soma-vessel.
@@ -40,8 +40,8 @@ Translated: Henry, 44, 122; Griffith, i. 382.
 इह᳓ प्रजा᳓ जनय या᳓स्त आसु᳓ या᳓ अन्य᳓त्रेह᳓ ता᳓स्ते रमन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/111_AtmA/01_indrasya_kuxirasi.md">
-<details open><summary><h6>०१ इन्द्रस्य कुक्षिरसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/111_AtmA/01_indrasya_kuxirasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

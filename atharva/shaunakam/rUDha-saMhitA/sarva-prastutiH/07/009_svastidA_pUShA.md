@@ -2,8 +2,8 @@
 title = "००९ स्वस्तिदा पूषा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/009_svastidA_pUShA/_index.md">
-<details open><summary><h2>००९ स्वस्तिदा पूषा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/009_svastidA_pUShA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 9 (10). Praise and prayer to Pūshan.
@@ -47,8 +47,8 @@ A prayer to Pushan for protection and the recovery of lost property
 आ᳓ च प᳓रा च चरति प्रजान᳓न्
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/06_prapathe_pathAmajaniShTa.md">
-<details open><summary><h6>०१ प्रपथे पथामजनिष्ट ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/06_prapathe_pathAmajaniShTa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पूषा
@@ -439,8 +439,8 @@ Erzeugt ist Puschan auf der Bahn der Pfade auf Himmels Bahn und auf der Bahn der
 स्वस्तिदा᳓ आ᳓घृणिः स᳓र्ववीरो᳓ऽप्रयुच्छन्पुर᳓ एतु प्रजान᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/05_pUShemA_AshA.md">
-<details open><summary><h6>०२ पूषेमा आशा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/05_pUShemA_AshA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पूषा
@@ -861,8 +861,8 @@ Es kennet Puschan alle diese Orte, er führe uns mit sicherstem Geleite Mit ganz
 स्तोता᳓रस्त इह᳓ स्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/054/09_pUShantava_vrate.md">
-<details open><summary><h6>०३ पूषन्तव व्रते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/054/09_pUShantava_vrate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पूषा
@@ -1299,8 +1299,8 @@ In deiner Obhut werden wir, o Puschan, Schaden leiden nie; Wir bleiben deine Sä
 पु᳓नर्नो नष्ट᳓मा᳓जतु सं᳓ नष्टे᳓न गमेमहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/009_svastidA_pUShA/04_pari_pUShA.md">
-<details open><summary><h6>०४ परि पूषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/009_svastidA_pUShA/04_pari_pUShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

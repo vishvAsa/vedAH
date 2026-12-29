@@ -2,8 +2,8 @@
 title = "०३७ कृमिनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/_index.md">
-<details open><summary><h2>०३७ कृमिनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 37. Against various superhuman foes: with an herb.
@@ -45,8 +45,8 @@ A charm against Gandharvas and Apsarases
 त्व᳓या जघान कश्य᳓पस्त्व᳓या क᳓ण्वो अग᳓स्त्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/01_tvayA_pUrvamatharvANo.md">
-<details open><summary><h6>०१ त्वया पूर्वमथर्वाणो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/01_tvayA_pUrvamatharvANo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -155,8 +155,8 @@ With thee, O Plant, in olden time Atharvans smote and slew the fiends. Kasyapa s
 अ᳓जशृङ्ग्य᳓ज र᳓क्षः स᳓र्वान् गन्धे᳓न नाशय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/02_tvayA_vayamapsaraso.md">
-<details open><summary><h6>०२ त्वया वयमप्सरसो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/02_tvayA_vayamapsaraso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -267,8 +267,8 @@ With thee we scare and drive away Gandharvas and Apsarases. O Ajasringi, chase t
 त᳓त्प᳓रेताप्सरसः प्र᳓तिबुद्धा अभूतन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/03_nadIM_yantvapsaraso-pAm.md">
-<details open><summary><h6>०३ नदीं यन्त्वप्सरसोऽपाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/03_nadIM_yantvapsaraso-pAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -383,8 +383,8 @@ Let the Apsarases, puffed away, go to the river, to the ford,-- Guggulu, Pila, N
 त᳓त्प᳓रेताप्सरसः प्र᳓तिबुद्धा अभूतन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/04_yatrAshvatthA_nyagrodhA.md">
-<details open><summary><h6>०४ यत्राश्वत्था न्यग्रोधा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/04_yatrAshvatthA_nyagrodhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -497,8 +497,8 @@ Where great trees are, Asvatthas and Nyagrodhas with their leafy crests, There w
 त᳓त्प᳓रेताप्सरसः प्र᳓तिबुद्धा अभूतन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/05_yatra_vaH.md">
-<details open><summary><h6>०५ यत्र वः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/05_yatra_vaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -590,8 +590,8 @@ Hither hath come this one, the most effectual of herbs and plants.
 अजशृङ्ग्य᳙राटकी᳓ तीक्ष्णशृङ्गी᳓ व्यृ᳙षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/06_eyamagannoShadhInAM_vIrudhAm.md">
-<details open><summary><h6>०६ एयमगन्नोषधीनां वीरुधाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/06_eyamagannoShadhInAM_vIrudhAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -700,8 +700,8 @@ Let Ajasringi penetrate, Ara4aki with sharpened horn.
 भिन᳓द्मि मुष्का᳓व᳓पि यामि शे᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/07_AnRtyataH_shikhaNDino.md">
-<details open><summary><h6>०७ आनृत्यतः शिखण्डिनो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/07_AnRtyataH_shikhaNDino.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -787,8 +787,8 @@ From the Gandharva, dancing near, the lord of the Apsarases, Wearing the tuft of
 ता᳓भिर्हविरदा᳓न्गन्धर्वा᳓नवकादा᳓न्व्यृ᳙षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/08_bhImA_indrasya.md">
-<details open><summary><h6>०८ भीमा इन्द्रस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/08_bhImA_indrasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -878,8 +878,8 @@ With those dread hundred iron spears, the darts of Indra, let it pierce. The Bly
 ता᳓भिर्हविरदा᳓न्गन्धर्वा᳓नवकादा᳓न्व्यृ᳙षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/09_bhImA_indrasya.md">
-<details open><summary><h6>०९ भीमा इन्द्रस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/09_bhImA_indrasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -961,8 +961,8 @@ With those dread hundred golden spears, the darts of Indra, let it pierce. The B
 पिशाचा᳓न्त्स᳓र्वानोषधे प्र᳓ मृणीहि स᳓हस्व च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/10_avakAdAnabhishochAnapsu_jyotaya.md">
-<details open><summary><h6>१० अवकादानभिशोचानप्सु ज्योतय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/10_avakAdAnabhishochAnapsu_jyotaya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1060,8 +1060,8 @@ O Plant, be thou victorious, crush the Pisachas, one and all, Blyxa-fed, shining
 प्रियो᳓ दृश᳓ इव भूत्वा᳓ गन्धर्वः᳓ सचते स्त्रि᳓यस्त᳓मितो᳓ नाशयामसि ब्र᳓ह्मणा वीर्या᳙वता ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/11_shvevaikaH_kapirivaikaH.md">
-<details open><summary><h6>११ श्वेवैकः कपिरिवैकः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/11_shvevaikaH_kapirivaikaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1155,8 +1155,8 @@ Youthful, completely decked with hair, one monkey-like, one like a dog,-- So the
 अ᳓प धावतामर्त्या म᳓र्त्यान्मा᳓ सचध्वम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/12_jAyA_idvo.md">
-<details open><summary><h6>१२ जाया इद्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/12_jAyA_idvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

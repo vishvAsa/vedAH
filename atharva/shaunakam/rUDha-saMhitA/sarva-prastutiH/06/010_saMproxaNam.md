@@ -2,8 +2,8 @@
 title = "०१० संप्रोक्षणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/_index.md">
-<details open><summary><h2>०१० संप्रोक्षणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. Greeting to divinities etc. of the three spheres.
@@ -44,8 +44,8 @@ A thanksgiving for life, hearing, and sight
 पृथिव्यै᳓ श्रो᳓त्राय व᳓नस्प᳓तिभ्योऽग्न᳓ये᳓ऽधिपतये स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/01_pRthivyai_shrotrAya.md">
-<details open><summary><h6>०१ पृथिव्यै श्रोत्राय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/01_pRthivyai_shrotrAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -118,8 +118,8 @@ All hail for hearing to the Earth, to Trees, to Agni, sovran Lord!
 प्राणा᳓यान्त᳓रिक्षाय व᳓योभ्यो वाय᳓वे᳓ऽधिपतये स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/02_prANAyAntarixAya_vayobhyo.md">
-<details open><summary><h6>०२ प्राणायान्तरिक्षाय वयोभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/02_prANAyAntarixAya_vayobhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -193,8 +193,8 @@ All hail for breath to Air, for power to life to Vayu, sovran Lord!
 दिवे᳓ च᳓क्षुषे न᳓क्षत्रेभ्यः सू᳓र्याया᳓धिपतये स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/03_dive_chaxuShe.md">
-<details open><summary><h6>०३ दिवे चक्षुषे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/03_dive_chaxuShe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

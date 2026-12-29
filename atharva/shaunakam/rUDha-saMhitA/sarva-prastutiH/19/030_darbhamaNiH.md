@@ -2,8 +2,8 @@
 title = "०३० दर्भमणिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/_index.md">
-<details open><summary><h2>०३० दर्भमणिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 30. For protection etc.: with an amulet of darbhá.
@@ -45,8 +45,8 @@ A protective charm accompanying investiture with an amulet of Darbha grass
 ते᳓नेमं᳓ वर्मि᳓णं कृत्वा᳓ सप᳓त्नां जहि वीर्यैः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/01_yatte_darbha.md">
-<details open><summary><h6>०१ यत्ते दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/01_yatte_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -167,8 +167,8 @@ Darbha, with that good shield of thine, of hundred guards tilt death in eld, Arm
 त᳓मस्मै᳓ वि᳓श्वे त्वां᳓ देवा जर᳓से भ᳓र्तवा᳓ अदुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/02_shataM_te.md">
-<details open><summary><h6>०२ शतं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/02_shataM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -257,8 +257,8 @@ Darbha, thou hast a hundred shields, thou hast a thousand. manly powers. All God
 त्वा᳓मि᳓न्द्रस्याहुर्व᳓र्म त्वं᳓ राष्ट्रा᳓णि रक्षसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/03_tvAmAhurdevavarma_tvAm.md">
-<details open><summary><h6>०३ त्वामाहुर्देववर्म त्वाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/03_tvAmAhurdevavarma_tvAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -343,8 +343,8 @@ They call thee, 'Darbha, shield of Gods, they call the Brahmanas- pati. They cal
 मणिं᳓ क्षत्र᳓स्य व᳓र्धनं तनूपा᳓नं कृणोमि ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/04_sapatnaxayaNaM_darbha.md">
-<details open><summary><h6>०४ सपत्नक्षयणं दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/04_sapatnaxayaNaM_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -439,8 +439,8 @@ Darbha, destroyer of the foe, vexing the hearts of enemies, An Amulet that stren
 त᳓तो हिरण्य᳓यो बिन्दु᳓स्त᳓तो दर्भो᳓ अजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/05_yatsamudro_abhyakrandatparjanyo.md">
-<details open><summary><h6>०५ यत्समुद्रो अभ्यक्रन्दत्पर्जन्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/030_darbhamaNiH/05_yatsamudro_abhyakrandatparjanyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

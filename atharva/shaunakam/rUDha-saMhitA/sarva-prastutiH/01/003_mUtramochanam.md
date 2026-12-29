@@ -2,8 +2,8 @@
 title = "००३ मूत्रमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/_index.md">
-<details open><summary><h2>००३ मूत्रमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 3. Against obstruction of urine: with a reed.
@@ -45,8 +45,8 @@ A charm against constipation and suppression of urine
 ते᳓ना ते तन्वे᳙ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष्टे अस्तु बा᳓लि᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/01_vidmA_sharasya.md">
-<details open><summary><h6>०१ विद्मा शरस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/01_vidmA_sharasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -135,8 +135,8 @@ We know the father of the shaft, Parjanya strong with hundred powers: By this ma
 ते᳓ना ते तन्वे᳙ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष्टे अस्तु बा᳓लि᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/02_vidmA_sharasya.md">
-<details open><summary><h6>०२ विद्मा शरस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/02_vidmA_sharasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -222,8 +222,8 @@ We know the father of the shaft, Mitra, the Lord of hundred powers: By this, etc
 ते᳓ना ते तन्वे᳙ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष्टे अस्तु बा᳓लि᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/03_vidmA_sharasya.md">
-<details open><summary><h6>०३ विद्मा शरस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/03_vidmA_sharasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -308,8 +308,8 @@ We know the father of the shaft, Varuna, strong with hundred powers: By this, et
 ते᳓ना ते तन्वे᳙ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष्टे अस्तु बा᳓लि᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/04_vidmA_sharasya.md">
-<details open><summary><h6>०४ विद्मा शरस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/04_vidmA_sharasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -393,8 +393,8 @@ We know the father of the shaft, the Moon endowed with hundred powers: By this, 
 ते᳓ना ते तन्वे᳙ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष्टे अस्तु बा᳓लि᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/05_vidmA_sharasya.md">
-<details open><summary><h6>०५ विद्मा शरस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/05_vidmA_sharasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -478,8 +478,8 @@ We know the father of the shaft, the Sun endowed with hundred powers: By this ma
 एवा᳓ ते मू᳓त्रं मुच्यतां बहि᳓र्बा᳓लि᳓ति सर्वक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/06_yadAntreShu_gavInyoryadvastAvadhi.md">
-<details open><summary><h6>०६ यदान्त्रेषु गवीन्योर्यद्वस्तावधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/06_yadAntreShu_gavInyoryadvastAvadhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -566,8 +566,8 @@ Whate'er hath gathered, as it flowed, in bowels, bladder, or in groins, Thus let
 एवा᳓ ते मू᳓त्रं मुच्यतां बहि᳓र्बा᳓लि᳓ति सर्वक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/07_pra_te.md">
-<details open><summary><h6>०७ प्र ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/07_pra_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -651,8 +651,8 @@ I lay the passage open as one cleaves the dam that bars the lake: Thus let, etc.
 एवा᳓ ते मू᳓त्रं मुच्यतां बहि᳓र्बा᳓लि᳓ति सर्वक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/08_viShitaM_te.md">
-<details open><summary><h6>०८ विषितं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/08_viShitaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -733,8 +733,8 @@ Now hath the portal been unclosed as, of the sea that holds the flood: Thus let,
 एवा᳓ ते मू᳓त्रं मुच्यतां बहिर्बा᳓लि᳓ति सर्वक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/09_yatheShukA_parApatadavasRShTAdhi.md">
-<details open><summary><h6>०९ यथेषुका परापतदवसृष्टाधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/09_yatheShukA_parApatadavasRShTAdhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

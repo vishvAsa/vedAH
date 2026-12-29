@@ -2,8 +2,8 @@
 title = "०५९ शाप-मोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/059_shApa-mochanam/_index.md">
-<details open><summary><h2>०५९ शाप-मोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/059_shApa-mochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 59 (61). Against cursers.
@@ -45,8 +45,8 @@ An imprecation
 वृक्ष᳓ इव विद्यु᳓ता हत᳓ आ᳓ मू᳓लाद᳓नु शुष्यतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/059_shApa-mochanam/01_yo_naH.md">
-<details open><summary><h6>०१ यो नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/059_shApa-mochanam/01_yo_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

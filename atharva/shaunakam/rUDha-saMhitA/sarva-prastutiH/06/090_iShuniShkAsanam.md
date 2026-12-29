@@ -2,8 +2,8 @@
 title = "०९० इषुनिष्कासनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/090_iShuniShkAsanam/_index.md">
-<details open><summary><h2>०९० इषुनिष्कासनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/090_iShuniShkAsanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 90. For safety from Rudra's arrow.
@@ -40,8 +40,8 @@ Translated: Grill, 14, 168; Griffith, i. 294; Bloomfield, 11, 506.
 इदं᳓ ता᳓मद्य᳓ त्व᳓द्वयं᳓ वि᳓षूचीं वि᳓ वृहामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/090_iShuniShkAsanam/01_yAM_te.md">
-<details open><summary><h6>०१ यां ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/090_iShuniShkAsanam/01_yAM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -158,8 +158,8 @@ The shaft that Rudra hath shot forth against thy members and thy heart, Here do 
 ता᳓सां ते स᳓र्वासां वयं᳓ नि᳓र्विषा᳓णि ह्वयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/090_iShuniShkAsanam/02_yAste_shatam.md">
-<details open><summary><h6>०२ यास्ते शतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/090_iShuniShkAsanam/02_yAste_shatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -272,8 +272,8 @@ From all the hundred vessels spread throughout the members of thy frame. From al
 न᳓मो विसृज्य᳓मानायै न᳓मो नि᳓पतितायै ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/090_iShuniShkAsanam/03_namaste_rudrAsyate.md">
-<details open><summary><h6>०३ नमस्ते रुद्रास्यते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/090_iShuniShkAsanam/03_namaste_rudrAsyate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

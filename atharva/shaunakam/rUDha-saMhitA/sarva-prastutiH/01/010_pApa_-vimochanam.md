@@ -2,8 +2,8 @@
 title = "०१० पाप -विमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/010_pApa_-vimochanam/_index.md">
-<details open><summary><h2>०१० पाप -विमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/010_pApa_-vimochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. For some one's release from Varuṇa's wrath.
@@ -45,8 +45,8 @@ Absolution of a sinner after intercession with Varuna
 त᳓तस्प᳓रि ब्र᳓ह्मणा शा᳓शदान उग्र᳓स्य मन्यो᳓रु᳓दिमं᳓ नयामि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/010_pApa_-vimochanam/01_ayaM_devAnAmasuro.md">
-<details open><summary><h6>०१ अयं देवानामसुरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/010_pApa_-vimochanam/01_ayaM_devAnAmasuro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -140,8 +140,8 @@ This Lord is the Gods' ruler; for the wishes of Varuna the King must be accompli
 सह᳓स्रमन्या᳓न्प्र᳓ सुवामि साकं᳓ शतं᳓ जीवाति शर᳓दस्त᳓वाय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/010_pApa_-vimochanam/02_namaste_rAjanvaruNAstu.md">
-<details open><summary><h6>०२ नमस्ते राजन्वरुणास्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/010_pApa_-vimochanam/02_namaste_rAjanvaruNAstu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -238,8 +238,8 @@ Homage be paid, King Varuna, to thine anger; for thou, dread God, detectest ever
 रा᳓ज्ञस्त्वा सत्य᳓धर्मणो मुञ्चा᳓मि व᳓रुणादह᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/010_pApa_-vimochanam/03_yaduvakthAnRtamjihvayA_vRjinam.md">
-<details open><summary><h6>०३ यदुवक्थानृतम्जिह्वया वृजिनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/010_pApa_-vimochanam/03_yaduvakthAnRtamjihvayA_vRjinam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -329,8 +329,8 @@ Whatever falsehood thou hast told, much evil spoken with the tongue, I liberate 
 सजाता᳓नुग्रेहा᳓ वद ब्र᳓ह्म चा᳓प चिकीहि नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/010_pApa_-vimochanam/04_munchAmi_tvA.md">
-<details open><summary><h6>०४ मुञ्चामि त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/010_pApa_-vimochanam/04_munchAmi_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०१८ ईर्ष्याविनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/_index.md">
-<details open><summary><h2>०१८ ईर्ष्याविनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 18. Against jealousy.
@@ -45,8 +45,8 @@ A charm to banish jealousy
 अग्निं᳓ हृदय्यं᳙ शो᳓कं तं᳓ ते नि᳓र्वापयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/01_IrShyAyA_dhrAjim.md">
-<details open><summary><h6>०१ ईर्ष्याया ध्राजिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/01_IrShyAyA_dhrAjim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -130,8 +130,8 @@ The first approach of Jealousy, and that which followeth the first, The pain, th
 य᳓थोत᳓ मम्रु᳓षो म᳓न एवे᳓र्ष्यो᳓र्मृतं᳓ म᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/02_yathA_bhUmirmRtamanA.md">
-<details open><summary><h6>०२ यथा भूमिर्मृतमना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/02_yathA_bhUmirmRtamanA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -214,8 +214,8 @@ Even as the earth is dead to sense, yea, more unconscious than the dead, Even as
 त᳓तस्त ईर्ष्यां᳓ मुञ्चामि नि᳓रूष्मा᳓णं दृ᳓तेरिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/03_ado_yatte.md">
-<details open><summary><h6>०३ अदो यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/03_ado_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

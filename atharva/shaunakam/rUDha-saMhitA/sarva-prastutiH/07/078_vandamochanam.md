@@ -2,8 +2,8 @@
 title = "०७८ वन्दमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/078_vandamochanam/_index.md">
-<details open><summary><h2>०७८ वन्दमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/078_vandamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 78 (83). To Agni: in favor of some one.
@@ -45,8 +45,8 @@ A charm for a prince's prosperity
 इहै᳓व᳓ त्व᳓म᳓जस्र एध्यग्ने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/078_vandamochanam/01_vi_te.md">
-<details open><summary><h6>०१ वि ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/078_vandamochanam/01_vi_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ I free thee from the cord, I loose the bond, I loose the fastening. Even here, p
 दीदिह्य᳙स्म᳓भ्यं द्र᳓विणेह᳓ भद्रं᳓ प्रे᳓मं᳓ वोचो हविर्दां᳓ देव᳓तासु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/078_vandamochanam/02_asmai_xatrANi.md">
-<details open><summary><h6>०२ अस्मै क्षत्राणि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/078_vandamochanam/02_asmai_xatrANi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

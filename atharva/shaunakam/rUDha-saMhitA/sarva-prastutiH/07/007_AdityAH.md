@@ -2,8 +2,8 @@
 title = "००७ आदित्याः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/007_AdityAH/_index.md">
-<details open><summary><h2>००७ आदित्याः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/007_AdityAH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7 (8). Praise of the Ādityas.
@@ -45,8 +45,8 @@ Praise of the Adityas
 ते᳓षां हि᳓ धा᳓म गभिष᳓क्समुद्रि᳓यं नै᳓नान्न᳓मसा परो᳓ अस्ति क᳓श्चन᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/007_AdityAH/01_diteH_putrANAmaditerakAriShamava.md">
-<details open><summary><h6>०१ दितेः पुत्राणामदितेरकारिषमव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/007_AdityAH/01_diteH_putrANAmaditerakAriShamava.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

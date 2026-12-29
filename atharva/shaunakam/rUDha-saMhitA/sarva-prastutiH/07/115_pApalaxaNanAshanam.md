@@ -2,8 +2,8 @@
 title = "११५ पापलक्षणनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/_index.md">
-<details open><summary><h2>११५ पापलक्षणनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 115 (120). Against ill luck.
@@ -36,8 +36,8 @@ The first two verses are found also in Pāipp. xx. It is used by Kāuś. (18. 16
 अयस्म᳓येनाङ्के᳓न द्विषते᳓ त्वा᳓ सजामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/01_pra_patetaH.md">
-<details open><summary><h6>०१ प्र पतेतः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/01_pra_patetaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -127,8 +127,8 @@ Hence. Evil Fortune! fly away, vanish from this place and from that. We fix thee
 अन्य᳓त्रास्म᳓त्सवितस्ता᳓मितो᳓ धा हि᳓रण्यहस्तो व᳓सु नो र᳓राणः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/02_yA_mA.md">
-<details open><summary><h6>०२ या मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/02_yA_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -258,8 +258,8 @@ Granting us riches, Savitar! golden-banded, send thou away from us to other regi
 ता᳓सां पा᳓पिष्ठा नि᳓रितः᳓ प्र᳓ हिण्मः शिवा᳓ अस्म᳓भ्यं जातवेदो नि᳓ यच्छ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/03_ekashataM_laxmyo.md">
-<details open><summary><h6>०३ एकशतं लक्ष्म्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/03_ekashataM_laxmyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -349,8 +349,8 @@ One and a hundred Fortunes all together are at his birth born with a mortal's bo
 र᳓मन्तां पु᳓ण्या लक्ष्मी᳓र्याः᳓ पापी᳓स्ता᳓ अनीनशम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/04_etA_enA.md">
-<details open><summary><h6>०४ एता एना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/04_etA_enA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

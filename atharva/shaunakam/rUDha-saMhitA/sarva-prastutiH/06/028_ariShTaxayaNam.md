@@ -2,8 +2,8 @@
 title = "०२८ अरिष्टक्षयणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/_index.md">
-<details open><summary><h2>०२८ अरिष्टक्षयणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 28. Against birds of ill omen etc.
@@ -45,8 +45,8 @@ A charm to avert misfortune foreshown by the coming of a dove
 संलोभ᳓यन्तो दुरिता᳓ पदा᳓नि हित्वा᳓ न ऊ᳓र्जं प्र᳓ पदात्प᳓थिष्ठः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/01_RchA_kapotam.md">
-<details open><summary><h6>०१ ऋचा कपोतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/01_RchA_kapotam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -140,8 +140,8 @@ Drive forth the Dove, chase it with holy verses: rejoicing bring we hither food 
 देवे᳓ष्वक्रत श्र᳓वः क᳓ इमाँ᳓ आ᳓ दधर्षति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/02_parImegnimarShata_parIme.md">
-<details open><summary><h6>०२ परीमेग्निमर्षत परीमे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/02_parImegnimarShata_parIme.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -231,8 +231,8 @@ These men have strengthened Agni's might, these men have brought the kine to us.
 यो᳓स्ये᳓शे द्विप᳓दो य᳓श्च᳓तुष्पदस्त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/03_yaH_prathamaH.md">
-<details open><summary><h6>०३ यः प्रथमः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/03_yaH_prathamaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

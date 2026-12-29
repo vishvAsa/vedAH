@@ -2,8 +2,8 @@
 title = "१३० स्मरः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/_index.md">
-<details open><summary><h2>१३० स्मरः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 130. To win a man's love.
@@ -40,8 +40,8 @@ Translated: Weber, Ind. Stud. v. 244; Ludwig, p. 515; Grill, 58, 174; Griffith, 
 दे᳓वाः प्र᳓ हिणुत स्मर᳓मसौ᳓ मा᳓म᳓नु शोचतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/01_rathajitAM_rAthajiteyInAmapsarasAmayam.md">
-<details open><summary><h6>०१ रथजितां राथजितेयीनामप्सरसामयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/01_rathajitAM_rAthajiteyInAmapsarasAmayam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -133,8 +133,8 @@ This is the Apsarases' love-spell, the conquering, resistless ones'. Send the sp
 दे᳓वाः प्र᳓ हिणुत स्मर᳓मसौ᳓ मा᳓म᳓नु शोचतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/02_asau_me.md">
-<details open><summary><h6>०२ असौ मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/02_asau_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -225,8 +225,8 @@ I pray, may he remember me, think of me, loving and beloved. Send forth the spel
 दे᳓वाः प्र᳓ हिणुत स्मर᳓मसौ᳓ मा᳓म᳓नु शोचतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/03_yathA_mama.md">
-<details open><summary><h6>०३ यथा मम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/03_yathA_mama.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -313,8 +313,8 @@ That he may think of me, that I may never, never think of him,. Send forth the s
 अ᳓ग्न उ᳓न्मादया त्व᳓मसौ᳓ मा᳓म᳓नु शोचतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/04_unmAdayata_maruta.md">
-<details open><summary><h6>०४ उन्मादयत मरुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/04_unmAdayata_maruta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

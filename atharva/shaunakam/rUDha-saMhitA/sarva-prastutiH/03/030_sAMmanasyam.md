@@ -2,8 +2,8 @@
 title = "०३० सांमनस्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/_index.md">
-<details open><summary><h2>०३० सांमनस्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 30. For concord.
@@ -41,8 +41,8 @@ On the means to obtain immunity from taxation in the next world
 अन्यो᳓ अन्य᳓मभि᳓ हर्यत वत्सं᳓ जात᳓मिवाघ्न्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/01_sahRdayaM_sAmmanasyamavidveSham.md">
-<details open><summary><h6>०१ सहृदयं साम्मनस्यमविद्वेषम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/01_sahRdayaM_sAmmanasyamavidveSham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -126,8 +126,8 @@ Freedom from hate I bring to you, concord and unanimity. Love one another as the
 जाया᳓ प᳓त्ये म᳓धुमतीं वा᳓चं वदतु शन्तिवा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/02_anuvrataH_pituH.md">
-<details open><summary><h6>०२ अनुव्रतः पितुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/02_anuvrataH_pituH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -239,8 +239,8 @@ One-minded with his mother let the son be loyal to his sire. Let the wife, calm 
 सम्य᳓ञ्चः स᳓व्रता भूत्वा᳓ वा᳓चं वदत भद्र᳓या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/03_mA_bhrAtA.md">
-<details open><summary><h6>०३ मा भ्राता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/03_mA_bhrAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -325,8 +325,8 @@ No brother hate his brother, no sister to sister be unkind. Unanimous, with one 
 त᳓त्कृण्मो ब्र᳓ह्म वो गृहे᳓ संज्ञा᳓नं पु᳓रुषेभ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/04_yena_devA.md">
-<details open><summary><h6>०४ येन देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/04_yena_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -413,8 +413,8 @@ That spell through which Gods sever not, nor ever bear each other hate, That spe
 अन्यो᳓ अन्य᳓स्मै वल्गु᳓ व᳓दन्त ए᳓त सध्रीची᳓नान्वः सं᳓मनसस्कृणोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/05_jyAyasvantashchittino_mA.md">
-<details open><summary><h6>०५ ज्यायस्वन्तश्चित्तिनो मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/05_jyAyasvantashchittino_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -514,8 +514,8 @@ Intelligent, submissive, rest united, friendly and kind, bearing the yoke togeth
 सम्य᳓ञ्चोऽग्निं᳓ सपर्यतारा᳓ ना᳓भिमिवाभि᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/06_samAnI_prapA.md">
-<details open><summary><h6>०६ समानी प्रपा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/06_samAnI_prapA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -605,8 +605,8 @@ Let what you drink, your share of food be common together, with one common bond 
 देवा᳓ इवामृ᳓तं र᳓क्षमाणाः सायं᳓प्रातः सौमनसो᳓ वो अस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/07_sadhrIchInAnvaH_sammanasaskRNomyekashnuShTIntsa.md">
-<details open><summary><h6>०७ सध्रीचीनान्वः सम्मनसस्कृणोम्येकश्नुष्टीन्त्संवननेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/07_sadhrIchInAnvaH_sammanasaskRNomyekashnuShTIntsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०५४ अध्यापकविघ्नशमनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/054_adhyApakavighnashamanam/_index.md">
-<details open><summary><h2>०५४ अध्यापकविघ्नशमनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/054_adhyApakavighnashamanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 54 (56, 57. 1). Extolling verse and chant.
@@ -45,8 +45,8 @@ A charm to obtain knowledge of the Veda
 एते᳓ स᳓दसि राजतो यज्ञं᳓ देवे᳓षु यच्छतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/054_adhyApakavighnashamanam/01_RchaM_sAma.md">
-<details open><summary><h6>०१ ऋचं साम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/054_adhyApakavighnashamanam/01_RchaM_sAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -181,8 +181,8 @@ We worship holy Verse and Song, by which they carry out their acts, Shining in o
 एष᳓ मा त᳓स्मान्मा᳓ हिंसीद्वे᳓दः पृष्टः᳓ शचीपते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/054_adhyApakavighnashamanam/02_RchaM_sAma.md">
-<details open><summary><h6>०२ ऋचं साम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/054_adhyApakavighnashamanam/02_RchaM_sAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ऋचं॒ साम॒ यदप्रा॑क्षं ह॒विरोजो॑ यजु॒र्बल॑म्।  

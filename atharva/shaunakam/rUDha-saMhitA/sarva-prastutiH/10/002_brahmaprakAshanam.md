@@ -2,8 +2,8 @@
 title = "००२ ब्रह्मप्रकाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/_index.md">
-<details open><summary><h2>००२ ब्रह्मप्रकाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. The wonderful structure of man.
@@ -45,8 +45,8 @@ Purusha, Primeval Man or humanity personified
 के᳓नाङ्गु᳓लीः पे᳓शनीः के᳓न खा᳓नि के᳓नोच्छ्लङ्खौ᳓ मध्यतः᳓ कः᳓ प्रतिष्ठा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/01_kena_pArShNI.md">
-<details open><summary><h6>०१ केन पार्ष्णी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/01_kena_pArShNI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -172,8 +172,8 @@ Who framed the heels of Purusha? Who fashioned the flesh of him? Who formed and 
 ज᳓ङ्घे निरृ᳓त्य न्य᳙दधुः क्व᳙ स्विज्जा᳓नुनोः सन्धी᳓ क᳓ उ त᳓च्चिकेत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/02_kasmAnnu_gulphAvadharAvakRNvannaShThIvantAvutta.md">
-<details open><summary><h6>०२ कस्मान्नु गुल्फावधरावकृण्वन्नष्ठीवन्तावुत्तरौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/02_kasmAnnu_gulphAvadharAvakRNvannaShThIvantAvutta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -271,8 +271,8 @@ Whence did they make the ankles that are under, and the knee- bones of Purusha a
 श्रो᳓णी य᳓दूरू᳓ क᳓ उ त᳓ज्जजान या᳓भ्यां कु᳓सिन्धं सु᳓दृढं बभू᳓व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/03_chatuShTayaM_yujyate.md">
-<details open><summary><h6>०३ चतुष्टयं युज्यते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/03_chatuShTayaM_yujyate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -393,8 +393,8 @@ A fourfold frame is fixt with ends connected, and up above the knees a yielding 
 क᳓ति स्त᳓नौ व्य᳙दधुः कः᳓ कफोडौ᳓ क᳓ति स्कन्धा᳓न्क᳓ति पृष्टी᳓रचिन्वन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/04_kati_devAH.md">
-<details open><summary><h6>०४ कति देवाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/04_kati_devAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -531,8 +531,8 @@ Who and how many were those Gods who fastened the chest of Purusha and neck toge
 अं᳓सौ को᳓ अस्य त᳓द्देवः᳓ कु᳓सिन्धे अ᳓ध्या᳓ दधौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/05_ko_asya.md">
-<details open><summary><h6>०५ को अस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/05_ko_asya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -619,8 +619,8 @@ Who put together both his arms and said, Let him show manly strength? Who and wh
 ये᳓षां पुरुत्रा᳓ विजय᳓स्य मह्म᳓नि च᳓तुष्पादो द्विप᳓दो य᳓न्ति या᳓मम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/06_kaH_sapta.md">
-<details open><summary><h6>०६ कः सप्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/06_kaH_sapta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -744,8 +744,8 @@ Who pierced the seven openings in the head? Who made these ears, these nostrils,
 स᳓ आ᳓ वरीवर्ति भु᳓वनेष्वन्त᳓रपो᳓ व᳓सानः क᳓ उ त᳓च्चिकेत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/07_hanvorhi_jihvAmadadhAtpurUchImadhA.md">
-<details open><summary><h6>०७ हन्वोर्हि जिह्वामदधात्पुरूचीमधा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/07_hanvorhi_jihvAmadadhAtpurUchImadhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -839,8 +839,8 @@ He set within the jaws the tongue that reaches far, and thereon placed Speech th
 चित्वा᳓ चि᳓त्यं ह᳓न्वोः पू᳓रुषस्य दि᳓वं रुरोह कतमः᳓ स᳓ देवः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/08_mastiShkamasya_yatamo.md">
-<details open><summary><h6>०८ मस्तिष्कमस्य यतमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/08_mastiShkamasya_yatamo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -960,8 +960,8 @@ Who was he, first, of all the Gods who fashioned his skull and brain and occiput
 आनन्दा᳓नुग्रो᳓ न᳓न्दांश्च क᳓स्माद्वहति पू᳓रुषः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/09_priyApriyANi_bahulA.md">
-<details open><summary><h6>०९ प्रियाप्रियाणि बहुला ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/09_priyApriyANi_bahulA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1067,8 +1067,8 @@ Whence bringeth mighty Purusha both pleasant and unpleasant things, Of varied so
 रा᳓द्धिः स᳓मृद्धिर᳓व्यृद्धिर्मति᳓रु᳓दितयः कु᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/10_ArtiravartirnirRtiH_kuto.md">
-<details open><summary><h6>१० आर्तिरवर्तिर्निरृतिः कुतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/10_ArtiravartirnirRtiH_kuto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1153,8 +1153,8 @@ Whence is there found in Purusha want, evil, suffering, dis- tress? Whence come 
 तीव्रा᳓ अरुणा᳓ लो᳓हिनीस्ताम्रधूम्रा᳓ ऊर्ध्वा᳓ अ᳓वाचीः पु᳓रुषे तिर᳓श्चीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/11_ko_asminnApo.md">
-<details open><summary><h6>११ को अस्मिन्नापो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/11_ko_asminnApo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1274,8 +1274,8 @@ Who stored in him floods turned in all directions, moving diverse and formed to 
 गातुं᳓ को᳓ अस्मिन्कः᳓ केतुं᳓ क᳓श्चरि᳓त्राणि पू᳓रुषे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/12_ko_asminrUpamadadhAtko.md">
-<details open><summary><h6>१२ को अस्मिन्रूपमदधात्को ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/12_ko_asminrUpamadadhAtko.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1362,8 +1362,8 @@ Who gave him visible form and shape? Who gave him magni- tude and name? Who gave
 समान᳓मस्मिन्को᳓ देवो᳓ऽधि शिश्राय पू᳓रुषे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/13_ko_asminprANamavayatko.md">
-<details open><summary><h6>१३ को अस्मिन्प्राणमवयत्को ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/13_ko_asminprANamavayatko.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1476,8 +1476,8 @@ Who wove the vital air in him, who filled him with the down- ward breath? What G
 को᳓ अस्मिन्त्सत्यं᳓ को᳓ऽनृतं कु᳓तो मृत्युः᳓ कु᳓तोऽमृ᳓तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/14_ko_asminyajnamadadhAdeko.md">
-<details open><summary><h6>१४ को अस्मिन्यज्ञमदधादेको ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/14_ko_asminyajnamadadhAdeko.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1564,8 +1564,8 @@ What God, what only Deity placed sacrifice in Purusha? Who gave him truth and fa
 ब᳓लं को᳓ अस्मै प्रा᳓यच्छत्को᳓ अस्याकल्पयज्जव᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/15_ko_asmai.md">
-<details open><summary><h6>१५ को अस्मै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/15_ko_asmai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1653,8 +1653,8 @@ Who wrapped a garment round him? Who arranged the life he hath to live? Who gran
 उष᳓सं के᳓ना᳓न्वैन्द्ध के᳓न सायंभवं᳓ ददे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/16_kenApo_anvatanuta.md">
-<details open><summary><h6>१६ केनापो अन्वतनुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/16_kenApo_anvatanuta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1769,8 +1769,8 @@ Through whom did he spread waters out, through whom did he make Day to shine? Th
 मेधां᳓ को᳓ अस्मिन्न᳓ध्यौहत्को᳓ बाणं᳓ को᳓ नृ᳓तो दधौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/17_ko_asminreto.md">
-<details open><summary><h6>१७ को अस्मिन्रेतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/17_ko_asminreto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1891,8 +1891,8 @@ Who set the seed in him and said, Still be the thread of life spun out? Who gave
 के᳓नाभि᳓ मह्ना᳓ प᳓र्वतान्के᳓न क᳓र्माणि पु᳓रुषः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/18_kenemAM_bhUmimaurNotkena.md">
-<details open><summary><h6>१८ केनेमां भूमिमौर्णोत्केन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/18_kenemAM_bhUmimaurNotkena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2006,8 +2006,8 @@ Through whom did he bedeck the earth, through whom did he encompass heaven? Whos
 के᳓न यज्ञं᳓ च श्रद्धां᳓ च के᳓नास्मिन्नि᳓हितं म᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/19_kena_parjanyamanveti.md">
-<details open><summary><h6>१९ केन पर्जन्यमन्वेति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/19_kena_parjanyamanveti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2094,8 +2094,8 @@ Through whom seeks he Parjanya out, and Soma of the piercing sight? Through whom
 के᳓नेम᳓मग्निं᳓ पू᳓रुषः के᳓न संवत्सरं᳓ ममे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/20_kena_shrotriyamApnoti.md">
-<details open><summary><h6>२० केन श्रोत्रियमाप्नोति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/20_kena_shrotriyamApnoti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2178,8 +2178,8 @@ What leads him to the learned priest? What leads him to this Lord Supreme? How d
 ब्र᳓ह्मेम᳓मग्निं᳓ पू᳓रुषो ब्र᳓ह्म संवत्सरं᳓ ममे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/21_brahma_shrotriyamApnoti.md">
-<details open><summary><h6>२१ ब्रह्म श्रोत्रियमाप्नोति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/21_brahma_shrotriyamApnoti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2266,8 +2266,8 @@ He, Brahma gains the learned priest, he Brahma, gains this Lord Supreme. As Brah
 के᳓नेद᳓मन्य᳓न्न᳓क्षत्रं के᳓न स᳓त्क्षत्र᳓मुच्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/22_kena_devA.N.md">
-<details open><summary><h6>२२ केन देवाँ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/22_kena_devA.N.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2387,8 +2387,8 @@ Through whom doth he abide with Gods? Through whom with the Celestial Tribes? Wh
 ब्र᳓ह्मेद᳓मन्य᳓न्न᳓क्षत्रं ब्र᳓ह्म स᳓त्क्षत्र᳓मुच्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/23_brahma_devA.N.md">
-<details open><summary><h6>२३ ब्रह्म देवाँ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/23_brahma_devA.N.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2473,8 +2473,8 @@ Brahma inhabits with the Gods, Brahma among the Heavenly Tribes. Brahma this oth
 के᳓नेद᳓मूर्ध्वं᳓ तिर्य᳓क्चान्त᳓रिक्षं व्य᳓चो हित᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/24_keneyaM_bhUmirvihitA.md">
-<details open><summary><h6>२४ केनेयं भूमिर्विहिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/24_keneyaM_bhUmirvihitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2589,8 +2589,8 @@ By whom was this our earth disposed? By whom was heaven placed over it? By whom 
 ब्र᳓ह्मेद᳓मूर्ध्वं᳓ तिर्य᳓क्चान्त᳓रिक्षं व्य᳓चो हित᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/25_brahmaNA_bhUmirvihitA.md">
-<details open><summary><h6>२५ ब्रह्मणा भूमिर्विहिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/25_brahmaNA_bhUmirvihitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2706,8 +2706,8 @@ By Brahma was this earth disposed: Brahma is sky arranged above. Brahma is this 
 मस्ति᳓ष्कादूर्ध्वः᳓ प्रै᳓रयत्प᳓वमानो᳓ऽधि शीर्षतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/26_mUrdhAnamasya_saMsIvyAtharvA.md">
-<details open><summary><h6>२६ मूर्धानमस्य संसीव्याथर्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/26_mUrdhAnamasya_saMsIvyAtharvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2821,8 +2821,8 @@ Together, with his needle hath Atharvan sewn his head and heart. And Pavamana ho
 त᳓त्प्राणो᳓ अभि᳓ रक्षति शि᳓रो अ᳓न्नम᳓थो म᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/27_tadvA_atharvaNaH.md">
-<details open><summary><h6>२७ तद्वा अथर्वणः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/27_tadvA_atharvaNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2935,8 +2935,8 @@ That is indeed Atharvan's head, the well-closed casket of the Gods. Spirit and F
 पु᳓रं यो᳓ ब्र᳓ह्मणो वे᳓द य᳓स्याः पु᳓रुष उच्य᳓ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/28_Urdhvo_nu.md">
-<details open><summary><h6>२८ ऊर्ध्वो नु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/28_Urdhvo_nu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3035,8 +3035,8 @@ Stationed on high, Purusha hath pervaded all regions spread aloft and stretched 
 त᳓स्मै ब्र᳓ह्म च ब्राह्मा᳓श्च च᳓क्षुः प्राणं᳓ प्रजां᳓ ददुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/29_yo_vai.md">
-<details open><summary><h6>२९ यो वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/29_yo_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3127,8 +3127,8 @@ Yea, knows that fort of Brahma girt about with immortality, Brahma and Brahmas h
 पु᳓रं यो᳓ ब्र᳓ह्मणो वे᳓द य᳓स्याः पु᳓रुष उच्य᳓ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/30_na_vai.md">
-<details open><summary><h6>३० न वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/30_na_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3244,8 +3244,8 @@ Sight leaves him not, breath quits not him before life's natural decay, Who know
 त᳓स्यां हिरण्य᳓यः को᳓शः स्वर्गो᳓ ज्यो᳓तिषा᳓वृतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/31_aShTAchakrA_navadvArA.md">
-<details open><summary><h6>३१ अष्टाचक्रा नवद्वारा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/31_aShTAchakrA_navadvArA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3379,8 +3379,8 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 त᳓स्मिन्य᳓द्यक्ष᳓मात्मन्व᳓त्त᳓द्वै᳓ ब्रह्मवि᳓दो विदुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/32_tasminhiraNyaye_koshe.md">
-<details open><summary><h6>३२ तस्मिन्हिरण्यये कोशे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/32_tasminhiraNyaye_koshe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3491,8 +3491,8 @@ Men deep in lore of Brahma know that Animated Being which Dwells in the golden t
 पु᳓रं हिरण्य᳓यीं ब्र᳓ह्मा᳓ विवेशा᳓पराजिताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/33_prabhrAjamAnAM_hariNIm.md">
-<details open><summary><h6>३३ प्रभ्राजमानां हरिणीम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/33_prabhrAjamAnAM_hariNIm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

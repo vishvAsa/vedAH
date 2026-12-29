@@ -2,8 +2,8 @@
 title = "०७१ अन्नम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/_index.md">
-<details open><summary><h2>०७१ अन्नम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 71. Against harm from improper food.
@@ -45,8 +45,8 @@ A priest's benediction after meat
 य᳓देव᳓ किं᳓ च प्रतिजग्र᳓हाह᳓मग्नि᳓ष्ट᳓द्धो᳓ता सु᳓हुतं कृणोतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/01_yadannamadmi_bahudhA.md">
-<details open><summary><h6>०१ यदन्नमद्मि बहुधा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/01_yadannamadmi_bahudhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -145,8 +145,8 @@ What food I eat of varied form and nature, food whether gold, or horse, sheep, g
 य᳓स्मान्मे म᳓न उ᳓दिव रा᳓रजीत्यग्नि᳓ष्ट᳓द्धो᳓ता सु᳓हुतं कृणोतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/02_yanmA_hutamahutamAjagAma.md">
-<details open><summary><h6>०२ यन्मा हुतमहुतमाजगाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/02_yanmA_hutamahutamAjagAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -242,8 +242,8 @@ Whatever, sacrificed or not, hath reached me, bestowed by men and sanctioned by 
 वैश्वानर᳓स्य महतो᳓ महिम्ना᳓ शिवं᳓ म᳓ह्यं म᳓धुमदस्त्व᳓न्नम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/03_yadannamadmyanRtena_devA.md">
-<details open><summary><h6>०३ यदन्नमद्म्यनृतेन देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/03_yadannamadmyanRtena_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

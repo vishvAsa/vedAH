@@ -2,8 +2,8 @@
 title = "१२५ वीरस्य रथः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/125_vIrasya_rathaH/_index.md">
-<details open><summary><h2>१२५ वीरस्य रथः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/125_vIrasya_rathaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 125. To the war-chariot: for its success.
@@ -40,8 +40,8 @@ Translated: by the RV. translators; and, as AV. hymn, by Ludwig again, p. 459; G
 गो᳓भिः सं᳓नद्धो असि वीड᳓यस्वास्थाता᳓ ते जयतु जे᳓त्वानि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/26_vanaspate_vIDvango.md">
-<details open><summary><h6>०१ वनस्पते वीड्वङ्गो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/26_vanaspate_vIDvango.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - रथः
@@ -627,8 +627,8 @@ O Wagengestell, sei fest an deinen Gliedern, uns ein Gefährte, vordringend, hel
 अपा᳓मोज्मा᳓नं प᳓रि गो᳓भिरा᳓वृतमिन्द्रस्य व᳓ज्रं हविषा र᳓थं यज ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/27_divaspRthivyAH_paryoja.md">
-<details open><summary><h6>०२ दिवस्पृथिव्याः पर्योज ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/27_divaspRthivyAH_paryoja.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - रथः
@@ -1217,8 +1217,8 @@ Die von der Erde und dem Himmel entnommene Kraft, die von den Bäumen hergenomme
 स᳓ इमां᳓ नो हव्य᳓दातिं जुषाणो᳓ दे᳓व रथ प्र᳓ति हव्या᳓ गृभाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/28_indrasya_vajro.md">
-<details open><summary><h6>०३ इन्द्रस्यौजो मरुतामनीकम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/28_indrasya_vajro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - रथः

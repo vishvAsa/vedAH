@@ -2,8 +2,8 @@
 title = "०१७ गर्भदृंहणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/_index.md">
-<details open><summary><h2>०१७ गर्भदृंहणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 17. Against premature birth.
@@ -45,8 +45,8 @@ A charm to ensure conception
 एवा᳓ ते ध्रियतां ग᳓र्भो अ᳓नु सू᳓तुं स᳓वितवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/01_yatheyaM_pRthivI.md">
-<details open><summary><h6>०१ यथेयं पृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/01_yatheyaM_pRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -133,8 +133,8 @@ Even as this mighty Earth conceived the germ of all the things that be, So may t
 एवा᳓ ते ध्रियतां ग᳓र्भो अ᳓नु सू᳓तुं स᳓वितवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/02_yatheyaM_pRthivI.md">
-<details open><summary><h6>०२ यथेयं पृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/02_yatheyaM_pRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -221,8 +221,8 @@ Even as this mighty Earth hath borne and bears the stately forest trees, So may 
 एवा᳓ ते ध्रियतां ग᳓र्भो अ᳓नु सू᳓तुं स᳓वितवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/03_yatheyaM_pRthivI.md">
-<details open><summary><h6>०३ यथेयं पृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/03_yatheyaM_pRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -307,8 +307,8 @@ Even as this mighty Earth hath borne and bears the mountains and the hills, So m
 एवा᳓ ते ध्रियतां ग᳓र्भो अ᳓नु सू᳓तुं स᳓वितवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/04_yatheyaM_pRthivI.md">
-<details open><summary><h6>०४ यथेयं पृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/04_yatheyaM_pRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

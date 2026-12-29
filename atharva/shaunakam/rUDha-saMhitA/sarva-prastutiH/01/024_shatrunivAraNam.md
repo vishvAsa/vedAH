@@ -2,8 +2,8 @@
 title = "०२४ शत्रुनिवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/024_shatrunivAraNam/_index.md">
-<details open><summary><h2>०२४ शत्रुनिवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/024_shatrunivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 24. Against leprosy.
@@ -45,8 +45,8 @@ A charm against leprosy
 त᳓दासुरी᳓ युधा᳓ जिता᳓ रूपं᳓ चक्रे व᳓नस्प᳓तीन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/024_shatrunivAraNam/01_suparNo_jAtaH.md">
-<details open><summary><h6>०१ सुपर्णो जातः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/024_shatrunivAraNam/01_suparNo_jAtaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -166,8 +166,8 @@ First, before all, the strong-winged Bird was born;; thou wast the gall thereof.
 अ᳓नीनशत्किला᳓सं स᳓रूपामकरत्त्व᳓चम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/024_shatrunivAraNam/02_AsurI_chakre.md">
-<details open><summary><h6>०२ आसुरी चक्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/024_shatrunivAraNam/02_AsurI_chakre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -249,8 +249,8 @@ The Asuri made, first of all, this medicine for leprosy, this banisher of lepros
 सरूपकृ᳓त्त्व᳓मोषधे सा᳓ स᳓रूपमिदं᳓ कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/024_shatrunivAraNam/03_sarUpA_nAma.md">
-<details open><summary><h6>०३ सरूपा नाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/024_shatrunivAraNam/03_sarUpA_nAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -376,8 +376,8 @@ conforming in color art thou, O herb:
 इद᳓मू षु प्र᳓ साधय पु᳓ना रूपा᳓णि कल्पय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/024_shatrunivAraNam/04_shyAmA_sarUpankaraNI.md">
-<details open><summary><h6>०४ श्यामा सरूपङ्करणी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/024_shatrunivAraNam/04_shyAmA_sarUpankaraNI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

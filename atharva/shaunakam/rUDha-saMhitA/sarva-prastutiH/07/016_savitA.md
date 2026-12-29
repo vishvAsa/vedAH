@@ -2,8 +2,8 @@
 title = "०१६ सविता"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/016_savitA/_index.md">
-<details open><summary><h2>०१६ सविता ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/016_savitA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 16 (17). Prayer to Savitar (or Brihaspati).
@@ -45,8 +45,8 @@ A prayer for prosperity
 सं᳓शितं चित्संतरं᳓ सं᳓ शिशाधि वि᳓श्व एनम᳓नु मदन्तु देवाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/016_savitA/01_bRhaspate_savitarvardhayainam.md">
-<details open><summary><h6>०१ बृहस्पते सवितर्वर्धयैनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/016_savitA/01_bRhaspate_savitarvardhayainam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

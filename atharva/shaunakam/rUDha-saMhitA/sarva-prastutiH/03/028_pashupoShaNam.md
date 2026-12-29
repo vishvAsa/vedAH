@@ -2,8 +2,8 @@
 title = "०२८ पशुपोषणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/_index.md">
-<details open><summary><h2>०२८ पशुपोषणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 28. To avert the ill omen of a twinning animal.
@@ -40,8 +40,8 @@ Translated: Weber, xvii. 297; Griffith, i. 122; Bloomfield, 145, 359.
 य᳓त्र विजा᳓यते यमि᳓न्यपर्तुः᳓ सा᳓ पशू᳓न्क्षिणाति रिफती᳓ रु᳓शती ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/01_ekaikayaiShA_sRShTyA.md">
-<details open><summary><h6>०१ एकैकयैषा सृष्ट्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/01_ekaikayaiShA_sRShTyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -147,8 +147,8 @@ for *sṛ́ṣṭyā*, not *sṛṣṭvā*.⌋
 उतै᳓नां ब्रह्म᳓णे दद्यात्त᳓था स्योना᳓ शिवा᳓ स्यात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/02_eShA_pashUntsam.md">
-<details open><summary><h6>०२ एषा पशून्त्सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/02_eShA_pashUntsam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -246,8 +246,8 @@ where W. corrects the text to *vyadvará:* accent of masc. and fem.,
 शिवा᳓स्मै᳓ स᳓र्वस्मै क्षे᳓त्राय शिवा᳓ न इहै᳓धि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/03_shivA_bhava.md">
-<details open><summary><h6>०३ शिवा भव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/03_shivA_bhava.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -333,8 +333,8 @@ propitious to all this field (*kṣétra*); be propitious to us here.
 पशू᳓न्यमिनि पोषय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/04_iha_puShTiriha.md">
-<details open><summary><h6>०४ इह पुष्टिरिह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/04_iha_puShTiriha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -418,8 +418,8 @@ very seldom used by our Anukr. as name of a whole verse ⌊8 + 12: 8⌋.
 तं᳓ लोकं᳓ यमि᳓न्यभिसं᳓बभूव सा᳓ नो मा᳓ हिंसीत्पु᳓रुषान्पशूं᳓श्च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/05_yatrA_suhArdaH.md">
-<details open><summary><h6>०५ यत्रा सुहार्दः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/05_yatrA_suhArdaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -511,8 +511,8 @@ TA.). Some of SPP's mss. write in **b** *tanvā̀s*, protracting the
 तं᳓ लोकं᳓ यमि᳓न्यभिसं᳓बभूव सा᳓ नो मा᳓ हिंसीत्पु᳓रुषान्पशूं᳓श्च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/06_yatrA_suhArdAm.md">
-<details open><summary><h6>०६ यत्रा सुहार्दाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/06_yatrA_suhArdAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

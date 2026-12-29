@@ -2,8 +2,8 @@
 title = "०३५ जङ्गिडः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/_index.md">
-<details open><summary><h2>०३५ जङ्गिडः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 35. The same.
@@ -45,8 +45,8 @@ A similar charm addressed to the same
 देवा᳓ यं᳓ चक्रु᳓र्भेषज᳓म᳓ग्रे विष्कन्धदू᳓षणम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/01_indrasya_nAma.md">
-<details open><summary><h6>०१ इन्द्रस्य नाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/01_indrasya_nAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -135,8 +135,8 @@ While their lips uttered Indra's name the Rishis gave us Jangida.. Which in the 
 देवा᳓ यं᳓ चक्रु᳓र्ब्राह्मणाः᳓ परिपा᳓णमरातिह᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/02_sa_no.md">
-<details open><summary><h6>०२ स नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/02_sa_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -219,8 +219,8 @@ So may this Jangida guard us, even as a treasurer guards wealth,. Even this whic
 तां᳓स्त्वं᳓ सहस्रचक्षो प्रतीबोधे᳓न नाशय परिपा᳓णोऽसि जङ्गिडः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/03_durhArdaH_sanghoram.md">
-<details open><summary><h6>०३ दुर्हार्दः सङ्घोरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/03_durhArdaH_sanghoram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -346,8 +346,8 @@ Hard-hearted men, the cruel eye, the sinner who hath come to- us, Destroy thou t
 प᳓रि मा भूता᳓त्प᳓रि मोत᳓ भ᳓व्याद्दिशो᳓दिशो जङ्गिडः᳓ पात्वस्मा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/04_pari_mA.md">
-<details open><summary><h6>०४ परि मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/04_pari_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -441,8 +441,8 @@ Guard me from earth and guard me from the heavens, guard me from middle air, fro
 स᳓र्वांस्ता᳓न्विश्व᳓भेषजोऽरसां᳓ जङ्गिड᳓स्करत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/05_ya_RShNavo.md">
-<details open><summary><h6>०५ य ऋष्णवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/035_jangiDaH/05_ya_RShNavo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

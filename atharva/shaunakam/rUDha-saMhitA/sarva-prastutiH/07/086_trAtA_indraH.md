@@ -2,8 +2,8 @@
 title = "०८६ त्राता इन्द्रः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/086_trAtA_indraH/_index.md">
-<details open><summary><h2>०८६ त्राता इन्द्रः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/086_trAtA_indraH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 86 (91). Invocation of Indra.
@@ -45,8 +45,8 @@ The same
 हुवे᳓ नु᳓ शक्रं᳓ पुरुहूत᳓मि᳓न्द्रं स्वस्ति᳓ न इ᳓न्द्रो मघ᳓वान्कृणोतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/086_trAtA_indraH/01_trAtAramindramavitAramindraM_havehave.md">
-<details open><summary><h6>०१ त्रातारमिन्द्रमवितारमिन्द्रं हवेहवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/086_trAtA_indraH/01_trAtAramindramavitAramindraM_havehave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०७० शत्रुदमनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/_index.md">
-<details open><summary><h2>०७० शत्रुदमनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 70 (73). Against an enemy's sacrifice.
@@ -45,8 +45,8 @@ A charm to frustrate an enemy's sacrifice
 त᳓न्मृत्यु᳓ना नि᳓रृतिः संविदाना᳓ पुरा᳓ सत्या᳓दा᳓हुतिं हन्त्वस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/01_yatkiM_chAsau.md">
-<details open><summary><h6>०१ यत्किं चासौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/01_yatkiM_chAsau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -178,8 +178,8 @@ Whatever sacrifice that man performeth with voice, mind, sacred formula, oblatio
 इ᳓न्द्रेषिता देवा᳓ आ᳓जमस्य मथ्नन्तु मा᳓ त᳓त्सं᳓ पादि य᳓दसौ᳓ जुहो᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/02_yAtudhAnA_nirRtirAdu.md">
-<details open><summary><h6>०२ यातुधाना निरृतिरादु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/02_yAtudhAnA_nirRtirAdu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -310,8 +310,8 @@ For him may sorcerers, Destruction, demons strike and prevent fulfilment through
 आ᳓ज्यं पृतन्यतो᳓ हतां यो᳓ नः क᳓श्चाभ्यघाय᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/03_ajirAdhirAjau_shyenau.md">
-<details open><summary><h6>०३ अजिराधिराजौ श्येनौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/03_ajirAdhirAjau_shyenau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -394,8 +394,8 @@ Let the two Sovrans, swift to come, like falcons swooping on their prey, Destroy
 अग्ने᳓र्देव᳓स्य मन्यु᳓ना ते᳓न तेऽवधिषं हविः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/04_apAnchau_ta.md">
-<details open><summary><h6>०४ अपाञ्चौ त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/04_apAnchau_ta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -481,8 +481,8 @@ I seize thine arms and draw them back, I bind a bandage on thy mouth. I with the
 अग्ने᳓र्घोर᳓स्य मन्यु᳓ना ते᳓न तेऽवधिषं हविः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/05_api_nahyAmi.md">
-<details open><summary><h6>०५ अपि नह्यामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/05_api_nahyAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

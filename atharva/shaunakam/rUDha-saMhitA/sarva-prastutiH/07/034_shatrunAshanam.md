@@ -2,8 +2,8 @@
 title = "०३४ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/034_shatrunAshanam/_index.md">
-<details open><summary><h2>०३४ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/034_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 34 (35). To Agni: against enemies.
@@ -45,8 +45,8 @@ A prayer for freedom from sin and the overthrow of enemies
 अधस्पदं᳓ कृणुष्व ये᳓ पृतन्य᳓वो᳓ऽनागसस्ते᳓ वय᳓म᳓दितये स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/034_shatrunAshanam/01_agne_jAtAnpra.md">
-<details open><summary><h6>०१ अग्ने जातान्प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/034_shatrunAshanam/01_agne_jAtAnpra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

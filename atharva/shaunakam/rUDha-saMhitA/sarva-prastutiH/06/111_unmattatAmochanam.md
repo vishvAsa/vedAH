@@ -2,8 +2,8 @@
 title = "१११ उन्मत्ततामोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/_index.md">
-<details open><summary><h2>१११ उन्मत्ततामोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 111. For relief from insanity.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 512; Zimmer, p. 393; Grill, 21, 170; Griffith, i. 306; Bl
 अ᳓तो᳓ऽधि ते कृणवद्भागधे᳓यं यदा᳓नुन्मदितो᳓ऽसति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/01_imaM_me.md">
-<details open><summary><h6>०१ इमं मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/01_imaM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -133,8 +133,8 @@ Unbind and loose for me this man, O Agni, who bound and well restrained is chatt
 कृणो᳓मि विद्वा᳓न्भेषजं᳓ य᳓था᳓नुन्मदितो᳓ऽससि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/02_agniShTe_ni.md">
-<details open><summary><h6>०२ अग्निष्टे नि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/02_agniShTe_ni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -218,8 +218,8 @@ Let Agni gently soothe thy mind when fierce excitement troubles it. Well-skilled
 कृणो᳓मि विद्वा᳓न्भेषजं᳓ यदा᳓नुन्मदितो᳓ऽसति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/03_devainasAdunmaditamunmattaM_raxasaspari.md">
-<details open><summary><h6>०३ देवैनसादुन्मदितमुन्मत्तं रक्षसस्परि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/03_devainasAdunmaditamunmattaM_raxasaspari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -301,8 +301,8 @@ Insane through sin against the Gods, or maddened by a demon's power-- Well-skill
 पु᳓नस्त्वा दुर्वि᳓श्वे देवा᳓ य᳓थानुन्मदितो᳓ऽससि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/04_punastvA_durapsarasaH.md">
-<details open><summary><h6>०४ पुनस्त्वा दुरप्सरसः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/04_punastvA_durapsarasaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

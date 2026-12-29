@@ -2,8 +2,8 @@
 title = "०५२ सांमनस्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/052_sAMmanasyam/_index.md">
-<details open><summary><h2>०५२ सांमनस्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/052_sAMmanasyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 52 (54). For harmony.
@@ -45,8 +45,8 @@ A prayer for peace and concord
 संज्ञा᳓नमश्विना युव᳓मिहा᳓स्मा᳓सु नि᳓ यच्छतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/052_sAMmanasyam/01_sanjnAnaM_naH.md">
-<details open><summary><h6>०१ सञ्ज्ञानं नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/052_sAMmanasyam/01_sanjnAnaM_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -195,8 +195,8 @@ do you two establish here among us!
 मा᳓ घो᳓षा उ᳓त्स्थुर्बहुले᳓ विनि᳓र्हते मे᳓षुः पप्तदि᳓न्द्रस्या᳓हन्या᳓गते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/052_sAMmanasyam/02_saM_jAnAmahai.md">
-<details open><summary><h6>०२ सं जानामहै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/052_sAMmanasyam/02_saM_jAnAmahai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

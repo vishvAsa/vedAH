@@ -2,8 +2,8 @@
 title = "०९० शत्रुबलनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/_index.md">
-<details open><summary><h2>०९० शत्रुबलनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 90 (95) To destroy some one's virile power.
@@ -40,8 +40,8 @@ Translated: Henry, 37, 107; Griffith, i. 374 and 475.
 ओ᳓जो दास्य᳓स्य दम्भय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/01_api_vRshcha.md">
-<details open><summary><h6>०१ अपि वृश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/01_api_vRshcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -128,8 +128,8 @@ Tear thou asunder, as of old, like tangles of a creeping plant. Demolish thou th
 म्लाप᳓यामि भ्रजः᳓ शिभ्रं᳓ व᳓रुणस्य व्रते᳓न ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/02_vayaM_tadasya.md">
-<details open><summary><h6>०२ वयं तदस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/02_vayaM_tadasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -222,8 +222,8 @@ May we with Indra's help divide the gathered treasure of the foe. I, by the law 
 य᳓दा᳓ततम᳓व त᳓त् तनु य᳓दु᳓त्ततं नि᳓ त᳓त् तनु ॥३॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/03_yathA_shepo.md">
-<details open><summary><h6>०३ यथा शेपो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/03_yathA_shepo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

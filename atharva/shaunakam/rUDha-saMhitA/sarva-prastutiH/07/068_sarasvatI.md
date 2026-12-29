@@ -2,8 +2,8 @@
 title = "०६८ सरस्वती"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/_index.md">
-<details open><summary><h2>०६८ सरस्वती ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 68 (70, 71). Praise and prayer to Sarasvatī.
@@ -45,8 +45,8 @@ A prayer for children and prosperity
 जुष᳓स्व हव्य᳓मा᳓हुतं प्रजां᳓ देवि ररास्व नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/01_sarasvati_vrateShu.md">
-<details open><summary><h6>०१ सरस्वति व्रतेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/01_sarasvati_vrateShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -129,8 +129,8 @@ Sarasvati, in thy decrees, Goddess, in thy celestial laws, Accept the offered sa
 इमा᳓नि त उदिता᳓ श᳓म्तमानि ते᳓भिर्वयं᳓ म᳓धुमन्तः स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/02_idaM_te.md">
-<details open><summary><h6>०२ इदं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/02_idaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -221,8 +221,8 @@ Here is, Sarasvati, thy fat libation, this sacrifice passing to the mouth of Fat
 मा᳓ ते युयोम संदृ᳓शः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/03_shivA_naH.md">
-<details open><summary><h6>०३ शिवा नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/03_shivA_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

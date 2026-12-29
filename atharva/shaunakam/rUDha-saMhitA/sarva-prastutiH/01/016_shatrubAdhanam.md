@@ -2,8 +2,8 @@
 title = "०१६ शत्रुबाधनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/_index.md">
-<details open><summary><h2>०१६ शत्रुबाधनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 16. Against demons: with an amulet of lead.
@@ -45,8 +45,8 @@ A prayer and charm against demons
 अग्नि᳓स्तुरी᳓यो यातुहा᳓ सो᳓ अस्म᳓भ्यम᳓धि ब्रवत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/01_ye-mAvAsyAM3.md">
-<details open><summary><h6>०१ ये ऽमावास्यां३ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/01_ye-mAvAsyAM3.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -139,8 +139,8 @@ May potent Agni who destroys the demons bless and shelter us. From greedy fiends
 सी᳓सं म इ᳓न्द्रः प्रा᳓यच्छत्त᳓दङ्ग᳓ यातुचा᳓तनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/02_sIsAyAdhyAha_varuNaH.md">
-<details open><summary><h6>०२ सीसायाध्याह वरुणः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/02_sIsAyAdhyAha_varuNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -259,8 +259,8 @@ Varuna's benison hath blessed the lead, and Agni strengthens it. Indra hath give
 अने᳓न वि᳓श्वा ससहे या᳓ जाता᳓नि पिशाच्याः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/03_idaM_viShkandham.md">
-<details open><summary><h6>०३ इदं विष्कन्धम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/03_idaM_viShkandham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -375,8 +375,8 @@ This overcomes Vishkandha, -this drives the voracious fiends away: By means of t
 तं᳓ त्वा सी᳓सेन विध्यामो य᳓था नो᳓ ऽसो अ᳓वीरहा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/04_yadi_no.md">
-<details open><summary><h6>०४ यदि नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/04_yadi_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

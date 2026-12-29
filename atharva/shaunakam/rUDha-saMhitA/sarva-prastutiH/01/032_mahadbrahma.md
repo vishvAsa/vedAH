@@ -2,8 +2,8 @@
 title = "०३२ महद्ब्रह्म"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/_index.md">
-<details open><summary><h2>०३२ महद्ब्रह्म ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 32. Cosmogonic.
@@ -45,8 +45,8 @@ In praise of Heaven and Earth
 न᳓ त᳓त्पृथिव्यां᳓ नो दिवि᳓ ये᳓न प्राण᳓न्ति वीरु᳓धः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/01_idaM_janAso.md">
-<details open><summary><h6>०१ इदं जनासो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/01_idaM_janAso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -166,8 +166,8 @@ Ye people, hear and mark this well: he will pronounce a mighty prayer: That whic
 आस्था᳓नमस्य᳓ भूत᳓स्य विदु᳓ष्ट᳓द्वेध᳓सो न᳓ वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/02_antarixa_AsAm.md">
-<details open><summary><h6>०२ अन्तरिक्ष आसाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/02_antarixa_AsAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -286,8 +286,8 @@ Their station, as of those who rest when weary, is in midmost air: The base wher
 आर्द्रं᳓ त᳓दद्य᳓ सर्वदा᳓ समुद्र᳓स्येव स्रोत्याः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/03_yadrodasI_rejamAne.md">
-<details open><summary><h6>०३ यद्रोदसी रेजमाने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/03_yadrodasI_rejamAne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -375,8 +375,8 @@ What the two trembling hemispheres and ground produced and fashioned forth. This
 दिवे᳓ च विश्व᳓वेदसे पृथिव्यै᳓ चाकरं न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/04_vishvamanyAmabhIvAra_tadanyasyAmadhi.md">
-<details open><summary><h6>०४ विश्वमन्यामभीवार तदन्यस्यामधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/04_vishvamanyAmabhIvAra_tadanyasyAmadhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

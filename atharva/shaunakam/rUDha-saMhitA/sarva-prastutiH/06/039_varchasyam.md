@@ -2,8 +2,8 @@
 title = "०३९ वर्चस्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/_index.md">
-<details open><summary><h2>०३९ वर्चस्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 39. For glory.
@@ -46,8 +46,8 @@ A priest's prayer for power and glory
 प्रस᳓र्स्राणम᳓नु दीर्घा᳓य च᳓क्षसे हवि᳓ष्मन्तं मा वर्धय ज्येष्ठ᳓तातये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/01_yasho_havirvardhatAmindrajUtam.md">
-<details open><summary><h6>०१ यशो हविर्वर्धतामिन्द्रजूतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/01_yasho_havirvardhatAmindrajUtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -145,8 +145,8 @@ Let sacrifice, like fame, thrive sped by Indra, inspired, well- ordered, with a 
 स᳓ नो रास्व राष्ट्र᳓मि᳓न्द्रजूतं त᳓स्य ते रातौ᳓ यश᳓सः स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/02_achChA_na.md">
-<details open><summary><h6>०२ अच्छा न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/02_achChA_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -237,8 +237,8 @@ We will pay sacrifice and serve with worship our glorious Indra, famous for his 
 यशा᳓ वि᳓श्वस्य भूत्स्याह᳓मस्मि यश᳓स्तमः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/03_yashA_indro.md">
-<details open><summary><h6>०३ यशा इन्द्रो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/03_yashA_indro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०२१ शान्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/_index.md">
-<details open><summary><h2>०२१ शान्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 21. With oblation to the various forms of fire or Agni.
@@ -45,8 +45,8 @@ In honour of fire in all shapes, to appease Agni of the funeral pile and to quen
 य᳓ आविवे᳓शौ᳓षधीर्यो᳓ व᳓नस्प᳓तींस्ते᳓भ्यो अग्नि᳓भ्यो हुत᳓मस्त्वेत᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/01_ye_agnayo.md">
-<details open><summary><h6>०१ ये अग्नयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/01_ye_agnayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -153,8 +153,8 @@ All Fires that are in water and in Vritra, all those that man and stones contain
 य᳓ आविवे᳓श द्विप᳓दो य᳓श्च᳓तुष्पदस्ते᳓भ्यो अग्नि᳓भ्यो हुत᳓मस्त्वेत᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/02_yaH_some.md">
-<details open><summary><h6>०२ यः सोमे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/02_yaH_some.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -373,8 +373,8 @@ that which has entered two-footed [creatures], that four-footed—to those fires
 यं᳓ जो᳓हवीमि पृ᳓तनासु सासहिं᳓ ते᳓भ्यो अग्नि᳓भ्यो हुत᳓मस्त्वेत᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/03_ya_indreNa.md">
-<details open><summary><h6>०३ य इन्द्रेण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/03_ya_indreNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -500,8 +500,8 @@ The Fire that rideth by the side of Indra, the God Vaisvanara,. yea all-consumin
 यो᳓ धी᳓रः शक्रः᳓ परिभू᳓र᳓दाभ्यस्ते᳓भ्यो अग्नि᳓भ्यो हुत᳓मस्त्वेत᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/04_yo_devo.md">
-<details open><summary><h6>०४ यो देवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/04_yo_devo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -599,8 +599,8 @@ The all-devouring God whom men call Kama, he whom they call the Giver and Receiv
 वर्चोध᳓से यश᳓से सूनृ᳓तावते ते᳓भ्यो अग्नि᳓भ्यो हुत᳓मस्त्वेत᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/05_yaM_tvA.md">
-<details open><summary><h6>०५ यं त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/05_yaM_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -696,8 +696,8 @@ To thee, strength-giver, glorious, rich in pleasant strains, whom. in their mind
 वैश्वानर᳓ज्येष्ठेभ्यस्ते᳓भ्यो अग्नि᳓भ्यो हुत᳓मस्त्वेत᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/06_uxAnnAya_vashAnnAya.md">
-<details open><summary><h6>०६ उक्षान्नाय वशान्नाय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/06_uxAnnAya_vashAnnAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -816,8 +816,8 @@ to those fires of whom Vaiśvānara is the eldest, let this be offered!
 ये᳓ दिक्ष्व᳙न्त᳓र्ये᳓ वा᳓ते अन्त᳓स्ते᳓भ्यो अग्नि᳓भ्यो हुत᳓मस्त्वेत᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/07_divaM_pRthivImanvantarixam.md">
-<details open><summary><h6>०७ दिवं पृथिवीमन्वन्तरिक्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/07_divaM_pRthivImanvantarixam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -949,8 +949,8 @@ All fiery flames that follow after lightning, flashing o'er earth, through firma
 वि᳓श्वान्देवा᳓न᳓ङ्गिरसो हवामह इमं᳓ क्रव्या᳓दं शमयन्त्वग्नि᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/08_hiraNyapANiM_savitAramindram.md">
-<details open><summary><h6>०८ हिरण्यपाणिं सवितारमिन्द्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/08_hiraNyapANiM_savitAramindram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1039,8 +1039,8 @@ The golden-handed Savitar and Indra, Brihaspati, Varuna, Mitra, and Agni, The An
 अ᳓थो यो᳓ विश्वदाव्य᳙स्तं᳓ क्रव्या᳓दमशीशमम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/09_shAnto_agniH.md">
-<details open><summary><h6>०९ शान्तो अग्निः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/09_shAnto_agniH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1147,8 +1147,8 @@ Flesh-eating Agni is appeased, appeased is he who hurteth men. Now him who burne
 वा᳓तः पर्ज᳓न्य आ᳓दग्नि᳓स्ते᳓ क्रव्या᳓दमशीशमन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/10_ye_parvatAH.md">
-<details open><summary><h6>१० ये पर्वताः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/10_ye_parvatAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

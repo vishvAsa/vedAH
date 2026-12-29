@@ -2,8 +2,8 @@
 title = "०९३ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/093_shatrunAshanam/_index.md">
-<details open><summary><h2>०९३ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/093_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 93 (98). For Indra's aid.
@@ -40,8 +40,8 @@ Translated: Henry, 38, 108; Griffith, i. 374.
 घ्न᳓न्तो वृत्रा᳓ण्यप्रति᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/093_shatrunAshanam/01_indreNa_manyunA.md">
-<details open><summary><h6>०१ इन्द्रेण मन्युना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/093_shatrunAshanam/01_indreNa_manyunA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

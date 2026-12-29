@@ -2,8 +2,8 @@
 title = "०४१ दीर्घायुःप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/_index.md">
-<details open><summary><h2>०४१ दीर्घायुःप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 41. To various divinities.
@@ -45,8 +45,8 @@ A prayer for protection, long life, and various blessings
 मत्यै᳓ श्रुता᳓य च᳓क्षसे विधे᳓म हवि᳓षा वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/01_manase_chetase.md">
-<details open><summary><h6>०१ मनसे चेतसे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/01_manase_chetase.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -129,8 +129,8 @@ For mind, for intellect, for thought, for purpose, for intelligence,. For sense,
 स᳓रस्वत्या उरुव्य᳓चे विधे᳓म हवि᳓षा वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/02_apAnAya_vyAnAya.md">
-<details open><summary><h6>०२ अपानाय व्यानाय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/02_apAnAya_vyAnAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -208,8 +208,8 @@ For expiration, vital air, and breath that amply nourishes, Let us with sacrific
 अ᳓मर्त्या म᳓र्त्यां अभि᳓ नः सचध्वमा᳓युर्धत्त प्रतरं᳓ जीव᳓से नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/03_mA_no.md">
-<details open><summary><h6>०३ मा नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/03_mA_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

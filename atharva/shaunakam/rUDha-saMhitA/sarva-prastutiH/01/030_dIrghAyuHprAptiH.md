@@ -2,8 +2,8 @@
 title = "०३० दीर्घायुःप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/_index.md">
-<details open><summary><h2>०३० दीर्घायुःप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 30. For protection: to all the gods.
@@ -45,8 +45,8 @@ A benediction on a King at his consecration
 मे᳓मं᳓ स᳓नाभिरुत᳓ वान्य᳓नाभिर्मे᳓मं᳓ प्रा᳓पत्पौ᳓रुषेयो वधो᳓ यः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/01_vishve_devA.md">
-<details open><summary><h6>०१ विश्वे देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/01_vishve_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -179,8 +179,8 @@ Guard and protect this man, all Gods and Vasus. Over him keep- ye watch and ward
 स᳓र्वेभ्यो वः प᳓रि ददाम्येतं᳓ स्वस्त्ये᳙नं जर᳓से वहाथ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/02_ye_vo.md">
-<details open><summary><h6>०२ ये वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/02_ye_vo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -271,8 +271,8 @@ Listen, one-minded, to the word I, utter, the sons, O Gods, among you, and the f
 ते᳓ कृणुत जर᳓समा᳓युरस्मै᳓ शत᳓मन्या᳓न्प᳓रि वृणक्तु मृत्यू᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/03_ye_devA.md">
-<details open><summary><h6>०३ ये देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/03_ye_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -406,8 +406,8 @@ All Gods who dwell on earth or in the heavens, in air, within. the plants, the b
 ये᳓षां वः प᳓ञ्च प्रदि᳓शो वि᳓भक्तास्ता᳓न्वो अस्मै᳓ सत्रस᳓दः कृणोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/04_yeShAM_prayAjA.md">
-<details open><summary><h6>०४ येषां प्रयाजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/04_yeShAM_prayAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

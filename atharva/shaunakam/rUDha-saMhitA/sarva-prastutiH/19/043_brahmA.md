@@ -2,8 +2,8 @@
 title = "०४३ ब्रह्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/_index.md">
-<details open><summary><h2>०४३ ब्रह्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 43. To various gods: for attaining heaven.
@@ -46,8 +46,8 @@ In praise of Brahma, Prayer, or Devotion
 अग्न᳓ये स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/01_yatra_brahmavido.md">
-<details open><summary><h6>०१ यत्र ब्रह्मविदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/01_yatra_brahmavido.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -139,8 +139,8 @@ Whither men versed in Brahma go, with fervour and the cleans- ing rite, Thither 
 वाय᳓वे स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/02_yatra_brahmavido.md">
-<details open><summary><h6>०२ यत्र ब्रह्मविदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/02_yatra_brahmavido.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -225,8 +225,8 @@ Whither etc. Thither let Vayu lead me, let Vayu vouchsafe me vital breath. All h
 सू᳓र्याय स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/03_yatra_brahmavido.md">
-<details open><summary><h6>०३ यत्र ब्रह्मविदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/03_yatra_brahmavido.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -312,8 +312,8 @@ Whither, etc. Thither let Surya lead me, let Surya vouchsafe me power of sight. 
 चन्द्रा᳓य स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/04_yatra_brahmavido.md">
-<details open><summary><h6>०४ यत्र ब्रह्मविदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/04_yatra_brahmavido.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -399,8 +399,8 @@ Whither, etc. Thither let Chandra lead me, let Chandra vouchsafe me intellect. A
 सो᳓माय स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/05_yatra_brahmavido.md">
-<details open><summary><h6>०५ यत्र ब्रह्मविदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/05_yatra_brahmavido.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -488,8 +488,8 @@ Whither, etc. Thither let Soma lead me, let Soma vouchsafe me vital sap. All hai
 इ᳓न्द्राय स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/06_yatra_brahmavido.md">
-<details open><summary><h6>०६ यत्र ब्रह्मविदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/06_yatra_brahmavido.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -575,8 +575,8 @@ Whither, etc. Thither let Indra lead me, let Indra bestow upon me power. All hai
 अद्भ्यः᳓ स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/07_yatra_brahmavido.md">
-<details open><summary><h6>०७ यत्र ब्रह्मविदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/07_yatra_brahmavido.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -669,8 +669,8 @@ Whither, etc. Thither, let Waters lead me, let the Waters give me deathless life
 ब्रह्म᳓णे स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/08_yatra_brahmavido.md">
-<details open><summary><h6>०८ यत्र ब्रह्मविदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/043_brahmA/08_yatra_brahmavido.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

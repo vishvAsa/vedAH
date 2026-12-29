@@ -2,8 +2,8 @@
 title = "००५ पञ्चौदनो अजः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/_index.md">
-<details open><summary><h2>००५ पञ्चौदनो अजः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. With the offering of a goat and five rice-dishes.
@@ -48,8 +48,8 @@ A glorification of a sacrificial goat
 तीर्त्वा᳓ त᳓मांसि बहुधा᳓ महा᳓न्त्यजो᳓ ना᳓कमा᳓ क्रमतां तृती᳓यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/01_A_nayaitamA.md">
-<details open><summary><h6>०१ आ नयैतमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/01_A_nayaitamA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -176,8 +176,8 @@ Seize him and bring him hither. Let him travel. foreknowing, to the regions of t
 ये᳓ नो द्विष᳓न्त्य᳓नु ता᳓न्रभस्वा᳓नागसो य᳓जमानस्य वीराः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/02_indrAya_bhAgam.md">
-<details open><summary><h6>०२ इन्द्राय भागम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/02_indrAya_bhAgam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -267,8 +267,8 @@ I bring thee hither as a share for Indra; prince, at this sacrifice,. for him wh
 तीर्त्वा᳓ त᳓मांसि बहुधा᳓ विप᳓श्यन्नजो᳓ ना᳓कमा᳓ क्रमतां तृती᳓यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/03_pra_pado-va.md">
-<details open><summary><h6>०३ प्र पदोऽव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/03_pra_pado-va.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -363,8 +363,8 @@ Wash from his feet all trace of evil-doing: foreknowing, with cleansed hooves le
 मा᳓भि᳓ द्रुहः परुशः᳓ कल्पयैनं तृती᳓ये ना᳓के अ᳓धि वि᳓ श्रयैनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/04_anuChya_shyAmena.md">
-<details open><summary><h6>०४ अनुछ्य श्यामेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/04_anuChya_shyAmena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -497,8 +497,8 @@ Cut up this skin with the grey knife, Dissector! dividing joint from joint, and 
 पर्या᳓धत्ताग्नि᳓ना शमितारः शृतो᳓ गच्छतु सुकृ᳓तां य᳓त्र लोकः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/05_RchA_kumbhImadhyagnau.md">
-<details open><summary><h6>०५ ऋचा कुम्भीमध्यग्नौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/05_RchA_kumbhImadhyagnau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -590,8 +590,8 @@ With verse upon the fire I set the caldron: pour in the water; lay him down with
 अग्ने᳓रग्नि᳓र᳓धि सं᳓ बभूविथ ज्यो᳓तिष्मन्तमभि᳓ लोकं᳓ जयैत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/06_utkrAmAtaH_pari.md">
-<details open><summary><h6>०६ उत्क्रामातः परि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/06_utkrAmAtaH_pari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -687,8 +687,8 @@ Hence come thou forth, vexed by no pain or torment. Mount to the third heaven fr
 अज᳓स्त᳓मांस्य᳓प हन्ति दूर᳓मस्मिं᳓ल्लोके᳓ श्रद्द᳓धानेन दत्तः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/07_ajo_agnirajamu.md">
-<details open><summary><h6>०७ अजो अग्निरजमु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/07_ajo_agnirajamu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -780,8 +780,8 @@ The Goat is Agni: light they call him, saying that living man must give him to t
 ईजाना᳓नां सुकृ᳓तां प्रे᳓हि म᳓ध्यं तृती᳓ये ना᳓के अ᳓धि वि᳓ श्रयस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/08_panchaudanaH_panchadhA.md">
-<details open><summary><h6>०८ पञ्चौदनः पञ्चधा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/08_panchaudanaH_panchadhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -871,8 +871,8 @@ Let the Panchaudana Goat, about to visit the three lights, pass away in five div
 प᳓ञ्चौदनो ब्रह्म᳓णे दीय᳓मानः स᳓ दाता᳓रं तृ᳓प्त्या तर्पयाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/09_ajA_roha.md">
-<details open><summary><h6>०९ अजा रोह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/09_ajA_roha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -965,8 +965,8 @@ Rise to that world, O Goat, where dwell the righteous: pass, like a Sarabha veil
 प᳓ञ्चौदनो ब्रह्म᳓णे दीय᳓मानो विश्व᳓रूपा धेनुः᳓ कामदु᳓घास्ये᳓का ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/10_ajastrinAke_tridive.md">
-<details open><summary><h6>१० अजस्त्रिनाके त्रिदिवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/10_ajastrinAke_tridive.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1056,8 +1056,8 @@ The Goat Panchaudana, given to a Brahman, sets the bestower on the pitch of heav
 अज᳓स्त᳓मांस्य᳓प हन्ति दूर᳓मस्मिं᳓ल्लोके᳓ श्रद्द᳓धानेन दत्तः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/11_etadvo_jyotiH.md">
-<details open><summary><h6>११ एतद्वो ज्योतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/11_etadvo_jyotiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1151,8 +1151,8 @@ That is the third light that is yours, ye Fathers. He gives the Goat Panchaudana
 स᳓ व्या᳙प्तिमभि᳓ लोकं᳓ जयैतं᳓ शिवो᳙ऽस्म᳓भ्यं प्र᳓तिगृहीतो अस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/12_IjAnAnAM_sukRtAm.md">
-<details open><summary><h6>१२ ईजानानां सुकृताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/12_IjAnAnAM_sukRtAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1241,8 +1241,8 @@ Seeking the world of good men who have worshipped, he gives the Goat Panchaudana
 इष्टं᳓ पूर्त᳓मभि᳓पूर्तं व᳓षट्कृतं त᳓द्देवा᳓ ऋतुशः᳓ कल्पयन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/13_ajo_hyagnerajaniShTa.md">
-<details open><summary><h6>१३ अजो ह्यग्नेरजनिष्ट ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/13_ajo_hyagnerajaniShTa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1367,8 +1367,8 @@ Truly the Goat sprang from the glow of Agni, inspired as sage with all a sage's 
 त᳓था लोका᳓न्त्स᳓माप्नोति ये᳓ दिव्या᳓ ये᳓ च पा᳓र्थिवाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/14_amotaM_vAso.md">
-<details open><summary><h6>१४ अमोतं वासो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/14_amotaM_vAso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1481,8 +1481,8 @@ Home-woven raiment let him give, and gold as guerdon to the priests. So he obtai
 स्तभा᳓न᳓ पृथिवी᳓मुत᳓ द्यां᳓ ना᳓कस्य पृष्ठे᳓ऽधि सप्त᳓रश्मौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/15_etAstvAjopa_yantu.md">
-<details open><summary><h6>१५ एतास्त्वाजोप यन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/15_etAstvAjopa_yantu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1576,8 +1576,8 @@ Near to thee, Goat! approach these streams of Soma, divine, distilling meath, be
 तं᳓ लोकं᳓ पु᳓ण्यं प्र᳓ ज्ञेषम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/16_ajosyaja_svargosi.md">
-<details open><summary><h6>१६ अजोस्यज स्वर्गोसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/16_ajosyaja_svargosi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1667,8 +1667,8 @@ Unborn art thou, O Goat: to heaven thou goest. Though thee Angirases knew that r
 ते᳓नेमं᳓ यज्ञं᳓ नो वह स्व᳙र्देवे᳓षु ग᳓न्तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/17_yenA_sahasram.md">
-<details open><summary><h6>१७ येना सहस्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/17_yenA_sahasram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1813,8 +1813,8 @@ with that bear this sacrifice of ours to heaven, to go to the gods!
 ते᳓न लोका᳓न्त्सू᳓र्यवतो जयेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/18_ajaH_pakvaH.md">
-<details open><summary><h6>१८ अजः पक्वः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/18_ajaH_pakvaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1896,8 +1896,8 @@ The Goat Panchaudana, when cooked, transporteth, repelling Nirriti, to the world
 स᳓र्वं त᳓दग्ने सुकृत᳓स्य लोके᳓ जानीता᳓न्नः संग᳓मने पथीना᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/19_yaM_brAhmaNe.md">
-<details open><summary><h6>१९ यं ब्राह्मणे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/19_yaM_brAhmaNe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1986,8 +1986,8 @@ The droppings of the Odanas attending the Goat which I have lodged with priest o
 अन्त᳓रिक्षं म᳓ध्यं दि᳓शः पार्श्वे᳓ समुद्रौ᳓ कुक्षी᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/20_ajo_vA.md">
-<details open><summary><h6>२० अजो वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/20_ajo_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2075,8 +2075,8 @@ This Unborn cleft apart in the beginning: his breast became the earth, his back 
 एष᳓ वा᳓ अ᳓परिमितो यज्ञो᳓ य᳓दजः᳓ प᳓ञ्चौदनः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/21_satyaM_chartam.md">
-<details open><summary><h6>२१ सत्यं चर्तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/21_satyaM_chartam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2172,8 +2172,8 @@ His eyes were Truth and Right. The whole together was Truth: Viraj his head and 
 यो᳓जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/22_aparimitameva_yajnamApnotyaparimitam.md">
-<details open><summary><h6>२२ अपरिमितमेव यज्ञमाप्नोत्यपरिमितम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/22_aparimitameva_yajnamApnotyaparimitam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2256,8 +2256,8 @@ A boundless sacrifice he performs, he wins himself a boundless world: Who gives 
 स᳓र्वमेनं समादा᳓येद᳓मिदं प्र᳓ वेशयेत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/23_nAsyAsthIni_bhindyAnna.md">
-<details open><summary><h6>२३ नास्यास्थीनि भिन्द्यान्न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/23_nAsyAsthIni_bhindyAnna.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2374,8 +2374,8 @@ Let him not break the victim's bones, let him not suck the marrow out. Let the m
 इ᳓षं म᳓ह ऊ᳓र्जमस्मै दुहे यो᳙जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/24_idamidamevAsya_rUpam.md">
-<details open><summary><h6>२४ इदमिदमेवास्य रूपम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/24_idamidamevAsya_rUpam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2471,8 +2471,8 @@ This, even this is his true form: the man uniteth him therewith. Food, greatness
 यो᳓जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/25_pancha_rukmA.md">
-<details open><summary><h6>२५ पञ्च रुक्मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/25_pancha_rukmA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2560,8 +2560,8 @@ The five gold pieces, and the five new garments, and the five milch-kine yield h
 स्वर्गं᳓ लोक᳓मश्नुते यो᳙जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/26_pancha_rukmA.md">
-<details open><summary><h6>२६ पञ्च रुक्मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/26_pancha_rukmA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2650,8 +2650,8 @@ The five gold pieces, area light to light him, robes become armour to defend his
 प᳓ञ्चौदनं च ता᳓वजं᳓ द᳓दातो न᳓ वि᳓ योषतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/27_yA_pUrvam.md">
-<details open><summary><h6>२७ या पूर्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/27_yA_pUrvam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2769,8 +2769,8 @@ When she who hath been wedded finds a second husband after- ward, The twain shal
 यो᳓जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/28_samAnaloko_bhavati.md">
-<details open><summary><h6>२८ समानलोको भवति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/28_samAnaloko_bhavati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2876,8 +2876,8 @@ One world with the re-wedded wife becomes the second hus- band's home. Who gives
 वा᳓सो हि᳓रण्यं दत्त्वा᳓ ते᳓ यन्ति दि᳓वमुत्तमा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/29_anupUrvavatsAM_dhenumanaDvAhamupabarhaNam.md">
-<details open><summary><h6>२९ अनुपूर्ववत्सां धेनुमनड्वाहमुपबर्हणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/29_anupUrvavatsAM_dhenumanaDvAhamupabarhaNam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2958,8 +2958,8 @@ They who have given a cow who drops a calf each season, or an ox, A coverlet, a 
 जायां᳓ ज᳓नित्रीं मात᳓रं ये᳓ प्रिया᳓स्ता᳓नु᳓प ह्वये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/30_AtmAnaM_pitaram.md">
-<details open><summary><h6>३० आत्मानं पितरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/30_AtmAnaM_pitaram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3044,8 +3044,8 @@ Himself, the father and the son, the grandson, and the father's sire, Mother, wi
 यो᳓जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/31_yo_vai.md">
-<details open><summary><h6>३१ यो वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/31_yo_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3154,8 +3154,8 @@ The man who knows the season named the Scorching--the Goat Pafichaudana is this 
 नि᳓रेवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं दहति भ᳓वत्यात्म᳓ना यो᳙जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/32_yo_vai.md">
-<details open><summary><h6>३२ यो वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/32_yo_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3250,8 +3250,8 @@ The man who knows the season called the Working takes to himself the active fame
 नि᳓रेवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं दहति भ᳓वत्यात्म᳓ना यो᳙जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/33_yo_vai.md">
-<details open><summary><h6>३३ यो वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/33_yo_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3345,8 +3345,8 @@ The man who knows the season called the Meeting takes to him- self the gathering
 नि᳓रेवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं दहति भ᳓वत्यात्म᳓ना यो᳙जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/34_yo_vai.md">
-<details open><summary><h6>३४ यो वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/34_yo_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3440,8 +3440,8 @@ The man who knows the called the Swelling takes to himself the swelling fame, hi
 नि᳓रेवा᳓प्रियस्य भ्रा᳓तृव्यस्य श्रि᳓यं दहति भ᳓वत्यात्म᳓ना यो᳙जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/35_yo_vA.md">
-<details open><summary><h6>३५ यो वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/35_yo_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3545,8 +3545,8 @@ The man who knows the season called the Rising takes to him- self the rising fam
 यो᳓जं᳓ प᳓ञ्चौदनं द᳓क्षिणाज्योतिषं द᳓दाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/36_yo_vA.md">
-<details open><summary><h6>३६ यो वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/36_yo_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3655,8 +3655,8 @@ The man who knows the season called Surpassing takes to him- self the conquering
 स᳓र्वा दि᳓शः सं᳓मनसः सध्री᳓चीः सा᳓न्तर्देशाः प्र᳓ति गृह्ण᳓न्तु त एत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/37_ajaM_cha.md">
-<details open><summary><h6>३७ अजं च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/37_ajaM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3743,8 +3743,8 @@ He cooks the Goat and the five boiled rice messes. May the uni- ted Quarters, al
 ता᳓स्ते रक्षन्तु त᳓व तु᳓भ्यमेतं᳓ ता᳓भ्य आ᳓ज्यं हवि᳓रिदं᳓ जुहोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/38_tAste_raxantu.md">
-<details open><summary><h6>३८ तास्ते रक्षन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/005_panchaudano_ajaH/38_tAste_raxantu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

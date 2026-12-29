@@ -2,8 +2,8 @@
 title = "०३५ वैश्वानरः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/_index.md">
-<details open><summary><h2>०३५ वैश्वानरः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 35. Prayer to Agni Vāiśvānara.
@@ -46,8 +46,8 @@ To Agni Vaisvanara
 अग्नि᳓र्नः सुष्टुती᳓रु᳓प ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/01_vaishvAnaro_na.md">
-<details open><summary><h6>०१ वैश्वानरो न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/01_vaishvAnaro_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -234,8 +234,8 @@ To aid us let Vaisvânara come from the distance far away: Come Agni, to our eul
 अग्नि᳓रुक्थे᳓ष्वं᳓हसु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/02_vaishvAnaro_na.md">
-<details open><summary><h6>०२ वैश्वानरो न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/02_vaishvAnaro_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -324,8 +324,8 @@ Vaisvanara with friendly thoughts hath come to this our sacrifice, Agni who save
 ए᳓षु द्युम्नं᳓ स्व᳙र्यमत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/03_vaishvAnaro-ngirasAM_stomamuktham.md">
-<details open><summary><h6>०३ वैश्वानरोऽङ्गिरसां स्तोममुक्थम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/03_vaishvAnaro-ngirasAM_stomamuktham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

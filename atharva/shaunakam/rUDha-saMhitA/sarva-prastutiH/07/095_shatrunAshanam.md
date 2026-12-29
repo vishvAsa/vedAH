@@ -2,8 +2,8 @@
 title = "०९५ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/_index.md">
-<details open><summary><h2>०९५ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 95 (100) A spell against some one.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 517; Henry, 38, 109; Griffith, i. 375.
 उच्छोचनप्रशोचना᳓वस्यो᳓च्छो᳓चनौ हृदः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/01_udasya_shyAvau.md">
-<details open><summary><h6>०१ उदस्य श्यावौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/01_udasya_shyAvau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -127,8 +127,8 @@ To heaven, as 'twere, have soared this man's two vultures, staggering, dusky hue
 कुर्कुरा᳓विव कू᳓जन्तावुद᳓वन्तौ वृ᳓काविव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/02_ahamenAvudatiShThipaM_gAvau.md">
-<details open><summary><h6>०२ अहमेनावुदतिष्ठिपं गावौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/02_ahamenAvudatiShThipaM_gAvau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -209,8 +209,8 @@ I verily have stirred them up like oxen resting after toil. Like two loud-snarli
 अ᳓पि नह्याम्यस्य मे᳓ढ्रं य᳓ इतः᳓ स्त्री᳓ पु᳓माञ्जभा᳓र ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/03_Atodinau_nitodinAvatho.md">
-<details open><summary><h6>०३ आतोदिनौ नितोदिनावथो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/03_Atodinau_nitodinAvatho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

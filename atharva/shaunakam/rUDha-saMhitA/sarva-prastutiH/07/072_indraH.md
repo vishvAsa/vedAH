@@ -2,8 +2,8 @@
 title = "०७२ इन्द्रः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/072_indraH/_index.md">
-<details open><summary><h2>०७२ इन्द्रः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/072_indraH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 72 (75, 76). With an oblation to Indra.
@@ -45,8 +45,8 @@ An invitation to Indra
 य᳓दि श्रातं᳓ जुहो᳓तन य᳓द्य᳓श्रातं मम᳓त्तन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/01_uttiShThatAva_pashyatendrasya.md">
-<details open><summary><h6>०१ उत्तिष्ठताव पश्यतेन्द्रस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/01_uttiShThatAva_pashyatendrasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -395,8 +395,8 @@ Erhebet euch und blicket hin auf Indra's Theil, der ihm gebührt, Ist er gekocht
 प᳓रि त्वासते निधि᳓भिः स᳓खायः कुलपा᳓ न᳓ व्राजपत᳓ च᳓रन्तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/02_shrAtaM_haviro.md">
-<details open><summary><h6>०२ श्रातं हविरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/02_shrAtaM_haviro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -824,8 +824,8 @@ Gar ist der Trank, nun, Indra, schreite vorwärts; die Sonne ist auf ihres Laufe
 मा᳓ध्यन्दिनस्य स᳓वनस्य दध्नः᳓ पि᳓बेन्द्र वज्रिन्पुरुकृ᳓ज्जुषाणः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/03_shrAtaM_manya.md">
-<details open><summary><h6>०३ श्रातं मन्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/03_shrAtaM_manya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः

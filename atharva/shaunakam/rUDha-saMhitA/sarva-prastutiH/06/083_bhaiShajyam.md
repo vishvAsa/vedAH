@@ -2,8 +2,8 @@
 title = "०८३ भैषज्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/_index.md">
-<details open><summary><h2>०८३ भैषज्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 83. To remove apacíts.
@@ -41,8 +41,8 @@ A charm against sores and pustules (apachitas)
 सू᳓र्यः कृणो᳓तु भेषजं᳓ चन्द्र᳓मा वो᳓ऽपोच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/01_apachitaH_pra.md">
-<details open><summary><h6>०१ अपचितः प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/01_apachitaH_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -132,8 +132,8 @@ Hence, Sores and Pustules, fly away even as the eagle from his home. Let Surya b
 स᳓र्वासाम᳓ग्रभं ना᳓मा᳓वीरघ्नीर᳓पेतन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/02_enyekA_shyenyekA.md">
-<details open><summary><h6>०२ एन्येका श्येन्येका ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/02_enyekA_shyenyekA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -216,8 +216,8 @@ One bright with variegated tints, one white, one black, a couple red:-- The'name
 ग्लौ᳓रितः᳓ प्र᳓ पतिष्यति स᳓ गलुन्तो᳓ नशिष्यति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/03_asUtikA_rAmAyaNyapachitpra.md">
-<details open><summary><h6>०३ असूतिका रामायण्यपचित्प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/03_asUtikA_rAmAyaNyapachitpra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -330,8 +330,8 @@ Hence, childless, shall the Pustule flee, grand-daughter of the dusky one. The B
 वीहि᳓ स्वा᳓मा᳓हुतिं जुषाणो᳓ म᳓नसा स्वा᳓हा म᳓नसा य᳓दिदं᳓ जुहो᳓मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/04_vIhi_svAmAhutim.md">
-<details open><summary><h6>०४ वीहि स्वामाहुतिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/04_vIhi_svAmAhutim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०५७ सरस्वती"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/057_sarasvatI/_index.md">
-<details open><summary><h2>०५७ सरस्वती ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/057_sarasvatI/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 57 (59). Prayer to Sarasvati etc.
@@ -45,8 +45,8 @@ A charm for some physical disorder
 य᳓दात्म᳓नि तन्वो᳙ मे वि᳓रिष्टं स᳓रस्वती त᳓दा᳓ पृणद्घृते᳓न ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/057_sarasvatI/01_yadAshasA_vadato.md">
-<details open><summary><h6>०१ यदाशसा वदतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/057_sarasvatI/01_yadAshasA_vadato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -143,8 +143,8 @@ Whatever trouble hath disturbed and shaken me--I speak with hope, I move, implor
 उभे᳓ इ᳓दस्योभे᳓ अस्य राजत उभे᳓ यतेते उभे᳓ अस्य पुष्यतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/013/05_sapta_xaranti.md">
-<details open><summary><h6>०२ सप्त क्षरन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/013/05_sapta_xaranti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - हविर्धाने

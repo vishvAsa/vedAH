@@ -2,8 +2,8 @@
 title = "०२४ पापमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/_index.md">
-<details open><summary><h2>०२४ पापमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 24. Praise and prayer to Indra.
@@ -45,8 +45,8 @@ A hymn of prayer and praise to Indra
 यो᳓ दाशु᳓षः सुकृ᳓तो ह᳓वमे᳓ति स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/01_indrasya_manmahe.md">
-<details open><summary><h6>०१ इन्द्रस्य मन्महे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/01_indrasya_manmahe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -179,8 +179,8 @@ I think of Indra, only him for ever, fiend-slayer, May these lauds of mine come 
 ये᳓न जिताः᳓ सि᳓न्धवो ये᳓न गा᳓वः स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/02_ya_ugrINAmugrabAhuryayuryo.md">
-<details open><summary><h6>०२ य उग्रीणामुग्रबाहुर्ययुर्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/02_ya_ugrINAmugrabAhuryayuryo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -304,8 +304,8 @@ Who with strong arms o'ercame his strong opponents, who broke and crushed the po
 य᳓स्याध्वरः᳓ सप्त᳓होता म᳓दिष्ठः स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/03_yashcharShaNipro_vRShabhaH.md">
-<details open><summary><h6>०३ यश्चर्षणिप्रो वृषभः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/03_yashcharShaNipro_vRShabhaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -425,8 +425,8 @@ Ruler of men, finder of light, the hero: the pressing-stones declare his valour,
 य᳓स्मै शुक्रः᳓ प᳓वते ब्र᳓ह्मशुम्भितः स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/04_yasya_vashAsa.md">
-<details open><summary><h6>०४ यस्य वशास ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/04_yasya_vashAsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -514,8 +514,8 @@ The lord of barren cows and bulls and oxen, finder of light for whom the posts a
 य᳓स्मिन्नर्कः᳓ शिश्रिये᳓ य᳓स्मिन्नो᳓जः स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/05_yasya_juShTim.md">
-<details open><summary><h6>०५ यस्य जुष्टिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/05_yasya_juShTim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -635,8 +635,8 @@ Whose favour those desire who offer Soma, whom, arrow-bearer, men invoke in batt
 ये᳓नो᳓द्यतो व᳓ज्रोऽभ्या᳓यता᳓हिं स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/06_yaH_prathamaH.md">
-<details open><summary><h6>०६ यः प्रथमः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/06_yaH_prathamaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -762,8 +762,8 @@ Why was born, first, for active operation, whose valour as the first hath been a
 स्तौ᳓मी᳓न्द्रं नाथितो᳓ जोहवीमि स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/07_yaH_sangrAmAnnayati.md">
-<details open><summary><h6>०७ यः सङ्ग्रामान्नयति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/07_yaH_sangrAmAnnayati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

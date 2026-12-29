@@ -2,8 +2,8 @@
 title = "०२५ ज्वर-नाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/_index.md">
-<details open><summary><h2>०२५ ज्वर-नाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 25. Against fever
@@ -45,8 +45,8 @@ A prayer to fever, as a charm against his attacks
 त᳓त्र त आहुः परमं᳓ जनि᳓त्रं स᳓ नः संविद्वा᳓न्प᳓रि वृङ्ग्धि तक्मन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/01_yadagnirApo_adahatpravishya.md">
-<details open><summary><h6>०१ यदग्निरापो अदहत्प्रविश्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/01_yadagnirApo_adahatpravishya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -177,8 +177,8 @@ When Agni blazed when he had pierced the Waters, whereat the Law-observers paid 
 ह्रू᳓डुर्ना᳓मासि हरितस्य देव स᳓ नः संविद्वा᳓न्प᳓रि वृङ्ग्धि तक्मन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/02_yadyarchiryadi_vAsi.md">
-<details open><summary><h6>०२ यद्यर्चिर्यदि वासि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/02_yadyarchiryadi_vAsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -327,8 +327,8 @@ If thou be fiery glow, or inflammation, or if thy birthplace call for chips of f
 ह्रू᳓डुर्ना᳓मासि हरितस्य देव स᳓ नः संविद्वा᳓न्प᳓रि वृङ्ग्धि तक्मन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/03_yadi_shoko.md">
-<details open><summary><h6>०३ यदि शोको ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/03_yadi_shoko.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -420,8 +420,8 @@ Be thou distress, or agonizing torment, be thou the son King Varuna hath begotte
 यो᳓ अन्येद्यु᳓रुभयद्यु᳓रभ्ये᳓ति तृ᳓तीयकाय न᳓मो अस्तु तक्म᳓ने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/04_namaH_shItAya.md">
-<details open><summary><h6>०४ नमः शीताय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/04_namaH_shItAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

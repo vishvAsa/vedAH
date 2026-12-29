@@ -2,8 +2,8 @@
 title = "००६ अदितिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/_index.md">
-<details open><summary><h6>००६ अदितिः ...{Loading}...</h6></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/_index.md">
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney subject</summary>
 
 6 (6, 7). Praise of Aditi.
@@ -41,8 +41,8 @@ A prayer to Aditi for help and protection
 वि᳓श्वे देवा᳓ अ᳓दितिर्प᳓ञ्च ज᳓ना अ᳓दितिर्जात᳓म᳓दितिर्ज᳓नित्वम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/089/10_aditirdyauraditirantarixamaditirmAtA_sa.md">
-<details open><summary><h6>०१ अदितिर्द्यौरदितिरन्तरिक्षमदितिर्माता स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/089/10_aditirdyauraditirantarixamaditirmAtA_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -637,8 +637,8 @@ Aditi ist der Himmel, Aditi die Luft; Aditi ist Mutter, ist Vater, ist Sohn; Adi
 <div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/11_kAmyeShTi-yAjyAH/mahImU_Shu.md" newLevelForH1="6" includeTitle="false"> </div>
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md">
-<details open><summary><h6>०२ महीमू षु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -972,8 +972,8 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/063/10_sutrAmANaM_pRthivIM.md">
-<details open><summary><h6>०३ सुत्रामाणं पृथिवीम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/063/10_sutrAmANaM_pRthivIM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1552,8 +1552,8 @@ Den hohen Himmel und die Erde reich an Schutz, die Aditi, die herrlich leitet un
 य᳓स्या उप᳓स्थ उर्व᳙न्त᳓रिक्षं सा᳓ नः श᳓र्म त्रिव᳓रूथं नि᳓ यच्छात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/04_vAjasya_nu.md">
-<details open><summary><h6>०४ वाजस्य नु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/04_vAjasya_nu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 4 (7. 2). Now, in the impulse of might (*vā́ja*), will we commemorate (?  

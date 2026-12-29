@@ -2,8 +2,8 @@
 title = "०३३ दर्भः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/_index.md">
-<details open><summary><h2>०३३ दर्भः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 33. For various blessings: with an amulet of darbhá.
@@ -45,8 +45,8 @@ A protective and benedictive charm
 स᳓ नोऽयं᳓ दर्भः᳓ प᳓रि पातु विश्व᳓तो देवो᳓ मणि᳓रा᳓युषा सं᳓ सृजाति नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/01_sahasrArghaH_shatakANDaH.md">
-<details open><summary><h6>०१ सहस्रार्घः शतकाण्डः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/01_sahasrArghaH_shatakANDaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -176,8 +176,8 @@ Hundred stemmed, succulent, and worth a thousand, the Royal Rite of plants, the 
 नुद᳓न्त्सप᳓त्नान᳓धरांश्च कृण्व᳓न्द᳓र्भा᳓ रोह महता᳓मिन्द्रिये᳓ण ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/02_ghRtAdullupto.md">
-<details open><summary><h6>०२ घृतादुल्लुप्तो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/02_ghRtAdullupto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -304,8 +304,8 @@ Drawn forth from butter, juicy, sweetly-flavoured, firm as the earth, unshaken, 
 त्वां᳓ पवि᳓त्रमृ᳓षयोऽभरन्त त्वं᳓ पुनीहि दुरिता᳓न्यस्म᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/03_tvaM_bhUmimatyeShyojasA.md">
-<details open><summary><h6>०३ त्वं भूमिमत्येष्योजसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/03_tvaM_bhUmimatyeShyojasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -405,8 +405,8 @@ Thou movest o'er the earth with vigour: lovely in sacrifice thou sittest on the 
 ओ᳓जो देवा᳓नां ब᳓लमुग्र᳓मेत᳓त्तं᳓ ते बध्नामि जर᳓से स्वस्त᳓ये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/04_tIxNo_rAjA.md">
-<details open><summary><h6>०४ तीक्ष्णो राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/04_tIxNo_rAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -520,8 +520,8 @@ A stern and all-victorious king, foe-queller, dear to every man-- That energy of
 अतिष्ठा᳓य व᳓र्चसा᳓धान्या᳓न्त्सू᳓र्य इवा᳓ भाहि प्रदि᳓शश्च᳓तस्रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/05_darbheNa_tvam.md">
-<details open><summary><h6>०५ दर्भेण त्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/05_darbheNa_tvam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

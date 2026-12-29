@@ -2,8 +2,8 @@
 title = "००३ विजयाय प्रार्थना"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/_index.md">
-<details open><summary><h2>००३ विजयाय प्रार्थना ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 3. To various gods: for protection and blessings.
@@ -41,8 +41,8 @@ A prayer to Agni, Indra, and other deities for victory and prosperity
 म᳓ह्यं नमन्तां प्रदि᳓शश्च᳓तस्रस्त्व᳓या᳓ध्यक्षेण पृ᳓तना जयेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/01_mamAgne_varcho.md">
-<details open><summary><h6>०१ ममाग्ने वर्चो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/01_mamAgne_varcho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -478,8 +478,8 @@ Glück werde mir, wenn ich dich, Agni, rufe, Heil sei den Leibern, wenn wir dich
 अ᳓पाञ्चो यन्तु निव᳓ता दुरस्य᳓वोऽमै᳓षां चित्तं᳓ प्रबु᳓धां वि᳓ नेशत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/02_agne_manyum.md">
-<details open><summary><h6>०२ अग्ने मन्युम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/02_agne_manyum.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -576,8 +576,8 @@ Baffling the range of our opponents, Agni! guard us as our protector round about
 म᳓मान्त᳓रिक्षमुरु᳓लोकमस्तु म᳓ह्यं वा᳓तः पवतां का᳓मायास्मै᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/03_mama_devA.md">
-<details open><summary><h6>०३ मम देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/03_mama_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -667,8 +667,8 @@ May all the Gods be on my side in battle, the Maruts led by Indra, Vishnu, Agni.
 ए᳓नो मा᳓ नि᳓ गां कतम᳓च्चनाहं᳓ वि᳓श्वे देवा᳓ अभि᳓ रक्षन्तु मेह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/04_mahyaM_yajantAm.md">
-<details open><summary><h6>०४ मह्यं यजन्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/04_mahyaM_yajantAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -771,8 +771,8 @@ For me let them present all mine oblations, and let my mind's intention be accom
 दैवा᳓ हो᳓तारः सनिषन्न एत᳓द᳓रिष्टाः स्याम तन्वा᳙ सुवी᳓राः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/03_mayi_devA.md">
-<details open><summary><h6>०५ मयि देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/03_mayi_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1275,8 +1275,8 @@ Die Götter mögen Reichthum mir gewähren, bei mir sei Bitte und der Götter An
 मा᳓ नो विददभिभा᳓ मो᳓ अ᳓शस्तिर्मा᳓ नो विदद्वृजिना᳓ द्वे᳓ष्या या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/06_daivIH_ShaDurvIruru.md">
-<details open><summary><h6>०६ दैवीः षडुर्वीरुरु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/06_daivIH_ShaDurvIruru.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1381,8 +1381,8 @@ Ye six divine Expanses, give us freedom. Here, all ye Gods, acquit yourselves li
 मा᳓ हास्महि प्रज᳓या मा᳓ तनू᳓भिर्मा᳓ रधाम द्विषते᳓ सोम राजन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/07_tisro_devIrmahi.md">
-<details open><summary><h6>०७ तिस्रो देवीर्महि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/07_tisro_devIrmahi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1481,8 +1481,8 @@ Do ye three Goddesses give ample shelter and all success to us ourselves and chi
 स᳓ नः प्रजा᳓यै हर्यश्व मृडे᳓न्द्र मा᳓ नो रीरिषो मा᳓ प᳓रा दाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/08_uruvyachA_no.md">
-<details open><summary><h6>०८ उरुव्यचा नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/08_uruvyachA_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1997,8 +1997,8 @@ Der umfangsreiche Stier verleihe Schutz uns, bei diesem Ruf der vielgerufne Näh
 आदित्या᳓ रुद्रा᳓ अश्वि᳓नोभा᳓ देवाः᳓ पान्तु य᳓जमानं निरृथा᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/09_dhAtA_vidhAtA.md">
-<details open><summary><h6>०९ धाता विधाता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/09_dhAtA_vidhAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2092,8 +2092,8 @@ Lord of the world, Creator and Disposer, may the God Savitar who quells assailan
 आदित्या᳓ रुद्रा᳓ उपरिस्पृ᳓शो नो उग्रं᳓ चेत्ता᳓रमधिराज᳓मक्रत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/10_ye_naH.md">
-<details open><summary><h6>१० ये नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/10_ye_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2232,8 +2232,8 @@ The Ādityas and the Rudras have made me touch what is above, formidable, mindfu
 इमं᳓ नो यज्ञं᳓ विहवे᳓ शृणोत्वस्मा᳓कमभूर्हर्यश्व मेदी᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/11_arvAnchamindramamuto_havAmahe.md">
-<details open><summary><h6>११ अर्वाञ्चमिन्द्रममुतो हवामहे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/11_arvAnchamindramamuto_havAmahe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

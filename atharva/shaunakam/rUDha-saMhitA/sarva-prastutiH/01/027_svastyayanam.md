@@ -2,8 +2,8 @@
 title = "०२७ स्वस्त्ययनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/_index.md">
-<details open><summary><h2>०२७ स्वस्त्ययनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 27. Against various evils.
@@ -45,8 +45,8 @@ A charm to obtain invisibility
 ता᳓साम्जरा᳓युभिर्वय᳓मक्ष्या᳙व᳓पि व्ययामस्यघायोः᳓ परिपन्थि᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/01_amUH_pAre.md">
-<details open><summary><h6>०१ अमूः पारे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/01_amUH_pAre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -162,8 +162,8 @@ There on the bank those Vipers lie, thrice-seven, having cast their skins: Now w
 वि᳓ष्वक्पुनर्भु᳓वा म᳓नो᳓ ऽसमृद्धा अघाय᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/02_viShUchyetu_kRntatI.md">
-<details open><summary><h6>०२ विषूच्येतु कृन्तती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/02_viShUchyetu_kRntatI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -250,8 +250,8 @@ Far let her go, cutting her way, brandishing, as it were, a club: Diverted be th
 वेणो᳓र᳓द्गा इवाभि᳓तो᳓ ऽसमृद्धा अघाय᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/03_na_bahavaH.md">
-<details open><summary><h6>०३ न बहवः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/03_na_bahavaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -341,8 +341,8 @@ Not many have had power enough; the feeble ones have not prevailed, Like scatter
 इन्द्राण्ये᳙तु प्रथमा᳓जीता᳓मुषिता पुरः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/04_pretaM_pAdau.md">
-<details open><summary><h6>०४ प्रेतं पादौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/04_pretaM_pAdau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

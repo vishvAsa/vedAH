@@ -2,8 +2,8 @@
 title = "००६ मणिबन्धनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/_index.md">
-<details open><summary><h2>००६ मणिबन्धनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 6. With an amulet.
@@ -45,8 +45,8 @@ The glorification of an all-powerful amulet
 अ᳓पि वृश्चाम्यो᳓जसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/01_arAtIyorbhrAtRvyasya_durhArdo.md">
-<details open><summary><h6>०१ अरातीयोर्भ्रातृव्यस्य दुर्हार्दो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/01_arAtIyorbhrAtRvyasya_durhArdo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -149,8 +149,8 @@ With power I cut away the head of my malignant rival, of mine evil-hearted enemy
 पूर्णो᳓ मन्थे᳓न मा᳓गमद्र᳓सेन सह᳓ व᳓र्चसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/02_varma_mahyamayam.md">
-<details open><summary><h6>०२ वर्म मह्यमयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/02_varma_mahyamayam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -264,8 +264,8 @@ This Amulet of citron-wood shall make for me a trusty shield Filled with the min
 आ᳓पस्त्वा त᳓स्माज्जीवलाः᳓ पुन᳓न्तु शु᳓चयः शु᳓चिम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/03_yattvA_shikvaH.md">
-<details open><summary><h6>०३ यत्त्वा शिक्वः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/03_yattvA_shikvaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -353,8 +353,8 @@ What though the strong-armed carpenter have cleft thee with his hand and axe. Pu
 गृहे᳓ वसतु नो᳓ऽतिथिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/04_hiraNyasragayaM_maNiH.md">
-<details open><summary><h6>०४ हिरण्यस्रगयं मणिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/04_hiraNyasragayaM_maNiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -434,8 +434,8 @@ This Amulet, decked with chain of gold, shall give faith, sacrifice, and might, 
 स᳓ नः पिते᳓व पुत्रे᳓भ्यः श्रे᳓यः श्रेयश्चिकित्सतु भू᳓योभूयः श्वः᳓श्वो देवे᳓भ्यो मणि᳓रे᳓त्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/05_tasmai_ghRtam.md">
-<details open><summary><h6>०५ तस्मै घृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/05_tasmai_ghRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -558,8 +558,8 @@ To this we give apportioned food, clarified butter, wine, and meath. May it prov
 त᳓मग्निः᳓ प्र᳓त्यमुञ्चत सो᳓ अस्मै दुह आ᳓ज्यं भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/06_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
-<details open><summary><h6>०६ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/06_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -658,8 +658,8 @@ The Charm Brihaspati hath bound, the fatness-dropping citron- wood, the potent K
 सो᳓ अस्मै ब᳓लमि᳓द्दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/07_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
-<details open><summary><h6>०७ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/07_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -756,8 +756,8 @@ The Charm Brihaspati hath bound, the fatness-dropping citron- wood, the potent K
 सो᳓ अस्मै व᳓र्च इ᳓द्दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/08_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
-<details open><summary><h6>०८ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/08_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -855,8 +855,8 @@ The Charin Brihaspati, etc. This Charm hath Soma put on him for might, for heari
 सो᳓ अस्मै भू᳓तिमि᳓द्दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/09_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
-<details open><summary><h6>०९ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/09_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -958,8 +958,8 @@ The Charm Brihaspati, etc. This Surya put on him, with this conquered the region
 सो᳓ अस्मै श्रि᳓यमि᳓द्दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/10_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
-<details open><summary><h6>१० यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/10_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1059,8 +1059,8 @@ The Charm Brihaspati, etc. This Charm did Chandra wear, with this conquered the 
 सो᳓ अस्मै वाजि᳓नमि᳓द्दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/11_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h6>११ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/11_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1191,8 +1191,8 @@ The Amulet Brihaspati bound on the swiftly-moving Wind. This yieldeth him a vigo
 स᳓ भिष᳓ग्भ्यां म᳓हो दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/12_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h6>१२ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/12_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1286,8 +1286,8 @@ The Asvins with this Amulet protect this culture of our fields. This yields the 
 सो᳓ अस्मै सूनृ᳓तां दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/13_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h6>१३ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/13_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1382,8 +1382,8 @@ Savitar wore this Amulet: herewith he won this lucid heaven. This yields him glo
 स᳓ आभ्योऽमृ᳓तमि᳓द्दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/14_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h6>१४ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/14_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1478,8 +1478,8 @@ Wearing this Charm the Waters flow eternally inviolate. This yieldeth them ambro
 सो᳓ अस्मै सत्य᳓मि᳓द्दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/15_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h6>१५ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/15_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1574,8 +1574,8 @@ King Varuna assumed and wore this salutary Amulet. This yieldeth him his truthfu
 स᳓ एभ्यो जि᳓तिमि᳓द्दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/16_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h6>१६ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/16_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1672,8 +1672,8 @@ Wearing this Amulet the Gods conquered in battle all the worlds. This yieldeth v
 स᳓ आभ्यो वि᳓श्वमि᳓द्दुहे भू᳓योभूयः श्वः᳓श्वस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/17_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h6>१७ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/17_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1771,8 +1771,8 @@ The Amulet Brihaspati formed for the swiftly-moving Wind, This salutary Amulet t
 संवत्सर᳓स्तं᳓ बद्ध्वा᳓ स᳓र्वं भूतं᳓ वि᳓ रक्षति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/18_RtavastamabadhnatArtavAstamabadhnata_saMvatsara.md">
-<details open><summary><h6>१८ ऋतवस्तमबध्नतार्तवास्तमबध्नत संवत्सरस्तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/18_RtavastamabadhnatArtavAstamabadhnata_saMvatsara.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1881,8 +1881,8 @@ The seasons formed that Amulet, the Groups of Seasons fashion- ed it. The Year h
 प्रजा᳓पतिसृष्टो मणि᳓र्द्विषतो᳓ मे᳓ऽधराँ अकः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/19_antardeshA_abadhnata.md">
-<details open><summary><h6>१९ अन्तर्देशा अबध्नत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/19_antardeshA_abadhnata.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1961,8 +1961,8 @@ The regions of the heaven, the points that lie between them fashioned it. Create
 तै᳓र्मेदि᳓नो अ᳓ङ्गिरसो द᳓स्यूनां बिभिदुः पु᳓रस्ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/20_atharvANo_abadhnatAtharvaNA.md">
-<details open><summary><h6>२० अथर्वाणो अबध्नताथर्वणा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/20_atharvANo_abadhnatAtharvaNA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2045,8 +2045,8 @@ Atharvan made the Amulet, Atharvan's children fashioned it. With them the sage A
 ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/21_taM_dhAtA.md">
-<details open><summary><h6>२१ तं धाता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/21_taM_dhAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2151,8 +2151,8 @@ Dhatar bound on this Amulet: he ranged and ordered all that is. With this do tho
 स᳓ मायं᳓ मणि᳓रा᳓गमद्र᳓सेन सह᳓ व᳓र्चसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/22_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h6>२२ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/22_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2242,8 +2242,8 @@ The Amulet Brihaspati formed for the Gods, that slew the fiends. That Amulet her
 स᳓ मायं᳓ मणि᳓रा᳓गमत्सह᳓ गो᳓भिरजावि᳓भिर᳓न्नेन प्रज᳓या सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/23_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h6>२३ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/23_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2360,8 +2360,8 @@ The Amulet, etc. That Amulet here hath come to me, hath come with cows, and goat
 स᳓ मायं᳓ मणि᳓रा᳓गमत्सह᳓ व्रीहियवा᳓भ्यां म᳓हसा भू᳓त्या सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/24_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h6>२४ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/24_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2445,8 +2445,8 @@ The Amulet, etc. That Amulet here hath come to me with store of barley and of ri
 स᳓ मायं᳓ मणि᳓रा᳓गमन्म᳓धोर्घृत᳓स्य धा᳓रया कीला᳓लेन मणिः᳓ सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/25_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h6>२५ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/25_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2531,8 +2531,8 @@ The Amulet, etc. That Amulet here hath come to me with streams of butter and of 
 स᳓ मायं᳓ मणि᳓रा᳓गमदूर्ज᳓या प᳓यसा सह᳓ द्र᳓विणेन श्रिया᳓ सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/26_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h6>२६ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/26_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2617,8 +2617,8 @@ The Amulet, etc. That Amulet here hath come to me with power and abundant streng
 स᳓ मायं᳓ मणि᳓रा᳓गमत्ते᳓जसा त्वि᳓ष्या सह᳓ य᳓शसा कीर्त्या᳙ सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/27_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h6>२७ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/27_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2707,8 +2707,8 @@ The Amulet, etc.. That Amulet here hath come to me with splendour and a blaze of
 स᳓ मायं᳓ मणि᳓रा᳓गमत्स᳓र्वाभिर्भू᳓तिभिः सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/28_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h6>२८ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/28_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2790,8 +2790,8 @@ The Amulet Brihaspati made for the Gods, that slew the fiends, That Amulet here 
 अभिभुं᳓ क्षत्रव᳓र्धनं सपत्नद᳓म्भनं मणि᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/29_tamimaM_devatA.md">
-<details open><summary><h6>२९ तमिमं देवता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/29_tamimaM_devatA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2873,8 +2873,8 @@ That Amulet may the Deities bestow on me to win success, The conquering, strengt
 असपत्नः᳓ सपत्नहा᳓ सप᳓त्नान्मे᳓ऽधराँ अकः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/30_brahmaNA_tejasA.md">
-<details open><summary><h6>३० ब्रह्मणा तेजसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/30_brahmaNA_tejasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2960,8 +2960,8 @@ I bind on me my happy fate with holy prayer and energy. Foeless destroyer of the
 स᳓ माय᳓म᳓धि रोहतु मणिः᳓ श्रै᳓ष्ठ्याय मूर्धतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/31_uttaraM_dviShato.md">
-<details open><summary><h6>३१ उत्तरं द्विषतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/31_uttaraM_dviShato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3059,8 +3059,8 @@ May this Chaim, offspring of the Gods, make me superior to my foe. So may this c
 स᳓ माय᳓म᳓धि रोहतु मणिः᳓ श्रै᳓ष्ठ्याय मूर्धतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/32_yaM_devAH.md">
-<details open><summary><h6>३२ यं देवाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/32_yaM_devAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3143,8 +3143,8 @@ The Charm to which men, Fathers, Gods look ever for their maintenance, May this 
 एवा᳓ म᳓यि प्रजा᳓ पश᳓वो᳓ऽन्नमन्नं वि᳓ रोहतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/33_yathA_bIjamurvarAyAm.md">
-<details open><summary><h6>३३ यथा बीजमुर्वरायाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/33_yathA_bIjamurvarAyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3254,8 +3254,8 @@ As, when the plough hath tilled the soil, the seed springs up in. fertile land, 
 तं᳓ त्वं᳓ शतदक्षिण म᳓णे श्रै᳓ष्ठ्याय जिन्वतात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/34_yasmai_tvA.md">
-<details open><summary><h6>३४ यस्मै त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/34_yasmai_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3337,8 +3337,8 @@ Charm, forwarder of sacrifice, who hast a hundred priestly fees. Speed to preemi
 त᳓स्मिन्विधेम सुमतिं᳓ स्वस्ति᳓ प्रजां᳓ च᳓क्षुः पशू᳓न्त्स᳓मिद्धे जात᳓वेदसि ब्र᳓ह्मणा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/35_etamidhmaM_samAhitam.md">
-<details open><summary><h6>३५ एतमिध्मं समाहितम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/35_etamidhmaM_samAhitam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

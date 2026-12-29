@@ -2,8 +2,8 @@
 title = "०६३ वर्चोबलप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/_index.md">
-<details open><summary><h2>०६३ वर्चोबलप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 63. For some one's release from perdition (nírṛti).
@@ -45,8 +45,8 @@ The symbolical liberation of a sacrificial victim
 त᳓त्ते वि᳓ ष्याम्या᳓युषे व᳓र्चसे ब᳓लायादोमद᳓म᳓न्नमद्धि प्र᳓सूतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/01_yatte_devI.md">
-<details open><summary><h6>०१ यत्ते देवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/01_yatte_devI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -150,8 +150,8 @@ That collar round thy neck, not to be loosened, which Nirriti the Goddess bound 
 यमो᳓ म᳓ह्यं पु᳓नरि᳓त्त्वां᳓ ददाति त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/02_namo-stu_te.md">
-<details open><summary><h6>०२ नमोऽस्तु ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/02_namo-stu_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -248,8 +248,8 @@ To thee, sharp-pointed Nirriti, be homage! Loose thou the binding fetters wrough
 यमे᳓न त्वं᳓ पितृ᳓भिः संविदान᳓ उत्तमं᳓ ना᳓कम᳓धि रोहयेम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/03_ayasmaye_drupade.md">
-<details open><summary><h6>०३ अयस्मये द्रुपदे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/03_ayasmaye_drupade.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -344,8 +344,8 @@ Compassed by death which comes in thousand manners, here art thou fastened to th
 इड᳓स्पदे᳓ स᳓मिध्यसे स᳓ नो व᳓सून्या᳓ भर ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/191/01_saMsamidyuvase_vRShannagne.md">
-<details open><summary><h6>०४ संसमिद्युवसे वृषन्नग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/191/01_saMsamidyuvase_vRShannagne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः

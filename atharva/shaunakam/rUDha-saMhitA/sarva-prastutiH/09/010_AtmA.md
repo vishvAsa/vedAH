@@ -2,8 +2,8 @@
 title = "०१० आत्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/_index.md">
-<details open><summary><h2>०१० आत्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. Mystic.
@@ -46,8 +46,8 @@ Continuation of Hymn 9
 य᳓द्वा ज᳓गज्ज᳓गत्या᳓हितं पदं᳓ य᳓ इ᳓त्त᳓द्विदु᳓स्ते᳓ अमृतत्व᳓मानशुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/01_yadgAyatre_adhi.md">
-<details open><summary><h6>०१ यद्गायत्रे अधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/01_yadgAyatre_adhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -177,8 +177,8 @@ How on the Gayatri the Gayatri was based; how from the Trishtup they fashioned t
 वाके᳓न वाकं᳓ द्विप᳓दा च᳓तुष्पदाक्ष᳓रेण मिमते सप्त᳓ वा᳓णीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/24_gAyatreNa_prati.md">
-<details open><summary><h6>०२ गायत्रेण प्रति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/24_gAyatreNa_prati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -551,8 +551,8 @@ Nach dem Versmass der Gājatrī misst er das Preislied [arká], nach dem Preisli
 गायत्र᳓स्य समि᳓धस्तिस्र᳓ आहुस्त᳓तो मह्ना᳓ प्र᳓ रिरिचे महित्वा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/25_jagatA_sindhuM.md">
-<details open><summary><h6>०३ जगता सिन्धुम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/25_jagatA_sindhuM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -964,8 +964,8 @@ Durch das Dschagatī-Lied befestigte er den Strom am Himmel, in dem Rathantara-L
 श्रे᳓ष्ठं सवं᳓ सविता᳓ साविषन्नोऽभी᳙द्धो घर्म᳓स्त᳓दु षु᳓ प्र᳓ वोचत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/26_upa_hvaye.md">
-<details open><summary><h6>०४ उप ह्वये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/26_upa_hvaye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1454,8 +1454,8 @@ Ich rufe herbei diese schönmilchende Kuh und der schönhändige Kuhmelker [der 
 दुहा᳓मश्वि᳓भ्यां प᳓यो अघ्न्ये᳓यं᳓ सा᳓ वर्धतां महते᳓ सौ᳓भगाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/27_hinkRNvatI_vasupatnI.md">
-<details open><summary><h6>०५ हिङ्कृण्वती वसुपत्नी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/27_hinkRNvatI_vasupatnI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1878,8 +1878,8 @@ Die Schatzherrin der Schätze, beim Suchen des Kalbes ihr »Hing« ertönen lass
 सृ᳓क्वाणं घर्म᳓मभि᳓ वावशाना᳓ मि᳓माति मायुं᳓ प᳓यते प᳓योभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/28_gauramImedanu_vatsaM.md">
-<details open><summary><h6>०६ गौरमीमेदभि वत्सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/28_gauramImedanu_vatsaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2280,8 +2280,8 @@ Die Kuh blökte hin nach dem schlummernden Kalbe, sie streckte den Kopf vor, um 
 सा᳓ चित्ति᳓भिर्नि᳓ हि᳓ चका᳓र म᳓र्त्यान्विद्यु᳓द्भ᳓वन्ती प्र᳓ति वव्रि᳓मौहत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/29_ayaM_sa.md">
-<details open><summary><h6>०७ अयं स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/29_ayaM_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2770,8 +2770,8 @@ Es schnaubt der Stier [wohl Pardschanja] von dem die Kuh [die Wolke] belegt ist,
 जीवो᳓ मृत᳓स्य चरति स्वधा᳓भिर᳓मर्त्यो म᳓र्त्येना स᳓योनिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/30_anachChaye_turagAtu.md">
-<details open><summary><h6>०८ अनच्छये तुरगातु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/30_anachChaye_turagAtu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -3163,8 +3163,8 @@ Das athmende, das rasch gehende, das lebendige, das sich regende, das feste lieg
 देव᳓स्य पश्य का᳓व्यं महित्वा᳓द्य᳓ ममा᳓र स᳓ ह्यः᳓ स᳓मान ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/09_vidhuM_dadrANam.md">
-<details open><summary><h6>०९ विधुं दद्राणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/09_vidhuM_dadrANam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3261,8 +3261,8 @@ The old hath waked the young Moon from his slumber, who runs his circling course
 स᳓ मातु᳓र्यो᳓ना प᳓रिवीतो अन्त᳓र्बहुप्रजा᳓ नि᳓रृतिरा᳓ विवेश ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/32_ya_IM.md">
-<details open><summary><h6>१० य ईम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/32_ya_IM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -3770,8 +3770,8 @@ Der ihn geschaffen hat, der kennt ihn nicht; der ihn gesehen hat, vor dem ist er
 स᳓ सध्री᳓चीः स᳓ वि᳓षूचीर्व᳓सान आ᳓ वरीवर्ति भु᳓वनेष्वन्तः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/31_apashyaM_gopAmanipadyamAnamA.md">
-<details open><summary><h6>११ अपश्यं गोपामनिपद्यमानमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/31_apashyaM_gopAmanipadyamAnamA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -4350,8 +4350,8 @@ Ich sah den Hüter, welcher nimmer hinfällt, der hin und her auf seinen Pfaden 
 उत्तान᳓योश्चम्वो᳙र्यो᳓निरन्त᳓र᳓त्रा पिता᳓ दुहितु᳓र्ग᳓र्भमा᳓धात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/33_dyaurme_pitA.md">
-<details open><summary><h6>१२ द्यौर्नः पिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/33_dyaurme_pitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -4796,8 +4796,8 @@ for *nas* in **a** and **b**.
 पृच्छा᳓मि वि᳓श्वस्य भु᳓वनस्य ना᳓भिं पृच्छा᳓मि वाचः᳓ परमं᳓ व्यो᳙म ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/13_pRchChAmi_tvA.md">
-<details open><summary><h6>१३ पृच्छामि त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/13_pRchChAmi_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4895,8 +4895,8 @@ I bid thee tell me earth's extremest limit, about the Stallion's genial flow I a
 अयं᳓ यज्ञो᳓ वि᳓श्वस्य भु᳓वनस्य ना᳓भिर्ब्रह्मा᳓यं᳓ वाचः᳓ परमं᳓ व्यो᳙म ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/14_iyaM_vediH.md">
-<details open><summary><h6>१४ इयं वेदिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/14_iyaM_vediH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4991,8 +4991,8 @@ The earth's most distant limit is this altar: this Soma is the Stallion's genial
 यदा᳓ मा᳓गन्प्रथमजा᳓ ऋत᳓स्या᳓दि᳓द्वाचो᳓ अश्नुवे भाग᳓मस्याः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/37_na_vi.md">
-<details open><summary><h6>१५ न वि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/37_na_vi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -5493,8 +5493,8 @@ Ich weiss nicht, was ich eben bin; innerlich gerüstet im Geiste wandere ich; al
 ता᳓ श᳓श्वन्ता विषूची᳓ना विय᳓न्ता न्य᳙न्यं᳓ चिक्यु᳓र्न᳓ नि᳓ चिक्युरन्य᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/38_apA~NprA~Neti_svadhayA.md">
-<details open><summary><h6>१६ अपाङ्प्राङेति स्वधया ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/38_apA~NprA~Neti_svadhayA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -5945,8 +5945,8 @@ Es schreitet rückwärts und vorwärts der aus eigner Lust ergriffene Unsterblic
 परिभु᳓वः प᳓रि भवन्ति विश्व᳓तः
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/36_saptArdhagarbhA_bhuvanasya.md">
-<details open><summary><h6>१७ सप्तार्धगर्भा भुवनस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/36_saptArdhagarbhA_bhuvanasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -6380,8 +6380,8 @@ Sieben aus einer Welthälfte [der Erde] geborene stehen als der Welt Samen auf G
 य᳓स्त᳓न्न᳓ वे᳓द कि᳓मृचा᳓ करिष्यति य᳓ इ᳓त्त᳓द्विदु᳓स्ते अमी᳓ स᳓मासते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/39_Rcho_axare.md">
-<details open><summary><h6>१८ ऋचो अक्षरे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/39_Rcho_axare.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -6888,8 +6888,8 @@ Auf welchem Worte [oder welcher Silbe »Om«] des Preisliedes im höchsten Himme
 त्रिपा᳓द्ब्र᳓ह्म पुरुरू᳓पं वि᳓ तष्ठे ते᳓न जीवन्ति प्रदि᳓शश्च᳓तस्रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/19_RchaH_padam.md">
-<details open><summary><h6>१९ ऋचः पदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/19_RchaH_padam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -7013,8 +7013,8 @@ They, ordering the verse's foot by measure, with the half-verse arranged each th
 अद्धि᳓ तृ᳓णमघ्न्ये विश्वदा᳓नीं पि᳓ब शुद्ध᳓मुदक᳓माच᳓रन्ती ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/40_sUyavasAdbhagavatI_hi.md">
-<details open><summary><h6>२० सूयवसाद्भगवती हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/40_sUyavasAdbhagavatI_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -7436,8 +7436,8 @@ Gute Weide geniessend mögest du, o Kuh, beglückt sein; auch wir seien beglück
 अष्टा᳓पदी न᳓वपदी बभूवु᳓षी सह᳓स्राक्षरा भु᳓वनस्य पङ्क्ति᳓स्त᳓स्याः समुद्रा᳓ अ᳓धि वि᳓ क्षरन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/21_gaurinmimAya_salilAni.md">
-<details open><summary><h6>२१ गौरिन्मिमाय सलिलानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/21_gaurinmimAya_salilAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -7569,8 +7569,8 @@ Forming the water-floods the Cow herself hath lowed, one-foot- ed or two-footed 
 तं᳓ आ᳓ववृत्रन्त्स᳓दनादृत᳓स्या᳓दि᳓द्घृते᳓न पृथिवीं᳓ व्यू᳙दुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/22_kRShNaM_niyAnam.md">
-<details open><summary><h6>२२ कृष्णं नियानम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/22_kRShNaM_niyAnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -7665,8 +7665,8 @@ Dark the descent: the birds are golden-coloured. Robed in the floods they fly al
 ग᳓र्भो भारं᳓ भरत्या᳓ चिदस्या ऋतं᳓ पि᳓पर्त्य᳓नृतं नि᳓ पाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/23_apAdeti_prathamA.md">
-<details open><summary><h6>२३ अपादेति प्रथमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/23_apAdeti_prathamA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -7797,8 +7797,8 @@ The footless Maid precedeth footed creatures. Who marketh, Mitra Varuna! this yo
 विरा᳓ण्मृत्युः᳓ साध्या᳓नामधिराजो᳓ बभूव त᳓स्य भूतं᳓ भ᳓व्यं व᳓शे स᳓ मे भूतं᳓ भ᳓व्यं व᳓शे कृणोतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/24_virADvAgvirATpRthivI_virADantarixam.md">
-<details open><summary><h6>२४ विराड्वाग्विराट्पृथिवी विराडन्तरिक्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/010_AtmA/24_virADvAgvirATpRthivI_virADantarixam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -7895,8 +7895,8 @@ Viraj is Speech, and Earth, and Air's mid-region. He is Praja- pati, and he is M
 उक्षा᳓णं पृ᳓श्निमपचन्त वीरा᳓स्ता᳓नि ध᳓र्माणि प्रथमा᳓न्यासन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/43_shakamayaM_dhUmamArAdapashyaM.md">
-<details open><summary><h6>२५ शकमयं धूममारादपश्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/43_shakamayaM_dhUmamArAdapashyaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - शकधूमः;सोमः
@@ -8284,8 +8284,8 @@ Ich sah von ferne den aus dem Miste [des gebratenen Stieres??] aufsteigenden Rau
 वि᳓श्वमन्यो᳓ अभिच᳓ष्टे श᳓चीभिर्ध्रा᳓जिरे᳓कस्य ददृशे न᳓ रूप᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/44_trayaH_keshina.md">
-<details open><summary><h6>२६ त्रयः केशिन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/44_trayaH_keshina.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः सूर्यो वायुश्च
@@ -8711,8 +8711,8 @@ Drei schönhaarige zeigen sich nach der Ordnung, der eine von ihnen streut Gaben
 तुरी᳓यं वाचो᳓ +++(=वैखरी)+++ मनुष्या᳙ **वदन्ति** ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/45_chatvAri_vAkparimitA.md">
-<details open><summary><h6>२७ चत्वारि वाक्परिमिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/45_chatvAri_vAkparimitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वाक्
@@ -9136,8 +9136,8 @@ Die Rede hat vier abgegrenzte Gattungen; die sind bekannt den Brahmanen, welche 
 एकं᳓ स᳓द्वि᳓प्रा बहुधा᳓ वदन्त्यग्निं᳓ यमं᳓ मातरिश्वानमाहुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/46_indraM_mitraM.md">
-<details open><summary><h6>२८ इन्द्रं मित्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/46_indraM_mitraM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः

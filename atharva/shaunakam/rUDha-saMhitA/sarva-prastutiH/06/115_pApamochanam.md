@@ -2,8 +2,8 @@
 title = "११५ पापमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/_index.md">
-<details open><summary><h2>११५ पापमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 115. For relief from sin.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 443; Zimmer, p. 182 (vss. 2, 3); Grill, 46, 172; Griffith
 यूयं᳓ नस्त᳓स्मान्मुञ्चत वि᳓श्वे देवाः सजोषसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/01_yadvidvAMso_yadavidvAMsa.md">
-<details open><summary><h6>०१ यद्विद्वांसो यदविद्वांस ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/01_yadvidvAMso_yadavidvAMsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -156,8 +156,8 @@ Whatever wrong we wittingly or in our ignorance have done, Do ye deliver us ther
 भूतं᳓ मा त᳓स्माद्भ᳓व्यं च द्रुपदा᳓दिव मुञ्चताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/02_yadi_jAgradyadi.md">
-<details open><summary><h6>०२ यदि जाग्रद्यदि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/02_yadi_jAgradyadi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -248,8 +248,8 @@ If I, a sinner, when awake or sleeping have committed sin, Free me therefrom as 
 पूतं᳓ पवि᳓त्रेणेवा᳓ज्यं वि᳓श्वे शुम्भन्तु मै᳓नसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/03_drupadAdiva_mumuchAnaH.md">
-<details open><summary><h6>०३ द्रुपदादिव मुमुचानः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/03_drupadAdiva_mumuchAnaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०८२ अग्निः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/_index.md">
-<details open><summary><h2>०८२ अग्निः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 82 (87). Praise and prayer to Agni.
@@ -45,8 +45,8 @@ In praise of Agni
 इमं᳓ यज्ञं᳓ नयत देव᳓ता नो घृत᳓स्य धा᳓रा म᳓धुमत्पवन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/058/10_abhyarShata_suShTutiM.md">
-<details open><summary><h6>०१ अभ्यर्चत सुष्टुतिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/058/10_abhyarShata_suShTutiM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः सूर्यो वापो वा गावो वा घृतं वा
@@ -614,8 +614,8 @@ Rinnt hin zum Loblied, zu der Kühe Wettlauf und uns verleihet reiche Güterfül
 म᳓यि प्रजां᳓ म᳓य्या᳓युर्दधामि स्वा᳓हा म᳓य्यग्नि᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/02_mayyagre_agnim.md">
-<details open><summary><h6>०२ मय्यग्रे अग्निम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/02_mayyagre_agnim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -715,8 +715,8 @@ Agni I first appropriate with power, with splendour, and with might. I give myse
 क्षत्रे᳓णाग्ने सुय᳓ममस्तु तु᳓भ्यमुपसत्ता᳓ वर्धतां ते अ᳓निष्टृतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/03_ihaivAgne_adhi.md">
-<details open><summary><h6>०३ इहैवाग्ने अधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/03_ihaivAgne_adhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1089,8 +1089,8 @@ may your domain be easy to manage, O Agni; may your worshiper grow unvanquished.
 अ᳓नु सू᳓र्य उष᳓सो अ᳓नु रश्मी᳓न᳓नु द्या᳓वापृथिवी᳓ आ᳓ विवेश ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/04_anvagniruShasAmagramakhyadanvahAni_prathamo.md">
-<details open><summary><h6>०४ अन्वग्निरुषसामग्रमख्यदन्वहानि प्रथमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/04_anvagniruShasAmagramakhyadanvahAni_prathamo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1185,8 +1185,8 @@ Agni hath looked upon the spring of Morning, looked on the days, the earliest Ja
 प्र᳓ति सू᳓र्यस्य पुरुधा᳓ च रश्मी᳓न्प्र᳓ति द्या᳓वापृथिवी᳓ आ᳓ ततान ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/05_pratyagniruShasAmagramakhyatprati_ahAni.md">
-<details open><summary><h6>०५ प्रत्यग्निरुषसामग्रमख्यत्प्रति अहानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/05_pratyagniruShasAmagramakhyatprati_ahAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1278,8 +1278,8 @@ Agni hath looked upon the spring of Mornings, looked on the days, the earliest J
 घृतं᳓ ते देवी᳓र्नप्त्य᳙ आ᳓ वहन्तु घृतं᳓ तु᳓भ्यं दुह्रतां गा᳓वो अग्ने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/06_ghRtaM_te.md">
-<details open><summary><h6>०६ घृतं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/082_agniH/06_ghRtaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

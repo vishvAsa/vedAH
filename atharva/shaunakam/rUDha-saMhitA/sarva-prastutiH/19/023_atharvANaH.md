@@ -2,8 +2,8 @@
 title = "०२३ अथर्वाणः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/_index.md">
-<details open><summary><h2>०२३ अथर्वाणः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 23. Homage to parts of the Atharva-Veda.
@@ -41,8 +41,8 @@ A prose hymn of homage to various portions of the Atharva-vada classed according
 आथर्वणा᳓ना चतुरृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/01_AtharvaNAnA_chaturRchebhyaH.md">
-<details open><summary><h6>०१ आथर्वणाना चतुरृचेभ्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/01_AtharvaNAnA_chaturRchebhyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -110,8 +110,8 @@ Hail to the four-verse strophes of the Atharvanas!
 पञ्चर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/02_pancharchebhyaH_svAhA.md">
-<details open><summary><h6>०२ पञ्चर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/02_pancharchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -178,8 +178,8 @@ Hail to the five-versed!
 षडृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/03_ShaLRchebhyaH_svAhA.md">
-<details open><summary><h6>०३ षळृचेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/03_ShaLRchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -254,8 +254,8 @@ Hail to the six-versed!
 सप्तर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/04_saptarchebhyaH_svAhA.md">
-<details open><summary><h6>०४ सप्तर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/04_saptarchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -316,8 +316,8 @@ Hail to the seven-versed!
 अष्टर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/05_aShTarchebhyaH_svAhA.md">
-<details open><summary><h6>०५ अष्टर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/05_aShTarchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -384,8 +384,8 @@ Hail to the eight-versed!
 नवर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/06_navarchebhyaH_svAhA.md">
-<details open><summary><h6>०६ नवर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/06_navarchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -452,8 +452,8 @@ Hail to the nine-versed!
 दशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/07_dasharchebhyaH_svAhA.md">
-<details open><summary><h6>०७ दशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/07_dasharchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -520,8 +520,8 @@ Hail to the ten-versed!
 एकादशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/08_ekAdasharchebhyaH_svAhA.md">
-<details open><summary><h6>०८ एकादशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/08_ekAdasharchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -588,8 +588,8 @@ Hail to the eleven-versed!
 द्वादशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/09_dvAdasharchebhyaH_svAhA.md">
-<details open><summary><h6>०९ द्वादशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/09_dvAdasharchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -656,8 +656,8 @@ Hail to the twelve-versed!
 त्रयोदशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/10_trayodasharchebhyaH_svAhA.md">
-<details open><summary><h6>१० त्रयोदशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/10_trayodasharchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -724,8 +724,8 @@ Hail to the thirteen-versed
 चतुर्दशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/11_chaturdasharchebhyaH_svAhA.md">
-<details open><summary><h6>११ चतुर्दशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/11_chaturdasharchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -792,8 +792,8 @@ Hail to the fourteen-versed!
 पञ्चदशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/12_panchadasharchebhyaH_svAhA.md">
-<details open><summary><h6>१२ पञ्चदशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/12_panchadasharchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -860,8 +860,8 @@ Hail to the fifteen-versed!
 षोडशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/13_ShoDasharchebhyaH_svAhA.md">
-<details open><summary><h6>१३ षोडशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/13_ShoDasharchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -928,8 +928,8 @@ Hail to the sixteen-versed!
 सप्तदशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/14_saptadasharchebhyaH_svAhA.md">
-<details open><summary><h6>१४ सप्तदशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/14_saptadasharchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -996,8 +996,8 @@ Hail to the seventeen-versed!
 अष्टादशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/15_aShTAdasharchebhyaH_svAhA.md">
-<details open><summary><h6>१५ अष्टादशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/15_aShTAdasharchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1064,8 +1064,8 @@ Hail to the eighteen-versed!
 एकोनविंशतिः᳓ स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/16_ekonaviMshatiH_svAhA.md">
-<details open><summary><h6>१६ एकोनविंशतिः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/16_ekonaviMshatiH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1132,8 +1132,8 @@ Hail, nineteen!
 विंशतिः᳓ स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/17_viMshatiH_svAhA.md">
-<details open><summary><h6>१७ विंशतिः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/17_viMshatiH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1203,8 +1203,8 @@ Hail, twenty!
 महत्काण्डा᳓य स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/18_mahatkANDAya_svAhA.md">
-<details open><summary><h6>१८ महत्काण्डाय स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/18_mahatkANDAya_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1279,8 +1279,8 @@ Hail to the Great Section!
 तृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/19_tRchebhyaH_svAhA.md">
-<details open><summary><h6>१९ तृचेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/19_tRchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1349,8 +1349,8 @@ Hail to the triplets!
 एकर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/20_ekarchebhyaH_svAhA.md">
-<details open><summary><h6>२० एकर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/20_ekarchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1417,8 +1417,8 @@ Hail to the single-versed hymns!
 क्षुद्रे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/21_xudrebhyaH_svAhA.md">
-<details open><summary><h6>२१ क्षुद्रेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/21_xudrebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1487,8 +1487,8 @@ Hail to the little ones!
 एकानृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/22_ekAnRchebhyaH_svAhA.md">
-<details open><summary><h6>२२ एकानृचेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/22_ekAnRchebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1560,8 +1560,8 @@ Hail to the single non-Rich-versed ones!
 रोहिते᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/23_rohitebhyaH_svAhA.md">
-<details open><summary><h6>२३ रोहितेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/23_rohitebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1632,8 +1632,8 @@ Hail to the Rohitas!
 सूर्या᳓भ्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/24_sUryAbhyAM_svAhA.md">
-<details open><summary><h6>२४ सूर्याभ्यां स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/24_sUryAbhyAM_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1702,8 +1702,8 @@ Hail to the two Surya hymns!
 व्रात्या᳓भ्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/25_vrAtyAbhyAM_svAhA.md">
-<details open><summary><h6>२५ व्रात्याभ्यां स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/25_vrAtyAbhyAM_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1775,8 +1775,8 @@ Hail to the two Vratya hymns!
 प्राजापत्या᳓भ्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/26_prAjApatyAbhyAM_svAhA.md">
-<details open><summary><h6>२६ प्राजापत्याभ्यां स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/26_prAjApatyAbhyAM_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1851,8 +1851,8 @@ Hail to the two Prajapati hymns!
 विषासह्यै᳓ स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/27_viShAsahyai_svAhA.md">
-<details open><summary><h6>२७ विषासह्यै स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/27_viShAsahyai_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1922,8 +1922,8 @@ Hail to the hymn of victory!
 मङ्गलिके᳓भ्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/28_mangalikebhyaH_svAhA.md">
-<details open><summary><h6>२८ मङ्गलिकेभ्यः स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/28_mangalikebhyaH_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2003,8 +2003,8 @@ Hail to the hymns for happiness!
 ब्रह्म᳓णे स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/29_brahmaNe_svAhA.md">
-<details open><summary><h6>२९ ब्रह्मणे स्वाहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/29_brahmaNe_svAhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2075,8 +2075,8 @@ Hail to Brahma!
 भूता᳓नां ब्रह्मा᳓ प्रथमो᳓त᳓ जज्ञे ते᳓नार्हति ब्र᳓ह्मणा स्प᳓र्धितुं कः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/30_brahmajyeShThA_sambhRtA.md">
-<details open><summary><h6>३० ब्रह्मज्येष्ठा सम्भृता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/30_brahmajyeShThA_sambhRtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

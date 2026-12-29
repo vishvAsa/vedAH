@@ -2,8 +2,8 @@
 title = "०१२ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/_index.md">
-<details open><summary><h2>०१२ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 12. ⌊Against such as would thwart my incantations.⌋
@@ -42,8 +42,8 @@ A prayer for vengeance on a malicious rival worshipper
 उतान्त᳓रिक्षमुरु᳓ वा᳓तगोपं त᳓ इह᳓ तप्यन्तां म᳓यि तप्य᳓माने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/01_dyAvApRthivI_urva1ntarixam.md">
-<details open><summary><h6>०१ द्यावापृथिवी उर्व१न्तरिक्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/01_dyAvApRthivI_urva1ntarixam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -170,8 +170,8 @@ The spacious Firmament, and Earth and Heaven, the Field's Queen, and the wonderf
 पा᳓शे स᳓ बद्धो᳓ दुरिते᳓ नि᳓ युज्यतां यो᳓ अस्मा᳓कं म᳓न इदं᳓ हिन᳓स्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/02_idaM_devAH.md">
-<details open><summary><h6>०२ इदं देवाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/02_idaM_devAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -304,8 +304,8 @@ Listen to this, ye Gods who merit worship. Hymns here are sung for me by Bharadv
 वृश्चा᳓मि तं᳓ कु᳓लिशेनेव वृक्षं᳓ यो᳓ अस्मा᳓कं म᳓न इदं᳓ हिन᳓स्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/03_idamindra_shRNuhi.md">
-<details open><summary><h6>०३ इदमिन्द्र शृणुहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/03_idamindra_shRNuhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -396,8 +396,8 @@ Hear this my call, O Indra, Soma-drinker, as with a burning heart I oft invoke t
 इष्टापूर्त᳓मवतु नः पितॄणा᳓मा᳓मुं᳓ ददे ह᳓रसा दै᳓व्येन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/04_ashItibhistisRbhiH.md">
-<details open><summary><h6>०४ अशीतिभिस्तिसृभिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/04_ashItibhistisRbhiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -488,8 +488,8 @@ Together with thrice-eighty Sama-singers, Angirases, and Vasus, and Adityas, May
 अ᳓ङ्गिरसः पि᳓तरः सो᳓म्यासः पाप᳓मा᳓र्छत्वपकाम᳓स्य कर्ता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/05_dyAvApRthivI_anu.md">
-<details open><summary><h6>०५ द्यावापृथिवी अनु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/05_dyAvApRthivI_anu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -582,8 +582,8 @@ O Heaven and Earth, regard me with your favour, and, all ye Gods, stand on my si
 त᳓पूंषि त᳓स्मै वृजिना᳓नि सन्तु ब्रह्मद्वि᳓षं द्यौ᳓रभिसं᳓तपाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/06_atIva_yo.md">
-<details open><summary><h6>०६ अतीव यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/06_atIva_yo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -675,8 +675,8 @@ Whoever either scorns us, O ye Maruts, or blames devotion which we now are payin
 अ᳓या यम᳓स्य सा᳓दनमग्नि᳓दूतो अ᳓रंकृतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/07_sapta_prANAnaShTau.md">
-<details open><summary><h6>०७ सप्त प्राणानष्टौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/07_sapta_prANAnaShTau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -800,8 +800,8 @@ Thy sevenfold vital breath, thine eight marrows I rend away with prayer. With Ag
 अग्निः᳓ श᳓रीरं वेवेष्ट्व᳓सुं वा᳓ग᳓पि गच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/08_A_dadhAmi.md">
-<details open><summary><h6>०८ आ दधामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/08_A_dadhAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

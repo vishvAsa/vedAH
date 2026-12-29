@@ -2,8 +2,8 @@
 title = "०९९ संग्रामजयः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/_index.md">
-<details open><summary><h2>०९९ संग्रामजयः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 99. For safety: to Indra.
@@ -40,8 +40,8 @@ Translated: Grill, 18, 168; Griffith, i. 299; Bloomfield, 123, 510.
 ह्व᳓याम्युग्रं᳓ चेत्ता᳓रं पुरु᳓णामानमेकज᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/01_abhi_tvendra.md">
-<details open><summary><h6>०१ अभि त्वेन्द्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/01_abhi_tvendra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -156,8 +156,8 @@ Indra, before affliction comes, I call thee from the wide expanse. The mighty gu
 इ᳓न्द्रस्य त᳓त्र बाहू᳓ समन्तं᳓ प᳓रि दद्मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/02_yo_adya.md">
-<details open><summary><h6>०२ यो अद्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/02_yo_adya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -275,8 +275,8 @@ Whatever deadly missile launched to-day flies forth to slaughter us. We take bot
 दे᳓व सवितः सो᳓म राजन्सुम᳓नसं मा कृणु स्वस्त᳓ये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/03_pari_dadma.md">
-<details open><summary><h6>०३ परि दद्म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/03_pari_dadma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

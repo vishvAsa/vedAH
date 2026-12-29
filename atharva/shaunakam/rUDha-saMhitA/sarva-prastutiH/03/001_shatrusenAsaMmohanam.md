@@ -2,8 +2,8 @@
 title = "००१ शत्रुसेनासंमोहनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/_index.md">
-<details open><summary><h2>००१ शत्रुसेनासंमोहनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. Against enemies.
@@ -45,8 +45,8 @@ A prayer or charm for the defeat and destruction of enemies in battle
 स᳓ से᳓नां मोहयतु प᳓रेषां नि᳓र्हस्तांश्च कृणवज्जात᳓वेदाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/01_agnirnaH_shatrUnpratyetu.md">
-<details open><summary><h6>०१ अग्निर्नः शत्रून्प्रत्येतु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/01_agnirnaH_shatrUnpratyetu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ Let the wise Agni go against our foemen, burning against ill-will and imprecatio
 अ᳓मीमृणन्व᳓सवो नाथिता᳓ इमे᳓ अग्नि᳓र्ह्ये᳙षां दूतः᳓ प्रत्ये᳓तु विद्वा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/02_yUyamugrA_maruta.md">
-<details open><summary><h6>०२ यूयमुग्रा मरुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/02_yUyamugrA_maruta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -248,8 +248,8 @@ Mighty are ye for such a deed, O Maruts. Go forward, overcome them and destroy t
 युवं᳓ ता᳓निन्द्र वृत्रहन्नग्नि᳓श्च दहतं प्र᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/03_amitrasenAM_maghavannasmAnChatrUyatImabhi.md">
-<details open><summary><h6>०३ अमित्रसेनां मघवन्नस्मान्छत्रूयतीमभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/03_amitrasenAM_maghavannasmAnChatrUyatImabhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -363,8 +363,8 @@ O Maghavan, O Indra, thou who slayest fiends, and, Agni, thou, Burn, both of you
 जहि᳓ प्रती᳓चो अनू᳓चः प᳓राचो वि᳓ष्वक्सत्यं᳓ कृणुहि चित्त᳓मेषाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/04_prasUta_indra.md">
-<details open><summary><h6>०४ प्रसूत इन्द्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/04_prasUta_indra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -499,8 +499,8 @@ Shot down the slope, with thy two tawny coursers, forth go thy bolt, destroying 
 अग्ने᳓र्वा᳓तस्य ध्रा᳓ज्या ता᳓न्वि᳓षूचो वि᳓ नाशय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/05_indra_senAm.md">
-<details open><summary><h6>०५ इन्द्र सेनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/05_indra_senAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -584,8 +584,8 @@ Indra, bewilder thou the foemen's army. With Agni's, Vata's furious rush drive t
 च᳓क्षूंष्यग्नि᳓रा᳓ दत्तां पु᳓नरेतु प᳓राजिता ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/06_indraH_senAm.md">
-<details open><summary><h6>०६ इन्द्रः सेनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/06_indraH_senAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

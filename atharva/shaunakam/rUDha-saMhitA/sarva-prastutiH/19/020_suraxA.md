@@ -2,8 +2,8 @@
 title = "०२० सुरक्षा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/_index.md">
-<details open><summary><h2>०२० सुरक्षा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 20. For protection by various gods.
@@ -45,8 +45,8 @@ A prayer for protection from death and misfortune
 सो᳓मो रा᳓जा व᳓रुणो अश्वि᳓ना यमः᳓ पूषा᳓स्मा᳓न्प᳓रि पातु मृत्योः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/01_apa_nyadhuH.md">
-<details open><summary><h6>०१ अप न्यधुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/01_apa_nyadhuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -184,8 +184,8 @@ May Soma, Varuna the King, both Asvins, Yama and Pushan guard us well from Mrity
 प्रदि᳓शो या᳓नि वसते᳓ दि᳓शश्च ता᳓नि मे व᳓र्माणि बहुला᳓नि सन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/02_yAni_chakAra.md">
-<details open><summary><h6>०२ यानि चकार ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/02_yAni_chakAra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -279,8 +279,8 @@ All that the World's Lord made, all that for creatures Prajapati and Matarisvan 
 इ᳓न्द्रो य᳓च्चक्रे᳓ व᳓र्म त᳓दस्मा᳓न्पातु विश्व᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/03_yatte_tanUShvanahyanta.md">
-<details open><summary><h6>०३ यत्ते तनूष्वनह्यन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/03_yatte_tanUShvanahyanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -410,8 +410,8 @@ That which the Gods bound on them when they battled for their royal sway. What I
 व᳓र्म मे वि᳓श्वे देवाः᳓ क्रन्मा᳓ मा प्रा᳓पत्प्रतीचिका᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/04_varma_me.md">
-<details open><summary><h6>०४ वर्म मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/04_varma_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

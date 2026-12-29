@@ -2,8 +2,8 @@
 title = "१३८ क्लबत्वम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/_index.md">
-<details open><summary><h2>१३८ क्लबत्वम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 138. To make a certain man impotent.
@@ -40,8 +40,8 @@ Translated: Weber, Ind. Stud. v. 246; Ludwig, p. 470; Geldner, Ved. Stud. i. 131
 इमं᳓ मे अद्य᳓ पु᳓रुषं क्लीब᳓मोपशि᳓नं कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/01_tvaM_vIrudhAm.md">
-<details open><summary><h6>०१ त्वं वीरुधाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/01_tvaM_vIrudhAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -153,8 +153,8 @@ O Plant, thy fame is spread abroad as best of all the herbs that grow. Unman for
 अ᳓थास्ये᳓न्द्रो ग्रा᳓वभ्यामुभे᳓ भिनत्त्वाण्ड्यौ᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/02_klIbaM_kRdhyopashinamatho.md">
-<details open><summary><h6>०२ क्लीबं कृध्योपशिनमथो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/02_klIbaM_kRdhyopashinamatho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -242,8 +242,8 @@ Make him a eunuch with a horn, set thou the crest upon his- head. Let Indra with
 कुरी᳓रमस्य शीर्ष᳓णि कु᳓म्बं चाधिनि᳓दध्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/03_klIba_klIbam.md">
-<details open><summary><h6>०३ क्लीब क्लीबम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/03_klIba_klIbam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -373,8 +373,8 @@ I have unmanned thee, eunuch! yea, impotent! made thee- impotent, and robbed the
 ते᳓ ते भिनद्मि श᳓म्ययामु᳓ष्या अ᳓धि मुष्क᳓योः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/04_ye_te.md">
-<details open><summary><h6>०४ ये ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/04_ye_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -460,8 +460,8 @@ Duas tuas venas, a Diis factas, in quibus stat vigor virilis, paxillo ligneo in 
 एवा᳓ भिनद्मि ते शे᳓पोऽमु᳓ष्या अ᳓धि मुष्क᳓योः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/05_yathA_naDam.md">
-<details open><summary><h6>०५ यथा नडम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/05_yathA_naDam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

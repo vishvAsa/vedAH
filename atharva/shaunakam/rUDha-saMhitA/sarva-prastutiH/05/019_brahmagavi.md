@@ -2,8 +2,8 @@
 title = "०१९ ब्रह्मगवि"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/_index.md">
-<details open><summary><h2>०१९ ब्रह्मगवि ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 19. The Brahman's cow.
@@ -45,8 +45,8 @@ The wickedness of robbing or insulting Brahmans
 भृ᳓गुं हिंसित्वा᳓ सृ᳓ञ्जया वैतहव्याः᳓ प᳓राभवन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/01_atimAtramavardhanta_nodiva.md">
-<details open><summary><h6>०१ अतिमात्रमवर्धन्त नोदिव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/01_atimAtramavardhanta_nodiva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -133,8 +133,8 @@ The sons of Vitahavya, the Srinjayas, waxed exceeding strong. They well-nigh tou
 पे᳓त्वस्ते᳓षामुभया᳓दम᳓विस्तोका᳓न्यावयत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/02_ye_bRhatsAmAnamAngirasamArpayanbrAhmaNam.md">
-<details open><summary><h6>०२ ये बृहत्सामानमाङ्गिरसमार्पयन्ब्राह्मणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/02_ye_bRhatsAmAnamAngirasamArpayanbrAhmaNam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -247,8 +247,8 @@ When men pierced Brihatsaman through, the Brahman, son of Angiras, The ram with 
 अस्न᳓स्ते᳓ म᳓ध्ये कुल्या᳓याः के᳓शान्खा᳓दन्त आसते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/03_ye_brAhmaNam.md">
-<details open><summary><h6>०३ ये ब्राह्मणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/03_ye_brAhmaNam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -363,8 +363,8 @@ If men have spat upon, or shot their rheum upon a Brahman, they. Sit in the midd
 ते᳓जो राष्ट्र᳓स्य नि᳓र्हन्ति न᳓ वीरो᳓ जायते वृ᳓षा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/04_brahmagavI_pachyamAnA.md">
-<details open><summary><h6>०४ ब्रह्मगवी पच्यमाना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/04_brahmagavI_pachyamAnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -452,8 +452,8 @@ While yet the Brahman's cow which men are dressing quivers in her throe: She mar
 क्षीरं᳓ य᳓दस्याः पीय᳓ते त᳓द्वै᳓ पितृ᳓षु कि᳓ल्बिषम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/05_krUramasyA_Ashasanam.md">
-<details open><summary><h6>०५ क्रूरमस्या आशसनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/05_krUramasyA_Ashasanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -538,8 +538,8 @@ Terrible is her cutting-up: her bitter flesh is cast away, And it is counted sin
 प᳓रा त᳓त्सिच्यते राष्ट्रं᳓ ब्राह्मणो᳓ य᳓त्र जीय᳓ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/06_ugro_rAjA.md">
-<details open><summary><h6>०६ उग्रो राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/06_ugro_rAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -623,8 +623,8 @@ If any King who deems himself mighty would eat a Brahman up, Rent and disrupted 
 द्व्या᳙स्या द्वि᳓जिह्वा भूत्वा᳓ सा᳓ राष्ट्र᳓म᳓व धूनुते ब्रह्मज्य᳓स्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/07_aShTApadI_chaturaxI.md">
-<details open><summary><h6>०७ अष्टापदी चतुरक्षी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/07_aShTApadI_chaturaxI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -706,8 +706,8 @@ She grows eight-footed, and four-eyed, four-eared, four-jawed, two-faced, two-to
 ब्रह्मा᳓णं य᳓त्र हिं᳓सन्ति त᳓द्राष्ट्रं᳓ हन्ति दुच्छु᳓ना ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/08_tadvai_rAShTramA.md">
-<details open><summary><h6>०८ तद्वै राष्ट्रमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/08_tadvai_rAShTramA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -796,8 +796,8 @@ As water swamps a leaky ship so ruin overflows that realm. Misfortune smites the
 यो᳓ ब्राह्मण᳓स्य स᳓द्ध᳓नमभि᳓ नारद म᳓न्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/09_taM_vRxA.md">
-<details open><summary><h6>०९ तं वृक्षा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/09_taM_vRxA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -885,8 +885,8 @@ The very trees repel the man, and drive him from their sheltering shade, Whoever
 न᳓ ब्राह्मण᳓स्य गां᳓ जग्ध्वा᳓ राष्ट्रे᳓ जागार क᳓श्चन᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/10_viShametaddevakRtaM_rAjA.md">
-<details open><summary><h6>१० विषमेतद्देवकृतं राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/10_viShametaddevakRtaM_rAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -972,8 +972,8 @@ That wealth, King Varuna hath said, is poison by the Gods prepared. None hath ke
 प्रजां᳓ हिंसित्वा᳓ ब्रा᳓ह्मणीमसंभव्यं᳓ प᳓राभवन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/11_navaiva_tA.md">
-<details open><summary><h6>११ नवैव ता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/11_navaiva_tA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1056,8 +1056,8 @@ Those nine-and-ninety people whom Earth shook and cast away from her, When they 
 त᳓द्वै᳓ ब्रह्मज्य ते देवा᳓ उपस्त᳓रणमब्रुवन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/12_yAM_mRtAyAnubadhnanti.md">
-<details open><summary><h6>१२ यां मृतायानुबध्नन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/12_yAM_mRtAyAnubadhnanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1142,8 +1142,8 @@ Oppressor of the Brahmans! thus the Gods have spoken and declared, The step-effa
 तं᳓ वै᳓ ब्रह्मज्य ते देवा᳓ अपां᳓ भाग᳓मधारयन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/13_ashrUNi_kRpamANasya.md">
-<details open><summary><h6>१३ अश्रूणि कृपमाणस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/13_ashrUNi_kRpamANasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1227,8 +1227,8 @@ Oppressor of the Brahmans! tears wept by the man who suffers wrong, These are th
 तं᳓ वै᳓ ब्रह्मज्य ते देवा᳓ अपां᳓ भाग᳓मधारयन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/14_yena_mRtam.md">
-<details open><summary><h6>१४ येन मृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/14_yena_mRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1311,8 +1311,8 @@ The share of water which the Gods have destined to be thine, is that, Oppressor 
 ना᳓स्मै स᳓मितिः कल्पते न᳓ मित्रं᳓ नयते व᳓शम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/15_na_varSham.md">
-<details open><summary><h6>१५ न वर्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/15_na_varSham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

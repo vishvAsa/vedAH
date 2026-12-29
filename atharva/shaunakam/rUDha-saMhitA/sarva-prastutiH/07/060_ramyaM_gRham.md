@@ -2,8 +2,8 @@
 title = "०६० रम्यं गृहम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/_index.md">
-<details open><summary><h2>०६० रम्यं गृहम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 60 (62). To the home: on returning or leaving.
@@ -41,8 +41,8 @@ A parting traveller's address to the houses of his village
 गृहा᳓नै᳓मि सुम᳓ना व᳓न्दमानो र᳓मध्वं मा᳓ बिभीत म᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/01_UrjaM_bibhradvasuvaniH.md">
-<details open><summary><h6>०१ ऊर्जं बिभ्रद्वसुवनिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/01_UrjaM_bibhradvasuvaniH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ I, prudent, bringing power, a treasure-winner, with amicable eye that strikes no
 पूर्णा᳓ वामे᳓न ति᳓ष्ठन्तस्ते᳓ नो जानन्त्वायतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/02_ime_gRhA.md">
-<details open><summary><h6>०२ इमे गृहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/02_ime_gRhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -245,8 +245,8 @@ Let these delightful Houses that are rich in power and store of milk, Replete wi
 गृहा᳓नु᳓प ह्वयामहे ते᳓ नो जानन्त्वायतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/03_yeShAmadhyeti_pravasanyeShu.md">
-<details open><summary><h6>०३ येषामध्येति प्रवसन्येषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/03_yeShAmadhyeti_pravasanyeShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -418,8 +418,8 @@ The home on which the wanderer thinks, where cheerfulness and joy abound We call
 अक्षुध्या᳓ अतृष्या᳓ स्त गृ᳓हा मा᳓स्म᳓द्बिभीतन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/04_upahUtA_bhUridhanAH.md">
-<details open><summary><h6>०४ उपहूता भूरिधनाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/04_upahUtA_bhUridhanAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -502,8 +502,8 @@ Thus greeted, ye of ample wealth, friends who enjoy delightful sweets. Be ever f
 अ᳓थो अ᳓न्नस्य कीला᳓ल उ᳓पहूतो गृहे᳓षु नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/05_upahUtA_iha.md">
-<details open><summary><h6>०५ उपहूता इह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/05_upahUtA_iha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -611,8 +611,8 @@ Kind greeting to the cattle here, kind greeting to the goats and sheep! Then, of
 अतृष्या᳓ अक्षुध्या᳓ स्त गृ᳓हा मा᳓स्म᳓द्बिभीतन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/06_sUnRtAvantaH_subhagA.md">
-<details open><summary><h6>०६ सूनृतावन्तः सुभगा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/06_sUnRtAvantaH_subhagA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -697,8 +697,8 @@ Full of refreshment, full of charms, of laughter and felicity, Be ever free from
 ऐ᳓ष्यामि भद्रे᳓णा सह᳓ भू᳓यांसो भवता म᳓या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/07_ihaiva_sta.md">
-<details open><summary><h6>०७ इहैव स्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/060_ramyaM_gRham/07_ihaiva_sta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 इ॒हैव स्त॒ मानु॑ गात॒ विश्वा॑ रू॒पाणि॑ पुष्यत ।  

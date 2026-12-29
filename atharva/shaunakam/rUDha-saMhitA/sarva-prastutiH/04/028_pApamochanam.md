@@ -2,8 +2,8 @@
 title = "०२८ पापमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/_index.md">
-<details open><summary><h2>०२८ पापमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 28. Praise and prayer to Bhava and śarva.
@@ -45,8 +45,8 @@ A hymn to Bhava and Sarva
 या᳓वस्ये᳓शाथे द्विप᳓दो यौ᳓ च᳓तुष्पदस्तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/01_bhavAsharvau_manve.md">
-<details open><summary><h6>०१ भवाशर्वौ मन्वे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/01_bhavAsharvau_manve.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -141,8 +141,8 @@ I Reverence you--mark this--Bhava and Sarva, ye under whose control is this that
 या᳓वस्ये᳓शाथे द्विप᳓दो यौ᳓ च᳓तुष्पदस्तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/02_yayorabhyadhva_uta.md">
-<details open><summary><h6>०२ ययोरभ्यध्व उत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/02_yayorabhyadhva_uta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -236,8 +236,8 @@ Lords of all near and even of what is distant, famed as the best and skilfullest
 या᳓वस्ये᳓शाथे द्विप᳓दो यौ᳓ च᳓तुष्पदस्तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/03_sahasrAxau_vRtrahaNA.md">
-<details open><summary><h6>०३ सहस्राक्षौ वृत्रहणा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/03_sahasrAxau_vRtrahaNA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -330,8 +330,8 @@ Thousand-eyed foe-destroyers, I invoke you, still praising you the strong, of wi
 या᳓वस्ये᳓शाथे द्विप᳓दो यौ᳓ च᳓तुष्पदस्तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/04_yAvArebhAthe_bahu.md">
-<details open><summary><h6>०४ यावारेभाथे बहु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/04_yAvArebhAthe_bahu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -426,8 +426,8 @@ Ye who of old wrought many a deed in concert, and showed among mankind unhappy o
 या᳓वस्ये᳓शाथे द्विप᳓दो यौ᳓ च᳓तुष्पदस्तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/05_yayorvadhAnnApapadyate_kashchanAntardeveShUta.md">
-<details open><summary><h6>०५ ययोर्वधान्नापपद्यते कश्चनान्तर्देवेषूत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/05_yayorvadhAnnApapadyate_kashchanAntardeveShUta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -516,8 +516,8 @@ Ye from the stroke of whose destroying weapon not one among the Gods or men esca
 या᳓वस्ये᳓शाथे द्विप᳓दो यौ᳓ च᳓तुष्पदस्तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/06_yaH_kRtyAkRnmUlakRdyAtudhAno.md">
-<details open><summary><h6>०६ यः कृत्याकृन्मूलकृद्यातुधानो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/06_yaH_kRtyAkRnmUlakRdyAtudhAno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -611,8 +611,8 @@ Hurl your bolt, strong Gods, at the Yatudhana, him who makes ready roots and dea
 स्तौ᳓मि भवाशर्वौ᳓ नाथितो᳓ जोहवीमि तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/07_adhi_no.md">
-<details open><summary><h6>०७ अधि नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/07_adhi_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

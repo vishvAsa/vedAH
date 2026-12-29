@@ -2,8 +2,8 @@
 title = "०६६ ब्रह्म"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/066_brahma/_index.md">
-<details open><summary><h2>०६६ ब्रह्म ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/066_brahma/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 66 (68). For recovery of sacred knowledge (brā́hmaṇa).
@@ -45,8 +45,8 @@ A prayer to Vak
 य᳓द᳓श्रवन्पश᳓व उद्य᳓मानं त᳓द्ब्रा᳓ह्मणं पु᳓नरस्मा᳓नुपै᳓तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/066_brahma/01_yadyantarixe_yadi.md">
-<details open><summary><h6>०१ यद्यन्तरिक्षे यदि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/066_brahma/01_yadyantarixe_yadi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०९६ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/096_shatrunAshanam/_index.md">
-<details open><summary><h2>०९६ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/096_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 96 (101). For quiet kidneys (?).
@@ -40,8 +40,8 @@ Translated: Henry, 39, iii; Griffith, i. 376.
 आस्था᳓ने प᳓र्वता अस्थुः स्था᳓म्नि वृक्का᳓वतिष्ठिपम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/096_shatrunAshanam/01_asadangAvaH_sadane-paptadvasatim.md">
-<details open><summary><h6>०१ असदन्गावः सदनेऽपप्तद्वसतिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/096_shatrunAshanam/01_asadangAvaH_sadane-paptadvasatim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

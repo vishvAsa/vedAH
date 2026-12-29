@@ -2,8 +2,8 @@
 title = "०५८ अन्नम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/058_annam/_index.md">
-<details open><summary><h2>०५८ अन्नम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/058_annam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 58 (60). Invitation to Indra and Varuṇa.
@@ -45,8 +45,8 @@ An invitation to Indra and Varuna
 युवो᳓ र᳓थो अध्वरो᳓ देव᳓वीतये प्र᳓ति स्व᳓सरमु᳓प यातु पीत᳓ये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/068/10_indrAvaruNA_sutapAvimaM.md">
-<details open><summary><h6>०१ इन्द्रावरुणा सुतपाविमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/068/10_indrAvaruNA_sutapAvimaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रावरुणौ
@@ -500,8 +500,8 @@ So trinkt, ihr Somatrinker, Indra, Varuna, den Somasaft, den Rauschtrank, die ih
 इदं᳓ वाम᳓न्धः प᳓रिषिक्तमास᳓द्यास्मि᳓न्बर्हि᳓षि मादयेथाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/068/11_indrAvaruNA_madhumattamasya.md">
-<details open><summary><h6>०२ इन्द्रावरुणा मधुमत्तमस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/068/11_indrAvaruNA_madhumattamasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रावरुणौ

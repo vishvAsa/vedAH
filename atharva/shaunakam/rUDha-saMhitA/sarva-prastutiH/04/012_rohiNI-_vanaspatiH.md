@@ -2,8 +2,8 @@
 title = "०१२ रोहिणी- वनस्पतिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/_index.md">
-<details open><summary><h2>०१२ रोहिणी- वनस्पतिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 12. To heal serious wounds: with an herb.
@@ -45,8 +45,8 @@ A charm to mend a broken bone
 रोह᳓येद᳓मरुन्धति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/01_rohaNyasi_rohaNyasthnashChinnasya.md">
-<details open><summary><h6>०१ रोहण्यसि रोहण्यस्थ्नश्छिन्नस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/01_rohaNyasi_rohaNyasthnashChinnasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ Thou art the healer, making whole, the healer of the broken bone: Make thou this
 धाता᳓ त᳓द्भद्र᳓या पु᳓नः सं᳓ दधत्प᳓रुषा प᳓रुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/02_yatte_riShTam.md">
-<details open><summary><h6>०२ यत्ते रिष्टम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/02_yatte_riShTam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -234,8 +234,8 @@ Whatever bone of thine within thy body hath been wrenched or cracked, May Dhatar
 सं᳓ ते मांस᳓स्य वि᳓स्रस्तं स᳓म᳓स्थ्य᳓पि रोहतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/03_saM_te.md">
-<details open><summary><h6>०३ सं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/03_saM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -328,8 +328,8 @@ With marrow be the marrow joined, thy limb united with the limb. Let what hath f
 अ᳓सृक्ते अ᳓स्थि रोहतु मांसं᳓ मांसे᳓न रोहतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/04_majjA_majjnA.md">
-<details open><summary><h6>०४ मज्जा मज्ज्ञा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/04_majjA_majjnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -417,8 +417,8 @@ Let marrow close with marrow, let skin grow united with the skin. Let blood and 
 अ᳓सृक्ते अ᳓स्थि रोहतु छिन्नं᳓ सं᳓ धेह्योषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/05_loma_lomnA.md">
-<details open><summary><h6>०५ लोम लोम्ना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/05_loma_lomnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -507,8 +507,8 @@ Join thou together hair with hair, join thou together skin with skin. Let blood 
 प्र᳓ति तिष्ठोर्ध्वः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/06_sa_uttiShTha.md">
-<details open><summary><h6>०६ स उत्तिष्ठ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/06_sa_uttiShTha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -594,8 +594,8 @@ Arise, advance, speed forth; the car hath goodly fellies, naves, and wheels!! St
 ऋभू᳓ र᳓थस्येवा᳓ङ्गानि सं᳓ दधत्प᳓रुषा प᳓रुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/07_yadi_kartam.md">
-<details open><summary><h6>०७ यदि कर्तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/07_yadi_kartam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

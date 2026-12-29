@@ -2,8 +2,8 @@
 title = "०२० पिशाचक्षयणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/_index.md">
-<details open><summary><h2>०२० पिशाचक्षयणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 20. To discover sorcerers: with an herb.
@@ -45,8 +45,8 @@ A charm for the acquisition of superhuman powers of sight
 दि᳓वमन्त᳓रिक्षमा᳓द्भू᳓मिं स᳓र्वं त᳓द्देवि पश्यति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/01_A_pashyati.md">
-<details open><summary><h6>०१ आ पश्यति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/01_A_pashyati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ It sees in front, it sees behind, it sees afar away, it sees The sky, the firmam
 त्व᳓याहं᳓ स᳓र्वा भूता᳓नि प᳓श्यानि देव्योषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/02_tisro_divastisraH.md">
-<details open><summary><h6>०२ तिस्रो दिवस्तिस्रः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/02_tisro_divastisraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -227,8 +227,8 @@ Through thee, O godlike Plant, may I behold all creatures that exist, Three seve
 सा᳓ भू᳓मिमा᳓ रुरोहिथ वह्यं᳓ श्रान्ता᳓ वधू᳓रिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/03_divyasya_suparNasya.md">
-<details open><summary><h6>०३ दिव्यस्य सुपर्णस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/03_divyasya_suparNasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -312,8 +312,8 @@ The pupil, verily, art thou of that celestial Engle's eye. On earth hast thou al
 त᳓याहं᳓ स᳓र्वं पश्यामि य᳓श्च शूद्र᳓ उता᳓र्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/04_tAM_me.md">
-<details open><summary><h6>०४ तां मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/04_tAM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -402,8 +402,8 @@ The God who hath a thousand eyes give me this Plant in my right hand! I look on 
 अ᳓थो सहस्रचक्षो त्वं᳓ प्र᳓ति पश्याः किमीदि᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/05_AviShkRNuShva_rUpANi.md">
-<details open><summary><h6>०५ आविष्कृणुष्व रूपाणि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/05_AviShkRNuShva_rUpANi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -488,8 +488,8 @@ Make manifest the forms of things; hide not their essences from sight. And, thou
 पिशाचा᳓न्त्स᳓र्वान्दर्शये᳓ति त्वा᳓ रभ ओषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/06_darshaya_mA.md">
-<details open><summary><h6>०६ दर्शय मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/06_darshaya_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -572,8 +572,8 @@ Make me see Yatudhanas, make thou Yatudhanis visible. Make me see all Pisachas W
 वीध्रे᳓ सू᳓र्यमिव स᳓र्पन्तं मा᳓ पिशाचं᳓ तिर᳓स्करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/07_kashyapasya_chaxurasi.md">
-<details open><summary><h6>०७ कश्यपस्य चक्षुरसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/07_kashyapasya_chaxurasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -697,8 +697,8 @@ Thou art the sight of Kasyapa and of the hound who hath four eyes. Make the Pisa
 ते᳓नाहं᳓ स᳓र्वं पश्याम्युत᳓ शूद्र᳓मुता᳓र्यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/08_udagrabhaM_paripANAdyAtudhAnam.md">
-<details open><summary><h6>०८ उदग्रभं परिपाणाद्यातुधानम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/08_udagrabhaM_paripANAdyAtudhAnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -810,8 +810,8 @@ Kimidin, Yatudhana from their hiding-places have I dragged. I look on every one 
 भू᳓मिं यो᳓ म᳓न्यते नाथं᳓ तं᳓ पिशाचं᳓ प्र᳓ दर्शय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/09_yo_antarixeNa.md">
-<details open><summary><h6>०९ यो अन्तरिक्षेण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/09_yo_antarixeNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

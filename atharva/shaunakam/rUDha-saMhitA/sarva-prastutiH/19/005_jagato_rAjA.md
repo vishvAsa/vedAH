@@ -2,8 +2,8 @@
 title = "००५ जगतो राजा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/005_jagato_rAjA/_index.md">
-<details open><summary><h2>००५ जगतो राजा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/005_jagato_rAjA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. Praise and prayer to Indra.
@@ -45,8 +45,8 @@ A prayer for riches
 त᳓तो ददाति दाशु᳓षे व᳓सूनि चो᳓दद्रा᳓ध उ᳓पस्तुतश्चिदर्वा᳓क् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/027/03_indro_rAjA.md">
-<details open><summary><h6>०१ इन्द्रो राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/027/03_indro_rAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः

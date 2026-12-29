@@ -2,8 +2,8 @@
 title = "०१० आत्मरक्षा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/_index.md">
-<details open><summary><h2>०१० आत्मरक्षा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. For defense from all quarters.
@@ -45,8 +45,8 @@ A prayer to the presiding deities of the four quarters for protection
 एत᳓त् स᳓ ऋच्छात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/01_ashmavarma_me-si.md">
-<details open><summary><h6>०१ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/01_ashmavarma_me-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -126,8 +126,8 @@ Thou art my wall of stone against the sinner who fights against me from the east
 एत᳓त् स᳓ ऋच्छात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/02_ashmavarma_me-si.md">
-<details open><summary><h6>०२ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/02_ashmavarma_me-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -208,8 +208,8 @@ Thou art my wall of stone against the sinner who fights against me from the sout
 एत᳓त् स᳓ ऋच्छात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/03_ashmavarma_me-si.md">
-<details open><summary><h6>०३ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/03_ashmavarma_me-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -290,8 +290,8 @@ Thou art my wall of stone against the sinner who fights against me from the west
 एत᳓त् स᳓ ऋच्छात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/04_ashmavarma_me-si.md">
-<details open><summary><h6>०४ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/04_ashmavarma_me-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -372,8 +372,8 @@ Thou art my wall of stone against the sinner who fights against me from northern
 एत᳓त्स᳓ ऋच्छात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/05_ashmavarma_me-si.md">
-<details open><summary><h6>०५ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/05_ashmavarma_me-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -453,8 +453,8 @@ Thou art my wall of stone against the sinner who fights against me from the sted
 एत᳓त्स᳓ ऋच्छात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/06_ashmavarma_me-si.md">
-<details open><summary><h6>०६ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/06_ashmavarma_me-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -537,8 +537,8 @@ It is possible to read these verses as 7 + 12 (or 13 ⌊or 14⌋): 5 = 24
 एत᳓त्स᳓ ऋच्छात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/07_ashmavarma_me-si.md">
-<details open><summary><h6>०७ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/07_ashmavarma_me-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -623,8 +623,8 @@ Thou art my wall of stone against the sinner who from points intermediate fights
 स᳓रस्वत्या वा᳓चमु᳓प ह्वयामहे मनोयु᳓जा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/08_bRhatA_mana.md">
-<details open><summary><h6>०८ बृहता मन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/08_bRhatA_mana.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

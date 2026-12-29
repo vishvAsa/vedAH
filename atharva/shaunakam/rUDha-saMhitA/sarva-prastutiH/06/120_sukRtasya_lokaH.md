@@ -2,8 +2,8 @@
 title = "१२० सुकृतस्य लोकः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/_index.md">
-<details open><summary><h2>१२० सुकृतस्य लोकः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 120. To reach heaven.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 442; Grill, 72, 173; Griffith, i. 311; Bloomfield, 165, 5
 अयं᳓ त᳓स्माद्गा᳓र्हपत्यो नो अग्नि᳓रु᳓दि᳓न्नयाति सुकृत᳓स्य लोक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/01_yadantarixaM_pRthivImuta.md">
-<details open><summary><h6>०१ यदन्तरिक्षं पृथिवीमुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/01_yadantarixaM_pRthivImuta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ If we have injured Air, or Earth, or Heaven, if we have wronged our Mother or ou
 जामि᳓ मृत्वा᳓ मा᳓ **ऽवपत्सि** लोका᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/02_bhUmirmAtAditirno_janitram.md">
-<details open><summary><h6>०२ भूमिर्मातादितिर्नो जनित्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/02_bhUmirmAtAditirno_janitram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -295,8 +295,8 @@ Earth is our Mother, Aditi our birth-place: our brother Air save us from impreca
 अ᳓श्लोणा अ᳓ङ्गैर᳓ह्रुताः स्वर्गे᳓ त᳓त्र पश्येम पित᳓रौ च पुत्रा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/03_yatrA_suhArdaH.md">
-<details open><summary><h6>०३ यत्रा सुहार्दः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/03_yatrA_suhArdaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

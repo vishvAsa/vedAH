@@ -2,8 +2,8 @@
 title = "००१ अमृतप्रदाता"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/_index.md">
-<details open><summary><h2>००१ अमृतप्रदाता ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. Praise to Savitar.
@@ -41,8 +41,8 @@ In praise of Savitar
 स्तुहि᳓ देवं᳓ सविता᳓रम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/01_doSho_gAya.md">
-<details open><summary><h6>०१ दोषो गाय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/01_doSho_gAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -157,8 +157,8 @@ Sing, Atharvana, at eve, sing loudly, bring a splendid present: hymn God Savitar
 अ᳓द्रोघवाचं सुशे᳓वम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/02_tamu_ShTuhi.md">
-<details open><summary><h6>०२ तमु ष्टुहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/02_tamu_ShTuhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -248,8 +248,8 @@ Yea, praise him whose home is in the river, Son of Truth, the youthful, gracious
 उभे᳓ सुष्टुती᳓ सुगा᳓तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/03_sa_ghA.md">
-<details open><summary><h6>०३ स घा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/03_sa_ghA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "००९ विराट्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/_index.md">
-<details open><summary><h2>००९ विराट् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 9. Mystic: extolling the virā́j.
@@ -46,8 +46,8 @@ An enunciation of cosmogonical, ritual, and metrical doctrine
 वत्सौ᳓ विरा᳓जः सलिला᳓दु᳓दैतां तौ᳓ त्वा पृच्छामि कतरे᳓ण दुग्धा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/01_kutastau_jAtau.md">
-<details open><summary><h6>०१ कुतस्तौ जातौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/01_kutastau_jAtau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -173,8 +173,8 @@ Whence were these two produced? which was that region?' From what world, from wh
 वत्सः᳓ कामदु᳓घो विरा᳓जः स᳓ गु᳓हा चक्रे तन्वः᳙ पराचैः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/02_yo_akrandayatsalilam.md">
-<details open><summary><h6>०२ यो अक्रन्दयत्सलिलम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/02_yo_akrandayatsalilam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -290,8 +290,8 @@ He who prepared a threefold home, and lying there made the water bellow through 
 ब्रह्मै᳓नद्विद्यात्त᳓पसा विपश्चि᳓द्य᳓स्मिन्ने᳓कं युज्य᳓ते य᳓स्मिन्ने᳓कम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/03_yAni_trINi.md">
-<details open><summary><h6>०३ यानि त्रीणि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/03_yAni_trINi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -413,8 +413,8 @@ Which are the three, the mighty three, whereof the fourth divides the voice, Thi
 बृह᳓द्बृहत्या᳓ नि᳓र्मितं कु᳓तो᳓ऽधि बृहती᳓ मिता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/04_bRhataH_pari.md">
-<details open><summary><h6>०४ बृहतः परि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/04_bRhataH_pari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -497,8 +497,8 @@ Out of the Brihat as the sixth five Salmons have been fashioned forth: From Brih
 माया᳓ ह जज्ञे माया᳓या माया᳓या मा᳓तली प᳓रि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/05_bRhatI_pari.md">
-<details open><summary><h6>०५ बृहती परि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/05_bRhatI_pari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -618,8 +618,8 @@ On measure Brihati is based, and measure on the measurer: From magic might came 
 त᳓तः षष्ठा᳓दा᳓मु᳓तो यन्ति स्तो᳓मा उ᳓दितो᳓ यन्त्यभि᳓ षष्ठ᳓म᳓ह्नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/06_vaishvAnarasya_pratimopari.md">
-<details open><summary><h6>०६ वैश्वानरस्य प्रतिमोपरि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/06_vaishvAnarasya_pratimopari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -711,8 +711,8 @@ Vaisvanara's image is the sky above us, so far as Agni forced both spheres asund
 विरा᳓जमाहुर्ब्र᳓ह्मणः पित᳓रं तां᳓ नो वि᳓ धेहि यतिधा᳓ स᳓खिभ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/07_ShaTtvA_pRchChAma.md">
-<details open><summary><h6>०७ षट्त्वा पृच्छाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/07_ShaTtvA_pRchChAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -841,8 +841,8 @@ We, Kagyapa! six present Rishis, ask thee--for thou hast prov- ed things tried a
 य᳓स्या व्रते᳓ प्रसवे᳓ यक्ष᳓मे᳓जति सा᳓ विरा᳓डृषयः परमे᳓ व्यो᳙मन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/08_yAM_prachyutAmanu.md">
-<details open><summary><h6>०८ यां प्रच्युतामनु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/08_yAM_prachyutAmanu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -961,8 +961,8 @@ She whom, advancing, sacrifices follow, and when she takes her station stand bes
 वि᳓श्वं मृश᳓न्तीमभि᳓रूपां विरा᳓जं प᳓श्यन्ति त्वे᳓ न त्वे᳓ पश्यन्त्येनाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/09_aprANaiti_prANena.md">
-<details open><summary><h6>०९ अप्राणैति प्राणेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/09_aprANaiti_prANena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1091,8 +1091,8 @@ Breathless, she moves by breath of living creatures, Svaraj pre- cedes, Viraj co
 क्र᳓मान्को᳓ अस्याः कतिधा᳓ वि᳓दुग्धान्को᳓ अस्या धा᳓म कतिधा᳓ व्यु᳙ष्टीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/10_ko_virAjo.md">
-<details open><summary><h6>१० को विराजो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/10_ko_virAjo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1221,8 +1221,8 @@ Who hath perceived Viraj's duplication, perceived her seasons and her rule and p
 महा᳓न्तो अस्यां महिमा᳓नो अन्त᳓र्वधू᳓र्जिगाय नवग᳓ज्ज᳓नित्री ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/11_iyameva_sA.md">
-<details open><summary><h6>११ इयमेव सा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/11_iyameva_sA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1313,8 +1313,8 @@ She here who first of all sent forth her lustre moves onward resting on these lo
 सू᳓र्यपत्नी सं᳓ चरतः प्रजानती᳓ केतुम᳓ती अज᳓रे भू᳓रिरेतसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/12_ChandaHpaxe_uShasA.md">
-<details open><summary><h6>१२ छन्दःपक्षे उषसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/12_ChandaHpaxe_uShasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1440,8 +1440,8 @@ Both Dawns on wings of song, with rich adornment, move on together to their comm
 प्रजा᳓मे᳓का जि᳓न्वत्यू᳓र्जमे᳓का राष्ट्र᳓मे᳓का रक्षति देवयूना᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/13_Rtasya_panthAmanu.md">
-<details open><summary><h6>१३ ऋतस्य पन्थामनु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/13_Rtasya_panthAmanu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1535,8 +1535,8 @@ The three have passed along the path of Order--three warm libations have regarde
 गायत्रीं᳓ त्रिष्टु᳓भं ज᳓गतीमनुष्टु᳓भं बृहदर्कीं᳓ य᳓जमानाय स्व᳙राभ᳓रन्तीम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/14_agnIShomAvadadhuryA_turIyAsIdyajnasya.md">
-<details open><summary><h6>१४ अग्नीषोमावदधुर्या तुरीयासीद्यज्ञस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/14_agnIShomAvadadhuryA_turIyAsIdyajnasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1668,8 +1668,8 @@ She who was fourth was made by Agni, Soma, and Rishis as. they formed both halve
 प᳓ञ्च दि᳓शः पञ्चदशे᳓न क्लृ᳓प्ता᳓स्ता᳓ ए᳓कमूर्ध्नीरभि᳓ लोक᳓मे᳓कम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/15_pancha_vyuShTIranu.md">
-<details open><summary><h6>१५ पञ्च व्युष्टीरनु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/15_pancha_vyuShTIranu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1853,8 +1853,8 @@ the five quarters arranged by the fifteenfold [stoma], having a common summit to
 षड्योगं᳓ सी᳓रम᳓नु सा᳓मसाम ष᳓डाहुर्द्या᳓वापृथिवीः᳓ ष᳓डुर्वीः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/16_ShaDjAtA_bhUtA.md">
-<details open><summary><h6>१६ षड्जाता भूता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/16_ShaDjAtA_bhUtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1980,8 +1980,8 @@ Six Elements arose, first-born of Order: the six-day time is carried by six Sama
 सप्त᳓ सुपर्णाः᳓ कव᳓यो नि᳓ षेदुः सप्त᳓ च्छ᳓न्दांस्य᳓नु सप्त᳓ दीक्षाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/17_ShaDAhuH_shItAnShaDu.md">
-<details open><summary><h6>१७ षडाहुः शीतान्षडु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/17_ShaDAhuH_shItAnShaDu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2115,8 +2115,8 @@ They call the cold months six, and six the hot ones. Which, tell us, of the seas
 सप्ता᳓ज्यानि प᳓रि भूत᳓मायन्ताः᳓ सप्तगृध्रा᳓ इ᳓ति शुश्रुमा वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/18_sapta_homAH.md">
-<details open><summary><h6>१८ सप्त होमाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/18_sapta_homAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2213,8 +2213,8 @@ Seven are the Homas, seven the logs for burning, seven are the streams of mead, 
 कथं᳓ स्तो᳓माः प्र᳓ति तिष्ठन्ति ते᳓षु ता᳓नि स्तो᳓मेषु कथ᳓मा᳓र्पितानि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/19_sapta_ChandAMsi.md">
-<details open><summary><h6>१९ सप्त छन्दांसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/19_sapta_ChandAMsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2304,8 +2304,8 @@ Seven metres, by four syllables increasing, each of the seven founded upon anoth
 त्रयस्त्रिंशे᳓न ज᳓गती कथ᳓मनुष्टु᳓प्कथ᳓मेकविंशः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/20_kathaM_gAyatrI.md">
-<details open><summary><h6>२० कथं गायत्री ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/20_kathaM_gAyatrI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2391,8 +2391,8 @@ How hath the Gayatri filled out three triads? On the fifteen how is the Trishtup
 अष्ट᳓योनिर᳓दितिरष्ट᳓पुत्राष्टमीं᳓ रा᳓त्रिमभि᳓ हव्य᳓मेति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/21_aShTa_jAtA.md">
-<details open><summary><h6>२१ अष्ट जाता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/21_aShTa_jAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2484,8 +2484,8 @@ Eight Elements sprang up, first born of Order: the Priests divine are eight in n
 समान᳓जन्मा क्र᳓तुरस्ति वः शिवः᳓ स᳓ वः स᳓र्वाः सं᳓ चरति प्रजान᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/22_itthaM_shreyo.md">
-<details open><summary><h6>२२ इत्थं श्रेयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/22_itthaM_shreyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2616,8 +2616,8 @@ So planning bliss for you have I come hither to win your friendship: kind am I, 
 अपो᳓ मनुष्या᳙नो᳓षधीस्ताँ᳓ उ प᳓ञ्चा᳓नु सेचिरे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/23_aShTendrasya_ShaDyamasya.md">
-<details open><summary><h6>२३ अष्टेन्द्रस्य षड्यमस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/23_aShTendrasya_ShaDyamasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2732,8 +2732,8 @@ To Indra eight, to Yama six, seven to the Rishis, seven to each: The number five
 अ᳓थातर्पयच्चतु᳓रश्चतुर्धा᳓ देवा᳓न्मनुष्याँ᳙ अ᳓सुरानुत᳓ ऋ᳓षीन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/24_kevalIndrAya_duduhe.md">
-<details open><summary><h6>२४ केवलीन्द्राय दुदुहे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/24_kevalIndrAya_duduhe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2830,8 +2830,8 @@ The Heifer, all his own, poured forth for Indra control and milk at her first ti
 यक्षं᳓ पृथिव्या᳓मेकवृ᳓देकर्तुः᳓ कतमो᳓ नु᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/25_ko_nu.md">
-<details open><summary><h6>२५ को नु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/25_ko_nu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2953,8 +2953,8 @@ Who is the Cow? Who is the Single Rishi? What is the law, what are the benedicti
 यक्षं᳓ पृथिव्या᳓मेकवृ᳓देकर्तु᳓र्ना᳓ति रिच्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/26_eko_gaureka.md">
-<details open><summary><h6>२६ एको गौरेक ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/26_eko_gaureka.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

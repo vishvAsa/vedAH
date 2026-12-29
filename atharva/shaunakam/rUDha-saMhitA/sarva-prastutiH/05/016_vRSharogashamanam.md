@@ -2,8 +2,8 @@
 title = "०१६ वृषरोगशमनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/_index.md">
-<details open><summary><h2>०१६ वृषरोगशमनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 16. Exorcism.
@@ -44,8 +44,8 @@ A charm for the increase of cattle
 य᳓द्येकवृषो᳓ऽसि सृजा᳓रसो᳓ऽसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/01_yadyekavRSho-si_sRjAraso-si.md">
-<details open><summary><h6>०१ यद्येकवृषोऽसि सृजारसोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/01_yadyekavRSho-si_sRjAraso-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -123,8 +123,8 @@ Bull! if thou art the single bull, beget. Thou hast no vital sap.
 य᳓दि द्विवृषो᳓ऽसि सृजा᳓रसो᳓ऽसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/02_yadi_dvivRSho-si.md">
-<details open><summary><h6>०२ यदि द्विवृषोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/02_yadi_dvivRSho-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -197,8 +197,8 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 य᳓दि त्रिवृषो᳓ऽसि सृजा᳓रसो᳓ऽसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/03_yadi_trivRSho-si.md">
-<details open><summary><h6>०३ यदि त्रिवृषोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/03_yadi_trivRSho-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -269,8 +269,8 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 य᳓दि चतुर्वृषो᳓ऽसि सृजा᳓रसो᳓ऽसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/04_yadi_chaturvRSho-si.md">
-<details open><summary><h6>०४ यदि चतुर्वृषोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/04_yadi_chaturvRSho-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -341,8 +341,8 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 य᳓दि पञ्चवृषो᳓ऽसि सृजा᳓रसो᳓ऽसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/05_yadi_panchavRSho-si.md">
-<details open><summary><h6>०५ यदि पञ्चवृषोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/05_yadi_panchavRSho-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -414,8 +414,8 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/06_yadi_ShaDvRSho-si.md">
-<details open><summary><h6>०६ यदि षड्वृषोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/06_yadi_ShaDvRSho-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -486,8 +486,8 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 य᳓दि सप्तवृषो᳓ऽसि सृजा᳓रसो᳓ऽसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/07_yadi_saptavRSho-si.md">
-<details open><summary><h6>०७ यदि सप्तवृषोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/07_yadi_saptavRSho-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -558,8 +558,8 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 य᳓द्यष्टवृषो᳓ऽसि सृजा᳓रसो᳓ऽसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/08_yadyaShTavRSho-si_sRjAraso-si.md">
-<details open><summary><h6>०८ यद्यष्टवृषोऽसि सृजारसोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/08_yadyaShTavRSho-si_sRjAraso-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -630,8 +630,8 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 य᳓दि नववृषो᳓ऽसि सृजा᳓रसो᳓ऽसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/09_yadi_navavRSho-si.md">
-<details open><summary><h6>०९ यदि नववृषोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/09_yadi_navavRSho-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -702,8 +702,8 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 य᳓दि दशवृषो᳓ऽसि सृजा᳓रसो᳓ऽसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/10_yadi_dashavRSho-si.md">
-<details open><summary><h6>१० यदि दशवृषोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/10_yadi_dashavRSho-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -774,8 +774,8 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 य᳓द्येकादशो᳓ऽसि सो᳓ऽपोदकोऽसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/11_yadyekAdasho-si_so-podako-si.md">
-<details open><summary><h6>११ यद्येकादशोऽसि सोऽपोदकोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/11_yadyekAdasho-si_so-podako-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

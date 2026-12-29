@@ -2,8 +2,8 @@
 title = "००९ कामात्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/_index.md">
-<details open><summary><h2>००९ कामात्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 9. To win a woman's love.
@@ -45,8 +45,8 @@ A man's love-charm
 अक्ष्यौ᳙ वृषण्य᳓न्त्याः के᳓शा मां᳓ ते का᳓मेन शुष्यन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/01_vAnCha_me.md">
-<details open><summary><h6>०१ वाञ्छ मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/01_vAnCha_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -165,8 +165,8 @@ Desire my body, love my feet, love thou mine eyes, and love my legs. Let both th
 य᳓था म᳓म क्र᳓ताव᳓सो म᳓म चित्त᳓मुपा᳓यसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/02_mama_tvA.md">
-<details open><summary><h6>०२ मम त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/02_mama_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -250,8 +250,8 @@ I make thee hang upon mine arm, I make thee lie upon my heart. Thou yieldest to 
 गा᳓वो घृत᳓स्य मात᳓रोऽमूं᳓ सं᳓ वानयन्तु मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/03_yAsAM_nAbhirArehaNam.md">
-<details open><summary><h6>०३ यासां नाभिरारेहणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/03_yAsAM_nAbhirArehaNam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

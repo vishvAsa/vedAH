@@ -2,8 +2,8 @@
 title = "०९२ वाजी"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/092_vAjI/_index.md">
-<details open><summary><h2>०९२ वाजी ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/092_vAjI/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 92. For success of a horse.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 459; Griffith, i. 295; Bloomfield, 145, 507.
 युञ्ज᳓न्तु त्वा मरु᳓तो विश्व᳓वेदस आ᳓ ते त्व᳓ष्टा पत्सु᳓ जवं᳓ दधातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/092_vAjI/01_vAtaraMhA_bhava.md">
-<details open><summary><h6>०१ वातरंहा भव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/092_vAjI/01_vAtaraMhA_bhava.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -168,8 +168,8 @@ Be fleet as wind, Strong Steed, when thou art harnessed; go forth as swift as th
 ते᳓न त्वं᳓ वाजिन्ब᳓लवान्ब᳓लेनाजिं᳓ जय स᳓मने पारयिष्णुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/092_vAjI/02_javaste_arvannihito.md">
-<details open><summary><h6>०२ जवस्ते अर्वन्निहितो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/092_vAjI/02_javaste_arvannihito.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -268,8 +268,8 @@ That speed, that lies concealed in thee, O Charger, speed granted to the hawk or
 अ᳓ह्रुतो महो᳓ धरु᳓णाय देवो᳓ दिवी᳙व ज्यो᳓तिः स्व᳓मा᳓ मिमीयात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/056/02_tanUShTe_vAjintanvaM1.md">
-<details open><summary><h6>०३ तनूष्टे वाजिन्तन्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/056/02_tanUShTe_vAjintanvaM1.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः

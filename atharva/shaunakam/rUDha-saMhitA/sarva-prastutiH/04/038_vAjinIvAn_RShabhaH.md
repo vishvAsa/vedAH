@@ -2,8 +2,8 @@
 title = "०३८ वाजिनीवान् ऋषभः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/_index.md">
-<details open><summary><h2>०३८ वाजिनीवान् ऋषभः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 38. For luck in gambling: by aid of an Apsaras.
@@ -45,8 +45,8 @@ A charm for success in gambling
 ग्ल᳓हे कृता᳓नि कृण्वाना᳓मप्सरां᳓ ता᳓मिह᳓ हुवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/01_udbhindatIM_sanjayantImapsarAm.md">
-<details open><summary><h6>०१ उद्भिन्दतीं सञ्जयन्तीमप्सराम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/01_udbhindatIM_sanjayantImapsarAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -135,8 +135,8 @@ Hither I call the Apsaras, victorious, who plays with skill, Her who comes freel
 ग्ल᳓हे कृता᳓नि गृह्णाना᳓मप्सरां᳓ ता᳓मिह᳓ हुवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/02_vichinvatImAkirantImapsarAM_sAdhudevinIm.md">
-<details open><summary><h6>०२ विचिन्वतीमाकिरन्तीमप्सरां साधुदेविनीम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/02_vichinvatImAkirantImapsarAM_sAdhudevinIm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -219,8 +219,8 @@ Hither I call that Apsaras who scatters and who gathers up. The Apsaras who play
 सा᳓ नः प᳓यस्वत्यै᳓तु मा᳓ नो जैषुरिदं᳓ ध᳓नम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/03_yAyaiH_parinRtyatyAdadAnA.md">
-<details open><summary><h6>०३ यायैः परिनृत्यत्याददाना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/03_yAyaiH_parinRtyatyAdadAnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -331,8 +331,8 @@ Dancing around us with the dice, winning the wager by her play. May she obtain t
 आनन्दि᳓नीं प्रमोदि᳓नीमप्सरां᳓ ता᳓मिह᳓ हुवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/04_yA_axeShu.md">
-<details open><summary><h6>०४ या अक्षेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/04_yA_axeShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -422,8 +422,8 @@ Hither I call that Apsaras, the joyous, the delightful one-- Those nymphs who re
 स᳓ न ऐ᳓तु हो᳓ममिमं᳓ जुषाणो᳙ऽन्त᳓रिक्षेण सह᳓ वाजि᳓नीवान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/05_sUryasya_rashmInanu.md">
-<details open><summary><h6>०५ सूर्यस्य रश्मीननु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/05_sUryasya_rashmInanu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -541,8 +541,8 @@ Who follow in their course the rays of Surya, or as a particle of light attend h
 इमे᳓ ते स्तोका᳓ बहुला᳓ ए᳓ह्यर्वा᳓ङियं᳓ ते कर्की᳓ह᳓ ते म᳓नोऽस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/06_antarixeNa_saha.md">
-<details open><summary><h6>०६ अन्तरिक्षेण सह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/06_antarixeNa_saha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -643,8 +643,8 @@ Together with the Air, O rich in treasure, guard here the white cow and the calf
 यथानाम᳓ व ईश्महे स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/07_antarixeNa_saha.md">
-<details open><summary><h6>०७ अन्तरिक्षेण सह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/07_antarixeNa_saha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

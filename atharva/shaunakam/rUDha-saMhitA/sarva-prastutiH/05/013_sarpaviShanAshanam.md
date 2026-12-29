@@ -2,8 +2,8 @@
 title = "०१३ सर्पविषनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/_index.md">
-<details open><summary><h2>०१३ सर्पविषनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 13. Against snakes' poison.
@@ -45,8 +45,8 @@ A charm against snakes
 खात᳓म᳓खातमुत᳓ सक्त᳓मग्रभमि᳓रेव ध᳓न्वन्नि᳓ जजास ते विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/01_dadirhi_mahyam.md">
-<details open><summary><h6>०१ ददिर्हि मह्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/01_dadirhi_mahyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -141,8 +141,8 @@ Varuna, Sage of heaven, hath given me the gift: with spells of mighty power I dr
 गृह्णा᳓मि ते मध्यम᳓मुत्तमं᳓ र᳓समुता᳓वमं᳓ भिय᳓सा नेशदा᳓दु ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/02_yatte_apodakam.md">
-<details open><summary><h6>०२ यत्ते अपोदकम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/02_yatte_apodakam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -269,8 +269,8 @@ All the non-fluid portion of thy venom, I receive in these. I take thy middlemos
 अहं᳓ त᳓मस्य नृ᳓भिरग्रभं र᳓सं त᳓मस इव ज्यो᳓तिरु᳓देतु सू᳓र्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/03_vRShA_me.md">
-<details open><summary><h6>०३ वृषा मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/03_vRShA_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -370,8 +370,8 @@ Strong is my cry like thunder with the rainy cloud: with power- ful incantation 
 अ᳓हे म्रिय᳓स्व मा᳓ जीवीः प्रत्य᳓गभ्ये᳙तु त्वा विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/04_chaxuShA_te.md">
-<details open><summary><h6>०४ चक्षुषा ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/04_chaxuShA_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -468,8 +468,8 @@ I with this eye destroy thine eye, and with this poison conquer thine. Live not,
 मा᳓ मे स᳓ख्युः स्तामा᳓नम᳓पि ष्ठाताश्राव᳓यन्तो नि᳓ विषे᳓ रमध्वम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/05_kairAta_pRshna.md">
-<details open><summary><h6>०५ कैरात पृश्न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/05_kairAta_pRshna.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -574,8 +574,8 @@ Listen to me, Black Snakes and hateful creatures, Lurker-in- Grass, Karait, and 
 सात्रासाह᳓स्याहं᳓ मन्यो᳓र᳓व ज्या᳓मिव ध᳓न्वनो वि᳓ मुञ्चामि र᳓थाँ इव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/06_asitasya_taimAtasya.md">
-<details open><summary><h6>०६ असितस्य तैमातस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/06_asitasya_taimAtasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -699,8 +699,8 @@ Even as the cord that strings the bow, I slacken, as it were, the cars. Of the A
 विद्म᳓ वः सर्व᳓तो ब᳓न्ध्व᳓रसाः किं᳓ करिष्यथ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/07_AligI_cha.md">
-<details open><summary><h6>०७ आलिगी च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/07_AligI_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -788,8 +788,8 @@ And Aligi and Viligi, their father and the mother too,-- What will ye do? Your v
 प्रत᳓ङ्कं दद्रु᳓षीणां स᳓र्वासामरसं᳓ विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/08_urugUlAyA_duhitA.md">
-<details open><summary><h6>०८ उरुगूलाया दुहिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/08_urugUlAyA_duhitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -879,8 +879,8 @@ Daughter of Urugula, she-fiend whom the black, skinned mother bare-- All female 
 याः᳓ का᳓श्चेमाः᳓ खनित्रि᳓मास्ता᳓सामरस᳓तमं विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/09_karNA_shvAvittadabravIdgireravacharantikA.md">
-<details open><summary><h6>०९ कर्णा श्वावित्तदब्रवीद्गिरेरवचरन्तिका ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/09_karNA_shvAvittadabravIdgireravacharantikA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -994,8 +994,8 @@ Dwelling beside the mountain's slope, the quick-eared porcupine exclaimed: Of al
 ताबु᳓वेनारसं᳓ विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/10_tAbuvaM_na.md">
-<details open><summary><h6>१० ताबुवं न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/10_tAbuvaM_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1103,8 +1103,8 @@ Tabuva or not Tabuva, thou verily art not Tabuva: poison is killed by Tabuva. Ta
 तस्तु᳓वेनारसं᳓ विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/11_tastuvaM_na.md">
-<details open><summary><h6>११ तस्तुवं न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/013_sarpaviShanAshanam/11_tastuvaM_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

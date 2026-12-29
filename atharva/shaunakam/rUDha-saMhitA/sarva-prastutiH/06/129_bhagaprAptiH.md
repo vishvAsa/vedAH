@@ -2,8 +2,8 @@
 title = "१२९ भगप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/_index.md">
-<details open><summary><h2>१२९ भगप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 129. For good-fortune: with a śiṅśápā amulet.
@@ -40,8 +40,8 @@ Translated: Griffith, i. 317.—The association of this hymn with 139 seems to i
 कृणो᳓मि भगि᳓नं मा᳓प द्रान्त्व᳓रातयः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/01_bhagena_mA.md">
-<details open><summary><h6>०१ भगेन मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/01_bhagena_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -130,8 +130,8 @@ With fortune of the Sisu tree--with Indra as my friend to aid I give myself a ha
 ते᳓न मा भगि᳓नं कृण्व᳓प द्रान्त्व᳓रातयः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/02_yena_vRxA.N.md">
-<details open><summary><h6>०२ येन वृक्षाँ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/02_yena_vRxA.N.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -214,8 +214,8 @@ That splendour and felicity wherewith thou hast excelled the trees Give me there
 ते᳓न मा भगि᳓नं कृण्व᳓प द्रान्त्व᳓रातयः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/03_yo_andho.md">
-<details open><summary><h6>०३ यो अन्धो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/03_yo_andho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

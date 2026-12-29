@@ -2,8 +2,8 @@
 title = "०६४ पापमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/064_pApamochanam/_index.md">
-<details open><summary><h2>०६४ पापमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/064_pApamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 64 (66). Against evil influence of a black bird.
@@ -45,8 +45,8 @@ A charm to avert an evil omen
 आ᳓पो मा त᳓स्मात्स᳓र्वस्माद्दुरिता᳓त्पान्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/064_pApamochanam/01_idaM_yatkRShNaH.md">
-<details open><summary><h6>०१ इदं यत्कृष्णः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/064_pApamochanam/01_idaM_yatkRShNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -135,8 +135,8 @@ From all that woe and trouble may the Waters save and rescue me, Whate'er the Ra
 अग्नि᳓र्मा त᳓स्मादे᳓नसो गा᳓र्हपत्यः प्र᳓ मुञ्चतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/064_pApamochanam/02_idaM_yatkRShNaH.md">
-<details open><summary><h6>०२ इदं यत्कृष्णः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/064_pApamochanam/02_idaM_yatkRShNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

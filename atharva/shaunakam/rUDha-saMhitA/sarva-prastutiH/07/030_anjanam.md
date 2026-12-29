@@ -2,8 +2,8 @@
 title = "०३० अञ्जनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/030_anjanam/_index.md">
-<details open><summary><h2>०३० अञ्जनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/030_anjanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 30 (31). For successful anointing.
@@ -45,8 +45,8 @@ A charm to be used when the eyes are anointed
 स्वा᳓क्तं मे ब्र᳓ह्मणस्प᳓तिः स्वा᳓क्तं सविता᳓ करत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/030_anjanam/01_svAktaM_me.md">
-<details open><summary><h6>०१ स्वाक्तं मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/030_anjanam/01_svAktaM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

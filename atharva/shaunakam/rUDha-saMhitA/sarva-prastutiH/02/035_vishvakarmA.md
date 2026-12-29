@@ -2,8 +2,8 @@
 title = "०३५ विश्वकर्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/_index.md">
-<details open><summary><h2>०३५ विश्वकर्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 35. To expiate errors in the sacrifice: to Viśvakarman.
@@ -45,8 +45,8 @@ Expiation for an imperfectly performed sacrifice
 या᳓ ते᳓षामवया᳓ दु᳓रिष्टिः स्वि᳙ष्टिं नस्तां᳓ कृणवद्विश्व᳓कर्मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/01_ye_bhaxayanto.md">
-<details open><summary><h6>०१ ये भक्षयन्तो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/01_ye_bhaxayanto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -191,8 +191,8 @@ A good sacrifice for us may Viśvakarman make it.
 मथव्या᳙न्त्स्तोका᳓न᳓प या᳓न्ररा᳓ध सं᳓ नष्टे᳓भिः सृजतु विश्व᳓कर्मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/02_yajnapatimRShayaH_enasAhurnirbhaktam.md">
-<details open><summary><h6>०२ यज्ञपतिमृषयः एनसाहुर्निर्भक्तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/02_yajnapatimRShayaH_enasAhurnirbhaktam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -301,8 +301,8 @@ Rishis have called the sacrifice's patron amerced through sin, sorrowing for his
 य᳓दे᳓नश्चकृवा᳓न्बद्ध᳓ एष᳓ तं᳓ विश्वकर्मन्प्र᳓ मुञ्चा स्वस्त᳓ये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/03_adAnyAntsomapAnmanyamAno_yajnasya.md">
-<details open><summary><h6>०३ अदान्यान्त्सोमपान्मन्यमानो यज्ञस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/03_adAnyAntsomapAnmanyamAno_yajnasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -402,8 +402,8 @@ Regarding niggard churls as Soma-drinkers, skilful in sacrifice, weak at the mee
 बृ᳓हस्प᳓तये महिष द्युम᳓न्न᳓मो वि᳓श्वकर्मन्न᳓मस्ते पाह्य᳙स्मा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/04_ghorA_RShayo.md">
-<details open><summary><h6>०४ घोरा ऋषयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/04_ghorA_RShayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -506,8 +506,8 @@ Awful are Rishis: unto them be homage, and to their eye and truthfulness of spir
 इमं᳓ यज्ञं᳓ वि᳓ततं विश्व᳓कर्मणा᳓ देवा᳓ यन्तु सुमनस्य᳓मानाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/05_yajnasya_chaxuH.md">
-<details open><summary><h6>०५ यज्ञस्य चक्षुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/05_yajnasya_chaxuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०५४ कालः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/_index.md">
-<details open><summary><h2>०५४ कालः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 54. Praise of time.
@@ -45,8 +45,8 @@ A hymn to Kala; a continuation of the preceding hymn
 काले᳓नो᳓देति सू᳓र्यः काले᳓ नि᳓ विशते पु᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/01_kAlAdApaH_samabhavankAlAdbrahma.md">
-<details open><summary><h6>०१ कालादापः समभवन्कालाद्ब्रह्म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/01_kAlAdApaH_samabhavankAlAdbrahma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -134,8 +134,8 @@ From Kala sprang the Waters, sprang the regions, Brahma, Holy Fire. The Sun asce
 द्यौ᳓र्मही᳓ काल᳓ आ᳓हिता ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/02_kAlena_vAtaH.md">
-<details open><summary><h6>०२ कालेन वातः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/02_kAlena_vAtaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -224,8 +224,8 @@ By Kala freshly blows the wind, mighty through Kala is the Earth: on Kala rests 
 काला᳓दृ᳓चः स᳓मभवन्य᳓जुः काला᳓दजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/03_kAlo_ha.md">
-<details open><summary><h6>०३ कालो ह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/03_kAlo_ha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -326,8 +326,8 @@ In Kala erst the text produced what is and what is yet to be. From Kala sprang t
 काले᳓ गन्धर्वाप्सर᳓सः काले᳓ लोकाः᳓ प्र᳓तिष्ठिताः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/04_kAlo_yajnam.md">
-<details open><summary><h6>०४ कालो यज्ञम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/04_kAlo_yajnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -457,8 +457,8 @@ They formed in Kala sacrifice, eternal portion for the Gods. In Kala the Gandhar
 स᳓र्वांल्लोका᳓नभिजि᳓त्य ब्र᳓ह्मणा कालः᳓ स᳓ ईयते परमो᳓ नु᳓ देवः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/05_kAle-yamangirA_devo-tharvA.md">
-<details open><summary><h6>०५ कालेऽयमङ्गिरा देवोऽथर्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/05_kAle-yamangirA_devo-tharvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 का॒लेऽयमङ्गि॑रा दे॒वोऽथ॑र्वा॒ चाधि॑ तिष्ठतः ।  

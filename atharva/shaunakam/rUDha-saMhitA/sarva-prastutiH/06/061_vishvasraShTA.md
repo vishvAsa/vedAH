@@ -2,8 +2,8 @@
 title = "०६१ विश्वस्रष्टा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/_index.md">
-<details open><summary><h2>०६१ विश्वस्रष्टा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 61. Prayer and boasts.
@@ -45,8 +45,8 @@ A prayer for prosperity and greatness
 म᳓ह्यं देवा᳓ उत᳓ वि᳓श्वे तपोजा᳓ म᳓ह्यं देवः᳓ सविता᳓ व्य᳓चो धात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/01_mahyamApo_madhumaderayantAm.md">
-<details open><summary><h6>०१ मह्यमापो मधुमदेरयन्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/01_mahyamApo_madhumaderayantAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -174,8 +174,8 @@ The Waters send me what is sweet and pleasant, Sura bring all I need for light a
 अहं᳓ सत्य᳓म᳓नृतं य᳓द्व᳓दाम्यहं᳓ दै᳓वीं प᳓रि वा᳓चं वि᳓शश्च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/02_ahaM_vivecha.md">
-<details open><summary><h6>०२ अहं विवेच ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/02_ahaM_vivecha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -276,8 +276,8 @@ I set the heaven and the earth asunder, I brought all seven sea- sons into being
 अहं᳓ सत्य᳓म᳓नृतं य᳓द्व᳓दामि यो᳓ अग्नीषोमा᳓व᳓जुषे स᳓खाया ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/03_ahaM_jajAna.md">
-<details open><summary><h6>०३ अहं जजान ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/03_ahaM_jajAna.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

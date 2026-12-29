@@ -2,8 +2,8 @@
 title = "०२३ शत्रुनिवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/023_shatrunivAraNam/_index.md">
-<details open><summary><h2>०२३ शत्रुनिवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/023_shatrunivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 23. Against leprosy: with a healing herb.
@@ -45,8 +45,8 @@ A charm against leprosy
 इदं᳓ रजनि रजय किला᳓सं पलितं᳓ च य᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/023_shatrunivAraNam/01_naktanjAtAsi_oShadhe.md">
-<details open><summary><h6>०१ नक्तञ्जातासि ओषधे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/023_shatrunivAraNam/01_naktanjAtAsi_oShadhe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -147,8 +147,8 @@ O Plant, thou sprangest up at night, dusky, dark-coloured, black in hue! So, Raj
 आ᳓ त्वा स्वो᳓ विशतां व᳓र्णः प᳓रा शुक्ला᳓नि पातय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/023_shatrunivAraNam/02_kilAsaM_cha.md">
-<details open><summary><h6>०२ किलासं च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/023_shatrunivAraNam/02_kilAsaM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -267,8 +267,8 @@ Expel the leprosy, remove from him the spots and ashy hue: Let thine own colour 
 अ᳓सिक्न्यस्योषधे नि᳓रितो᳓ नाशया पृ᳓षत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/023_shatrunivAraNam/03_asitaM_te.md">
-<details open><summary><h6>०३ असितं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/023_shatrunivAraNam/03_asitaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -352,8 +352,8 @@ Dark is the place of thy repose, dark is the place thou dwellest in: Dusky and d
 दू᳓ष्या कृत᳓स्य ब्र᳓ह्मणा ल᳓क्ष्म श्वेत᳓मनीनशम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/023_shatrunivAraNam/04_asthijasya_kilAsasya.md">
-<details open><summary><h6>०४ अस्थिजस्य किलासस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/023_shatrunivAraNam/04_asthijasya_kilAsasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

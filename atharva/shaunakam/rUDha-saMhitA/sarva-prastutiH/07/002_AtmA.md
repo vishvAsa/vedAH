@@ -2,8 +2,8 @@
 title = "००२ आत्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/002_AtmA/_index.md">
-<details open><summary><h2>००२ आत्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/002_AtmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. Of Atharvan.
@@ -45,8 +45,8 @@ Praise of Atharvan
 य᳓ इमं᳓ यज्ञं᳓ म᳓नसा चिके᳓त प्र᳓ णो वोचस्त᳓मिहे᳓ह᳓ ब्रवः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/002_AtmA/01_atharvANaM_pitaram.md">
-<details open><summary><h6>०१ अथर्वाणं पितरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/002_AtmA/01_atharvANaM_pitaram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

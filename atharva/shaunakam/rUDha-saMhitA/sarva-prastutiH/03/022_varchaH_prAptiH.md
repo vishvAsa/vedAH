@@ -2,8 +2,8 @@
 title = "०२२ वर्चः प्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/_index.md">
-<details open><summary><h2>०२२ वर्चः प्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 22. To the gods: for splendor (várcas).
@@ -45,8 +45,8 @@ The taming and training of an elephant for a king to ride on
 त᳓त्स᳓र्वे स᳓मदुर्म᳓ह्यमेत᳓द्वि᳓श्वे देवा᳓ अ᳓दितिः सजो᳓षाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/01_hastivarchasaM_prathatAm.md">
-<details open><summary><h6>०१ हस्तिवर्चसं प्रथताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/01_hastivarchasaM_prathatAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -180,8 +180,8 @@ Famed be the Elephant's strength, the lofty glory, which out of Aditi's body too
 देवा᳓सो विश्व᳓धायसस्ते᳓ माञ्जन्तु व᳓र्चसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/02_mitrashcha_varuNashchendro.md">
-<details open><summary><h6>०२ मित्रश्च वरुणश्चेन्द्रो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/02_mitrashcha_varuNashchendro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -301,8 +301,8 @@ On this have Mitra, Varuna, Indra, and Rudra fixed their thought. May those all-
 ये᳓न देवा᳓ देव᳓ताम᳓ग्र आ᳓यन्ते᳓न मा᳓मद्य᳓ व᳓र्चसा᳓ग्ने वर्चस्वि᳓नं कृणु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/03_yena_hastI.md">
-<details open><summary><h6>०३ येन हस्ती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/03_yena_hastI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -406,8 +406,8 @@ The strength wherewith the Elephant was dowered, that decks a King among the men
 ता᳓वन्मे अश्वि᳓ना व᳓र्च आ᳓ धत्तां पु᳓ष्करस्रजा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/04_yatte_varcho.md">
-<details open><summary><h6>०४ यत्ते वर्चो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/04_yatte_varcho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -505,8 +505,8 @@ The lofty strength which sacrifice brings, Jatavedas! unto thee, What strength t
 ता᳓वत्समै᳓त्विन्द्रियं᳓ म᳓यि त᳓द्धस्तिवर्चस᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/05_yAvachchatasraH_pradishashchaxuryAvatsamashnute.md">
-<details open><summary><h6>०५ यावच्चतस्रः प्रदिशश्चक्षुर्यावत्समश्नुते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/05_yAvachchatasraH_pradishashchaxuryAvatsamashnute.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -588,8 +588,8 @@ Far as the heaven's four regions spread, far as the eye's most distant ken. So w
 त᳓स्य भ᳓गेन व᳓र्चसाभि᳓ षिञ्चामि मा᳓मह᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/06_hastI_mRgANAm.md">
-<details open><summary><h6>०६ हस्ती मृगाणाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/06_hastI_mRgANAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

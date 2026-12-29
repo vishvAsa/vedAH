@@ -2,8 +2,8 @@
 title = "०८४ निर्ऋतिमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/_index.md">
-<details open><summary><h2>०८४ निर्ऋतिमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 84. For release from perdition.
@@ -45,8 +45,8 @@ A charm to accompany the symbolical loosing of sacrificial victims
 भू᳓मिरि᳓ति त्वाभिप्र᳓मन्वते ज᳓ना नि᳓रृतिरि᳓ति त्वाहं᳓ प᳓रि वेद सर्व᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/01_yasyAsta_Asani.md">
-<details open><summary><h6>०१ यस्यास्त आसनि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/01_yasyAsta_Asani.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -153,8 +153,8 @@ Thou in whose dread mouth I present oblation, that these bound victims may obtai
 मुञ्चे᳓मा᳓नमू᳓ने᳓नसः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/02_bhUte_haviShmatI.md">
-<details open><summary><h6>०२ भूते हविष्मती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/02_bhUte_haviShmatI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -237,8 +237,8 @@ Be thou enriched, O Welfare, with oblations, here among us is thine allotted por
 यमो᳓ म᳓ह्यं पु᳓नरि᳓त्त्वां᳓ ददाति त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/03_evo_ShvasmannirRte-nehA.md">
-<details open><summary><h6>०३ एवो ष्वस्मन्निरृतेऽनेहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/03_evo_ShvasmannirRte-nehA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -331,8 +331,8 @@ Do thou, Destruction, thus, without a rival, release us from the iron bonds that
 यमे᳓न त्वं᳓ पितृ᳓भिः संविदान᳓ उत्तमं᳓ ना᳓कम᳓धि रोहयेम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/04_ayasmaye_drupade.md">
-<details open><summary><h6>०४ अयस्मये द्रुपदे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/04_ayasmaye_drupade.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

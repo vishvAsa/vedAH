@@ -2,8 +2,8 @@
 title = "०४६ दुःष्वप्ननाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/_index.md">
-<details open><summary><h2>०४६ दुःष्वप्ननाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 46. Against evil dreams.
@@ -45,8 +45,8 @@ A charm against evil dreams
 वरुणानी᳓ ते माता᳓ यमः᳓ पिता᳓र᳓रुर्ना᳓मासि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/01_yo_na.md">
-<details open><summary><h6>०१ यो न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/01_yo_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -143,8 +143,8 @@ Thou, neither quick nor dead, O Sleep, art fraught with Amrit of the Gods. Thy n
 तं᳓ त्वा स्वप्न त᳓था सं᳓ विद्म स᳓ नः स्वप्न दुःष्व᳓प्न्यात्पाहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/02_vidma_te.md">
-<details open><summary><h6>०२ विद्म ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/02_vidma_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -240,8 +240,8 @@ We know thy birth, O Sleep, thou art son of the sisters of the Gods; the ministe
 एवा᳓ दुःष्व᳓प्न्यं स᳓र्वं द्विषते᳓ सं᳓ नयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/03_yathA_kalAm.md">
-<details open><summary><h6>०३ यथा कलाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/03_yathA_kalAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

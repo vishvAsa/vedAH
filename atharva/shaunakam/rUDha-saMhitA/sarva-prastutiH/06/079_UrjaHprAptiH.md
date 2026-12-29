@@ -2,8 +2,8 @@
 title = "०७९ ऊर्जःप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/_index.md">
-<details open><summary><h2>०७९ ऊर्जःप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 79. For abundance at home.
@@ -45,8 +45,8 @@ A prayer for seasonable rain and prosperity
 अ᳓समातिं गृहे᳓षु नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/01_ayaM_no.md">
-<details open><summary><h6>०१ अयं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/01_ayaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ May this our Lord of Cloudy Sky, bedewed with liquid drops preserve unequalled r
 आ᳓ पुष्ट᳓मेत्वा᳓ व᳓सु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/02_tvaM_no.md">
-<details open><summary><h6>०२ त्वं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/02_tvaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -245,8 +245,8 @@ Lord of the Cloudy Sky, bestow vigour and strength on our abodes. Let wealth and
 त᳓स्य नो रास्व त᳓स्य नो धेहि त᳓स्य ते भक्तिवां᳓सः स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/03_deva_saMsphAna.md">
-<details open><summary><h6>०३ देव संस्फान ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/03_deva_saMsphAna.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

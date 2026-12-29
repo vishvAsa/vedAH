@@ -2,8 +2,8 @@
 title = "०३९ कुष्ठनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/_index.md">
-<details open><summary><h2>०३९ कुष्ठनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 39. With kúṣṭha: against diseases.
@@ -45,8 +45,8 @@ A protective charm
 तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश्च यातुधान्यः᳙  ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/01_aitu_devastrAyamANaH.md">
-<details open><summary><h6>०१ ऐतु देवस्त्रायमाणः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/01_aitu_devastrAyamANaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -160,8 +160,8 @@ Let Kushtha from the Hill of Snow come, a divine deliverer. Banish thou all Cons
 य᳓स्मै परिब्र᳓वीमि त्वा सायं᳓प्रातर᳓थो दि᳓वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/02_trINi_te.md">
-<details open><summary><h6>०२ त्रीणि ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/02_trINi_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -321,8 +321,8 @@ Kushtha, three several names hast thou, Naghamara, Nagharisha: let not mishap be
 य᳓स्मै परिब्र᳓वीमि त्वा सायं᳓प्रातर᳓थो दि᳓वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/03_jIvalA_nAma.md">
-<details open><summary><h6>०३ जीवला नाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/03_jIvalA_nAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -451,8 +451,8 @@ Jivala is thy mother's name, thy father's name is Jivala; let not mishap, etc.
 य᳓स्मै परिब्र᳓वीमि त्वा सायं᳓प्रातर᳓थो दि᳓वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/04_uttamo_asyoShadhInAmanaDvAnjagatAmiva.md">
-<details open><summary><h6>०४ उत्तमो अस्योषधीनामनड्वाञ्जगतामिव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/04_uttamo_asyoShadhInAmanaDvAnjagatAmiva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -580,8 +580,8 @@ Thou art the best amid the plants, even as the ox is best of tame, the tiger of 
 तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश्च यातुधान्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/05_triH_shAmbubhyo.md">
-<details open><summary><h6>०५ त्रिः शाम्बुभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/05_triH_shAmbubhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -728,8 +728,8 @@ Born thrice from the Adityas, thrice from Bhrigus, thrice from Angiras' sons, bo
 तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश्च यातुधान्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/06_ashvattho_devasadanastRtIyasyAmito.md">
-<details open><summary><h6>०६ अश्वत्थो देवसदनस्तृतीयस्यामितो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/06_ashvattho_devasadanastRtIyasyAmito.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -872,8 +872,8 @@ In the third heaven above us stands the Asvattha tree, the seat of Gods: There i
 तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश्च यातुधान्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/07_hiraNyayI_nauracharaddhiraNyabandhanA.md">
-<details open><summary><h6>०७ हिरण्ययी नौरचरद्धिरण्यबन्धना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/07_hiraNyayI_nauracharaddhiraNyabandhanA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1005,8 +1005,8 @@ There moved through heaven a golden ship, a ship with cordage wrought of gold: T
 तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश्च यातुधान्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/08_yatra_nAvaprabhraMshanam.md">
-<details open><summary><h6>०८ यत्र नावप्रभ्रंशनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/08_yatra_nAvaprabhraMshanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1164,8 +1164,8 @@ Where is the Sinking of the Ship, the summit of the Hill of Snow, There is embod
 यं᳓ वा व᳓सो य᳓मा᳓त्स्यस्ते᳓नासि विश्व᳓भेषजः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/09_yaM_tvA.md">
-<details open><summary><h6>०९ यं त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/09_yaM_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1295,8 +1295,8 @@ Thou whom Ikshvaku's ancestor, whom he who well-loved Kushtha, knew, Whom Vayasa
 तक्मा᳓नं विश्वधावीर्याधरा᳓ञ्चं प᳓रा सुव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/10_shIrShalokaM_tRtIyakam.md">
-<details open><summary><h6>१० शीर्षलोकं तृतीयकम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/10_shIrShalokaM_tRtIyakam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

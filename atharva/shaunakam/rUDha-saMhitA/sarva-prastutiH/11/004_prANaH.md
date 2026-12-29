@@ -2,8 +2,8 @@
 title = "००४ प्राणः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/_index.md">
-<details open><summary><h2>००४ प्राणः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 4. Extolling the breath (prāṇá).
@@ -45,8 +45,8 @@ A glorification of Prana, Breath or Vital Spirit
 यो᳓ भूतः᳓ स᳓र्वस्येश्वरो᳓ य᳓स्मिन्त्स᳓र्वं प्र᳓तिष्ठितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/01_prANAya_namo.md">
-<details open><summary><h6>०१ प्राणाय नमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/01_prANAya_namo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -135,8 +135,8 @@ Homage to Prana, him who hath dominion o'er the universe, Who hath become the So
 न᳓मस्ते प्राण विद्यु᳓ते न᳓मस्ते प्राण व᳓र्षते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/02_namaste_prANa.md">
-<details open><summary><h6>०२ नमस्ते प्राण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/02_namaste_prANa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -249,8 +249,8 @@ Homage, O Prana, to thy roar, to thunder-peal and lightning flash! Homage, O Pra
 प्र᳓ वीयन्ते ग᳓र्भान्दधते᳓ऽथो बह्वी᳓र्वि᳓ जायन्ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/03_yatprANa_stanayitnunAbhikrandatyoShadhIH.md">
-<details open><summary><h6>०३ यत्प्राण स्तनयित्नुनाभिक्रन्दत्योषधीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/03_yatprANa_stanayitnunAbhikrandatyoShadhIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -336,8 +336,8 @@ When Prana with a thunderous voice shouts his loud message to the plants, They s
 स᳓र्वं तदा᳓ प्र᳓ मोदते य᳓त्किं᳓ च भू᳓म्याम᳓धि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/04_yatprANa_RtAvAgate-bhikrandatyoShadhIH.md">
-<details open><summary><h6>०४ यत्प्राण ऋतावागतेऽभिक्रन्दत्योषधीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/04_yatprANa_RtAvAgate-bhikrandatyoShadhIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -422,8 +422,8 @@ When the due season hath arrived and Prana shouteth to herbs, Then all is joyful
 पश᳓वस्त᳓त्प्र᳓ मोदन्ते म᳓हो वै᳓ नो भविष्यति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/05_yadA_prANo.md">
-<details open><summary><h6>०५ यदा प्राणो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/05_yadA_prANo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -508,8 +508,8 @@ When Prana hath poured down his flood of rain upon the mighty land. Cattle and b
 आ᳓युर्वै᳓ नः प्रा᳓तीतरः स᳓र्वा नः सुरभी᳓रकः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/06_abhivRShTA_oShadhayaH.md">
-<details open><summary><h6>०६ अभिवृष्टा ओषधयः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/06_abhivRShTA_oShadhayaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -621,8 +621,8 @@ Watered by Prana's rain the plants have raised their voices in accord: Thou hast
 न᳓मस्ते प्राण ति᳓ष्ठत आ᳓सीनायोत᳓ ते न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/07_namaste_astvAyate.md">
-<details open><summary><h6>०७ नमस्ते अस्त्वायते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/07_namaste_astvAyate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -708,8 +708,8 @@ Homage to thee when coming nigh, homage to thee departing hence! Homage, O Prana
 पराची᳓नाय ते न᳓मः प्रतीची᳓नाय ते न᳓मः स᳓र्वस्मै त इदं᳓ न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/08_namaste_prANa.md">
-<details open><summary><h6>०८ नमस्ते प्राण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/08_namaste_prANa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -829,8 +829,8 @@ Homage to thee at every breath thou drawest in and sendest forth! Homage to thee
 अ᳓थो य᳓द्भेषजं᳓ त᳓व त᳓स्य नो धेहि जीव᳓से ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/09_yA_te.md">
-<details open><summary><h6>०९ या ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/09_yA_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -950,8 +950,8 @@ Prana, communicate to us thy dear, thy very dearest form. Whatever healing balm 
 प्राणो᳓ ह स᳓र्वस्येश्वरो᳓ य᳓च्च प्राण᳓ति य᳓च्च न᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/10_prANaH_prajA.md">
-<details open><summary><h6>१० प्राणः प्रजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/10_prANaH_prajA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1039,8 +1039,8 @@ Prana robes living creatures as a father his beloved son. Prana is sovran Lord o
 प्राणो᳓ ह सत्यवादि᳓नमुत्तमे᳓ लोक᳓ आ᳓ दधत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/11_prANo_mRtyuH.md">
-<details open><summary><h6>११ प्राणो मृत्युः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/11_prANo_mRtyuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1154,8 +1154,8 @@ Prana is Fever, he is Death. Prana is worshipped by the Gods. Prana sets in the 
 प्राणो᳓ ह सू᳓र्यश्चन्द्र᳓माः प्राण᳓माहुः प्रजा᳓पतिम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/12_prANo_virATprANo.md">
-<details open><summary><h6>१२ प्राणो विराट्प्राणो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/12_prANo_virATprANo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1269,8 +1269,8 @@ Prana is Deshtri, and Viraj Prana is reverenced by all. He is the Sun, he is the
 य᳓वे ह प्राण᳓ आ᳓हितोऽपानो᳓ व्रीहि᳓रुच्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/13_prANApAnau_vrIhiyavAvanaDvAnprANa.md">
-<details open><summary><h6>१३ प्राणापानौ व्रीहियवावनड्वान्प्राण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/13_prANApAnau_vrIhiyavAvanaDvAnprANa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1379,8 +1379,8 @@ Both breaths are rice and barley, and Prana is called the toiling ox: In barley 
 यदा᳓ त्वं᳓ प्राण जि᳓न्वस्य᳓थ स᳓ जायते पु᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/14_apAnati_prANati.md">
-<details open><summary><h6>१४ अपानति प्राणति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/14_apAnati_prANati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1465,8 +1465,8 @@ The human infant in the womb draws vital breath and sends it Lout: When thou, O 
 प्राणे᳓ ह भूतं᳓ भ᳓व्यं च प्राणे᳓ स᳓र्वं प्र᳓तिष्ठितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/15_prANamAhurmAtarishvAnaM_vAto.md">
-<details open><summary><h6>१५ प्राणमाहुर्मातरिश्वानं वातो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/15_prANamAhurmAtarishvAnaM_vAto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1551,8 +1551,8 @@ The name of Prana is bestowed on Matarisvan and on Wind. On Prana, past and futu
 ओ᳓षधयः प्र᳓ जायन्ते यदा᳓ त्वं᳓ प्राण जि᳓न्वसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/16_AtharvaNIrAngirasIrdaivIrmanuShyajA_uta.md">
-<details open><summary><h6>१६ आथर्वणीराङ्गिरसीर्दैवीर्मनुष्यजा उत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/16_AtharvaNIrAngirasIrdaivIrmanuShyajA_uta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1636,8 +1636,8 @@ All herbs and plants spring forth and grow when thou, O Prana quickenest, Plants
 ओ᳓षधयः प्र᳓ जायन्ते᳓ऽथो याः᳓ का᳓श्च वीरु᳓धः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/17_yadA_prANo.md">
-<details open><summary><h6>१७ यदा प्राणो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/17_yadA_prANo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1752,8 +1752,8 @@ When Prana hath poured down his flood of rain upon the mighty earth, The plants 
 स᳓र्वे त᳓स्मै बलिं᳓ हरानमु᳓ष्मिंल्लोक᳓ उत्तमे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/18_yaste_prANedam.md">
-<details open><summary><h6>१८ यस्ते प्राणेदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/18_yaste_prANedam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1868,8 +1868,8 @@ The man who knows this truth of thee, O Prana, and what bears thee up To him wil
 एवा᳓ त᳓स्मै बलिं᳓ हरान्य᳓स्त्वा शृण᳓वत्सुश्रवः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/19_yathA_prANa.md">
-<details open><summary><h6>१९ यथा प्राण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/19_yathA_prANa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1955,8 +1955,8 @@ As all these living creatures are thy tributaries, Prana, so Shall they bring tr
 स᳓ भूतो᳓ भ᳓व्यं भविष्य᳓त्पिता᳓ पुत्रं᳓ प्र᳓ विवेशा श᳓चीभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/20_antargarbhashcharati_devatAsvAbhUto.md">
-<details open><summary><h6>२० अन्तर्गर्भश्चरति देवतास्वाभूतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/20_antargarbhashcharati_devatAsvAbhUto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2083,8 +2083,8 @@ Filled with a babe, mid deities he wanders: grown; near at hand, he springs agai
 य᳓दङ्ग᳓ स᳓ त᳓मुत्खिदे᳓न्नै᳓वा᳓द्य᳓ न᳓ श्वः᳓ स्यान्न᳓ रा᳓त्री ना᳓हः स्यान्न᳓ व्यु᳙च्छेत्कदा᳓ चन᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/21_ekaM_pAdam.md">
-<details open><summary><h6>२१ एकं पादम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/21_ekaM_pAdam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2191,8 +2191,8 @@ Hansa, what time he rises up, leaves in the flood one foot un- moved. If he with
 अर्धे᳓न वि᳓श्वं भु᳓वनं जजा᳓न य᳓दस्यार्धं᳓ कतमः᳓ स᳓ केतुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/22_aShTAchakraM_vartata.md">
-<details open><summary><h6>२२ अष्टाचक्रं वर्तत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/22_aShTAchakraM_vartata.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2321,8 +2321,8 @@ It rolleth on, eight-wheeled and single-fellied, and with a thousand eyes, forwa
 अ᳓न्येषु क्षिप्र᳓धन्वने त᳓स्मै प्राण न᳓मोऽस्तु ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/23_yo_asya.md">
-<details open><summary><h6>२३ यो अस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/23_yo_asya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2438,8 +2438,8 @@ Homage, O Prana unto thee armed with swift bow among the rest, In whose dominion
 अ᳓तन्द्रो ब्र᳓ह्मणा धी᳓रः प्राणो᳓ मा᳓नु तिष्ठतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/24_yo_asya.md">
-<details open><summary><h6>२४ यो अस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/24_yo_asya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2523,8 +2523,8 @@ May he who rules this Universe of varied sort, that stirs and works, Prana, aler
 न᳓ सुप्त᳓मस्य सुप्ते᳓ष्व᳓नु शुश्राव क᳓श्चन᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/25_UrdhvaH_supteShu.md">
-<details open><summary><h6>२५ ऊर्ध्वः सुप्तेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/25_UrdhvaH_supteShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2644,8 +2644,8 @@ Erect among the sleepers he wakes, and is never laid at length, No one hath ever
 अपां᳓ ग᳓र्भमिव जीव᳓से प्रा᳓ण बध्ना᳓मि त्वा म᳓यि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/26_prANa_mA.md">
-<details open><summary><h6>२६ प्राण मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/004_prANaH/26_prANa_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

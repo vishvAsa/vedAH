@@ -2,8 +2,8 @@
 title = "०३२ दर्भः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/_index.md">
-<details open><summary><h2>०३२ दर्भः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 32. For long life etc.: with an amulet of darbhá.
@@ -45,8 +45,8 @@ A charm, with an amulet of Darbha grass, to subdue enemies and win the affection
 दर्भो᳓ य᳓ उग्र᳓ ओ᳓षधिस्तं᳓ ते बध्नाम्या᳓युषे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/01_shatakANDo_dushchyavanaH.md">
-<details open><summary><h6>०१ शतकाण्डो दुश्च्यवनः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/01_shatakANDo_dushchyavanaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ For lengthened life I bind on thee the Darbha grass, the mighty plant. Excellent
 य᳓स्मा अच्छिन्नपर्णे᳓न दर्भे᳓न श᳓र्म य᳓च्छति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/02_nAsya_keshAnpra.md">
-<details open><summary><h6>०२ नास्य केशान्प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/02_nAsya_keshAnpra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -239,8 +239,8 @@ They cut not off his hair, they strike blow upon the breast for' him. To whom on
 त्व᳓या सह᳓स्रकाण्डेना᳓युः प्र᳓ वर्धयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/03_divi_te.md">
-<details open><summary><h6>०३ दिवि ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/03_divi_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -352,8 +352,8 @@ O Plant, thy root is in the sky, and thou art stationed on the earth: With thee 
 त्व᳓याहं᳓ दुर्हा᳓र्दो जिह्वां᳓ नि᳓ तृणद्मि व᳓चांसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/04_tisro_divo.md">
-<details open><summary><h6>०४ तिस्रो दिवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/04_tisro_divo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -481,8 +481,8 @@ Through all three skies the plant hath pierced, and the three regions of the ear
 उभौ᳓ स᳓हस्वन्तौ भूत्वा᳓ सप᳓त्नान्सहिषीमहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/05_tvamasi_sahamAno-hamasmi.md">
-<details open><summary><h6>०५ त्वमसि सहमानोऽहमस्मि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/05_tvamasi_sahamAno-hamasmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -591,8 +591,8 @@ Thou art victorious in thy might I am endowed with conquering strength: Possesse
 स᳓हस्व स᳓र्वान्दुर्हा᳓र्दः सुहा᳓र्दो मे बहू᳓न्कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/06_sahasva_no.md">
-<details open><summary><h6>०६ सहस्व नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/06_sahasva_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -675,8 +675,8 @@ Subdue our foeman, overcome the men who fain would fight: with us. Conquer all e
 ते᳓नाहं᳓ श᳓श्वतो ज᳓नाँ अ᳓सनं स᳓नवानि च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/07_darbheNa_devajAtena.md">
-<details open><summary><h6>०७ दर्भेण देवजातेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/07_darbheNa_devajAtena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -798,8 +798,8 @@ With Darbha that hath sprung from Gods, stationed in heaven, full many a time. W
 य᳓स्मै च काम᳓यामहे स᳓र्वस्मै च विप᳓श्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/08_priyaM_mA.md">
-<details open><summary><h6>०८ प्रियं मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/08_priyaM_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -922,8 +922,8 @@ Do thou, O Darbha, make me dear to Brahman and Rajanya, dear to Sudra, and to Ar
 यं᳓ बि᳓भ्रतं ननु᳓ पाप्मा᳓ विवेद स᳓ नोऽयं᳓ दर्भो᳓ व᳓रुणो दिवा᳓ कः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/09_yo_jAyamAnaH.md">
-<details open><summary><h6>०९ यो जायमानः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/09_yo_jAyamAnaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1063,8 +1063,8 @@ He who first born fixed earth in her position, he who established heaven and air
 स᳓ नोऽयं᳓ दर्भः᳓ प᳓रि पातु विश्व᳓तस्ते᳓न साक्षीय पृ᳓तनाः पृतन्यतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/10_sapatnahA_shatakANDaH.md">
-<details open><summary><h6>१० सपत्नहा शतकाण्डः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/10_sapatnahA_shatakANDaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

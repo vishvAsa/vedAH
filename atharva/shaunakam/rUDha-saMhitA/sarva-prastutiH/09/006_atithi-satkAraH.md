@@ -2,8 +2,8 @@
 title = "००६ अतिथि-सत्कारः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/_index.md">
-<details open><summary><h2>००६ अतिथि-सत्कारः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 6. Exalting the entertainment of guests.
@@ -63,8 +63,8 @@ A glorification of hospitable reception of guests
 यो᳓ विद्या᳓द्ब्र᳓ह्म प्रत्य᳓क्षं प᳓रूंषि य᳓स्य संभारा᳓ ऋ᳓चो य᳓स्यानूक्य᳙म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/01_yo_vidyAdbrahma.md">
-<details open><summary><h6>०१ यो विद्याद्ब्रह्म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/01_yo_vidyAdbrahma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -144,8 +144,8 @@ Whoso will know Prayer with immediate knowledge, whose mem- bers are the stuff, 
 सा᳓मानि य᳓स्य लो᳓मानि य᳓जुर्हृ᳓दयमुच्य᳓ते परिस्त᳓रणमि᳓द्धविः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/02_sAmAni_yasya.md">
-<details open><summary><h6>०२ सामानि यस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/02_sAmAni_yasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -226,8 +226,8 @@ Whose hairs are psalms, whose heart is called the Yajus, whose coverlet is veril
 य᳓द्वा᳓ अ᳓तिथिपतिर᳓तिथीन्प्रतिप᳓श्यति देवय᳓जनं प्रे᳓क्षते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/03_yadvA_atithipatiratithInpratipashyati.md">
-<details open><summary><h6>०३ यद्वा अतिथिपतिरतिथीन्प्रतिपश्यति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/03_yadvA_atithipatiratithInpratipashyati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -322,8 +322,8 @@ Verily when a host looks at his guests he looks at the place of sacrifice to the
 य᳓दभिव᳓दति दीक्षा᳓मु᳓पैति य᳓दुदकं᳓ या᳓चत्यपः᳓ प्र᳓ णयति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/04_yadabhivadati_dIxAmupaiti.md">
-<details open><summary><h6>०४ यदभिवदति दीक्षामुपैति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/04_yadabhivadati_dIxAmupaiti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -402,8 +402,8 @@ When he salutes them reverently he undergoes preparation for a religious ceremon
 या᳓ एव᳓ यज्ञ᳓ आ᳓पः प्रणीय᳓न्ते ता᳓ एव᳓ ताः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/05_yA_eva.md">
-<details open><summary><h6>०५ या एव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/05_yA_eva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -478,8 +478,8 @@ The water that is solemnly brought at a sacrifice is this same water.
 य᳓त्त᳓र्पणमाह᳓रन्ति य᳓ एवा᳓ग्नीषोमी᳓यः पशु᳓र्बध्य᳓ते स᳓ एव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/06_yattarpaNamAharanti_ya.md">
-<details open><summary><h6>०६ यत्तर्पणमाहरन्ति य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/06_yattarpaNamAharanti_ya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -579,8 +579,8 @@ The libation which they bring; the sacrificial victim dedicated to Agni and Soma
 य᳓दावसथा᳓न्कल्प᳓यन्ति सदोहविर्धाना᳓न्येव᳓ त᳓त्कल्पयन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/07_yadAvasathAnkalpayanti_sadohavirdhAnAnyeva.md">
-<details open><summary><h6>०७ यदावसथान्कल्पयन्ति सदोहविर्धानान्येव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/07_yadAvasathAnkalpayanti_sadohavirdhAnAnyeva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -653,8 +653,8 @@ When they arrange dwelling-rooms they arrange the sacred chamber and the shed fo
 य᳓दुपस्तृण᳓न्ति बर्हि᳓रेव᳓ त᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/08_yadupastRNanti_barhireva.md">
-<details open><summary><h6>०८ यदुपस्तृणन्ति बर्हिरेव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/08_yadupastRNanti_barhireva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -731,8 +731,8 @@ What they spread upon the floor is just Sacrificial Grass.
 य᳓दुपरिशयन᳓माह᳓रन्ति स्वर्ग᳓मेव᳓ ते᳓न लोक᳓म᳓व रुन्द्धे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/09_yaduparishayanamAharanti_svargameva.md">
-<details open><summary><h6>०९ यदुपरिशयनमाहरन्ति स्वर्गमेव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/09_yaduparishayanamAharanti_svargameva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -810,8 +810,8 @@ With the couch that the men bring, he wins for himself the world of Svarga.
 य᳓त्कशिपूपबर्हण᳓माह᳓रन्ति परिध᳓य एव᳓ ते᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/10_yatkashipUpabarhaNamAharanti_paridhaya.md">
-<details open><summary><h6>१० यत्कशिपूपबर्हणमाहरन्ति परिधय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/10_yatkashipUpabarhaNamAharanti_paridhaya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -887,8 +887,8 @@ The pillow-coverings that they bring are the green sticks that surround the sacr
 य᳓दाञ्जनाभ्यञ्जन᳓माह᳓रन्त्या᳓ज्यमेव᳓ त᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/11_yadAnjanAbhyanjanamAharantyAjyameva_tat.md">
-<details open><summary><h6>११ यदाञ्जनाभ्यञ्जनमाहरन्त्याज्यमेव तत् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/11_yadAnjanAbhyanjanamAharantyAjyameva_tat.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -964,8 +964,8 @@ The ointment that they bring for injunction is just clarified liquid butter.
 य᳓त्पुरा᳓ परिवेषा᳓त्खाद᳓माह᳓रन्ति पुरोडा᳓शावेव᳓ तौ᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/12_yatpurA_pariveShAtkhAdamAharanti.md">
-<details open><summary><h6>१२ यत्पुरा परिवेषात्खादमाहरन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/12_yatpurA_pariveShAtkhAdamAharanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1041,8 +1041,8 @@ The food they bring before the general distribution represents the two sacrifici
 य᳓दशनकृ᳓तं ह्व᳓यन्ति हविष्कृ᳓तमेव᳓ त᳓द्ध्वयन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/13_yadashanakRtaM_hvayanti.md">
-<details open><summary><h6>१३ यदशनकृतं ह्वयन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/13_yadashanakRtaM_hvayanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1116,8 +1116,8 @@ When they call the man who prepares food they summon the preparer of oblation.
 ये᳓ व्रीह᳓यो य᳓वा निरुप्य᳓न्तेंऽश᳓व एव᳓ ते᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/14_ye_vrIhayo.md">
-<details open><summary><h6>१४ ये व्रीहयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/14_ye_vrIhayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1194,8 +1194,8 @@ The grains of rice and barley that are selected are just filaments of the Soma p
 या᳓न्युलूखलमुसला᳓नि ग्रा᳓वाण एव᳓ ते᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/15_yAnyulUkhalamusalAni_grAvANa.md">
-<details open><summary><h6>१५ यान्युलूखलमुसलानि ग्रावाण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/15_yAnyulUkhalamusalAni_grAvANa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1267,8 +1267,8 @@ The pestle and mortar are really the stones of the Soma press.
 शू᳓र्पं पवि᳓त्रं तु᳓षा ऋजीषा᳓भिष᳓वणीरा᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/16_shUrpaM_pavitram.md">
-<details open><summary><h6>१६ शूर्पं पवित्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/16_shUrpaM_pavitram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1345,8 +1345,8 @@ The winnowing-basket is the filter, the chaff the Soma dregs, the water, the pre
 स्रु᳓ग्द᳓र्विर्ने᳓क्षणमाय᳓वनं द्रोणकलशाः᳓ कुम्भ्यो᳙ वायव्या᳙नि पा᳓त्राणीय᳓मेव᳓ कृष्णाजिन᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/17_srugdarvirnexaNamAyavanaM_droNakalashAH.md">
-<details open><summary><h6>१७ स्रुग्दर्विर्नेक्षणमायवनं द्रोणकलशाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/17_srugdarvirnexaNamAyavanaM_droNakalashAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1453,8 +1453,8 @@ Spoon, ladle, fork, stirring-prong are the wooden Soma tubs; the earthen cooking
 य᳓ज᳓मा᳓न᳓ब्रा᳓ह्मणं᳓ वा᳓ एत᳓द᳓तिथिपतिः कुरुते य᳓दाहार्या᳙णि प्रे᳓क्षत इदं᳓ भू᳓या᳓३ इदा᳓३मि᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/18_yajamAnabrAhmaNaM_vA.md">
-<details open><summary><h6>१८ यजमानब्राह्मणं वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/18_yajamAnabrAhmaNaM_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1544,8 +1544,8 @@ Or the host acts in this way to a Yajamana's Brahman: when he looks at the furni
 य᳓दा᳓ह भू᳓य उ᳓द्धरे᳓ति प्राण᳓मेव᳓ ते᳓न व᳓र्षीयांसं कुरुते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/19_yadAha_bhUya.md">
-<details open><summary><h6>१९ यदाह भूय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/19_yadAha_bhUya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1626,8 +1626,8 @@ When he says, Bring out more, he lengthens his life thereby.
 उ᳓प हरति हवीं᳓ष्या᳓ सादयति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/20_upa_harati.md">
-<details open><summary><h6>२० उप हरति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/20_upa_harati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1697,8 +1697,8 @@ He brings oblations: he makes the men sit down.
 ते᳓षामा᳓सन्नानाम᳓तिथिरात्म᳓ञ्जुहोति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/21_teShAmAsannAnAmatithirAtmanjuhoti.md">
-<details open><summary><h6>२१ तेषामासन्नानामतिथिरात्मञ्जुहोति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/21_teShAmAsannAnAmatithirAtmanjuhoti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1768,8 +1768,8 @@ As the guest of the seated company he himself offers up sacrifice.
 स्रुचा᳓ ह᳓स्तेन प्राणे᳓ यू᳓पे स्रुक्कारे᳓ण वषट्कारे᳓ण ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/22_sruchA_hastena.md">
-<details open><summary><h6>२२ स्रुचा हस्तेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/22_sruchA_hastena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1844,8 +1844,8 @@ With ladle, with hand, in life, at the sacrificial post, with cry of Ladle! with
 एते᳓ वै᳓ प्रिया᳓श्चा᳓प्रियाश्चर्त्वि᳓जः स्वर्गं᳓ लोकं᳓ गमयन्ति य᳓द᳓तिथयः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/23_ete_vai.md">
-<details open><summary><h6>२३ एते वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/23_ete_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1926,8 +1926,8 @@ Now these guests, as priests beloved or not beloved, bring one to the world of S
 स᳓ य᳓ एवं᳓ विद्वा᳓न्न᳓ द्विष᳓न्नश्नीयान्न᳓ द्विषतो᳓ऽन्नमश्नीयान्न᳓ मीमांसित᳓स्य न᳓ मीमांस᳓मानस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/24_sa_ya.md">
-<details open><summary><h6>२४ स य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/24_sa_ya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2018,8 +2018,8 @@ He who hath this knowledge should not eat hating, should not eat the food of one
 स᳓र्वो वा᳓ एष᳓ जग्ध᳓पाप्मा य᳓स्या᳓न्नमश्न᳓न्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/25_sarvo_vA.md">
-<details open><summary><h6>२५ सर्वो वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/25_sarvo_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2098,8 +2098,8 @@ This man whose food they eat hath all his wickedness blotted out.
 स᳓र्वो वा᳓ एषो᳓ऽजग्ध᳓पाप्मा य᳓स्या᳓न्नं ना᳓श्न᳓न्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/26_sarvo_vA.md">
-<details open><summary><h6>२६ सर्वो वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/26_sarvo_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2200,8 +2200,8 @@ All that man's sin whose food they do not eat remains unblot- ted out.
 सर्वदा᳓ वा᳓ एष᳓ युक्त᳓ग्रावार्द्र᳓पवित्रो वि᳓तताध्वर आ᳓हृतयज्ञक्रतुर्य᳓ उपह᳓रति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/27_sarvadA_vA.md">
-<details open><summary><h6>२७ सर्वदा वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/27_sarvadA_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2280,8 +2280,8 @@ The man who supplies food hath always pressing stones adjusted, a wet Soma filte
 प्राजापत्यो᳓ वा᳓ एत᳓स्य यज्ञो᳓ वि᳓ततो य᳓ उपह᳓रति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/28_prAjApatyo_vA.md">
-<details open><summary><h6>२८ प्राजापत्यो वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/28_prAjApatyo_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2353,8 +2353,8 @@ The arranged sacrifice of the man who offers food is a sacrifice to Prajapati.
 प्रजा᳓पतेर्वा᳓ एष᳓ विक्रमा᳓ननुवि᳓क्रमते य᳓ उपह᳓रति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/29_prajApatervA_eSha.md">
-<details open><summary><h6>२९ प्रजापतेर्वा एष ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/29_prajApatervA_eSha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2446,8 +2446,8 @@ The man who offers food follows the steps of Prajapati.
 यो᳓ऽतिथीनां स᳓ आहवनी᳓यो यो᳓ वे᳓श्मनि स᳓ गा᳓र्हपत्यो य᳓स्मिन्प᳓चन्ति स᳓ दक्षिणाग्निः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/30_yo-tithInAM_sa.md">
-<details open><summary><h6>३० योऽतिथीनां स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/30_yo-tithInAM_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2535,8 +2535,8 @@ The fire of the guests is the Ahavaniya, the fire in the dwelling is the Garhapa
 इष्टं᳓ च वा᳓ एष᳓ पूर्तं᳓ च गृहा᳓णामश्नाति यः᳓ पू᳓र्वो᳓ऽतिथेरश्ना᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/31_iShTaM_cha.md">
-<details open><summary><h6>३१ इष्टं च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/31_iShTaM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2641,8 +2641,8 @@ Now that man who eats before the guest eats up the sacrifice and the merit of th
 प᳓यश्च वा᳓ एष᳓ र᳓सं च गृहा᳓णामश्नाति यः᳓ पू᳓र्वो᳓ऽतिथेरश्ना᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/32_payashcha_vA.md">
-<details open><summary><h6>३२ पयश्च वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/32_payashcha_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2719,8 +2719,8 @@ He devours the milk and the sap:
 ऊर्जां᳓ च वा᳓ एष᳓ स्फातिं᳓ च गृहा᳓णामश्नाति यः᳓ पू᳓र्वो᳓ऽतिथेरश्ना᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/33_UrjAM_cha.md">
-<details open><summary><h6>३३ ऊर्जां च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/33_UrjAM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2799,8 +2799,8 @@ And the vigour and prosperity.
 प्रजां᳓ च वा᳓ एष᳓ पशूं᳓श्च गृहा᳓णामश्नाति यः᳓ पू᳓र्वो᳓ऽतिथेरश्ना᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/34_prajAM_cha.md">
-<details open><summary><h6>३४ प्रजां च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/34_prajAM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2901,8 +2901,8 @@ And the progeny and the cattle:
 कीर्तिं᳓ च वा᳓ एष᳓ य᳓शश्च गृहा᳓णामश्नाति यः᳓ पू᳓र्वो᳓ऽतिथेरश्ना᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/35_kIrtiM_cha.md">
-<details open><summary><h6>३५ कीर्तिं च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/35_kIrtiM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3003,8 +3003,8 @@ And the fame and reputation.
 श्रि᳓यं च वा᳓ एष᳓ संवि᳓दं च गृहा᳓णामश्नाति यः᳓ पू᳓र्वो᳓ऽतिथेरश्ना᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/36_shriyaM_cha.md">
-<details open><summary><h6>३६ श्रियं च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/36_shriyaM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3083,8 +3083,8 @@ The man who eats before the guest eats up the glory and the understanding of the
 एष᳓ वा᳓ अ᳓तिथिर्य᳓च्छ्रो᳓त्रियस्त᳓स्मात्पू᳓र्वो ना᳓श्नीयात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/37_eSha_vA.md">
-<details open><summary><h6>३७ एष वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/37_eSha_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3163,8 +3163,8 @@ The man should not eat before the guest who is a Brahman versed in holy lore.
 यज्ञ᳓स्या᳓विच्छेदाय त᳓द्व्रत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/38_ashitAvatyatithAvashnIyAdyajnasya_sAtmatvAya.md">
-<details open><summary><h6>३८ अशितावत्यतिथावश्नीयाद्यज्ञस्य सात्मत्वाय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/38_ashitAvatyatithAvashnIyAdyajnasya_sAtmatvAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3245,8 +3245,8 @@ When the guest hath eaten he should eat. This is the rule for the animation of t
 एत᳓द्वा᳓ उ स्वा᳓दीयो य᳓दधिगवं᳓ क्षीरं᳓ वा᳓ मांसं᳓ वा᳓ त᳓देव᳓ ना᳓श्नीयात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/39_etadvA_u.md">
-<details open><summary><h6>३९ एतद्वा उ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/39_etadvA_u.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3337,8 +3337,8 @@ Now the sweetest portion, the produce of the cow, milk, or flesh, that verily he
 या᳓वदग्निष्टोमे᳓नेष्ट्वा᳓ सु᳓समृद्धेनावरुन्द्धे᳓ ता᳓वदेनेना᳓व रुन्द्धे ॥ ।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/40_sa_ya.md">
-<details open><summary><h6>४० स य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/40_sa_ya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3432,8 +3432,8 @@ The man who having this knowledge pours out milk and offers it wins for himself 
 या᳓वदतिरात्रे᳓णेष्ट्वा᳓ सु᳓समृद्धेनावरुन्धे᳓ ता᳓वदेनेना᳓व रुन्धे ।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/41_sa_ya.md">
-<details open><summary><h6>४१ स य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/41_sa_ya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3515,8 +3515,8 @@ The man who having this knowledge pours out clarified butter and offers it wins 
 या᳓वत् सत्त्रस᳓द्येनेष्ट्वा᳓ सु᳓समृद्धेनावरुन्धे᳓ ता᳓वदेनेना᳓व रुन्धे ।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/42_sa_ya.md">
-<details open><summary><h6>४२ स य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/42_sa_ya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3599,8 +3599,8 @@ He who pours out mead and offers it wins for himself thereby as much as he gains
 या᳓वद् द्वादशाहे᳓नेष्ट्वा᳓ सु᳓समृद्धेनावरुन्धे᳓ ता᳓वदेनेना᳓व रुन्धे ।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/43_sa_ya.md">
-<details open><summary><h6>४३ स य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/43_sa_ya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3686,8 +3686,8 @@ He who having this knowledge besprinkles flesh and offers it wins for himself th
 प्रजा᳓नां प्रज᳓ननाय गच्छति प्रतिष्ठां᳓ प्रियः᳓ प्रजा᳓नां भवति य᳓ एवं᳓ विद्वा᳓नुदक᳓मुपसि᳓च्योपह᳓रति ।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/44_sa_ya.md">
-<details open><summary><h6>४४ स य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/44_sa_ya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3791,8 +3791,8 @@ The man who having this knowledge pours out water and offers it obtains a restin
 निध᳓नं भू᳓त्याः प्रजा᳓याः पशूनां᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/45_tasmA_uShA.md">
-<details open><summary><h6>४५ तस्मा उषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/45_tasmA_uShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3950,8 +3950,8 @@ For him Dawn murmurs, and Savitar sings the prelude; Brihas- pati chants with vi
 निध᳓नं भू᳓त्याः प्रजा᳓याः पशूनां᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/46_tasmA_udyantsUryo.md">
-<details open><summary><h6>४६ तस्मा उद्यन्त्सूर्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/46_tasmA_udyantsUryo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4050,8 +4050,8 @@ For him the rising Sun murmurs, and Early Morning sings the prelude; Noon chants
 अ᳓तिथीन् प्र᳓ति पश्यति हि᳓ङ्कृणोत्यभि᳓ वदति प्र᳓ स्तौत्युदकं᳓ या᳓चत्यु᳓द्गायति ।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/47_tasmA_abhro.md">
-<details open><summary><h6>४७ तस्मा अभ्रो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/47_tasmA_abhro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4150,8 +4150,8 @@ For him the Rain-cloud murmurs when present, sings the pre- lude when thundering
 निध᳓नं भू᳓त्याः प्रजा᳓याः पशूनां᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/48_upa_harati.md">
-<details open><summary><h6>४८ उप हरति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/48_upa_harati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4265,8 +4265,8 @@ He looks at the guests, he utters a gentle sound; he speaks, he signs the prelud
 य᳓त्क्षत्ता᳓रं ह्व᳓यत्या᳓ श्रावयत्येव᳓ त᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/49_yatxattAraM_hvayatyA.md">
-<details open><summary><h6>४९ यत्क्षत्तारं ह्वयत्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/49_yatxattAraM_hvayatyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4342,8 +4342,8 @@ When he summons the door-keeper he gives instruction.
 य᳓त्प्रतिशृणो᳓ति प्रत्या᳓श्रावयत्येव᳓ त᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/50_yatpratishRNoti_pratyAshrAvayatyeva.md">
-<details open><summary><h6>५० यत्प्रतिशृणोति प्रत्याश्रावयत्येव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/50_yatpratishRNoti_pratyAshrAvayatyeva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4417,8 +4417,8 @@ He (the door-keeper) pronounces the sacrificial formula in his answer to what he
 य᳓त्परिवेष्टा᳓रः पा᳓त्रहस्ताः पू᳓र्वे चा᳓परे च प्रप᳓द्यन्ते चमसा᳓ध्वर्यव एव᳓ ते᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/51_yatpariveShTAraH_pAtrahastAH.md">
-<details open><summary><h6>५१ यत्परिवेष्टारः पात्रहस्ताः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/51_yatpariveShTAraH_pAtrahastAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4498,8 +4498,8 @@ When the attendants with vessels in their hands, foremost and hindmost, come in,
 ते᳓षां न᳓ क᳓श्चना᳓होता ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/52_teShAM_na.md">
-<details open><summary><h6>५२ तेषां न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/52_teShAM_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4574,8 +4574,8 @@ Not one of them is incompetent to sacrifice.
 य᳓द्वा᳓ अ᳓तिथिपतिर᳓तिथीन्परिवि᳓ष्य गृहा᳓नुपोदै᳓त्यवभृ᳓थमेव᳓ त᳓दुपा᳓वैति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/53_yadvA_atithipatiratithInpariviShya.md">
-<details open><summary><h6>५३ यद्वा अतिथिपतिरतिथीन्परिविष्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/53_yadvA_atithipatiratithInpariviShya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4654,8 +4654,8 @@ Or if the host, having offered food to his guest, goes up to the house, he virtu
 य᳓त्सभाग᳓यति द᳓क्षिणाः सभागयति य᳓दनुति᳓ष्ठत उद᳓वस्यत्येव᳓ त᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/54_yatsabhAgayati_daxiNAH.md">
-<details open><summary><h6>५४ यत्सभागयति दक्षिणाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/54_yatsabhAgayati_daxiNAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4756,8 +4756,8 @@ When he distributes food he distributes priestly fees; what he performs he asks 
 स᳓ उ᳓पहूतः पृथिव्यां᳓ भक्षयत्यु᳓पहूतस्त᳓स्मिन्य᳓त्पृथिव्यां᳓ विश्व᳓रूपम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/55_sa_upahUtaH.md">
-<details open><summary><h6>५५ स उपहूतः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/55_sa_upahUtaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4848,8 +4848,8 @@ He having been invited on earth, regales, invited in that, which wears all vario
 स᳓ उ᳓पहूतोऽन्त᳓रिक्षे भक्षयत्यु᳓पहूतस्त᳓स्मिन्य᳓दन्त᳓रिक्षे विश्व᳓रूपम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/56_sa_upahUto-ntarixe.md">
-<details open><summary><h6>५६ स उपहूतोऽन्तरिक्षे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/56_sa_upahUto-ntarixe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4925,8 +4925,8 @@ He, having been invited in air, regales, invited, in that which wears all variou
 स᳓ उ᳓पहूतो दिवि᳓ भक्षयत्यु᳓पहूतस्त᳓स्मिन्य᳓द्दिवि᳓ विश्व᳓रूपम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/57_sa_upahUto.md">
-<details open><summary><h6>५७ स उपहूतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/57_sa_upahUto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5002,8 +5002,8 @@ He having been invited in the sky, regales, invited, in that which wears all var
 स᳓ उ᳓पहूतो देवे᳓षु भक्षयत्यु᳓पहूतस्त᳓स्मिन्य᳓द्देवे᳓षु विश्व᳓रूपम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/58_sa_upahUto.md">
-<details open><summary><h6>५८ स उपहूतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/58_sa_upahUto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5080,8 +5080,8 @@ He, having been invited among the gods, regales, invited in that which wears all
 स᳓ उ᳓पहूतो लोके᳓षु भक्षयत्यु᳓पहूतस्त᳓स्मिन्य᳓ल्लोके᳓षु विश्व᳓रूपम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/59_sa_upahUto.md">
-<details open><summary><h6>५९ स उपहूतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/59_sa_upahUto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 स उप॑हूतो लो॒केषु॑ भक्षय॒त्युप॑हूत॒स्तस्मि॒न्य यल्लो॒केषु॑ वि॒श्वरू॑पम् ।११। ५९॥
@@ -5152,8 +5152,8 @@ He, having been invited in the worlds, regales, invited, in that which wears all
 स᳓ उ᳓पहूत उ᳓पहूतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/60_sa_upahUta.md">
-<details open><summary><h6>६० स उपहूत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/60_sa_upahUta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5221,8 +5221,8 @@ He, having been invited hath been invited.
 आप्नो᳓तीमं᳓ लोक᳓माप्नो᳓त्यमु᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/61_ApnotImaM_lokamApnotyamum.md">
-<details open><summary><h6>६१ आप्नोतीमं लोकमाप्नोत्यमुम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/61_ApnotImaM_lokamApnotyamum.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5296,8 +5296,8 @@ He gains this world and the world yonder.
 ज्यो᳓तिष्मतो लोका᳓ञ्जयति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/62_jyotiShmato_lokAnjayati.md">
-<details open><summary><h6>६२ ज्योतिष्मतो लोकाञ्जयति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/62_jyotiShmato_lokAnjayati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

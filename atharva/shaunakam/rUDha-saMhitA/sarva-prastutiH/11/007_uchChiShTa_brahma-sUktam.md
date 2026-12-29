@@ -2,8 +2,8 @@
 title = "००७ उच्छिष्ट-ब्रह्म-सूक्तम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/_index.md">
-<details open><summary><h2>००७ उच्छिष्ट ब्रह्म-सूक्तम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7. Extolling the remnant (úcchiṣṭa) of the offering.
@@ -45,8 +45,8 @@ A glorification of the Uchchhishta or Residue of Sacrifice
 उ᳓च्छिष्ट इ᳓न्द्रश्चाग्नि᳓श्च वि᳓श्वमन्तः᳓ समा᳓हितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/01_uchChiShTe_nAma.md">
-<details open><summary><h6>०१ उच्छिष्टे नाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/01_uchChiShTe_nAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -162,8 +162,8 @@ The Residue of Sacrifice containeth name, and from, and world: Indra and Agni an
 आ᳓पः समुद्र᳓ उ᳓च्छिष्टे चन्द्र᳓मा वा᳓त आ᳓हितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/02_uchChiShTe_dyAvApRthivI.md">
-<details open><summary><h6>०२ उच्छिष्टे द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/02_uchChiShTe_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -243,8 +243,8 @@ The Residue of Sacrifice holdeth Earth, Heaven, and all that is: The Residue of 
 लौक्या᳓ उ᳓च्छिष्ट आ᳓यत्ता व्र᳓श्च द्र᳓श्चा᳓पि श्री᳓र्म᳓यि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/03_sannuchChiShTe_asaMshchobhau.md">
-<details open><summary><h6>०३ सन्नुच्छिष्टे असंश्चोभौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/03_sannuchChiShTe_asaMshchobhau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -339,8 +339,8 @@ Real, non-real, both are there, Prajapati, and Death, and strength: Thereon depe
 ना᳓भिमिव सर्व᳓तश्चक्र᳓मु᳓च्छिष्टे देव᳓ताः श्रिताः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/04_dRDho_dRMhasthiro.md">
-<details open><summary><h6>०४ दृढो दृंहस्थिरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/04_dRDho_dRMhasthiro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -427,8 +427,8 @@ The firm, the fast, the strong, the hard, Brahma, the All-creating Ten. Gods, as
 हिङ्कार᳓ उ᳓च्छिष्टे स्व᳓रः सा᳓म्नो मेडि᳓श्च त᳓न्म᳓यि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/05_RksAma_yajuruchChiShTa.md">
-<details open><summary><h6>०५ ऋक्साम यजुरुच्छिष्ट ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/05_RksAma_yajuruchChiShTa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -548,8 +548,8 @@ Verse, Song, and Sacrificial Text, chanting, the prelude, and the laud, The hum 
 उ᳓च्छिष्टे यज्ञ᳓स्या᳓ङ्गान्यन्त᳓र्ग᳓र्भ इव मात᳓रि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/06_aindrAgnaM_pAvamAnam.md">
-<details open><summary><h6>०६ ऐन्द्राग्नं पावमानम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/06_aindrAgnaM_pAvamAnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -631,8 +631,8 @@ Within the Residue, like babes unborn, the parts of sacrifice, Aindragne Pavaman
 अर्काश्वमेधा᳓वु᳓च्छिष्टे जीव᳓बर्हिर्मदि᳓न्तमः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/07_rAjasUyaM_vAjapeyamagniShTomastadadhvaraH.md">
-<details open><summary><h6>०७ राजसूयं वाजपेयमग्निष्टोमस्तदध्वरः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/07_rAjasUyaM_vAjapeyamagniShTomastadadhvaraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -735,8 +735,8 @@ The Vajapeya, Royal Rite, the Agnishoma and its forms, Hymns, joyfullest with li
 उ᳓त्सन्ना यज्ञाः᳓ सत्रा᳓ण्यु᳓च्छिष्टे᳓ऽधि समा᳓हिताः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/08_agnyAdheyamatho_dIxA.md">
-<details open><summary><h6>०८ अग्न्याधेयमथो दीक्षा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/08_agnyAdheyamatho_dIxA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -833,8 +833,8 @@ Diksha and Agnyadheya rite that sates the wish, with magic- hymn, Suspended rite
 द᳓क्षिणेष्टं᳓ पूर्तं᳓ चो᳓च्छिष्टे᳓ऽधि समा᳓हिताः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/09_agnihotraM_cha.md">
-<details open><summary><h6>०९ अग्निहोत्रं च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/09_agnihotraM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -926,8 +926,8 @@ Faith fire-oblation, fervent zeal, service, and sacrificial cry, Guerdon, good w
 ओ᳓तं नि᳓हितमु᳓च्छिष्टे यज्ञ᳓स्याणू᳓नि विद्य᳓या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/10_ekarAtro_dvirAtraH.md">
-<details open><summary><h6>१० एकरात्रो द्विरात्रः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/10_ekarAtro_dvirAtraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1037,8 +1037,8 @@ Sacrifice of one night, or two, Sadyaskri, Ukthya, and Prakri, Call, deep-toned 
 षोडशी᳓ सप्तरात्र᳓श्चो᳓च्छिष्टाज्जज्ञिरे स᳓र्वे ये᳓ यज्ञा᳓ अमृ᳓ते हिताः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/11_chatUrAtraH_pancharAtraH.md">
-<details open><summary><h6>११ चतूरात्रः पञ्चरात्रः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/11_chatUrAtraH_pancharAtraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1128,8 +1128,8 @@ Sacrifice of four nights, of five, of six nights, day and night conjoined, Shoda
 साह्नातिरात्रा᳓वु᳓च्छिष्टे द्वादशाहो᳓ऽपि त᳓न्म᳓यि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/12_pratIhAro_nidhanam.md">
-<details open><summary><h6>१२ प्रतीहारो निधनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/12_pratIhAro_nidhanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1242,8 +1242,8 @@ Pratihara and Nidhanam, the Visvajit, the Abhijit, The two Sahnatiratras and Twe
 उ᳓च्छिष्टे स᳓र्वे प्रत्य᳓ञ्चः का᳓माः का᳓मेन तातृपुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/13_sUnRtA_sannatiH.md">
-<details open><summary><h6>१३ सूनृता सन्नतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/13_sUnRtA_sannatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1328,8 +1328,8 @@ Pleasantness, reverence, peace, and power, strength, vigour, immortality All for
 आ सू᳓र्यो भात्यु᳓च्छिष्टेऽहोरात्रे᳓ अ᳓पि त᳓न्म᳓यि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/14_nava_bhUmIH.md">
-<details open><summary><h6>१४ नव भूमीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/14_nava_bhUmIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1446,8 +1446,8 @@ Nine several oceans, earths, and skies are set within, the Residue, Bright shine
 बि᳓भर्ति भर्ता᳓ वि᳓श्वस्यो᳓च्छिष्टो जनितुः᳓ पिता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/15_upahavyaM_viShUvantam.md">
-<details open><summary><h6>१५ उपहव्यं विषूवन्तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/15_upahavyaM_viShUvantam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1532,8 +1532,8 @@ The Residue the Father's sire, who bears this universe, supports Vishuvan, Upaha
 स᳓ क्षियति वि᳓श्वस्ये᳓शानो वृ᳓षा भू᳓म्यामतिघ्न्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/16_pitA_janituruchChiShTo-soH.md">
-<details open><summary><h6>१६ पिता जनितुरुच्छिष्टोऽसोः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/16_pitA_janituruchChiShTo-soH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1644,8 +1644,8 @@ The Father's sire, the Residue, grandson of Spirit, primal Sire, Lord of the uni
 भूतं᳓ भविष्य᳓दु᳓च्छिष्टे वीर्यं᳙ लक्ष्मी᳓र्ब᳓लं ब᳓ले ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/17_RtaM_satyam.md">
-<details open><summary><h6>१७ ऋतं सत्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/17_RtaM_satyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1763,8 +1763,8 @@ Right, truth, dominion, fervent zeal, toil, duty, action, future, past, Valour; 
 संवत्सरो᳓ऽध्यु᳓च्छिष्ट इ᳓डा प्रैषा᳓ ग्र᳓हा हविः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/18_samRddhiroja_AkUtiH.md">
-<details open><summary><h6>१८ समृद्धिरोज आकूतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/18_samRddhiroja_AkUtiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1879,8 +1879,8 @@ Welfare, resolve and energy, the six expanses, kingship, sway, Prayer, and direc
 उ᳓च्छिष्टे यज्ञा᳓ हो᳓त्राः पशुबन्धा᳓स्त᳓दि᳓ष्टयः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/19_chaturhotAra_ApriyashchAturmAsyAni.md">
-<details open><summary><h6>१९ चतुर्होतार आप्रियश्चातुर्मास्यानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/19_chaturhotAra_ApriyashchAturmAsyAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1986,8 +1986,8 @@ And the four Hotars, Apri hymns, the Nivids, and Four- monthly rites, Oblations,
 उ᳓च्छिष्टे घोषि᳓णीरा᳓पः स्तनयित्नुः᳓ श्रु᳓तिर्मही᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/20_ardhamAsAshcha_mAsAshchArtavA.md">
-<details open><summary><h6>२० अर्धमासाश्च मासाश्चार्तवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/20_ardhamAsAshcha_mAsAshchArtavA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2098,8 +2098,8 @@ Months, half-months, sections of the year, seasons are in the Residue, The water
 अभ्रा᳓णि विद्यु᳓तो वर्ष᳓मु᳓च्छिष्टे सं᳓श्रिता श्रिता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/21_sharkarAH_sikatA.md">
-<details open><summary><h6>२१ शर्कराः सिकता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/21_sharkarAH_sikatA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2180,8 +2180,8 @@ Pebbles, sand, stones, and herbs, and plants, and grass are in the Residue, Clos
 अ᳓त्याप्तिरु᳓च्छिष्टे भू᳓तिश्चा᳓हिता नि᳓हिता हिता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/22_rAddhiH_prAptiH.md">
-<details open><summary><h6>२२ राद्धिः प्राप्तिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/22_rAddhiH_prAptiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2268,8 +2268,8 @@ Gain, acquisition, and success, fulness, complete prosperity. Great gain and wea
 उ᳓च्छिष्टाज्जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/23_yachcha_prANati.md">
-<details open><summary><h6>२३ यच्च प्राणति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/23_yachcha_prANati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2351,8 +2351,8 @@ All things that breathe the breath of life, all creatures that have eyes to see,
 उ᳓च्छिष्टाज्जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/24_RchaH_sAmAni.md">
-<details open><summary><h6>२४ ऋचः सामानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/24_RchaH_sAmAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2435,8 +2435,8 @@ Verses, and Songs, and magic hymns, Purana, sacrificial text. All the celestial 
 उ᳓च्छिष्टाज्जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/25_prANApAnau_chaxuH.md">
-<details open><summary><h6>२५ प्राणापानौ चक्षुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/25_prANApAnau_chaxuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2520,8 +2520,8 @@ Inbreath and outbreath, eye and ear, decay and freedom from decay, All the celes
 उ᳓च्छिष्टाज्जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/26_AnandA_modAH.md">
-<details open><summary><h6>२६ आनन्दा मोदाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/26_AnandA_modAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2608,8 +2608,8 @@ All pleasures and enjoyments, all delights and rapturous ecsta- sies, All the ce
 उ᳓च्छिष्टाज्जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/27_devAH_pitaro.md">
-<details open><summary><h6>२७ देवाः पितरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/27_devAH_pitaro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

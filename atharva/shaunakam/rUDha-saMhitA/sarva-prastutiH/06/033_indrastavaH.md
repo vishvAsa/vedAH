@@ -2,8 +2,8 @@
 title = "०३३ इन्द्रस्तवः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/_index.md">
-<details open><summary><h2>०३३ इन्द्रस्तवः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 33. Praise to Indra.
@@ -45,8 +45,8 @@ A prayer to Indra for riches
 इ᳓न्द्रस्य र᳓न्त्यं बृह᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/01_yasyedamA_rajo.md">
-<details open><summary><h6>०१ यस्येदमा रजो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/01_yasyedamA_rajo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ He who controls this air and men who aid his strength, and wood, and heaven, the
 पुरा᳓ य᳓था व्यथिः᳓ श्र᳓व इ᳓न्द्रस्य ना᳓धृषे श᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/02_nAdhRSha_A.md">
-<details open><summary><h6>०२ नाधृष आ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/02_nAdhRSha_A.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -231,8 +231,8 @@ The bold whose overpowering might the boldest never hath defied,-- As erst still
 इ᳓न्द्रः प᳓तिस्तुवि᳓ष्टमो ज᳓नेष्वा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/03_sa_no.md">
-<details open><summary><h6>०३ स नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/03_sa_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०२५ कामस्य इषुः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/_index.md">
-<details open><summary><h2>०२५ कामस्य इषुः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 25. To command a woman's love.
@@ -45,8 +45,8 @@ A man's love-charm
 इ᳓षुः का᳓मस्य या᳓ भीमा᳓ त᳓या विध्यामि त्वा हृदि᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/01_uttudastvottudatu_mA.md">
-<details open><summary><h6>०१ उत्तुदस्त्वोत्तुदतु मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/01_uttudastvottudatu_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -140,8 +140,8 @@ Let the Impeller goad thee on. Rest not in peace upon thy bed. Terrible is the s
 तां᳓ सु᳓संनतां कृत्वा᳓ का᳓मो विध्यतु त्वा हृदि᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/02_AdhIparNAM_kAmashalyAmiShum.md">
-<details open><summary><h6>०२ आधीपर्णां कामशल्यामिषुम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/02_AdhIparNAM_kAmashalyAmiShum.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -226,8 +226,8 @@ That arrow winged with longing thought, its stem Desire, its neck, Resolve, Let 
 प्राची᳓नपक्षा व्यो᳙षा त᳓या विध्यामि त्वा हृदि᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/03_yA_plIhAnam.md">
-<details open><summary><h6>०३ या प्लीहानम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/03_yA_plIhAnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -312,8 +312,8 @@ The shaft of Kama, pointed well, that withers and consumes the spleen. With hast
 मृदु᳓र्नि᳓मन्युः के᳓वली प्रियवादि᳓न्य᳓नुव्रता ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/04_shuchA_viddhA.md">
-<details open><summary><h6>०४ शुचा विद्धा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/04_shuchA_viddhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -399,8 +399,8 @@ Pierced through with fiercely-burning heat, steal to me with thy parching lips, 
 य᳓था म᳓म क्र᳓ताव᳓सो म᳓म चित्त᳓मुपा᳓यसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/05_AjAmi_tvAjanyA.md">
-<details open><summary><h6>०५ आजामि त्वाजन्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/05_AjAmi_tvAjanyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -486,8 +486,8 @@ Away Lfrom mother and from sire I drive thee hither with a whip, That thou mayst
 अ᳓थैनामक्रतुं᳓ कृत्वा᳓ म᳓मैव᳓ कृणुतं व᳓शे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/06_vyasyai_mitrAvaruNau.md">
-<details open><summary><h6>०६ व्यस्यै मित्रावरुणौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/06_vyasyai_mitrAvaruNau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

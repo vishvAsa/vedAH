@@ -2,8 +2,8 @@
 title = "०९८ अजरं क्षत्रम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/_index.md">
-<details open><summary><h2>०९८ अजरं क्षत्रम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 98. To Indra: for victory.
@@ -40,8 +40,8 @@ Translated: Griffith, i. 299.
 चर्कृ᳓त्य ई᳓ड्यो व᳓न्द्यश्चोपस᳓द्यो नमस्यो᳙ भवेह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/01_indro_jayAti.md">
-<details open><summary><h6>०१ इन्द्रो जयाति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/01_indro_jayAti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -164,8 +164,8 @@ Indra be victor, never to be vanquished, to reign among the Kings as sovran rule
 त्वं᳓ दै᳓वीर्वि᳓श इमा᳓ वि᳓ राजा᳓युष्मत्क्षत्र᳓मज᳓रं ते अस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/02_tvamindrAdhirAjaH_shravasyustvam.md">
-<details open><summary><h6>०२ त्वमिन्द्राधिराजः श्रवस्युस्त्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/02_tvamindrAdhirAjaH_shravasyustvam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -295,8 +295,8 @@ Thou fain for glory, an imperial ruler, hast won dominion over men, O Indra, Of 
 य᳓त्र य᳓न्ति स्रोत्या᳓स्त᳓ज्जितं᳓ ते दक्षिणतो᳓ वृषभ᳓ एषि ह᳓व्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/03_prAchyA_dishastvamindrAsi.md">
-<details open><summary><h6>०३ प्राच्या दिशस्त्वमिन्द्रासि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/03_prAchyA_dishastvamindrAsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०४२ परस्परचित्तैकीकरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/_index.md">
-<details open><summary><h2>०४२ परस्परचित्तैकीकरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 42. To remove wrath.
@@ -45,8 +45,8 @@ A charm to reconcile estranged friends
 य᳓था सं᳓मनसौ भूत्वा᳓ स᳓खायाविव स᳓चावहै ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/01_ava_jyAmiva.md">
-<details open><summary><h6>०१ अव ज्यामिव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/01_ava_jyAmiva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -162,8 +162,8 @@ I loose the anger from thy heart as 'twere the bowstring from a bow, That we, on
 अध᳓स्ते अ᳓श्मनो मन्यु᳓मु᳓पास्यामसि यो᳓ गुरुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/02_sakhAyAviva_sachAvahA.md">
-<details open><summary><h6>०२ सखायाविव सचावहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/02_sakhAyAviva_sachAvahA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -249,8 +249,8 @@ Together let us walk as friends: thy wrathful feeling I remove. Beneath a heavy 
 य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्त᳓मुपा᳓यसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/03_abhi_tiShThAmi.md">
-<details open><summary><h6>०३ अभि तिष्ठामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/03_abhi_tiShThAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

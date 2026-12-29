@@ -2,8 +2,8 @@
 title = "००८ क्षेत्रियरोगनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/_index.md">
-<details open><summary><h2>००८ क्षेत्रियरोगनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 8. Against the disease kṣetriyá: with a plant.
@@ -45,8 +45,8 @@ A charm against hereditary disease (kshetriya)
 वि᳓ क्षेत्रिय᳓स्य मुञ्चतामधमं᳓ पा᳓शमुत्तम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/01_udagAtAM_bhagavatI.md">
-<details open><summary><h6>०१ उदगातां भगवती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/01_udagAtAM_bhagavatI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -146,8 +146,8 @@ Twin Stars of happy omen, named Releasers, have gone up. May they Loose, of inhe
 वीरु᳓त्क्षेत्रियना᳓शन्य᳓प क्षेत्रिय᳓मुच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/02_apeyaM_rAtryuchChatvapochChantvabhikRtvarIH.md">
-<details open><summary><h6>०२ अपेयं रात्र्युच्छत्वपोच्छन्त्वभिकृत्वरीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/02_apeyaM_rAtryuchChatvapochChantvabhikRtvarIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -234,8 +234,8 @@ Vanish this Night, extinct in Dawn! Let those who weave their spells depart. So 
 वीरु᳓त्क्षेत्रियना᳓शन्य᳓प क्षेत्रिय᳓मुच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/03_babhrorarjunakANDasya_yavasya.md">
-<details open><summary><h6>०३ बभ्रोरर्जुनकाण्डस्य यवस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/03_babhrorarjunakANDasya_yavasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -321,8 +321,8 @@ With straw of barley tawny-brown in colour with its silvery ears, with stalk and
 वीरु᳓त्क्षेत्रियना᳓शन्य᳓प क्षेत्रिय᳓मुच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/04_namaste_lAngalebhyo.md">
-<details open><summary><h6>०४ नमस्ते लाङ्गलेभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/04_namaste_lAngalebhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -406,8 +406,8 @@ Let homage to thy ploughs be paid, our homage to the pole and yokes. So let the 
 न᳓मः क्षे᳓त्रस्य प᳓तये वीरु᳓त्क्षेत्रियना᳓शन्य᳓प क्षेत्रिय᳓मुच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/05_namaH_sanisrasAxebhyo.md">
-<details open><summary><h6>०५ नमः सनिस्रसाक्षेभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/05_namaH_sanisrasAxebhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

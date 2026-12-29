@@ -2,8 +2,8 @@
 title = "००७ यक्ष्मनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/_index.md">
-<details open><summary><h2>००७ यक्ष्मनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7. Against the disease kṣetriyá.
@@ -45,8 +45,8 @@ A charm with an amulet of buck horn to drive away hereditary disease
 स᳓ क्षेत्रियं᳓ विषा᳓णया विषूची᳓नमनीनशत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/01_hariNasya_raghuShyado-dhi.md">
-<details open><summary><h6>०१ हरिणस्य रघुष्यदोऽधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/01_hariNasya_raghuShyado-dhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -157,8 +157,8 @@ The fleet-foot Roebuck wears upon his head a healing remedy. Innate disease he d
 वि᳓षाणे वि᳓ ष्य गुष्पितं᳓ य᳓दस्य क्षेत्रियं᳓ हृदि᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/02_anu_tvA.md">
-<details open><summary><h6>०२ अनु त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/02_anu_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -284,8 +284,8 @@ With his four feet the vigorous Buck hath bounded in pursuit of thee. Unbind the
 ते᳓ना ते स᳓र्वं क्षेत्रिय᳓म᳓ङ्गेभ्यो नाशयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/03_ado_yadavarochate.md">
-<details open><summary><h6>०३ अदो यदवरोचते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/03_ado_yadavarochate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -403,8 +403,8 @@ That which shines younder, like a roof resting on four walls, down on us,-- Ther
 वि᳓ क्षेत्रिय᳓स्य मुञ्चतामधमं᳓ पा᳓शमुत्तम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/04_amU_ye.md">
-<details open><summary><h6>०४ अमू ये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/04_amU_ye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -493,8 +493,8 @@ May those twin stars, auspicious, named Releasers, up in yonder sky. Loose of th
 आ᳓पो वि᳓श्वस्य भेषजी᳓स्ता᳓स्त्वा मुञ्चन्तु क्षेत्रिया᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/05_Apa_idvA.md">
-<details open><summary><h6>०५ आप इद्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/05_Apa_idvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -579,8 +579,8 @@ Water, indeed, hath power to heal, Water drives malady away. May water--for it h
 वे᳓दाहं᳓ त᳓स्य भेषजं᳓ क्षेत्रियं᳓ नाशयामि त्व᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/06_yadAsuteH_kriyamANAyAH.md">
-<details open><summary><h6>०६ यदासुतेः क्रियमाणायाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/06_yadAsuteH_kriyamANAyAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -694,8 +694,8 @@ Hath some prepared decoction brought inveterate disease on thee, I know the balm
 अ᳓पास्म᳓त्स᳓र्वं दुर्भूत᳓म᳓प क्षेत्रिय᳓मुच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/07_apavAse_naxatrANAmapavAsa.md">
-<details open><summary><h6>०७ अपवासे नक्षत्राणामपवास ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/07_apavAse_naxatrANAmapavAsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

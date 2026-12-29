@@ -2,8 +2,8 @@
 title = "११३ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/113_shatrunAshanam/_index.md">
-<details open><summary><h2>११३ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/113_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 113 (118). Against a (woman) rival: with a plant.
@@ -41,8 +41,8 @@ Translated: Weber, Ind. Stud. v. 250; Henry, 44, 122; Griffith, i. 382.
 य᳓था कृत᳓द्विष्टा᳓सोऽमु᳓ष्मै शेप्या᳓वते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/113_shatrunAshanam/01_tRShTike_tRShTavandana.md">
-<details open><summary><h6>०१ तृष्टिके तृष्टवन्दन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/113_shatrunAshanam/01_tRShTike_tRShTavandana.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -133,8 +133,8 @@ Rough Plant, thou rough rude parasite, cut thou that man, O Rough and Rude, That
 प᳓रिवृक्ता य᳓था᳓सस्यृषभ᳓स्य वशे᳓व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/113_shatrunAshanam/02_tRShTAsi_tRShTikA.md">
-<details open><summary><h6>०२ तृष्टासि तृष्टिका ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/113_shatrunAshanam/02_tRShTAsi_tRShTikA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

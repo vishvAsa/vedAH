@@ -2,8 +2,8 @@
 title = "००१ अमृतासुः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/_index.md">
-<details open><summary><h2>००१ अमृतासुः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. Mystic.
@@ -48,8 +48,8 @@ A glorification of Trita and Varuna
 अ᳓दब्धासुर्भ्रा᳓जमानो᳓ऽहेव त्रितो᳓ धर्ता᳓ दाधार त्री᳓णि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/01_Rdha~Nmantro_yonim.md">
-<details open><summary><h6>०१ ऋधङ्मन्त्रो योनिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/01_Rdha~Nmantro_yonim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -139,8 +139,8 @@ He who with special plans and deathless spirit, waxing, well- born, hath come un
 धास्यु᳓र्यो᳓निं प्रथम᳓ आ᳓ विवेशा᳓ यो᳓ वा᳓चम᳓नुदितां चिके᳓त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/02_A_yo.md">
-<details open><summary><h6>०२ आ यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/02_A_yo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -264,8 +264,8 @@ He who, the first, approached the holy statutes makes, after, many beauteous for
 अ᳓त्रा दधेते अमृ᳓तानि ना᳓मास्मे᳓ व᳓स्त्राणि वि᳓श ए᳓रयन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/03_yaste_shokAya.md">
-<details open><summary><h6>०३ यस्ते शोकाय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/03_yaste_shokAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -362,8 +362,8 @@ He who--the fluid gold, with radiant kinsmen--to fervent glow delivered up thy b
 कविः᳓ शुष᳓स्य मात᳓रा रिहाणे᳓ जाम्यै᳓ धु᳓र्यं प᳓तिमेरयेथाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/04_pra_yadete.md">
-<details open><summary><h6>०४ प्र यदेते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/04_pra_yadete.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -452,8 +452,8 @@ As these have gone to their primeval station, each gaining an imperishable dwell
 य᳓त्सम्य᳓ञ्चावभिय᳓न्तावभि᳓ क्षा᳓म᳓त्रा मही᳓ रो᳓धचक्रे वावृधे᳓ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/05_tadU_Shu.md">
-<details open><summary><h6>०५ तदू षु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/05_tadU_Shu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -549,8 +549,8 @@ By holy wisdom I a sage, Far-Strider! offer to thee this lofty adoration. This w
 आयो᳓र्ह स्कम्भ᳓ उपम᳓स्य नीडे᳓ पथां᳓ विसर्गे᳓ धरु᳓णेषु तस्थौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/005/06_sapta_maryAdAH.md">
-<details open><summary><h6>०६ सप्त मर्यादाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/005/06_sapta_maryAdAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -957,8 +957,8 @@ Die Seher machten sieben feste Zeichen, von denen eins erreicht hat der bedräng
 उत᳓ वा शक्रो᳓ र᳓त्नं द᳓धात्यूर्ज᳓या वा य᳓त्स᳓चते हविर्दाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/07_utAmRtAsurvrata_emi.md">
-<details open><summary><h6>०७ उतामृतासुर्व्रत एमि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/07_utAmRtAsurvrata_emi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1056,8 +1056,8 @@ Working, I go my way with deathless spirit: life, spirit, bodies have gone gladl
 द᳓र्शन्नु᳓ ता᳓ वरुण या᳓स्ते विष्ठा᳓ आव᳓र्व्रततः कृणवो व᳓पूंषि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/08_uta_putraH.md">
-<details open><summary><h6>०८ उत पुत्रः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/08_uta_putraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1156,8 +1156,8 @@ Yea, the son asks dominion of his father: this they declared the noblest path to
 कविशस्ता᳓न्यस्मै व᳓पूंष्यवोचाम रो᳓दसी सत्यवा᳓चा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/09_ardhamardhena_payasA.md">
-<details open><summary><h6>०९ अर्धमर्धेन पयसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/09_ardhamardhena_payasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

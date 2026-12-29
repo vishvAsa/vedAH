@@ -2,8 +2,8 @@
 title = "०२८ दीर्घायुः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/_index.md">
-<details open><summary><h2>०२८ दीर्घायुः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 28. With an amulet of three metals: for safety etc.
@@ -45,8 +45,8 @@ A charm to ensure general protection and prosperity
 ह᳓रिते त्री᳓णि रजते᳓ त्री᳓ण्य᳓यसि त्री᳓णि त᳓पसा᳓विष्ठितानि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/01_nava_prANAnnavabhiH.md">
-<details open><summary><h6>०१ नव प्राणान्नवभिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/01_nava_prANAnnavabhiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -165,8 +165,8 @@ For lengthened life, to last through hundred autumns, they equalize with nine th
 आर्तवा᳓ ऋतु᳓भिः संविदाना᳓ अने᳓न मा त्रिवृ᳓ता पारयन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/02_agniH_sUryashchandramA.md">
-<details open><summary><h6>०२ अग्निः सूर्यश्चन्द्रमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/02_agniH_sUryashchandramA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -255,8 +255,8 @@ May Agni, Sun, and Moon, and Earth, and Waters, Sky, Air, the Quarters and the P
 अ᳓न्नस्य भूमा᳓ पु᳓रुषस्य भूमा᳓ भूमा᳓ पशूनां᳓ त इह᳓ श्रयन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/03_trayaH_poShastrivRti.md">
-<details open><summary><h6>०३ त्रयः पोषस्त्रिवृति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/03_trayaH_poShastrivRti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -375,8 +375,8 @@ In three-threaded Charm rest triple fulness! Let Pushan cover it with milk and b
 इम᳓मिन्द्र सं᳓ सृज वीर्ये᳙णास्मि᳓न्त्रिवृ᳓च्छ्रयतां पोषयिष्णु᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/04_imamAdityA_vasunA.md">
-<details open><summary><h6>०४ इममादित्या वसुना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/04_imamAdityA_vasunA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -468,8 +468,8 @@ Enrich this charm, Adityas, with your treasure; magnify this, when magnified, O 
 वीरु᳓द्भिष्टे अ᳓र्जुनं संविदानं᳓ द᳓क्षं दधातु सुमनस्य᳓मानम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/05_bhUmiShTvA_pAtu.md">
-<details open><summary><h6>०५ भूमिष्ट्वा पातु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/05_bhUmiShTvA_pAtu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -586,8 +586,8 @@ With gold let Earth protect thee, and with iron, accordant, all- sustaining Agni
 अपा᳓मे᳓कं वेध᳓सां रे᳓त आहुस्त᳓त्ते हि᳓रण्यं त्रिवृ᳓दस्त्वा᳓युषे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/06_tredhA_jAtam.md">
-<details open><summary><h6>०६ त्रेधा जातम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/06_tredhA_jAtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -732,8 +732,8 @@ This gold, born threefold at its first production, grew the one thing that Agni 
 त्रेधा᳓मृ᳓तस्य च᳓क्षणं त्री᳓ण्या᳓यूंषि तेऽकरम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/07_tryAyuShaM_jamadagneH.md">
-<details open><summary><h6>०७ त्र्यायुषं जमदग्नेः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/07_tryAyuShaM_jamadagneH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -819,8 +819,8 @@ Three lives of Jamadagni, thrice the vital force of Kasyapa, Three sights of imm
 प्र᳓त्यौहन्मृत्यु᳓ममृ᳓तेन साक᳓मन्तर्द᳓धाना दुरिता᳓नि वि᳓श्वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/08_trayaH_suparNAstrivRtA.md">
-<details open><summary><h6>०८ त्रयः सुपर्णास्त्रिवृता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/08_trayaH_suparNAstrivRtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -939,8 +939,8 @@ When with the three-stringed charm came three strong eagles, sharing the Sacred 
 भू᳓म्या अयस्म᳓यं पातु प्रा᳓गाद्देवपुरा᳓ अय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/09_divastvA_pAtu.md">
-<details open><summary><h6>०९ दिवस्त्वा पातु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/09_divastvA_pAtu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1026,8 +1026,8 @@ The golden guard thee from the sky, the silvern guard thee from the air, The iro
 ता᳓स्त्वं᳓ बि᳓भ्रद्वर्चस्व्यु᳓त्तरो द्विषतां᳓ भव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/10_imAstisro_devapurAstAstvA.md">
-<details open><summary><h6>१० इमास्तिस्रो देवपुरास्तास्त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/10_imAstisro_devapurAstAstvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1141,8 +1141,8 @@ May these three castles of the Gods keep thee secure on every side. Endowed with
 त᳓स्मै न᳓मो द᳓श प्रा᳓चीः कृणोम्य᳓नु मन्यतां त्रिवृ᳓दाब᳓धे मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/11_puraM_devAnAmamRtam.md">
-<details open><summary><h6>११ पुरं देवानाममृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/11_puraM_devAnAmamRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1266,8 +1266,8 @@ The God who first bound on in the beginning the deities' im- mortal golden castl
 अ᳓हर्जातस्य य᳓न्ना᳓म ते᳓न त्वा᳓ति चृतामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/12_A_tvA.md">
-<details open><summary><h6>१२ आ त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/12_A_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1381,8 +1381,8 @@ Aryaman be thy binder-on, and Pushan and Brihaspati: Whatever name the brood of 
 संवत्सर᳓स्य ते᳓जसा ते᳓न सं᳓हनु कृण्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/13_RtubhiShTvArtavairAyuShe_varchase.md">
-<details open><summary><h6>१३ ऋतुभिष्ट्वार्तवैरायुषे वर्चसे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/13_RtubhiShTvArtavairAyuShe_varchase.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1478,8 +1478,8 @@ With Seasons and with Lengths of Time, for vigour and exten- ded life, With all 
 भिन्द᳓न्त्सप᳓त्नान᳓धरांश्च कृण्व᳓दा᳓ मा रोह महते᳓ सौ᳓भगाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/14_ghRtAdulluptaM_madhunA.md">
-<details open><summary><h6>१४ घृतादुल्लुप्तं मधुना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/14_ghRtAdulluptaM_madhunA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

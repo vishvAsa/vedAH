@@ -2,8 +2,8 @@
 title = "०२२ ज्योतिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/022_jyotiH/_index.md">
-<details open><summary><h2>०२२ ज्योतिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/022_jyotiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 22 (23). To the sun (?).
@@ -44,8 +44,8 @@ To Savitar, or Yama invested with Savitar's attributes
 अयं᳓ सह᳓स्रमा᳓ नो दृशे᳓ कवीनां᳓ मति᳓र्ज्यो᳓तिर्वि᳓धर्मणि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/022_jyotiH/01_ayaM_sahasramA.md">
-<details open><summary><h6>०१ अयं सहस्रमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/022_jyotiH/01_ayaM_sahasramA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -128,8 +128,8 @@ Unto a thousand sages he hath given sight: thought, light is he in ranging all.
 अरेप᳓सः स᳓चेतसः स्व᳓सरे मन्युम᳓त्तमाश्चिते᳓ गोः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/022_jyotiH/02_bradhnaH_samIchIruShasaH.md">
-<details open><summary><h6>०२ ब्रध्नः समीचीरुषसः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/022_jyotiH/02_bradhnaH_samIchIruShasaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

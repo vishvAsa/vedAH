@@ -2,8 +2,8 @@
 title = "०१९ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/_index.md">
-<details open><summary><h2>०१९ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 19. Against enemies: to Agni (fire).
@@ -44,8 +44,8 @@ A prayer to Agni for aid against an enemy
 अ᳓ग्ने य᳓त्ते त᳓पस्ते᳓न तं᳓ प्र᳓ति तप यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/01_agne_yatte.md">
-<details open><summary><h6>०१ अग्ने यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/01_agne_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -184,8 +184,8 @@ O Agni, with whatever brilliance you have, sharpen against him who hates us and 
 अ᳓ग्ने य᳓त्ते ह᳓रस्ते᳓न तं᳓ प्र᳓ति हर यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/02_agne_yatte.md">
-<details open><summary><h6>०२ अग्ने यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/02_agne_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -268,8 +268,8 @@ Flame thou, O Agni, with that flame of thine against the man who hates us, whom 
 अ᳓ग्ने य᳓त्तेऽर्चि᳓स्ते᳓न तं᳓ प्र᳓त्यर्च यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/03_agne_yatte-rchistena.md">
-<details open><summary><h6>०३ अग्ने यत्तेऽर्चिस्तेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/03_agne_yatte-rchistena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -349,8 +349,8 @@ Shine out, O Agni, with that sheen of thine against the man who hates us, whom w
 अ᳓ग्ने य᳓त्ते शोचि᳓स्ते᳓न तं᳓ प्र᳓ति शोच यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/04_agne_yatte.md">
-<details open><summary><h6>०४ अग्ने यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/04_agne_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -430,8 +430,8 @@ Blaze thou, O Agni, with that blaze of thine against the man who hates us, whom 
 अ᳓ग्ने य᳓त्ते ते᳓जस्ते᳓न त᳓मतेज᳓सं कृणु यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/05_agne_yatte.md">
-<details open><summary><h6>०५ अग्ने यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/05_agne_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

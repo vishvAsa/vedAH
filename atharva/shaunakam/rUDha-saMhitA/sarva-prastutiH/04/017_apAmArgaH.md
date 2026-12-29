@@ -2,8 +2,8 @@
 title = "०१७ अपामार्गः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/_index.md">
-<details open><summary><h2>०१७ अपामार्गः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 17. Against various evils: with a plant.
@@ -45,8 +45,8 @@ A charm to secure freedom from various evils
 चक्रे᳓ सह᳓स्रवीर्यं स᳓र्वस्मा ओषधे त्वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/01_IshANAM_tvA.md">
-<details open><summary><h6>०१ ईशाणां त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/01_IshANAM_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -133,8 +133,8 @@ We seize and hold thee, Conquering One! the queen of medi- cines that heal. O Pl
 स᳓र्वाः स᳓मह्व्यो᳓षधीरितो᳓ नः पारयादि᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/02_satyajitaM_shapathayAvanIm.md">
-<details open><summary><h6>०२ सत्यजितं शपथयावनीम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/02_satyajitaM_shapathayAvanIm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -252,8 +252,8 @@ Still conquering, banishing the curse, mighty, with thy reverted. bloom. Thee an
 या᳓ र᳓सस्य ह᳓रणाय जात᳓मारेभे᳓ तोक᳓मत्तु सा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/03_yA_shashApa.md">
-<details open><summary><h6>०३ या शशाप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/03_yA_shashApa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -345,8 +345,8 @@ She who hath cursed us with a curse, or hath conceived a murderous sin, Or seize
 आमे᳓ मांसे᳓ कृत्यां᳓ यां᳓ चक्रु᳓स्त᳓या कृत्याकृ᳓तो जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/04_yAM_te.md">
-<details open><summary><h6>०४ यां ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/04_yAM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -481,8 +481,8 @@ What magic they have wrought for thee in dish unbaked or burnt dark-red, What th
 दुर्णा᳓म्नीः स᳓र्वा दुर्वा᳓चस्ता᳓ अस्म᳓न्नाशयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/05_dauShvapnyaM_daurjIvityam.md">
-<details open><summary><h6>०५ दौष्वप्न्यं दौर्जीवित्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/05_dauShvapnyaM_daurjIvityam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -569,8 +569,8 @@ Ill dream and wretchedness of life, Rakshasa, monster, stingy hags, All the she-
 अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द᳓प मृज्महे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/06_xudhAmAraM_tRShNAmAramagotAmanapatyatAm.md">
-<details open><summary><h6>०६ क्षुधामारं तृष्णामारमगोतामनपत्यताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/06_xudhAmAraM_tRShNAmAramagotAmanapatyatAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -661,8 +661,8 @@ Death caused by famine, caused by thirst, failure of children,. loss of kine, Wi
 अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द᳓प मृज्महे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/07_tRShNAmAraM_xudhAmAram.md">
-<details open><summary><h6>०७ तृष्णामारं क्षुधामारम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/07_tRShNAmAraM_xudhAmAram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -742,8 +742,8 @@ Death caused by thirst, death caused by stress of hunger, loss at play with dice
 ते᳓न ते मृज्म आ᳓स्थितम᳓थ त्व᳓मगद᳓श्चर ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/08_apAmArga_oShadhInAm.md">
-<details open><summary><h6>०८ अपामार्ग ओषधीनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/08_apAmArga_oShadhInAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

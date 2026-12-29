@@ -2,8 +2,8 @@
 title = "०५३ दीर्घायुः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/_index.md">
-<details open><summary><h2>०५३ दीर्घायुः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 53 (55). For some one's health and long life.
@@ -45,8 +45,8 @@ A charm to recover a sick man at the point of death
 प्र᳓त्यौहतामश्वि᳓ना मृत्यु᳓मस्म᳓द्देवा᳓नामग्ने भिष᳓जा श᳓चीभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/01_amutrabhUyAdadhi_yadyamasya.md">
-<details open><summary><h6>०१ अमुत्रभूयादधि यद्यमस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/01_amutrabhUyAdadhi_yadyamasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -360,8 +360,8 @@ may the two Aśvins, the physicians of the gods, push back death from him by the
 शतं᳓ जीव शर᳓दो व᳓र्धमानोऽग्नि᳓ष्टे गोपा᳓ अधिपा᳓ व᳓सिष्ठः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/02_saM_krAmatam.md">
-<details open><summary><h6>०२ सं क्रामतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/02_saM_krAmatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -454,8 +454,8 @@ Move both together; do not leave the body. Let both the breathings stay for thee
 अग्नि᳓ष्ट᳓दा᳓हार्नि᳓रृतेरुप᳓स्थात्त᳓दात्म᳓नि पु᳓नरा᳓ वेशयामि ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/03_Ayuryatte_atihitam.md">
-<details open><summary><h6>०३ आयुर्यत्ते अतिहितम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/03_Ayuryatte_atihitam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -552,8 +552,8 @@ Return, thy life now vanished into distance! Return, the breath thou drawest and
 सप्तर्षि᳓भ्य एनं प᳓रि ददामि ते᳓ एनं स्वस्ति᳓ जर᳓से वहन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/04_memaM_prANo.md">
-<details open><summary><h6>०४ मेमं प्राणो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/04_memaM_prANo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -654,8 +654,8 @@ Let not the vital breath he draws forsake him, let not his expiration part and l
 अयं᳓ जरिम्णः᳓ शेवधि᳓र᳓रिष्ट इह᳓ वर्धताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/05_pra_viShatam.md">
-<details open><summary><h6>०५ प्र विषतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/05_pra_viShatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -735,8 +735,8 @@ Enter him, both ye breaths, like two draught-oxen entering their stall. Let him,
 आ᳓युर्नो विश्व᳓तो दधदय᳓मग्नि᳓र्व᳓रेण्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/06_A_te.md">
-<details open><summary><h6>०६ आ ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/06_A_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -823,8 +823,8 @@ I send thee back thy vital breath; I drive Consumption far from thee, May Agni h
 देवं᳓ देवत्रा᳓ सू᳓र्यम᳓गन्म ज्यो᳓तिरुत्तम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/07_udvayaM_tamasaspari.md">
-<details open><summary><h6>०७ उद्वयं तमसस्परि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/07_udvayaM_tamasaspari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०३८ वर्चस्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/_index.md">
-<details open><summary><h2>०३८ वर्चस्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 38. For brilliance.
@@ -45,8 +45,8 @@ A prayer for surpassing strength and energy
 इ᳓न्द्रं या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/01_siMhe_vyAghra.md">
-<details open><summary><h6>०१ सिंहे व्याघ्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/01_siMhe_vyAghra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -235,8 +235,8 @@ You are a ruler.
 इ᳓न्द्रं या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/02_yA_hastini.md">
-<details open><summary><h6>०२ या हस्तिनि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/02_yA_hastini.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -336,8 +336,8 @@ All energy of elephant and panther, all energy of gold, men, kine, and waters, A
 इ᳓न्द्रं या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/03_rathe_axeShvRShabhasya.md">
-<details open><summary><h6>०३ रथे अक्षेष्वृषभस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/03_rathe_axeShvRShabhasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -527,8 +527,8 @@ the fortunate goddess who brought forth Indra, she has come here, harmonizing wi
 इ᳓न्द्रं या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/04_rAjanye_dundubhAvAyatAyAmashvasya.md">
-<details open><summary><h6>०४ राजन्ये दुन्दुभावायतायामश्वस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/04_rAjanye_dundubhAvAyatAyAmashvasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

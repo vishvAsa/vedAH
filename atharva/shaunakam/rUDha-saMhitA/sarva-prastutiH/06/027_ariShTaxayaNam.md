@@ -2,8 +2,8 @@
 title = "०२७ अरिष्टक्षयणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/027_ariShTaxayaNam/_index.md">
-<details open><summary><h2>०२७ अरिष्टक्षयणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/027_ariShTaxayaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 27. Against birds of ill omen.
@@ -43,8 +43,8 @@ A charm to avert misfortune foreshown by the coming of a dove
 शं᳓ नो अस्तु द्विप᳓दे शं᳓ च᳓तुष्पदे
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/165/01_devAH_kapota.md">
-<details open><summary><h6>०१ देवाः कपोत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/165/01_devAH_kapota.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कपोपहतौ प्रायश्चित्तं वैश्वदेवं
@@ -473,8 +473,8 @@ The verse lacks two syllables of being a full *jagatī*.
 अग्नि᳓र्हि᳓ वि᳓प्रो जुष᳓तां हवि᳓र्नः प᳓रि हेतिः᳓ पक्षि᳓णी नो वृणक्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/165/02_shivaH_kapota.md">
-<details open><summary><h6>०२ शिवः कपोत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/165/02_shivaH_kapota.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कपोपहतौ प्रायश्चित्तं वैश्वदेवं
@@ -901,8 +901,8 @@ Heilsames Glück wünscht man sich; zum Heile setzt man die rechte Hand in Thät
 शिवो᳓ गो᳓भ्य उत᳓ पु᳓रुषेभ्यो नो अस्तु मा᳓ नो देवा इह᳓ हिंसीत्कपो᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/027_ariShTaxayaNam/03_hetiH_paxiNI.md">
-<details open><summary><h6>०३ हेतिः पक्षिणी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/027_ariShTaxayaNam/03_hetiH_paxiNI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

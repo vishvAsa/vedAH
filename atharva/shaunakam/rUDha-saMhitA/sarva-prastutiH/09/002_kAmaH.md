@@ -2,8 +2,8 @@
 title = "००२ कामः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/_index.md">
-<details open><summary><h2>००२ कामः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. To Kāma: for various blessings.
@@ -47,8 +47,8 @@ A glorification of Kama as God of desire of all that is good
 नीचैः᳓ सप᳓त्नान्म᳓म पादय त्व᳓मभि᳓ष्टुतो महता᳓ वीर्ये᳙ण ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/01_sapatnahanamRShabhaM_ghRtena.md">
-<details open><summary><h6>०१ सपत्नहनमृषभं घृतेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/01_sapatnahanamRShabhaM_ghRtena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -134,8 +134,8 @@ Kama the Bull, slayer of foes, I worship with molten butter, sacrifice, oblation
 त᳓द्दुःष्व᳓प्न्यं प्र᳓ति मुञ्चामि सप᳓त्ने का᳓मं स्तुत्वो᳓दहं᳓ भिदेयम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/02_yanme_manaso.md">
-<details open><summary><h6>०२ यन्मे मनसो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/02_yanme_manaso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -273,8 +273,8 @@ That which is hateful to mine eye and spirit, that harasses and robs me of enjoy
 उग्र᳓ ई᳓शानः प्र᳓ति मुञ्च त᳓स्मिन्यो᳓ अस्म᳓भ्यमंहूरणा᳓ चि᳓कित्सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/03_duHShvapnyaM_kAma.md">
-<details open><summary><h6>०३ दुःष्वप्न्यं काम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/03_duHShvapnyaM_kAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -393,8 +393,8 @@ Kama, do thou, a mighty Lord and Ruler, let loose ill dream, misfortune, want of
 ते᳓षां नुत्ता᳓नामधमा᳓ त᳓मांस्य᳓ग्ने वा᳓स्तूनि नि᳓र्दह त्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/04_nudasva_kAma.md">
-<details open><summary><h6>०४ नुदस्व काम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/04_nudasva_kAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -487,8 +487,8 @@ Drive them away, drive them afar, O Kama; indigence fall on those who are my foe
 त᳓या सप᳓त्नान्प᳓रि वृङ्ग्धि ये᳓ म᳓म प᳓र्येनान्प्राणः᳓ पश᳓वो जी᳓वनं वृणक्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/05_sA_te.md">
-<details open><summary><h6>०५ सा ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/05_sA_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -621,8 +621,8 @@ She, Kama! she is called the Cow, thy daughter, she who is named Vak and Viraj b
 अग्ने᳓र्होत्रे᳓ण प्र᳓ णुदे सप᳓त्नाञ्छम्बी᳓व ना᳓वमुदके᳓षु धी᳓रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/06_kAmasyendrasya_varuNasya.md">
-<details open><summary><h6>०६ कामस्येन्द्रस्य वरुणस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/06_kAmasyendrasya_varuNasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -743,8 +743,8 @@ By Kama's might, King Varuna's and Indra's, by Vishnu's strength, and Savitar's 
 वि᳓श्वे देवा᳓ म᳓म नाथं᳓ भवन्तु स᳓र्वे देवा᳓ ह᳓वमा᳓ यन्तु म इम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/07_adhyaxo_vAjI.md">
-<details open><summary><h6>०७ अध्यक्षो वाजी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/07_adhyaxo_vAjI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -844,8 +844,8 @@ May Kama, mighty one, my potent warder, give me full free- dom from mine adversa
 कृण्व᳓न्तो म᳓ह्यमसपत्न᳓मेव᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/08_idamAjyaM_ghRtavajjuShANAH.md">
-<details open><summary><h6>०८ इदमाज्यं घृतवज्जुषाणाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/08_idamAjyaM_ghRtavajjuShANAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -951,8 +951,8 @@ Accepting this oblation rich with fatness, be joyful here, ye Gods whose chief i
 ते᳓षां पन्ना᳓नामधमा᳓ त᳓मांस्य᳓ग्ने वा᳓स्तून्यनुनि᳓र्दह त्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/09_indrAgnI_kAma.md">
-<details open><summary><h6>०९ इन्द्राग्नी काम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/09_indrAgnI_kAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1076,8 +1076,8 @@ Ye, Indra, Agni, Kama! come together and cast mine adver- saries down beneath me
 नि᳓रिन्द्रिया अरसाः᳓ सन्तु स᳓र्वे मा᳓ ते᳓ जीविषुः कतम᳓च्चना᳓हः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/10_jahi_tvam.md">
-<details open><summary><h6>१० जहि त्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/10_jahi_tvam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1170,8 +1170,8 @@ Slay those who are mine enemies, O Kama: headlong to depth of blinding darkness 
 म᳓ह्यं नमन्तां प्रदि᳓शश्च᳓तस्रो म᳓ह्यं ष᳓डुर्वी᳓र्घृत᳓मा᳓ वहन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/11_avadhItkAmo_mama.md">
-<details open><summary><h6>११ अवधीत्कामो मम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/11_avadhItkAmo_mama.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1263,8 +1263,8 @@ Kama hath slain those who were mine opponents, and given me ample room to grow a
 न᳓ सा᳓यकप्रणुत्तानां पु᳓नरस्ति निव᳓र्तनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/12_tedharAnchaH_pra.md">
-<details open><summary><h6>१२ तेधराञ्चः प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/12_tedharAnchaH_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1372,8 +1372,8 @@ Let them drift downward like a boat torn from the rope that held it fast. There 
 यवया᳓वानो देवा᳓ यवयन्त्वेनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/13_agniryava_indro.md">
-<details open><summary><h6>१३ अग्निर्यव इन्द्रो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/13_agniryava_indro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1458,8 +1458,8 @@ Agni averts, Indra averts, and Soma: may the averting Gods avert this foeman.
 उत᳓ पृथिव्या᳓म᳓व स्यन्ति विद्यु᳓त उग्रो᳓ वो देवः᳓ प्र᳓ मृणत्सप᳓त्नान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/14_asarvavIrashcharatu_praNutto.md">
-<details open><summary><h6>१४ असर्ववीरश्चरतु प्रणुत्तो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/14_asarvavIrashcharatu_praNutto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1583,8 +1583,8 @@ To be avoided by his friends, detested, repelled, with few men round him, let hi
 उद्य᳓न्नादित्यो᳓ द्र᳓विणेन ते᳓जसा नीचैः᳓ सप᳓त्नान्नुदतां मे स᳓हस्वान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/15_chyutA_cheyam.md">
-<details open><summary><h6>१५ च्युता चेयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/15_chyutA_cheyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1711,8 +1711,8 @@ This potent lightning nourishes things shaken, and things un- shaken yet, and al
 ते᳓न सप᳓त्नान्प᳓रि वृङ्ग्धि ये᳓ म᳓म प᳓र्येनान्प्राणः᳓ पश᳓वो जी᳓वनं वृणक्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/16_yatte_kAma.md">
-<details open><summary><h6>१६ यत्ते काम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/16_yatte_kAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1848,8 +1848,8 @@ Thy firm and triply-barred protection, Kama! thy spell, made weapon-proof extend
 ते᳓न त्वं᳓ काम म᳓म ये᳓ सप᳓त्नास्ता᳓नस्मा᳓ल्लोका᳓त्प्र᳓ णुदस्व दूर᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/17_yena_devA.md">
-<details open><summary><h6>१७ येन देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/17_yena_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 येन॑ दे॒वा असु॑रा॒न् प्राणु॑दन्त॒ येनेन्द्रो॒ दस्यू॑नध॒मं तमो॑ नि॒नाय॑ ।  
@@ -1974,8 +1974,8 @@ Far from the world wherein we live, O Kama, drive thou my foemen with that selfs
 त᳓था त्वं᳓ काम म᳓म ये᳓ सप᳓त्नास्ता᳓नस्मा᳓ल्लोका᳓त्प्र᳓ णुदस्व दूर᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/18_yathA_devA.md">
-<details open><summary><h6>१८ यथा देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/18_yathA_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2068,8 +2068,8 @@ As Gods repelled the Asuras, and Indra down to the lowest darkness drove the dem
 त᳓तस्त्व᳓मसि ज्या᳓यान्विश्व᳓हा महां᳓स्त᳓स्मै ते काम न᳓म इ᳓त्कृणोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/19_kAmo_jajne.md">
-<details open><summary><h6>१९ कामो जज्ञे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/19_kAmo_jajne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2203,8 +2203,8 @@ First before all sprang Kama into being. Gods, Fathers, mortal men have never ma
 त᳓तस्त्व᳓मसि ज्या᳓यान्विश्व᳓हा महां᳓स्त᳓स्मै ते काम न᳓म इ᳓त्कृणोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/20_yAvatI_dyAvApRthivI.md">
-<details open><summary><h6>२० यावती द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/20_yAvatI_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2295,8 +2295,8 @@ Wide as the space which heaven and earth encompass, far as the flow of waters, f
 त᳓तस्त्व᳓मसि ज्या᳓यान्विश्व᳓हा महां᳓स्त᳓स्मै ते काम न᳓म इ᳓त्कृणोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/21_yAvatIrdishaH_pradisho.md">
-<details open><summary><h6>२१ यावतीर्दिशः प्रदिशो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/21_yAvatIrdishaH_pradisho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2386,8 +2386,8 @@ Vast as the quarters of the sky and regions that lie between them spread in all 
 त᳓तस्त्व᳓मसि ज्या᳓यान्विश्व᳓हा महां᳓स्त᳓स्मै ते काम न᳓म इ᳓त्कृणोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/22_yAvatIrbhRngA_jatvaH.md">
-<details open><summary><h6>२२ यावतीर्भृङ्गा जत्वः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/22_yAvatIrbhRngA_jatvaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2511,8 +2511,8 @@ Many as are the bees, and bats, and reptiles, and female serpents of the trees, 
 त᳓तस्त्व᳓मसि ज्या᳓यान्विश्व᳓हा महां᳓स्त᳓स्मै ते काम न᳓म इ᳓त्कृणोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/23_jyAyAnnimiShatosi_tiShThato.md">
-<details open><summary><h6>२३ ज्यायान्निमिषतोसि तिष्ठतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/23_jyAyAnnimiShatosi_tiShThato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2601,8 +2601,8 @@ Stronger art thou than aught that stands or twinkles, stronger art thou than oce
 त᳓तस्त्व᳓मसि ज्या᳓यान्विश्व᳓हा महां᳓स्त᳓स्मै ते काम न᳓म इ᳓त्कृणोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/24_na_vai.md">
-<details open><summary><h6>२४ न वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/24_na_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2736,8 +2736,8 @@ Not even Vata is the peer of Kama, not Agni, Chandramas the Moon, nor Surya. Str
 ता᳓भिष्ट्व᳓मस्माँ᳓ अभिसं᳓विशस्वान्य᳓त्र पापी᳓र᳓प वेशया धि᳓यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/25_yAste_shivAstanvaH.md">
-<details open><summary><h6>२५ यास्ते शिवास्तन्वः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/25_yAste_shivAstanvaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

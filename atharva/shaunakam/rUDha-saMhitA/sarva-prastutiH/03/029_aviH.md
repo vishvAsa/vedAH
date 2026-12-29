@@ -2,8 +2,8 @@
 title = "०२९ अविः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/_index.md">
-<details open><summary><h2>०२९ अविः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 29. With the offering of a white-footed sheep.
@@ -41,8 +41,8 @@ On the means to obtain immunity from taxation in the next world
 अ᳓विस्त᳓स्मात्प्र᳓ मुञ्चति दत्तः᳓ शितिपा᳓त्स्वधा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/01_yadrAjAno_vibhajanta.md">
-<details open><summary><h6>०१ यद्राजानो विभजन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/01_yadrAjAno_vibhajanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ When yonder kings who sit beside Yama divide among them- selves the sixteenth pa
 आकूतिप्रो᳓ऽविर्दत्तः᳓ शितिपा᳓न्नो᳓प दस्यति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/02_sarvAnkAmAnpUrayatyAbhavanprabhavanbhavan.md">
-<details open><summary><h6>०२ सर्वान्कामान्पूरयत्याभवन्प्रभवन्भवन् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/02_sarvAnkAmAnpUrayatyAbhavanprabhavanbhavan.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -225,8 +225,8 @@ He satisfies each hope and want, prevailing, present and pre- pared. The wish-fu
 स᳓ ना᳓कमभ्या᳓रोहति य᳓त्र शुल्को᳓ न᳓ क्रिय᳓ते अबले᳓न ब᳓लीयसे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/03_yo_dadAti.md">
-<details open><summary><h6>०३ यो ददाति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/03_yo_dadAti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -312,8 +312,8 @@ He who bestows a white-hooved ram, adequate to the place he holds. Ascends to th
 प्रदातो᳓प जीवति पितॄणां᳓ लोके᳓ऽक्षितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/04_panchApUpaM_shitipAdamavim.md">
-<details open><summary><h6>०४ पञ्चापूपं शितिपादमविम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/04_panchApUpaM_shitipAdamavim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -396,8 +396,8 @@ He who bestows a white-hooved ram, adequate to the place he holds. Offered with 
 प्रदातो᳓प जीवति सूर्यामास᳓योर᳓क्षितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/05_panchApUpaM_shitipAdamavim.md">
-<details open><summary><h6>०५ पञ्चापूपं शितिपादमविम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/05_panchApUpaM_shitipAdamavim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -478,8 +478,8 @@ He who bestows a white-hooved ram, adequate to the place he holds, Offered with 
 देवौ᳓ सवासि᳓नाविव शितिपा᳓न्नो᳓प दस्यति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/06_ireva_nopa.md">
-<details open><summary><h6>०६ इरेव नोप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/06_ireva_nopa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -569,8 +569,8 @@ Like a refreshing draught, like sea, the mighty flood, he faileth not. Like the 
 का᳓मेन त्वा प्र᳓ति गृह्णामि का᳓मैत᳓त्ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/07_ka_idam.md">
-<details open><summary><h6>०७ क इदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/07_ka_idam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -684,8 +684,8 @@ Whose gift was this, and given to whom? Kama to Kama gave the gift. Kama is give
 मा᳓हं᳓ प्राणे᳓न मा᳓त्म᳓ना मा᳓ प्रज᳓या प्रतिगृ᳓ह्य वि᳓ राधिषि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/08_bhUmiShTvA_prati.md">
-<details open><summary><h6>०८ भूमिष्ट्वा प्रति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/08_bhUmiShTvA_prati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 भूमि॑ष्ट्वा॒ प्रति॑ गृह्णात्व॒न्तरि॑क्षमि॒दं म॒हत्।  

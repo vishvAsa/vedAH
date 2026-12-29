@@ -2,8 +2,8 @@
 title = "०१८ अलक्ष्मीनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/_index.md">
-<details open><summary><h2>०१८ अलक्ष्मीनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 18. Against unlucky marks.
@@ -45,8 +45,8 @@ A charm to avert evil spirits of misfortune and to secure prosperity
 अ᳓थ या᳓ भद्रा᳓ ता᳓नि नः प्रजा᳓या अ᳓रातिं नयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/01_nirlaxmyaM_lalAmyaM1.md">
-<details open><summary><h6>०१ निर्लक्ष्म्यं ललाम्यं१ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/01_nirlaxmyaM_lalAmyaM1.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -139,8 +139,8 @@ We drive away the Spotted Hag, Misfortune, and Malignity: All blessings to our c
 नि᳓रस्म᳓भ्यम᳓नुमती र᳓राणा प्रे᳓मां᳓ देवा᳓ असाविषुः सौ᳓भगाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/02_niraraNiM_savitA.md">
-<details open><summary><h6>०२ निररणिं सविता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/02_niraraNiM_savitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -240,8 +240,8 @@ Let Savitar, Mitra, Varuna, and Aryaman drive away Stinginess from both the hand
 स᳓र्वं त᳓द्वाचा᳓प हन्मो वयं᳓ देव᳓स्त्वा सविता᳓ सूदयतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/03_yatta_Atmani.md">
-<details open><summary><h6>०३ यत्त आत्मनि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/03_yatta_Atmani.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -336,8 +336,8 @@ Each fearful sign upon thy body, in thyself, each inauspicious mark seen in thy 
 विलीढ्यं᳙ ललाम्यं᳙ ता᳓ अस्म᳓न्नाशयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/04_rishyapadIM_vRShadatIm.md">
-<details open><summary><h6>०४ रिश्यपदीं वृषदतीम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/04_rishyapadIM_vRShadatIm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

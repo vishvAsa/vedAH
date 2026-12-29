@@ -2,8 +2,8 @@
 title = "०३१ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/031_shatrunAshanam/_index.md">
-<details open><summary><h2>०३१ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/031_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 31 (32). To Indra: for aid.
@@ -45,8 +45,8 @@ A prayer for the overthrow of enemies
 यो᳓ नो द्वे᳓ष्ट्य᳓धरः स᳓स्पदीष्ट य᳓मु द्विष्म᳓स्त᳓मु प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/053/21_indrotibhirbahulAbhirno_adya.md">
-<details open><summary><h6>०१ इन्द्रोतिभिर्बहुलाभिर्नो अद्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/053/21_indrotibhirbahulAbhirno_adya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः (अभिशापः)

@@ -2,8 +2,8 @@
 title = "००४ शत्रुदमनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/004_shatrudamanam/_index.md">
-<details open><summary><h2>००४ शत्रुदमनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/004_shatrudamanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 4. Against sorcerers and demons: to Indra and Soma.
@@ -48,8 +48,8 @@ Imprecations on demons
 प᳓रा शृणीतमचि᳓तो न्यो᳙षतं हतं᳓ नुदे᳓थां नि᳓ शिशीतमत्त्रि᳓णः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/01_indrAsomA_tapataM.md">
-<details open><summary><h6>०१ इन्द्रासोमा तपतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/01_indrAsomA_tapataM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -487,8 +487,8 @@ Verbrennt, versenkt, o Indra-Soma, das Gespenst, o Stiere stürzt, die sich des 
 ब्रह्मद्वि᳓षे क्रव्या᳓दे घोर᳓चक्षसे द्वे᳓षो धत्तमनवायं᳓ किमीदिने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/02_indrAsomA_samaghashaMsamabhya1ghaM.md">
-<details open><summary><h6>०२ इन्द्रासोमा समघशंसमभ्यघम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/02_indrAsomA_samaghashaMsamabhya1ghaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -911,8 +911,8 @@ Den Bösewicht verbrühe selbst des Frevels Glut o Indra-Soma, wie der Topf, der
 य᳓तो नै᳓षां पु᳓नरे᳓कश्चनो᳓द᳓यत्त᳓द्वामस्तु स᳓हसे मन्युम᳓च्छ᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/03_indrAsomA_duShkRto.md">
-<details open><summary><h6>०३ इन्द्रासोमा दुष्कृतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/03_indrAsomA_duShkRto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -1373,8 +1373,8 @@ Die Uebelthäter, Indra-Soma, stürzt hinab in Finsterniss und in des tiefsten B
 उ᳓त्तक्षतं स्वर्यं᳙ प᳓र्वतेभ्यो ये᳓न र᳓क्षो वावृधानं᳓ निजू᳓र्वथः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/04_indrAsomA_vartayataM.md">
-<details open><summary><h6>०४ इन्द्रासोमा वर्तयतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/04_indrAsomA_vartayataM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -1777,8 +1777,8 @@ Vom Himmel schleudert, Indra-Soma, eur Geschoss, das von der Erde tilge den, der
 त᳓पुर्वधेभिरज᳓रेभिरत्त्रि᳓णो नि᳓ प᳓र्शाने विध्यतं य᳓न्तु निस्वर᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/05_indrAsomA_vartayataM.md">
-<details open><summary><h6>०५ इन्द्रासोमा वर्तयतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/05_indrAsomA_vartayataM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -2163,8 +2163,8 @@ Vom Himmel, Indra-Soma, schleudert nun herab die gluterhitzten Steingeschosse be
 यां᳓ वां हो᳓त्रां परिहिनो᳓मि मेध᳓येमा᳓ ब्र᳓ह्माणि नृप᳓ती इव जिन्वतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/06_indrAsomA_pari.md">
-<details open><summary><h6>०६ इन्द्रासोमा परि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/06_indrAsomA_pari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -2621,8 +2621,8 @@ Euch, Indra-Soma, möge dies Gebet umfahn, wie rings des Leibes Gurt ein Rossepa
 इ᳓न्द्रासोमा दुष्कृ᳓ते मा᳓ सुगं᳓ भूद्यो᳓ मा कदा᳓ चिदभिदा᳓सति द्रुहुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/07_prati_smarethAM.md">
-<details open><summary><h6>०७ प्रति स्मरेथाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/07_prati_smarethAM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -2999,8 +2999,8 @@ Gedenkt an uns auf euren schnellen Gängen doch, die bösen Geister, die Zerbrec
 आ᳓प इव काशिना सं᳓गृ᳓भी᳓ता अ᳓सन्नस्त्वा᳓सत इन्द्र वक्ता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/08_yo_mA.md">
-<details open><summary><h6>०८ यो मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/08_yo_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -3380,8 +3380,8 @@ Wer mich, wenn ich nichts arges denkend wandre, mit lügenhaften Zornesworten an
 आ᳓ वा दधातु नि᳓रृतेर् उप᳓स्थे
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/09_ye_pAkashaMsaM.md">
-<details open><summary><h6>०९ ये पाकशंसम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/09_ye_pAkashaMsaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमः
@@ -3787,8 +3787,8 @@ Wer den, der arglos redet, tückisch anfällt, den glücklichen beschädiget mit
 रिपु᳓ स्तेन᳓ स्तेयकृ᳓द्दभ्र᳓मेतु नि᳓ ष᳓ हीयतां तन्वा᳙ त᳓ना च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/10_yo_no.md">
-<details open><summary><h6>१० यो नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/10_yo_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -4245,8 +4245,8 @@ Wer uns die Kraft des Trunks verdirbt, o Agni, der Ross und Rinder und der eigne
 प्र᳓ति शुष्यतु य᳓शो अस्य देवा यो᳓ मा दि᳓वा दि᳓प्सति य᳓श्च न᳓क्तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/11_paraH_so.md">
-<details open><summary><h6>११ परः सो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/11_paraH_so.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - देवाः
@@ -4714,8 +4714,8 @@ Verkümmern mög' er an sich selbst, an Kindern, tief lieg' er unter den drei Er
 त᳓स्योर्य᳓त्सत्यं᳓ यतर᳓दृ᳓जीयस्त᳓दि᳓त्सो᳓मोऽवति ह᳓न्त्या᳓सत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/12_suvijnAnaM_chikituShe.md">
-<details open><summary><h6>१२ सुविज्ञानं चिकितुषे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/12_suvijnAnaM_chikituShe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमः
@@ -5163,8 +5163,8 @@ Der weise Mann weiss klar zu unterscheiden, wenn wahre Red' und Lüge sich bekä
 ह᳓न्ति र᳓क्षो ह᳓न्त्या᳓सद्व᳓दन्तमुभा᳓वि᳓न्द्रस्य प्र᳓सितौ शयाते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/13_na_vA.md">
-<details open><summary><h6>१३ न वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/13_na_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमः
@@ -5548,8 +5548,8 @@ Nicht wahrlich liebt den falschen Heuchler Soma, noch den, der Herrschaft trüge
 कि᳓मस्म᳓भ्यं जातवेदो हृणीषे द्रोघवा᳓चस्ते निरृथं᳓ सचन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/14_yadi_vAhamanRtadeva.md">
-<details open><summary><h6>१४ यदि वाहमनृतदेवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/14_yadi_vAhamanRtadeva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -5964,8 +5964,8 @@ Wenn, Agni, ich ein falscher Spieler wäre, wenn heuchlerisch die Götter ich ve
 अ᳓धा स᳓ वीरै᳓र्दश᳓भिर्वि᳓ यूया यो᳓ मा मो᳓घं या᳓तुधाने᳓त्या᳓ह ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/15_adyA_murIya.md">
-<details open><summary><h6>१५ अद्या मुरीय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/15_adyA_murIya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -6411,8 +6411,8 @@ Heut will ich sterben, wenn ich Zauber übte, und wenn ich quälte eines Mensche
 इ᳓न्द्रस्तं᳓ हन्तु महता᳓ वधे᳓न वि᳓श्वस्य जन्तो᳓रधम᳓स्पदीष्ट ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/16_yo_mAyAtuM.md">
-<details open><summary><h6>१६ यो मायातुम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/16_yo_mAyAtuM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -6873,8 +6873,8 @@ Der mir dem reinen »Zaubrer bist du« sagte, der selbst ein Unhold »heilig bin
 वव्र᳓मनन्त᳓म᳓व सा᳓ पदीष्ट ग्रा᳓वाणो घ्नन्तु रक्ष᳓स उपब्दैः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/17_pra_yA.md">
-<details open><summary><h6>१७ प्र या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/17_pra_yA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ग्रावाणः
@@ -7294,8 +7294,8 @@ Die gleich der Eule in der Nacht einherschleicht, mit trügerischem Sinn den Lei
 व᳓यो ये᳓ भूत्वा᳓ पत᳓यन्ति नक्त᳓भिर्ये᳓ वा रि᳓पो दधिरे᳓ देवे᳓ अध्वरे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/18_vi_tiShThadhvaM.md">
-<details open><summary><h6>१८ वि तिष्ठध्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/18_vi_tiShThadhvaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मरुतः
@@ -7713,8 +7713,8 @@ Vertheilet euch, o Maruts, in den Häusern; sucht auf, ergreift, zermalmt die b�
 प्राक्तो᳓ अपाक्तो᳓ अधरा᳓दुदक्तो᳙भि᳓ जहि रक्ष᳓सः प᳓र्वतेन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/19_pra_vartaya.md">
-<details open><summary><h6>१९ प्र वर्तय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/19_pra_vartaya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -8110,8 +8110,8 @@ Vom Himmel schleudre deinen Pfeil, o Indra, den Soma schärfte, schärf ihn neu,
 शि᳓शीते शक्रः᳓ पि᳓शुनेभ्यो वधं᳓ नूनं᳓ सृजदश᳓निं यातुम᳓द्भ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/20_eta_u.md">
-<details open><summary><h6>२० एत उ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/20_eta_u.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -8468,8 +8468,8 @@ Es rennen dort die hundegleichen Geister, zu schäd'gen Indra, ihn, den niemand 
 अभी᳓दु शक्रः᳓ परशु᳓र्य᳓था व᳓नं पा᳓त्रेव भिन्द᳓न्त्सत᳓ एतु रक्ष᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/21_indro_yAtUnAmabhavatparAsharo.md">
-<details open><summary><h6>२१ इन्द्रो यातूनामभवत्पराशरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/21_indro_yAtUnAmabhavatparAsharo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -8892,8 +8892,8 @@ Indra war der Vernichter der Zaubergeister und der Opferstörer, die sich wider 
 सुपर्ण᳓यातुमुत᳓ गृ᳓ध्रयातुं दृष᳓देव प्र᳓ मृण र᳓क्ष इन्द्र ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/22_ulUkayAtuM_shushulUkayAtuM.md">
-<details open><summary><h6>२२ उलूकयातुं शुशुलूकयातुम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/22_ulUkayAtuM_shushulUkayAtuM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -9283,8 +9283,8 @@ Den Käuzchengeist, den Uhugeist vernichte, den Hundegeist, den Kukuksgeist ersc
 पृथिवी᳓ नः पा᳓र्थिवात्पात्वं᳓हसोऽन्त᳓रिक्षं दिव्या᳓त्पात्वस्मा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/23_mA_no.md">
-<details open><summary><h6>२३ मा नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/23_mA_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वसिष्ठः;पृथिव्यन्तरिक्षे
@@ -9717,8 +9717,8 @@ Nicht möge uns der Zaubrer Wuth erreichen, fort jag' er die gepaarten Frevelgei
 मा᳓ ते᳓ दृशन्त् सू᳓र्यम् उच्च᳓रन्तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/24_indra_jahi.md">
-<details open><summary><h6>२४ इन्द्र जहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/24_indra_jahi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -10112,8 +10112,8 @@ Den männlichen Bezaubrer tödt, o Indra, das Weib auch, das mit Zauberei sich b
 र᳓क्षोभ्यो वध᳓मस्यतमश᳓निं यातुम᳓द्भ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/25_prati_chaxva.md">
-<details open><summary><h6>२५ प्रति चक्ष्व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/25_prati_chaxva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ

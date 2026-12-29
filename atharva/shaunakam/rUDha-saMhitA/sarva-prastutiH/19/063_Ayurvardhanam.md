@@ -2,8 +2,8 @@
 title = "०६३ आयुर्वर्धनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/063_Ayurvardhanam/_index.md">
-<details open><summary><h2>०६३ आयुर्वर्धनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/063_Ayurvardhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 63. To Bṛihaspati: for sundry blessings.
@@ -45,8 +45,8 @@ A prayer, with sacrifice, for long life and prosperity
 आ᳓युः प्राणं᳓ प्रजां᳓ पशू᳓न्कीर्तिं᳓ य᳓जमानं च वर्धय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/063_Ayurvardhanam/01_uttiShTha_brahmaNaspate.md">
-<details open><summary><h6>०१ उत्तिष्ठ ब्रह्मणस्पते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/063_Ayurvardhanam/01_uttiShTha_brahmaNaspate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

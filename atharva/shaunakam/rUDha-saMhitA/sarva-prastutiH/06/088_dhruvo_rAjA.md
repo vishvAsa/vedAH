@@ -2,8 +2,8 @@
 title = "०८८ ध्रुवो राजा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/_index.md">
-<details open><summary><h2>०८८ ध्रुवो राजा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 88. To establish a sovereign.
@@ -45,8 +45,8 @@ A benediction addressed to a newly elected King
 ध्रुवा᳓सः प᳓र्वता इमे᳓ ध्रुवो᳓ रा᳓जा विशा᳓मय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/01_dhruvA_dyaurdhruvA.md">
-<details open><summary><h6>०१ ध्रुवा द्यौर्ध्रुवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/01_dhruvA_dyaurdhruvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -146,8 +146,8 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 ध्रुवं᳓ त इ᳓न्द्रश्चा᳓ग्नि᳓श्च राष्ट्रं᳓ धारयतां ध्रुव᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/05_dhruvaM_te.md">
-<details open><summary><h6>०२ ध्रुवं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/05_dhruvaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -498,8 +498,8 @@ Fest mög dir König Varuna, und fest der Gott Brihaspati, Und fest dir Indra, A
 स᳓र्वा दि᳓शः सं᳓मनसः सध्री᳓चीर्ध्रुवा᳓य ते स᳓मितिः कल्पतामिह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/03_dhruvo-chyutaH_pra.md">
-<details open><summary><h6>०३ ध्रुवोऽच्युतः प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/03_dhruvo-chyutaH_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

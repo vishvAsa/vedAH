@@ -2,8 +2,8 @@
 title = "०९३ स्वस्त्ययनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/_index.md">
-<details open><summary><h2>०९३ स्वस्त्ययनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 93. For protection: to many gods.
@@ -41,8 +41,8 @@ Translated: Muir, iv2. 333; Ludwig, p. 322; Griffith, i. 296.
 देवजनाः᳓ से᳓नयोत्तस्थिवां᳓सस्ते᳓ अस्मा᳓कं प᳓रि वृञ्जन्तु वीरा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/01_yamo_mRtyuraghamAro.md">
-<details open><summary><h6>०१ यमो मृत्युरघमारो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/01_yamo_mRtyuraghamAro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -163,8 +163,8 @@ Yama, Death direly fatal, the Destroyer, with his black crest, Sarva the tawny a
 नमस्ये᳙भ्यो न᳓म एभ्यः कृणोम्यन्य᳓त्रास्म᳓दघ᳓विषा नयन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/02_manasA_homairharasA.md">
-<details open><summary><h6>०२ मनसा होमैर्हरसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/02_manasA_homairharasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -255,8 +255,8 @@ With mind, burnt offerings, butter, and libation, to royal Bhava and the archer 
 अग्नी᳓षो᳓मा व᳓रुणः पूत᳓दक्षा वातापर्जन्य᳓योः सुमतौ᳓ स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/03_trAyadhvaM_no.md">
-<details open><summary><h6>०३ त्रायध्वं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/03_trAyadhvaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "००५ राष्ट्रस्य राजा राजकृतश्च"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/_index.md">
-<details open><summary><h2>००५ राष्ट्रस्य राजा राजकृतश्च ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. For prosperity: with a parṇá-amulet.
@@ -45,8 +45,8 @@ A King's address to an amulet which is to strengthen his authority
 ओ᳓जो देवा᳓नां प᳓य ओ᳓षधीनां व᳓र्चसा मा जिन्वत्व᳓प्रयावन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/01_AyamaganparNamaNirbalI_balena.md">
-<details open><summary><h6>०१ आयमगन्पर्णमणिर्बली बलेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/01_AyamaganparNamaNirbalI_balena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -141,8 +141,8 @@ This Parna-Amulet hath come, strong and destroying with its strength my rivals. 
 अहं᳓ राष्ट्र᳓स्याभीवर्गे᳓ निजो᳓ भूयासमुत्तमः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/02_mayi_xatram.md">
-<details open><summary><h6>०२ मयि क्षत्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/02_mayi_xatram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -230,8 +230,8 @@ O Parna-Amulet, in me set firmly might and opulence. Within the compass of my ru
 त᳓मस्म᳓भ्यं सहा᳓युषा देवा᳓ ददतु भ᳓र्तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/03_yaM_nidadhurvanaspatau.md">
-<details open><summary><h6>०३ यं निदधुर्वनस्पतौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/03_yaM_nidadhurvanaspatau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -316,8 +316,8 @@ That dear mysterious Amulet which Gods have set within the tree, May the Gods gr
 तं᳓ प्रियासं बहु᳓ रो᳓चमानो दीर्घायुत्वा᳓य शत᳓शारदाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/04_somasya_parNaH.md">
-<details open><summary><h6>०४ सोमस्य पर्णः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/04_somasya_parNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -412,8 +412,8 @@ As Indra's gift, by Varuna instructed, Parna hath come, the mighty strength of S
 य᳓थाह᳓मुत्तरो᳓ऽसान्यर्यम्ण᳓ उत᳓ संवि᳓दः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/05_A_mAruxatparNamaNirmahyA.md">
-<details open><summary><h6>०५ आ मारुक्षत्पर्णमणिर्मह्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/05_A_mAruxatparNamaNirmahyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -502,8 +502,8 @@ The Parna-Charm hath come to me for great security from ill. That I may be exalt
 उपस्ती᳓न्पर्ण म᳓ह्यं त्वं᳓ स᳓र्वान्कृण्वभि᳓तो ज᳓नान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/06_ye_dhIvAno.md">
-<details open><summary><h6>०६ ये धीवानो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/06_ye_dhIvAno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -591,8 +591,8 @@ Sagacious builders of the car, cleaver and skilful artisans,-- Make all the men 
 उपस्ती᳓न्पर्ण म᳓ह्यं त्वं᳓ स᳓र्वान्कृण्वभि᳓तो ज᳓नान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/07_ye_rAjAno.md">
-<details open><summary><h6>०७ ये राजानो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/07_ye_rAjAno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -688,8 +688,8 @@ The kings and makers of the kings, troop-leaders, masters of the horse, Make all
 संवत्सर᳓स्य ते᳓जसा ते᳓न बध्नामि त्वा मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/08_parNo-si_tanUpAnaH.md">
-<details open><summary><h6>०८ पर्णोऽसि तनूपानः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/08_parNo-si_tanUpAnaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०५६ दुःष्वप्ननाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/_index.md">
-<details open><summary><h2>०५६ दुःष्वप्ननाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 56. To sleep (or dream).
@@ -41,8 +41,8 @@ A hymn to Sleep
 एकाकि᳓ना सर᳓थं यासि विद्वा᳓न्त्स्व᳓प्नं मि᳓मानो अ᳓सुरस्य यो᳓नौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/01_yamasya_lokAdadhyA.md">
-<details open><summary><h6>०१ यमस्य लोकादध्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/01_yamasya_lokAdadhyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -182,8 +182,8 @@ Thou art come hither from the world of Yama: thou, resolute, affectest men with 
 त᳓तः स्वप्नेद᳓म᳓ध्या᳓ बभूविथ भिष᳓ग्भ्यो रूप᳓मपगू᳓हमानः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/02_bandhastvAgre_vishvachayA.md">
-<details open><summary><h6>०२ बन्धस्त्वाग्रे विश्वचया ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/02_bandhastvAgre_vishvachayA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -333,8 +333,8 @@ At first the all-containing, depth beheld thee, ere Night was born, when only Da
 त᳓स्मै स्व᳓प्नाय दधुरा᳓धिपत्यं त्रयस्त्रिंशा᳓सः स्व᳙रानशानाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/03_bRhadgAvAsurebhyo-dhi_devAnupAvartata.md">
-<details open><summary><h6>०३ बृहद्गावासुरेभ्योऽधि देवानुपावर्तत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/03_bRhadgAvAsurebhyo-dhi_devAnupAvartata.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -461,8 +461,8 @@ Come from the Asuras in lofty, glory, he hath approached the Gods in search of g
 त्रिते᳓ स्व᳓प्नमदधुराप्त्ये᳓ न᳓र आदित्या᳓सो व᳓रुणेना᳓नुशिष्टाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/04_naitAM_viduH.md">
-<details open><summary><h6>०४ नैतां विदुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/04_naitAM_viduH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -605,8 +605,8 @@ Of him nor Fathers nor the Gods have knowledge, the Gods whose gentle talk is st
 स्व᳙र्मदसि परमे᳓ण बन्धु᳓ना तप्य᳓मानस्य म᳓नसो᳓ऽधि जज्ञिषे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/05_yasya_krUramabhajanta.md">
-<details open><summary><h6>०५ यस्य क्रूरमभजन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/05_yasya_krUramabhajanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -746,8 +746,8 @@ Thou whose severity hath reached ill-doers, and whose reward the good have gaine
 यशस्वि᳓नो नो य᳓शसेह᳓ पाह्यारा᳓द्द्विषे᳓भिर᳓प याहि दूर᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/06_vidma_te.md">
-<details open><summary><h6>०६ विद्म ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/06_vidma_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

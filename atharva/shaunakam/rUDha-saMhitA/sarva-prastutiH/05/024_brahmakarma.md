@@ -2,8 +2,8 @@
 title = "०२४ ब्रह्मकर्म"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/_index.md">
-<details open><summary><h2>०२४ ब्रह्मकर्म ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 24. To various gods as overlords.
@@ -46,8 +46,8 @@ A priest's prayer for protection and assistance
 चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/01_savitA_prasavAnAmadhipatiH.md">
-<details open><summary><h6>०१ सविता प्रसवानामधिपतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/01_savitA_prasavAnAmadhipatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -152,8 +152,8 @@ Savitar, Lord of furthering aids, protect me, in this my prayer, in this mine ac
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/02_agnirvanaspatInAmadhipatiH_sa.md">
-<details open><summary><h6>०२ अग्निर्वनस्पतीनामधिपतिः स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/02_agnirvanaspatInAmadhipatiH_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -244,8 +244,8 @@ May Agni, Lord of forest trees, protect, me, in, etc.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/03_dyAvApRthivI_dAtRRNAmadhipatnI.md">
-<details open><summary><h6>०३ द्यावापृथिवी दातॄणामधिपत्नी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/03_dyAvApRthivI_dAtRRNAmadhipatnI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -339,8 +339,8 @@ May Heaven and Earth, the Queens of bounties, save me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/04_varuNo-pAmadhipatiH_sa.md">
-<details open><summary><h6>०४ वरुणोऽपामधिपतिः स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/04_varuNo-pAmadhipatiH_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -431,8 +431,8 @@ May Varuna, the Lord of waters, save me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/05_mitrAvaruNau_vRShTyAdhipatI.md">
-<details open><summary><h6>०५ मित्रावरुणौ वृष्ट्याधिपती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/05_mitrAvaruNau_vRShTyAdhipatI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -524,8 +524,8 @@ May Mitra-Varuna, Lords of rain, preserve me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/06_marutaH_parvatAnAmadhipatayaste.md">
-<details open><summary><h6>०६ मरुतः पर्वतानामधिपतयस्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/06_marutaH_parvatAnAmadhipatayaste.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -616,8 +616,8 @@ Lords of the mountains, may the Maruts save me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/07_somo_vIrudhAmadhipatiH.md">
-<details open><summary><h6>०७ सोमो वीरुधामधिपतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/07_somo_vIrudhAmadhipatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -708,8 +708,8 @@ May, Soma, Lord of plants and herbs, protect me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/08_vAyurantarixasyAdhipatiH_sa.md">
-<details open><summary><h6>०८ वायुरन्तरिक्षस्याधिपतिः स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/08_vAyurantarixasyAdhipatiH_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -799,8 +799,8 @@ May Vayu, Lord of middle air, protect me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/09_sUryashchaxuShAmadhipatiH_sa.md">
-<details open><summary><h6>०९ सूर्यश्चक्षुषामधिपतिः स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/09_sUryashchaxuShAmadhipatiH_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -892,8 +892,8 @@ May Surya, sovran Lord of eyes, protect me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/10_chandramA_naxatrANAmadhipatiH.md">
-<details open><summary><h6>१० चन्द्रमा नक्षत्राणामधिपतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/10_chandramA_naxatrANAmadhipatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -984,8 +984,8 @@ May the Moon, Lord of constellations, save me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/11_indro_divo-dhipatiH.md">
-<details open><summary><h6>११ इन्द्रो दिवोऽधिपतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/11_indro_divo-dhipatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1076,8 +1076,8 @@ May Indra who is Lord of heaven protect me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/12_marutAM_pitA.md">
-<details open><summary><h6>१२ मरुतां पिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/12_marutAM_pitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1170,8 +1170,8 @@ The Maruts' father, Lord of cattle, save me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/13_mRtyuH_prajAnAmadhipatiH.md">
-<details open><summary><h6>१३ मृत्युः प्रजानामधिपतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/13_mRtyuH_prajAnAmadhipatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1262,8 +1262,8 @@ May Mrityu, Lord of living creatures, save me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/14_yamaH_pitRRNAmadhipatiH.md">
-<details open><summary><h6>१४ यमः पितॄणामधिपतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/14_yamaH_pitRRNAmadhipatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1358,8 +1358,8 @@ May Yama, Regent of the Fathers, save me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/15_pitaraH_pare.md">
-<details open><summary><h6>१५ पितरः परे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/15_pitaraH_pare.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1447,8 +1447,8 @@ May the Forefathers of old time protect me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/16_tatA_avare.md">
-<details open><summary><h6>१६ तता अवरे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/16_tatA_avare.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1536,8 +1536,8 @@ May Fathers of succeeding ages save me.
 अस्मि᳓न्ब्र᳓ह्मण्यस्मि᳓न्क᳓र्मण्यस्यां᳓ पुरोधा᳓यामस्यां᳓ प्रतिष्ठा᳓यामस्यां᳓ चि᳓त्त्यामस्या᳓मा᳓कूत्यामस्या᳓माशि᳓ष्यस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/17_tatastatAmahAste_mAvantu.md">
-<details open><summary><h6>१७ ततस्ततामहास्ते मावन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/17_tatastatAmahAste_mAvantu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

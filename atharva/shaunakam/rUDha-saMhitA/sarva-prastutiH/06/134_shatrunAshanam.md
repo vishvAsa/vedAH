@@ -2,8 +2,8 @@
 title = "१३४ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/_index.md">
-<details open><summary><h2>१३४ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 134. To crush an enemy with a thunderbolt.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 448; Griffith, i. 320.
 शृणा᳓तु ग्रीवाः᳓ प्र᳓ शृणातूष्णि᳓हा वृत्र᳓स्येव श᳓चीप᳓तिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/01_ayaM_vajrastarpayatAmRtasyAvAsya.md">
-<details open><summary><h6>०१ अयं वज्रस्तर्पयतामृतस्यावास्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/01_ayaM_vajrastarpayatAmRtasyAvAsya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -140,8 +140,8 @@ This Thunderbolt shall take its fill of Order, scare life away and overthrow the
 व᳓ज्रेणा᳓वहतः शयाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/02_adharo-dhara_uttarebhyo.md">
-<details open><summary><h6>०२ अधरोऽधर उत्तरेभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/02_adharo-dhara_uttarebhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -221,8 +221,8 @@ Down, down beneath the conquerors, let him not rise, concealed in earth, but lie
 जिनतो᳓ वज्र त्वं᳓ सीम᳓न्तमन्व᳓ञ्चम᳓नु पातय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/03_yo_jinAti.md">
-<details open><summary><h6>०३ यो जिनाति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/03_yo_jinAti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

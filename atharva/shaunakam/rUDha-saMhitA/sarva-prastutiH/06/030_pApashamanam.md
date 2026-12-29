@@ -2,8 +2,8 @@
 title = "०३० पापशमनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/_index.md">
-<details open><summary><h2>०३० पापशमनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 30. To the śamī́ plant: for benefit to the hair.
@@ -45,8 +45,8 @@ A charm to promote the growth of hair
 इ᳓न्द्र आसीत्सी᳓रपतिः शत᳓क्रतुः कीना᳓शा आसन्मरु᳓तः सुदा᳓नवः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/01_devA_imam.md">
-<details open><summary><h6>०१ देवा इमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/01_devA_imam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -179,8 +179,8 @@ Over a magic stone, beside Sarasvati, the Gods Ploughed in this barley that was 
 आरा᳓त्त्व᳓दन्या᳓ व᳓नानि वृक्षि त्वं᳓ शमि शत᳓वल्शा वि᳓ रोह ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/02_yaste_mado-vakesho.md">
-<details open><summary><h6>०२ यस्ते मदोऽवकेशो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/02_yaste_mado-vakesho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -284,8 +284,8 @@ Thy joy in hair that falleth or is scattered, wherewith thou sub- jectest a man 
 माते᳓व पुत्रे᳓भ्यो मृड के᳓शेभ्यः शमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/03_bRhatpalAshe_subhage.md">
-<details open><summary><h6>०३ बृहत्पलाशे सुभगे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/03_bRhatpalAshe_subhage.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

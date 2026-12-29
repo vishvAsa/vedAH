@@ -2,8 +2,8 @@
 title = "०३४ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/034_shatrunAshanam/_index.md">
-<details open><summary><h2>०३४ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/034_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 34. Praise and prayer to Agni.
@@ -45,8 +45,8 @@ To Agni for protection from enemies
 स᳓ नः पर्षद᳓ति द्वि᳓षः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/01_prAgnaye_vAchamIraya.md">
-<details open><summary><h6>०१ प्राग्नये वाचमीरय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/01_prAgnaye_vAchamIraya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -355,8 +355,8 @@ Uns wehe Arzenei der Wind, die Heil und Lust dem Herzen sei, Er dehne unser Lebe
 स᳓ नः पर्षद᳓ति द्वि᳓षः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/034_shatrunAshanam/02_yo_raxAMsi.md">
-<details open><summary><h6>०२ यो रक्षांसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/034_shatrunAshanam/02_yo_raxAMsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -437,8 +437,8 @@ That Agni who with sharpened flame of fire consumes the Rakshasas, So may he bea
 स᳓ नः पर्षद् अ᳓ति द्वि᳓षः
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/02_yaH_parasyAH.md">
-<details open><summary><h6>०३ यः परस्याः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/02_yaH_parasyAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -766,8 +766,8 @@ Und du, o Wind, bist Vater uns, du bist uns Bruder, bist uns Freund, Drum schaff
 स᳓ नः पर्षद् अ᳓ति द्वि᳓षः
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/04_yo_vishvAbhi.md">
-<details open><summary><h6>०४ यो विश्वाभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/04_yo_vishvAbhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1079,8 +1079,8 @@ He who beholds all creatures, who observes them with a careful eye, May he trans
 स᳓ नः पर्षद् अ᳓ति द्वि᳓षः
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/05_yo_asya.md">
-<details open><summary><h6>०५ यो अस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/05_yo_asya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः

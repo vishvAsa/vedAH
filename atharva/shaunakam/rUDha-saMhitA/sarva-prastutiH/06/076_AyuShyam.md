@@ -2,8 +2,8 @@
 title = "०७६ आयुष्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/_index.md">
-<details open><summary><h2>०७६ आयुष्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 76. For a kṣatríya's security from death.
@@ -45,8 +45,8 @@ A benediction on a new-born Kshatriya child
 संप्रे᳓द्धो अग्नि᳓र्जिह्वा᳓भिरु᳓देतु हृ᳓दयाद᳓धि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/01_ya_enam.md">
-<details open><summary><h6>०१ य एनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/01_ya_enam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -158,8 +158,8 @@ Those who are sitting round this babe prepare him to be looked upon. Let Agni th
 अद्धाति᳓र्य᳓स्य प᳓श्यति धूम᳓मुद्य᳓न्तमास्यतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/02_agneH_sAntapanasyAhamAyuShe.md">
-<details open><summary><h6>०२ अग्नेः सान्तपनस्याहमायुषे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/02_agneH_sAntapanasyAhamAyuShe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -252,8 +252,8 @@ For length of life I use the name of Agni the Consuming God, Whose smoke the sag
 ना᳓भिह्वारे᳓ पदं᳓ नि᳓ दधाति स᳓ मृत्य᳓वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/03_yo_asya.md">
-<details open><summary><h6>०३ यो अस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/03_yo_asya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -337,8 +337,8 @@ The man who knows his fuel laid in order by the Kshatriya Sets not his foot upon
 अग्ने᳓र्यः᳓ क्षत्रि᳓यो विद्वा᳓न्ना᳓म गृह्णा᳓त्या᳓युषे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/04_nainaM_ghnanti.md">
-<details open><summary><h6>०४ नैनं घ्नन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/04_nainaM_ghnanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

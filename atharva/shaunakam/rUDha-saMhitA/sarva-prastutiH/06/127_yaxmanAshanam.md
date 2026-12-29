@@ -2,8 +2,8 @@
 title = "१२७ यक्ष्मनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/_index.md">
-<details open><summary><h2>१२७ यक्ष्मनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 127. Against various diseases: with a wooden amulet.
@@ -40,8 +40,8 @@ Translated: Zimmer, p. 386 (with comment on the diseases); Griffith, i. 315; Blo
 विस᳓ल्पकस्योषधे मो᳓च्छिषः पिशितं᳓ चन᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/01_vidradhasya_balAsasya.md">
-<details open><summary><h6>०१ विद्रधस्य बलासस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/01_vidradhasya_balAsasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -134,8 +134,8 @@ Of abscess, of decline, of inflammation of the eyes. O Plant, Of penetrating pai
 वे᳓दाहं᳓ त᳓स्य भेषजं᳓ चीपु᳓द्रुरभिच᳓क्षणम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/02_yau_te.md">
-<details open><summary><h6>०२ यौ ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/02_yau_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -225,8 +225,8 @@ Those nerves of thine, Consumption! which stand closely hidden in thy groin I kn
 प᳓रा त᳓म᳓ज्ञातं य᳓क्ष्ममधरा᳓ञ्चं सुवामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/03_yo_angyo.md">
-<details open><summary><h6>०३ यो अङ्ग्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/03_yo_angyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

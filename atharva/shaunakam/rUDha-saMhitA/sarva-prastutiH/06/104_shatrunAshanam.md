@@ -2,8 +2,8 @@
 title = "१०४ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/_index.md">
-<details open><summary><h2>१०४ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 104. Against enemies.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 518; Griffith, i. 302.
 अपाना᳓ ये᳓ चैषां प्राणा᳓ अ᳓सुना᳓सून्त्स᳓मच्छिदन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/01_AdAnena_sandAnenAmitrAnA.md">
-<details open><summary><h6>०१ आदानेन सन्दानेनामित्राना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/01_AdAnena_sandAnenAmitrAnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -156,8 +156,8 @@ We bind our foemen with a bond that binds them close and holds them fast. Their 
 अमि᳓त्रा ये᳓ऽत्र नः स᳓न्ति ता᳓नग्न आ᳓ द्या त्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/02_idamAdAnamakaraM_tapasendreNa.md">
-<details open><summary><h6>०२ इदमादानमकरं तपसेन्द्रेण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/02_idamAdAnamakaraM_tapasendreNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -243,8 +243,8 @@ This bond, made keen by Indra, I have formed with heat of holy zeal. Securely bi
 इ᳓न्द्रो मरु᳓त्वानादा᳓नममि᳓त्रेभ्यः कृणोतु नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/03_ainAndyatAmindrAgnI_somo.md">
-<details open><summary><h6>०३ ऐनान्द्यतामिन्द्राग्नी सोमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/03_ainAndyatAmindrAgnI_somo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

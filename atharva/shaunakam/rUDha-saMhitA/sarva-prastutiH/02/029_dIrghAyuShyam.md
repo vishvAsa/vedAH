@@ -2,8 +2,8 @@
 title = "०२९ दीर्घायुष्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/_index.md">
-<details open><summary><h2>०२९ दीर्घायुष्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 29. For some one's long life and other blessings.
@@ -46,8 +46,8 @@ A benediction on a sick man
 आयुष्य᳙मस्मा᳓ अग्निः᳓ सू᳓र्यो व᳓र्च आ᳓ धाद्बृ᳓हस्प᳓तिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/01_pArthivasya_rase.md">
-<details open><summary><h6>०१ पार्थिवस्य रसे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/01_pArthivasya_rase.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -139,8 +139,8 @@ Gods, give him all that earth hath best with bodily strength and happy fate. Agn
 राय᳓स्पो᳓षं सवितरा᳓ सुवास्मै᳓ शतं᳓ जीवाति शर᳓दस्त᳓वाय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/02_Ayurasmai_dhehi.md">
-<details open><summary><h6>०२ आयुरस्मै धेहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/02_Ayurasmai_dhehi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -271,8 +271,8 @@ Bestow thou life on him, O Jatavedas. Store him with future progeny, O Tvashtar.
 ज᳓यं क्षे᳓त्राणि स᳓हसाय᳓मिन्द्र कृण्वानो᳓ अन्या᳓न᳓धरान्त्सप᳓त्नान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/03_AshIrNa_Urjamuta.md">
-<details open><summary><h6>०३ आशीर्ण ऊर्जमुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/03_AshIrNa_Urjamuta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -379,8 +379,8 @@ May this our prayer bring strength and goodly offspring. Give, both of you one-m
 एष᳓ वां द्यावापृथिवी उप᳓स्थे मा᳓ क्षुधन्मा᳓ तृषत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/04_indreNa_datto.md">
-<details open><summary><h6>०४ इन्द्रेण दत्तो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/04_indreNa_datto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -473,8 +473,8 @@ As Indra's gift, by Varuna instructed the fierce one came to us sent by the Maru
 ऊ᳓र्जमस्मै᳓ द्या᳓वपृथिवी᳓ अधातां वि᳓श्वे देवा᳓ मरु᳓त ऊ᳓र्जमा᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/05_UrjamasmA_UrjasvatI.md">
-<details open><summary><h6>०५ ऊर्जमस्मा ऊर्जस्वती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/05_UrjamasmA_UrjasvatI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -602,8 +602,8 @@ Ye twain endowed with vigour, grant him vigour. Ye who are rich in milk, give mi
 सवासि᳓नौ पिबतां मन्थ᳓मेत᳓मश्वि᳓नो रूपं᳓ परिधा᳓य माया᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/06_shivAbhiShTe_hRdayam.md">
-<details open><summary><h6>०६ शिवाभिष्टे हृदयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/06_shivAbhiShTe_hRdayam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -695,8 +695,8 @@ With health-bestowing drops thine heart I comfort: all-bright again, and undisea
 त᳓या त्वं᳓ जीव शर᳓दः सुव᳓र्चा मा᳓ त आ᳓ सुस्रोद्भिष᳓जस्ते अक्रन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/07_indra_etAm.md">
-<details open><summary><h6>०७ इन्द्र एताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/07_indra_etAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

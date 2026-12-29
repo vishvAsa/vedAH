@@ -2,8 +2,8 @@
 title = "०१३ दीर्घायुःप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/_index.md">
-<details open><summary><h2>०१३ दीर्घायुःप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 13. For welfare and long life of an infant.
@@ -45,8 +45,8 @@ A youth's Investiture ceremony (godanam)
 घृतं᳓ पीत्वा᳓ म᳓धु चा᳓रु ग᳓व्यं पिते᳓व पुत्रा᳓नभि᳓ रक्षतादिम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/01_AyurdA_agne.md">
-<details open><summary><h6>०१ आयुर्दा अग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/01_AyurdA_agne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -158,8 +158,8 @@ Strength-giver, winning lengthened life, O Agni, with face and back shining with
 बृ᳓हस्प᳓तिः प्रा᳓यछद्वा᳓स एत᳓त्सो᳓माय रा᳓ज्ञे प᳓रिधातवा᳓ उ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/02_pari_dhatta.md">
-<details open><summary><h6>०२ परि धत्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/02_pari_dhatta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -292,8 +292,8 @@ For us surround him, cover him with splendour, give him long life, and death whe
 शतं᳓ च जी᳓व शर᳓दः पुरूची᳓ राय᳓श्च पो᳓षमुपसं᳓व्ययस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/03_parIdaM_vAso.md">
-<details open><summary><h6>०३ परीदं वासो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/03_parIdaM_vAso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -398,8 +398,8 @@ Thou for our w eal hast clothed thee in the mantle: thou hast become our heifers
 कृण्व᳓न्तु वि᳓श्वे देवा᳓ आ᳓युष्टे शर᳓दः शत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/04_ehyashmAnamA_tiShThAshmA.md">
-<details open><summary><h6>०४ एह्यश्मानमा तिष्ठाश्मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/04_ehyashmAnamA_tiShThAshmA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -490,8 +490,8 @@ Come hither, stand upon the stone: thy body shall become a stone. The Universal 
 तं᳓ त्वा भ्रा᳓तरः सुवृ᳓धा व᳓र्धमानम᳓नु जायन्तां बह᳓वः सु᳓जातम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/05_yasya_te.md">
-<details open><summary><h6>०५ यस्य ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/05_yasya_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

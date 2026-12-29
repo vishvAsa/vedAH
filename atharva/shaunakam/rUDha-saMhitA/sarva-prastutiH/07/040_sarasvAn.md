@@ -2,8 +2,8 @@
 title = "०४० सरस्वान्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/040_sarasvAn/_index.md">
-<details open><summary><h2>०४० सरस्वान् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/040_sarasvAn/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 40 (41). Prayer and praise to Sarasvant.
@@ -45,8 +45,8 @@ A prayer for prosperity
 य᳓स्य व्रते᳓ पुष्टप᳓तिर्नि᳓विष्टस्तं᳓ स᳓रस्वन्तम᳓वसे हवामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/040_sarasvAn/01_yasya_vratam.md">
-<details open><summary><h6>०१ यस्य व्रतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/040_sarasvAn/01_yasya_vratam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -204,8 +204,8 @@ in whose vow the lord of nourishment is established—that Sarasvant we would in
 राय᳓स्पो᳓षं श्रवस्युं᳓ व᳓साना इह᳓ हुवेम स᳓दनं रयीणा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/040_sarasvAn/02_A_pratyancham.md">
-<details open><summary><h6>०२ आ प्रत्यञ्चम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/040_sarasvAn/02_A_pratyancham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

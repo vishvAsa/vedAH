@@ -2,8 +2,8 @@
 title = "०१४ गोष्ठः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/_index.md">
-<details open><summary><h2>०१४ गोष्ठः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 14. A blessing on the kine.
@@ -45,8 +45,8 @@ A benediction on a cattle pen
 अ᳓हर्जातस्य य᳓न्ना᳓म ते᳓ना वः सं᳓ सृजामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/01_saM_vo.md">
-<details open><summary><h6>०१ सं वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/01_saM_vo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -165,8 +165,8 @@ A Pen wherein to dwell at ease, abundance and prosperity, Whate'er is called the
 स᳓मि᳓न्द्रो यो᳓ धनंजयो᳓ म᳓यि पुष्यत य᳓द्व᳓सु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/02_saM_vaH.md">
-<details open><summary><h6>०२ सं वः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/02_saM_vaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -293,8 +293,8 @@ May Aryaman pour gifts on you, and Pushan, land Brihaspati, And Indra, winner of
 बि᳓भ्रतीः सोम्यं᳓ म᳓ध्वनमीवा᳓ उपे᳓तन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/03_sanjagmAnA_abibhyuShIrasmingoShThe.md">
-<details open><summary><h6>०३ सञ्जग्माना अबिभ्युषीरस्मिन्गोष्ठे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/03_sanjagmAnA_abibhyuShIrasmingoShThe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -383,8 +383,8 @@ Moving together, free from fear, with plenteous droppings in this pen, Bearing s
 इहै᳓वो᳓त᳓ प्र᳓ जायध्वं म᳓यि संज्ञा᳓नमस्तु वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/04_ihaiva_gAva.md">
-<details open><summary><h6>०४ इहैव गाव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/04_ihaiva_gAva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -513,8 +513,8 @@ Come hither, to this place, O Cows: here thrive as though ye were manured. Even 
 इहै᳓वो᳓त᳓ प्र᳓ जायध्वं म᳓या वः सं᳓ सृजामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/05_shivo_vo.md">
-<details open><summary><h6>०५ शिवो वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/05_shivo_vo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -613,8 +613,8 @@ Auspicious be this stall to you. Prosper like cultivated rice. Even here increas
 राय᳓स्पो᳓षेण बहुला᳓ भ᳓वन्तीर्जीवा᳓ जी᳓वन्तीरु᳓प वः सदेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/06_mayA_gAvo.md">
-<details open><summary><h6>०६ मया गावो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/06_mayA_gAvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

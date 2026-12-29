@@ -2,8 +2,8 @@
 title = "०४९ अग्निस्तवः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/049_agnistavaH/_index.md">
-<details open><summary><h2>०४९ अग्निस्तवः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/049_agnistavaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 49. To Agni etc.
@@ -45,8 +45,8 @@ In praise of Agni
 कपि᳓र्बभस्ति ते᳓जनं स्वं᳓ जरा᳓यु गौ᳓रिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/049_agnistavaH/01_nahi_te.md">
-<details open><summary><h6>०१ नहि ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/049_agnistavaH/01_nahi_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -199,8 +199,8 @@ the ape chews the reed, like a cow its own placenta.
 शीर्ष्णा᳓ शि᳓रो᳓ऽप्ससा᳓प्सो अर्द᳓यन्नंशू᳓न्बभस्ति ह᳓रितेभिरास᳓भिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/049_agnistavaH/02_meSha_iva.md">
-<details open><summary><h6>०२ मेष इव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/049_agnistavaH/02_meSha_iva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -308,8 +308,8 @@ Thou like a fleece contractest and expandest thee what time the upper stone and 
 नि᳓ य᳓न्निय᳓न्ति उ᳓परस्य नि᳓ष्कृतिं पुरू᳓ रे᳓तो दधिरे सूर्यश्रितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/094/05_suparNA_vAchamakratopa.md">
-<details open><summary><h6>०३ सुपर्णा वाचमक्रतोप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/094/05_suparNA_vAchamakratopa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ग्रावाणः

@@ -2,8 +2,8 @@
 title = "०४९ देवपत्न्यः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/049_devapatnyaH/_index.md">
-<details open><summary><h2>०४९ देवपत्न्यः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/049_devapatnyaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 49 (51). To the spouses of the gods.
@@ -45,8 +45,8 @@ A prayer for children and booty
 याः᳓ पा᳓र्थिवासो या᳓ अपा᳓म᳓पि व्रते᳓ ता᳓ नो देवीः सुह᳓वाः श᳓र्म यच्छन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/046/07_devAnAM_patnIrushatIravantu.md">
-<details open><summary><h6>०१ देवानां पत्नीरुशतीरवन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/046/07_devAnAM_patnIrushatIravantu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - देवपत्न्यः
@@ -525,8 +525,8 @@ Der Götter Frauen mögen gern uns hülfreich sein, zu Kinderschar und reichem G
 व्य᳓न्तु+++(वियन्तु तैत्तिरीये)+++ देवी᳓र् य᳓ ऋतु᳓र् ज᳓नीनाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/046/08_uta_gnA.md">
-<details open><summary><h6>०२ उत ग्ना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/046/08_uta_gnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - देवपत्न्यः

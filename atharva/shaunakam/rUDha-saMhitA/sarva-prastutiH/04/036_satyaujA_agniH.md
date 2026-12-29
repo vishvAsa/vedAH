@@ -2,8 +2,8 @@
 title = "०३६ सत्यौजा अग्निः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/_index.md">
-<details open><summary><h2>०३६ सत्यौजा अग्निः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 36. Against demons and other enemies.
@@ -45,8 +45,8 @@ A charm against fiends, human enemies, and other pests
 यो᳓ नो दुरस्या᳓द्दि᳓प्साच्चा᳓थो यो᳓ नो अरातिया᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/01_tAntsatyaujAH_pra.md">
-<details open><summary><h6>०१ तान्त्सत्यौजाः प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/01_tAntsatyaujAH_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -135,8 +135,8 @@ Endowed with true strength, let the Bull, Agni Vaisvanara, burn them up. Him who
 वैश्वानर᳓स्य दं᳓ष्ट्रयोरग्ने᳓र᳓पि दधामि त᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/02_yo_no.md">
-<details open><summary><h6>०२ यो नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/02_yo_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -224,8 +224,8 @@ Him who, unharmed, would injure us, and him who, harmed, would do us harm, I lay
 क्रव्या᳓दो अन्या᳓न्दि᳓प्सतः स᳓र्वांस्ता᳓न्त्स᳓हसा सहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/03_ya_Agare.md">
-<details open><summary><h6>०३ य आगरे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/03_ya_Agare.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -316,8 +316,8 @@ Those who, what time the moon is dark, hunt with loud cry and answering shout, F
 स᳓र्वान्दुरस्यतो᳓ हन्मि सं᳓ म आ᳓कूतिरृध्यताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/04_sahe_pishAchAntsahasaiShAm.md">
-<details open><summary><h6>०४ सहे पिशाचान्त्सहसैषाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/04_sahe_pishAchAntsahasaiShAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -407,8 +407,8 @@ I conquer the Pisachas with my power, and take their wealth away. All who would 
 नदी᳓षु प᳓र्वतेषु ये᳓ सं᳓ तैः᳓ पशु᳓भिर्विदे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/05_ye_devAstena.md">
-<details open><summary><h6>०५ ये देवास्तेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/05_ye_devAstena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -501,8 +501,8 @@ With Gods who flee with him, and match their rapid motion with the Sun, I with t
 श्वा᳓नः सिंह᳓मिव दृष्ट्वा᳓ ते᳓ न᳓ विन्दन्ते न्य᳓ञ्चनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/06_tapano_asmi.md">
-<details open><summary><h6>०६ तपनो अस्मि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/06_tapano_asmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -585,8 +585,8 @@ I trouble the Pisachas as the tiger plagues men rich in kine. They, even as dogs
 पिशाचा᳓स्त᳓स्मान्नश्यन्ति य᳓महं᳓ ग्रा᳓ममाविशे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/07_na_pishAchaiH.md">
-<details open><summary><h6>०७ न पिशाचैः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/07_na_pishAchaiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -672,8 +672,8 @@ Naught with Pisachas can I do, with thieves, with roamers of the wood. Pisachas 
 पिशाचा᳓स्त᳓स्मान्नश्यन्ति न᳓ पाप᳓मु᳓प जानते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/08_yaM_grAmamAvishata.md">
-<details open><summary><h6>०८ यं ग्राममाविशत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/08_yaM_grAmamAvishata.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -757,8 +757,8 @@ Into whatever village this mine awful power penetrates, Thence the Pisachas flee
 ता᳓नहं᳓ मन्ये दु᳓र्हिताञ्ज᳓ने अ᳓ल्पशयूनिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/09_ye_mA.md">
-<details open><summary><h6>०९ ये मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/09_ye_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -849,8 +849,8 @@ Those who enrage me with their prate, as flies torment an elephant, I deem unhap
 मल्वो᳓ यो᳓ म᳓ह्यं क्रु᳓ध्यति स᳓ उ पा᳓शान्न᳓ मुच्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/10_abhi_tam.md">
-<details open><summary><h6>१० अभि तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/10_abhi_tam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

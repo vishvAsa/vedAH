@@ -2,8 +2,8 @@
 title = "०२६ शर्मप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/_index.md">
-<details open><summary><h2>०२६ शर्मप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 26. For protection from the wrath of the gods.
@@ -45,8 +45,8 @@ A prayer for protection, guidance, and prosperity
 आरे᳓ अ᳓श्मा य᳓म᳓स्यथ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/01_Are3-sAvasmadastu.md">
-<details open><summary><h6>०१ आरे३ ऽसावस्मदस्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/01_Are3-sAvasmadastu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -132,8 +132,8 @@ Let that Destructive Weapon be far distant from us, O ye Gods; far be the Stone 
 सविता᳓ चित्र᳓राधाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/02_sakhAsAvasmabhyamastu_rAtiH.md">
-<details open><summary><h6>०२ सखासावस्मभ्यमस्तु रातिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/02_sakhAsAvasmabhyamastu_rAtiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -225,8 +225,8 @@ Our friend be that Celestial Grace, Indra and Bhaga be our friends, and Savitar 
 श᳓र्म यच्छाथ सप्र᳓थः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/03_yUyaM_naH.md">
-<details open><summary><h6>०३ यूयं नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/03_yUyaM_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -328,8 +328,8 @@ Thou, Offspring of the waterflood, ye Maruts, with your sun- bright skins, give 
 सुषूद᳓त मृड᳓त मृड᳓या नस्तनू᳓भ्यो म᳓यस्तोके᳓भ्यस्कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/04_suShUdata_mRData.md">
-<details open><summary><h6>०४ सुषूदत मृडत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/04_suShUdata_mRData.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

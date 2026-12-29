@@ -2,8 +2,8 @@
 title = "०१५ रोगोपशमनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/_index.md">
-<details open><summary><h2>०१५ रोगोपशमनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 15. For exorcism: to a plant.
@@ -45,8 +45,8 @@ A charm for general prosperity
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/01_ekA_cha.md">
-<details open><summary><h6>०१ एका च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/01_ekA_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -131,8 +131,8 @@ Plant! I have those who shall avert the threatened danger, ten and one. O sacred
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/02_dve_cha.md">
-<details open><summary><h6>०२ द्वे च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/02_dve_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -214,8 +214,8 @@ Twenty and two, O Plant, have I who shall avert the threatened ill. O sacred Pla
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/03_tisrashcha_me.md">
-<details open><summary><h6>०३ तिस्रश्च मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/03_tisrashcha_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -299,8 +299,8 @@ Twenty and two, O Plant, have I who shall avert the threatened ill. O sacred Pla
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/04_chatasrashcha_me.md">
-<details open><summary><h6>०४ चतस्रश्च मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/04_chatasrashcha_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -382,8 +382,8 @@ Twenty and two, O Plant, have I who shall avert the threatened ill. O sacred Pla
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/05_pancha_cha.md">
-<details open><summary><h6>०५ पञ्च च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/05_pancha_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -467,8 +467,8 @@ edition follows the latter.
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/06_ShaTcha_me.md">
-<details open><summary><h6>०६ षट्च मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/06_ShaTcha_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -552,8 +552,8 @@ This verse ought to be reckoned by the Anukr. as *nicṛt*, not less than
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/07_sapta_cha.md">
-<details open><summary><h6>०७ सप्त च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/07_sapta_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -635,8 +635,8 @@ This verse ought to be reckoned by the Anukr. as *nicṛt*, not less than
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/08_aShTa_cha.md">
-<details open><summary><h6>०८ अष्ट च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/08_aShTa_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -720,8 +720,8 @@ restoration of the elided *a* of *aśītís*.
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/09_nava_cha.md">
-<details open><summary><h6>०९ नव च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/09_nava_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -803,8 +803,8 @@ restoration of the elided *a* of *aśītís*.
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/10_dasha_cha.md">
-<details open><summary><h6>१० दश च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/10_dasha_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -886,8 +886,8 @@ restoration of the elided *a* of *aśītís*.
 ऋ᳓तजात ऋ᳓तावरि म᳓धु मे मधुला᳓ करः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/11_shataM_cha.md">
-<details open><summary><h6>११ शतं च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/015_rogopashamanam/11_shataM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

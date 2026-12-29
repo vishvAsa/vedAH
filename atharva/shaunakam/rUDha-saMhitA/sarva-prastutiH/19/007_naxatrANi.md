@@ -2,8 +2,8 @@
 title = "००७ नक्षत्राणि"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/_index.md">
-<details open><summary><h2>००७ नक्षत्राणि ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7. To the lunar asterisms: for blessings.
@@ -41,8 +41,8 @@ A Prayer to the Lunar Mansions and other Powers for protection and prosperity
 तुर्मि᳓शं सुमति᳓मिच्छ᳓मानो अ᳓हानि गीर्भिः᳓ सपर्यामि ना᳓कम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/01_chitrANi_sAkam.md">
-<details open><summary><h6>०१ चित्राणि साकम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/01_chitrANi_sAkam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -142,8 +142,8 @@ The brilliant lights shining in heaven together, which through the world glide o
 पु᳓नर्वसू सूनृ᳓ता चा᳓रु पु᳓ष्यो भानु᳓राश्लेषा᳓ अ᳓यनं मघा᳓ मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/02_suhavamagne_kRttikA.md">
-<details open><summary><h6>०२ सुहवमग्ने कृत्तिका ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/02_suhavamagne_kRttikA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -244,8 +244,8 @@ Krittikas, Rohini be swift to hear me! Let Mrigasiras bless me, help me Ardra! P
 रा᳓धे विशा᳓खे सुह᳓वानुराधा᳓ ज्ये᳓ष्ठा सुन᳓क्षत्रम᳓रिष्ट मू᳓लम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/03_puNyaM_pUrvA.md">
-<details open><summary><h6>०३ पुण्यं पूर्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/03_puNyaM_pUrvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -364,8 +364,8 @@ My bliss be Svati and benignant Chitra, my right First Phalgunis and present Has
 अभिजि᳓न्मे रासतां पु᳓ण्यमेव᳓ श्र᳓वणः श्र᳓विष्ठाः कुर्वतां सुपुष्टि᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/04_annaM_pUrvA.md">
-<details open><summary><h6>०४ अन्नं पूर्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/04_annaM_pUrvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -514,8 +514,8 @@ Food shall be earlier Ashadhas grant me; let those that follow bring me strength
 आ᳓ रेव᳓ती चाश्वयु᳓जौ भ᳓गं म आ᳓ मे रयिं᳓ भ᳓रण्य आ᳓ वहन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/05_A_me.md">
-<details open><summary><h6>०५ आ मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/05_A_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

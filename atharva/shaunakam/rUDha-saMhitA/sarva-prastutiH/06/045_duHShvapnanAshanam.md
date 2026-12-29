@@ -2,8 +2,8 @@
 title = "०४५ दुःष्वप्ननाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/_index.md">
-<details open><summary><h2>०४५ दुःष्वप्ननाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 45. In atonement of offenses.
@@ -45,8 +45,8 @@ A prayer for preservation from mental sin and evil promptings
 प᳓रेहि न᳓ त्वा कामये वृक्षां᳓ व᳓नानि सं᳓ चर गृहे᳓षु गो᳓षु मे म᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/01_paro-pehi_manaspApa.md">
-<details open><summary><h6>०१ परोऽपेहि मनस्पाप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/01_paro-pehi_manaspApa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -141,8 +141,8 @@ Sin of the Mind, avaunt! begone! Why sayest thou what none should say? Go hence 
 अग्नि᳓र्वि᳓श्वान्य᳓प दुष्कृता᳓न्य᳓जुष्टान्यारे᳓ अस्म᳓द्दधातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/02_avashasA_niHshasA.md">
-<details open><summary><h6>०२ अवशसा निःशसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/02_avashasA_niHshasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -272,8 +272,8 @@ Whatever wrong we have committed, sleeping or waking, by ill-wish, dislike, or s
 प्र᳓चेता न आङ्गिरसो᳓ दुरिता᳓त्पात्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/03_yadindra_brahmaNaspate-pi.md">
-<details open><summary><h6>०३ यदिन्द्र ब्रह्मणस्पतेऽपि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/03_yadindra_brahmaNaspate-pi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

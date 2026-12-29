@@ -2,8 +2,8 @@
 title = "०२७ शत्रुपराजयः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/_index.md">
-<details open><summary><h2>०२७ शत्रुपराजयः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 27. For victory in disputation: with a plant.
@@ -45,8 +45,8 @@ A charm against an opponent in debate
 प्रा᳓शं प्र᳓तिप्राशो जह्यरसा᳓न्कृण्वोषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/01_nechChatruH_prAsham.md">
-<details open><summary><h6>०१ नेच्छत्रुः प्राशम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/01_nechChatruH_prAsham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -140,8 +140,8 @@ Let not the enemy win the cause! Strong and predominant art thou. Refute mine ad
 प्रा᳓शं प्र᳓तिप्राशो जह्यरसा᳓न्कृण्वोषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/02_suparNastvAnvavindatsUkarastvAkhanannasA_prAsha.md">
-<details open><summary><h6>०२ सुपर्णस्त्वान्वविन्दत्सूकरस्त्वाखनन्नसा प्राशम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/02_suparNastvAnvavindatsUkarastvAkhanannasA_prAsha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -227,8 +227,8 @@ The strong-winged bird discovered thee, the boar unearthed thee with his snout. 
 प्रा᳓शं प्र᳓तिप्राशो जह्यरसा᳓न्कृण्वोषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/03_indro_ha.md">
-<details open><summary><h6>०३ इन्द्रो ह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/03_indro_ha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -313,8 +313,8 @@ Yea, Indra laid thee on his arm, to cast the Asuras to the ground. Refute mine a
 प्रा᳓शं प्र᳓तिप्राशो जह्यरसा᳓न्कृण्वोषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/04_pATAmindro_vyAshnAdasurebhya.md">
-<details open><summary><h6>०४ पाटामिन्द्रो व्याश्नादसुरेभ्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/04_pATAmindro_vyAshnAdasurebhya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -409,8 +409,8 @@ Indra devoured the Pata plant that he might lay the Asuras low. Refute mine adve
 प्रा᳓शं प्र᳓तिप्राशो जह्यरसा᳓न्कृण्वोषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/05_tayAhaM_shatrUntsAxa.md">
-<details open><summary><h6>०५ तयाहं शत्रून्त्साक्ष ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/05_tayAhaM_shatrUntsAxa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -502,8 +502,8 @@ With this I overcome my foes as Indra overcame the wolves. Refute mine adversary
 प्रा᳓शं प्र᳓तिप्राशो जह्यरसा᳓न्कृण्वोषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/06_rudra_jalAShabheShaja.md">
-<details open><summary><h6>०६ रुद्र जलाषभेषज ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/06_rudra_jalAShabheShaja.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -587,8 +587,8 @@ O Rudra, Lord of Healing Balms, dark-crested, skilful in thy work!-- Refute mine
 अ᳓धि नो ब्रूहि श᳓क्तिभिः प्राशि᳓ मा᳓मु᳓त्तरं कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/07_tasya_prAsham.md">
-<details open><summary><h6>०७ तस्य प्राशम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/07_tasya_prAsham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०२४ राष्ट्रम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/_index.md">
-<details open><summary><h2>०२४ राष्ट्रम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 24. For prosperity: with a certain garment.
@@ -45,8 +45,8 @@ A benediction on a newly elected King
 ते᳓नेमं᳓ ब्रह्मणस्पते प᳓रि राष्ट्रा᳓य धत्तन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/01_yena_devam.md">
-<details open><summary><h6>०१ येन देवम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/01_yena_devam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -135,8 +135,8 @@ Do ye, O Brahmanaspati, invest for the royal sway this man. With that wherewith 
 य᳓थैनं जर᳓से न᳓यां᳓ ज्यो᳓क्क्षत्रे᳓ऽधि जागरत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/02_parImamindramAyuShe_mahe.md">
-<details open><summary><h6>०२ परीममिन्द्रमायुषे महे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/02_parImamindramAyuShe_mahe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -244,8 +244,8 @@ Invest this Indra for long life, invest him for great princely power, That I may
 य᳓थैनं जर᳓से नयां᳓ ज्यो᳓क्श्रो᳓त्रे᳓ऽधि जागरत्॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/03_parImaM_somamAyuShe.md">
-<details open><summary><h6>०३ परीमं सोममायुषे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/03_parImaM_somamAyuShe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -335,8 +335,8 @@ Invest this Soma for long life, invest him for great hearing power. That I may l
 बृ᳓हस्प᳓तिः प्रा᳓यच्छद्वा᳓स एत᳓त्सो᳓माय रा᳓ज्ञे प᳓रिधातवा᳓ उ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/04_pari_dhatta.md">
-<details open><summary><h6>०४ परि धत्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/04_pari_dhatta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -430,8 +430,8 @@ For us, surround him, cover him with splendour, give him long life, and death wh
 शतं᳓ च जी᳓व शर᳓दः पुरूची᳓ राय᳓श्च पो᳓षमुपसं᳓व्ययस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/05_jarAM_su.md">
-<details open><summary><h6>०५ जरां सु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/05_jarAM_su.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -569,8 +569,8 @@ Advance to good old age: endue the mantle. Be thou our heifers' guard from impre
 शतं᳓ च जी᳓व शर᳓दः पुरूची᳓र्व᳓सूनि चा᳓रुर्वि᳓ भजासि जी᳓वन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/06_parIdaM_vAso.md">
-<details open><summary><h6>०६ परीदं वासो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/06_parIdaM_vAso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -752,8 +752,8 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 +++(वयं स्तोतृत्वेन)+++ स᳓खाय+++(ः)+++ इ᳓न्द्रम् ऊत᳓ये ।+++(५)+++
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/030/07_yogeyoge_tavastaraM.md">
-<details open><summary><h6>०७ योगेयोगे तवस्तरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/030/07_yogeyoge_tavastaraM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1240,8 +1240,8 @@ In jeder Arbeit, jedem Kampf, o Freunde, rufen Indra wir, Den kräftigsten zur H
 त᳓दग्नि᳓राह त᳓दु सो᳓म आह बृ᳓हस्प᳓तिः सविता᳓ त᳓दि᳓न्द्रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/08_hiraNyavarNo_ajaraH.md">
-<details open><summary><h6>०८ हिरण्यवर्णो अजरः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/08_hiraNyavarNo_ajaraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

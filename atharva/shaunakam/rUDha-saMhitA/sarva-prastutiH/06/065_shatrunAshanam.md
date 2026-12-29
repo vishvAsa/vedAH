@@ -2,8 +2,8 @@
 title = "०६५ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/_index.md">
-<details open><summary><h2>०६५ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 65. For success against enemies.
@@ -45,8 +45,8 @@ A sacrificial charm against enemies
 प᳓राशर त्वं᳓ ते᳓षां प᳓राञ्चं शु᳓ष्ममर्दया᳓धा नो रयि᳓मा᳓ कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/01_ava_manyuravAyatAva.md">
-<details open><summary><h6>०१ अव मन्युरवायताव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/01_ava_manyuravAyatAva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -170,8 +170,8 @@ The angry spirit hath relaxed: loose are the arms that act with mind. Do thou, d
 वृश्चा᳓मि श᳓त्रूणां बाहू᳓नने᳓न हवि᳓षाऽह᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/02_nirhastebhyo_nairhastam.md">
-<details open><summary><h6>०२ निर्हस्तेभ्यो नैर्हस्तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/02_nirhastebhyo_nairhastam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -255,8 +255,8 @@ The shaft for handless fiends which, Gods! ye cast against the handless ones, Wi
 ज᳓यन्तु स᳓त्वानो म᳓म स्थिरे᳓णे᳓न्द्रेण मेदि᳓ना ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/03_indrashchakAra_prathamam.md">
-<details open><summary><h6>०३ इन्द्रश्चकार प्रथमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/03_indrashchakAra_prathamam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "००१ ब्रह्मविद्या"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/_index.md">
-<details open><summary><h2>००१ ब्रह्मविद्या ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. Mystic.
@@ -44,8 +44,8 @@ Cosmogonical and mystico-theological doctrine
 स᳓ बुध्न्या᳙ उपमा᳓ अस्य विष्ठाः᳓ सत᳓श्च यो᳓निम᳓सतश्च वि᳓ वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/01_brahma_jajnAnam.md">
-<details open><summary><h6>०१ ब्रह्म जज्ञानम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/01_brahma_jajnAnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -422,8 +422,8 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 त᳓स्मा एतं᳓ सुरु᳓चं ह्वार᳓मह्यं घर्मं᳓ श्रीणन्तु प्रथमा᳓य धास्य᳓वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/02_iyaM_pitryA.md">
-<details open><summary><h6>०२ इयं पित्र्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/02_iyaM_pitryA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -558,8 +558,8 @@ Let this Queen come in front, her Father's daughter, found in the worlds for ear
 ब्र᳓ह्म ब्र᳓ह्मण उ᳓ज्जभार म᳓ध्यान्नीचै᳓रुच्चैः᳓ स्वधा᳓ अभि᳓ प्र᳓ तस्थौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/03_pra_yo.md">
-<details open><summary><h6>०३ प्र यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/03_pra_yo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -778,8 +778,8 @@ he drew up the sacred word from the midst of the Brahman; from below, upward he 
 महा᳓न्मही᳓ अ᳓स्कभायद्वि᳓ जातो᳓ द्यां᳓ स᳓द्म पा᳓र्थिवं च र᳓जः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/04_sa_hi.md">
-<details open><summary><h6>०४ स हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/04_sa_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -884,8 +884,8 @@ For he, true to the law of Earth and Heaven, established both the mighty worlds 
 अ᳓हर्य᳓च्छुक्रं᳓ ज्यो᳓तिषो ज᳓निष्टा᳓थ द्युम᳓न्तो वि᳓ वसन्तु वि᳓प्राः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/05_sa_budhnyAdAShTra.md">
-<details open><summary><h6>०५ स बुध्न्यादाष्ट्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/05_sa_budhnyAdAShTra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -991,8 +991,8 @@ He from the depth hath been reborn for ever, Brihaspati the world's sole Lord an
 एष᳓ जज्ञे बहु᳓भिः साक᳓मित्था᳓ पू᳓र्वे अ᳓र्धे वि᳓षिते सस᳓न्नु᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/06_nUnaM_tadasya.md">
-<details open><summary><h6>०६ नूनं तदस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/06_nUnaM_tadasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1088,8 +1088,8 @@ The sage and poet verily advanceth the statute of that mighty God primeval. He w
 त्वं᳓ वि᳓श्वेषां जनिता᳓ य᳓था᳓सः कवि᳓र्देवो᳓ न᳓ द᳓भायत्स्वधा᳓वान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/07_yo-tharvANaM_pitaram.md">
-<details open><summary><h6>०७ योऽथर्वाणं पितरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/07_yo-tharvANaM_pitaram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

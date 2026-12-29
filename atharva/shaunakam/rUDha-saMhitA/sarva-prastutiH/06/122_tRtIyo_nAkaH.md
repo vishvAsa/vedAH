@@ -2,8 +2,8 @@
 title = "१२२ तृतीयो नाकः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/_index.md">
-<details open><summary><h2>१२२ तृतीयो नाकः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 122. With an offering for offspring.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 432; Griffith, i. 312.
 अस्मा᳓भिर्दत्तं᳓ जर᳓सः पर᳓स्ताद᳓च्छिन्नं त᳓न्तुम᳓नु सं᳓ तरेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/01_etaM_bhAgam.md">
-<details open><summary><h6>०१ एतं भागम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/01_etaM_bhAgam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ This portion I who understand deliver to Visvakarman first-born son of Order. So
 अबन्ध्वे᳓के द᳓दतः प्रय᳓च्छन्तो दा᳓तुं चे᳓च्छि᳓क्षान्त्स᳓ स्वर्ग᳓ एव᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/02_tataM_tantumanveke.md">
-<details open><summary><h6>०२ ततं तन्तुमन्वेके ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/02_tataM_tantumanveke.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -277,8 +277,8 @@ This long-drawn thread some follow who have offered in order- ed course oblation
 य᳓द्वां पक्वं᳓ प᳓रिविष्टमग्नौ᳓ त᳓स्य गु᳓प्तये दम्पती सं᳓ श्रयेथाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/03_anvArabhethAmanusaMrabhethAmetaM_lokam.md">
-<details open><summary><h6>०३ अन्वारभेथामनुसंरभेथामेतं लोकम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/03_anvArabhethAmanusaMrabhethAmetaM_lokam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -410,8 +410,8 @@ beginning, as xii. 3. 7. It is too irregular to be called a simple
 उ᳓पहूता अग्ने जर᳓सः पर᳓स्तात्तृती᳓ये ना᳓के सधमा᳓दं मदेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/04_yajnaM_yantam.md">
-<details open><summary><h6>०४ यज्ञं यन्तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/04_yajnaM_yantam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -533,8 +533,8 @@ Dwelling with zeal I mount in spirit after the lofty sacrifice as it departeth. 
 य᳓त्काम इदं᳓ अभिषिञ्चा᳓मि वोऽह᳓मि᳓न्द्रो मरु᳓त्वान्त्स᳓ ददातु त᳓न्मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/05_shuddhAH_pUtA.md">
-<details open><summary><h6>०५ शुद्धाः पूता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/05_shuddhAH_pUtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

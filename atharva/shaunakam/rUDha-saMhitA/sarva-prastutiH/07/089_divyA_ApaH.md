@@ -2,8 +2,8 @@
 title = "०८९ दिव्या आपः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/_index.md">
-<details open><summary><h2>०८९ दिव्या आपः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 89 (94). To Agni and the waters.
@@ -45,8 +45,8 @@ A prayer for purification and prosperity
 प᳓यस्वानग्न आ᳓गमं तं᳓ मा सं᳓ सृज व᳓र्चसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/01_apo_divyA.md">
-<details open><summary><h6>०१ अपो दिव्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/01_apo_divyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -140,8 +140,8 @@ The heavenly Waters have I ranged: we have been sated with their dew. Here, Agni
 विद्यु᳓र्मे अस्य᳓ देवा᳓ इ᳓न्द्रो विद्यात्सह᳓ ऋ᳓षिभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/24_saM_mAgne.md">
-<details open><summary><h6>०२ सं माग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/24_saM_mAgne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -584,8 +584,8 @@ Benetze, Agni, mich mit Glanz, mit Alter und mit Kinderschar, Dess sei'n die Gö
 य᳓च्चाभिदुद्रो᳓हा᳓नृतं य᳓च्च शेपे᳓ अभी᳓रुणम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/03_idamApaH_pra.md">
-<details open><summary><h6>०३ इदमापः प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/03_idamApaH_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -714,8 +714,8 @@ Ye Waters, wash away this stain and whatsoever taint be here, Each sinful wrong 
 ते᳓जोऽसि ते᳓जो म᳓यि धेहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/04_edho-syedhiShIya_samidasi.md">
-<details open><summary><h6>०४ एधोऽस्येधिषीय समिदसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/04_edho-syedhiShIya_samidasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

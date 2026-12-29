@@ -2,8 +2,8 @@
 title = "००७ विषनाषनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/_index.md">
-<details open><summary><h2>००७ विषनाषनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7. Against poison.
@@ -45,8 +45,8 @@ A charm to make a poisonous plant innocuous
 त᳓त्रामृ᳓तस्या᳓सिक्तं ते᳓ना ते वारये विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/01_vAridamvArayAtai_varaNAvatyAmadhi.md">
-<details open><summary><h6>०१ वारिदम्वारयातै वरणावत्यामधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/01_vAridamvArayAtai_varaNAvatyAmadhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -134,8 +134,8 @@ So may this water guard us on the bank of Varanavati. Therein hath Amrit been in
 अ᳓थेद᳓मधराच्यं᳙ करम्भे᳓ण वि᳓ कल्पते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/02_arasaM_prAchyam.md">
-<details open><summary><h6>०२ अरसं प्राच्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/02_arasaM_prAchyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -220,8 +220,8 @@ Weak is the poison of the East, weak is the poison of the North, So too this poi
 क्षुधा᳓ कि᳓ल त्वा दुष्टनो जक्षिवा᳓न्त्स᳓ न᳓ रूरुपः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/03_karambhaM_kRtvA.md">
-<details open><summary><h6>०३ करम्भं कृत्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/03_karambhaM_kRtvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -366,8 +366,8 @@ When he hath made of thee a cake, broad, steaming, swelling up with fat, And eve
 प्र᳓ त्वा चरु᳓मिव ये᳓षन्तं व᳓चसा स्थापयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/04_vi_te.md">
-<details open><summary><h6>०४ वि ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/04_vi_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -485,8 +485,8 @@ Intoxicater! like a shaft we make thy spirit fly away, Like a pot boiling on the
 ति᳓ष्ठा वृक्ष᳓ इव स्था᳓म्न्य᳓भ्रिखाते न᳓ रूरुपः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/05_pari_grAmamivAchitam.md">
-<details open><summary><h6>०५ परि ग्राममिवाचितम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/05_pari_grAmamivAchitam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -598,8 +598,8 @@ We set around thee with the spell as 'twere a gathered arma- ment. Stay quiet li
 प्रक्री᳓रसि त्व᳓मोषधे᳓ऽभ्रिखाते न᳓ रूरुपः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/06_pavastaistvA_paryakrINandUrshebhirajinairuta.md">
-<details open><summary><h6>०६ पवस्तैस्त्वा पर्यक्रीणन्दूर्शेभिरजिनैरुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/06_pavastaistvA_paryakrINandUrshebhirajinairuta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -686,8 +686,8 @@ For coverings men have bartered thee, for skins of deer and woven cloths. Thou a
 वीरा᳓न्नो अ᳓त्र मा᳓ दभन्त᳓द्व एत᳓त्पुरो᳓ दधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/07_anAptA_ye.md">
-<details open><summary><h6>०७ अनाप्ता ये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/07_anAptA_ye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

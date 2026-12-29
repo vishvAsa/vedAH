@@ -2,8 +2,8 @@
 title = "०३३ पाप-नाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/033_pApa-nAshanam/_index.md">
-<details open><summary><h2>०३३ पाप-नाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/033_pApa-nAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 33. To Agni: for release from evil.
@@ -45,8 +45,8 @@ A prayer to Agni for protection and prosperity
 अ᳓प नः शो᳓शुचदघ᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/01_apa_naH.md">
-<details open><summary><h6>०१ अप नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/01_apa_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -441,8 +441,8 @@ Er strahle Leid von uns hinweg, o Agni, strahle Reichthum her, Er strahle Leid v
 अ᳓प नः शो᳓शुचद् अघ᳓म्
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/02_suxetriyA_sugAtuyA.md">
-<details open><summary><h6>०२ सुक्षेत्रिया सुगातुया ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/02_suxetriyA_sugAtuyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -757,8 +757,8 @@ Um schöne Felder, schön Gedeihn, nach Gut verlangend opfern wir, Er strahle Le
 अ᳓प नः शो᳓शुचदघ᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/03_pra_yadbhandiShTha.md">
-<details open><summary><h6>०३ प्र यद्भन्दिष्ठ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/03_pra_yadbhandiShTha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -1119,8 +1119,8 @@ Dass hell erstrahl der glänzendste der Sänger, unsre Fürsten auch, So strahl 
 अ᳓प नः शो᳓शुचद् अघ᳓म्
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/04_pra_yatte.md">
-<details open><summary><h6>०४ प्र यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/04_pra_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -1499,8 +1499,8 @@ Damit wir deine Kinder sein, o Agni, und die Opferherrn, So strahle Leid von uns
 अ᳓प नः शो᳓शुचद् अघ᳓म्
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/05_pra_yadagneH.md">
-<details open><summary><h6>०५ प्र यदग्नेः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/05_pra_yadagneH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -1881,8 +1881,8 @@ Wenn Agni's Strahlen überall hindringen, des gewaltigen, So strahl er Leid von 
 अ᳓प नः शो᳓शुचदघ᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/06_tvaM_hi.md">
-<details open><summary><h6>०६ त्वं हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/06_tvaM_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -2211,8 +2211,8 @@ Denn du, dess Antlitz überall, du bist's, der alles rings umfängt; Er strahle 
 अ᳓प नः शो᳓शुचदघ᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/07_dviSho_no.md">
-<details open><summary><h6>०७ द्विषो नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/07_dviSho_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -2542,8 +2542,8 @@ O du, dess Antlitz überall, fahr weg vom Feind uns wie zu Schiff; Er strahle Le
 अ᳓प नः शो᳓शुचदघ᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/08_sa_naH.md">
-<details open><summary><h6>०८ स नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/08_sa_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा

@@ -2,8 +2,8 @@
 title = "००३ जातवेदाः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/_index.md">
-<details open><summary><h2>००३ जातवेदाः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 3. Praise to Agni.
@@ -45,8 +45,8 @@ A hymn to Agni for protection and prosperity
 य᳓त्रयत्र वि᳓भृतो जात᳓वेदास्त᳓त स्तुतो᳓ जुष᳓माणो न ए᳓हि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/01_divaspRthivyAH_paryantarixAdvanaspatibhyo.md">
-<details open><summary><h6>०१ दिवस्पृथिव्याः पर्यन्तरिक्षाद्वनस्पतिभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/01_divaspRthivyAH_paryantarixAdvanaspatibhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -176,8 +176,8 @@ Whithersoe'er, from sky, earth, air's mid-regions from plants ands herbs, from t
 अ᳓ग्ने स᳓र्वास्तन्वः᳙ सं᳓ रभस्व ता᳓भिर्न ए᳓हि द्रविणोदा᳓ अ᳓जस्रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/02_yaste_apsu.md">
-<details open><summary><h6>०२ यस्ते अप्सु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/02_yaste_apsu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -279,8 +279,8 @@ All majesty of thine in floods, in forest, in plants, in cattle, in the depths o
 पु᳓ष्टिर्या᳓ ते मनुष्ये᳙षु पप्रथे᳓ऽग्ने त᳓या रयि᳓मस्मा᳓सु धेहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/03_yaste_deveShu.md">
-<details open><summary><h6>०३ यस्ते देवेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/03_yaste_deveShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -377,8 +377,8 @@ Thy majesty among the Gods in Svarga, thy body which hath past into the Fathers.
 य᳓तो भय᳓म᳓भयं त᳓न्नो अस्त्व᳓व देवा᳓नां यज हे᳓डो अग्ने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/04_shrutkarNAya_kavaye.md">
-<details open><summary><h6>०४ श्रुत्कर्णाय कवये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/04_shrutkarNAya_kavaye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०३६ वैश्वानरः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/_index.md">
-<details open><summary><h2>०३६ वैश्वानरः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 36. In praise of Agni.
@@ -46,8 +46,8 @@ In praise of Agni Vaisvanara
 अ᳓जस्रं **घर्म᳓म् ईमहे** ॥१॥  
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/01_RtAvAnaM_vaishvAnaramRtasya.md">
-<details open><summary><h6>०१ ऋतावानं वैश्वानरमृतस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/01_RtAvAnaM_vaishvAnaramRtasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>भट्टभास्कर-टीका</summary>
 
 ऋतावानं सत्यवन्तं यज्ञवन्तं वा वैश्वानरम् । छन्दसीवनिपौ' इति वनिप्, 'अन्येषामपि दृश्यते' इति दीर्घत्वम् । ऋतस्य सत्यस्य सूर्यादेः ज्योतिषः पतिं पातारमीमहे याचामहे । किं? अजस्रमविच्छिन्नं घर्मं यज्ञं, तेन अविच्छिन्नास्स्यामेति । तेन नास्मिन्मृजाते विद्विषाणौ इति ॥
@@ -209,8 +209,8 @@ the ceaseless heat, we seek.
 यज्ञ᳓स्य व᳓य उत्तिर᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/02_sa_vishvA.md">
-<details open><summary><h6>०२ स विश्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/02_sa_vishvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -300,8 +300,8 @@ He hath directed all things; he sends forth the Seasons in his might, furthering
 सम्रा᳓डे᳓को वि᳓ राजति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/03_agniH_pareShu.md">
-<details open><summary><h6>०३ अग्निः परेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/03_agniH_pareShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

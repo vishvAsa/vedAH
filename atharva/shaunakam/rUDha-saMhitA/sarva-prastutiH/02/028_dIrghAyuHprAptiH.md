@@ -2,8 +2,8 @@
 title = "०२८ दीर्घायुःप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/_index.md">
-<details open><summary><h2>०२८ दीर्घायुःप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 28. For long life for a certain person (child?).
@@ -45,8 +45,8 @@ A prayer for a boy's long and happy life
 माते᳓व पुत्रं᳓ प्र᳓मना उप᳓स्थे मित्र᳓ एनं मित्रि᳓यात्पात्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/01_tubhyameva_jarimanvardhatAmayammemamanye.md">
-<details open><summary><h6>०१ तुभ्यमेव जरिमन्वर्धतामयम्मेममन्ये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/01_tubhyameva_jarimanvardhatAmayammemamanye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -184,8 +184,8 @@ This Child, Old Age! shall grow to meet thee only: none of the hundred other dea
 त᳓दग्नि᳓र्हो᳓ता वयु᳓नानि विद्वा᳓न्वि᳓श्वा देवा᳓नां ज᳓निमा विवक्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/02_mitra_enam.md">
-<details open><summary><h6>०२ मित्र एनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/02_mitra_enam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -280,8 +280,8 @@ Mitra or Varuna the foe-destroyer, accordant, grant him death in course of natur
 मे᳓मं᳓ प्राणो᳓ हासीन्मो अपानो᳓ मे᳓मं᳓ मित्रा᳓ वधिषुर्मो᳓ अमि᳓त्राः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/03_tvamIshiShe_pashUnAm.md">
-<details open><summary><h6>०३ त्वमीशिषे पशूनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/03_tvamIshiShe_pashUnAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -414,8 +414,8 @@ Thou art the Lord of all terrestrial cattle, of cattle born and to be born herea
 य᳓था जी᳓वा अ᳓दितेरुप᳓स्थे प्राणापाना᳓भ्यां गुपितः᳓ शतं᳓ हि᳓माः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/04_dyauShTvA_pitA.md">
-<details open><summary><h6>०४ द्यौष्ट्वा पिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/04_dyauShTvA_pitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -508,8 +508,8 @@ Let Heaven thy father and let Earth thy mother, accordant, give thee death in co
 माते᳓वास्मा अदिते श᳓र्म यच्छ वि᳓श्वे देवा जर᳓दष्टिर्य᳓था᳓सत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/05_imamagna_AyuShe.md">
-<details open><summary><h6>०५ इममग्न आयुषे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/05_imamagna_AyuShe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

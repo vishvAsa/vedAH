@@ -2,8 +2,8 @@
 title = "०२० अनुमतिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/_index.md">
-<details open><summary><h2>०२० अनुमतिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 20 (21). Praise and prayer to Anumati.
@@ -45,8 +45,8 @@ A prayer for prosperity and happiness
 अग्नि᳓श्च हव्यवा᳓हनो भ᳓वतां दाशु᳓षे म᳓म ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/01_anvadya_no-numatiryajnam.md">
-<details open><summary><h6>०१ अन्वद्य नोऽनुमतिर्यज्ञम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/01_anvadya_no-numatiryajnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -200,8 +200,8 @@ And may Agni, carrier of oblations, be a joy to the worshipper.
 जुष᳓स्व हव्य᳓मा᳓हुतं प्रजां᳓ देवि ररास्व नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/02_anvidanumate_tvam.md">
-<details open><summary><h6>०२ अन्विदनुमते त्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/02_anvidanumate_tvam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -294,8 +294,8 @@ Do thou, Anumati! approve, and grant us health and happiness. Accept the offered
 त᳓स्य वयं᳓ हे᳓डसि मा᳓पि भूम सुमृडीके᳓ अस्य सुमतौ᳓ स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/03_anu_manyatAmanumanyamAnaH.md">
-<details open><summary><h6>०३ अनु मन्यतामनुमन्यमानः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/03_anu_manyatAmanumanyamAnaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -388,8 +388,8 @@ May he approving in return accord us wealth inexhaustible with store of children
 ते᳓ना नो यज्ञं᳓ पिपृहि विश्ववारे रयिं᳓ नो धेहि सुभगे सुवी᳓रम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/04_yatte_nAma.md">
-<details open><summary><h6>०४ यत्ते नाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/04_yatte_nAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -482,8 +482,8 @@ Thy name is easy to invoke, good leader! approved, Anumati and rich in bounty. S
 से᳓मं᳓ यज्ञ᳓म् **अवतु** देव᳓-गोपा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/05_emaM_yajnamanumatirjagAma.md">
-<details open><summary><h6>०५ एमं यज्ञमनुमतिर्जगाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/05_emaM_yajnamanumatirjagAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -585,8 +585,8 @@ Anumati hath come to this our worship well-formed to give good lands and valiant
 त᳓स्यास्ते देवि सुमतौ᳓ स्यामा᳓नुमते अ᳓नु हि᳓ मं᳓ससे नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/06_anumatiH_sarvamidam.md">
-<details open><summary><h6>०६ अनुमतिः सर्वमिदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/06_anumatiH_sarvamidam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

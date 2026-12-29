@@ -2,8 +2,8 @@
 title = "०३५ दीर्घायुःप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/_index.md">
-<details open><summary><h2>०३५ दीर्घायुःप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 35. For long life etc.: with a gold amulet.
@@ -45,8 +45,8 @@ A charm to ensure long life and glory to the wearer of an amulet
 त᳓त्ते बध्नाम्या᳓युषे व᳓र्चसे ब᳓लाय दीर्घायुत्वा᳓य शत᳓शारदाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/01_yadAbadhnandAxAyaNA_hiraNyam.md">
-<details open><summary><h6>०१ यदाबध्नन्दाक्षायणा हिरण्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/01_yadAbadhnandAxAyaNA_hiraNyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ This Ornament of Gold which Daksha's children bound, with benevolent thoughts, o
 यो᳓ बि᳓भर्ति दाक्षायणं᳓ हि᳓रण्यं स᳓ जीवे᳓षु कृणुते दीर्घ᳓मा᳓युः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/02_nainaM_raxAMsi.md">
-<details open><summary><h6>०२ नैनं रक्षांसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/02_nainaM_raxAMsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -232,8 +232,8 @@ This man no fiends may conquer, no Pisachas, for this is might of Gods, their pr
 इ᳓न्द्र इवेन्द्रिया᳓ण्य᳓धि धारयामो अस्मि᳓न्त᳓द्द᳓क्षमाणो बिभरद्धि᳓रण्यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/03_apAM_tejo.md">
-<details open><summary><h6>०३ अपां तेजो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/03_apAM_tejo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -358,8 +358,8 @@ The light, the power, the lustre of the Waters, the strength of Trees, and all t
 इन्द्राग्नी᳓ वि᳓श्वे देवा᳓स्ते᳓ ऽनु मन्यन्ताम᳓हृणीयमानाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/04_samAnAM_mAsAmRtubhiShTvA.md">
-<details open><summary><h6>०४ समानां मासामृतुभिष्ट्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/04_samAnAM_mAsAmRtubhiShTvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

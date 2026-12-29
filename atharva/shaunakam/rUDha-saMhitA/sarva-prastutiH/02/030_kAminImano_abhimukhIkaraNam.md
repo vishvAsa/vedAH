@@ -2,8 +2,8 @@
 title = "०३० कामिनीमनोऽभिमुखीकरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/_index.md">
-<details open><summary><h2>०३० कामिनीमनोऽभिमुखीकरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 30. To secure a woman's love.
@@ -45,8 +45,8 @@ A man's love-charm
 एवा᳓ मथ्नामि ते म᳓नो य᳓था मां᳓ कामि᳓न्य᳓सो य᳓था म᳓न्ना᳓पगा अ᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/01_yathedaM_bhUmyA.md">
-<details open><summary><h6>०१ यथेदं भूम्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/01_yathedaM_bhUmyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -142,8 +142,8 @@ As the wind shake this Tuft of Grass hither and thither on the ground. So do I s
 सं᳓ वां भ᳓गासो अग्मत सं᳓ चित्ता᳓नि स᳓मु व्रता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/02_saM_chennayAtho.md">
-<details open><summary><h6>०२ सं चेन्नयाथो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/02_saM_chennayAtho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -247,8 +247,8 @@ Ye, Asvins, lead together, ye unite and bring the loving pair. Now have the fort
 त᳓त्र मे गछताद्ध᳓वं शल्य᳓ इव कु᳓ल्मलं य᳓था ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/03_yatsuparNA_vivaxavo.md">
-<details open><summary><h6>०३ यत्सुपर्णा विवक्षवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/03_yatsuparNA_vivaxavo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -337,8 +337,8 @@ When eagles, calling out aloud, are screaming in the joy of health, Then to my c
 कन्या᳙नां विश्व᳓रूपाणां म᳓नो गृभायौषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/04_yadantaraM_tadbAhyam.md">
-<details open><summary><h6>०४ यदन्तरं तद्बाह्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/04_yadantaraM_tadbAhyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -424,8 +424,8 @@ Let what is inward turn outside, let what is outward be within: Seize and posses
 अ᳓श्वः क᳓निक्रदद्य᳓था भ᳓गेनाहं᳓ सहा᳓गमम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/05_eyamaganpatikAmA_janikAmo-hamAgamam.md">
-<details open><summary><h6>०५ एयमगन्पतिकामा जनिकामोऽहमागमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/05_eyamaganpatikAmA_janikAmo-hamAgamam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

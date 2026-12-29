@@ -2,8 +2,8 @@
 title = "१०७ संतरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/107_saMtaraNam/_index.md">
-<details open><summary><h2>१०७ संतरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/107_saMtaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 107 (112). To relieve a stinging pain.
@@ -40,8 +40,8 @@ Translated: Henry, 42, 117; Griffith, i. 379.
 आ᳓पः समुद्रि᳓या धा᳓रास्ता᳓स्ते शल्य᳓मसिस्रसन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/107_saMtaraNam/01_ava_divastArayanti.md">
-<details open><summary><h6>०१ अव दिवस्तारयन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/107_saMtaraNam/01_ava_divastArayanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

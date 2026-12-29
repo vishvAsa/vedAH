@@ -2,8 +2,8 @@
 title = "०३७ शापनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/_index.md">
-<details open><summary><h2>०३७ शापनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 37. Against curses.
@@ -45,8 +45,8 @@ A charm to divert Imprecation personified
 शप्ता᳓रमन्विच्छ᳓न्म᳓म वृ᳓क इवा᳓विमतो गृह᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/01_upa_prAgAtsahasrAxo.md">
-<details open><summary><h6>०१ उप प्रागात्सहस्राक्षो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/01_upa_prAgAtsahasrAxo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -161,8 +161,8 @@ Hitherward, having yoked his steeds, came Imprecation, thousand-eyed, Seeking my
 शप्ता᳓रम᳓त्र नो जहि दिवो᳓ वृक्ष᳓मिवाश᳓निः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/02_pari_No.md">
-<details open><summary><h6>०२ परि णो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/02_pari_No.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -277,8 +277,8 @@ Avoid us, Imprecation! as consuming fire avoids the lake. Smite thou the man who
 शु᳓ने पे᳓ष्ट्रमिवा᳓वक्षामं तं᳓ प्र᳓त्यस्यामि मृत्य᳓वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/03_yo_naH.md">
-<details open><summary><h6>०३ यो नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/03_yo_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

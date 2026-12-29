@@ -2,8 +2,8 @@
 title = "०२३ पाप-मोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/_index.md">
-<details open><summary><h2>०२३ पाप-मोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 23. Praise and prayer to Agni.
@@ -45,8 +45,8 @@ Magnification of Agni and prayer for his protection
 वि᳓शोविशः प्रविशिवां᳓समीमहे स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/01_agnermanve_prathamasya.md">
-<details open><summary><h6>०१ अग्नेर्मन्वे प्रथमस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/01_agnermanve_prathamasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -142,8 +142,8 @@ I fix my heart on wise and ancient Agni, the Five Tribes' Lord, in many a place 
 एवा᳓ देवे᳓भ्यः सुमतिं᳓ न आ᳓ वह स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/02_yathA_havyam.md">
-<details open><summary><h6>०२ यथा हव्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/02_yathA_havyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -263,8 +263,8 @@ As thou conveyest offerings, Jatavedas! and fashionest the sacri- fice with know
 रक्षोह᳓णं यज्ञवृ᳓धं घृता᳓हुतं स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/03_yAmanyAmannupayuktaM_vahiShTham.md">
-<details open><summary><h6>०३ यामन्यामन्नुपयुक्तं वहिष्ठम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/03_yAmanyAmannupayuktaM_vahiShTham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -366,8 +366,8 @@ I pray to Agni in each act successful, employed in every sacrifice, the stronges
 हव्यवा᳓हं हवामहे स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/04_sujAtaM_jAtavedasamagnim.md">
-<details open><summary><h6>०४ सुजातं जातवेदसमग्निम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/04_sujAtaM_jAtavedasamagnim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -449,8 +449,8 @@ We invoke the oblation-bearer, well-born Agni Jatavedas, Him, Vaisvanara, almigh
 ये᳓नाग्नि᳓ना पणी᳓नि᳓न्द्रो जिगा᳓य स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/05_yena_RShayo.md">
-<details open><summary><h6>०५ येन ऋषयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/05_yena_RShayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -573,8 +573,8 @@ With whom as friend the Rishis gave their power new splendour, with whom they ke
 ये᳓न देवाः᳓ स्व᳙रा᳓भरन्त्स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/06_yena_devA.md">
-<details open><summary><h6>०६ येन देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/06_yena_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -693,8 +693,8 @@ Through whom the Gods discovered life eternal, through whom they stored the plan
 स्तौ᳓म्यग्निं᳓ नाथितो᳓ जोहवीमि स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/07_yasyedaM_pradishi.md">
-<details open><summary><h6>०७ यस्येदं प्रदिशि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/07_yasyedaM_pradishi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

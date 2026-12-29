@@ -2,8 +2,8 @@
 title = "०३२ दीर्घायुः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/032_dIrghAyuH/_index.md">
-<details open><summary><h2>०३२ दीर्घायुः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/032_dIrghAyuH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 32 (33). Homage to Soma (?).
@@ -45,8 +45,8 @@ A prayer to Agni for long life
 अ᳓गन्म बि᳓भ्रतो न᳓मो दीर्घ᳓मा᳓युः कृणोतु मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/032_dIrghAyuH/01_upa_priyam.md">
-<details open><summary><h6>०१ उप प्रियम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/032_dIrghAyuH/01_upa_priyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

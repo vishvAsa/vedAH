@@ -2,8 +2,8 @@
 title = "०२५ मन्याविनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/_index.md">
-<details open><summary><h2>०२५ मन्याविनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 25. For relief from pains (?) in neck and shoulders.
@@ -45,8 +45,8 @@ A charm to remove pustules or scrofulous swellings (apachitas)
 इत᳓स्ताः᳓ स᳓र्वा नश्यन्तु वाका᳓ अपचि᳓तामिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/01_pancha_cha.md">
-<details open><summary><h6>०१ पञ्च च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/01_pancha_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -174,8 +174,8 @@ May all the five-and-fifty which meet round the tendons of the neck. Depart and 
 इत᳓स्ताः᳓ स᳓र्वा नश्यन्तु वाका᳓ अपचि᳓तामिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/02_sapta_cha.md">
-<details open><summary><h6>०२ सप्त च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/02_sapta_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -289,8 +289,8 @@ Those seventy-and-seven which meet round the upper vertebrae, Let them all vanis
 इत᳓स्ताः᳓ स᳓र्वा नश्यन्तु वाका᳓ अपचि᳓तामिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/03_nava_cha.md">
-<details open><summary><h6>०३ नव च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/03_nava_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

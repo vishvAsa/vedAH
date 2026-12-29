@@ -2,8 +2,8 @@
 title = "०११ शान्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/011_shAntiH/_index.md">
-<details open><summary><h2>०११ शान्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/011_shAntiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 11. For well-being.
@@ -47,8 +47,8 @@ A continuation of Hymn 10
 शं᳓ नो भवन्तु पित᳓रो ह᳓वेषु
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/12_shaM_naH.md">
-<details open><summary><h6>०१ शं नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/12_shaM_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -502,8 +502,8 @@ Zum Heile seien uns die Herrn der Wahrheit, zum Heile uns die Rosse und die Rind
 शं᳓ नो दिव्याः᳓ पा᳓र्थिवाः शं᳓ नो अ᳓प्याः
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/11_shaM_no.md">
-<details open><summary><h6>०२ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/11_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -974,8 +974,8 @@ Uns sein zum Heil der Götterallheit Götter, Sarasvati mit Göttinnen der Andac
 शं᳓ नो अपां᳓ न᳓पात्पेरु᳓रस्तु शं᳓ नः पृ᳓ष्णिर्भवतु देव᳓गोपा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/13_shaM_no.md">
-<details open><summary><h6>०३ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/13_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1476,8 +1476,8 @@ Zum Heil der Gott uns, der einfüss'ge Treiber, zum Heil des Wetters Drache und 
 शृण्व᳓न्तु नो दिव्याः᳓ पा᳓र्थिवासो गो᳓जाता उत᳓ ये᳓ यज्ञि᳓यासः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/14_AdityA_rudrA.md">
-<details open><summary><h6>०४ आदित्या रुद्रा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/14_AdityA_rudrA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1879,8 +1879,8 @@ Aditja's, Rudra's und die Vasu's mögen dies neugemachte Andachtslied geniessen,
 ते᳓ नो रासन्तामुरुगाय᳓मद्य᳓ यूयं᳓ पात स्वस्ति᳓भिः स᳓दा नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/011_shAntiH/05_ye_devAnAmRtvijo.md">
-<details open><summary><h6>०५ ये देवानामृत्विजो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/011_shAntiH/05_ye_devAnAmRtvijo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1973,8 +1973,8 @@ Priests of the Gods, worthy of sacrifices, immortal, knowing Law, whom man must 
 न᳓मो दिवे᳓ बृहते᳓ सा᳓दनाय
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/047/07_tadastu_mitrAvaruNA.md">
-<details open><summary><h6>०६ तदस्तु मित्रावरुणा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/047/07_tadastu_mitrAvaruNA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः

@@ -2,8 +2,8 @@
 title = "११७ शत्रुनिवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/117_shatrunivAraNam/_index.md">
-<details open><summary><h2>११७ शत्रुनिवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/117_shatrunivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 117 (122). Invitation to India.
@@ -40,8 +40,8 @@ Translated: Henry, 46, 125; Griffith, i. 384.
 मा᳓ त्वा के᳓ चिद्वि᳓ यमन्विं᳓ न᳓ पाशि᳓नोऽति ध᳓न्वेव ताँ᳓ इहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/045/01_A_mandrairindra.md">
-<details open><summary><h6>०१ आ मन्द्रैरिन्द्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/045/01_A_mandrairindra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः

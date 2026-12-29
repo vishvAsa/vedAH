@@ -2,8 +2,8 @@
 title = "०१४ बलासनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/_index.md">
-<details open><summary><h2>०१४ बलासनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 14. Against the balā́sa.
@@ -45,8 +45,8 @@ A charm against consumption
 बला᳓सं स᳓र्वं नाशयाङ्गेष्ठा᳓ य᳓श्च प᳓र्वसु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/01_asthisraMsaM_parusraMsamAsthitam.md">
-<details open><summary><h6>०१ अस्थिस्रंसं परुस्रंसमास्थितम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/01_asthisraMsaM_parusraMsamAsthitam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -166,8 +166,8 @@ Remove thou all Decline that lurks within the members and the joints, The firmly
 छिन᳓द्म्यस्य ब᳓न्धनं मू᳓लमुर्वार्वा᳓ इव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/02_nirbalAsaM_balAsinaH.md">
-<details open><summary><h6>०२ निर्बलासं बलासिनः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/02_nirbalAsaM_balAsinaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -282,8 +282,8 @@ From the consumptive man I pluck Decline as 'twere a severed part. I cut the bon
 अ᳓थो इ᳓ट इव हायनो᳓ऽप द्राह्य᳓वीरहा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/03_nirbalAsetaH_pra.md">
-<details open><summary><h6>०३ निर्बलासेतः प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/03_nirbalAsetaH_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

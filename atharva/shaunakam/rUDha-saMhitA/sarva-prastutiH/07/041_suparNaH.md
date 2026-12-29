@@ -2,8 +2,8 @@
 title = "०४१ सुपर्णः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/041_suparNaH/_index.md">
-<details open><summary><h2>०४१ सुपर्णः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/041_suparNaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 41 (42). To the heavenly falcon (the sun).
@@ -45,8 +45,8 @@ A prayer for prosperity
 त᳓रन्वि᳓श्वान्य᳓वरा र᳓जांसी᳓न्द्रेण स᳓ख्या शिव᳓ आ᳓ जगम्यात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/041_suparNaH/01_ati_dhanvAnyatyapastatarda.md">
-<details open><summary><h6>०१ अति धन्वान्यत्यपस्ततर्द ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/041_suparNaH/01_ati_dhanvAnyatyapastatarda.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -135,8 +135,8 @@ Observing men, and viewing home, the Falcon hath cleft his swift way over wastes
 स᳓ नो नि᳓ यच्छाद्व᳓सु य᳓त्प᳓राभृतमस्मा᳓कमस्तु पितृ᳓षु स्वधा᳓वत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/041_suparNaH/02_shyeno_nRchaxA.md">
-<details open><summary><h6>०२ श्येनो नृचक्षा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/041_suparNaH/02_shyeno_nRchaxA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

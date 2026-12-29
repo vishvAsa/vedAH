@@ -2,8 +2,8 @@
 title = "०५६ सर्पेभ्यो रक्षणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/_index.md">
-<details open><summary><h2>०५६ सर्पेभ्यो रक्षणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 56. For protection from serpents.
@@ -45,8 +45,8 @@ A charm against snakes
 सं᳓यतं न᳓ वि᳓ ष्परद्व्या᳓त्तं न᳓ सं᳓ यमन्न᳓मो देवजने᳓भ्यः।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/01_mA_no.md">
-<details open><summary><h6>०१ मा नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/01_mA_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ Let not the serpent slay us, O Gods, with our children and our folk. Let it not 
 स्वजा᳓य बभ्र᳓वे न᳓मो न᳓मो देवजने᳓भ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/02_namo-stvasitAya_namastirashchirAjaye.md">
-<details open><summary><h6>०२ नमोऽस्त्वसिताय नमस्तिरश्चिराजये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/02_namo-stvasitAya_namastirashchirAjaye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -220,8 +220,8 @@ Be worship paid unto the black, worship to that with stripes across! To the brow
 सं᳓ ते जिह्व᳓या जिह्वां᳓ स᳓म्वास्ना᳓ह आस्य᳙म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/03_saM_te.md">
-<details open><summary><h6>०३ सं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/03_saM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

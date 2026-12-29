@@ -2,8 +2,8 @@
 title = "०२६ नवशालायां घृतहोमः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/_index.md">
-<details open><summary><h2>०२६ नवशालायां घृतहोमः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 26. Accompanying a sacrifice.
@@ -44,8 +44,8 @@ A hymn of invitation to the gods
 य᳓जूंषि यज्ञे᳓ समि᳓धः स्वा᳓हाग्निः᳓ प्रविद्वा᳓निह᳓ वो युनक्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/01_yajUMShi_yajne.md">
-<details open><summary><h6>०१ यजूंषि यज्ञे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/01_yajUMShi_yajne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -124,8 +124,8 @@ In sacrifice for you may sapient Agni--All hail!--use Yajus texts and fuel.
 युन᳓क्तु देवः᳓ सविता᳓ प्रजान᳓न्नस्मि᳓न्यज्ञे᳓ महिषः᳓ स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/02_yunaktu_devaH.md">
-<details open><summary><h6>०२ युनक्तु देवः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/02_yunaktu_devaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -202,8 +202,8 @@ May Savitar the God--All hail!--foreknowing, chief in this sacrifice, employ the
 इ᳓न्द्र उक्थामदा᳓न्यस्मि᳓न्यज्ञे᳓ प्रविद्वा᳓न्युनक्तु सुयु᳓जः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/03_indra_ukthAmadAnyasminyajne.md">
-<details open><summary><h6>०३ इन्द्र उक्थामदान्यस्मिन्यज्ञे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/03_indra_ukthAmadAnyasminyajne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -283,8 +283,8 @@ In this great rite--All hail!--may sapient Indra use lauds, rejoicings, well-yok
 प्रैषा᳓ यज्ञे᳓ निवि᳓दः स्वा᳓हा शिष्टाः᳓ प᳓त्नीभिर्वहतेह᳓ युक्ताः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/04_praiShA_yajne.md">
-<details open><summary><h6>०४ प्रैषा यज्ञे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/04_praiShA_yajne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -360,8 +360,8 @@ Bring Praishas in the rite--All hail!--and Nivids, learned, con- nected, with th
 छ᳓न्दांसि यज्ञे᳓ मरुतः स्वा᳓हा माते᳓व पुत्रं᳓ पिपृतेह᳓ युक्ताः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/05_ChandAMsi_yajne.md">
-<details open><summary><h6>०५ छन्दांसि यज्ञे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/05_ChandAMsi_yajne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -438,8 +438,8 @@ As a dame brings her son--All hail! O Maruts, connected, in the rite bring measu
 ए᳓य᳓मगन्बर्हि᳓षा प्रो᳓क्षणीभिर्यज्ञं᳓ तन्वाना᳓दितिः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/06_eyamaganbarhiShA_proxaNIbhiryajnam.md">
-<details open><summary><h6>०६ एयमगन्बर्हिषा प्रोक्षणीभिर्यज्ञम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/06_eyamaganbarhiShA_proxaNIbhiryajnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -515,8 +515,8 @@ Here Aditi is come--All hail!--preparing the rite with grass and lustral waters.
 वि᳓ष्णुर्युनक्तु बहुधा᳓ त᳓पांस्यस्मि᳓न्यज्ञे᳓ सुयु᳓जः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/07_viShNuryunaktu_bahudhA.md">
-<details open><summary><h6>०७ विष्णुर्युनक्तु बहुधा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/07_viShNuryunaktu_bahudhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -591,8 +591,8 @@ Let Vishnu in this rite in varied manner--All hail! use well- yoked steeds, his 
 त्व᳓ष्टा युनक्तु बहुधा᳓ नु᳓ रूपा᳓ अस्मि᳓न्यज्ञे᳓ युनक्तु सुयु᳓जः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/08_tvaShTA_yunaktu.md">
-<details open><summary><h6>०८ त्वष्टा युनक्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/08_tvaShTA_yunaktu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -694,8 +694,8 @@ Let Tvashtar in this rite in varied manner--All hail!--use forms, his well-yoked
 भ᳓गो युनक्त्वाशि᳓षो न्व᳙स्मा᳓ अस्मि᳓न्यज्ञे᳓ प्रविद्वा᳓न्युनक्तु सुयु᳓जः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/09_bhago_yunaktvAshiSho.md">
-<details open><summary><h6>०९ भगो युनक्त्वाशिषो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/09_bhago_yunaktvAshiSho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -774,8 +774,8 @@ Let Bhaga in this rite use prayers, foreknowing--All hail! for this use well-yok
 सो᳓मो युनक्तु बहुधा᳓ प᳓यांस्यस्मि᳓न्यज्ञे᳓ सुयु᳓जः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/10_somo_yunaktu.md">
-<details open><summary><h6>१० सोमो युनक्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/10_somo_yunaktu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -849,8 +849,8 @@ Let Soma in this rite in varied manner--All hail!--use milk- streams, well-yoked
 इ᳓न्द्रो युनक्तु बहुधा᳓ प᳓यांस्यस्मि᳓न्यज्ञे᳓ सुयु᳓जः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/11_indro_yunaktu.md">
-<details open><summary><h6>११ इन्द्रो युनक्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/11_indro_yunaktu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -931,8 +931,8 @@ Let Indra in this rite in varied manner--All hail!--use powers,. his well-yoked 
 बृ᳓हस्पते ब्र᳓ह्मणा᳓ याह्यर्वा᳓ङ् यज्ञो᳓ अयं᳓ स्व᳙रिदं᳓ य᳓जमानाय स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/12_ashvinA_brahmaNA.md">
-<details open><summary><h6>१२ अश्विना ब्रह्मणा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/026_navashAlAyAM_ghRtahomaH/12_ashvinA_brahmaNA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

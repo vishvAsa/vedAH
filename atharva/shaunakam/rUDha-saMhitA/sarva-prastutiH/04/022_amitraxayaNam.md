@@ -2,8 +2,8 @@
 title = "०२२ अमित्रक्षयणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/_index.md">
-<details open><summary><h2>०२२ अमित्रक्षयणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 22. For the success and prosperity of a king.
@@ -45,8 +45,8 @@ A benediction on a newly consecrated king
 नि᳓रमि᳓त्रानक्ष्णुह्यस्य स᳓र्वांस्ता᳓न्रन्धयास्मा अहमुत्तरे᳓षु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/01_imamindra_vardhaya.md">
-<details open><summary><h6>०१ इममिन्द्र वर्धय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/01_imamindra_vardhaya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -142,8 +142,8 @@ Exalt and strengthen this my Prince, O Indra, Make him sole lord and leader of t
 व᳓र्ष्म क्षत्रा᳓णामय᳓मस्तु रा᳓जे᳓न्द्र श᳓त्रुं रन्धय स᳓र्वमस्मै᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/02_emaM_bhaja.md">
-<details open><summary><h6>०२ एमं भज ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/02_emaM_bhaja.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -279,8 +279,8 @@ Give him a share in village, kine, and horses, and leave his enemy without a por
 अस्मि᳓न्निन्द्र म᳓हि व᳓र्चांसि धेह्यवर्च᳓सं कृणुहि श᳓त्रुमस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/03_ayamastu_dhanapatirdhanAnAmayam.md">
-<details open><summary><h6>०३ अयमस्तु धनपतिर्धनानामयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/03_ayamastu_dhanapatirdhanAnAmayam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -371,8 +371,8 @@ Let him be treasure-lord of goodly treasures, let him as King be master of the p
 अयं᳓ रा᳓जा प्रिय᳓ इ᳓न्द्रस्य भूयात्प्रियो᳓ ग᳓वामो᳓षधीनां पशूना᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/04_asmai_dyAvApRthivI.md">
-<details open><summary><h6>०४ अस्मै द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/04_asmai_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -466,8 +466,8 @@ Like milch-kine yielding milk for warm libations, pour, Heaven and Earth! on him
 य᳓स्त्वा क᳓रदेकवृषं᳓ ज᳓नानामुत᳓ रा᳓ज्ञामुत्तमं᳓ मानवा᳓नाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/05_yunajmi_ta.md">
-<details open><summary><h6>०५ युनज्मि त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/05_yunajmi_ta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -589,8 +589,8 @@ I join in league with thee victorious Indra, with whom men conquer and are ne'er
 एकवृष᳓ इ᳓न्द्रसखा जिगीवां᳓ छत्रूयता᳓मा᳓ भरा भो᳓जनानि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/06_uttarastvamadhare_te.md">
-<details open><summary><h6>०६ उत्तरस्त्वमधरे ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/06_uttarastvamadhare_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -683,8 +683,8 @@ Supreme art thou, beneath thee are thy rivals, and all, O King, who were thine a
 एकवृष᳓ इ᳓न्द्रसखा जिगीवां᳓ छत्रूयता᳓मा᳓ खिदा भो᳓जनानि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/07_siMhapratIko_visho.md">
-<details open><summary><h6>०७ सिंहप्रतीको विशो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/07_siMhapratIko_visho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

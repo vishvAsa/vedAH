@@ -2,8 +2,8 @@
 title = "१०१ वाजीकरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/_index.md">
-<details open><summary><h2>१०१ वाजीकरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 101. For virile power.
@@ -40,8 +40,8 @@ Translated: Griffith, i. 474.—Cf. iv. 4; vi. 72.
 यथाङ्गं᳓ वर्धतां शे᳓पस्ते᳓न योषि᳓तमि᳓ज्जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/01_A_vRShAyasva.md">
-<details open><summary><h6>०१ आ वृषायस्व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/01_A_vRShAyasva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -155,8 +155,8 @@ Taurum age, palpita, incresce et teipsum extende: per totum membrum increscat pe
 ते᳓नास्य᳓ ब्रह्मणस्पते ध᳓नुरिवा᳓ तानया प᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/02_yena_kRSham.md">
-<details open><summary><h6>०२ येन कृषम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/02_yena_kRSham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -247,8 +247,8 @@ Quo debilem stimulant, quo aegrum excitant (homines), hoc, O Brahmanaspatis, huj
 क्र᳓मस्व᳓र्श इव रोहि᳓तम᳓नवग्लायता स᳓दा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/03_AhaM_tanomi.md">
-<details open><summary><h6>०३ आहं तनोमि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/03_AhaM_tanomi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

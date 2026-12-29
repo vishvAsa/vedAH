@@ -2,8 +2,8 @@
 title = "००४ वाजीकरण"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/_index.md">
-<details open><summary><h2>००४ वाजीकरण ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 4. For recovery of virility: with a plant.
@@ -45,8 +45,8 @@ A charm to restore virile power
 तां᳓ त्वा वयं᳓ खनामस्यो᳓षधिं शेपह᳓र्षणीम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/01_ya_tvA.md">
-<details open><summary><h6>०१ य त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/01_ya_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -164,8 +164,8 @@ We dig thee from the earth, the Plant which strengthens and exalts the nerves, T
 उ᳓देजतु प्रजा᳓पतिर्वृ᳓षा शु᳓ष्मेण वाजि᳓ना ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/02_uduShA_udu.md">
-<details open><summary><h6>०२ उदुषा उदु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/02_uduShA_udu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -259,8 +259,8 @@ Let Ushas and let Surya rise, let this the speech I utter rise. Let the strong m
 त᳓तस्ते शु᳓ष्मवत्तरमियं᳓ कृणोत्वो᳓षधिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/03_yathA_sma.md">
-<details open><summary><h6>०३ यथा स्म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/03_yathA_sma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -353,8 +353,8 @@ Sicut tui surgentis (membrum virile) tanquam inflammatum palpitat, hoc illud tui
 सं᳓ पुंसा᳓मिन्द्र वृ᳓ष्ण्यमस्मि᳓न्धेहि तनूवशिन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/04_uchChuShmauShadhInAM_sAra.md">
-<details open><summary><h6>०४ उच्छुष्मौषधीनां सार ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/04_uchChuShmauShadhInAM_sAra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -446,8 +446,8 @@ Sursum (estote) herbarum vires, taurorum vigor. Tu, Indra, corporis potens, viro
 उत᳓ सो᳓मस्य भ्रा᳓तास्युता᳓र्श᳓मसि वृ᳓ष्ण्यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/05_apAM_rasaH.md">
-<details open><summary><h6>०५ अपां रसः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/05_apAM_rasaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -534,8 +534,8 @@ Ros aquarum primigenitus atque arborum, Somae etiam frater es, vatum sacrorum ma
 अद्या᳓स्य᳓ ब्रह्मणस्पते ध᳓नुरिवा᳓ तानया प᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/06_adyAgne_adya.md">
-<details open><summary><h6>०६ अद्याग्ने अद्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/06_adyAgne_adya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -683,8 +683,8 @@ Hodie, Agnis! hodie Savitar! hodie dea Sarasvatis! hodie Brahmanaspatis! hujus f
 क्र᳓मस्व᳓र्श इव रोहि᳓तम᳓नवग्लायता स᳓दा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/07_AhaM_tanomi.md">
-<details open><summary><h6>०७ आहं तनोमि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/07_AhaM_tanomi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 आहं त॑नोमि ते॒ पसो॒ अधि॒ ज्यामि॑व॒ धन्व॑नि ।  
@@ -762,8 +762,8 @@ Velut nervum in arcu ego tuum fascinum extendo. Aggredere (mulierem) semper inde
 अ᳓थ ऋषभ᳓स्य ये᳓ वा᳓जास्ता᳓नस्मि᳓न्धेहि तनूवशिन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/08_ashvasyAshvatarasyAjasya_petvasya.md">
-<details open><summary><h6>०८ अश्वस्याश्वतरस्याजस्य पेत्वस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/08_ashvasyAshvatarasyAjasya_petvasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

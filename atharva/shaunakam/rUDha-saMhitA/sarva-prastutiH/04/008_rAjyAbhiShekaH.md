@@ -2,8 +2,8 @@
 title = "००८ राज्याभिषेकः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/_index.md">
-<details open><summary><h2>००८ राज्याभिषेकः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 8. Accompanying the consecration of a king.
@@ -46,8 +46,8 @@ A benediction at the consecration of a King
 त᳓स्य मृत्यु᳓श्चरति राजसू᳓यं स᳓ रा᳓जा राज्य᳓म᳓नु मन्यतामिद᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/01_bhUto_bhUteShu.md">
-<details open><summary><h6>०१ भूतो भूतेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/01_bhUto_bhUteShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -182,8 +182,8 @@ The Being lays the sap of life in beings: he hath become the sovran Lord of crea
 आ᳓ तिष्ठ मित्रवर्धन तु᳓भ्यं देवा᳓ अ᳓धि ब्रुवन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/02_abhi_prehi.md">
-<details open><summary><h6>०२ अभि प्रेहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/02_abhi_prehi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -349,8 +349,8 @@ mount [the chariot], strengthener of friends; the gods have spoken on your behal
 मह᳓त्त᳓द्वृ᳓ष्णो अ᳓सुरस्य ना᳓मा᳓ विश्व᳓रूपो अमृ᳓तानि तस्थौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/038/04_AtiShThantaM_pari.md">
-<details open><summary><h6>०३ आतिष्ठन्तं परि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/038/04_AtiShThantaM_pari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1006,8 +1006,8 @@ Sie alle schmückten den, der nun emporstieg [die Sonne]; in Glanz gekleidet wan
 वि᳓शस्त्वा स᳓र्वा वाञ्छन्त्वा᳓पो दिव्याः᳓ प᳓यस्वतीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/04_vyAghro_adhi.md">
-<details open><summary><h6>०४ व्याघ्रो अधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/04_vyAghro_adhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1166,8 +1166,8 @@ let all the clans desire you, [and] the heavenly, rich-milked waters.
 ता᳓सां त्वा स᳓र्वासामपा᳓मभि᳓ षिञ्चामि व᳓र्चसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/05_yA_Apo.md">
-<details open><summary><h6>०५ या आपो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/05_yA_Apo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1305,8 +1305,8 @@ Heaven's waters joyous in their milk, the waters of middle air, and those that e
 य᳓था᳓सो मित्रव᳓र्धनस्त᳓था त्वा सविता᳓ करत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/06_abhi_tvA.md">
-<details open><summary><h6>०६ अभि त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/06_abhi_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1396,8 +1396,8 @@ The heavenly waters rich in milk have sprinkled thee with power and might. To be
 समुद्रं᳓ न᳓ सुभु᳓वस्तस्थिवां᳓सं मर्मृज्य᳓न्ते द्वीपि᳓नमप्स्व᳙न्तः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/07_enA_vyAghram.md">
-<details open><summary><h6>०७ एना व्याघ्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/07_enA_vyAghram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

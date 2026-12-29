@@ -2,8 +2,8 @@
 title = "००१ परमं धाम"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/_index.md">
-<details open><summary><h2>००१ परमं धाम ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. Mystic.
@@ -47,8 +47,8 @@ Glorification of the prime cause of all things
 स्वर्वि᳓दो +++(मरुतः)+++ **अभ्य᳙नूषत** व्राः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/01_venastatpashyatparamaM_guhA.md">
-<details open><summary><h6>०१ वेनस्तत्पश्यत्परमं गुहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/01_venastatpashyatparamaM_guhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 vena [1] beholds that highest which is hidden [2],  
@@ -150,8 +150,8 @@ Vena beholds That Highest which lies hidden, wherein this All resumes one form a
 त्री᳓णि पदा᳓नि नि᳓हिता गु᳓हास्य य᳓स्ता᳓नि वे᳓द स᳓ पितु᳓ष्पिता᳓सत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/02_pra_tadvochedamRtasya.md">
-<details open><summary><h6>०२ प्र तद्वोचेदमृतस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/02_pra_tadvochedamRtasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -441,8 +441,8 @@ Knowing Eternity, may the Gandharva declare that station, parted, kept in secret
 यो᳓ देवा᳓नां नामध᳓ ए᳓क एव᳓ तं᳓ संप्रश्नं᳓ भु᳓वना यन्ति स᳓र्वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/03_sa_naH.md">
-<details open><summary><h6>०३ स नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/03_sa_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -549,8 +549,8 @@ He is our kinsman, father, and begetter: he knows all beings and all Ordinances.
 वा᳓चमिव वक्त᳓रि भुवनेष्ठा᳓ धास्यु᳓रेष᳓ नन्वे᳙षो᳓ अग्निः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/04_pari_dyAvApRthivI.md">
-<details open><summary><h6>०४ परि द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/04_pari_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -649,8 +649,8 @@ I have gone forth around the earth and heaven, I have approached the first-born 
 य᳓त्र देवा᳓ अमृ᳓तमानशानाः᳓ समाने᳓ यो᳓नाव᳓ध्यै᳓रयन्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/05_pari_vishvA.md">
-<details open><summary><h6>०५ परि विश्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/05_pari_vishvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

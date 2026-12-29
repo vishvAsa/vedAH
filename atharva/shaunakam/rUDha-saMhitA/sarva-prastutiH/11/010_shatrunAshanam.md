@@ -2,8 +2,8 @@
 title = "०१० शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/_index.md">
-<details open><summary><h2>०१० शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. To conquer enemies: to Trishandhi.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 531; Henry, 129, 169; Griffith, ii. 88; Bloomfield, 126, 
 स᳓र्पा इ᳓तरजना र᳓क्षांस्यमि᳓त्रान᳓नु धावत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/01_uttiShThata_sam.md">
-<details open><summary><h6>०१ उत्तिष्ठत सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/01_uttiShThata_sam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -124,8 +124,8 @@ Rise up, with all your banners rise; prepare your strength, ye vapoury Forms! Se
 त्रि᳓षन्धेस्ते᳓ चे᳓तसि दुर्णा᳓मान उ᳓पासताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/02_IshAM_vo.md">
-<details open><summary><h6>०२ ईशां वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/02_IshAM_vo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -228,8 +228,8 @@ Let those who bear an evil name, in air, in heaven on earth, and men, After Tris
 क्रव्या᳓दो वा᳓तरंहस आ᳓ सजन्त्वमि᳓त्रान्व᳓ज्रेण त्रि᳓षन्धिना ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/03_ayomukhAH_sUchImukhA.md">
-<details open><summary><h6>०३ अयोमुखाः सूचीमुखा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/03_ayomukhAH_sUchImukhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 Metal-headed, point-headed, barb-headed, flesh-eating, with the speed of wind, stick to the enemies, together with the three-pronged vajra.
@@ -318,8 +318,8 @@ Let those with iron faces, with faces like needles or like combs, Flesh-eaters, 
 त्रि᳓षन्धेरियं᳓ से᳓ना सु᳓हितास्तु मे व᳓शे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/04_antardhehi_jAtaveda.md">
-<details open><summary><h6>०४ अन्तर्धेहि जातवेद ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/04_antardhehi_jAtaveda.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -406,8 +406,8 @@ Omniscient Aditya, make full many a corpse to disappear. Let this devoted army o
 अयं᳓ बलि᳓र्व आ᳓हुतस्त्रि᳓षन्धेरा᳓हुतिः प्रिया᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/05_uttiShTha_tvam.md">
-<details open><summary><h6>०५ उत्तिष्ठ त्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/05_uttiShTha_tvam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -491,8 +491,8 @@ Rise up, O Godlike Being, rise, Arbudi, with thine army: this, Tribute is sacrif
 कृ᳓त्येऽमि᳓त्रेभ्यो भव त्रि᳓षन्धेः सह᳓ से᳓नया ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/06_shitipadI_sam.md">
-<details open><summary><h6>०६ शितिपदी सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/06_shitipadI_sam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -576,8 +576,8 @@ May this four-footed White-foot, may this arrow brace and bind thee fast: Togeth
 त्रि᳓षन्धेः से᳓नया जिते᳓ अरुणाः᳓ सन्तु केत᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/07_dhUmAxI_sam.md">
-<details open><summary><h6>०७ धूमाक्षी सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/07_dhUmAxI_sam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -663,8 +663,8 @@ Down let the dim-eyed demon fly, and let her shorteared sister shriek: Red be th
 श्वा᳓पदो म᳓क्षिकाः सं᳓ रभन्तामामा᳓दो गृ᳓ध्राः कु᳓णपे रदन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/08_avAyantAM_paxiNo.md">
-<details open><summary><h6>०८ अवायन्तां पक्षिणो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/08_avAyantAM_paxiNo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -757,8 +757,8 @@ Let all the birds that move on wings come downward, all fowls that roam the heav
 त᳓याह᳓मिन्द्रसंध᳓या स᳓र्वान्देवा᳓निह᳓ हुव इतो᳓ जयत मा᳓मु᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/09_yAmindreNa_sandhAm.md">
-<details open><summary><h6>०९ यामिन्द्रेण सन्धाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/09_yAmindreNa_sandhAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -848,8 +848,8 @@ By that same binding treaty which thou madest, Brihaspati! with Indra! and with 
 असुरक्ष᳓यणं वधं᳓ त्रि᳓षन्धिं दिव्या᳓श्रयन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/10_bRhaspatirAngirasa_RShayo.md">
-<details open><summary><h6>१० बृहस्पतिराङ्गिरस ऋषयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/10_bRhaspatirAngirasa_RShayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -931,8 +931,8 @@ Brihaspati Angirasa, Rishis made strong and keen by prayer, Have set Trishandhi 
 त्रि᳓षन्धिं देवा᳓ अभजन्तौ᳓जसे च ब᳓लाय च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/11_yenAsau_gupta.md">
-<details open><summary><h6>११ येनासौ गुप्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/11_yenAsau_gupta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1015,8 +1015,8 @@ The Gods enjoyed Trishandhi for the sake of energy and power, Him under whose pr
 बृ᳓हस्प᳓तिराङ्गिरसो᳓ व᳓ज्रं य᳓म᳓सिञ्चतासुरक्ष᳓यणं वध᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/12_sarvAMllokAntsamajayandevA_AhutyAnayA.md">
-<details open><summary><h6>१२ सर्वांल्लोकान्त्समजयन्देवा आहुत्यानया ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/12_sarvAMllokAntsamajayandevA_AhutyAnayA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1101,8 +1101,8 @@ The Gods, victorious, won themselves all worlds by this oblation, which Brihaspa
 ते᳓नाह᳓ममूं᳓ से᳓नां नि᳓ लिम्पामि बृहस्पतेऽमि᳓त्रान्हन्म्यो᳓जसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/13_bRhaspatirAngiraso_vajram.md">
-<details open><summary><h6>१३ बृहस्पतिराङ्गिरसो वज्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/13_bRhaspatirAngiraso_vajram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1190,8 +1190,8 @@ That fiend-destroying weapon which Brihaspati Angirasa poured out and made a thu
 इमां᳓ जुषध्वमा᳓हुतिमितो᳓ जयत मा᳓मु᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/14_sarve_devA.md">
-<details open><summary><h6>१४ सर्वे देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/14_sarve_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1273,8 +1273,8 @@ Over to us come all the Gods who eat the hallowed sacrifice With this oblation b
 संधां᳓ महतीं᳓ रक्षत य᳓या᳓ग्रे अ᳓सुरा जिताः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/15_sarve_devA.md">
-<details open><summary><h6>१५ सर्वे देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/15_sarve_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1359,8 +1359,8 @@ Over,to us let all Gods come: dear is Trishandhi's offering. Keen the great pled
 आदित्य᳓ एषामस्त्रं᳓ वि᳓ नाशयतु चन्द्र᳓मा युताम᳓गतस्य प᳓न्थाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/16_vAyuramitrANAmiShvagrANyAnchatu_indra.md">
-<details open><summary><h6>१६ वायुरमित्राणामिष्वग्राण्याञ्चतु इन्द्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/16_vAyuramitrANAmiShvagrANyAnchatu_indra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1460,8 +1460,8 @@ Let Vayu bend the arrow-points of those who are our enemies. Let Indra break the
 तनूपा᳓नं परिपा᳓णं कृण्वाना᳓ य᳓दुपोचिरे᳓ स᳓र्वं त᳓दरसं᳓ कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/17_yadi_preyurdevapurA.md">
-<details open><summary><h6>१७ यदि प्रेयुर्देवपुरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/17_yadi_preyurdevapurA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1548,8 +1548,8 @@ If they have issued forth strongholds of Gods, and made their shields of prayer,
 त्रि᳓षन्धे प्रे᳓हि से᳓नया जयामित्रान्प्र᳓ पद्यस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/18_kravyAdAnuvartayanmRtyunA_cha.md">
-<details open><summary><h6>१८ क्रव्यादानुवर्तयन्मृत्युना च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/18_kravyAdAnuvartayanmRtyunA_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1632,8 +1632,8 @@ With the Flesh-eater and with Death, following the Purohita, On! forward with Tr
 पृषदाज्य᳓प्रणुत्तानां मा᳓मी᳓षां मोचि क᳓श्चन᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/19_triShandhe_tamasA.md">
-<details open><summary><h6>१९ त्रिषन्धे तमसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/19_triShandhe_tamasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1715,8 +1715,8 @@ Do thou, Trishandhi, with the gloom of darkness compass round our foes; Let none
 मु᳓ह्यन्त्वद्या᳓मूः᳓ से᳓ना अमि᳓त्राणां न्यर्बुदे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/20_shitipadI_sam.md">
-<details open><summary><h6>२० शितिपदी सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/20_shitipadI_sam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1801,8 +1801,8 @@ Let White-foot fall upon those wings of our opponents' arma- ment; Mazed and bew
 अन᳓या जहि से᳓नया ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/21_mUDhA_amitrA.md">
-<details open><summary><h6>२१ मूढा अमित्रा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/21_mUDhA_amitrA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1883,8 +1883,8 @@ Mazed are the foemen, Nyarbudi! Slay thou each bravest man of them: with this ou
 ज्यापाशैः᳓ कवचपाशै᳓र᳓ज्मनाभि᳓हतः शयाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/22_yashcha_kavachI.md">
-<details open><summary><h6>२२ यश्च कवची ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/22_yashcha_kavachI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1973,8 +1973,8 @@ Low lie the warrior, mailed, unmailed, each foeman in the rush of war. Down-smit
 स᳓र्वांस्ताँ᳓ अर्बुदे हता᳓ञ्छ्वा᳓नोऽदन्तु भू᳓म्याम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/23_ye_varmiNo.md">
-<details open><summary><h6>२३ ये वर्मिणो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/23_ye_varmiNo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2059,8 +2059,8 @@ The armour-clad, the armourless, enemies clothed with coats of mail, All these s
 स᳓र्वानदन्तु ता᳓न्हता᳓न्गृ᳓ध्राः श्येनाः᳓ पतत्रि᳓णः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/24_ye_rathino.md">
-<details open><summary><h6>२४ ये रथिनो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/24_ye_rathino.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2152,8 +2152,8 @@ Car-borne and carless fighting men, riders and those who go on foot, All these, 
 वि᳓विद्धा ककजा᳓कृता ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/25_sahasrakuNapA_shetAmAmitrI.md">
-<details open><summary><h6>२५ सहस्रकुणपा शेतामामित्री ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/25_sahasrakuNapA_shetAmAmitrI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2233,8 +2233,8 @@ Low let the hostile army lie, thousands of corpses, on the ground, Pierced throu
 य᳓ इमां᳓ प्रती᳓चीमा᳓हुतिममि᳓त्रो नो यु᳓युत्सति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/26_marmAvidhaM_roruvatam.md">
-<details open><summary><h6>२६ मर्माविधं रोरुवतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/26_marmAvidhaM_roruvatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2330,8 +2330,8 @@ With eagles let them eat the evil-hearted, pierced in the vitals, lying crushed 
 त᳓ये᳓न्द्रो हन्तु वृत्रहा᳓ व᳓ज्रेण त्रि᳓षन्धिना ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/27_yAM_devA.md">
-<details open><summary><h6>२७ यां देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/27_yAM_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 With the [ritual] the deva-s attend, which has no failure, by that indra, the slayer of vR^itra, shall kill with the three-pronged vajra.

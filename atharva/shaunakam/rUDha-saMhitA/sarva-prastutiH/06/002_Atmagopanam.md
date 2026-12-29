@@ -2,8 +2,8 @@
 title = "००२ आत्मगोपनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/_index.md">
-<details open><summary><h2>००२ आत्मगोपनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. Praise and prayer to Indra.
@@ -45,8 +45,8 @@ In praise of Indra
 स्तोतु᳓र्यो᳓ व᳓चः शृण᳓वद्ध᳓वं च मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/01_indrAya_somamRtvijaH.md">
-<details open><summary><h6>०१ इन्द्राय सोममृत्विजः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/01_indrAya_somamRtvijaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -163,8 +163,8 @@ For Indra, ministering priests! run ye and press the Soma juice, That he may hea
 वि᳓रप्शिन्वि᳓ मृ᳓धो जहि रक्षस्वि᳓नीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/02_A_yam.md">
-<details open><summary><h6>०२ आ यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/02_A_yam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -247,8 +247,8 @@ Thou into whom the drops find way as sap pours life into a tree, Drive off in th
 यु᳓वा जे᳓ते᳓शानः स᳓ पुरुष्टुतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/03_sunotA_somapAvne.md">
-<details open><summary><h6>०३ सुनोता सोमपाव्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/03_sunotA_somapAvne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०२३ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/_index.md">
-<details open><summary><h2>०२३ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>VH anukramaṇī</summary>
 
 शत्रुनाशनम्।  
@@ -24,8 +24,8 @@ It appears that hymns 20-23 were omitted--JBH
 आ᳓पो य᳓द्वस्त᳓पस्ते᳓न तं᳓ प्र᳓ति तपत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/01_Apo_yadvastapastena.md">
-<details open><summary><h6>०१ आपो यद्वस्तपस्तेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/01_Apo_yadvastapastena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -119,8 +119,8 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 आ᳓पो य᳓द्वस्ह᳓रस्ते᳓न तं᳓ प्र᳓ति हरत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/02_Apo_yadvasharastena.md">
-<details open><summary><h6>०२ आपो यद्वस्हरस्तेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/02_Apo_yadvasharastena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 आपो॒ यद् वो॒ हर॒स्तेन॒ तं प्रति॑ हरत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥२॥
@@ -199,8 +199,8 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 आ᳓पो य᳓द्वोऽर्चि᳓स्ते᳓न तं᳓ प्र᳓त्यर्चत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/03_Apo_yadvo-rchistena.md">
-<details open><summary><h6>०३ आपो यद्वोऽर्चिस्तेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/03_Apo_yadvo-rchistena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 आपो॒ यद् वो॒ऽर्चिस्तेन॒ तं प्रत्य॑र्चत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥३॥
@@ -279,8 +279,8 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 आ᳓पो य᳓द्वः शोचि᳓स्ते᳓न तं᳓ प्र᳓ति शोचत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/04_Apo_yadvaH.md">
-<details open><summary><h6>०४ आपो यद्वः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/04_Apo_yadvaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 आपो॒ यद् वः॑ शो॒चिस्तेन॒ तं प्रति॑ शोचत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥४॥
@@ -359,8 +359,8 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 आ᳓पो य᳓द्वस्ते᳓जस्ते᳓न त᳓मतेज᳓सं कृणुत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/05_Apo_yadvastejastena.md">
-<details open><summary><h6>०५ आपो यद्वस्तेजस्तेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/05_Apo_yadvastejastena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 आपो॒ यद् व॒स्तेज॒स्तेन॒ तम॑ते॒जसं॑ कृणुत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥५॥

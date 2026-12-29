@@ -2,8 +2,8 @@
 title = "०१७ ब्रह्मजाया"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/_index.md">
-<details open><summary><h2>०१७ ब्रह्मजाया ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 17. The Brahman's wife.
@@ -41,8 +41,8 @@ The abduction and restoration of a Brahman's wife
 वीडु᳓हरास्त᳓प उग्रं᳓ मयोभू᳓रा᳓पो देवीः᳓ प्रथमजा᳓ ऋत᳓स्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/01_te_avadanprathamA_brahmakilbiShe_akUpAraH.md">
-<details open><summary><h6>०१ तेऽवदन्प्रथमा ब्रह्मकिल्बिषेऽकूपारः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/01_te_avadanprathamA_brahmakilbiShe_akUpAraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -464,8 +464,8 @@ Diese sprachen zuerst, als das Vergehen gegen den Brahmanen ausgeführt war: das
 अग्नि᳓र् हो᳓ता हस्तगृ᳓ह्या᳓ निनाय
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/02_somo_rAjA.md">
-<details open><summary><h6>०२ सोमो राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/02_somo_rAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -843,8 +843,8 @@ König Soma gab zuerst die Gattin des Brahmanen zurück, ohne Zürnen, Brautwerb
 न᳓ दूता᳓य प्रहे᳓या तस्थ एषा᳓ त᳓था राष्ट्रं᳓ गुपितं᳓ क्षत्रि᳓यस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/03_hastenaiva_grAhya.md">
-<details open><summary><h6>०३ हस्तेनैव ग्राह्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/03_hastenaiva_grAhya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1283,8 +1283,8 @@ identicjil meaning; emendation to *dūtyā̀ya* is desirable. Ppp. reads
 सा᳓ ब्रह्मजाया᳓ वि᳓ दुनोति राष्ट्रं᳓ य᳓त्र प्रा᳓पादि शश᳓ उल्कुषी᳓मान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/04_yAmAhustArakaiShA_vikeshIti.md">
-<details open><summary><h6>०४ यामाहुस्तारकैषा विकेशीति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/04_yAmAhustArakaiShA_vikeshIti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1409,8 +1409,8 @@ She whom they call the star with loosened tresses, descending as. misfortune on 
 ते᳓न जाया᳓म᳓न्वविन्दद्बृ᳓हस्प᳓तिः सो᳓मेन नीतां᳓ जुह्वं᳙ न᳓ देवाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/05_brahmachArI_charati.md">
-<details open><summary><h6>०५ ब्रह्मचारी चरति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/05_brahmachArI_charati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1801,8 +1801,8 @@ Der, welcher das Brahmanengelübde abgelegt hat, geht als geschäftiger Diener w
 भीमा᳓ जाया᳓ ब्राह्मण᳓स्यो᳓पनीता दुर्धां᳓ दधाति परमे᳓ व्योमन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/04_devA_etasyAmavadanta.md">
-<details open><summary><h6>०६ देवा वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/04_devA_etasyAmavadanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2207,8 +2207,8 @@ Die Götter und die sieben alten Sänger, welche sich zur Busse niedergesetzt ha
 वीरा᳓ ये᳓ तृह्य᳓न्ते मिथो᳓ ब्रह्मजाया᳓ हिनस्ति ता᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/07_ye_garbhA.md">
-<details open><summary><h6>०७ ये गर्भा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/07_ye_garbhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2325,8 +2325,8 @@ When infants die, untimely born, when herds of cattle waste away, When heroes st
 ब्रह्मा᳓ चे᳓द्ध᳓स्तम᳓ग्रहीत्स᳓ एव᳓ प᳓तिरेकधा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/08_uta_yatpatayo.md">
-<details open><summary><h6>०८ उत यत्पतयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/08_uta_yatpatayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2441,8 +2441,8 @@ Even if ten former husbands--none a Brahman--had espoused a dame, And then a Bra
 त᳓त्सू᳓र्यः प्रब्रुव᳓न्नेति पञ्च᳓भ्यो मानवे᳓भ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/09_brAhmaNa_eva.md">
-<details open><summary><h6>०९ ब्राह्मण एव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/09_brAhmaNa_eva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2555,8 +2555,8 @@ Not Vaisya, not Rajanya, no, the Brahman is indeed her lord: This Surya in his c
 रा᳓जानः सत्यं᳓ गृह्णाना᳓ ब्रह्मजायां᳓ पु᳓नर्ददुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/10_punarvai_devA.md">
-<details open><summary><h6>१० पुनर्वै देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/10_punarvai_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2640,8 +2640,8 @@ So then the Gods restored her, so men gave the woman back again. Princes who kep
 ऊ᳓र्जं पृथिव्या᳓ भक्त्वो᳓रुगाय᳓मु᳓पासते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/07_punardAya_brahmajAyAM.md">
-<details open><summary><h6>११ पुनर्दाय ब्रह्मजायाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/07_punardAya_brahmajAyAM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2982,8 +2982,8 @@ Wenn sie des Brahmanen Gattin zurückgegeben und durch die Götter ihre Entsünd
 य᳓स्मिन्राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/12_nAsya_jAyA.md">
-<details open><summary><h6>१२ नास्य जाया ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/12_nAsya_jAyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3067,8 +3067,8 @@ No lovely wife who brings her dower in hundreds rests upon his bed, Within whose
 य᳓स्मिन्राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/13_na_vikarNaH.md">
-<details open><summary><h6>१३ न विकर्णः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/13_na_vikarNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3148,8 +3148,8 @@ No broad-browed calf with wide-set ears is ever in his homestead born. Within wh
 य᳓स्मिन्राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/14_nAsya_xattA.md">
-<details open><summary><h6>१४ नास्य क्षत्ता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/14_nAsya_xattA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3231,8 +3231,8 @@ No steward, golden-necklaced, goes before the meat-trays of the man. Within whos
 य᳓स्मिन्राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/15_nAsya_shvetaH.md">
-<details open><summary><h6>१५ नास्य श्वेतः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/15_nAsya_shvetaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3312,8 +3312,8 @@ No black-eared courser, white of hue, moves proudly, harnessed to his car, In wh
 य᳓स्मिन्राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/16_nAsya_xetre.md">
-<details open><summary><h6>१६ नास्य क्षेत्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/16_nAsya_xetre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3396,8 +3396,8 @@ No lily grows with oval bulbs, no lotus-pool is in his field, In whose dominion 
 य᳓स्मिन्राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/17_nAsmai_pRshnim.md">
-<details open><summary><h6>१७ नास्मै पृश्निम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/17_nAsmai_pRshnim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3480,8 +3480,8 @@ The men whose task it is to milk drain not the brindled cow for him, In whose do
 वि᳓जानिर्य᳓त्र ब्राह्मणो᳓ रा᳓त्रिं व᳓सति पाप᳓या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/18_nAsya_dhenuH.md">
-<details open><summary><h6>१८ नास्य धेनुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/18_nAsya_dhenuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

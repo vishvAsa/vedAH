@@ -2,8 +2,8 @@
 title = "११६ मधुमदन्नम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/_index.md">
-<details open><summary><h2>११६ मधुमदन्नम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 116. For relief from guilt.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 443; Griffith, i. 309.
 वैवस्वते᳓ रा᳓जनि त᳓ज्जुहोम्य᳓थ यज्ञि᳓यं म᳓धुमदस्तु नो᳓ऽन्नम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/01_yadyAmaM_chakrurnikhananto.md">
-<details open><summary><h6>०१ यद्यामं चक्रुर्निखनन्तो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/01_yadyAmaM_chakrurnikhananto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ The wealth which husbandmen aforetime, digging, like men who find their food wit
 मातु᳓र्य᳓दे᳓न इषितं᳓ न आ᳓गन्य᳓द्वा पिता᳓ऽपराद्धो जिहीडे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/02_vaivasvataH_kRNavadbhAgadheyam.md">
-<details open><summary><h6>०२ वैवस्वतः कृणवद्भागधेयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/02_vaivasvataH_kRNavadbhAgadheyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -263,8 +263,8 @@ May he, Vaivasvata, prepare our portion; May he whose share is mead with mead be
 या᳓वन्तो अस्मा᳓न्पित᳓रः स᳓चन्ते ते᳓षां स᳓र्वेषां शिवो᳓ अस्तु मन्युः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/03_yadIdaM_mAturyadi.md">
-<details open><summary><h6>०३ यदीदं मातुर्यदि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/03_yadIdaM_mAturyadi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

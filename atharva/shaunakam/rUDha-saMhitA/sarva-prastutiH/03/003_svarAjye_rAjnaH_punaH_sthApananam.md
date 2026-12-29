@@ -2,8 +2,8 @@
 title = "००३ स्वराज्ये राज्ञः पुनः स्थापननम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/_index.md">
-<details open><summary><h2>००३ स्वराज्ये राज्ञः पुनः स्थापननम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 3. For the restoration of a king.
@@ -45,8 +45,8 @@ A charm for the restoration of an expelled king
 युञ्ज᳓न्तु त्वा मरु᳓तो विश्व᳓वेदस आ᳓मुं᳓ नय न᳓मसा रात᳓हव्यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/01_achikradatsvapA_iha.md">
-<details open><summary><h6>०१ अचिक्रदत्स्वपा इह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/01_achikradatsvapA_iha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -156,8 +156,8 @@ Loudly he roared. Here let him labour deftly. Spread, Agni, over spacious earth 
 य᳓द्गायत्रीं᳓ बृहती᳓मर्क᳓मस्मै सौत्रामण्या᳓ द᳓धृषन्त देवाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/02_dUre_chitsantamaruShAsa.md">
-<details open><summary><h6>०२ दूरे चित्सन्तमरुषास ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/02_dUre_chitsantamaruShAsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -288,8 +288,8 @@ Though he be far away, let the red horses bring Indra, bring the sage to us and 
 इ᳓न्द्रस्त्वा ह्वयतु विड्भ्य᳓ आभ्यः᳓ श्येनो᳓ भूत्वा᳓ वि᳓श आ᳓ पतेमाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/03_adbhyastvA_rAja.md">
-<details open><summary><h6>०३ अद्भ्यस्त्वा राज ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/03_adbhyastvA_rAja.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -420,8 +420,8 @@ King Varuna call thee hither from the waters! From hills and mountains Soma call
 अश्वि᳓ना प᳓न्थां कृणुतां सुगं᳓ त इमं᳓ सजाता अभिसं᳓विशध्वम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/04_shyeno_havyam.md">
-<details open><summary><h6>०४ श्येनो हव्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/04_shyeno_havyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -545,8 +545,8 @@ May the hawk bring the man who must be summoned, from far away, in alien land, a
 इन्द्राग्नी᳓ वि᳓श्वे देवा᳓स्ते विशि᳓ क्षे᳓ममदीधरन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/05_hvayantu_tvA.md">
-<details open><summary><h6>०५ ह्वयन्तु त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/05_hvayantu_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -666,8 +666,8 @@ Let thine opponents call thee back. Thy friends have chosen, thee again. Indra a
 अ᳓पाञ्चमिन्द्र तं᳓ कृत्वा᳓थेम᳓मिहा᳓व गमय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/06_yaste_havam.md">
-<details open><summary><h6>०६ यस्ते हवम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/06_yaste_havam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

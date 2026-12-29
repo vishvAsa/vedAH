@@ -2,8 +2,8 @@
 title = "००४ अध्यात्मम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/_index.md">
-<details open><summary><h2>००४ अध्यात्मम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 4. Extolling the sun.
@@ -48,8 +48,8 @@ A glorification of the Sun as the only Deity
 स᳓ एति सविता᳓ स्व᳙र्दिव᳓स्पृष्ठे᳙वचा᳓कशत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/01_sa_eti.md">
-<details open><summary><h6>०१ स एति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/01_sa_eti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -122,8 +122,8 @@ Down looking, on the ridge of sky Savitar goes to highest heaven.
 रश्मि᳓भिर्न᳓भ आ᳓भृतं महेन्द्र᳓ एत्या᳓वृतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/02_rashmibhirnabha_AbhRtam.md">
-<details open><summary><h6>०२ रश्मिभिर्नभ आभृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/02_rashmibhirnabha_AbhRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -195,8 +195,8 @@ To misty cloud filled with his rays Mahendra goes encompassed round.
 स᳓ धाता᳓ स᳓ विधर्ता᳓ स᳓ वायु᳓र्न᳓भ उ᳓च्छ्रितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/03_sa_dhAtA.md">
-<details open><summary><h6>०३ स धाता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/03_sa_dhAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -271,8 +271,8 @@ Creator and Ordainer, he is Vayu, he is lifted cloud.
 सो᳓र्यमा᳓ स᳓ व᳓रुणः स᳓ रुद्रः᳓ स᳓ महादेवः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/04_soryamA_sa.md">
-<details open><summary><h6>०४ सोर्यमा स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/04_soryamA_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -345,8 +345,8 @@ Rudra, and Mahadeva, he is Aryaman and Varuna.
 सो᳓ अग्निः᳓ स᳓ उ सू᳓र्यः स᳓ उ एव᳓ महायमः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/05_so_agniH.md">
-<details open><summary><h6>०५ सो अग्निः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/05_so_agniH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -422,8 +422,8 @@ Agni is he, and Siirya, he is verily Mahayama.
 तं᳓ वत्सा᳓ उ᳓प तिष्ठन्त्ये᳓कशीर्षाणो युता᳓ द᳓श ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/06_taM_vatsA.md">
-<details open><summary><h6>०६ तं वत्सा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/06_taM_vatsA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -500,8 +500,8 @@ Calves, joined, stand close beside him, ten in number, with one single head.
 पश्चा᳓त्प्रा᳓ञ्च आ᳓ तन्वन्ति य᳓दुदे᳓ति वि᳓ भासति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/07_pashchAtprAncha_A.md">
-<details open><summary><h6>०७ पश्चात्प्राञ्च आ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/07_pashchAtprAncha_A.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -575,8 +575,8 @@ From west to east they bend their way: when he mounts up he shines afar.
 त᳓स्यैष᳓ मा᳓रुतो गणः᳓ स᳓ एति शिक्या᳓कृतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/08_tasyaiSha_mAruto.md">
-<details open><summary><h6>०८ तस्यैष मारुतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/08_tasyaiSha_mAruto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -651,8 +651,8 @@ His are these banded Maruts: they move gathered close like porters' thongs.
 रश्मि᳓भिर्न᳓भ आ᳓भृतं महेन्द्र᳓ एत्या᳓वृतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/09_rashmibhirnabha_AbhRtam.md">
-<details open><summary><h6>०९ रश्मिभिर्नभ आभृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/09_rashmibhirnabha_AbhRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -725,8 +725,8 @@ To misty cloud filled with his rays Mahendra goes encompassed round,
 त᳓स्येमे᳓ न᳓व को᳓शा विष्टम्भा᳓ नवधा᳓ हिताः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/10_tasyeme_nava.md">
-<details open><summary><h6>१० तस्येमे नव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/10_tasyeme_nava.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -799,8 +799,8 @@ His are the nine supports, the casks set in nine several places here.
 स᳓ प्रजा᳓भ्यो वि᳓ पश्यति य᳓च्च प्राण᳓ति य᳓च्च न᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/11_sa_prajAbhyo.md">
-<details open><summary><h6>११ स प्रजाभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/11_sa_prajAbhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -877,8 +877,8 @@ He keeppeth watch o'er creatures, all that breatheth and that breatheth not.
 त᳓मिदं᳓ नि᳓गतं स᳓हः स᳓ एष᳓ ए᳓क एकवृ᳓दे᳓क एव᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/12_tamidaM_nigatam.md">
-<details open><summary><h6>१२ तमिदं निगतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/12_tamidaM_nigatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -956,8 +956,8 @@ This conquering might hath entered him, He is the sole the simple One, the One a
 एते᳓ अस्मिन्देवा᳓ एकवृ᳓तो भवन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/13_ete_asmindevA.md">
-<details open><summary><h6>१३ एते अस्मिन्देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/13_ete_asmindevA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

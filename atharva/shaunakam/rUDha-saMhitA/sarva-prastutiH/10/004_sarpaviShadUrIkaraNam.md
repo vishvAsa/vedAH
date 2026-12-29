@@ -2,8 +2,8 @@
 title = "००४ सर्पविषदूरीकरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/_index.md">
-<details open><summary><h2>००४ सर्पविषदूरीकरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 4. Against snakes and their poison.
@@ -47,8 +47,8 @@ A charm to destroy venomous serpents
 अ᳓हीनामपमा᳓ र᳓थः स्थाणु᳓मारद᳓थार्षत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/01_indrasya_prathamo.md">
-<details open><summary><h6>०१ इन्द्रस्य प्रथमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/01_indrasya_prathamo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -175,8 +175,8 @@ not an aorist can be coördinated with *ārat*.
 र᳓थस्य ब᳓न्धुरम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/02_darbhaH_shochistarUNakamashvasya.md">
-<details open><summary><h6>०२ दर्भः शोचिस्तरूणकमश्वस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/02_darbhaH_shochistarUNakamashvasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -259,8 +259,8 @@ horse's tail: the reed's plume is their chariot seat.
 उदप्लुत᳓मिव दा᳓र्व᳓हीनामरसं᳓ विषं᳓ वा᳓रुग्र᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/03_ava_shveta.md">
-<details open><summary><h6>०३ अव श्वेत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/03_ava_shveta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -385,8 +385,8 @@ Strike out, white courser! with thy foot, strike both with fore and hinder foot,
 उदप्लुत᳓मिव दा᳓र्व᳓हीनामरसं᳓ विषं᳓ वा᳓रुग्र᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/04_aranghuSho_nimajyonmaja.md">
-<details open><summary><h6>०४ अरङ्घुषो निमज्योन्मज ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/04_aranghuSho_nimajyonmaja.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -500,8 +500,8 @@ Loud neighing he hath dived below, and rising up again replied, Stayed the dire 
 पैद्वो᳓ रथर्व्याः᳓ शि᳓रः सं᳓ बिभेद पृदाक्वाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/05_paidvo_hanti.md">
-<details open><summary><h6>०५ पैद्वो हन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/05_paidvo_hanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -597,8 +597,8 @@ Paidva kills Kasarnila, kills both the white Serpent and the black, Paidva hath 
 अ᳓हीन्व्य᳙स्यतात्पथो᳓ ये᳓न स्मा वय᳓मेम᳓सि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/06_paidva_prehi.md">
-<details open><summary><h6>०६ पैद्व प्रेहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/06_paidva_prehi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -683,8 +683,8 @@ Go onward, horse of Pedu! go thou first: we follow after thee. Cast thou aside t
 इमा᳓न्य᳓र्वतः पदा᳓हिघ्न्यो᳓ वाजि᳓नीवतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/07_idaM_paidvo.md">
-<details open><summary><h6>०७ इदं पैद्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/07_idaM_paidvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -779,8 +779,8 @@ Here was the horse of Pedu born: this is the way that takes him hence. These are
 अस्मि᳓न्क्षे᳓त्रे द्वा᳓व᳓ही स्त्री᳓ च पु᳓मांश्च ता᳓वुभा᳓वरसा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/08_saMyataM_na.md">
-<details open><summary><h6>०८ संयतं न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/08_saMyataM_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -904,8 +904,8 @@ Let him not close the opened mouth, nor open that which now is closed. Two snake
 घने᳓न हन्मि वृ᳓श्चिकम᳓हिं दण्डे᳓ना᳓गतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/09_arasAsa_ihAhayo.md">
-<details open><summary><h6>०९ अरसास इहाहयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/09_arasAsa_ihAhayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1001,8 +1001,8 @@ Powerless are the serpents here, those that are near and those afar. I kill the 
 इ᳓न्द्रो मे᳓ऽहिमघाय᳓न्तम᳓हिं पैद्वो᳓ अरन्धयत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/10_aghAshvasyedaM_bheShajamubhayo.md">
-<details open><summary><h6>१० अघाश्वस्येदं भेषजमुभयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/10_aghAshvasyedaM_bheShajamubhayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1115,8 +1115,8 @@ This is the remedy against Aghasva and the adder, both: Indra and Paidva have su
 इमे᳓ पश्चा᳓ पृ᳓दाकवः प्रदी᳓ध्यत आसते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/11_paidvasya_manmahe.md">
-<details open><summary><h6>११ पैद्वस्य मन्महे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/11_paidvasya_manmahe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1220,8 +1220,8 @@ We fix our thoughts on Pedu's horse, strong, off-spring of a stedfast line. Behi
 जघा᳓ने᳓न्द्रो जघ्निमा᳓ वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/12_naShTAsavo_naShTaviShA.md">
-<details open><summary><h6>१२ नष्टासवो नष्टविषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/12_naShTAsavo_naShTaviShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1298,8 +1298,8 @@ Bereft of life and poison they lie slain by bolt-armed Indra's hand. Indra and w
 द᳓र्विं क᳓रिक्रतं श्वित्रं᳓ दर्भे᳓ष्वसितं᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/13_hatAstirashchirAjayo_nipiShTAsaH.md">
-<details open><summary><h6>१३ हतास्तिरश्चिराजयो निपिष्टासः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/13_hatAstirashchirAjayo_nipiShTAsaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1380,8 +1380,8 @@ Tiraschirajis have been slain, and vipers crushed and brayed to bits. Slay Darvi
 हिरण्य᳓यीभिर᳓भ्रिभिर्गिरीणा᳓मु᳓प सा᳓नुषु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/14_kairAtikA_kumArikA.md">
-<details open><summary><h6>१४ कैरातिका कुमारिका ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/14_kairAtikA_kumArikA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1483,8 +1483,8 @@ The young maid of Kirata race, a little damsel, digs the drug, Digs it with shov
 स᳓ वै᳓ स्वज᳓स्य ज᳓म्भन उभ᳓योर्वृ᳓श्चिकस्य च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/15_AyamaganyuvA_bhiShakpRshnihAparAjitaH.md">
-<details open><summary><h6>१५ आयमगन्युवा भिषक्पृश्निहापराजितः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/15_AyamaganyuvA_bhiShakpRshnihAparAjitaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1567,8 +1567,8 @@ Hither the young uuconquered leech who slays the speckled snake hath come. He ve
 वा᳙तापर्जन्यो᳙भा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/16_indro_me-himarandhayanmitrashcha.md">
-<details open><summary><h6>१६ इन्द्रो मेऽहिमरन्धयन्मित्रश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/16_indro_me-himarandhayanmitrashcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1675,8 +1675,8 @@ Indra, Mitra and Varuna, and Vata and Parjanya both have given the serpent up to
 स्वजं᳓ ति᳓रश्चिराजिं कसर्णी᳓लं द᳓शोनसिम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/17_indro_me-himarandhayatpRdAkum.md">
-<details open><summary><h6>१७ इन्द्रो मेऽहिमरन्धयत्पृदाकुम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/17_indro_me-himarandhayatpRdAkum.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1760,8 +1760,8 @@ Indra hath given him up to me, the female viper and the male, The adder, him wit
 ते᳓षामु तृह्य᳓माणानां कः᳓ स्वित्ते᳓षामसद्र᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/18_indro_jaghAna.md">
-<details open><summary><h6>१८ इन्द्रो जघान ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/18_indro_jaghAna.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1872,8 +1872,8 @@ O Serpent, Indra hath destroyed the sire who first engendered thee: And when the
 सि᳓न्धोर्म᳓ध्यं परे᳓त्य व्य᳙निजम᳓हेर्विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/19_saM_hi.md">
-<details open><summary><h6>१९ सं हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/19_saM_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1985,8 +1985,8 @@ Their heads have I seized firmly as a fisher grasps the spotted prey, Waded half
 हता᳓स्ति᳓रश्चिराजयो नि᳓पिष्टासः पृ᳓दाकवः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/20_ahInAM_sarveShAm.md">
-<details open><summary><h6>२० अहीनां सर्वेषाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/20_ahInAM_sarveShAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2064,8 +2064,8 @@ Let the floods hurry on and bear the poison of all snakes afar. Tiraschirajis ha
 न᳓याम्य᳓र्वतीरिवा᳓हे निरै᳓तु ते विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/21_oShadhInAmahaM_vRNa.md">
-<details open><summary><h6>२१ ओषधीनामहं वृण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/21_oShadhInAmahaM_vRNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2148,8 +2148,8 @@ As from the salutary plants I deftly pick the fibres out, And guide them skilful
 कान्दाविषं᳓ कन᳓क्नकं निरै᳓त्वै᳓तु ते विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/22_yadagnau_sUrye.md">
-<details open><summary><h6>२२ यदग्नौ सूर्ये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/22_yadagnau_sUrye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2264,8 +2264,8 @@ All poison that the sun and fire, all that the earth and plants contain, Poison 
 ये᳓षां जाता᳓नि बहुधा᳓ महा᳓न्ति ते᳓भ्यः सर्पे᳓भ्यो न᳓मसा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/23_ye_agnijA.md">
-<details open><summary><h6>२३ ये अग्निजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/23_ye_agnijA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2384,8 +2384,8 @@ Serpents which fire or plants have generated, those which have sprung from water
 अधस्पदे᳓न ते पद᳓मा᳓ ददे विषदू᳓षणम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/24_taudI_nAmAsi.md">
-<details open><summary><h6>२४ तौदी नामासि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/24_taudI_nAmAsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2499,8 +2499,8 @@ Thou art a maid called Taudi, or Ghritachi is thy name. Thy place; Is underneath
 अ᳓धा विष᳓स्य य᳓त्ते᳓जोऽवाची᳓नं त᳓देतु ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/25_angAdangAtpra_chyAvaya.md">
-<details open><summary><h6>२५ अङ्गादङ्गात्प्र च्यावय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/25_angAdangAtpra_chyAvaya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2586,8 +2586,8 @@ From every member drive away the venom, and avoid the heart. Then let the poison
 दंष्टा᳓रम᳓न्वगाद्विष᳓म᳓हिरमृत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/26_Are_abhUdviShamaraudviShe.md">
-<details open><summary><h6>२६ आरे अभूद्विषमरौद्विषे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/26_Are_abhUdviShamaraudviShe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

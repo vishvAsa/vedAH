@@ -2,8 +2,8 @@
 title = "०५५ सौमनस्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/_index.md">
-<details open><summary><h2>०५५ सौमनस्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 55. For various blessings.
@@ -45,8 +45,8 @@ A prayer for general protection and prosperity
 ते᳓षाम᳓ज्यानिं यतमो᳓ व᳓हाति त᳓स्मै मा देवाः प᳓रि धत्तेह᳓ स᳓र्वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/01_ye_panthAno.md">
-<details open><summary><h6>०१ ये पन्थानो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/01_ye_panthAno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -174,8 +174,8 @@ Of all the many God-frequented pathways that traverse realms between the earth a
 आ᳓ नो गो᳓षु भ᳓जता᳓ प्रजा᳓यां निवात᳓ इ᳓द्वः शरणे᳓ स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/02_grIShmo_hemantaH.md">
-<details open><summary><h6>०२ ग्रीष्मो हेमन्तः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/02_grIShmo_hemantaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -269,8 +269,8 @@ Maintain us in well-being Summer, Winter Dew-time and Spring, Autumn, and Rainy 
 ते᳓षां वयं᳓ सुमतौ᳓ यज्ञि᳓यानाम᳓पि भद्रे᳓ सौमनसे᳓ स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/03_idAvatsarAya_parivatsarAya.md">
-<details open><summary><h6>०३ इदावत्सराय परिवत्सराय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/03_idAvatsarAya_parivatsarAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

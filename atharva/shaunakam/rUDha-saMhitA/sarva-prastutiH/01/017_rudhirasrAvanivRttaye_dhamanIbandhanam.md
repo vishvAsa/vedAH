@@ -2,8 +2,8 @@
 title = "०१७ रुधिरस्रावनिवृत्तये धमनीबन्धनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/_index.md">
-<details open><summary><h2>०१७ रुधिरस्रावनिवृत्तये धमनीबन्धनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 17. To stop the vessels of the body.
@@ -45,8 +45,8 @@ A charm to be used at venesection
 अभ्रा᳓तर इव जाम᳓यस्ति᳓ष्ठन्तु हत᳓वर्चसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/01_amUryA_yanti.md">
-<details open><summary><h6>०१ अमूर्या यन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/01_amUryA_yanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -131,8 +131,8 @@ Those maidens there, the veins, who run their course in robes of ruddy hue, Must
 कनिष्ठिका᳓ च ति᳓ष्ठति ति᳓ष्ठादि᳓द्धम᳓निर्मही᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/02_tiShThAvare_tiShTha.md">
-<details open><summary><h6>०२ तिष्ठावरे तिष्ठ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/02_tiShThAvare_tiShTha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -246,8 +246,8 @@ Stay still, thou upper vein, stay still, thou lower, stay, thou midmost one, The
 अ᳓स्थुरि᳓न्मध्यमा᳓ इमाः᳓ साक᳓म᳓न्ता अरंसत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/03_shatasya_dhamanInAm.md">
-<details open><summary><h6>०३ शतस्य धमनीनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/03_shatasya_dhamanInAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -355,8 +355,8 @@ Among a thousand vessels charged with blood, among a thousand veins, Even these 
 ति᳓ष्ठतेल᳓यता सु᳓ कम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/04_pari_vaH.md">
-<details open><summary><h6>०४ परि वः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/04_pari_vaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

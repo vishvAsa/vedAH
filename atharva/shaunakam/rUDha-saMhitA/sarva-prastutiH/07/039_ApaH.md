@@ -2,8 +2,8 @@
 title = "०३९ आपः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/039_ApaH/_index.md">
-<details open><summary><h2>०३९ आपः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/039_ApaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 39 (40). In praise of Sarasvant (?).
@@ -45,8 +45,8 @@ A sacrificial charm for rain and prosperity
 अभीपतो᳓ वृष्ट्या᳓ तर्प᳓यन्तमा᳓ नो गोष्ठे᳓ रयिष्ठां᳓ स्थापयाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/039_ApaH/01_divyaM_suparNam.md">
-<details open><summary><h6>०१ दिव्यं सुपर्णम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/039_ApaH/01_divyaM_suparNam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

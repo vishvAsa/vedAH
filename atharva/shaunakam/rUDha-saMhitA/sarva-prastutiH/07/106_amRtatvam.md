@@ -2,8 +2,8 @@
 title = "१०६ अमृतत्वम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/106_amRtatvam/_index.md">
-<details open><summary><h2>१०६ अमृतत्वम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/106_amRtatvam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 106 (111). Deprecation for offenses.
@@ -40,8 +40,8 @@ Translated: Henry, 41, 117; Griffith, i. 379.
 त᳓तः पाहि त्वं᳓ नः प्रचेतः शुभे᳓ स᳓खिभ्यो अमृतत्व᳓मस्तु नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/106_amRtatvam/01_yadasmRti_chakRma.md">
-<details open><summary><h6>०१ यदस्मृति चकृम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/106_amRtatvam/01_yadasmRti_chakRma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

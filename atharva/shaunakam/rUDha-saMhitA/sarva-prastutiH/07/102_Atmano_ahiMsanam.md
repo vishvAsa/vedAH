@@ -2,8 +2,8 @@
 title = "१०२ आत्मनोऽहिंसनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/102_Atmano_ahiMsanam/_index.md">
-<details open><summary><h2>१०२ आत्मनोऽहिंसनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/102_Atmano_ahiMsanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 102 (107). Accompanying self-relief.
@@ -40,8 +40,8 @@ Translated: Henry, 41, 115; Griffith, i. 378.
 मेक्षा᳓म्यूर्ध्व᳓स्ति᳓ष्ठन्मा᳓ मा हिंसिषुरीश्वराः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/102_Atmano_ahiMsanam/01_namaskRtya_dyAvApRthivIbhyAmantarixAya.md">
-<details open><summary><h6>०१ नमस्कृत्य द्यावापृथिवीभ्यामन्तरिक्षाय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/102_Atmano_ahiMsanam/01_namaskRtya_dyAvApRthivIbhyAmantarixAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

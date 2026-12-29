@@ -2,8 +2,8 @@
 title = "०१५ अभयम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/_index.md">
-<details open><summary><h2>०१५ अभयम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 15. For safety and success.
@@ -45,8 +45,8 @@ A prayer for peace and security
 म᳓घवञ्छग्धि᳓ त᳓व त्वं᳓ न ऊति᳓भिर्वि᳓ द्वि᳓षो वि᳓ मृ᳓धो जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/061/13_yata_indra.md">
-<details open><summary><h6>०१ यत इन्द्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/061/13_yata_indra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -475,8 +475,8 @@ Was uns, o Indra, Furcht erregt, davor verschaff uns Sicherheit; Gewähr, o star
 मा᳓ नः से᳓ना अ᳓ररुषीरु᳓प गुर्वि᳓षूचीरिन्द्र द्रुहो᳓ वि᳓ नाशय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/02_indraM_vayamanUrAdham.md">
-<details open><summary><h6>०२ इन्द्रं वयमनूराधम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/02_indraM_vayamanUrAdham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -571,8 +571,8 @@ We call on Indra, on the liberal giver: we will be prosperous in men and cattle.
 स᳓ रक्षिता᳓ चरमतः᳓ स᳓ मध्यतः᳓ स᳓ पश्चा᳓त्स᳓ पुर᳓स्तान्नो अस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/03_indrastrAtota_vRtrahA.md">
-<details open><summary><h6>०३ इन्द्रस्त्रातोत वृत्रहा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/03_indrastrAtota_vRtrahA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -701,8 +701,8 @@ Best, making household wealth increase. Indra our saviour, kills the foe. May he
 उग्रा᳓ त इन्द्र स्थ᳓विरस्य बाहू᳓ उ᳓प क्षयेम शरणा᳓ बृह᳓न्ता ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/04_uruM_no.md">
-<details open><summary><h6>०४ उरुं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/04_uruM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -833,8 +833,8 @@ Lead us to ample room. O thou who knowest, to happiness security, and sunlight. 
 अ᳓भयं पश्चा᳓द᳓भयं पुर᳓स्तादुत्तरा᳓दधरा᳓द᳓भयं नो अस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/05_abhayaM_naH.md">
-<details open><summary><h6>०५ अभयं नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/05_abhayaM_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -955,8 +955,8 @@ May air's mid-region give us peace and safety, safety may both these, Heaven and
 अ᳓भयं न᳓क्तम᳓भयं दि᳓वा नः स᳓र्वा आ᳓शा म᳓म मित्रं᳓ भवन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/06_abhayaM_mitrAdabhayamamitrAdabhayam.md">
-<details open><summary><h6>०६ अभयं मित्रादभयममित्रादभयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/06_abhayaM_mitrAdabhayamamitrAdabhayam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

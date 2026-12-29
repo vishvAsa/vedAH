@@ -2,8 +2,8 @@
 title = "०३६ पतिवेदनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/_index.md">
-<details open><summary><h2>०३६ पतिवेदनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 36. To get a husband for a woman.
@@ -45,8 +45,8 @@ A charm to secure a husband for a marriageable girl
 जुष्टा᳓ वरे᳓षु स᳓मनेषु वल्गु᳓रोषं᳓ प᳓त्या सौ᳓भगमस्त्वस्यै᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/01_A_no.md">
-<details open><summary><h6>०१ आ नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/01_A_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -145,8 +145,8 @@ To please us may the suitor come, O Agni, seeking this maid and bringing us good
 धातु᳓र्देव᳓स्य सत्ये᳓न कृणो᳓मि पतिवे᳓दनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/02_somajuShTaM_brahmajuShTamaryamNA.md">
-<details open><summary><h6>०२ सोमजुष्टं ब्रह्मजुष्टमर्यम्णा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/02_somajuShTaM_brahmajuShTamaryamNA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -244,8 +244,8 @@ As bliss beloved by Soma, dear to Prayer, and stored by Arya- man, With the God 
 सु᳓वाना पुत्रा᳓न्म᳓हिषी भवाति गत्वा᳓ प᳓तिं सुभ᳓गा वि᳓ राजतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/03_iyamagne_nArI.md">
-<details open><summary><h6>०३ इयमग्ने नारी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/03_iyamagne_nArI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -377,8 +377,8 @@ O Agni, may this woman find a husband. Then verily King Soma makes her happy. Ma
 एवा᳓ भ᳓गस्य जुष्टे᳓य᳓मस्तु ना᳓री सं᳓प्रिया प᳓त्या᳓विराधयन्ती ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/04_yathAkharo_maghavaMshchArureSha.md">
-<details open><summary><h6>०४ यथाखरो मघवंश्चारुरेष ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/04_yathAkharo_maghavaMshchArureSha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -485,8 +485,8 @@ As this lair, Maghavan! that is fair to look on was dear to wild things as a ple
 त᳓योपप्र᳓तारय यो᳓ वरः᳓ प्रतिकाम्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/05_bhagasya_nAvamA.md">
-<details open><summary><h6>०५ भगस्य नावमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/05_bhagasya_nAvamA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -569,8 +569,8 @@ Mount up, embark on Bhaga's ship, the full, the inexhaustible, Thereon bring hit
 स᳓र्वं प्रदक्षिणं᳓ कृणु यो᳓ वरः᳓ प्रतिकाम्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/06_A_krandaya.md">
-<details open><summary><h6>०६ आ क्रन्दय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/06_A_krandaya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -654,8 +654,8 @@ Call out to him, O Lord of Wealth! Make thou the lover well- inclined. Set each 
 एते᳓ प᳓तिभ्यस्त्वा᳓मदुः प्रतिकामा᳓य वे᳓त्तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/07_idaM_hiraNyam.md">
-<details open><summary><h6>०७ इदं हिरण्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/07_idaM_hiraNyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -751,8 +751,8 @@ Here is the Bdellium and the gold, the Auksha and the bliss are here: These brin
 त्व᳓मस्यै धेहि ओषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/08_A_te.md">
-<details open><summary><h6>०८ आ ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/08_A_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

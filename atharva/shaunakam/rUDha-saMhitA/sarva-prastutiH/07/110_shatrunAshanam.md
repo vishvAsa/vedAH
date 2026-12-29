@@ -2,8 +2,8 @@
 title = "११० शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/_index.md">
-<details open><summary><h2>११० शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 110 (115). To Indra and Agni: for help.
@@ -40,8 +40,8 @@ Translated: Henry, 43, 121; Griffith, i. 381.
 उभा᳓ हि᳓ वृत्रह᳓न्तमा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/01_agna_indrashcha.md">
-<details open><summary><h6>०१ अग्न इन्द्रश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/01_agna_indrashcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -128,8 +128,8 @@ Resistless, Agni, Indra, smite his foemen for the worshipper, For best foe-slaye
 प्र᳓ चर्षणी᳓ वृ᳓षणा व᳓ज्रबाहू अग्नि᳓मि᳓न्द्रं वृत्रह᳓णा हुवेऽह᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/02_yAbhyAmajayantsvaragra_eva.md">
-<details open><summary><h6>०२ याभ्यामजयन्त्स्वरग्र एव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/02_yAbhyAmajayantsvaragra_eva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -228,8 +228,8 @@ Agni I call, and Indra, foe-destroyers, swift moving, heroes, Gods who wield the
 इ᳓न्द्र गीर्भि᳓र्न आ᳓ विश य᳓जमानाय सुन्वते᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/03_upa_tvA.md">
-<details open><summary><h6>०३ उप त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/03_upa_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

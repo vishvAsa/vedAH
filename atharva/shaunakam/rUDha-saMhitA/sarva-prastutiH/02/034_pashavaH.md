@@ -2,8 +2,8 @@
 title = "०३४ पशवः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/_index.md">
-<details open><summary><h2>०३४ पशवः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 34. Accompanying the sacrifice of an animal.
@@ -45,8 +45,8 @@ A prayer accompanying an animal sacrifice
 नि᳓ष्क्रीतः स᳓ यज्ञि᳓यं भाग᳓मेतु राय᳓स्पो᳓षा य᳓जमानं सचन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/01_ya_Ishe.md">
-<details open><summary><h6>०१ य ईशे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/01_ya_Ishe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -152,8 +152,8 @@ May this, of all the beasts that Pasupati rules, Lord of animals,. quadruped and
 उपा᳓कृतं शशमानं᳓ य᳓द᳓स्थात्प्रिय᳓म्देवा᳓नाम᳓प्येतु पा᳓थः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/02_pramunchanto_bhuvanasya.md">
-<details open><summary><h6>०२ प्रमुञ्चन्तो भुवनस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/02_pramunchanto_bhuvanasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -294,8 +294,8 @@ Distinct is the breath of the sacrificer from the animal;
 अग्नि᳓ष्टा᳓न᳓ग्रे प्र᳓ मुमोक्तु देवो᳓ विश्व᳓कर्मा प्रज᳓या संरराणः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/03_ye_badhyamAnamanu.md">
-<details open><summary><h6>०३ ये बध्यमानमनु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/03_ye_badhyamAnamanu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -394,8 +394,8 @@ Those who are looking, deep in meditation, on the bound ani- mal with eye and sp
 वायु᳓ष्टा᳓न᳓ग्रे प्र᳓ मुमोक्तु देवः᳓ प्रजा᳓पतिः प्रज᳓या संरराणः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/04_ye_grAmyAH.md">
-<details open><summary><h6>०४ ये ग्राम्याः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/04_ye_grAmyAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -487,8 +487,8 @@ Tame animals of every shape, though varied in colour, manifold. alike in nature 
 दि᳓वं गछ प्र᳓ति तिष्ठा श᳓रीरैः स्वर्गं᳓ याहि पथि᳓भिर्देवया᳓नैः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/05_prajAnantaH_prati.md">
-<details open><summary><h6>०५ प्रजानन्तः प्रति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/05_prajAnantaH_prati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

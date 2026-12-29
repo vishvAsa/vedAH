@@ -2,8 +2,8 @@
 title = "००५ प्रतिसरो मणिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/_index.md">
-<details open><summary><h2>००५ प्रतिसरो मणिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. Against witchcraft etc.: with an amulet.
@@ -44,8 +44,8 @@ A charm accompanying investiture with an amulet
 वीर्य᳙वान्त्सपत्नहा᳓ शू᳓रवीरः परिपा᳓णः सुमङ्ग᳓लः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/01_ayaM_pratisaro.md">
-<details open><summary><h6>०१ अयं प्रतिसरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/01_ayaM_pratisaro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ Upon the strong is bound the strong, this magic cord, this Amu- let, Potent, foe
 प्रत्य᳓क्कृत्या᳓ दूष᳓यन्नेति वीरः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/02_ayaM_maNiH.md">
-<details open><summary><h6>०२ अयं मणिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/02_ayaM_maNiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -245,8 +245,8 @@ This Charm, foe-slayer, served by many heroes, strong, power- ful, victorious, a
 अने᳓नाजयद्द्या᳓वापृथिवी᳓ उभे᳓ इमे᳓ अने᳓नाजयत्प्रदि᳓शश्च᳓तस्रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/03_anenendro_maNinA.md">
-<details open><summary><h6>०३ अनेनेन्द्रो मणिना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/03_anenendro_maNinA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -367,8 +367,8 @@ With this same Amulet wise Indra routed the Asuras, with this he slaughtered Vri
 ओ᳓जस्वान्विमृधो᳓ वशी᳓ सो᳓ अस्मा᳓न्पातु सर्व᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/04_ayaM_srAktyo.md">
-<details open><summary><h6>०४ अयं स्राक्त्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/04_ayaM_srAktyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -476,8 +476,8 @@ May this encircling magic cord, this Amulet of Sraktya wood, Mighty, subduing en
 ते᳓ मे देवाः᳓ पुरो᳓हिताः प्रती᳓चीः कृत्याः᳓ प्रतिसरै᳓रजन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/05_tadagnirAha_tadu.md">
-<details open><summary><h6>०५ तदग्निराह तदु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/05_tadagnirAha_tadu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -602,8 +602,8 @@ This Agni hath declared, Soma declared it, Brihaspati, and Savitar, and Indra. S
 ते᳓ मे देवाः᳓ पुरो᳓हिताः प्रती᳓चीः कृत्याः᳓ प्रतिसरै᳓रजन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/06_antardadhe_dyAvApRthivI.md">
-<details open><summary><h6>०६ अन्तर्दधे द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/06_antardadhe_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -690,8 +690,8 @@ I have obscured the heaven and earth, yea, and the daylight and the sun. So may 
 सू᳓र्य इव दि᳓वमारु᳓ह्य वि᳓ कृत्या᳓ बाधते वशी᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/07_ye_srAktyam.md">
-<details open><summary><h6>०७ ये स्राक्त्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/07_ye_srAktyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -801,8 +801,8 @@ Whoever for his armour takes an amulet of the Sraktya tree, Like the Sun risen u
 अ᳓जैषं स᳓र्वाः पृ᳓तना वि᳓ मृ᳓धो हन्मि रक्ष᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/08_srAktyena_maNinA.md">
-<details open><summary><h6>०८ स्राक्त्येन मणिना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/08_srAktyena_maNinA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -907,8 +907,8 @@ With Amulet of Sraktya wood, as with a thoughtful Rishi's aid, In every fight ha
 उभ᳓यीस्ताः᳓ प᳓रा यन्तु पराव᳓तो नवतिं᳓ नाव्या᳙ अ᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/09_yAH_kRtyA.md">
-<details open><summary><h6>०९ याः कृत्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/09_yAH_kRtyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1046,8 +1046,8 @@ All witchcraft of Angirases,"all witchcraft wrought by Asuras, All witchcraft se
 प्रजा᳓पतिः परमेष्ठी᳓ विरा᳓ड्वैश्वानर᳓ ऋ᳓षयश्च स᳓र्वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/10_asmai_maNim.md">
-<details open><summary><h6>१० अस्मै मणिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/10_asmai_maNim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1134,8 +1134,8 @@ May the Gods bind the Charm on him for armour, Indra, and Vishnu, Savitar Rudra,
 य᳓मै᳓च्छामा᳓विदाम तं᳓ प्रतिस्पा᳓शनम᳓न्तितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/11_uttamo_asyoShadhInAmanaDvAnjagatAmiva.md">
-<details open><summary><h6>११ उत्तमो अस्योषधीनामनड्वाञ्जगतामिव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/11_uttamo_asyoShadhInAmanaDvAnjagatAmiva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1233,8 +1233,8 @@ Thou art the chief of all the plants, even as a bull among the beasts. A tiger o
 अ᳓थो सपत्नक᳓र्शनो यो᳓ बि᳓भर्तीमं᳓ मणि᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/12_sa_idvyAghro.md">
-<details open><summary><h6>१२ स इद्व्याघ्रो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/12_sa_idvyAghro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1321,8 +1321,8 @@ A tiger verily is he, he is a lion, and a bull, Subduer of his foes is he, the m
 स᳓र्वा दि᳓शो वि᳓ राजति यो᳓ बि᳓भर्तीमं᳓ मणि᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/13_nainaM_ghnantyapsaraso.md">
-<details open><summary><h6>१३ नैनं घ्नन्त्यप्सरसो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/13_nainaM_ghnantyapsaraso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1438,8 +1438,8 @@ No mortal beings slay him, no Gandharvas, no Apsarases; O'er all the regions he 
 मणिं᳓ सह᳓स्रवीर्यं व᳓र्म देवा᳓ अकृण्वत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/14_kashyapastvAmasRjata_kashyapastvA.md">
-<details open><summary><h6>१४ कश्यपस्त्वामसृजत कश्यपस्त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/14_kashyapastvAmasRjata_kashyapastvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1535,8 +1535,8 @@ Kasyapa formed and fashioned thee, Kasyapa raised and sent thee forth. Indra wor
 प्रत्य᳓क्त्व᳓मिन्द्र तं᳓ जहि व᳓ज्रेण शत᳓पर्वणा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/15_yastvA_kRtyAbhiryastvA.md">
-<details open><summary><h6>१५ यस्त्वा कृत्याभिर्यस्त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/15_yastvA_kRtyAbhiryastvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1623,8 +1623,8 @@ Whoever would destroy thee with Diksha-rites, sacrifices, spells, Meet him and s
 प्रजां᳓ ध᳓नं च रक्षतु परिपा᳓णः सुमङ्ग᳓लः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/16_ayamidvai_pratIvarta.md">
-<details open><summary><h6>१६ अयमिद्वै प्रतीवर्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/16_ayamidvai_pratIvarta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1734,8 +1734,8 @@ Verily let this Amulet, circular, potent, conquering, Happy and fortunate defenc
 इ᳓न्द्रासपत्नं᳓ नः पश्चा᳓ज्ज्यो᳓तिः शूर पुर᳓स्कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/17_asapatnaM_no.md">
-<details open><summary><h6>१७ असपत्नं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/17_asapatnaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1820,8 +1820,8 @@ Brave Indra, set before us light, peace and security from below, Peace and secur
 व᳓र्म म इ᳓न्द्रश्चाग्नि᳓श्च व᳓र्म धाता᳓ दधातु मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/18_varma_me.md">
-<details open><summary><h6>१८ वर्म मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/18_varma_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1916,8 +1916,8 @@ My coat of mail is Heaven and Earth, my coat of mail is Day and Sun: A coat of m
 त᳓न्मे तन्वं᳙ त्रायतां सर्व᳓तो बृह᳓दा᳓युष्माञ्जर᳓दष्टिर्य᳓था᳓सानि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/19_aindrAgnaM_varma.md">
-<details open><summary><h6>१९ ऐन्द्राग्नं वर्म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/19_aindrAgnaM_varma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2043,8 +2043,8 @@ Not all the Gods may pierce, all leagued together, the vast strong shield which 
 इमं᳓ मेथि᳓मभिसं᳓विशध्वं तनूपा᳓नं त्रिव᳓रूथमो᳓जसे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/20_A_mAruxaddevamaNirmahyA.md">
-<details open><summary><h6>२० आ मारुक्षद्देवमणिर्मह्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/20_A_mAruxaddevamaNirmahyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2160,8 +2160,8 @@ Let the Gods' Charm be bound on me to keep me safe from every ill. Come ye and e
 दीर्घायुत्वा᳓य शत᳓शारदाया᳓युष्माञ्जर᳓दष्टिर्य᳓था᳓सत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/21_asminnindro_ni.md">
-<details open><summary><h6>२१ अस्मिन्निन्द्रो नि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/21_asminnindro_ni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2275,8 +2275,8 @@ In this let Indra lay a store of valour: approach ye Gods, and enter it together
 स᳓ त्वा रक्षतु सर्व᳓तो दि᳓वा न᳓क्तं च विश्व᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/22_svastidA_vishAm.md">
-<details open><summary><h6>२२ स्वस्तिदा विशाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/22_svastidA_vishAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

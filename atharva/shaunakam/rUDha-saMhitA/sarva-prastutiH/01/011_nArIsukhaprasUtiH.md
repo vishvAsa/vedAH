@@ -2,8 +2,8 @@
 title = "०११ नारी–सुखप्रसूतिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/_index.md">
-<details open><summary><h2>०११ नारी–सुखप्रसूतिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 11. For successful childbirth.
@@ -45,8 +45,8 @@ A charm to be used at child-birth
 सि᳓स्रतां ना᳓र्यृत᳓प्रजाता वि᳓ प᳓र्वाणि जिहतां सूतवा᳓ उ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/01_vaShaTte_pUShannasmintsUtAvaryamA.md">
-<details open><summary><h6>०१ वषट्ते पूषन्नस्मिन्त्सूतावर्यमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/01_vaShaTte_pUShannasmintsUtAvaryamA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -148,8 +148,8 @@ Vashat to thee. O Pushan At this birth let Aryaman the Sage perform as Hotar-pri
 देवा᳓ ग᳓र्भं स᳓मैरयन्तं᳓ व्यूर्णुवन्तु सू᳓तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/02_chatasro_divaH.md">
-<details open><summary><h6>०२ चतस्रो दिवः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/02_chatasro_divaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -268,8 +268,8 @@ Four are the regions of the sky, and four the regions of the earth: The Gods hav
 श्रथ᳓या सूषणे त्व᳓म᳓व त्वं᳓ बिष्कले सृज ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/03_sUShA_vyUrNotu.md">
-<details open><summary><h6>०३ सूषा व्यूर्णोतु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/03_sUShA_vyUrNotu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -393,8 +393,8 @@ Puerpera (infatem) detegat: nos uterum aperimus. Lexa teipsam, puerpera. Tu, par
 अ᳓वैतु पृ᳓श्नि शे᳓वलं शु᳓ने जरा᳓य्व᳓त्तवे᳓ऽव जरा᳓यु पद्यताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/04_neva_mAMse.md">
-<details open><summary><h6>०४ नेव मांसे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/04_neva_mAMse.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -498,8 +498,8 @@ Descendat viscosa placenta, cani, comedenda placenta; decidat placenta.
 वि᳓ मात᳓रं च पुत्रं᳓ च वि᳓ कुमारं᳓ जरा᳓युणा᳓व जरा᳓यु पद्यताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/05_vi_te.md">
-<details open><summary><h6>०५ वि ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/05_vi_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -591,8 +591,8 @@ Diffindo tuum urinae ductum, diffindo vaginam, diffindo inguina. Matrem natumque
 एवा᳓ त्वं᳓ दशमास्य साकं᳓ जरा᳓युणा पता᳓व जरा᳓यु पद्यताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/06_yathA_vAto.md">
-<details open><summary><h6>०६ यथा वातो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/06_yathA_vAto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

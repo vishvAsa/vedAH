@@ -2,8 +2,8 @@
 title = "०२८ दर्भमणिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/_index.md">
-<details open><summary><h2>०२८ दर्भमणिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 28. For various blessings: with an amulet of darbhá.
@@ -48,8 +48,8 @@ A charm for the destruction of enemies
 दर्भं᳓ सपत्नद᳓म्भनं द्विषत᳓स्त᳓पनं हृदः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/01_imaM_badhnAmi.md">
-<details open><summary><h6>०१ इमं बध्नामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/01_imaM_badhnAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -157,8 +157,8 @@ On thee I bind this Amulet for lengthened life and brilliancy. The rival-quellin
 दुर्हा᳓र्दः स᳓र्वांस्त्वं᳓ दर्भ घर्म᳓ इवाभी᳓न्त्संताप᳓यन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/02_dviShatastApayanhRdaH_shatrUNAm.md">
-<details open><summary><h6>०२ द्विषतस्तापयन्हृदः शत्रूणाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/02_dviShatastApayanhRdaH_shatrUNAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -291,8 +291,8 @@ Burning the spirit of the foe, vexing the heart of enemies. Darbha, on every sid
 हृदः᳓ सप᳓त्नानां भिन्द्धी᳓न्द्र इव विरुज᳓न् बल᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/03_gharma_ivAbhitapandarbha.md">
-<details open><summary><h6>०३ घर्म इवाभितपन्दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/03_gharma_ivAbhitapandarbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -416,8 +416,8 @@ O Darbha, burning round like heat, consuming foes, O Amulet,. Like Indra rending
 उद्य᳓न्त्व᳓चमिव भू᳓म्याः शि᳓र एषां᳓ वि᳓ पातय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/04_bhinddhi_darbha.md">
-<details open><summary><h6>०४ भिन्द्धि दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/04_bhinddhi_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -532,8 +532,8 @@ Cleave through. O Darbha, Amulet, my foes', mine adversaries'. heart. Rise thou 
 भिन्द्धि᳓ मे स᳓र्वान्दुर्हा᳓र्दो भिन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/05_bhinddhi_darbha.md">
-<details open><summary><h6>०५ भिन्द्धि दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/05_bhinddhi_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -648,8 +648,8 @@ Cleave thou my rivals, Darbha, cleave the men who fain would, fight with me. Cle
 छिन्द्धि᳓ मे स᳓र्वान्दुर्हा᳓र्दो छिन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/06_Chinddhi_darbha.md">
-<details open><summary><h6>०६ छिन्द्धि दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/06_Chinddhi_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -760,8 +760,8 @@ Wound thou, my rivals, Darbha, etc. (as in 5, substituting. 'wound' for cleave.)
 वृश्च᳓ मे स᳓र्वान्दुर्हा᳓र्दो वृश्च᳓ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/07_vRshcha_darbha.md">
-<details open><summary><h6>०७ वृश्च दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/07_vRshcha_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -843,8 +843,8 @@ Tear thou my rivals, Darbha, etc.
 कृन्त᳓ मे स᳓र्वान्दुर्हा᳓र्दो कृन्त᳓ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/08_kRnta_darbha.md">
-<details open><summary><h6>०८ कृन्त दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/08_kRnta_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -958,8 +958,8 @@ How thou my rivals, Darbha, etc.
 पिंश᳓ मे स᳓र्वान्दुर्हा᳓र्दो पिंश᳓ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/09_piMsha_darbha.md">
-<details open><summary><h6>०९ पिंश दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/09_piMsha_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1053,8 +1053,8 @@ Carve thou my rivals, Darbha, etc.
 वि᳓ध्य मे स᳓र्वान्दुर्हा᳓र्दो वि᳓ध्य मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/10_vidhya_darbha.md">
-<details open><summary><h6>१० विध्य दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/10_vidhya_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

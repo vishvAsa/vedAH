@@ -2,8 +2,8 @@
 title = "००८ नक्षत्राणी"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/_index.md">
-<details open><summary><h2>००८ नक्षत्राणी ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 8. For well-being: to the asterisms etc.
@@ -36,8 +36,8 @@ The mss., and so SPP., have the incorrect accent prákalpayan in c; it is emende
 प्रकल्प᳓यंश्चन्द्र᳓मा या᳓न्ये᳓ति स᳓र्वाणि म᳓मैता᳓नि शिवा᳓नि सन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/01_yAni_naxatrANi.md">
-<details open><summary><h6>०१ यानि नक्षत्राणि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/01_yAni_naxatrANi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -127,8 +127,8 @@ Benign to me be all those Lunar Mansions to which the Moon as he moves on doth h
 यो᳓गं प्र᳓ पद्ये क्षे᳓मं च क्षे᳓मं प्र᳓ पद्ये यो᳓गं च न᳓मोऽहोरात्रा᳓भ्यामस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/02_aShTAviMshAni_shivAni.md">
-<details open><summary><h6>०२ अष्टाविंशानि शिवानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/02_aShTAviMshAni_shivAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -229,8 +229,8 @@ Propitious, mighty, let the eight-and-twenty together deal me out my share of pr
 सुह᳓वमग्ने स्वस्त्य᳙मर्त्यं᳓ गत्वा᳓ पु᳓नरा᳓याभिन᳓न्दन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/03_svastitaM_me.md">
-<details open><summary><h6>०३ स्वस्तितं मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/03_svastitaM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -333,8 +333,8 @@ Fair be my sunset, fair my morn and evening and day with. lucky chase and happy 
 स᳓र्वैर्मे रिक्तकुम्भा᳓न्प᳓रा ता᳓न्त्सवितः सुव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/04_anuhavaM_parihavam.md">
-<details open><summary><h6>०४ अनुहवं परिहवम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/04_anuhavaM_parihavam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -459,8 +459,8 @@ Excitement and invoking cry, ill-omened sneezing and reproof, All sounds of empt
 शिवा᳓ ते पाप ना᳓सिकां पु᳓ण्यगश्चाभि᳓ मेहताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/05_apapApaM_parixavam.md">
-<details open><summary><h6>०५ अपपापं परिक्षवम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/05_apapApaM_parixavam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -586,8 +586,8 @@ May we escape an evil sneeze, enjoy the sneeze of happy luck, And may our nostri
 सध्री᳓चीरिन्द्र ताः᳓ कृत्वा᳓ म᳓ह्यं शिव᳓तमास्कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/06_imA_yA.md">
-<details open><summary><h6>०६ इमा या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/06_imA_yA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -709,8 +709,8 @@ These flames of Brahmanaspati borne to all quarters in the- wind, Turn them all 
 स्वस्ति᳓ नो अस्त्व᳓भयं नो अस्तु न᳓मोऽहोरत्रा᳓भ्यामस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/07_svasti_no.md">
-<details open><summary><h6>०७ स्वस्ति नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/07_svasti_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०७५ अघ्न्याः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/075_aghnyAH/_index.md">
-<details open><summary><h2>०७५ अघ्न्याः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/075_aghnyAH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 75 (79). Praise and prayer to the kine.
@@ -45,8 +45,8 @@ A blessing on cows
 मा᳓ व स्तेन᳓ ईशत मा᳓घ᳓शंसः प᳓रि वो रुद्र᳓स्य हेति᳓र्वृणक्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/075_aghnyAH/01_prajAvatIH_sUyavase.md">
-<details open><summary><h6>०१ प्रजावतीः सूयवसे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/075_aghnyAH/01_prajAvatIH_sUyavase.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ Let not a thief or wicked man possess you: let not the dart of Rudra come anear 
 इमं᳓ गोष्ठ᳓मिदं᳓ स᳓दो घृते᳓नास्मा᳓न्त्स᳓मुक्षत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/075_aghnyAH/02_padajnA_stha.md">
-<details open><summary><h6>०२ पदज्ञा स्थ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/075_aghnyAH/02_padajnA_stha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

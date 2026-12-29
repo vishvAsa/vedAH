@@ -2,8 +2,8 @@
 title = "०१४ वस्युनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/_index.md">
-<details open><summary><h2>०१४ वस्युनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 14. Against sadā́nvās.
@@ -41,8 +41,8 @@ A charm to banish vermin and noxious creatures
 स᳓र्वाश्च᳓ण्डस्य नप्त्यो᳙ नाश᳓यामः सदा᳓न्वाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/01_niHsAlAM_dhRShNum.md">
-<details open><summary><h6>०१ निःसालां धृष्णुम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/01_niHsAlAM_dhRShNum.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -160,8 +160,8 @@ Forth from the hall the bold, the sharp, the greedy one, the single-voiced, Sada
 नि᳓र्वो मगुन्द्या दुहितरो गृहे᳓भ्यश्चातयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/02_nirvo_goShThAdajAmasi.md">
-<details open><summary><h6>०२ निर्वो गोष्ठादजामसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/02_nirvo_goShThAdajAmasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -280,8 +280,8 @@ We drive you forth from cattle-shed, from axle, from within the wain, Ye daughte
 त᳓त्र से᳓दिर्न्यु᳙च्यतु स᳓र्वाश्च यातुधान्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/03_asau_yo.md">
-<details open><summary><h6>०३ असौ यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/03_asau_yo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -372,8 +372,8 @@ Yonder let the Arayis dwell, there where that house is down below. Let utter ind
 गृह᳓स्य बुध्न᳓ आ᳓सीनास्ता᳓ इ᳓न्द्रो व᳓ज्रेणा᳓धि तिष्ठतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/04_bhUtapatirnirajatvindrashchetaH_sadAnvAH.md">
-<details open><summary><h6>०४ भूतपतिर्निरजत्विन्द्रश्चेतः सदान्वाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/04_bhUtapatirnirajatvindrashchetaH_sadAnvAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -497,8 +497,8 @@ May Bhutapati drive away, and Indra, the Sadanvas hence. Let Indra with his bolt
 य᳓दि स्थ᳓ द᳓स्युभ्यो जाता᳓ न᳓श्यतेतः᳓ सदा᳓न्वाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/05_yadi_stha.md">
-<details open><summary><h6>०५ यदि स्थ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/05_yadi_stha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -611,8 +611,8 @@ Whether ye be of farm and field, or whether ye be sent by men, Or be ye sprung f
 अ᳓जैषं स᳓र्वानाजी᳓न्वो न᳓श्यतेतः᳓ सदा᳓न्वाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/06_pari_dhAmAnyAsAmAshurgAShThAmivAsaran.md">
-<details open><summary><h6>०६ परि धामान्यासामाशुर्गाष्ठामिवासरन् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/06_pari_dhAmAnyAsAmAshurgAShThAmivAsaran.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "११२ पाशमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/_index.md">
-<details open><summary><h2>११२ पाशमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 112. For expiation of overslaughing.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 469; Grill, 15, 171; Griffith, i. 306; Bloomfield, AJP. x
 स᳓ ग्रा᳓ह्याः पा᳓शान्वि᳓ चृत प्रजान᳓न्तु᳓भ्यं देवा᳓ अ᳓नु जानन्तु वि᳓श्वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/01_mA_jyeShTham.md">
-<details open><summary><h6>०१ मा ज्येष्ठम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/01_mA_jyeShTham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ Let not this one, O Agni, wound the highest of these: preserve thou him from utt
 स᳓ ग्रा᳓ह्याः पा᳓शान्वि᳓ चृत प्रजान᳓न्पितापुत्रौ᳓ मात᳓रं मुञ्च स᳓र्वान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/02_unmuncha_pAshAMstvamagna.md">
-<details open><summary><h6>०२ उन्मुञ्च पाशांस्त्वमग्न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/02_unmuncha_pAshAMstvamagna.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -233,8 +233,8 @@ Rend thou the; bonds of these asunder, Agni! the, threefold noose whereby the th
 वि᳓ ते᳓ मुच्यन्तं विमु᳓चो हि᳓ स᳓न्ति भ्रूणघ्नि᳓ पूषन्दुरिता᳓नि मृक्ष्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/03_yebhiH_pAshaiH.md">
-<details open><summary><h6>०३ येभिः पाशैः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/03_yebhiH_pAshaiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

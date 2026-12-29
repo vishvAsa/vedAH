@@ -2,8 +2,8 @@
 title = "०६६ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/_index.md">
-<details open><summary><h2>०६६ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 66. For success against enemies.
@@ -45,8 +45,8 @@ A charm for the destruction and plunder of enemies
 स᳓मर्पयेन्द्र महता᳓ वधे᳓न द्रा᳓त्वेषामघहारो᳓ वि᳓विद्धः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/01_nirhastaH_shatrurabhidAsannastu.md">
-<details open><summary><h6>०१ निर्हस्तः शत्रुरभिदासन्नस्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/01_nirhastaH_shatrurabhidAsannastu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -170,8 +170,8 @@ Handless be every foeman who assaileth, they who with missiles come to fight aga
 नि᳓र्हस्ताः शत्रवः स्थने᳓न्द्रो वोऽद्य᳓ प᳓राशरीत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/02_AtanvAnA_AyachChanto-syanto.md">
-<details open><summary><h6>०२ आतन्वाना आयच्छन्तोऽस्यन्तो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/02_AtanvAnA_AyachChanto-syanto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -275,8 +275,8 @@ Ye who run hither bending bows, brandishing swords and cast- ing darts. Handless
 अ᳓थैषामिन्द्र वे᳓दांसि शतशो᳓ वि᳓ भजामहै ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/03_nirhastAH_santu.md">
-<details open><summary><h6>०३ निर्हस्ताः सन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/03_nirhastAH_santu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

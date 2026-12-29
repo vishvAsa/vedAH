@@ -2,8 +2,8 @@
 title = "००७ सर्वाधारवर्णनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/_index.md">
-<details open><summary><h2>००७ सर्वाधारवर्णनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7. Mystic: on the skambhá or frame of creation.
@@ -46,8 +46,8 @@ Skambha, the Pillar or Fulcrum of all existence
 क्व᳙ व्रतं᳓ क्व᳙ श्रद्धा᳓स्य तिष्ठति क᳓स्मिन्न᳓ङ्गे सत्य᳓मस्य प्र᳓तिष्ठितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/01_kasminnange_tapo.md">
-<details open><summary><h6>०१ कस्मिन्नङ्गे तपो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/01_kasminnange_tapo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -165,8 +165,8 @@ Which of his members is the seat of Fervour: Which is the base of Ceremonial Ord
 क᳓स्माद᳓ङ्गाद्वि᳓ मिमीते᳓ऽधि चन्द्र᳓मा मह᳓ स्कम्भ᳓स्य मि᳓मानो अ᳓ङ्गम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/02_kasmAdangAddIpyate_agnirasya.md">
-<details open><summary><h6>०२ कस्मादङ्गाद्दीप्यते अग्निरस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/02_kasmAdangAddIpyate_agnirasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 कस्मा॒दङ्गाद् दीप्यते अ॒ग्निर॑स्य॒ कस्मा॒दङ्गा॑त् पवते मात॒रिश्वा॑ ।  
@@ -283,8 +283,8 @@ Out of which member glows the light of Agni? Form which proceeds the breath of M
 क᳓स्मिन्न᳓ङ्गे तिष्ठत्या᳓हिता द्यौः᳓ क᳓स्मिन्न᳓ङ्गे तिष्ठत्यु᳓त्तरं दिवः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/03_kasminnange_tiShThati.md">
-<details open><summary><h6>०३ कस्मिन्नङ्गे तिष्ठति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/03_kasminnange_tiShThati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -376,8 +376,8 @@ Which of his members is the earth's upholder? Which gives the middle air a base 
 य᳓त्र प्रे᳓प्सन्तीरभिय᳓न्त्यावृ᳓तः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/04_kva_prepsandIpyata.md">
-<details open><summary><h6>०४ क्व प्रेप्सन्दीप्यत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/04_kva_prepsandIpyata.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -468,8 +468,8 @@ Whitherward yearning blazeth Agni upward? Whitherward yearning bloweth Matarisva
 य᳓त्र य᳓न्त्यृत᳓वो य᳓त्रार्तवाः᳓ स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/05_kvArdhamAsAH_kva.md">
-<details open><summary><h6>०५ क्वार्धमासाः क्व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/05_kvArdhamAsAH_kva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -559,8 +559,8 @@ Whitheward go the half-months, and, accordant with the full year, the months in 
 य᳓त्र प्रे᳓प्सन्तीरभिय᳓न्त्या᳓पः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/06_kva_prepsantI.md">
-<details open><summary><h6>०६ क्व प्रेप्सन्ती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/06_kva_prepsantI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -648,8 +648,8 @@ Whitherward yearning speed the two young Damsels, accordant, Day and Night, of d
 स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/07_yasmintstabdhvA_prajApatirlokAntsarvA.N.md">
-<details open><summary><h6>०७ यस्मिन्त्स्तब्ध्वा प्रजापतिर्लोकान्त्सर्वाँ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/07_yasmintstabdhvA_prajApatirlokAntsarvA.N.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -759,8 +759,8 @@ Who out of many, tell me, is that Skambha, On whom Prajapati set up and firmly s
 कि᳓यता स्कम्भः᳓ प्र᳓ विवेश त᳓त्र य᳓न्न᳓ प्रा᳓विशत्कि᳓यत्त᳓द्बभूव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/08_yatparamamavamaM_yachcha.md">
-<details open><summary><h6>०८ यत्परममवमं यच्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/08_yatparamamavamaM_yachcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -886,8 +886,8 @@ That universe which Prajapati created, wearing all forms,, the highest, midmost,
 ए᳓कं य᳓द᳓ङ्गम᳓कृणोत्सहस्रधा᳓ कि᳓यता स्कम्भः᳓ प्र᳓ विवेश त᳓त्र ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/09_kiyatA_skambhaH.md">
-<details open><summary><h6>०९ कियता स्कम्भः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/09_kiyatA_skambhaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -976,8 +976,8 @@ How far within the past hath Skambha entered? How much of him hath reached into 
 अ᳓सच्च य᳓त्र स᳓च्चान्त᳓ स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/10_yatra_lokAMshcha.md">
-<details open><summary><h6>१० यत्र लोकांश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/10_yatra_lokAMshcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1106,8 +1106,8 @@ Who out of many, tell me, is that Skambha in whom men recognize the Waters, Brah
 ऋतं᳓ च य᳓त्र श्रद्धा᳓ चा᳓पो ब्र᳓ह्म समा᳓हिताः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/11_yatra_tapaH.md">
-<details open><summary><h6>११ यत्र तपः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/11_yatra_tapaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1236,8 +1236,8 @@ Declare that. Skambha, who is he of many, In whom, exerting every power, Fervour
 य᳓त्राग्नि᳓श्चन्द्र᳓माः सू᳓र्यो वा᳓तस्तिष्ठन्त्या᳓र्पिताः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/12_yasminbhUmirantarixaM_dyauryasminnadhyAhitA.md">
-<details open><summary><h6>१२ यस्मिन्भूमिरन्तरिक्षं द्यौर्यस्मिन्नध्याहिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/12_yasminbhUmirantarixaM_dyauryasminnadhyAhitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1363,8 +1363,8 @@ Who out of many, tell me, is that Skambha On whom as their foundation earth and 
 स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/13_yasya_trayastriMshaddevA.md">
-<details open><summary><h6>१३ यस्य त्रयस्त्रिंशद्देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/13_yasya_trayastriMshaddevA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1446,8 +1446,8 @@ Who out of many, tell me, is that Skambha He in whose body are contained all thr
 एकर्षि᳓र्य᳓स्मिन्ना᳓र्पितः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/14_yatra_RShayaH.md">
-<details open><summary><h6>१४ यत्र ऋषयः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/14_yatra_RShayaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1537,8 +1537,8 @@ Who out of many, tell me, is that Skambha. In whom the Sages earliest born, the 
 समुद्रो᳓ य᳓स्य नाड्यः᳙ पु᳓रुषे᳓ऽधि समा᳓हिताः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/15_yatrAmRtaM_cha.md">
-<details open><summary><h6>१५ यत्रामृतं च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/15_yatrAmRtaM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1630,8 +1630,8 @@ Who out of many, tell me, is the Skambha. Who comprehendeth, for mankind, both i
 यज्ञो᳓ य᳓त्र प᳓राक्रान्तः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/16_yasya_chatasraH.md">
-<details open><summary><h6>१६ यस्य चतस्रः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/16_yasya_chatasraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1752,8 +1752,8 @@ Who out of many, tell me, is that Skambha, He whose chief arteries stand there, 
 ज्येष्ठं᳓ ये᳓ ब्रा᳓ह्मणं विदु᳓स्ते᳓ स्कम्भ᳓मनुसं᳓विदुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/17_ye_puruShe.md">
-<details open><summary><h6>१७ ये पुरुषे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/17_ye_puruShe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1888,8 +1888,8 @@ They who in Purusha understand Brahma know Him who is. Supreme. He who knows Him
 अ᳓ङ्गानि य᳓स्य यात᳓वः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/18_yasya_shiro.md">
-<details open><summary><h6>१८ यस्य शिरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/18_yasya_shiro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1974,8 +1974,8 @@ Who out of many, tell me, is that Skambha Of whom Vaisvanara became the head, th
 विरा᳓जमू᳓धो य᳓स्याहुः᳓ स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/19_yasya_brahma.md">
-<details open><summary><h6>१९ यस्य ब्रह्म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/19_yasya_brahma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2094,8 +2094,8 @@ Who out of many, tell me, is that Skambha Whose mouth they say is Holy Lore, his
 सा᳓मानि य᳓स्य लो᳓मान्यथर्वाङ्गिर᳓सो मु᳓खं स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/20_yasmAdRcho_apAtaxanyajuryasmAdapAkaShan.md">
-<details open><summary><h6>२० यस्मादृचो अपातक्षन्यजुर्यस्मादपाकषन् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/20_yasmAdRcho_apAtaxanyajuryasmAdapAkaShan.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2184,8 +2184,8 @@ Who out of many, tell me, is that Skambha From whom they hewed the lichas off, f
 उतो᳓ स᳓न्मन्यन्ते᳓ऽवरे ये᳓ ते शा᳓खामुपा᳓सते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/21_asachChAkhAM_pratiShThantIm.md">
-<details open><summary><h6>२१ असच्छाखां प्रतिष्ठन्तीम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/21_asachChAkhAM_pratiShThantIm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2300,8 +2300,8 @@ Men count as 'twere a thing supreme nonentity's conspicuous branch; And lower ma
 भूतं᳓ च य᳓त्र भ᳓व्यं च स᳓र्वे लोकाः᳓ प्र᳓तिष्ठिताः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/22_yatrAdityAshcha_rudrAshcha.md">
-<details open><summary><h6>२२ यत्रादित्याश्च रुद्राश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/22_yatrAdityAshcha_rudrAshcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2393,8 +2393,8 @@ Who out of many, tell me, is that Skambha In whom Adityas dwell, in whom Rudras 
 निधिं᳓ त᳓मद्य᳓ को᳓ वेद यं᳓ देवा अभिर᳓क्षथ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/23_yasya_trayastriMshaddevA.md">
-<details open><summary><h6>२३ यस्य त्रयस्त्रिंशद्देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/23_yasya_trayastriMshaddevA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2505,8 +2505,8 @@ Whose secret treasure evermore the three-and thirty Gods protect? Who knoweth no
 यो᳓ वै᳓ ता᳓न्विद्या᳓त्प्रत्य᳓क्षं स᳓ ब्रह्मा᳓ वे᳓दिता स्यात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/24_yatra_devA.md">
-<details open><summary><h6>२४ यत्र देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/24_yatra_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2594,8 +2594,8 @@ Where the Gods, versed in Sacred Lore, worship the loftiest Power Divine The pri
 ए᳓कं त᳓द᳓ङ्गं स्कम्भ᳓स्या᳓सदाहुः परो᳓ ज᳓नाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/25_bRhanto_nAma.md">
-<details open><summary><h6>२५ बृहन्तो नाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/25_bRhanto_nAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2714,8 +2714,8 @@ Great, verily, are those Gods who sprang from non-existence into life. Further, 
 ए᳓कं त᳓द᳓ङ्गं स्कम्भ᳓स्य पुराण᳓मनुसं᳓विदुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/26_yatra_skambhaH.md">
-<details open><summary><h6>२६ यत्र स्कम्भः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/26_yatra_skambhaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2798,8 +2798,8 @@ Where Skambha generating gave the Ancient World its shape and form, They recogni
 ता᳓न्वै᳓ त्र᳓यस्त्रिंशद्देवा᳓ने᳓के ब्रह्मवि᳓दो विदुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/27_yasya_trayastriMshaddevA.md">
-<details open><summary><h6>२७ यस्य त्रयस्त्रिंशद्देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/27_yasya_trayastriMshaddevA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2910,8 +2910,8 @@ The three-and-thirty Gods within his body were disposed as limbs: Some, deeply v
 स्कम्भ᳓स्त᳓द᳓ग्रे प्रा᳓सिञ्चद्धि᳓रण्यं लोके᳓ अन्तरा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/28_hiraNyagarbhaM_paramamanatyudyam.md">
-<details open><summary><h6>२८ हिरण्यगर्भं परममनत्युद्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/28_hiraNyagarbhaM_paramamanatyudyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2994,8 +2994,8 @@ Men know Hiranyagarbha as supreme and inexpressible: In the beginning, in the mi
 स्क᳓म्भं त्वा वेद प्रत्य᳓क्षमि᳓न्द्रे स᳓र्वं समा᳓हितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/29_skambhe_lokAH.md">
-<details open><summary><h6>२९ स्कम्भे लोकाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/29_skambhe_lokAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3112,8 +3112,8 @@ On Skambha Fervour rests, the worlds and Holy Law repose on him. Skambha, I clea
 इ᳓न्द्रं त्वा वेद प्रत्य᳓क्षं स्कम्भे᳓ स᳓र्वं प्र᳓तिष्ठितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/30_indre_lokA.md">
-<details open><summary><h6>३० इन्द्रे लोका ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/30_indre_lokA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3200,8 +3200,8 @@ On Indra Fervour rests, on him the worlds and Holy Law recline. Indra, I clearly
 य᳓दजः᳓ प्रथमं᳓ संबभू᳓व स᳓ ह त᳓त्स्वरा᳓ज्यमियाय य᳓स्मान्ना᳓न्य᳓त्प᳓रम᳓स्ति भूत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/31_nAma_nAmnA.md">
-<details open><summary><h6>३१ नाम नाम्ना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/31_nAma_nAmnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3333,8 +3333,8 @@ Ere sun and dawn man calls and calls one Deity by the other's name. When the Unb
 दि᳓वं य᳓श्चक्रे᳓ मूर्धा᳓नं त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/32_yasya_bhUmiH.md">
-<details open><summary><h6>३२ यस्य भूमिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/32_yasya_bhUmiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3424,8 +3424,8 @@ Be reverence paid to him, that highest Brahma, whose base is Earth, his belly Ai
 अग्निं᳓ य᳓श्चक्र᳓ आस्यं᳙ त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/33_yasya_sUryashchaxushchandramAshcha.md">
-<details open><summary><h6>३३ यस्य सूर्यश्चक्षुश्चन्द्रमाश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/33_yasya_sUryashchaxushchandramAshcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3518,8 +3518,8 @@ Homage to highest Brahma, him whose eye is Surya and the Moon who groweth young 
 दि᳓शो य᳓श्चक्रे᳓ प्रज्ञा᳓नीस्त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/34_yasya_vAtaH.md">
-<details open><summary><h6>३४ यस्य वातः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/34_yasya_vAtaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3632,8 +3632,8 @@ Homage to highest Brahma, him whose two life-breathings were the Wind, The Angir
 स्कम्भो᳓ दाधार प्रदि᳓शः ष᳓डुर्वीः᳓ स्कम्भ᳓ इदं᳓ वि᳓श्वं भु᳓वनमा᳓ विवेश ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/35_skambho_dAdhAra.md">
-<details open><summary><h6>३५ स्कम्भो दाधार ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/35_skambho_dAdhAra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3763,8 +3763,8 @@ Skambha set fast these two, the earth and heaven, Skambha maintained the ample a
 सो᳓मं य᳓श्चक्रे᳓ के᳓वलं त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/36_yaH_shramAttapaso.md">
-<details open><summary><h6>३६ यः श्रमात्तपसो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/36_yaH_shramAttapaso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3878,8 +3878,8 @@ Homage to highest Brahma, him who, sprung from Fervour and from toil, Filled all
 कि᳓मा᳓पः सत्यं᳓ प्रे᳓प्सन्तीर्ने᳓लयन्ति कदा᳓ चन᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/37_kathaM_vAto.md">
-<details open><summary><h6>३७ कथं वातो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/37_kathaM_vAto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3966,8 +3966,8 @@ Why doth the Wind move ceaselessly? Why doth the spirit take no rest? Why do the
 त᳓स्मिन्छ्रयन्ते य᳓ उ के᳓ च देवा᳓ वृक्ष᳓स्य स्क᳓न्धः परि᳓त इव शा᳓खाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/38_mahadyaxaM_bhuvanasya.md">
-<details open><summary><h6>३८ महद्यक्षं भुवनस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/38_mahadyaxaM_bhuvanasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4100,8 +4100,8 @@ Absorbed in Fervour, is the mighty Being, in the world's centre, on the waters' 
 य᳓स्मै देवाः᳓ स᳓दा बलिं᳓ प्रय᳓च्छन्ति वि᳓मिते᳓ऽमितं स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विदेव᳓ सः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/39_yasmai_hastAbhyAm.md">
-<details open><summary><h6>३९ यस्मै हस्ताभ्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/39_yasmai_hastAbhyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4205,8 +4205,8 @@ Who out of many, tell me, is that Skambha. To whom the Deities with hands, with 
 स᳓र्वाणि त᳓स्मिञ्ज्यो᳓तींषि या᳓नि त्री᳓णि प्रजा᳓पतौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/40_apa_tasya.md">
-<details open><summary><h6>४० अप तस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/40_apa_tasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4314,8 +4314,8 @@ Darkness is chased away from him: he is exempt from all dist- ress. In him are a
 स᳓ वै᳓ गु᳓ह्यः प्रजा᳓पतिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/41_yo_vetasam.md">
-<details open><summary><h6>४१ यो वेतसम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/41_yo_vetasam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4406,8 +4406,8 @@ He verily who knows the Reed of Gold that stands amid the flood, is the mysterio
 प्रा᳓न्या᳓ त᳓न्तूंस्तिर᳓ते धत्ते᳓ अन्या᳓ ना᳓प वृञ्जाते न᳓ गमातो अ᳓न्तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/42_tantrameke_yuvatI.md">
-<details open><summary><h6>४२ तन्त्रमेके युवती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/42_tantrameke_yuvatI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4505,8 +4505,8 @@ Singly the two young Maids of different colours approach the six-pegged warp in 
 पु᳓मानेनद्वयत्यु᳓द्गृणत्ति पु᳓मानेनद्वि᳓ जभारा᳓धि ना᳓के ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/43_tayorahaM_parinRtyantyoriva.md">
-<details open><summary><h6>४३ तयोरहं परिनृत्यन्त्योरिव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/43_tayorahaM_parinRtyantyoriva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4601,8 +4601,8 @@ Of these two, dancing round as 'twere, I cannot distinguish whether ranks before
 इमे᳓ मयू᳓खा उ᳓प तस्तभुर्दि᳓वं सा᳓मानि चक्रुस्त᳓सराणि वा᳓तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/44_ime_mayUkhA.md">
-<details open><summary><h6>४४ इमे मयूखा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/44_ime_mayUkhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

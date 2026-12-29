@@ -2,8 +2,8 @@
 title = "०८६ वृषकामना"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/_index.md">
-<details open><summary><h2>०८६ वृषकामना ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 86. For supremacy.
@@ -45,8 +45,8 @@ A glorification of a newly consecrated King
 वृ᳓षा वि᳓श्वस्य भूत᳓स्य त्व᳓मेकवृषो᳓ भव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/01_vRShendrasya_vRShA.md">
-<details open><summary><h6>०१ वृषेन्द्रस्य वृषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/01_vRShendrasya_vRShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -130,8 +130,8 @@ This is the Lord of Indra, this the Lord of Heaven, the Lord of Earth, The Lord 
 चन्द्र᳓मा न᳓क्षत्राणामीशे त्व᳓मेकवृषो᳓ भव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/02_samudra_Ishe.md">
-<details open><summary><h6>०२ समुद्र ईशे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/02_samudra_Ishe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -239,8 +239,8 @@ The Sea is regent of the floods, Agni is ruler of the land, The Moon is regent o
 देवा᳓नामर्धभा᳓गसि त्व᳓मेकवृषो᳓ भव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/03_samrADasyasurANAM_kakunmanuShyANAm.md">
-<details open><summary><h6>०३ सम्राडस्यसुराणां ककुन्मनुष्याणाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/03_samrADasyasurANAM_kakunmanuShyANAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

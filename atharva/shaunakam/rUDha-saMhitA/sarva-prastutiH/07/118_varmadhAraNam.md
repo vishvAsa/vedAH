@@ -2,8 +2,8 @@
 title = "११८ वर्मधारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/118_varmadhAraNam/_index.md">
-<details open><summary><h2>११८ वर्मधारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/118_varmadhAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 118 (123). When arming a warrior.
@@ -40,8 +40,8 @@ Translated: Henry, 46, 125; Griffith, i. 384.
 उरो᳓र्व᳓रीयो व᳓रुणस्ते कृणोतु ज᳓यन्तं त्वा᳓नु देवा᳓ मदन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/075/18_marmANi_te.md">
-<details open><summary><h6>०१ मर्माणि ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/075/18_marmANi_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कवच-सोम-वरुणाः

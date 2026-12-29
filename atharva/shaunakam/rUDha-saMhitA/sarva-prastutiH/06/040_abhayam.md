@@ -2,8 +2,8 @@
 title = "०४० अभयम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/_index.md">
-<details open><summary><h2>०४० अभयम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 40. For freedom from fear.
@@ -45,8 +45,8 @@ A prayer for peace and security
 अ᳓भयं नोऽस्तूर्व᳙न्त᳓रिक्षं सप्तऋषीणां᳓ च हवि᳓षा᳓भयं नो अस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/01_abhayaM_dyAvApRthivI.md">
-<details open><summary><h6>०१ अभयं द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/01_abhayaM_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -139,8 +139,8 @@ Here may we dwell, O Heaven and Earth, in safety. May Savitar and Soma send us s
 अशत्र्वि᳓न्द्रो अ᳓भयं नः कृणोत्वन्य᳓त्र रा᳓ज्ञामभि᳓ यातु मन्युः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/02_asmai_grAmAya.md">
-<details open><summary><h6>०२ अस्मै ग्रामाय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/02_asmai_grAmAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -232,8 +232,8 @@ May the Four Quarters give this hamlet power: Savitar favour us and make us happ
 इ᳓न्द्रानमित्रं᳓ नः पश्चा᳓दनमित्रं᳓ पुर᳓स्कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/03_anamitraM_no.md">
-<details open><summary><h6>०३ अनमित्रं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/03_anamitraM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

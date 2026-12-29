@@ -2,8 +2,8 @@
 title = "००५ वर्चः प्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/_index.md">
-<details open><summary><h2>००५ वर्चः प्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. For some one's exaltation.
@@ -45,8 +45,8 @@ A prayer to Agni and Indra for the well being of a princely patron
 स᳓मेनं व᳓र्चसा सृज प्रज᳓या च बहुं᳓ कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/01_udenamuttaraM_nayAgne.md">
-<details open><summary><h6>०१ उदेनमुत्तरं नयाग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/01_udenamuttaraM_nayAgne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ Agni, adored with sacred oil, lift up this man to high estate. Endow him with fu
 राय᳓स्पो᳓षेण सं᳓ सृज जीवा᳓तवे जर᳓से नय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/02_indremaM_prataram.md">
-<details open><summary><h6>०२ इन्द्रेमं प्रतरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/02_indremaM_prataram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -225,8 +225,8 @@ Advance him, Indra! Let him be ruler of all akin to him. Grant him sufficiency o
 त᳓स्मै सो᳓मो अ᳓धि ब्रवदयं᳓ च ब्र᳓ह्मणस्प᳓तिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/03_yasya_kRNmo.md">
-<details open><summary><h6>०३ यस्य कृण्मो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/03_yasya_kRNmo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०३३ यक्ष्मविबर्हणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/_index.md">
-<details open><summary><h2>०३३ यक्ष्मविबर्हणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 33. For expulsion of yákṣma from all parts of the body.
@@ -45,8 +45,8 @@ I
 य᳓क्ष्मं शीर्षण्यं᳙ मस्ति᳓ष्काज्जिह्वा᳓या वि᳓ वृहामि ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/01_axIbhyAM_te.md">
-<details open><summary><h6>०१ अक्षीभ्यां ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/01_axIbhyAM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यक्ष्मघ्नं
@@ -386,8 +386,8 @@ Aus deinem Augen, den Nasenlöchern, den Ohren, aus dem Gehirne und der Zunge tr
 बाहु᳓भ्यां **वि᳓वृहामि** ते ।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/02_grIvAbhyasta_uShNihAbhyaH.md">
-<details open><summary><h6>०२ ग्रीवाभ्यस्त उष्णिहाभ्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/02_grIvAbhyasta_uShNihAbhyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यक्ष्मघ्नं
@@ -711,8 +711,8 @@ Aus den Halswirbeln, den Nackenwirbeln, aus den Brustrippen, dem Rückgrat, aus 
 य᳓क्ष्मं म᳓तस्नाभ्यां प्लीह्नो᳓ यक्न᳓स्ते वि᳓ वृहामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/03_hRdayAtte_pari.md">
-<details open><summary><h6>०३ हृदयात्ते परि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/03_hRdayAtte_pari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -804,8 +804,8 @@ Forth from thy heart and from thy lungs, from thy gall-bladder and thy sides, Fr
 य᳓क्ष्मं कुक्षि᳓भ्याम्प्लाशे᳓र्ना᳓भ्या वि᳓ वृहामि ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/04_Antrebhyaste_gudAbhyo.md">
-<details open><summary><h6>०४ आन्त्रेभ्यस्ते गुदाभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/04_Antrebhyaste_gudAbhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -894,8 +894,8 @@ From bowels and intestines, from the rectum and the belly, I Extirpate thy Consu
 य᳓क्ष्मं भसद्यं᳙ श्रो᳓णिभ्यां भा᳓सदं भं᳓ससो वि᳓ वृहामि ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/05_UrubhyAM_te.md">
-<details open><summary><h6>०५ ऊरुभ्यां ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/05_UrubhyAM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1010,8 +1010,8 @@ Forth from thy thighs and from thy knees, heels and the fore- parts of thy feet.
 य᳓क्ष्मम्पाणि᳓भ्यामङ्गु᳓लिभ्यो नखे᳓भ्यो वि᳓ वृहामि ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/06_asthibhyaste_majjabhyaH.md">
-<details open><summary><h6>०६ अस्थिभ्यस्ते मज्जभ्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/06_asthibhyaste_majjabhyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1096,8 +1096,8 @@ Forth from thy marrows and thy bones, forth from thy tendons and thy veins I ban
 य᳓क्ष्मं त्वचस्यं᳙ ते वयं᳓ कश्य᳓पस्य वीबर्हे᳓ण वि᳓ष्वञ्चं वि᳓ वृहामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/07_angeange_lomnilomni.md">
-<details open><summary><h6>०७ अङ्गेअङ्गे लोम्निलोम्नि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/07_angeange_lomnilomni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

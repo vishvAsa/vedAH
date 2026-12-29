@@ -2,8 +2,8 @@
 title = "०२० शत्रुनिवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/_index.md">
-<details open><summary><h2>०२० शत्रुनिवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 20. Against enemies and their weapons.
@@ -45,8 +45,8 @@ A prayer to Soma, the Maruts, Mitra, and Varuna, for protection
 मा᳓ नो विददभिभा᳓ मो᳓ अ᳓शस्तिर्मा᳓ नो विदद्वृजिना᳓ द्वे᳓ष्या या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/01_adArasRdbhavatu_deva.md">
-<details open><summary><h6>०१ अदारसृद्भवतु देव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/01_adArasRdbhavatu_deva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -248,8 +248,8 @@ We sacrifice to the vigorous bull,
 युवं᳓ तं᳓ मित्रावरुणावस्म᳓द्यावयतं प᳓रि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/02_yo_adya.md">
-<details open><summary><h6>०२ यो अद्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/02_yo_adya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -335,8 +335,8 @@ Mitra and Varuna, ye twain, turn carefully away from us The deadly dart that fli
 वि᳓ मह᳓च्छ᳓र्म यच्छ व᳓रीयो यावया वध᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/03_itashcha_yadamutashcha.md">
-<details open><summary><h6>०३ इतश्च यदमुतश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/03_itashcha_yadamutashcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -455,8 +455,8 @@ Ward off from this side and from that, O Varuna, the deadly dart: Give us thy gr
 न᳓ य᳓स्य हन्य᳓ते स᳓खा न᳓ जीय᳓ते कदा᳓ चन᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/04_shAsa_itthA.md">
-<details open><summary><h6>०४ शास इत्था ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/04_shAsa_itthA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

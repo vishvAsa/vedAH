@@ -2,8 +2,8 @@
 title = "००६ पापमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/_index.md">
-<details open><summary><h2>००६ पापमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 6. To many different gods: for relief.
@@ -48,8 +48,8 @@ A prayer to all Divinities and Sanctities for deliverance from distress
 इ᳓न्द्रं बृ᳓हस्प᳓तिं सू᳓र्यं ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/01_agniM_brUmo.md">
-<details open><summary><h6>०१ अग्निं ब्रूमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/01_agniM_brUmo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -132,8 +132,8 @@ We call on Agni, on the trees lords of the forest, herbs and. plants, Indra, Sur
 अं᳓शं वि᳓वस्वन्तं ब्रूमस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/02_brUmo_rAjAnam.md">
-<details open><summary><h6>०२ ब्रूमो राजानम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/02_brUmo_rAjAnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -215,8 +215,8 @@ We call on Vishnu, Bhaga, on Mitra and Varuna the King, Ansa Vivasvan we address
 त्व᳓ष्टारमग्रियं᳓ ब्रूमस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/03_brUmo_devam.md">
-<details open><summary><h6>०३ ब्रूमो देवम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/03_brUmo_devam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -326,8 +326,8 @@ We call on Savitar the God, on Pushan the establisher, Tvashtar the foremost we 
 अर्यमा᳓ ना᳓म यो᳓ देव᳓स्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/04_gandharvApsaraso_brUmo.md">
-<details open><summary><h6>०४ गन्धर्वाप्सरसो ब्रूमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/04_gandharvApsaraso_brUmo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -409,8 +409,8 @@ Gandharvas and Apsarases; the Asvins, Brahmanaspati, Aryaman, God, by name we ca
 वि᳓श्वानादित्या᳓न्ब्रूमस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/05_ahorAtre_idam.md">
-<details open><summary><h6>०५ अहोरात्रे इदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/05_ahorAtre_idam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -492,8 +492,8 @@ This word of ours to Day and Night, and to the Sun and Moon we speak, All the Ad
 आ᳓शाश्च स᳓र्वा ब्रूमस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/06_vAtaM_brUmaH.md">
-<details open><summary><h6>०६ वातं ब्रूमः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/06_vAtaM_brUmaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -575,8 +575,8 @@ Vata, Parjanya we address, the Quarters, and the Firmament, And all the Regions 
 सो᳓मो मा देवो᳓ मुञ्चतु य᳓माहु᳓श्चन्द्र᳓मा इ᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/07_munchantu_mA.md">
-<details open><summary><h6>०७ मुञ्चन्तु मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/07_munchantu_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -688,8 +688,8 @@ From all that brings a curse may Day and Night and Dawn deliver me, May Soma fre
 शकु᳓न्तान्पक्षि᳓णो ब्रूमस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/08_pArthivA_divyAH.md">
-<details open><summary><h6>०८ पार्थिवा दिव्याः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/08_pArthivA_divyAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -775,8 +775,8 @@ All creatures both of heaven and earth, wild beasts and sylvan animals, And wing
 इ᳓षूर्या᳓ एषां संविद्म᳓ ता᳓ नः सन्तु स᳓दा शिवाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/09_bhavAsharvAvidaM_brUmo.md">
-<details open><summary><h6>०९ भवाशर्वाविदं ब्रूमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/09_bhavAsharvAvidaM_brUmo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -864,8 +864,8 @@ Bhava and Sarva we address, and Rudra who is Lord of Beasts, Their arrows which 
 समुद्रा᳓ नद्यो᳙ वेशन्ता᳓स्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/10_divaM_brUmo.md">
-<details open><summary><h6>१० दिवं ब्रूमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/10_divaM_brUmo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -981,8 +981,8 @@ to the oceans, the rivers, the pools: may they release us from distress!
 पितॄ᳓न्यम᳓श्रेष्ठान्ब्रूमस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/11_saptarShInvA_idam.md">
-<details open><summary><h6>११ सप्तर्षीन्वा इदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/11_saptarShInvA_idam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1096,8 +1096,8 @@ Or the Seven Rishis we address, Waters divine, Prajapati, Fathers with Yama at t
 पृथिव्यां᳓ शक्रा᳓ ये᳓ श्रिता᳓स्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/12_ye_devA.md">
-<details open><summary><h6>१२ ये देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/12_ye_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1181,8 +1181,8 @@ Gods whose abode is in the heaven and those who dwell in middle air, And Mighty 
 अ᳓ङ्गिरसो मनीषि᳓णस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/13_AdityA_rudrA.md">
-<details open><summary><h6>१३ आदित्या रुद्रा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/13_AdityA_rudrA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1290,8 +1290,8 @@ Adityas, Rudra, Vasus, Gods aloft in heaven, Atharvan's sons, The sages, sons of
 य᳓जूंषि हो᳓त्रा ब्रूमस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/14_yajnaM_brUmo.md">
-<details open><summary><h6>१४ यज्ञं ब्रूमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/14_yajnaM_brUmo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1403,8 +1403,8 @@ To sacrifice, to worshipper, hymns, songs, and healing charms, we speak, To prie
 दर्भो᳓ भङ्गो᳓ य᳓वः स᳓हस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/15_pancha_rAjyAni.md">
-<details open><summary><h6>१५ पञ्च राज्यानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/15_pancha_rAjyAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1517,8 +1517,8 @@ To the five kingdoms of the plants which Soma rules as Lord we speak. Darbha, he
 मृत्यू᳓ने᳓कशतं ब्रूमस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/16_arAyAnbrUmo_raxAMsi.md">
-<details open><summary><h6>१६ अरायान्ब्रूमो रक्षांसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/16_arAyAnbrUmo_raxAMsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1632,8 +1632,8 @@ To demons and fierce fiends we speak, to Holy Genii, Fathers,. Snakes, And to th
 स᳓माः संवत्सरा᳓न्मा᳓सांस्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/17_RtUnbrUma_RtupatInArtavAnuta.md">
-<details open><summary><h6>१७ ऋतून्ब्रूम ऋतुपतीनार्तवानुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/17_RtUnbrUma_RtupatInArtavAnuta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1747,8 +1747,8 @@ We speak to Seasons, Season-Lords, to years and sections of the year, To Months,
 पुर᳓स्तादुत्तरा᳓च्छक्रा᳓ वि᳓श्वे देवाः᳓ समे᳓त्य ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/18_eta_devA.md">
-<details open><summary><h6>१८ एत देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/18_eta_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1869,8 +1869,8 @@ Come hither from the south, ye Gods, rise and come forward from the west. Gather
 वि᳓श्वाभिः प᳓त्नीभिः सह᳓ ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/19_vishvAndevAnidaM_brUmaH.md">
-<details open><summary><h6>१९ विश्वान्देवानिदं ब्रूमः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/19_vishvAndevAnidaM_brUmaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1979,8 +1979,8 @@ This we address to all the Gods, faithful, maintainers of the Right, With all th
 स᳓र्वाभिः प᳓त्नीभिः सह᳓ ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/20_sarvAndevAnidaM_brUmaH.md">
-<details open><summary><h6>२० सर्वान्देवानिदं ब्रूमः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/20_sarvAndevAnidaM_brUmaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2065,8 +2065,8 @@ We speak to the collected Gods, faithful, maintainers of the Right. Present with
 भूता᳓नि स᳓र्वा संग᳓त्य ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/21_bhUtaM_brUmo.md">
-<details open><summary><h6>२१ भूतं ब्रूमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/21_bhUtaM_brUmo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2152,8 +2152,8 @@ The spirit, yea, the spirits' Lord, ruler of spirits, we address. Together let a
 संवत्सर᳓स्य ये᳓ दं᳓ष्ट्रास्ते᳓ नः सन्तु स᳓दा शिवाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/22_yA_devIH.md">
-<details open><summary><h6>२२ या देवीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/22_yA_devIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2241,8 +2241,8 @@ The five Sky regions, Goddesses, and the twelve Seasons which are Gods. The teet
 त᳓दि᳓न्द्रो अप्सु᳓ प्रा᳓वेशयत्त᳓दापो दत्त भेषज᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/23_yanmAtalI_rathakrItamamRtam.md">
-<details open><summary><h6>२३ यन्मातली रथक्रीतममृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/23_yanmAtalI_rathakrItamamRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

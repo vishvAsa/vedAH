@@ -2,8 +2,8 @@
 title = "०५० रात्रिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/_index.md">
-<details open><summary><h2>०५० रात्रिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 50. To night: for protection.
@@ -45,8 +45,8 @@ A hymn to Night for protection and prosperity
 अक्षौ᳓ वृ᳓कस्य नि᳓र्जह्यास्ते᳓न तं᳓ द्रुपदे᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/01_adha_rAtri.md">
-<details open><summary><h6>०१ अध रात्रि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/01_adha_rAtri.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -175,8 +175,8 @@ Blind him and make him headless, Night! the serpent with the pungent breath. Str
 ते᳓भिर्नो अद्य᳓ पारया᳓ति दुर्गा᳓णि विश्व᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/02_ye_te.md">
-<details open><summary><h6>०२ ये ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/02_ye_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -294,8 +294,8 @@ Those oxen that are thine, O Night, with sharpened horns and rapid pace, With th
 गम्भीर᳓म᳓प्लवा इव न᳓ तरेयुर᳓रातयः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/03_rAtriMrAtrimariShyantastarema_tanvA.md">
-<details open><summary><h6>०३ रात्रिंरात्रिमरिष्यन्तस्तरेम तन्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/03_rAtriMrAtrimariShyantastarema_tanvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 रात्रिं॑रात्रि॒मरि॑ष्यन्त॒स्तरे॑म त॒न्वा व॒यम्।  
@@ -370,8 +370,8 @@ Uninjured in our bodies may we pass through each succeeding night, And let malig
 एवा᳓ रात्रि प्र᳓ पातय यो᳓ अस्माँ᳓ अभ्यघाय᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/04_yathA_shAmyAkaH.md">
-<details open><summary><h6>०४ यथा शाम्याकः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/04_yathA_shAmyAkaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -493,8 +493,8 @@ As millet hurried through the air before us is beheld no more. So cause the man 
 अ᳓थो यो᳓ अ᳓र्वतः शि᳓रोऽभिधा᳓य नि᳓नीषति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/05_apa_stenam.md">
-<details open><summary><h6>०५ अप स्तेनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/05_apa_stenam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -621,8 +621,8 @@ The thief hast thou kept far away, the robber driver of our kine. Even him who h
 य᳓देत᳓दस्मा᳓न्भो᳓जय य᳓थे᳓दन्या᳓नुपा᳓यसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/06_yadadyA_rAtri.md">
-<details open><summary><h6>०६ यदद्या रात्रि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/06_yadadyA_rAtri.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -754,8 +754,8 @@ If dealing treasure thou hast come to-day, O highly favoured Night. Cause thou u
 उषा᳓ नो अ᳓ह्ने आ᳓ भजाद᳓हस्तु᳓भ्यं विभावरि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/07_uShase_naH.md">
-<details open><summary><h6>०७ उषसे नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/07_uShase_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

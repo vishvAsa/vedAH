@@ -2,8 +2,8 @@
 title = "०१९ अपामार्गः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/_index.md">
-<details open><summary><h2>०१९ अपामार्गः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 19. Against enemies: with a plant.
@@ -45,8 +45,8 @@ A counter-charm and charm to secure general protection.
 उतो᳓ कृत्याकृ᳓तः प्रजां᳓ नड᳓मिवा᳓ च्छिन्धि वा᳓र्षिकम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/01_uto_asyabandhukRduto.md">
-<details open><summary><h6>०१ उतो अस्यबन्धुकृदुतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/01_uto_asyabandhukRduto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -167,8 +167,8 @@ Thou breakest ties of kith and kin, thou causest, too, relation- ship: So bruise
 से᳓नेवैषि त्वि᳓षीमती न᳓ त᳓त्र भय᳓मस्ति य᳓त्र प्राप्नो᳓ष्योषधे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/02_brAhmaNena_paryuktAsi.md">
-<details open><summary><h6>०२ ब्राह्मणेन पर्युक्तासि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/02_brAhmaNena_paryuktAsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -302,8 +302,8 @@ Thou hast been blessed with blessing by the Brahman, Kanva Narshada. Thou fliest
 उत᳓ त्राता᳓सि पा᳓कस्या᳓थो हन्ता᳓सि रक्ष᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/03_agrameShyoShadhInAM_jyotiShevAbhidIpayan.md">
-<details open><summary><h6>०३ अग्रमेष्योषधीनां ज्योतिषेवाभिदीपयन् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/03_agrameShyoShadhInAM_jyotiShevAbhidIpayan.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -388,8 +388,8 @@ Illumining, as 'twere, with light, thou movest at the head of plants. The saviou
 त᳓तस्त्व᳓म᳓ध्योषधेऽपामार्गो᳓ अजायथाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/04_yadado_devA.md">
-<details open><summary><h6>०४ यददो देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/04_yadado_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -501,8 +501,8 @@ As once when time began the Gods with thee expelled the Asuras, Even thence, O P
 प्रत्य᳓ग्वि᳓ भिन्धि त्वं᳓ तं᳓ यो᳓ अस्माँ᳓ अभिदा᳓सति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/05_vibhindatI_shatashAkhA.md">
-<details open><summary><h6>०५ विभिन्दती शतशाखा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/05_vibhindatI_shatashAkhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -617,8 +617,8 @@ Thy father's name was Cleaver. Thou with thousand branches cleavest all. Do thou
 त᳓द्वै᳓ त᳓तो विधूपाय᳓त्प्रत्य᳓क्कर्ता᳓रमृच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/06_asadbhUmyAH_samabhavattadyAmeti.md">
-<details open><summary><h6>०६ असद्भूम्याः समभवत्तद्यामेति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/06_asadbhUmyAH_samabhavattadyAmeti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -748,8 +748,8 @@ The evil sprang from earth; it mounts to heaven and spreads to vast extent. Reve
 स᳓र्वान्म᳓च्छप᳓थाँ᳓ अ᳓धि व᳓रीयो यावया वध᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/07_pratya~Nhi_sambabhUvitha.md">
-<details open><summary><h6>०७ प्रत्यङ्हि सम्बभूविथ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/07_pratya~Nhi_sambabhUvitha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -833,8 +833,8 @@ For thou hast grown reverted, and turned backward also is thy fruit. Remove all 
 इ᳓न्द्रस्ते वीरुधां पत उग्र᳓ ओज्मा᳓नमा᳓ दधत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/08_shatena_mA.md">
-<details open><summary><h6>०८ शतेन मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/08_shatena_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

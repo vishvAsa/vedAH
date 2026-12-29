@@ -2,8 +2,8 @@
 title = "०१० रायस्पोषप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/_index.md">
-<details open><summary><h2>०१० रायस्पोषप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. To the ekāṣṭakā́ (day of moon's last quarter).
@@ -46,8 +46,8 @@ A new year prayer
 सा᳓ नः प᳓यस्वती दुहामु᳓त्तरामुत्तरां स᳓माम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/01_prathamA_ha.md">
-<details open><summary><h6>०१ प्रथमा ह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/01_prathamA_ha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -183,8 +183,8 @@ rich in milk, may she milk for us year after year.
 संवत्सर᳓स्य या᳓ प᳓त्नी सा᳓ नो अस्तु सुमङ्गली᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/02_yAM_devAH.md">
-<details open><summary><h6>०२ यां देवाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/02_yAM_devAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -301,8 +301,8 @@ May she whom Gods accept with joy, Night who approacheth. as a cow, She who is C
 सा᳓ न आ᳓युष्मतीं प्रजां᳓ राय᳓स्पो᳓षेण सं᳓ सृज ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/03_saMvatsarasya_pratimAm.md">
-<details open><summary><h6>०३ संवत्सरस्य प्रतिमाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/03_saMvatsarasya_pratimAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -453,8 +453,8 @@ unite their long-lived offspring with wealth and nourishment!
 महा᳓न्तो अस्यां महिमा᳓नो अन्त᳓र्वधू᳓र्जिगाय नवग᳓ज्ज᳓नित्री ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/04_iyameva_sA.md">
-<details open><summary><h6>०४ इयमेव सा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/04_iyameva_sA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -563,8 +563,8 @@ This same is she whose light first dawned upon us: she moves established in the 
 ए᳓काष्टके सुप्रज᳓सः सुवी᳓रा वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/05_vAnaspatyA_grAvANo.md">
-<details open><summary><h6>०५ वानस्पत्या ग्रावाणो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/05_vAnaspatyA_grAvANo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -665,8 +665,8 @@ Loud was the wooden pass-gear's ring and rattle, as it made annual oblation read
 ये᳓ ग्राम्याः᳓ पश᳓वो विश्व᳓रूपास्ते᳓षां सप्तानां᳓ म᳓यि र᳓न्तिरस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/06_iDAyAspadaM_ghRtavatsarIsRpam.md">
-<details open><summary><h6>०६ इडायास्पदं घृतवत्सरीसृपम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/06_iDAyAspadaM_ghRtavatsarIsRpam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -767,8 +767,8 @@ The shrine of Ila flows with oil and fatness: accept, O Jatavedas, our oblations
 स᳓र्वान्यज्ञा᳓न्त्संभुञ्जती᳓षमू᳓र्जं न आ᳓ भर ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/07_A_mA.md">
-<details open><summary><h6>०७ आ मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/07_A_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -888,8 +888,8 @@ Come thou to nourish me and make me prosper. Night! may the favour of the Gods a
 सा᳓ न आ᳓युष्मतीं प्रजां᳓ राय᳓स्पो᳓षेण सं᳓ सृज ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/08_AyamagantsaMvatsaraH_patirekAShTake.md">
-<details open><summary><h6>०८ आयमगन्त्संवत्सरः पतिरेकाष्टके ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/08_AyamagantsaMvatsaraH_patirekAShTake.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -976,8 +976,8 @@ This Year hath come to us, thy lord and consort, O Ekashtaka. Vouchsafe us child
 स᳓माः संवत्सरा᳓न्मा᳓सान्भूत᳓स्य प᳓तये यजे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/09_RtUnyaja_RtupatInArtavAnuta.md">
-<details open><summary><h6>०९ ऋतून्यज ऋतुपतीनार्तवानुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/09_RtUnyaja_RtupatInArtavAnuta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1066,8 +1066,8 @@ The Seasons, and the Seasons' Lords I worship, annual parts and groups. Half yea
 धात्रे᳓ विधात्रे᳓ समृ᳓धे भूत᳓स्य प᳓तये यजे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/10_RtubhyaShTvArtavebhyo_mAdbhyaH.md">
-<details open><summary><h6>१० ऋतुभ्यष्ट्वार्तवेभ्यो माद्भ्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/10_RtubhyaShTvArtavebhyo_mAdbhyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1158,8 +1158,8 @@ I offer to the Seasons, to their several groups, to Months, to Years. Dhatar, Vi
 गृहा᳓न᳓लुभ्यतो वयं᳓ सं᳓ विशेमो᳓प गो᳓मतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/11_iDayA_juhvato.md">
-<details open><summary><h6>११ इडया जुह्वतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/11_iDayA_juhvato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1247,8 +1247,8 @@ With fatness and libation we sacrifice and adore the Gods. Wealthy in kine may w
 ते᳓न देवा᳓ व्य᳙षहन्त श᳓त्रून्हन्ता᳓ द᳓स्यूनामभवच्छ᳓चीप᳓तिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/12_ekAShTakA_tapasA.md">
-<details open><summary><h6>१२ एकाष्टका तपसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/12_ekAShTakA_tapasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1378,8 +1378,8 @@ Ekashtaka, burning with zealous fervour, brought forth her babe the great and gl
 का᳓मानस्मा᳓कं पूरय प्र᳓ति गृह्णाहि नो हविः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/13_indraputre_somaputre.md">
-<details open><summary><h6>१३ इन्द्रपुत्रे सोमपुत्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/13_indraputre_somaputre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

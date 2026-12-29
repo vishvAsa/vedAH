@@ -2,8 +2,8 @@
 title = "०१५ सविता"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/015_savitA/_index.md">
-<details open><summary><h2>०१५ सविता ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/015_savitA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 15 (16). Prayer to Savitar.
@@ -45,8 +45,8 @@ A charm to win divine favour and felicity
 या᳓मस्य क᳓ण्वो अ᳓दुहत्प्र᳓पीनां सह᳓स्रधारां महिषो᳓ भ᳓गाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/015_savitA/01_tAM_savitaH.md">
-<details open><summary><h6>०१ तां सवितः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/015_savitA/01_tAM_savitaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

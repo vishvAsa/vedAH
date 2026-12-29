@@ -2,8 +2,8 @@
 title = "०५७ दुःष्वप्ननाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/_index.md">
-<details open><summary><h2>०५७ दुःष्वप्ननाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 57. Against evil-dreaming.
@@ -46,8 +46,8 @@ A charm against evil dreams
 एवा᳓ दुःष्व᳓प्न्यं स᳓र्वम᳓प्रिये सं᳓ नयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/01_yathA_kalAm.md">
-<details open><summary><h6>०१ यथा कलाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/01_yathA_kalAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -165,8 +165,8 @@ As men discharge the utmost debt, collect the eighth and sixteenth part, So to t
 स᳓मस्मा᳓सु य᳓द्दुःष्व᳓प्न्यं नि᳓र्द्विषते᳓ दुःष्व᳓प्न्यं सुवाम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/02_saM_rAjAno.md">
-<details open><summary><h6>०२ सं राजानो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/02_saM_rAjAno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -304,8 +304,8 @@ Princes came together, debts came together, Kushthas came to- gether, Sixteenths
 मा᳓ तृष्टा᳓नामसि कृष्णशकुने᳓र्मु᳓खम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/03_devAnAM_patnInAm.md">
-<details open><summary><h6>०३ देवानां पत्नीनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/03_devAnAM_patnInAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -413,8 +413,8 @@ Child of Gods' Consorts, minister of Yama is the good Dream: that which is my tr
 अनास्माकं᳓ देवपीयुं᳓ पि᳓यारुं वप य᳓दस्मा᳓सु दुःष्व᳓प्न्यं य᳓द्गो᳓षु य᳓च्च नो गृहे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/04_taM_tvA.md">
-<details open><summary><h6>०४ तं त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/04_taM_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -540,8 +540,8 @@ Thou whose name is Rough art the mouth of the Black Bird. As such we know thee, 
 दुःष्व᳓प्न्यं स᳓र्वं द्विषते᳓ नि᳓र्दयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/05_anAsmAkastaddevapIyuH_piyArurniShkamiva.md">
-<details open><summary><h6>०५ अनास्माकस्तद्देवपीयुः पियारुर्निष्कमिव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/05_anAsmAkastaddevapIyuH_piyArurniShkamiva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

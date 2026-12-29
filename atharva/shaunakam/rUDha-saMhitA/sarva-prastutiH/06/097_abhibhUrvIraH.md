@@ -2,8 +2,8 @@
 title = "०९७ अभिभूर्वीरः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/_index.md">
-<details open><summary><h2>०९७ अभिभूर्वीरः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 97. For victory.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 460; Griffith, i. 298; Bloomfield, 122, 510.
 अभ्य᳙हं᳓ वि᳓श्वाः पृ᳓तना य᳓था᳓सान्येवा᳓ विधेमाग्नि᳓होत्रा इदं᳓ हविः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/01_abhibhUryajno_abhibhUragnirabhibhUH.md">
-<details open><summary><h6>०१ अभिभूर्यज्ञो अभिभूरग्निरभिभूः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/01_abhibhUryajno_abhibhUragnirabhibhUH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -165,8 +165,8 @@ The sacrifice is victor, Agni victor, victorious is Soma, Indra conquers: So wil
 बा᳓धेथां दूरं᳓ नि᳓रृतिं पराचैः᳓ कृतं᳓ चिदे᳓नः प्र᳓ मुमुक्तमस्म᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/02_svadhAstu_mitrAvaruNA.md">
-<details open><summary><h6>०२ स्वधास्तु मित्रावरुणा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/02_svadhAstu_mitrAvaruNA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -263,8 +263,8 @@ omits it, prefixing instead *āré* to *bādhasva*. The comm. takes
 ग्रामजि᳓तं गोजि᳓तं व᳓ज्रबाहुं ज᳓यन्तम᳓ज्म प्रमृण᳓न्तमो᳓जसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/03_imaM_vIramanu.md">
-<details open><summary><h6>०३ इमं वीरमनु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/03_imaM_vIramanu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

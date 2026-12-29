@@ -2,8 +2,8 @@
 title = "००९ दीर्घायुःप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/_index.md">
-<details open><summary><h2>००९ दीर्घायुःप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 9. Against possession by demons: with an amulet.
@@ -45,8 +45,8 @@ A charm to cure dangerous disease
 अ᳓थो एनं वनस्पते जीवा᳓नां लोक᳓मु᳓न्नय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/01_dashavRxa_munchemam.md">
-<details open><summary><h6>०१ दशवृक्ष मुञ्चेमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/01_dashavRxa_munchemam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ Free this man, Dasavriksha! from the demon, from Grahi who hath seized his joint
 अ᳓भूदु पुत्रा᳓णां पिता᳓ नृणां᳓ च भ᳓गवत्तमः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/02_AgAdudagAdayaM_jIvAnAm.md">
-<details open><summary><h6>०२ आगादुदगादयं जीवानाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/02_AgAdudagAdayaM_jIvAnAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -226,8 +226,8 @@ He hath arisen and come once more, rejoined the band of those who live. May he b
 शतं᳓ ह्यस्य भिष᳓जः सह᳓स्रमुत᳓ वीरु᳓धः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/03_adhItIradhyagAdayamadhi_jIvapurA.md">
-<details open><summary><h6>०३ अधीतीरध्यगादयमधि जीवपुरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/03_adhItIradhyagAdayamadhi_jIvapurA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -318,8 +318,8 @@ He hath returned to consciousness, rejoined the living's firm abodes, For hundre
 चीतिं᳓ ते वि᳓श्वे देवा᳓ अ᳓विदन्भू᳓म्याम᳓धि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/04_devAste_chItimavidanbrahmANa.md">
-<details open><summary><h6>०४ देवास्ते चीतिमविदन्ब्रह्माण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/04_devAste_chItimavidanbrahmANa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -408,8 +408,8 @@ The Gods, the Brahman-priests, and plants observed the way to gather thee: All d
 स᳓ एव᳓ तु᳓भ्यं भेषजा᳓नि कृण᳓वद्भिष᳓जा शु᳓चिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/05_yashchakAra_sa.md">
-<details open><summary><h6>०५ यश्चकार स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/05_yashchakAra_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

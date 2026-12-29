@@ -2,8 +2,8 @@
 title = "०६२ पावमानम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/_index.md">
-<details open><summary><h2>०६२ पावमानम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 62. To Vāiśvānara etc.: for purification.
@@ -45,8 +45,8 @@ A prayer for purification and riches
 द्या᳓वापृथिवी᳓ प᳓यसा प᳓यस्वती ऋता᳓वरी यज्ञिये नः पुनीताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/01_vaishvAnaro_rashmibhirnaH.md">
-<details open><summary><h6>०१ वैश्वानरो रश्मिभिर्नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/01_vaishvAnaro_rashmibhirnaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -167,8 +167,8 @@ Cleanse us Vaisvanara with rays of splendour! With breath and clouds let quicken
 त᳓या गृण᳓न्तः सधमा᳓देषु वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/02_vaishvAnarIM_sUnRtAmA.md">
-<details open><summary><h6>०२ वैश्वानरीं सूनृतामा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/02_vaishvAnarIM_sUnRtAmA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -264,8 +264,8 @@ Lay hold on Sunrita whose forms and regions have fair smooth backs, her who is a
 इहे᳓डया सधमा᳓दं म᳓दन्तो ज्यो᳓क्पश्येम सू᳓र्यमुच्च᳓रन्तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/03_vaishvAnarIM_varchasa.md">
-<details open><summary><h6>०३ वैश्वानरीं वर्चस ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/03_vaishvAnarIM_varchasa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

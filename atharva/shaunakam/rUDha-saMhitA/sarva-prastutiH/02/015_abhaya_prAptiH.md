@@ -2,8 +2,8 @@
 title = "०१५ अभय प्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/_index.md">
-<details open><summary><h2>०१५ अभय प्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 15. Against fear.
@@ -40,8 +40,8 @@ Translated: Weber, xiii. 179; Griffith, i. 59.
 एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/01_yathA_dyaushcha.md">
-<details open><summary><h6>०१ यथा द्यौश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/01_yathA_dyaushcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -125,8 +125,8 @@ riṣaḥ.*⌋
 एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/02_yathAhashcha_rAtrI.md">
-<details open><summary><h6>०२ यथाहश्च रात्री ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/02_yathAhashcha_rAtrI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -209,8 +209,8 @@ sentences, correspondent but with elements in part different.
 एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/03_yathA_sUryashcha.md">
-<details open><summary><h6>०३ यथा सूर्यश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/03_yathA_sUryashcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -291,8 +291,8 @@ sentences, correspondent but with elements in part different.
 एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/04_yathA_brahma.md">
-<details open><summary><h6>०४ यथा ब्रह्म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/04_yathA_brahma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -377,8 +377,8 @@ translated.
 एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/05_yathA_satyam.md">
-<details open><summary><h6>०५ यथा सत्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/05_yathA_satyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -459,8 +459,8 @@ translated.
 एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/06_yathA_bhUtam.md">
-<details open><summary><h6>०६ यथा भूतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/06_yathA_bhUtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

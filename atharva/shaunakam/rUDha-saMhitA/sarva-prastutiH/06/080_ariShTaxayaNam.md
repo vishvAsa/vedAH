@@ -2,8 +2,8 @@
 title = "०८० अरिष्टक्षयणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/_index.md">
-<details open><summary><h2>०८० अरिष्टक्षयणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 80. The heavenly dog and the kālakāñjás.
@@ -41,8 +41,8 @@ A prayer for help and protection
 शु᳓नो दिव्य᳓स्य य᳓न्म᳓हस्ते᳓ना ते हवि᳓षा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/01_antarixeNa_patati.md">
-<details open><summary><h6>०१ अन्तरिक्षेण पतति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/01_antarixeNa_patati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -129,8 +129,8 @@ He flieth in the firmament observing all the things that be: We with this offeri
 ता᳓न्स᳓र्वानह्व ऊत᳓येऽस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/02_ye_trayaH.md">
-<details open><summary><h6>०२ ये त्रयः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/02_ye_trayaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -219,8 +219,8 @@ The three, the Kalakanjas, set aloft in heaven as they were Gods All these I cal
 शु᳓नो दिव्य᳓स्य य᳓न्म᳓हस्ते᳓ना ते हवि᳓षा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/03_apsu_te.md">
-<details open><summary><h6>०३ अप्सु ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/03_apsu_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

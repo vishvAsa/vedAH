@@ -2,8 +2,8 @@
 title = "०६२ सर्वप्रियत्वम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/062_sarvapriyatvam/_index.md">
-<details open><summary><h2>०६२ सर्वप्रियत्वम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/062_sarvapriyatvam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 62. For popularity.
@@ -45,8 +45,8 @@ A prayer for the love of Gods and men
 प्रियं᳓ स᳓र्वस्य प᳓श्यत उत᳓ शूद्र᳓ उता᳓र्ये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/062_sarvapriyatvam/01_priyaM_mA.md">
-<details open><summary><h6>०१ प्रियं मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/062_sarvapriyatvam/01_priyaM_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

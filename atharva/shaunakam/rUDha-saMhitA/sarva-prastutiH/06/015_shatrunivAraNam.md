@@ -2,8 +2,8 @@
 title = "०१५ शत्रुनिवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/_index.md">
-<details open><summary><h2>०१५ शत्रुनिवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 15. For superiority.
@@ -45,8 +45,8 @@ A charm for power and preeminence
 उपस्ति᳓रस्तु सो᳙स्मा᳓कं यो᳓ अस्माँ᳓ अभिदा᳓सति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/01_uttamo_asyoShadhInAm.md">
-<details open><summary><h6>०१ उत्तमो अस्योषधीनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/01_uttamo_asyoShadhInAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -159,8 +159,8 @@ Most excellent of all the plants art thou: thy vassals are the trees. Let him be
 ते᳓षां सा᳓ वृक्षा᳓णामिवाहं᳓ भूयासमुत्तमः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/02_sabandhushchAsabandhushcha_yo.md">
-<details open><summary><h6>०२ सबन्धुश्चासबन्धुश्च यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/02_sabandhushchAsabandhushcha_yo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -244,8 +244,8 @@ Whoever seeks to injure us, with kinsmen or no kin to aid, May I be uppermost of
 तला᳓शा वृक्षा᳓नामिवाहं᳓ भूयासमुत्तमः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/03_yathA_soma.md">
-<details open><summary><h6>०३ यथा सोम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/03_yathA_soma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

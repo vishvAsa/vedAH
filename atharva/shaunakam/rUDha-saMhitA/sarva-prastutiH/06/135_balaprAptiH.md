@@ -2,8 +2,8 @@
 title = "१३५ बलप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/_index.md">
-<details open><summary><h2>१३५ बलप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 135. To crush an enemy.
@@ -40,8 +40,8 @@ Translated: Griffith, i. 321.
 स्कन्धा᳓नमु᳓ष्य शात᳓यन्वृत्र᳓स्येव श᳓चीप᳓तिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/01_yadashnAmi_balam.md">
-<details open><summary><h6>०१ यदश्नामि बलम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/01_yadashnAmi_balam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -154,8 +154,8 @@ Whate'er I eat I turn to strength, and thus I grasp the Thunder- bolt, Rending t
 प्राणा᳓नमु᳓ष्य संपा᳓य सं᳓ पिबामो अमुं᳓ वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/02_yatpibAmi_sam.md">
-<details open><summary><h6>०२ यत्पिबामि सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/02_yatpibAmi_sam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -238,8 +238,8 @@ I drink together what I drink, even as the sea that swallows all. Drinking the l
 प्राणा᳓नमु᳓ष्य संगी᳓र्य सं᳓ गिरामो अमुं᳓ वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/03_yadgirAmi_sam.md">
-<details open><summary><h6>०३ यद्गिरामि सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/03_yadgirAmi_sam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

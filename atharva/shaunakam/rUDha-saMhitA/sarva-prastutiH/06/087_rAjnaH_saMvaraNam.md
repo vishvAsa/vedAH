@@ -2,8 +2,8 @@
 title = "०८७ राज्ञः संवरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/087_rAjnaH_saMvaraNam/_index.md">
-<details open><summary><h2>०८७ राज्ञः संवरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/087_rAjnaH_saMvaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 87. To establish some one in sovereignty.
@@ -45,8 +45,8 @@ A benediction addressed to a newly elected King
 वि᳓शस्त्वा स᳓र्वा वाञ्छन्तु मा᳓ त्व᳓द्राष्ट्र᳓म᳓धि भ्रशत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
-<details open><summary><h6>०१ आ त्वाहार्षमन्तरभूर्ध्रुवस्तिष्ठाविचाचलत् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -645,8 +645,8 @@ Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst 
 इ᳓न्द्र इवेह᳓ ध्रुव᳓स्तिष्ठेह᳓ राष्ट्र᳓मु धारय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/02_ihaivaidhi_mApa.md">
-<details open><summary><h6>०२ इहैवैधि माप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/02_ihaivaidhi_mApa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -1081,8 +1081,8 @@ Sei hier, nicht wende dich hinweg, sei unerschüttert wie ein Berg; Hier stehe f
 त᳓स्मै सो᳓मो अ᳓धि ब्रवदयं᳓ च ब्र᳓ह्मणस्प᳓तिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/087_rAjnaH_saMvaraNam/03_indra_etamadIdharad.md">
-<details open><summary><h6>०३ इन्द्र एतमदीधरद् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/087_rAjnaH_saMvaraNam/03_indra_etamadIdharad.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

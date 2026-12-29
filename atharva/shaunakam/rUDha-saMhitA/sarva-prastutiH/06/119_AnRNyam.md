@@ -2,8 +2,8 @@
 title = "११९ आनृण्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/_index.md">
-<details open><summary><h2>११९ आनृण्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 119. For relief from guilt or obligation.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 442; Griffith, i. 310.
 वैश्वानरो᳓ नो अधिपा᳓ व᳓सिष्ठ उ᳓दि᳓न्नयाति सुकृत᳓स्य लोक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/01_yadadIvyannRNamahaM_kRNomyadAsyannagna.md">
-<details open><summary><h6>०१ यददीव्यन्नृणमहं कृणोम्यदास्यन्नग्न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/01_yadadIvyannRNamahaM_kRNomyadAsyannagna.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -167,8 +167,8 @@ The debt which I incur, not gaming, Agni! and, not intending to repay, acknowled
 स᳓ एता᳓न्पा᳓शान्विचृ᳓तं वेद स᳓र्वान᳓थ पक्वे᳓न सह᳓ सं᳓ भवेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/02_vaishvAnarAya_prati.md">
-<details open><summary><h6>०२ वैश्वानराय प्रति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/02_vaishvAnarAya_prati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -296,8 +296,8 @@ I cause Vaisvanara to know, confessing the debt whose payment to the Gods is pro
 अ᳓नाजानन्म᳓नसा या᳓चमानो य᳓त्त᳓त्रै᳓नो अ᳓प त᳓त्सुवामि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/03_vaishvAnaraH_pavitA.md">
-<details open><summary><h6>०३ वैश्वानरः पविता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/03_vaishvAnaraH_pavitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०१२ सर्प-विष-निवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/_index.md">
-<details open><summary><h2>०१२ सर्प-विष-निवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 12. Against the poison of snakes.
@@ -45,8 +45,8 @@ A charm against venomous serpents
 रा᳓त्री ज᳓गदिवान्य᳓द्धंसा᳓त्ते᳓ना ते वारये विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/01_pari_dyAmiva.md">
-<details open><summary><h6>०१ परि द्यामिव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/01_pari_dyAmiva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ I, As the Sun goes round the heaven, have travelled round the Serpents' race. I 
 य᳓द्भूतं᳓ भ᳓व्यमासन्व᳓त्ते᳓ना ते वारये विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/02_yadbrahmabhiryadRShibhiryaddevairviditaM_purA.md">
-<details open><summary><h6>०२ यद्ब्रह्मभिर्यदृषिभिर्यद्देवैर्विदितं पुरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/02_yadbrahmabhiryadRShibhiryaddevairviditaM_purA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -256,8 +256,8 @@ With this, discovered in the days of old by Brahmans, Rishis, Gods, With this I 
 म᳓धु प᳓रुष्णी शी᳓पाला श᳓मास्ने᳓ अस्तु शं᳓ हृदे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/03_madhvA_pRnche.md">
-<details open><summary><h6>०३ मध्वा पृञ्चे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/03_madhvA_pRnche.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

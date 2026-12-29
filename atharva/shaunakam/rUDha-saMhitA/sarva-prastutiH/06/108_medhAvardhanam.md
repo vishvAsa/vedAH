@@ -2,8 +2,8 @@
 title = "१०८ मेधावर्धनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/_index.md">
-<details open><summary><h2>१०८ मेधावर्धनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 108. For wisdom.
@@ -40,8 +40,8 @@ Translated: Muir, i2 255; Griffith, i. 304.
 त्वं᳓ सू᳓र्यस्य रश्मि᳓भिस्त्वं᳓ नो असि यज्ञि᳓या ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/01_tvaM_no.md">
-<details open><summary><h6>०१ त्वं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/01_tvaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -158,8 +158,8 @@ Intelligence, come first to us with store of horses and of kine! Thou with the r
 प्र᳓पीतां ब्रह्मचारि᳓भिर्देवा᳓नाम᳓वसे हुवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/02_medhAmahaM_prathamAm.md">
-<details open><summary><h6>०२ मेधामहं प्रथमाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/02_medhAmahaM_prathamAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -251,8 +251,8 @@ The first, devout Intelligence, lauded by sages, sped by prayer, Drunk by Brahma
 ऋ᳓षयो भद्रां᳓ मेधां᳓ यां᳓ विदु᳓स्तां᳓ म᳓य्या᳓ वेशयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/03_yAM_medhAmRbhavo.md">
-<details open><summary><h6>०३ यां मेधामृभवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/03_yAM_medhAmRbhavo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -339,8 +339,8 @@ That excellent Intelligence which Ribhus know, and Asuras, Intelligence which sa
 त᳓या मा᳓मद्य᳓ मेध᳓या᳓ग्ने मेधावि᳓नं कृणु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/04_yAmRShayo_bhUtakRto.md">
-<details open><summary><h6>०४ यामृषयो भूतकृतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/04_yAmRShayo_bhUtakRto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -414,8 +414,8 @@ Do thou, O Agni, make me wise this day with that Intelligence. Which the creativ
 मेधां᳓ सू᳓र्यस्य रश्मि᳓भिर्व᳓चसा᳓ वेशयामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/05_medhAM_sAyam.md">
-<details open><summary><h6>०५ मेधां सायम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/05_medhAM_sAyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

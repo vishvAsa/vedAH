@@ -2,8 +2,8 @@
 title = "०१० विराट्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/_index.md">
-<details open><summary><h2>०१० विराट् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. Extolling the virā́j.
@@ -71,8 +71,8 @@ A glorification of the mystical abstraction Viraj
 स᳓र्वमबिभेदिय᳓मेवे᳓दं᳓ भविष्य᳓ती᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/01_virADvA_idamagra.md">
-<details open><summary><h6>०१ विराड्वा इदमग्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/01_virADvA_idamagra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -155,8 +155,8 @@ Viraj at first was This. At birth all feared her; the thought, She will become t
 सो᳓दक्रामत्सा᳓ गा᳓र्हपत्ये न्य᳙क्रामत्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/02_sodakrAmatsA_gArhapatye.md">
-<details open><summary><h6>०२ सोदक्रामत्सा गार्हपत्ये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/02_sodakrAmatsA_gArhapatye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -231,8 +231,8 @@ She rose, the Garhapatya fire she entered. He who knows this becomes lord of a h
 गृहमेधी᳓ गृह᳓पतिर्भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/03_gRhamedhI_gRhapatirbhavati.md">
-<details open><summary><h6>०३ गृहमेधी गृहपतिर्भवति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/03_gRhamedhI_gRhapatirbhavati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -316,8 +316,8 @@ She mounted up, the Eastward fire she entered. He who knows this becomes the God
 सो᳓दक्रामत्सा᳓हवनी᳓ये न्य᳙क्रामत्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/04_sodakrAmatsAhavanIye_nyakrAmat.md">
-<details open><summary><h6>०४ सोदक्रामत्साहवनीये न्यक्रामत् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/04_sodakrAmatsAhavanIye_nyakrAmat.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -396,8 +396,8 @@ She mounted up, the Southward fire she entered. He who knows this becomes a fit 
 य᳓न्त्यस्य देवा᳓ देव᳓हूतिं प्रियो᳓ देवा᳓नां भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/05_yantyasya_devA.md">
-<details open><summary><h6>०५ यन्त्यस्य देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/05_yantyasya_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -473,8 +473,8 @@ She mounted up, she entered the Assembly. He who knows this becomes polite and c
 सो᳓दक्रामत्सा᳓ दक्षिणाग्नौ᳓ न्य᳙क्रामत्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/06_sodakrAmatsA_daxiNAgnau.md">
-<details open><summary><h6>०६ सोदक्रामत्सा दक्षिणाग्नौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/06_sodakrAmatsA_daxiNAgnau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -548,8 +548,8 @@ She mounted up, she passed within the meeting. He who knows this becomes fit for
 यज्ञ᳓र्तो दक्षिणी᳓यो वा᳓सतेयो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/07_yajnarto_daxiNIyo.md">
-<details open><summary><h6>०७ यज्ञर्तो दक्षिणीयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/07_yajnarto_daxiNIyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -632,8 +632,8 @@ She mounted up, she entered Consultation. Whoso knows this is fit to be consulte
 सो᳓दक्रामत्सा᳓ सभा᳓यां न्य᳙क्रामत्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/08_sodakrAmatsA_sabhAyAm.md">
-<details open><summary><h6>०८ सोदक्रामत्सा सभायाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/08_sodakrAmatsA_sabhAyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -708,8 +708,8 @@ She mounted up, and, into four divided, she took her station in the air's mid-re
 य᳓न्त्यस्य सभां᳓ स᳓भ्यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/09_yantyasya_sabhAm.md">
-<details open><summary><h6>०९ यन्त्यस्य सभाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/09_yantyasya_sabhAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -784,8 +784,8 @@ Of her the Gods and men said, This she knoweth. That we may both have life let u
 सो᳓दक्रामत्सा᳓ स᳓मितौ न्य᳙क्रामत्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/10_sodakrAmatsA_samitau.md">
-<details open><summary><h6>१० सोदक्रामत्सा समितौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/10_sodakrAmatsA_samitau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -857,8 +857,8 @@ Thus did they cry to her:
 य᳓न्त्यस्य स᳓मितिं सामित्यो᳓ भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/11_yantyasya_samitim.md">
-<details open><summary><h6>११ यन्त्यस्य समितिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/11_yantyasya_samitim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -934,8 +934,8 @@ Come, Strength! come, Food! come, Charmer! come, Free- giver!
 सो᳓दक्रामत्सा᳓म᳓न्त्रणे न्य᳙क्रामत्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/12_sodakrAmatsAmantraNe_nyakrAmat.md">
-<details open><summary><h6>१२ सोदक्रामत्सामन्त्रणे न्यक्रामत् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/12_sodakrAmatsAmantraNe_nyakrAmat.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1010,8 +1010,8 @@ Her calf, her well-beloved calf, was Indra: Gayatri was her rope, the cloud her 
 य᳓न्त्यस्याम᳓न्त्रणमामन्त्रणी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/13_yantyasyAmantraNamAmantraNIyo_bhavati.md">
-<details open><summary><h6>१३ यन्त्यस्यामन्त्रणमामन्त्रणीयो भवति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/13_yantyasyAmantraNamAmantraNIyo_bhavati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1087,8 +1087,8 @@ Two teats she had, Rathantara and Brihat, two, Yajnayajniya and Vamadevya.
 सो᳓दक्रामत्सा᳓न्त᳓रिक्षे चतुर्धा᳓ वि᳓क्रान्तातिष्ठत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/14_sodakrAmatsAntarixe_chaturdhA.md">
-<details open><summary><h6>१४ सोदक्रामत्सान्तरिक्षे चतुर्धा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/14_sodakrAmatsAntarixe_chaturdhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1162,8 +1162,8 @@ With the Rathantara the Gods milked from her the Plants, and all the wide expans
 तां᳓ देवमनुष्या᳙ अब्रुवन्निय᳓मेव᳓ त᳓द्वेद य᳓दुभ᳓य उपजी᳓वेमेमा᳓मु᳓प ह्वयामहा इ᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/15_tAM_devamanuShyA.md">
-<details open><summary><h6>१५ तां देवमनुष्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/15_tAM_devamanuShyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1242,8 +1242,8 @@ They drew the Waters forth with Vamadevya, with Yajnayaj- niya they milked out w
 ता᳓मु᳓पाह्वयन्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/16_tAmupAhvayanta.md">
-<details open><summary><h6>१६ तामुपाह्वयन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/16_tAmupAhvayanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1311,8 +1311,8 @@ For him who knoweth this, Rathantara poureth out Plants, and Brihat yieldeth wid
 ऊ᳓र्ज ए᳓हि स्व᳓ध ए᳓हि सू᳓नृत ए᳓ही᳓रावत्ये᳓ही᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/17_Urja_ehi.md">
-<details open><summary><h6>१७ ऊर्ज एहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/17_Urja_ehi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1399,8 +1399,8 @@ Waters from Vamdevya come, from Yajnayajniya sacrifice.
 त᳓स्या इ᳓न्द्रो वत्स᳓ आ᳓सीद्गायत्र्य᳙भिधा᳓न्यभ्र᳓मू᳓धः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/18_tasyA_indro.md">
-<details open><summary><h6>१८ तस्या इन्द्रो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/18_tasyA_indro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1479,8 +1479,8 @@ She rose, she came unto the tress: they killed her. A year went by and she again
 बृह᳓च्च रथन्तरं᳓ च द्वौ᳓ स्त᳓नावा᳓स्तां यज्ञायज्ञि᳓यं च वामदेव्यं᳓ च द्वौ᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/19_bRhachcha_rathantaram.md">
-<details open><summary><h6>१९ बृहच्च रथन्तरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/19_bRhachcha_rathantaram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1563,8 +1563,8 @@ She mounted up, she came unto the Fathers: they killed her: in a month she re-ex
 ओ᳓षधीरेव᳓ रथन्तरे᳓ण देवा᳓ अदुह्रन्व्य᳓चो बृह᳓ता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/20_oShadhIreva_rathantareNa.md">
-<details open><summary><h6>२० ओषधीरेव रथन्तरेण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/20_oShadhIreva_rathantareNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1641,8 +1641,8 @@ She rose, she came unto the Gods: they killed her: but in a fortnight she again 
 अपो᳓ वामदेव्ये᳓न यज्ञं᳓ यज्ञायज्ञि᳓येन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/21_apo_vAmadevyena.md">
-<details open><summary><h6>२१ अपो वामदेव्येन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/21_apo_vAmadevyena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1747,8 +1747,8 @@ She mounted up, she came to men: they killed her Presently she regained her life
 ओ᳓षधीरेवा᳓स्मै रथन्तरं᳓ दुहे व्य᳓चो बृह᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/22_oShadhIrevAsmai_rathantaram.md">
-<details open><summary><h6>२२ ओषधीरेवास्मै रथन्तरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/22_oShadhIrevAsmai_rathantaram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1828,8 +1828,8 @@ She rose, approached the Asuras: they called her: their cry was, Come, O Maya, c
 अपो᳓ वामदेव्यं᳓ यज्ञं᳓ यज्ञायज्ञि᳓यं य᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/23_apo_vAmadevyam.md">
-<details open><summary><h6>२३ अपो वामदेव्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/23_apo_vAmadevyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1909,8 +1909,8 @@ She mounted up, she came unto the Fathers. The Fathers called. to her, O Food, c
 सो᳓दक्रामत्सा᳓ व᳓नस्प᳓तीना᳓गच्छत्तां᳓ व᳓नस्प᳓तयोऽघ्नत सा᳓ संवत्सरे᳓ स᳓मभवत्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/24_sodakrAmatsA_vanaspatInAgachChattAm.md">
-<details open><summary><h6>२४ सोदक्रामत्सा वनस्पतीनागच्छत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/24_sodakrAmatsA_vanaspatInAgachChattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1999,8 +1999,8 @@ She mounted up, she came to men. They called her, Come unto- us, come hither tho
 त᳓स्माद्व᳓नस्प᳓तीनां संवत्सरे᳓ वृक्ण᳓म᳓पि रोहति वृश्च᳓तेऽस्या᳓प्रियो भ्रा᳓तृव्यो य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/25_tasmAdvanaspatInAM_saMvatsare.md">
-<details open><summary><h6>२५ तस्माद्वनस्पतीनां संवत्सरे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/25_tasmAdvanaspatInAM_saMvatsare.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2085,8 +2085,8 @@ She rose, she came unto the Seven Rishis. They called her,. Come, Rich in Devoti
 सो᳓दक्रामत्सा᳓ पितॄ᳓ना᳓गच्छत्तां᳓ पित᳓रोऽघ्नत सा᳓ मासि᳓ स᳓मभवत्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/26_sodakrAmatsA_pitRRnAgachChattAm.md">
-<details open><summary><h6>२६ सोदक्रामत्सा पितॄनागच्छत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/26_sodakrAmatsA_pitRRnAgachChattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2171,8 +2171,8 @@ She rose, she came unto the Gods. They called her, crying, O Vigour, come to us,
 त᳓स्मात्पितृ᳓भ्यो मास्यु᳓पमास्यं ददति प्र᳓ पितृया᳓णं प᳓न्थां जानाति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/27_tasmAtpitRbhyo_mAsyupamAsyam.md">
-<details open><summary><h6>२७ तस्मात्पितृभ्यो मास्युपमास्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/27_tasmAtpitRbhyo_mAsyupamAsyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2258,8 +2258,8 @@ She rose approached the Apsarases and Gandharvas. They called her, Come to us, O
 सो᳓दक्रामत्सा᳓ देवा᳓ना᳓गच्छत्तां᳓ देवा᳓ अघ्नत सा᳓र्धमासे᳓ स᳓मभवत्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/28_sodakrAmatsA_devAnAgachChattAm.md">
-<details open><summary><h6>२८ सोदक्रामत्सा देवानागच्छत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/28_sodakrAmatsA_devAnAgachChattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2347,8 +2347,8 @@ She mounted up, she came to Other People. They called her, crying, Come, Conceal
 त᳓स्माद्देवे᳓भ्योऽर्धमासे᳓ व᳓षट्कुर्वन्ति प्र᳓ देवया᳓नं प᳓न्थां जानाति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/29_tasmAddevebhyo-rdhamAse_vaShaTkurvanti.md">
-<details open><summary><h6>२९ तस्माद्देवेभ्योऽर्धमासे वषट्कुर्वन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/29_tasmAddevebhyo-rdhamAse_vaShaTkurvanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2440,8 +2440,8 @@ She mounted up, she came unto the Serpents. The Serpents called her, Venomous! c
 सो᳓दक्रामत्सा᳓ मनुष्या᳓शना᳓गच्छत्तां᳓ मनुष्या᳙ अघ्नत सा᳓ सद्यः᳓ स᳓मभवत्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/30_sodakrAmatsA_manuShyAshanAgachChattAm.md">
-<details open><summary><h6>३० सोदक्रामत्सा मनुष्याशनागच्छत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/30_sodakrAmatsA_manuShyAshanAgachChattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2527,8 +2527,8 @@ One would ward off, for him who hath this knowledge, if with a bottle-gourd he s
 त᳓स्मान्मनुष्ये᳙भ्य उभयद्यु᳓रु᳓प हरन्त्यु᳓पास्य गृहे᳓ हरन्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/31_tasmAnmanuShyebhya_ubhayadyurupa.md">
-<details open><summary><h6>३१ तस्मान्मनुष्येभ्य उभयद्युरुप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/31_tasmAnmanuShyebhya_ubhayadyurupa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2606,8 +2606,8 @@ And did he not repel, if in his spirit he said, I drive thee back, he would repe
 सो᳓दक्रामत्सा᳓सुराना᳓गच्छत्ता᳓म᳓सुरा उ᳓पाह्वयन्त मा᳓य ए᳓ही᳓ति।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/32_sodakrAmatsAsurAnAgachChattAmasurA_upAhvayanta.md">
-<details open><summary><h6>३२ सोदक्रामत्सासुरानागच्छत्तामसुरा उपाह्वयन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/32_sodakrAmatsAsurAnAgachChattAmasurA_upAhvayanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2687,8 +2687,8 @@ The poison that it drives away, that poison verily repels.
 त᳓स्या विरो᳓चनः प्रा᳓ह्रादिर्वत्स᳓ आ᳓सीदयस्पात्रं᳓ पा᳓त्रम्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/33_tasyA_virochanaH.md">
-<details open><summary><h6>३३ तस्या विरोचनः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/33_tasyA_virochanaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2793,8 +2793,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां᳓ द्वि᳓मूर्धार्त्व्यो᳙धोक्तां᳓ माया᳓मेवा᳓धोक्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/34_tAM_dvimUrdhArtvyodhoktAm.md">
-<details open><summary><h6>३४ तां द्विमूर्धार्त्व्योधोक्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/34_tAM_dvimUrdhArtvyodhoktAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तां द्विमू॑र्धा॒र्त्व्योऽधो॒क् तां मा॒यामे॒वाधो॑क्॥३॥
@@ -2864,8 +2864,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां᳓ माया᳓म᳓सुरा उ᳓प जीवन्त्युपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/35_tAM_mAyAmasurA.md">
-<details open><summary><h6>३५ तां मायामसुरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/35_tAM_mAyAmasurA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तां मा॒यामसु॑रा॒ उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥४॥(२२)
@@ -2937,8 +2937,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 सो᳓दक्रामत्सा᳓ पितॄ᳓ना᳓गच्छत्तां᳓ पित᳓र उ᳓पाह्वयन्त स्व᳓ध ए᳓ही᳓ति।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/36_sodakrAmatsA_pitRRnAgachChattAm.md">
-<details open><summary><h6>३६ सोदक्रामत्सा पितॄनागच्छत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/36_sodakrAmatsA_pitRRnAgachChattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सा पि॒तॄ॒नाग॑च्छत् तां पि॒तर॒ उपा॑ह्वयन्त॒ स्वध॒ एहीति॑ ॥५॥
@@ -3015,8 +3015,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 त᳓स्या यमो᳓ रा᳓जा वत्स᳓ आ᳓सीद्रजतपात्रं᳓ पा᳓त्रम्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/37_tasyA_yamo.md">
-<details open><summary><h6>३७ तस्या यमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/37_tasyA_yamo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्या॑ य॒मो राजा॑ व॒त्स आसी॑द् रजतपा॒त्रं पात्र॑म्॥६॥
@@ -3085,8 +3085,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 ता᳓म᳓न्तको मार्त्यवो᳓ऽधोक्तां᳓ स्वधा᳓मेवा᳓धोक्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/38_tAmantako_mArtyavo-dhoktAm.md">
-<details open><summary><h6>३८ तामन्तको मार्त्यवोऽधोक्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/38_tAmantako_mArtyavo-dhoktAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तामन्त॑को मार्त्य॒वोऽधो॒क् तां स्व॒धामे॒वाधो॑क्॥७॥
@@ -3156,8 +3156,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां᳓ स्वधां᳓ पित᳓र उ᳓प जीवन्त्युपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/39_tAM_svadhAm.md">
-<details open><summary><h6>३९ तां स्वधाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/39_tAM_svadhAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तां स्व॒धां पि॒तर॒ उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑॥८॥(२३)
@@ -3229,8 +3229,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 सो᳓दक्रामत्सा᳓ मनुष्या᳙ना᳓गच्छत्तां᳓ मनुष्या᳙ उ᳓पाह्वयन्ते᳓रावत्ये᳓ही᳓ति।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/40_sodakrAmatsA_manuShyAnAgachChattAm.md">
-<details open><summary><h6>४० सोदक्रामत्सा मनुष्यानागच्छत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/40_sodakrAmatsA_manuShyAnAgachChattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सा म॑नु॒ष्या॒३नाग॑च्छ॒त् तां म॑नु॒ष्या॒३ उपा॑ह्वय॒न्तेरा॑व॒त्येहीति॑ ॥९॥
@@ -3306,8 +3306,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 त᳓स्या म᳓नुर्वैवस्वतो᳓ वत्स᳓ आ᳓सीत्पृथिवी᳓ पा᳓त्रम्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/41_tasyA_manurvaivasvato.md">
-<details open><summary><h6>४१ तस्या मनुर्वैवस्वतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/41_tasyA_manurvaivasvato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्या॒ मनु॑र्वैवस्व॒तो व॒त्स आसी॑त् पृथि॒वी पात्र॑म् ॥१०॥
@@ -3376,8 +3376,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां᳓ पृ᳓थी वैन्यो᳙धोक्तां᳓ कृषिं᳓ च सस्यं᳓ चाधोक्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/42_tAM_pRthI.md">
-<details open><summary><h6>४२ तां पृथी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/42_tAM_pRthI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तां पृथी॑ वै॒न्योऽधो॒क् तां कृ॒षिं च॑ स॒स्यं चा॑धोक् ॥११॥
@@ -3449,8 +3449,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 ते᳓ कृषिं᳓ च सस्यं᳓ च मनुष्या᳙ उ᳓प जीवन्ति कृष्ट᳓राधिरुपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/43_te_kRShim.md">
-<details open><summary><h6>४३ ते कृषिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/43_te_kRShim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ते कृ॒षिं च॑ स॒स्यं च॑ मनु॒ष्या॒३उप॑ जीवन्ति कृ॒ष्टरा॑धिरुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥१२॥(२४)
@@ -3526,8 +3526,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 सो᳓दक्रामत्सा᳓ सप्तऋषी᳓ना᳓गच्छत्तां᳓ सप्तऋष᳓य उ᳓पाह्वयन्त ब्र᳓ह्मण्वत्ये᳓ही᳓ति।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/44_sodakrAmatsA_saptaRShInAgachChattAm.md">
-<details open><summary><h6>४४ सोदक्रामत्सा सप्तऋषीनागच्छत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/44_sodakrAmatsA_saptaRShInAgachChattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सा स॑प्तऋ॒षीनाग॑च्छ॒त् तां स॑प्तऋ॒षय॒ उपा॑ह्वयन्त॒ ब्रह्म॑ण्व॒त्येहीति॑ ॥१३॥
@@ -3604,8 +3604,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 त᳓स्याः सो᳓मो रा᳓जा वत्स᳓ आ᳓सीच्छ᳓न्दः पा᳓त्रम्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/45_tasyAH_somo.md">
-<details open><summary><h6>४५ तस्याः सोमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/45_tasyAH_somo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्याः॒ सोमो॒ राजा॑ व॒त्स आसी॒च्छन्दः॒ पात्र॑म् ॥१४॥
@@ -3674,8 +3674,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां᳓ बृ᳓हस्प᳓तिराङ्गिरसो᳙धोक्तां᳓ ब्र᳓ह्म च त᳓पश्चाधोक्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/46_tAM_bRhaspatirAngirasodhoktAm.md">
-<details open><summary><h6>४६ तां बृहस्पतिराङ्गिरसोधोक्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/46_tAM_bRhaspatirAngirasodhoktAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तां बृह॒स्पति॑राङ्गिर॒सोऽधो॒क् तां ब्रह्म॑ च॒ तप॑श्चाधोक् ॥१५॥
@@ -3747,8 +3747,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 त᳓द्ब्र᳓ह्म च त᳓पश्च सप्तऋष᳓य उ᳓प जीवन्ति ब्रह्मवर्चस्यु᳙पजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/47_tadbrahma_cha.md">
-<details open><summary><h6>४७ तद्ब्रह्म च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/47_tadbrahma_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तद् ब्रह्म॑ च॒ तप॑श्च सप्तऋ॒षय॒ उप॑ जीवन्ति ब्रह्मवर्च॒स्युऽपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ।१६॥(२५)
@@ -3824,8 +3824,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 सो᳓दक्रामत्सा᳓ देवा᳓ना᳓गच्छत्तां᳓ देवा᳓ उ᳓पाह्वयन्तो᳓र्ज ए᳓ही᳓ति।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/48_sodakrAmatsA_devAnAgachChattAm.md">
-<details open><summary><h6>४८ सोदक्रामत्सा देवानागच्छत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/48_sodakrAmatsA_devAnAgachChattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 (5)  
@@ -3904,8 +3904,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 त᳓स्या इ᳓न्द्रो वत्स᳓ आ᳓सीच्चमसः᳓ पा᳓त्रम्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/49_tasyA_indro.md">
-<details open><summary><h6>४९ तस्या इन्द्रो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/49_tasyA_indro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्या॒ इन्द्रो॑ व॒त्स आसी॑च्चम॒सः पात्र॑म् ॥२॥
@@ -3973,8 +3973,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां᳓ देवः᳓ सविता᳓धोक्ता᳓मूर्जा᳓मेवा᳓धोक्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/50_tAM_devaH.md">
-<details open><summary><h6>५० तां देवः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/50_tAM_devaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तां दे॒वः स॑वि॒ताधो॒क् तामू॒र्जामे॒वाधो॑क् ॥३॥
@@ -4044,8 +4044,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 ता᳓मूर्जां᳓ देवा᳓ उ᳓प जीवन्त्युपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/51_tAmUrjAM_devA.md">
-<details open><summary><h6>५१ तामूर्जां देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/51_tAmUrjAM_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तामू॒र्जां दे॒वा उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥४॥(२६)
@@ -4117,8 +4117,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 सो᳓दक्रामत्सा᳓ गन्धर्वाप्सर᳓स आ᳓गच्छत्तां᳓ गन्धर्वाप्सर᳓स उ᳓पाह्वयन्त पु᳓ण्यगन्ध ए᳓ही᳓ति।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/52_sodakrAmatsA_gandharvApsarasa.md">
-<details open><summary><h6>५२ सोदक्रामत्सा गन्धर्वाप्सरस ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/52_sodakrAmatsA_gandharvApsarasa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सा ग॑न्धर्वाप्स॒रस॒ आग॑च्छत् तां ग॑न्धर्वाप्स॒रस॒ उपा॑ह्वयन्त॒ पुण्य॑गन्ध॒ एहीति॑ ॥५॥
@@ -4195,8 +4195,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 त᳓स्याश्चित्र᳓रथः सौर्यवर्चसो᳓ वत्स᳓ आ᳓सीत्पुष्करपर्णं᳓ पा᳓त्रम्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/53_tasyAshchitrarathaH_sauryavarchaso.md">
-<details open><summary><h6>५३ तस्याश्चित्ररथः सौर्यवर्चसो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/53_tasyAshchitrarathaH_sauryavarchaso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्या॑श्चि॒त्रर॑थः सौर्यवर्च॒सो व॒त्स आसी॑त् पुष्करप॒र्णं पात्र॑म् ॥६॥
@@ -4265,8 +4265,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां᳓ व᳓सुरुचिः सौर्यवर्चसो᳙धोक्तां᳓ पु᳓ण्यमेव᳓ गन्ध᳓मधोक्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/54_tAM_vasuruchiH.md">
-<details open><summary><h6>५४ तां वसुरुचिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/54_tAM_vasuruchiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तां वसु॑रुचिः सौर्यवर्च॒सोऽधो॒क् तां पुण्य॑मे॒व ग॒न्धम॑धोक् ॥७॥
@@ -4337,8 +4337,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तं᳓ पु᳓ण्यं ग᳓न्धं᳓ गन्धर्वाप्सर᳓स उ᳓प जीवन्ति पु᳓ण्यगन्धिरुपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/55_taM_puNyam.md">
-<details open><summary><h6>५५ तं पुण्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/55_taM_puNyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तं पुण्यं॑ ग॒न्धं ग॑न्धर्वाप्स॒रस॒ उप॑ जीवन्ति॒ पुण्य॑गन्धिरुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥८॥(२७)
@@ -4411,8 +4411,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 सो᳓दक्रामत्से᳓तरजना᳓ना᳓गच्छत्ता᳓मितरजना᳓ उ᳓पाह्वयन्त ति᳓रोध ए᳓ही᳓ति।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/56_sodakrAmatsetarajanAnAgachChattAmitarajanA_upAh.md">
-<details open><summary><h6>५६ सोदक्रामत्सेतरजनानागच्छत्तामितरजना उपाह्वयन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/56_sodakrAmatsetarajanAnAgachChattAmitarajanA_upAh.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सेत॑रज॒नानाग॑च्छत् तामि॑तरज॒ना उपा॑ह्वयन्त॒ तिरो॑ध॒ एहीति॑॥९॥
@@ -4489,8 +4489,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 त᳓स्याः कु᳓बेरो वैश्रवणो᳓ वत्स᳓ आ᳓सीदामपात्रं᳓ पा᳓त्रम्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/57_tasyAH_kubero.md">
-<details open><summary><h6>५७ तस्याः कुबेरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/57_tasyAH_kubero.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्याः॒ कुबे॑रो वैश्रव॒णो व॒त्स आसी॑दामपा॒त्रं पात्र॑म् ॥१०॥
@@ -4558,8 +4558,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां᳓ रजत᳓नाभिः काबेरको᳙धोक्तां᳓ तिरोधा᳓मेवा᳓धोक्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/58_tAM_rajatanAbhiH.md">
-<details open><summary><h6>५८ तां रजतनाभिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/58_tAM_rajatanAbhiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तां र॑ज॒तना॑भिः काबेर॒कोऽधो॒क् तां ति॑रो॒धामे॒वाधो॑क् ॥११।
@@ -4629,8 +4629,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां᳓ तिरोधा᳓मितरजना᳓ उ᳓प जीवन्ति तिरो᳓ धत्ते स᳓र्वं पाप्मा᳓नमुपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/59_tAM_tirodhAmitarajanA.md">
-<details open><summary><h6>५९ तां तिरोधामितरजना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/59_tAM_tirodhAmitarajanA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तां ति॑रो॒धामि॑तरज॒ना उप॑ जीवन्ति॒ ति॒रो ध॑त्ते॒ सर्वं॑ पा॒प्मान॑मुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑॥१२॥(२८)
@@ -4706,8 +4706,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 सो᳓दक्रामत्सा᳓ सर्पा᳓ना᳓गच्छत्तां᳓ सर्पा᳓ उ᳓पाह्वयन्त वि᳓षवत्ये᳓ही᳓ति।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/60_sodakrAmatsA_sarpAnAgachChattAm.md">
-<details open><summary><h6>६० सोदक्रामत्सा सर्पानागच्छत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/60_sodakrAmatsA_sarpAnAgachChattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सा स॒र्पानाग॑च्छ॒त् तां स॒र्पा उपा॑ह्वयन्त॒ विष॑व॒त्येहीति॑ ॥१३॥
@@ -4784,8 +4784,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 त᳓स्यास्तक्षको᳓ वैशालेयो᳓ वत्स᳓ आ᳓सीदलाबुपात्रं᳓ पा᳓त्रम्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/61_tasyAstaxako_vaishAleyo.md">
-<details open><summary><h6>६१ तस्यास्तक्षको वैशालेयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/61_tasyAstaxako_vaishAleyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्या॑स्तक्ष॒को वै॑शले॒यो व॒त्स आसी॑दलाबुपा॒त्रं पात्र॑म् ॥१४।
@@ -4854,8 +4854,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां᳓ धृत᳓राष्ट्र ऐरावतो᳙धोक्तां᳓ विष᳓मेवा᳓धोक्।
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/62_tAM_dhRtarAShTra.md">
-<details open><summary><h6>६२ तां धृतराष्ट्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/62_tAM_dhRtarAShTra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तां धृ॒तरा॑ष्ट्र ऐराव॒तोऽधो॒क् तां वि॒षमे॒वाधो॑क् ॥१५॥
@@ -4925,8 +4925,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 त᳓द्विषं᳓ सर्पा᳓ उ᳓प जीवन्त्युपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/63_tadviShaM_sarpA.md">
-<details open><summary><h6>६३ तद्विषं सर्पा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/63_tadviShaM_sarpA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 तद् वि॒षं स॒र्पा उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥१६ (२९)
@@ -4998,8 +4998,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 त᳓द्य᳓स्मा एवं᳓ विदु᳓षेऽला᳓बुनाभिषिञ्चे᳓त्प्रत्या᳓हन्यात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/64_tadyasmA_evam.md">
-<details open><summary><h6>६४ तद्यस्मा एवम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/64_tadyasmA_evam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 (6)  
@@ -5074,8 +5074,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 न᳓ च प्रत्याहन्या᳓न्म᳓नसा त्वा प्रत्या᳓हन्मी᳓ति प्रत्या᳓हन्यात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/65_na_cha.md">
-<details open><summary><h6>६५ न च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/65_na_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 न च॑ प्रत्याह॒न्यान्मन॑सा त्वा प्र॒त्याह॒न्मीति॑ प्र॒त्याह॑न्यात्॥२॥
@@ -5145,8 +5145,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 य᳓त्प्रत्याह᳓न्ति विष᳓मेव᳓ त᳓त्प्रत्या᳓हन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/66_yatpratyAhanti_viShameva.md">
-<details open><summary><h6>६६ यत्प्रत्याहन्ति विषमेव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/66_yatpratyAhanti_viShameva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 यत् प्र॑त्या॒हन्ति॑ वि॒षमे॒व तत् प्र॒त्याह॑न्ति ॥३॥
@@ -5214,8 +5214,8 @@ The man who hath this knowledge pours its venom on his hated foe.
 विष᳓मेवा᳓स्या᳓प्रियं भ्रा᳓तृव्यमनुवि᳓षिच्यते य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/67_viShamevAsyApriyaM_bhrAtRvyamanuviShichyate.md">
-<details open><summary><h6>६७ विषमेवास्याप्रियं भ्रातृव्यमनुविषिच्यते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/67_viShamevAsyApriyaM_bhrAtRvyamanuviShichyate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 वि॒षमे॒वास्याप्रि॑यं॒ भ्रातृ॑व्यमनु॒विषि॑च्यते॒ य ए॒वं वेद॑ ॥४॥(३०)

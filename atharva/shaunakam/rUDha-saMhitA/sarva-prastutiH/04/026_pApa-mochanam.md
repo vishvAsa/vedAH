@@ -2,8 +2,8 @@
 title = "०२६ पाप-मोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/_index.md">
-<details open><summary><h2>०२६ पाप-मोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 26. Praise and prayer to heaven and earth.
@@ -45,8 +45,8 @@ A hymn to Heaven and Earth
 प्रतिष्ठे᳓ ह्य᳓भवतं व᳓सूनां ते᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/01_manve_vAm.md">
-<details open><summary><h6>०१ मन्वे वाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/01_manve_vAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -174,8 +174,8 @@ O Heaven and Earth, I think on you, wise, givers of abundant gifts, ye who throu
 द्या᳓वापृथिवी भ᳓वतं मे स्योने᳓ ते᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/02_pratiShThe_hyabhavatam.md">
-<details open><summary><h6>०२ प्रतिष्ठे ह्यभवतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/02_pratiShThe_hyabhavatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -294,8 +294,8 @@ Yea, seats and homes are ye of goodly treasures, grown strong, divine, blessed, 
 द्या᳓वापृथिवी भ᳓वतं मे स्योने᳓ ते᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/03_asantApe_sutapasau.md">
-<details open><summary><h6>०३ असन्तापे सुतपसौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/03_asantApe_sutapasau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -410,8 +410,8 @@ I call on you who warm and cause no sorrow, deep, spacious, meet to be adored by
 द्या᳓वापृथिवी भ᳓वतं मे स्योने᳓ ते᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/04_ye_amRtam.md">
-<details open><summary><h6>०४ ये अमृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/04_ye_amRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -498,8 +498,8 @@ Ye who maintain Amrit and sacrifices, ye who support rivers and human beings, To
 द्या᳓वापृथिवी भ᳓वतं मे स्योने᳓ ते᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/05_ye_usriyA.md">
-<details open><summary><h6>०५ ये उस्रिया ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/05_ye_usriyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -588,8 +588,8 @@ Ye by whom cows and forest trees are cherished within whose range all creatures 
 द्या᳓वापृथिवी भ᳓वतं मे स्योने᳓ ते᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/06_ye_kIlAlena.md">
-<details open><summary><h6>०६ ये कीलालेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/06_ye_kIlAlena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -711,8 +711,8 @@ Ye who delight in nectar and in fatness, ye without whom men have no strength or
 स्तौ᳓मि द्या᳓वापृथिवी᳓ नाथितो᳓ जोहवीमि ते᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/07_yanmedamabhishochati_yenayena.md">
-<details open><summary><h6>०७ यन्मेदमभिशोचति येनयेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/026_pApa-mochanam/07_yanmedamabhishochati_yenayena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०४८ रात्रिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/_index.md">
-<details open><summary><h2>०४८ रात्रिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 48. To night: for protection.
@@ -45,8 +45,8 @@ A hymn to Night for protection
 ता᳓नि ते प᳓रि दद्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/01_atho_yAni.md">
-<details open><summary><h6>०१ अथो यानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/01_atho_yAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -179,8 +179,8 @@ Then all that we accumulate, all that the treasure-chest contains,. All this do 
 उषो᳓ नो अ᳓ह्ने प᳓रि ददात्व᳓हस्तु᳓भ्यं विभावरि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/02_rAtri_mAtaruShase.md">
-<details open><summary><h6>०२ रात्रि मातरुषसे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/02_rAtri_mAtaruShase.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -295,8 +295,8 @@ Entrust thou us to Dawn, O Mother Night. May Dawn entrust us to the Day, and Day
 य᳓त्किं᳓ च प᳓र्वतायास᳓त्वं त᳓स्मात्त्वं᳓ रात्रि पाहि नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/03_yatkiM_chedam.md">
-<details open><summary><h6>०३ यत्किं चेदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/03_yatkiM_chedam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -436,8 +436,8 @@ Whatever flying thing be here, whatever thing that creeps and. crawls. Whatever 
 गोपा᳓य नो विभावरि स्तोता᳓रस्त इह᳓ स्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/04_sA_pashchAtpAhi.md">
-<details open><summary><h6>०४ सा पश्चात्पाहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/04_sA_pashchAtpAhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -521,8 +521,8 @@ So guard thou us from west and east, protect us from the north and south. O sple
 पशू᳓न्ये᳓ स᳓र्वान्र᳓क्षन्ति ते᳓ न आत्म᳓सु जाग्रति ते᳓ नः पशु᳓षु जाग्रति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/05_ye_rAtrimanutiShThanti.md">
-<details open><summary><h6>०५ ये रात्रिमनुतिष्ठन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/05_ye_rAtrimanutiShThanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -658,8 +658,8 @@ They who are followers of Night, and they who watch o'er living things. They who
 तां᳓ त्वां᳓ भर᳓द्वाजो वेद सा᳓ नो वित्ते᳓ऽधि जाग्रति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/06_veda_vai.md">
-<details open><summary><h6>०६ वेद वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/06_veda_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

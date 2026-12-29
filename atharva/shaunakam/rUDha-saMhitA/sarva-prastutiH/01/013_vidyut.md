@@ -2,8 +2,8 @@
 title = "०१३ विद्युत्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/_index.md">
-<details open><summary><h2>०१३ विद्युत् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 13. Deterrent homage to lightning.
@@ -45,8 +45,8 @@ A prayer to Lightning, for happiness
 न᳓मस्ते अस्त्व᳓श्मने ये᳓ना दूडा᳓शे अ᳓स्यसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/01_namaste_astu.md">
-<details open><summary><h6>०१ नमस्ते अस्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/01_namaste_astu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ Homage to thee, the Lightning's flash, homage to thee, the Thunder's roar! Homag
 मृड᳓या नस्तनू᳓भ्यो म᳓यस्तोके᳓भ्यस्कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/02_namaste_pravato.md">
-<details open><summary><h6>०२ नमस्ते प्रवतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/02_namaste_pravato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -254,8 +254,8 @@ Homage to thee, Child of the Flood whence thou collectest fer- vent heat! Be gra
 विद्म᳓ ते धा᳓म परमं᳓ गु᳓हा य᳓त्समुद्रे᳓ अन्त᳓र्नि᳓हितासि ना᳓भिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/03_pravato_napAnnama.md">
-<details open><summary><h6>०३ प्रवतो नपान्नम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/03_pravato_napAnnama.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -386,8 +386,8 @@ Yea, homage be to thee, O Offspring of the Flood! Homage we pay to thee, the dar
 सा᳓ नो मृड विद᳓थे गृणाना᳓ त᳓स्यै ते न᳓मो अस्तु देवि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/04_yAM_tvA.md">
-<details open><summary><h6>०४ यां त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/04_yAM_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

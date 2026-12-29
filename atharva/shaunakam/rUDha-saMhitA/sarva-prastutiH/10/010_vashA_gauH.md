@@ -2,8 +2,8 @@
 title = "०१० वशा गौः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/_index.md">
-<details open><summary><h2>०१० वशा गौः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. Extolling the cow (vaśā́).
@@ -47,8 +47,8 @@ A glorification of the sacred Cow as representing the radiant heavens
 बा᳓लेभ्यः शफे᳓भ्यो रूपा᳓याघ्न्ये ते न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/01_namaste_jAyamAnAyai.md">
-<details open><summary><h6>०१ नमस्ते जायमानायै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/01_namaste_jAyamAnAyai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -131,8 +131,8 @@ Worship to thee springing to life, and worship unto thee when born! Worship, O C
 शि᳓रो यज्ञ᳓स्य यो᳓ विद्या᳓त्स᳓ वशां᳓ प्र᳓ति गृह्णीयात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/02_yo_vidyAtsapta.md">
-<details open><summary><h6>०२ यो विद्यात्सप्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/02_yo_vidyAtsapta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -218,8 +218,8 @@ The man who knows the Seven Floods, who knows the seven distances, Who knows the
 शि᳓रो यज्ञ᳓स्याहं᳓ वेद सो᳓मं चास्यां विचक्षण᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/03_vedAhaM_sapta.md">
-<details open><summary><h6>०३ वेदाहं सप्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/03_vedAhaM_sapta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -304,8 +304,8 @@ I know the Seven Water-floods, I know the seven distances, I know the head of sa
 वशां᳓ सह᳓स्रधारां ब्र᳓ह्मणाच्छा᳓वदामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/04_yayA_dyauryayA.md">
-<details open><summary><h6>०४ यया द्यौर्यया ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/04_yayA_dyauryayA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -388,8 +388,8 @@ Hitherward we invite with prayer the Cow who pours a thou- sand streams, By whom
 ये᳓ देवा᳓स्त᳓स्यां प्राण᳓न्ति ते᳓ वशां᳓ विदुरेकधा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/05_shataM_kaMsAH.md">
-<details open><summary><h6>०५ शतं कंसाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/05_shataM_kaMsAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -509,8 +509,8 @@ Upon her back there are a hundred keepers, a hundred metal bowls, a hundred milk
 वशा᳓ पर्ज᳓न्यपत्नी देवाँ᳓ अ᳓प्येति ब्र᳓ह्मणा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/06_yajnapadIrAxIrA_svadhAprANA.md">
-<details open><summary><h6>०६ यज्ञपदीराक्षीरा स्वधाप्राणा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/06_yajnapadIrAxIrA_svadhAprANA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -592,8 +592,8 @@ Her foot is sacrifice, her milk libation, Svadha her breath, Mahi- luka the migh
 ऊ᳓धस्ते भद्रे पर्ज᳓न्यो विद्यु᳓तस्ते स्त᳓ना वशे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/07_anu_tvAgniH.md">
-<details open><summary><h6>०७ अनु त्वाग्निः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/07_anu_tvAgniH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -678,8 +678,8 @@ Agni hath entered into thee; Soma, O Cow, hath entered thee. Thine udder is Parj
 तृती᳓यं राष्ट्रं᳓ धुक्षे᳓ऽन्नं क्षीरं᳓ वशे त्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/08_apastvaM_dhuxe.md">
-<details open><summary><h6>०८ अपस्त्वं धुक्षे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/08_apastvaM_dhuxe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -764,8 +764,8 @@ Thou pourest out the Waters first, and corn-lands afterward, O Cow. Thirdly thou
 इ᳓न्द्रः सह᳓स्रं पा᳓त्रान्त्सो᳓मं त्वापाययद्वशे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/09_yadAdityairhUyamAnopAtiShTha_RtAvari.md">
-<details open><summary><h6>०९ यदादित्यैर्हूयमानोपातिष्ठ ऋतावरि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/09_yadAdityairhUyamAnopAtiShTha_RtAvari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -875,8 +875,8 @@ When, Holy One, thou camest nigh invited by the Adityas' call, Indra gave thee t
 त᳓स्मात्ते वृत्रहा᳓ प᳓यः क्षीरं᳓ क्रुद्धो᳙हरद्वशे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/10_yadanUchIndramairAttvA_RShabhohvayat.md">
-<details open><summary><h6>१० यदनूचीन्द्रमैरात्त्वा ऋषभोह्वयत् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/10_yadanUchIndramairAttvA_RShabhohvayat.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -996,8 +996,8 @@ The Bull, what time thou followedst the way of Indra, summon- ed thee: Thence th
 इदं᳓ त᳓दद्य᳓ ना᳓कस्त्रिषु᳓ पा᳓त्रेषु रक्षति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/11_yatte_kruddho.md">
-<details open><summary><h6>११ यत्ते क्रुद्धो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/11_yatte_kruddho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1110,8 +1110,8 @@ O Cow, the milk which in his wrath the Lord of Riches took from thee, That same 
 अ᳓थर्वा य᳓त्र दीक्षितो᳓ बर्हि᳓ष्या᳓स्त हिरण्य᳓ये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/12_triShu_pAtreShu.md">
-<details open><summary><h6>१२ त्रिषु पात्रेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/12_triShu_pAtreShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1222,8 +1222,8 @@ The Cow Celestial received that Soma in three vessels, where. Atharvan, consecra
 वशा᳓ समुद्र᳓म᳓ध्यष्ठाद्गन्धर्वैः᳓ कलि᳓भिः सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/13_saM_hi.md">
-<details open><summary><h6>१३ सं हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/13_saM_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1310,8 +1310,8 @@ Come hither with the Soma, come with every footed thing; the Cow With Kalis and 
 वशा᳓ समुद्रे᳓ प्रा᳓नृत्यदृ᳓चः सा᳓मानि बि᳓भ्रती ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/14_saM_hi.md">
-<details open><summary><h6>१४ सं हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/14_saM_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1396,8 +1396,8 @@ Come hither with the Wind, yea, come with every creature borne on wings. Laden w
 वशा᳓ समुद्र᳓म᳓त्यख्यद्भद्रा᳓ ज्यो᳓तींषि बि᳓भ्रती ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/15_saM_hi.md">
-<details open><summary><h6>१५ सं हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/15_saM_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1481,8 +1481,8 @@ Come with the Sun, come hitherward with every creature that hath eyes, Bearing a
 अ᳓श्वः समुद्रो᳓ भूत्वा᳓ध्यस्कन्दद्वशे त्वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/16_abhIvRtA_hiraNyena.md">
-<details open><summary><h6>१६ अभीवृता हिरण्येन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/16_abhIvRtA_hiraNyena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1563,8 +1563,8 @@ When, covered round about with gold, thou stoodest there, O Holy One, The ocean 
 अ᳓थर्वा य᳓त्र दीक्षितो᳓ बर्हि᳓ष्या᳓स्त हिरण्य᳓ये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/17_tadbhadrAH_samagachChanta.md">
-<details open><summary><h6>१७ तद्भद्राः समगच्छन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/17_tadbhadrAH_samagachChanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1648,8 +1648,8 @@ Then came and met the Blessed Ones, Deshtri, the Cow, and Svadha, where Atharvan
 वशा᳓या यज्ञ᳓ आ᳓युधं त᳓तश्चित्त᳓मजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/18_vashA_mAtA.md">
-<details open><summary><h6>१८ वशा माता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/18_vashA_mAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1760,8 +1760,8 @@ The Kshatriya's mother is the Cow, thy mother, Svadha! is the Cow. Sacrifice is 
 त᳓तस्त्वं᳓ जज्ञिषे वशे त᳓तो हो᳓ताजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/19_Urdhvo_bindurudacharadbrahmaNaH.md">
-<details open><summary><h6>१९ ऊर्ध्वो बिन्दुरुदचरद्ब्रह्मणः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/19_Urdhvo_bindurudacharadbrahmaNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1852,8 +1852,8 @@ From Brahma's summit there went forth a drop that mounted up on high: From that 
 पाजस्या᳙ज्जज्ञे यज्ञ᳓ स्त᳓नेभ्यो रश्म᳓यस्त᳓व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/20_Asnaste_gAthA.md">
-<details open><summary><h6>२० आस्नस्ते गाथा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/20_Asnaste_gAthA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1964,8 +1964,8 @@ Forth from thy mouth the Gathas came, from thy neck's nape sprang strength, O Co
 आन्त्रे᳓भ्यो जज्ञिरे अत्रा᳓ उद᳓राद᳓धि वीरु᳓धः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/21_IrmAbhyAmayanaM_jAtam.md">
-<details open><summary><h6>२१ ईर्माभ्यामयनं जातम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/21_IrmAbhyAmayanaM_jAtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2076,8 +2076,8 @@ From thy fore-quarters and thy thighs motion was generated, Cow! Food from thine
 त᳓तस्त्वा ब्रह्मो᳓दह्वयत्स᳓ हि᳓ नेत्र᳓म᳓वेत्त᳓व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/22_yadudaraM_varuNasyAnuprAvishathA.md">
-<details open><summary><h6>२२ यदुदरं वरुणस्यानुप्राविशथा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/22_yadudaraM_varuNasyAnuprAvishathA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2161,8 +2161,8 @@ When into Varuna's belly thou hadst found a passage for thy- self, The Brahman c
 ससू᳓व हि᳓ ता᳓माहु᳓र्वशे᳓ति ब्र᳓ह्मभिः क्लृ᳓प्तः᳓ स᳓ ह्य᳙स्या ब᳓न्धुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/23_sarve_garbhAdavepanta.md">
-<details open><summary><h6>२३ सर्वे गर्भादवेपन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/23_sarve_garbhAdavepanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2259,8 +2259,8 @@ All trembled at the babe that came from him who brings not to the birth. He hath
 त᳓रांसि यज्ञा᳓ अभवन्त᳓रसां च᳓क्षुरभवद्वशा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/24_yudha_ekaH.md">
-<details open><summary><h6>२४ युध एकः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/24_yudha_ekaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2347,8 +2347,8 @@ He only joineth battle, yea, he who alone controlleth her. Now sacrifices have b
 वशा᳓यामन्त᳓रविशदोदनो᳓ ब्रह्म᳓णा सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/25_vashA_yajnam.md">
-<details open><summary><h6>२५ वशा यज्ञम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/25_vashA_yajnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2459,8 +2459,8 @@ The Cow hath welcomed sacrifice: the Cow hath held the Sun in place. Together wi
 वशे᳓दं᳓ स᳓र्वमभवद्देवा᳓ मनुष्या᳙ अ᳓सुराः पित᳓र ऋ᳓षयः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/26_vashAmevAmRtamAhurvashAM_mRtyumupAsate.md">
-<details open><summary><h6>२६ वशामेवामृतमाहुर्वशां मृत्युमुपासते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/26_vashAmevAmRtamAhurvashAM_mRtyumupAsate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2579,8 +2579,8 @@ They call the Cow immortal life, pay homage to the Cow as Death. She hath become
 त᳓था हि᳓ यज्ञः᳓ स᳓र्वपाद्दुहे᳓ दात्रे᳓ऽनपस्फुरन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/27_ya_evam.md">
-<details open><summary><h6>२७ य एवम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/27_ya_evam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2662,8 +2662,8 @@ The man who hath this knowledge may receive the Cow with. welcoming. So for the 
 ता᳓सां या᳓ म᳓ध्ये रा᳓जति सा᳓ वशा᳓ दुष्प्रतिग्र᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/28_tisro_jihvA.md">
-<details open><summary><h6>२८ तिस्रो जिह्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/28_tisro_jihvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2774,8 +2774,8 @@ Within the mouth of Varuna three tongues are glittering with light. That which s
 आ᳓पस्तु᳓रीयममृ᳓तं तु᳓रीयं यज्ञ᳓स्तु᳓रीयं पश᳓वस्तु᳓रीयम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/29_chaturdhA_reto.md">
-<details open><summary><h6>२९ चतुर्धा रेतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/29_chaturdhA_reto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2855,8 +2855,8 @@ Four-parted was the Cow's prolific humour. One-fourth is Water, one-fourth life 
 वशा᳓या दुग्ध᳓मपिबन्त्साध्या᳓ व᳓सवश्च ये᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/30_vashA_dyaurvashA.md">
-<details open><summary><h6>३० वशा द्यौर्वशा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/30_vashA_dyaurvashA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2947,8 +2947,8 @@ The Cow is Heaven, the Cow is Earth, the Cow is Vishnu, Lord of Life. e The Sadh
 ते᳓ वै᳓ ब्रध्न᳓स्य विष्ट᳓पि प᳓यो अस्या उ᳓पासते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/31_vashAyA_dugdham.md">
-<details open><summary><h6>३१ वशाया दुग्धम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/31_vashAyA_dugdham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3063,8 +3063,8 @@ When these, Sadhyas and Vasus, have drunk the out-pourings of the Cow, They in t
 य᳓ एवं᳓ विदु᳓षे वशां᳓ ददु᳓स्ते᳓ गता᳓स्त्रिदिवं᳓ दिवः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/32_somamenAmeke_duhre.md">
-<details open><summary><h6>३२ सोममेनामेके दुह्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/32_somamenAmeke_duhre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3154,8 +3154,8 @@ For Soma some have milked her: some worship the fatness she hath poured. They wh
 स्यामा᳓र्पितम᳓पि ब्र᳓ह्माथो त᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/33_brAhmaNebhyo_vashAm.md">
-<details open><summary><h6>३३ ब्राह्मणेभ्यो वशाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/33_brAhmaNebhyo_vashAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3240,8 +3240,8 @@ He who hath given a Cow unto the Brahmans winneth all the worlds. For Right is f
 वशे᳓दं᳓ स᳓र्वमभवद्या᳓वत्सू᳓र्यो विप᳓श्यति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/34_vashAM_devA.md">
-<details open><summary><h6>३४ वशां देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/34_vashAM_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

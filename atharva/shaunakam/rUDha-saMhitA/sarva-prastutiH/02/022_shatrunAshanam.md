@@ -2,8 +2,8 @@
 title = "०२२ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/_index.md">
-<details open><summary><h2>०२२ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>VH anukramaṇī</summary>
 
 शत्रुनाशनम्।  
@@ -19,8 +19,8 @@ title = "०२२ शत्रुनाशनम्"
 च᳓न्द्र य᳓त्ते त᳓पस्ते᳓न तं᳓ प्र᳓ति तप यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/01_chandra_yatte.md">
-<details open><summary><h6>०१ चन्द्र यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/01_chandra_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -100,8 +100,8 @@ title = "०२२ शत्रुनाशनम्"
 च᳓न्द्र य᳓त्ते ह᳓रस्ते᳓न तं᳓ प्र᳓ति हर यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/02_chandra_yatte.md">
-<details open><summary><h6>०२ चन्द्र यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/02_chandra_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 चन्द्र॒ यत् ते॒ हर॒स्तेन॒ तं प्रति॑ हर॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥२॥
@@ -180,8 +180,8 @@ title = "०२२ शत्रुनाशनम्"
 च᳓न्द्र य᳓त्ते ऽर्चि᳓स्ते᳓न तं᳓ प्र᳓त्यर्च यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/03_chandra_yatte.md">
-<details open><summary><h6>०३ चन्द्र यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/03_chandra_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 चन्द्र॒ यत् ते॒ऽर्चिस्तेन॒ तं प्रत्य॑र्च॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥३॥
@@ -260,8 +260,8 @@ title = "०२२ शत्रुनाशनम्"
 च᳓न्द्र य᳓त्ते शोचि᳓स्ते᳓न तं᳓ प्र᳓ति शोच यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/04_chandra_yatte.md">
-<details open><summary><h6>०४ चन्द्र यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/04_chandra_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 चन्द्र॒ यत् ते॒ शो॒चिस्तेन॒ तं प्रति॑ शोच॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥४॥
@@ -340,8 +340,8 @@ title = "०२२ शत्रुनाशनम्"
 च᳓न्द्र य᳓त्ते ते᳓जस्ते᳓न त᳓मतेज᳓सं कृणु यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/05_chandra_yatte.md">
-<details open><summary><h6>०५ चन्द्र यत्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/022_shatrunAshanam/05_chandra_yatte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 चन्द्र॒ यत् ते॒ तेज॒स्तेन॒ तम॑ते॒जसं॑ कृणु॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥५॥

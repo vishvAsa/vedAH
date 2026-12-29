@@ -2,8 +2,8 @@
 title = "०१२ यक्ष्मनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/012_yaxmanAshanam/_index.md">
-<details open><summary><h2>०१२ यक्ष्मनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/012_yaxmanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 12. Against various ailments (as results of lightning?).
@@ -41,8 +41,8 @@ A prayer to Lightning, against fever, headache, and cough
 स᳓ नो मृडाति तन्व᳙ ऋजुगो᳓ रुज᳓न्य᳓ ए᳓कमो᳓जस्त्रेधा᳓ विचक्रमे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/012_yaxmanAshanam/01_jarAyujaH_prathama.md">
-<details open><summary><h6>०१ जरायुजः प्रथम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/012_yaxmanAshanam/01_jarAyujaH_prathama.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -185,8 +185,8 @@ Born from the womb, brought forth from wind and from the cloud, the first red bu
 अङ्का᳓न्त्समङ्का᳓न्हवि᳓षा विधेम यो᳓ अ᳓ग्रभीत्प᳓र्वास्या ग्र᳓भीता ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/012_yaxmanAshanam/02_angeange_shochiShA.md">
-<details open><summary><h6>०२ अङ्गेअङ्गे शोचिषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/012_yaxmanAshanam/02_angeange_shochiShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -281,8 +281,8 @@ Bending to thee who clingest to each limb with heat, fain would we worship thee 
 यो᳓ अभ्रजा᳓ वातजा᳓ य᳓श्च शु᳓ष्मो व᳓नस्प᳓तीन्त्सचतां प᳓र्वतांश्च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/012_yaxmanAshanam/03_muncha_shIrShaktyA.md">
-<details open><summary><h6>०३ मुञ्च शीर्षक्त्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/012_yaxmanAshanam/03_muncha_shIrShaktyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -411,8 +411,8 @@ Do thou release this man from headache, free him from cough which has entered in
 शं᳓ मे चतु᳓र्भ्यो अ᳓ङ्गेभ्यः श᳓मस्तु तन्वे᳙ म᳓म ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/012_yaxmanAshanam/04_shaM_me.md">
-<details open><summary><h6>०४ शं मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/012_yaxmanAshanam/04_shaM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

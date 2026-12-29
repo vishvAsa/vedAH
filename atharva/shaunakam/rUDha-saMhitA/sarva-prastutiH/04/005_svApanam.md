@@ -2,8 +2,8 @@
 title = "००५ स्वापनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/_index.md">
-<details open><summary><h2>००५ स्वापनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. An incantation to put to sleep.
@@ -45,8 +45,8 @@ A lover's sleep-charm
 ते᳓ना सहस्ये᳙ना वयं᳓ नि᳓ ज᳓नान्त्स्वापयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/055/07_sahasrashRngo_vRShabho.md">
-<details open><summary><h6>०१ सहस्रशृङ्गो वृषभो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/055/07_sahasrashRngo_vRShabho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -406,8 +406,8 @@ Der Stier, der tausend Strahlen wirft, der aus dem Meere stieg empor, durch dies
 स्त्रि᳓यश्च स᳓र्वाः स्वाप᳓य शु᳓नश्चे᳓न्द्रसखा च᳓रन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/02_na_bhUmim.md">
-<details open><summary><h6>०२ न भूमिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/02_na_bhUmim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -500,8 +500,8 @@ Over the surface of the earth there breathes no wind, there looks. no eye. Lull 
 स्त्रि᳓यो याः᳓ पु᳓ण्यगन्धयस्ताः᳓ स᳓र्वाः स्वापयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/055/08_proShTheshayA_vahyeshayA.md">
-<details open><summary><h6>०३ प्रोष्ठेशयास्तल्पेशया नारीर्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/055/08_proShTheshayA_vahyeshayA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -856,8 +856,8 @@ Die Frauen, die auf Bänken ruhn, auf Sänften und auf weichem Bett, Die Jungfra
 अ᳓ङ्गान्यजग्रभं स᳓र्वा रा᳓त्रीणामतिशर्वरे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/04_ejadejadajagrabhaM_chaxuH.md">
-<details open><summary><h6>०४ एजदेजदजग्रभं चक्षुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/04_ejadejadajagrabhaM_chaxuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -961,8 +961,8 @@ Each moving thing have I secured, have held and held the eye and breath. Each li
 ते᳓षां सं᳓ दध्मो अ᳓क्षीणि य᳓थेदं᳓ हर्म्यं᳓ त᳓था ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/05_ya_Aste.md">
-<details open><summary><h6>०५ य आस्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/05_ya_Aste.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1090,8 +1090,8 @@ The man who sits, the man who walks, whoever stands and clearly sees Of these we
 स्व᳓पन्त्वस्यै ज्ञात᳓यः स्व᳓प्त्वय᳓मभि᳓तो ज᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/06_svaptu_mAtA.md">
-<details open><summary><h6>०६ स्वप्तु माता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/06_svaptu_mAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1182,8 +1182,8 @@ Sleep mother, let the father sleep, sleep dog, and master of the home. Let all h
 ओत्सूर्य᳓मन्या᳓न्त्स्वाप᳓याव्युषं᳓ जागृतादह᳓मि᳓न्द्र इवा᳓रिष्टो अ᳓क्षितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/07_svapna_svapnAbhikaraNena.md">
-<details open><summary><h6>०७ स्वप्न स्वप्नाभिकरणेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/07_svapna_svapnAbhikaraNena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

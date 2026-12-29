@@ -2,8 +2,8 @@
 title = "००४ अपां भेषजम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/004_apAM_bheShajam/_index.md">
-<details open><summary><h2>००४ अपां भेषजम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/004_apAM_bheShajam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 4. To the waters: for blessings.
@@ -45,8 +45,8 @@ To the waters, for the prosperity of cattle
 पृञ्चती᳓र्म᳓धुना प᳓यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/16_ambayo_yantyadhvabhirjAmayo.md">
-<details open><summary><h6>०१ अम्बयो यन्त्यध्वभिर्जामयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/16_ambayo_yantyadhvabhirjAmayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -343,8 +343,8 @@ Die Mütter gehn auf ihrem Pfad, verschwistert sie den Opfernden, Mit Honig misc
 ता᳓ नो हिन्वन्त्वध्वर᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/17_amUryA_upa.md">
-<details open><summary><h6>०२ अमूर्या उप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/17_amUryA_upa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -674,8 +674,8 @@ Die Wasser bei der Sonne dort, bei denen auch die Sonne weilt, Sie seien unserm 
 सि᳓न्धुभ्यः क᳓र्त्वं हविः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/18_apo_devIrupa.md">
-<details open><summary><h6>०३ अपो देवीरुप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/18_apo_devIrupa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -1029,8 +1029,8 @@ Die Wasser, unsrer Kühe Trunk, ruf' ich herbei, die Göttinnen, Den Strömen wi
 अपा᳓मुत᳓ प्र᳓शस्तिभिर᳓श्वा भ᳓वथ वाजि᳓नो गा᳓वो भवथ वाजि᳓नीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/004_apAM_bheShajam/04_apsva1ntaramRtamapsu_bheShajam.md">
-<details open><summary><h6>०४ अप्स्व१न्तरमृतमप्सु भेषजम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/004_apAM_bheShajam/04_apsva1ntaramRtamapsu_bheShajam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०२३ अपां भैषज्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/_index.md">
-<details open><summary><h2>०२३ अपां भैषज्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 23. To the waters: for blessings.
@@ -45,8 +45,8 @@ To the Waters
 व᳓रेण्यक्रतुरह᳓मपो᳓ देवी᳓रु᳓प ह्वये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/01_sasruShIstadapaso_divA.md">
-<details open><summary><h6>०१ सस्रुषीस्तदपसो दिवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/01_sasruShIstadapaso_divA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -161,8 +161,8 @@ Here flow the restless ones, they flow unceasing through the day and night, Most
 सद्यः᳓ कृण्वन्त्वे᳓तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/02_otA_ApaH.md">
-<details open><summary><h6>०२ ओता आपः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/02_otA_ApaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -267,8 +267,8 @@ Let the deft Waters, summoned, give permission that we bear them off, And quickl
 शं᳓ नो भवन्त्वप᳓ ओ᳓षधीः शिवाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/03_devasya_savituH.md">
-<details open><summary><h6>०३ देवस्य सवितुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/03_devasya_savituH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

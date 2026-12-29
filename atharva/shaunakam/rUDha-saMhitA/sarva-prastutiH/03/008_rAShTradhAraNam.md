@@ -2,8 +2,8 @@
 title = "००८ राष्ट्रधारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/_index.md">
-<details open><summary><h2>००८ राष्ट्रधारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 8. For authority.
@@ -46,8 +46,8 @@ A charm to secure the submission, love, and fidelity of kinsmen
 अ᳓थास्म᳓भ्यं व᳓रुणो वायु᳓रग्नि᳓र्बृह᳓द्राष्ट्रं᳓ संवेश्यं᳙ दधातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/01_A_yAtu.md">
-<details open><summary><h6>०१ आ यातु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/01_A_yAtu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -177,8 +177,8 @@ Let Mitra come, arranging, with the Seasons, lulling the Earth to rest with glea
 हुवे᳓ देवी᳓म᳓दितिं शू᳓रपुत्रां सजाता᳓नां मध्यमेष्ठा᳓ य᳓था᳓सानि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/02_dhAtA_rAtiH.md">
-<details open><summary><h6>०२ धाता रातिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/02_dhAtA_rAtiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -276,8 +276,8 @@ May Indra, Tvashtar hear my word with favour, may Dhatar, Rati, Savitar accept i
 अय᳓मग्नि᳓र्दीदायद्दीर्घ᳓मेव᳓ सजातै᳓रिद्धो᳓ऽप्रतिब्रुवद्भिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/03_huve_somam.md">
-<details open><summary><h6>०३ हुवे सोमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/03_huve_somam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -403,8 +403,8 @@ Soma I call, and Savitar with homage, and all the Adityas in the time of contest
 अस्मै᳓ का᳓मायो᳓प कामि᳓नीर्वि᳓श्वे वो देवा᳓ उपसं᳓यन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/04_ihedasAtha_na.md">
-<details open><summary><h6>०४ इहेदसाथ न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/04_ihedasAtha_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -510,8 +510,8 @@ Here, verily, may you stay: go ye no farther. The strong Herd, Lord of Increase,
 अमी᳓ ये᳓ वि᳓व्रता स्थ᳓न ता᳓न्वः सं᳓ नमयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/05_saM_vo.md">
-<details open><summary><h6>०५ सं वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/05_saM_vo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -643,8 +643,8 @@ We bend together all your minds, your vows and purposes we bend. We bend togethe
 म᳓म व᳓शेषु हृ᳓दयानि वः कृणोमि म᳓म यात᳓म᳓नुवर्त्मान ए᳓त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/06_ahaM_gRbhNAmi.md">
-<details open><summary><h6>०६ अहं गृभ्णामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/06_ahaM_gRbhNAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

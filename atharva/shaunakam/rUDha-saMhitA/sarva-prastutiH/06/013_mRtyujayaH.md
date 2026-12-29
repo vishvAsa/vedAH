@@ -2,8 +2,8 @@
 title = "०१३ मृत्युजयः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/_index.md">
-<details open><summary><h2>०१३ मृत्युजयः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 13. To the instruments and ministers of death.
@@ -45,8 +45,8 @@ Homage to death
 अ᳓थो ये᳓ वि᳓श्यानां वधा᳓स्ते᳓भ्यो मृत्यो न᳓मोऽस्तु ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/01_namo_devavadhebhyo.md">
-<details open><summary><h6>०१ नमो देववधेभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/01_namo_devavadhebhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -129,8 +129,8 @@ Worship to weapons of the Gods! worship to weapons of the Kings! Then worship to
 सुमत्यै᳓ मृत्यो ते न᳓मो दुर्मत्यै᳓ त इदं᳓ न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/02_namaste_adhivAkAya.md">
-<details open><summary><h6>०२ नमस्ते अधिवाकाय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/02_namaste_adhivAkAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -214,8 +214,8 @@ Let worship be to thy defence and to thine accusation paid. Death! be this worsh
 न᳓मस्ते मृत्यो मू᳓लेभ्यो ब्राह्मणे᳓भ्य इदं᳓ न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/03_namaste_yAtudhAnebhyo.md">
-<details open><summary><h6>०३ नमस्ते यातुधानेभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/03_namaste_yAtudhAnebhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "१३३ मेखलाबन्धनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/_index.md">
-<details open><summary><h2>१३३ मेखलाबन्धनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 133. To a girdle: for long life etc.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 432; Griffith, i. 319.
 य᳓स्य देव᳓स्य प्रशि᳓षा च᳓रामः स᳓ पार᳓मिच्छात्स᳓ उ नो वि᳓ मुञ्चात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/01_ya_imAm.md">
-<details open><summary><h6>०१ य इमाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/01_ya_imAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -177,8 +177,8 @@ By the direction of that God we journey, he will seek means to save and he will 
 पू᳓र्वा व्रत᳓स्य प्राश्नती᳓ वीरघ्नी᳓ भव मेखले ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/02_AhutAsyabhihuta_RShINAmasyAyudham.md">
-<details open><summary><h6>०२ आहुतास्यभिहुत ऋषीणामस्यायुधम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/02_AhutAsyabhihuta_RShINAmasyAyudham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -264,8 +264,8 @@ Thou, weapon of the Rishis, art adored and served with sacrifice. First tasting 
 त᳓महं᳓ ब्र᳓ह्मणा त᳓पसा श्र᳓मेणान᳓यैनं मे᳓खलया सिनामि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/03_mRtyorahaM_brahmachArI.md">
-<details open><summary><h6>०३ मृत्योरहं ब्रह्मचारी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/03_mRtyorahaM_brahmachArI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -389,8 +389,8 @@ As I am now Death's Brahmachari claiming out of the living world a man for Yama,
 सा᳓ नो मेखले मति᳓मा᳓ धेहि मेधा᳓म᳓थो नो धेहि त᳓प इन्द्रियं᳓ च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/04_shraddhAyA_duhitA.md">
-<details open><summary><h6>०४ श्रद्धाया दुहिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/04_shraddhAyA_duhitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -522,8 +522,8 @@ She hath become, Faith's daughter, sprung from Fervour, the sister of the world-
 सा᳓ त्वं᳓ प᳓रि ष्वजस्व मां᳓ दीर्घायुत्वा᳓य मेखले ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/05_yAM_tvA.md">
-<details open><summary><h6>०५ यां त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/05_yAM_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

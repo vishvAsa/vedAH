@@ -2,8 +2,8 @@
 title = "०८४ क्षत्रभृदग्निः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/084_xatrabhRdagniH/_index.md">
-<details open><summary><h2>०८४ क्षत्रभृदग्निः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/084_xatrabhRdagniH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 84 (89). To Agni: and to Indra.
@@ -45,8 +45,8 @@ A prayer for protection
 वि᳓श्वा अ᳓मीवाः प्रमुञ्च᳓न्मा᳓नुषीभिः शिवा᳓भिरद्य᳓ प᳓रि पाहि नो ग᳓यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/084_xatrabhRdagniH/01_anAdhRShyo_jAtavedA.md">
-<details open><summary><h6>०१ अनाधृष्यो जातवेदा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/084_xatrabhRdagniH/01_anAdhRShyo_jAtavedA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -147,8 +147,8 @@ Holder of sway, shine here refulgent, Agni! invincible immortal Jatavedas. With 
 अ᳓पानुदो ज᳓नममित्राय᳓न्तमुरुं᳓ देवे᳓भ्यो अकृणोरु लोक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/180/03_indra_xatramabhi.md">
-<details open><summary><h6>०२ इन्द्र क्षत्रमभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/180/03_indra_xatramabhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -581,8 +581,8 @@ Zu grosser Macht und Herrschaft bist du, Indra, geboren als der Lebenden Gebiete
 सृकं᳓ संशा᳓य पवि᳓मिन्द्र तिग्मं᳓ वि᳓ श᳓त्रून्ताढि वि᳓ मृ᳓धो नुदस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/180/02_mRgo_na.md">
-<details open><summary><h6>०३ मृगो न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/180/02_mRgo_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः

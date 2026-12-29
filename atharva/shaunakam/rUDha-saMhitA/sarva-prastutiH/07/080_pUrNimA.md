@@ -2,8 +2,8 @@
 title = "०८० पूर्णिमा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/_index.md">
-<details open><summary><h2>०८० पूर्णिमा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 80 (85). To the night or goddess of full moon (pāurṇamāsī́).
@@ -45,8 +45,8 @@ A hymn to the Full Moon
 त᳓स्यां देवैः᳓ संव᳓सन्तो महित्वा᳓ ना᳓कस्य पृष्ठे᳓ स᳓मिषा᳓ मदेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/01_pUrNA_pashchAduta.md">
-<details open><summary><h6>०१ पूर्णा पश्चादुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/01_pUrNA_pashchAduta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -170,8 +170,8 @@ Full in the front, full rearward, from the middle the Full Moon's Night hath con
 स᳓ नो ददात्व᳓क्षितां रयि᳓म᳓नुपदस्वतीम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/02_vRShabhaM_vAjinam.md">
-<details open><summary><h6>०२ वृषभं वाजिनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/02_vRShabhaM_vAjinam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -254,8 +254,8 @@ To him, the Full Moon's mighty Bull, we pay our solemn sacri- fice. May he besto
 य᳓त्कामास्ते जुहुम᳓स्त᳓न्नो अस्तु वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/121/10_prajApate_na.md">
-<details open><summary><h6>०३ प्रजापते न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/121/10_prajApate_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कः
@@ -1126,8 +1126,8 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 ये᳓ त्वां᳓ यज्ञै᳓र्यज्ञिये अर्ध᳓यन्त्यमी᳓ ते ना᳓के सुकृ᳓तः प्र᳓विष्टाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/04_paurNamAsI_prathamA.md">
-<details open><summary><h6>०४ पौर्णमासी प्रथमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/04_paurNamAsI_prathamA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

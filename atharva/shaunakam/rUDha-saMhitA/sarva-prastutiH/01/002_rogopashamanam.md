@@ -2,8 +2,8 @@
 title = "००२ रोगोपशमनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/002_rogopashamanam/_index.md">
-<details open><summary><h2>००२ रोगोपशमनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/002_rogopashamanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. Against injury and disease: with a reed.
@@ -41,8 +41,8 @@ A charm against dysentery
 विद्मो᳓ ष्वस्य मात᳓रं पृथिवीं᳓ भू᳓रिवर्पसम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/002_rogopashamanam/01_vidmA_sharasya.md">
-<details open><summary><h6>०१ विद्मा शरस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/002_rogopashamanam/01_vidmA_sharasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -123,8 +123,8 @@ We know the father of the shaft, Parjanya, liberal nourisher, Know well his moth
 वीडु᳓र्व᳓रीयो᳓ ऽरातीर᳓प द्वे᳓षांस्या᳓ कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/002_rogopashamanam/02_jyAke_pari.md">
-<details open><summary><h6>०२ ज्याके परि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/002_rogopashamanam/02_jyAke_pari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -209,8 +209,8 @@ Do thou, O Bowstring, bend thyself around us: make my body stone. Firm in thy st
 श᳓रुमस्म᳓द्यावय दिद्यु᳓मिन्द्र ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/002_rogopashamanam/03_vRxaM_yadgAvaH.md">
-<details open><summary><h6>०३ वृक्षं यद्गावः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/002_rogopashamanam/03_vRxaM_yadgAvaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -296,8 +296,8 @@ When, closely clinging round the wood, the bowstring sings triumph to the swift 
 एवा᳓ रो᳓गं चास्रावं᳓ चान्त᳓स्तिष्ठतु मु᳓ञ्ज इ᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/002_rogopashamanam/04_yathA_dyAm.md">
-<details open><summary><h6>०४ यथा द्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/002_rogopashamanam/04_yathA_dyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

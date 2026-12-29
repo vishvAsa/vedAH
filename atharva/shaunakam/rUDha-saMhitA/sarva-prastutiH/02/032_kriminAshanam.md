@@ -2,8 +2,8 @@
 title = "०३२ क्रिमिनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/_index.md">
-<details open><summary><h2>०३२ क्रिमिनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 32. Against worms.
@@ -48,8 +48,8 @@ A charm against worms or bots in cows
 ये᳓ अन्तः᳓ क्रि᳓मयो ग᳓वि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/01_udyannAdityaH_krimInhantu.md">
-<details open><summary><h6>०१ उद्यन्नादित्यः क्रिमीन्हन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/01_udyannAdityaH_krimInhantu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ Uprising let the Sun destroy, and when he sinketh, with his beams. The Worms tha
 शृणा᳓म्यस्य पृष्टी᳓र᳓पि वृश्चामि य᳓च्छि᳓रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/02_vishvarUpaM_chaturaxam.md">
-<details open><summary><h6>०२ विश्वरूपं चतुरक्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/02_vishvarUpaM_chaturaxam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -221,8 +221,8 @@ The four-eyed worm, of every shape, the variegated, and the white I break and cr
 अग᳓स्त्यस्य ब्र᳓ह्मणा सं᳓ पिनष्म्यहं᳓ क्रि᳓मीन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/03_atrivadvaH_krimayo.md">
-<details open><summary><h6>०३ अत्रिवद्वः क्रिमयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/03_atrivadvaH_krimayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -309,8 +309,8 @@ Like Atri I destroy you, Worms! in Kanva's, Jamadagni's way: I bray and bruise t
 हतो᳓ हत᳓माता क्रि᳓मिर्हत᳓भ्राता हत᳓स्वसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/04_hato_rAjA.md">
-<details open><summary><h6>०४ हतो राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/04_hato_rAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -396,8 +396,8 @@ Slain is the sovran of these Worms, yea, their controlling lord is slain: Slain 
 अ᳓थो ये᳓ क्षुल्लका᳓ इव स᳓र्वे ते᳓ क्रि᳓मयो हताः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/05_hatAso_asya.md">
-<details open><summary><h6>०५ हतासो अस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/05_hatAso_asya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -487,8 +487,8 @@ Slain are his ministers, and slain his followers and retinue: Yes, those that se
 भिन᳓द्मि ते कुषु᳓म्भं य᳓स्ते विषधा᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/06_pra_te.md">
-<details open><summary><h6>०६ प्र ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/06_pra_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०६७ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/_index.md">
-<details open><summary><h2>०६७ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 67. For success against enemies.
@@ -45,8 +45,8 @@ A charm for the destruction and plunder of enemies
 मु᳓ह्यन्त्वद्या᳓मूः᳓ से᳓ना अमि᳓त्राणां परस्तरा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/01_pari_vartmAni.md">
-<details open><summary><h6>०१ परि वर्त्मानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/01_pari_vartmAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -156,8 +156,8 @@ Indra and Pushan have gone forth along the ways on every side. To-day those host
 ते᳓षां वो अग्नि᳓मूढानामि᳓न्द्रो हन्तु व᳓रंवरम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/02_mUDhA_amitrAshcharatAshIrShANa.md">
-<details open><summary><h6>०२ मूढा अमित्राश्चरताशीर्षाण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/02_mUDhA_amitrAshcharatAshIrShANa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -246,8 +246,8 @@ Ye foes, come hitherward dismayed like serpents when their heads are gone. Let I
 प᳓राङमि᳓त्र ए᳓षत्वर्वा᳓ची गौ᳓रु᳓पेषतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/03_aiShu_nahya.md">
-<details open><summary><h6>०३ ऐषु नह्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/03_aiShu_nahya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

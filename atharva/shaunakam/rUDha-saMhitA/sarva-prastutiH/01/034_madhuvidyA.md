@@ -2,8 +2,8 @@
 title = "०३४ मधुविद्या"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/_index.md">
-<details open><summary><h2>०३४ मधुविद्या ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 34. A love-spell: with a sweet herb.
@@ -45,8 +45,8 @@ A young man's love-charm
 म᳓धोर᳓धि प्र᳓जातासि सा᳓ नो म᳓धुमतस्कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/01_iyaM_vIrunmadhujAtA.md">
-<details open><summary><h6>०१ इयं वीरुन्मधुजाता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/01_iyaM_vIrunmadhujAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -159,8 +159,8 @@ From honey sprang this Plant to life; with honey now we dig thee up. Make us as 
 म᳓मे᳓द᳓ह क्र᳓ताव᳓सो म᳓म चित्त᳓मुपा᳓यसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/02_jihvAyA_agre.md">
-<details open><summary><h6>०२ जिह्वाया अग्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/02_jihvAyA_agre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -251,8 +251,8 @@ My tongue hath honey at the tip, and sweetest honey at the root: Thou yieldest t
 वाचा᳓ वदामि म᳓धुमद्भूया᳓सं म᳓धुसंदृशः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/03_madhumanme_nikramaNam.md">
-<details open><summary><h6>०३ मधुमन्मे निक्रमणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/03_madhumanme_nikramaNam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -336,8 +336,8 @@ My coming in is honey-sweet and honey-sweet, my going forth: My voice and words 
 मा᳓मि᳓त्कि᳓ल त्वं᳓ व᳓नाः शा᳓खां म᳓धुमतीमिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/04_madhorasmi_madhutaro.md">
-<details open><summary><h6>०४ मधोरस्मि मधुतरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/04_madhorasmi_madhutaro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -426,8 +426,8 @@ Sweeter am I than honey, yet more full of sweets than licorice: So mayst thou lo
 य᳓था मां᳓ कामि᳓न्य᳓सो य᳓था म᳓न्ना᳓पगा अ᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/05_pari_tvA.md">
-<details open><summary><h6>०५ परि त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/05_pari_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

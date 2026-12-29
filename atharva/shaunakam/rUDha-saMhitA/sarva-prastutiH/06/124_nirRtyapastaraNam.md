@@ -2,8 +2,8 @@
 title = "१२४ निर्ऋत्यपस्तरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/_index.md">
-<details open><summary><h2>१२४ निर्ऋत्यपस्तरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 124. Against evil influence of a sky-drop.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 498; Griffith, i. 314.
 स᳓मिन्द्रिये᳓ण प᳓यसाह᳓मग्ने छ᳓न्दोभिर्यज्ञैः᳓ सुकृ᳓तां कृते᳓न ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/01_divo_nu.md">
-<details open><summary><h6>०१ दिवो नु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/01_divo_nu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -171,8 +171,8 @@ From the high firmament, yea, out of heaven a water-drop with dew on me hath fal
 य᳓त्रा᳓स्पृक्षत्तन्वो᳙ य᳓च्च वा᳓सस आ᳓पो नुदन्तु नि᳓रृतिं पराचैः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/02_yadi_vRxAdabhyapaptatpalam.md">
-<details open><summary><h6>०२ यदि वृक्षादभ्यपप्तत्पलम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/02_yadi_vRxAdabhyapaptatpalam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -269,8 +269,8 @@ If from a tree that fruit hath fallen downward if, aught from air that is vayu. 
 स᳓र्वा पवि᳓त्रा वि᳓तता᳓ध्यस्म᳓त्त᳓न्मा᳓ तारीन्नि᳓रृतिर्मो᳓ अ᳓रातिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/03_abhyanjanaM_surabhi.md">
-<details open><summary><h6>०३ अभ्यञ्जनं सुरभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/03_abhyanjanaM_surabhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

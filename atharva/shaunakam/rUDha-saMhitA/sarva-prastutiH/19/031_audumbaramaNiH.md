@@ -2,8 +2,8 @@
 title = "०३१ औदुम्बरमणिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/_index.md">
-<details open><summary><h2>०३१ औदुम्बरमणिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 31. For various blessings: with an amulet of udumbára.
@@ -45,8 +45,8 @@ A charm to ensure general prosperity, accompanying self-investiture with an amul
 पशूणां᳓ स᳓र्वेषां स्फातिं᳓ गोष्ठे᳓ मे सविता᳓ करत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/01_audumbareNa_maNinA.md">
-<details open><summary><h6>०१ औदुम्बरेण मणिना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/01_audumbareNa_maNinA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ Savitar make all cattle grow and prosper in my stable with. Amulet of Udumbara, 
 औ᳓दुम्बरो वृ᳓षा मणिः᳓ सं᳓ मा सृजतु पुष्ट्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/02_yo_no.md">
-<details open><summary><h6>०२ यो नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/02_yo_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -230,8 +230,8 @@ May he who was our Household Fire, the ruler of our cattle, strong. Amulet of Ud
 औ᳓दुम्बरस्य ते᳓जसा धाता᳓ पुष्टिं᳓ दधातु मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/03_karIShiNIM_phalavatIm.md">
-<details open><summary><h6>०३ करीषिणीं फलवतीम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/03_karIShiNIM_phalavatIm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -316,8 +316,8 @@ By power of the Udumbara Charm may Dhatar give me plenty, rich. In the kine's dr
 गृह्णे᳙हं᳓ त्वे᳙षां भूमा᳓नं बि᳓भ्रदौ᳓दुम्बरं मणि᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/04_yaddvipAchcha_chatuShpAchcha.md">
-<details open><summary><h6>०४ यद्द्विपाच्च चतुष्पाच्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/04_yaddvipAchcha_chatuShpAchcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -439,8 +439,8 @@ I win great plenty, while I wear the Amulet of Udumbara. Of quadrupeds and biped
 प᳓यः पशूनां᳓ र᳓समो᳓षधीनां बृ᳓हस्प᳓तिः सविता᳓ मे नि᳓ यच्छात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/05_puShTiM_pashUnAm.md">
-<details open><summary><h6>०५ पुष्टिं पशूनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/05_puShTiM_pashUnAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -528,8 +528,8 @@ I have obtained abundant wealth of cattle, bipeds and quad- rupeds, and corn in 
 म᳓ह्यमौ᳓दुम्बरो मणि᳓र्द्र᳓विणानि नि᳓ यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/06_ahaM_pashUnAmadhipA.md">
-<details open><summary><h6>०६ अहं पशूनामधिपा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/06_ahaM_pashUnAmadhipA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -615,8 +615,8 @@ Fain would I be the lord of herds of cattle: may he who rules o'er riches send m
 इ᳓न्द्रेण जिन्वितो᳓ मणि᳓रा᳓ मागन्त्सह᳓ व᳓र्चसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/07_upa_maudumbaro.md">
-<details open><summary><h6>०७ उप मौदुम्बरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/07_upa_maudumbaro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -735,8 +735,8 @@ To me with wealth and children come the Amulet of Udumbara. With splendour come 
 पशो᳓र᳓न्नस्य भूमा᳓नं ग᳓वां स्फातिं᳓ नि᳓ यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/08_devo_maNiH.md">
-<details open><summary><h6>०८ देवो मणिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/08_devo_maNiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -847,8 +847,8 @@ Divine, foe-quelling Amulet, wealth-winner for the gain of wealth-- May it give 
 एवा᳓ ध᳓नस्य मे स्फाति᳓मा᳓ दधातु स᳓रस्वती ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/09_yathAgre_tvam.md">
-<details open><summary><h6>०९ यथाग्रे त्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/09_yathAgre_tvam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -961,8 +961,8 @@ As thou, O Forest Tree, wast born with increase when thy life began, So let Sara
 सिनीवाल्यु᳓पा᳓ वहादयं᳓ चौ᳓दुम्बरो मणिः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/10_A_me.md">
-<details open><summary><h6>१० आ मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/10_A_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1089,8 +1089,8 @@ Sarasvati vouchsafe me wealth, household prosperity, and corn! Let Sinivali brin
 त्व᳓यीमे᳓ वा᳓जा द्र᳓विणानि स᳓र्वौ᳓दुम्बरः स᳓ त्व᳓मस्म᳓त्सहस्वारा᳓दारा᳓द᳓रातिम᳓मतिं क्षु᳓धं च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/11_tvaM_maNInAmadhipA.md">
-<details open><summary><h6>११ त्वं मणीनामधिपा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/11_tvaM_maNInAmadhipA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1234,8 +1234,8 @@ The Lord of amulets art thou, most mighty: in thee wealth's ruler hath engendere
 ते᳓जोऽसि ते᳓जो म᳓यि धारया᳓धि रयि᳓रसि रयिं᳓ मे धेहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/12_grAmaNIrasi_grAmaNIrutthAyAbhiShikto-bhi.md">
-<details open><summary><h6>१२ ग्रामणीरसि ग्रामणीरुत्थायाभिषिक्तोऽभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/12_grAmaNIrasi_grAmaNIrutthAyAbhiShikto-bhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1375,8 +1375,8 @@ Vigour art thou, in me do thou plant vigour: riches art thou, so do thou grant m
 औ᳓दुम्बरः स᳓ त्व᳓मस्मा᳓सु धेहि रयिं᳓ च नः स᳓र्ववीरं नि᳓ यच्छ राय᳓स्पो᳓षाय प्र᳓ति मुञ्चे अहं᳓ त्वा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/13_puShTirasi_puShTyA.md">
-<details open><summary><h6>१३ पुष्टिरसि पुष्ट्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/13_puShTirasi_puShTyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1520,8 +1520,8 @@ Amulet of Udumbara, enrich us: vouchsafe us wealth with all good men about us. I
 स᳓ नः सनिं᳓ म᳓धुमतीं कृणोतु रयिं᳓ च नः स᳓र्ववीरं नि᳓ यच्छात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/14_ayamaudumbaro_maNirvIro.md">
-<details open><summary><h6>१४ अयमौदुम्बरो मणिर्वीरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/14_ayamaudumbaro_maNirvIro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

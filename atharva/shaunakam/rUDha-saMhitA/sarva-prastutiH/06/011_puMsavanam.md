@@ -2,8 +2,8 @@
 title = "०११ पुंसवनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/_index.md">
-<details open><summary><h2>०११ पुंसवनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 11. For birth of sons.
@@ -45,8 +45,8 @@ An epithalamian charm to ensure the birth of a boy
 त᳓द्वै᳓ पुत्र᳓स्य वे᳓दनं त᳓त्स्त्रीष्वा᳓ भरामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/01_samImashvattha_ArUDhastatra.md">
-<details open><summary><h6>०१ समीमश्वत्थ आरूढस्तत्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/01_samImashvattha_ArUDhastatra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ Asvattha on the Sami-tree. There a male birth is certified. There is the finding
 त᳓द्वै᳓ पुत्र᳓स्य वे᳓दनं त᳓त्प्रजा᳓पतिरब्रवीत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/02_puMsi_vai.md">
-<details open><summary><h6>०२ पुंसि वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/02_puMsi_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -225,8 +225,8 @@ The father sows the genial seed, the woman tends and fosters it. This is the fin
 स्त्रै᳓षूयमन्य᳓त्र द᳓धत्पु᳓मांसमु दधदिह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/03_prajApatiranumatiH_sinIvAlyachIklRpat.md">
-<details open><summary><h6>०३ प्रजापतिरनुमतिः सिनीवाल्यचीक्लृपत् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/03_prajApatiranumatiH_sinIvAlyachIklRpat.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

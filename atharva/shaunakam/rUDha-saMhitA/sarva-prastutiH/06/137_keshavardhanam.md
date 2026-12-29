@@ -2,8 +2,8 @@
 title = "१३७ केशवर्धनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/_index.md">
-<details open><summary><h2>१३७ केशवर्धनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 137. To fasten and increase the hair.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 512; Zimmer, p. 68; Grill, 50, 176; Griffith, i. 321; Blo
 तां᳓ वीत᳓हव्य आ᳓भरद᳓सितस्य गृहे᳓भ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/01_yAM_jamadagnirakhanadduhitre.md">
-<details open><summary><h6>०१ यां जमदग्निरखनद्दुहित्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/01_yAM_jamadagnirakhanadduhitre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -123,8 +123,8 @@ The Plant which Jamadagni dug to make his daughter's locks. grow long, This same
 के᳓शा नडा᳓ इव वर्धन्तां शीर्ष्ण᳓स्ते असिताः᳓ प᳓रि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/02_abhIshunA_meyA.md">
-<details open><summary><h6>०२ अभीशुना मेया ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/02_abhIshunA_meyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -210,8 +210,8 @@ They might be measured with a rein, meted with both extended arms. Let the black
 के᳓शा नडा᳓ इव वर्धन्तां शीर्ष्ण᳓स्ते असिताः᳓ प᳓रि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/03_dRMha_mUlamAgram.md">
-<details open><summary><h6>०३ दृंह मूलमाग्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/03_dRMha_mUlamAgram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

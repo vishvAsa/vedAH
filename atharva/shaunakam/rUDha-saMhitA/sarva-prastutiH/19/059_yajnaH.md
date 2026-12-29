@@ -2,8 +2,8 @@
 title = "०५९ यज्ञः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/059_yajnaH/_index.md">
-<details open><summary><h2>०५९ यज्ञः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/059_yajnaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 59. For successful sacrifice.
@@ -45,8 +45,8 @@ An expiatory hymn accompanying sacrifice
 त्वं᳓ यज्ञे᳓ष्वी᳓ड्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/059_yajnaH/01_tvamagne_vratapA.md">
-<details open><summary><h6>०१ त्वमग्ने व्रतपा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/059_yajnaH/01_tvamagne_vratapA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -237,8 +237,8 @@ you are to be praised at sacrifices.
 अग्नि᳓ष्ट᳓द्विश्वा᳓दा᳓ पृणातु विद्वा᳓न्त्सो᳓मस्य यो᳓ ब्राह्मणाँ᳓ आविवे᳓श ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/059_yajnaH/02_yadvo_vayam.md">
-<details open><summary><h6>०२ यद्वो वयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/059_yajnaH/02_yadvo_vayam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -368,8 +368,8 @@ When, ignorant, we violate the statutes of you, O Deities, with whom is knowledg
 अग्नि᳓र्विद्वा᳓न्त्स᳓ यजात्स᳓ इ᳓द्धो᳓ता सो᳓ऽध्वरा᳓न्त्स᳓ ऋतू᳓न्कल्पयाति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/002/03_A_devAnAmapi.md">
-<details open><summary><h6>०३ आ देवानामपि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/002/03_A_devAnAmapi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः

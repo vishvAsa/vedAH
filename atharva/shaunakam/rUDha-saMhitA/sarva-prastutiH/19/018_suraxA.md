@@ -2,8 +2,8 @@
 title = "०१८ सुरक्षा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/_index.md">
-<details open><summary><h2>०१८ सुरक्षा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 18. For protection: to various gods.
@@ -45,8 +45,8 @@ A prayer for security and peace on all sides
 ये᳓ माऽघाय᳓वः प्रा᳓च्या दिशो᳙ऽभिदा᳓सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/01_agniM_te.md">
-<details open><summary><h6>०१ अग्निं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/01_agniM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -156,8 +156,8 @@ Let those who vex me from the eastern region, sinners, praise Agni followed by t
 ये᳓ माघाय᳓व एत᳓स्या दिशो᳙ऽभिदा᳓सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/02_vAyuM_tentarixavantamRchChantu.md">
-<details open><summary><h6>०२ वायुं तेन्तरिक्षवन्तमृच्छन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/02_vAyuM_tentarixavantamRchChantu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -258,8 +258,8 @@ Let those who vex me from this quarter, sinners, praise Vayu compassed by the Ai
 ये᳓ माऽघाय᳓वो द᳓क्षिणाया दिशो᳙ऽभिदा᳓सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/03_somaM_te.md">
-<details open><summary><h6>०३ सोमं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/03_somaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -360,8 +360,8 @@ Let those who vex me from the southern quarter, sinners, sing praise to Soma wit
 ये᳓ माऽघाय᳓व एत᳓स्या दिशो᳙ऽभिदा᳓सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/04_varuNaM_ta.md">
-<details open><summary><h6>०४ वरुणं त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/04_varuNaM_ta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -463,8 +463,8 @@ Let those who vex me from this quarter, sinners, praise Varuna connected with Ad
 ये᳓ माऽघाय᳓व प्रती᳓च्याः दिशो᳙ऽभिदा᳓सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/05_sUryaM_te.md">
-<details open><summary><h6>०५ सूर्यं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/05_sUryaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -566,8 +566,8 @@ Let those who vex me from the western quarter, sinners, praise Surya linked with
 ये᳓ माऽघाय᳓व एत᳓स्या दिशो᳙ऽभिदा᳓सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/06_apasta_oShadhImatIrRchChantu.md">
-<details open><summary><h6>०६ अपस्त ओषधीमतीरृच्छन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/06_apasta_oShadhImatIrRchChantu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -668,8 +668,8 @@ Let those who vex me from this quarter, sinners give praise to plants' associate
 ये᳓ माऽघाय᳓व उ᳓दीच्या दिशो᳙ऽभिदा᳓सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/07_vishvakarmANaM_te.md">
-<details open><summary><h6>०७ विश्वकर्माणं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/07_vishvakarmANaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -772,8 +772,8 @@ Let those who from the north side vex me, sinners, praise Visvakarman with the S
 ये᳓ माऽघाय᳓व एत᳓स्या दिशो᳙ऽभिदा᳓सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/08_indraM_te.md">
-<details open><summary><h6>०८ इन्द्रं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/08_indraM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -874,8 +874,8 @@ Let those who vex me from this quarter, sinners, praise Indra with the Marut hos
 ये᳓ माऽघाय᳓वो ध्रुवा᳓या दिशो᳙ऽभिदा᳓सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/09_prajApatiM_te.md">
-<details open><summary><h6>०९ प्रजापतिं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/09_prajApatiM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -976,8 +976,8 @@ Let those who vex me from the nadir, sinners, extol Prajapati of genial power.
 ये᳓ माऽघाय᳓व ऊर्ध्वा᳓या दिशो᳙ऽभिदा᳓सात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/10_bRhaspatiM_te.md">
-<details open><summary><h6>१० बृहस्पतिं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/10_bRhaspatiM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

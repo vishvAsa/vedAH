@@ -2,8 +2,8 @@
 title = "०१० शङ्खमणिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/_index.md">
-<details open><summary><h2>०१० शङ्खमणिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. Against evils: with a pearl-shell amulet.
@@ -48,8 +48,8 @@ A charm accompanying investiture with an amulet of shell
 स᳓ नो हिरण्यजाः᳓ शङ्खः᳓ कृ᳓शनः पात्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/01_vAtAjjAto_antarixAdvidyuto.md">
-<details open><summary><h6>०१ वाताज्जातो अन्तरिक्षाद्विद्युतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/01_vAtAjjAto_antarixAdvidyuto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ Child of the wind firmament, sprung from the lightning and the light, May this t
 शङ्खे᳓न हत्वा᳓ र᳓क्षांस्यत्त्रि᳓णो वि᳓ षहामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/02_yo_agrato.md">
-<details open><summary><h6>०२ यो अग्रतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/02_yo_agrato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -250,8 +250,8 @@ Shell that wast born from out the sea, set at the head of things that shine! Wit
 शङ्खो᳓ नो विश्व᳓भेषजः कृ᳓शनः पात्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/03_shankhenAmIvAmamatiM_shankhenota.md">
-<details open><summary><h6>०३ शङ्खेनामीवाममतिं शङ्खेनोत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/03_shankhenAmIvAmamatiM_shankhenota.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -336,8 +336,8 @@ We stay disease and indigence, and chase Sadanvas with the Shell. May the all-he
 स᳓ नो हिरण्यजाः᳓ शङ्ख᳓ आयुष्प्रत᳓रणो मणिः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/04_divi_jAtaH.md">
-<details open><summary><h6>०४ दिवि जातः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/04_divi_jAtaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -449,8 +449,8 @@ Born in the heaven, sprung from the sea, brought to us hither from the flood. Th
 सो᳓ अस्मा᳓न्त्सर्व᳓तः पातु हेत्या᳓ देवासुरे᳓भ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/05_samudrAjjAto_maNirvRtrAjjAto.md">
-<details open><summary><h6>०५ समुद्राज्जातो मणिर्वृत्राज्जातो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/05_samudrAjjAto_maNirvRtrAjjAto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -539,8 +539,8 @@ From ocean sprang the Amulet, from Vritra sprang the Lord of Day: May this prote
 र᳓थे त्व᳓मसि दर्शत᳓ इषुधौ᳓ रोचन᳓स्त्वं᳓ प्र᳓ ण आ᳓यूंषि तारिषत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/06_hiraNyAnAmeko-si_somAttvamadhi.md">
-<details open><summary><h6>०६ हिरण्यानामेकोऽसि सोमात्त्वमधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/06_hiraNyAnAmeko-si_somAttvamadhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -637,8 +637,8 @@ Peerless 'mid golden ornaments art thou: from Soma wast thou born. Thou gleamest
 त᳓त्ते बध्नाम्या᳓युषे व᳓र्चसे ब᳓लाय दीर्घायुत्वा᳓य शत᳓शारदाय कार्शन᳓स्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/07_devAnAmasthi_kRshanam.md">
-<details open><summary><h6>०७ देवानामस्थि कृशनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/07_devAnAmasthi_kRshanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

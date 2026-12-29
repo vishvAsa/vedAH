@@ -2,8 +2,8 @@
 title = "१०५ दैव्यं वचः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/105_daivyaM_vachaH/_index.md">
-<details open><summary><h2>१०५ दैव्यं वचः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/105_daivyaM_vachaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 105 (110). An exhortation to holy life.
@@ -40,8 +40,8 @@ Translated: Henry, 41, 117; Griffith, i. 379.
 प्र᳓णीतीरभ्या᳓वर्तस्व वि᳓श्वेभिः स᳓खिभिः सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/105_daivyaM_vachaH/01_apakrAmanpauruSheyAdvRNAno_daivyam.md">
-<details open><summary><h6>०१ अपक्रामन्पौरुषेयाद्वृणानो दैव्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/105_daivyaM_vachaH/01_apakrAmanpauruSheyAdvRNAno_daivyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०९४ सांमनस्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/_index.md">
-<details open><summary><h2>०९४ सांमनस्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 94. For harmony.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 514; Griffith, i. 296; Bloomfield, 138, 508.
 अमी᳓ ये᳓ वि᳓व्रता स्थ᳓न ता᳓न्वः सं᳓ नमयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/01_saM_vo.md">
-<details open><summary><h6>०१ सं वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/01_saM_vo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -127,8 +127,8 @@ We bend your minds in union, bend in harmony your hopes and plans: You there, wh
 म᳓म व᳓शेषु हृ᳓दयानि वः कृणोमि म᳓म यात᳓म᳓नुवर्त्मान ए᳓त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/02_ahaM_gRbhNAmi.md">
-<details open><summary><h6>०२ अहं गृभ्णामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/02_ahaM_gRbhNAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -220,8 +220,8 @@ I with my spirit make your spirits captive: these with their thoughts follow my 
 ओ᳓तौ म इ᳓न्द्रश्चाग्नि᳓श्चर्ध्या᳓स्मेदं᳓ सरस्वति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/03_ote_me.md">
-<details open><summary><h6>०३ ओते मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/03_ote_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०५० अभययाचना"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/_index.md">
-<details open><summary><h2>०५० अभययाचना ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 50. Against petty destroyers of grain.
@@ -45,8 +45,8 @@ A charm for the destruction of vermin
 य᳓वान्ने᳓द᳓दान᳓पि नह्यतं मु᳓खम᳓था᳓भयं कृणुतं धान्या᳙य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/01_hataM_tardam.md">
-<details open><summary><h6>०१ हतं तर्दम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/01_hataM_tardam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -148,8 +148,8 @@ Destroy the rat, the mole, the boring beetle, cut off their heads and crush thei
 ब्रह्मे᳓वा᳓संस्थितं हवि᳓र᳓नदन्त इमा᳓न्य᳓वान᳓हिंसन्तो अपो᳓दित ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/02_tarda_hai.md">
-<details open><summary><h6>०२ तर्द है ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/02_tarda_hai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -239,8 +239,8 @@ Ho! boring beetle, ho! thou worm, ho! noxious grub and grasshopper! As a priest 
 य᳓ आरण्या᳓ व्य᳙द्वरा᳓ ये᳓ के᳓ च स्थ᳓ व्य᳙द्वरा᳓स्ता᳓न्त्स᳓र्वाञ्जम्भयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/03_tardApate_vaghApate.md">
-<details open><summary><h6>०३ तर्दापते वघापते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/03_tardApate_vaghApate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

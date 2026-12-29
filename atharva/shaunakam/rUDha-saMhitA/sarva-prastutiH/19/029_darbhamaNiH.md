@@ -2,8 +2,8 @@
 title = "०२९ दर्भमणिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/_index.md">
-<details open><summary><h2>०२९ दर्भमणिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 29. Continuation of the foregoing.
@@ -45,8 +45,8 @@ A charm for the destruction of enemies, continued from 28
 नि᳓क्ष मे स᳓र्वान्दुर्हा᳓र्दो नि᳓क्ष मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/01_nixa_darbha.md">
-<details open><summary><h6>०१ निक्ष दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/01_nixa_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -132,8 +132,8 @@ Pierce thou my rivals, Darbha, pierce the men who fain would fight with me. Pier
 तृन्द्धि᳓ मे स᳓र्वान्दुर्हा᳓र्दो तृन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/02_tRnddhi_darbha.md">
-<details open><summary><h6>०२ तृन्द्धि दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/02_tRnddhi_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -245,8 +245,8 @@ Split thou my rivals, Darbha, etc. (as in 1, with 'split' for 'pierce' throughou
 रुन्द्धि᳓ मे स᳓र्वान्दुर्हा᳓र्दो रुन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/03_runddhi_darbha.md">
-<details open><summary><h6>०३ रुन्द्धि दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/03_runddhi_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -338,8 +338,8 @@ Check thou, etc.
 मृण᳓ मे स᳓र्वान्दुर्हा᳓र्दो मृण᳓ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/04_mRNa_darbha.md">
-<details open><summary><h6>०४ मृण दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/04_mRNa_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -421,8 +421,8 @@ Crush thou, etc.
 म᳓न्थ मे स᳓र्वान्दुर्हा᳓र्दो म᳓न्थ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/05_mantha_darbha.md">
-<details open><summary><h6>०५ मन्थ दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/05_mantha_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -506,8 +506,8 @@ Shake thou, etc.
 पिण्ड्ढि᳓ मे स᳓र्वान्दुर्हा᳓र्दो पिण्ड्ढि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/06_piNDDhi_darbha.md">
-<details open><summary><h6>०६ पिण्ड्ढि दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/06_piNDDhi_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -619,8 +619,8 @@ Bruise thou, etc.
 ओ᳓ष मे स᳓र्वान्दुर्हा᳓र्दो ओ᳓ष मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/07_oSha_darbha.md">
-<details open><summary><h6>०७ ओष दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/07_oSha_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -711,8 +711,8 @@ Burn thou, etc.
 द᳓ह मे स᳓र्वान्दुर्हा᳓र्दो द᳓ह मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/08_daha_darbha.md">
-<details open><summary><h6>०८ दह दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/08_daha_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -795,8 +795,8 @@ Consume, etc.
 जहि᳓ मे स᳓र्वान्दुर्हा᳓र्दो जहि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/09_jahi_darbha.md">
-<details open><summary><h6>०९ जहि दर्भ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/09_jahi_darbha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

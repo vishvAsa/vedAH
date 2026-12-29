@@ -2,8 +2,8 @@
 title = "०२१ शत्रुसेनात्रासनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/_index.md">
-<details open><summary><h2>०२१ शत्रुसेनात्रासनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 21. To the war-drum.
@@ -45,8 +45,8 @@ A hymn to the War-drum and various deities for victory
 विद्वेषं᳓ क᳓श्मशं भय᳓ममि᳓त्रेषु नि᳓ दध्मस्य᳓व एनान्दुन्दुभे जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/01_vihRdayaM_vaimanasyam.md">
-<details open><summary><h6>०१ विहृदयं वैमनस्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/01_vihRdayaM_vaimanasyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -133,8 +133,8 @@ Speak to our enemies, O Drum, discouragement and wild dismay. We bring upon our 
 धा᳓वन्तु बि᳓भ्यतोऽमि᳓त्राः प्रत्रासे᳓ना᳓ज्ये हुते᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/02_udvepamAnA_manasA.md">
-<details open><summary><h6>०२ उद्वेपमाना मनसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/02_udvepamAnA_manasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -215,8 +215,8 @@ When sacrificial butter hath been offered, let our foemen flee. Through constern
 प्रत्रास᳓ममि᳓त्रेभ्यो वदा᳓ज्येनाभि᳓घारितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/03_vAnaspatyaH_sambhRta.md">
-<details open><summary><h6>०३ वानस्पत्यः सम्भृत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/03_vAnaspatyaH_sambhRta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -299,8 +299,8 @@ Wrought out of wood, compact with straps of leather, dear to all the clan, Bedew
 एवा᳓ त्वं᳓ दुन्दुभेऽमि᳓त्रानभि᳓ क्रन्द प्र᳓ त्रासया᳓थो चित्ता᳓नि मोहय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/04_yathA_mRgAH.md">
-<details open><summary><h6>०४ यथा मृगाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/04_yathA_mRgAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -387,8 +387,8 @@ As the wild creatures of the wood flee in their terror from a man, Even so do th
 एवा᳓ त्वं᳓ दुन्दुभेऽमि᳓त्रानभि᳓ क्रन्द प्र᳓ त्रासया᳓थो चित्ता᳓नि मोहय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/05_yathA_vRkAdajAvayo.md">
-<details open><summary><h6>०५ यथा वृकादजावयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/05_yathA_vRkAdajAvayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -475,8 +475,8 @@ As, when the wolf approaches, goats and sheep run sorely terrified, Even so do t
 एवा᳓ त्वं᳓ दुन्दुभेऽमि᳓त्रानभि᳓ क्रन्द प्र᳓ त्रासया᳓थो चित्ता᳓नि मोहय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/06_yathA_shyenAtpatatriNaH.md">
-<details open><summary><h6>०६ यथा श्येनात्पतत्रिणः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/06_yathA_shyenAtpatatriNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -570,8 +570,8 @@ As birds of air, day after day, fly in wild terror from the hawk, as from a roar
 स᳓र्वे देवा᳓ अतित्रसन्ये᳓ संग्राम᳓स्ये᳓शते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/07_parAmitrAndundubhinA_hariNasyAjinena.md">
-<details open><summary><h6>०७ परामित्रान्दुन्दुभिना हरिणस्याजिनेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/07_parAmitrAndundubhinA_hariNasyAjinena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -651,8 +651,8 @@ May all the deities whose might controls the fortune of the fray Frighten away o
 तै᳓रमि᳓त्रास्त्रसन्तु नोऽमी᳓ ये᳓ य᳓न्त्यनीकशः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/08_yairindraH_prakrIDate.md">
-<details open><summary><h6>०८ यैरिन्द्रः प्रक्रीडते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/08_yairindraH_prakrIDate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -735,8 +735,8 @@ Let those our enemies who go yonder in their battalions shake. In fear at shadow
 से᳓नाः प᳓राजिता यती᳓रमि᳓त्राणामनीकशः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/09_jyAghoShA_dundubhayo-bhi.md">
-<details open><summary><h6>०९ ज्याघोषा दुन्दुभयोऽभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/09_jyAghoShA_dundubhayo-bhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -817,8 +817,8 @@ To all the quarters of the sky let clang of bowstrings and our Drums. Cry out to
 पत्सङ्गि᳓नीरा᳓ सजन्तु वि᳓गते बाहुवीर्ये᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/10_Aditya_chaxurA.md">
-<details open><summary><h6>१० आदित्य चक्षुरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/10_Aditya_chaxurA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -902,8 +902,8 @@ Aditya, take their sight away! Follow them close, ye motes of light. Let them cl
 सो᳓मो रा᳓जा व᳓रुणो रा᳓जा महादेव᳓ उत᳓ मृत्यु᳓रि᳓न्द्रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/11_yUyamugrA_marutaH.md">
-<details open><summary><h6>११ यूयमुग्रा मरुतः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/11_yUyamugrA_marutaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1002,8 +1002,8 @@ Do ye, O mighty Maruts, sons of Prisni, crush down, with Indra for ally, our foe
 अमि᳓त्रान्नो जयन्तु स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/12_etA_devasenAH.md">
-<details open><summary><h6>१२ एता देवसेनाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/12_etA_devasenAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

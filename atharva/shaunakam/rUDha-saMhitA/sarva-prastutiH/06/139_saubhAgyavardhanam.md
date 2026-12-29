@@ -2,8 +2,8 @@
 title = "१३९ सौभाग्यवर्धनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/_index.md">
-<details open><summary><h2>१३९ सौभाग्यवर्धनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 139. To compel a woman's love.
@@ -37,8 +37,8 @@ The hymn is wanting in Pāipp. Kāuś. (36. 12) uses it in a women's rite, with 
 त᳓या सहस्रपर्ण्या᳓ हृ᳓दयं शोषयामि ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/01_nyastikA_rurohitha.md">
-<details open><summary><h6>०१ न्यस्तिका रुरोहिथ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/01_nyastikA_rurohitha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -134,8 +134,8 @@ Thou hast grown up, a source of joy to bless me with pros- perity. A hundred are
 अ᳓थो नि᳓ शुष्य मां᳓ का᳓मेना᳓थो शु᳓ष्कास्या चर ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/02_shuShyatu_mayi.md">
-<details open><summary><h6>०२ शुष्यतु मयि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/02_shuShyatu_mayi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -220,8 +220,8 @@ Let thy heart wither for my love and let thy month be dry for me. Parch and dry 
 अमूं᳓ च मां᳓ च सं᳓ नुद समानं᳓ हृ᳓दयं कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/03_saMvananI_samuShpalA.md">
-<details open><summary><h6>०३ संवननी समुष्पला ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/03_saMvananI_samuShpalA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -314,8 +314,8 @@ Drive us together, tawny! fair! a go-between who wakens love. Drive us together,
 एवा᳓ नि᳓ शुष्य मां᳓ का᳓मेना᳓थो शु᳓ष्कास्या चर ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/04_yathodakamapapuSho-pashuShyatyAsyam_evA.md">
-<details open><summary><h6>०४ यथोदकमपपुषोऽपशुष्यत्यास्यम् एवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/04_yathodakamapapuSho-pashuShyatyAsyam_evA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -397,8 +397,8 @@ Even as his mouth is parched who finds no water for his burn- ing thirst, So par
 एवा᳓ का᳓मस्य वि᳓च्छिन्नं सं᳓ धेहि वीर्यावति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/05_yathA_nakulo.md">
-<details open><summary><h6>०५ यथा नकुलो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/05_yathA_nakulo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

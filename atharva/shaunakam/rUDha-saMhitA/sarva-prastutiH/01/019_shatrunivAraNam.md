@@ -2,8 +2,8 @@
 title = "०१९ शत्रुनिवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/_index.md">
-<details open><summary><h2>०१९ शत्रुनिवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 19. Against enemies.
@@ -46,8 +46,8 @@ A prayer for protection from arrows and for the punishment of enemies
 आरा᳓च्छरव्या᳙ अस्म᳓द्वि᳓षूचीरिन्द्र पातय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/01_mA_no.md">
-<details open><summary><h6>०१ मा नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/01_mA_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -130,8 +130,8 @@ Let not the piercers find us, nor let those who wound discover us. O Indra, make
 दै᳓वीर्मनुष्येसषवो म᳓मामित्रान्वि᳓ विध्यत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/02_viShvancho_asmachCharavaH.md">
-<details open><summary><h6>०२ विष्वञ्चो अस्मच्छरवः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/02_viShvancho_asmachCharavaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -218,8 +218,8 @@ Turned from us let the arrows fall, those shot and those that will be shot. Shaf
 रुद्रः᳓ शरव्य᳙यैता᳓न्म᳓मामि᳓त्रान्वि᳓ विध्यतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/03_yo_naH.md">
-<details open><summary><h6>०३ यो नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/03_yo_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -313,8 +313,8 @@ Whoever treateth us as foes, be he our own or strange to us, a kinsman or a fore
 देवा᳓स्तं᳓ स᳓र्वे धूर्वन्तु ब्र᳓ह्म व᳓र्म म᳓मा᳓न्तरम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/04_yaH_sapatno.md">
-<details open><summary><h6>०४ यः सपत्नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/04_yaH_sapatno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

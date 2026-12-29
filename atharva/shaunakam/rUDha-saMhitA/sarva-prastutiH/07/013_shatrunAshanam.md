@@ -2,8 +2,8 @@
 title = "०१३ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/013_shatrunAshanam/_index.md">
-<details open><summary><h2>०१३ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/013_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 13 (14). Against one's foes.
@@ -45,8 +45,8 @@ A charm to win superiority over foes and rivals
 एवा᳓ स्त्रीणां᳓ च पुंसां᳓ च द्विषतां᳓ व᳓र्च आ᳓ ददे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/013_shatrunAshanam/01_yathA_sUryo.md">
-<details open><summary><h6>०१ यथा सूर्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/013_shatrunAshanam/01_yathA_sUryo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -130,8 +130,8 @@ As the Sun, rising, taketh to himself the brightness of the stars,. So I assume 
 उद्य᳓न्त्सू᳓र्य इव सुप्ता᳓नां द्विषतां᳓ व᳓र्च आ᳓ ददे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/013_shatrunAshanam/02_yAvanto_mA.md">
-<details open><summary><h6>०२ यावन्तो मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/013_shatrunAshanam/02_yAvanto_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

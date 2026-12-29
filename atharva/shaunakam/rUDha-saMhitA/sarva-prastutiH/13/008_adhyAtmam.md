@@ -2,8 +2,8 @@
 title = "००८ अध्यात्मम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/_index.md">
-<details open><summary><h2>००८ अध्यात्मम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 8. Extolling the sun.
@@ -29,8 +29,8 @@ title = "००८ अध्यात्मम्"
 भू᳓यानि᳓न्द्रो नमुरा᳓द्भू᳓यानिन्द्रासि मृत्यु᳓भ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/01_bhUyAnindro_namurAdbhUyAnindrAsi.md">
-<details open><summary><h6>०१ भूयानिन्द्रो नमुराद्भूयानिन्द्रासि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/01_bhUyAnindro_namurAdbhUyAnindrAsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -112,8 +112,8 @@ here a similar identification.⌋
 भू᳓यान᳓रात्याः श᳓च्याः प᳓तिस्त्व᳓मिन्द्रासि विभूः᳓ प्रभू᳓रि᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/02_bhUyAnarAtyAH_shachyAH.md">
-<details open><summary><h6>०२ भूयानरात्याः शच्याः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/02_bhUyAnarAtyAH_shachyAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -196,8 +196,8 @@ defined by the Anukr.
 न᳓मस्ते अस्तु पश्यत प᳓श्य मा पश्यत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/03_namaste_astu.md">
-<details open><summary><h6>०३ नमस्ते अस्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/03_namaste_astu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -273,8 +273,8 @@ combination *te astu*.
 अन्ना᳓द्येन य᳓शसा ते᳓जसा ब्राह्मणवर्चसे᳓न ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/04_annAdyena_yashasA.md">
-<details open><summary><h6>०४ अन्नाद्येन यशसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/04_annAdyena_yashasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -344,8 +344,8 @@ Brahman-splendor;
 अ᳓म्भो अ᳓मो म᳓हः स᳓ह इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/05_ambho_amo.md">
-<details open><summary><h6>०५ अम्भो अमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/05_ambho_amo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -425,8 +425,8 @@ same curtailed way until vs. 54, which is filled out to the end.
 अ᳓म्भो अरुणं᳓ रजतं᳓ र᳓जः स᳓ह इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/06_ambho_aruNam.md">
-<details open><summary><h6>०६ अम्भो अरुणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/06_ambho_aruNam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

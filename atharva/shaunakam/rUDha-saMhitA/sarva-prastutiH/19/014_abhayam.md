@@ -2,8 +2,8 @@
 title = "०१४ अभयम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/014_abhayam/_index.md">
-<details open><summary><h2>०१४ अभयम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/014_abhayam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 14. For safety.
@@ -45,8 +45,8 @@ A hymn after victory
 असपत्नाः᳓ प्रदि᳓शो मे भवन्तु न᳓ वै᳓ त्वा द्विष्मो अ᳓भयं नो अस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/014_abhayam/01_idamuchChreyo-vasAnamAgAM_shive.md">
-<details open><summary><h6>०१ इदमुच्छ्रेयोऽवसानमागां शिवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/014_abhayam/01_idamuchChreyo-vasAnamAgAM_shive.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

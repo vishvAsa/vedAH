@@ -2,8 +2,8 @@
 title = "०२४ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/_index.md">
-<details open><summary><h2>०२४ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 24. Against kimīdíns, male and female.
@@ -41,8 +41,8 @@ A charm against the magic arts of fiends
 य᳓स्य स्थ᳓ त᳓मत्त यो᳓ वः प्रा᳓हैत्त᳓मत्त स्वा᳓ मांसा᳓न्यत्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/01_sherabhaka_sherabha.md">
-<details open><summary><h6>०१ शेरभक शेरभ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/01_sherabhaka_sherabha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -180,8 +180,8 @@ O Serabhaka, Serabha, back fall your arts of witchery! Back, Kimidins! let your 
 य᳓स्य स्थ᳓ त᳓मत्त यो᳓ वः प्रा᳓हैत्त᳓मत्त स्वा᳓ मांसा᳓न्यत्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/02_shevRdhaka_shevRdha.md">
-<details open><summary><h6>०२ शेवृधक शेवृध ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/02_shevRdhaka_shevRdha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -302,8 +302,8 @@ Srvridhaka, O Sevridha, back fall your arts of witchery! Back, Kimidins! let you
 य᳓स्य स्थ᳓ त᳓मत्त यो᳓ वः प्रा᳓हैत्त᳓मत्त स्वा᳓ मांसा᳓न्यत्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/03_mrokAnumroka_punarvo.md">
-<details open><summary><h6>०३ म्रोकानुम्रोक पुनर्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/03_mrokAnumroka_punarvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -425,8 +425,8 @@ O Mroka, Anumroka, back return your arts of witchery! Back, Kimidins! let your w
 य᳓स्य स्थ᳓ त᳓मत्त यो᳓ वः प्रा᳓हैत्त᳓मत्त स्वा᳓ मांसा᳓न्यत्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/04_sarpAnusarpa_punarvo.md">
-<details open><summary><h6>०४ सर्पानुसर्प पुनर्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/04_sarpAnusarpa_punarvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -547,8 +547,8 @@ O Sarpa, Anusarpa, back return your arts of witchery! Back, 'i Kimidins! let you
 य᳓स्य स्थ᳓ त᳓मत्त यो᳓ वः प्रा᳓हैत्त᳓मत्त स्वा᳓ मांसा᳓न्यत्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/05_jUrNi_punarvo.md">
-<details open><summary><h6>०५ जूर्णि पुनर्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/05_jUrNi_punarvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -636,8 +636,8 @@ Back fall your witcheries, Jurni! back your weapon, ye Kimidinis, etc.
 य᳓स्य स्थ᳓ त᳓मत्त यो᳓ वः प्रा᳓हैत्त᳓मत्त स्वा᳓ मांसा᳓न्यत्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/06_upabde_punarvo.md">
-<details open><summary><h6>०६ उपब्दे पुनर्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/06_upabde_punarvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -724,8 +724,8 @@ Back fall your spells, Upabdi! back your weapon, ye Kimidinis, etc.
 य᳓स्य स्थ᳓ त᳓मत्त यो᳓ वः प्रा᳓हैत्त᳓मत्त स्वा᳓ मांसा᳓न्यत्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/07_arjuni_punarvo.md">
-<details open><summary><h6>०७ अर्जुनि पुनर्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/07_arjuni_punarvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -812,8 +812,8 @@ Back fall your witchcrafts, Arjuni! your weapon, ye Kimidinis, etc,
 य᳓स्य स्थ᳓ त᳓मत्त यो᳓ वः प्रा᳓हैत्त᳓मत्त स्वा᳓ मांसा᳓न्यत्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/08_bharUji_punarvo.md">
-<details open><summary><h6>०८ भरूजि पुनर्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/08_bharUji_punarvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

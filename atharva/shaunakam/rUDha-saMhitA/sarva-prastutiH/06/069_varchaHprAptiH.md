@@ -2,8 +2,8 @@
 title = "०६९ वर्चःप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/_index.md">
-<details open><summary><h2>०६९ वर्चःप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 69. For glory etc.
@@ -41,8 +41,8 @@ A priest's prayer for power and glory
 सु᳓रायां सिच्य᳓मानायां कीला᳓ले म᳓धु त᳓न्म᳓यि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/01_girAvaragarATeShu_hiraNye.md">
-<details open><summary><h6>०१ गिरावरगराटेषु हिरण्ये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/01_girAvaragarATeShu_hiraNye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -130,8 +130,8 @@ Mine be the glory in the hill, in vales, in cattle, and in gold, Mine be the swe
 य᳓था भ᳓र्गस्वतीं वा᳓चमाव᳓दानि ज᳓नाँ अ᳓नु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/02_ashvinA_sAragheNa.md">
-<details open><summary><h6>०२ अश्विना सारघेण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/02_ashvinA_sAragheNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -215,8 +215,8 @@ With your delicious honey balm me, Asvins, Lords of splendid light! That clear a
 त᳓न्म᳓यि प्रजा᳓पतिर्दिवि᳓ द्या᳓मिव दृंहतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/03_mayi_varcho.md">
-<details open><summary><h6>०३ मयि वर्चो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/03_mayi_varcho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

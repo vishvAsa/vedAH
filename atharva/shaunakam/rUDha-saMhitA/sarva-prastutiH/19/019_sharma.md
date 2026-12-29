@@ -2,8 +2,8 @@
 title = "०१९ शर्म"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/_index.md">
-<details open><summary><h2>०१९ शर्म ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 19. For protection by various gods.
@@ -45,8 +45,8 @@ A hymn recommending the protection of various Gods
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/01_mitraH_pRthivyodakrAmattAm.md">
-<details open><summary><h6>०१ मित्रः पृथिव्योदक्रामत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/01_mitraH_pRthivyodakrAmattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ Mitra arose with Earth. To that fort I lead you: enter it, occupy it. Let it giv
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/02_vAyurantarixeNodakrAmattAM_puram.md">
-<details open><summary><h6>०२ वायुरन्तरिक्षेणोदक्रामत्तां पुरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/02_vAyurantarixeNodakrAmattAM_puram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -228,8 +228,8 @@ Vayu arose with Air. To that fort, etc.
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/03_sUryo_divodakrAmattAm.md">
-<details open><summary><h6>०३ सूर्यो दिवोदक्रामत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/03_sUryo_divodakrAmattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -318,8 +318,8 @@ Surya arose with Heaven. To that fort, etc.
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/04_chandramA_naxatrairudakrAmattAm.md">
-<details open><summary><h6>०४ चन्द्रमा नक्षत्रैरुदक्रामत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/04_chandramA_naxatrairudakrAmattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -408,8 +408,8 @@ Chandramas arose with the Constellation. To that fort, etc.
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/05_soma_oShadhIbhirudakrAmattAm.md">
-<details open><summary><h6>०५ सोम ओषधीभिरुदक्रामत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/05_soma_oShadhIbhirudakrAmattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -498,8 +498,8 @@ Sacrifice arose with Priestly Fees. To that fort, etc.
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/06_yajno_daxiNAbhirudakrAmattAm.md">
-<details open><summary><h6>०६ यज्ञो दक्षिणाभिरुदक्रामत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/06_yajno_daxiNAbhirudakrAmattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -589,8 +589,8 @@ Ocean arose with the Rivers. To that fort, etc.
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/07_samudro_nadIbhirudakrAmattAm.md">
-<details open><summary><h6>०७ समुद्रो नदीभिरुदक्रामत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/07_samudro_nadIbhirudakrAmattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -679,8 +679,8 @@ Brahma arose with the Brahmacharis. To that fort, etc.
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/08_brahma_brahmachAribhirudakrAmattAm.md">
-<details open><summary><h6>०८ ब्रह्म ब्रह्मचारिभिरुदक्रामत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/08_brahma_brahmachAribhirudakrAmattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -771,8 +771,8 @@ Indra arose with Might. To that fort, etc.
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/09_indro_vIryeNodakrAmattAm.md">
-<details open><summary><h6>०९ इन्द्रो वीर्येणोदक्रामत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/09_indro_vIryeNodakrAmattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -861,8 +861,8 @@ The Gods arose with Immortality. To that fort, etc.
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/10_devA_amRtenodakrAmaMstAm.md">
-<details open><summary><h6>१० देवा अमृतेनोदक्रामंस्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/10_devA_amRtenodakrAmaMstAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -985,8 +985,8 @@ Prajapati arose with Creatures. To that fort I lead you: enter it, occupy it giv
 ता᳓मा᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/11_prajApatiH_prajAbhirudakrAmattAm.md">
-<details open><summary><h6>११ प्रजापतिः प्रजाभिरुदक्रामत्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/11_prajApatiH_prajAbhirudakrAmattAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

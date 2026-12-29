@@ -2,8 +2,8 @@
 title = "०४० शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/_index.md">
-<details open><summary><h2>०४० शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 40. Against enemies from the different quarters.
@@ -46,8 +46,8 @@ A charm against rival worshippers
 अग्नि᳓मृत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓गेनान्प्रतिसरे᳓ण हन्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/01_ye_purastAjjuhvati.md">
-<details open><summary><h6>०१ ये पुरस्ताज्जुह्वति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/01_ye_purastAjjuhvati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -141,8 +141,8 @@ O Jatavedas, eastward sacrificers, as foes assail us from the eastern quarter. M
 यम᳓मृत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓गेनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/02_ye_daxiNato.md">
-<details open><summary><h6>०२ ये दक्षिणतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/02_ye_daxiNato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -235,8 +235,8 @@ O Jatavedas, southward sacrificers as foes assail us from the southern quarter. 
 व᳓रुणमृत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓गेनान्प्रतिसरे᳓ण हन्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/03_ye_pashchAjjuhvati.md">
-<details open><summary><h6>०३ ये पश्चाज्जुह्वति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/03_ye_pashchAjjuhvati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -328,8 +328,8 @@ O Jatavedas, westward sacrificers as foes assail us from the western quarter. Fo
 सो᳓ममृत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓गेनान्प्रतिसरे᳓ण हन्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/04_ya_uttarato.md">
-<details open><summary><h6>०४ य उत्तरतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/04_ya_uttarato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 य उ॑त्तर॒तो जुह्व॑ति जातवेद॒ उदी॑च्या दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
@@ -417,8 +417,8 @@ Jatavedas, northward sacrificers as foes assail us from the northern quarter. Fo
 भू᳓मिमृत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓गेनान्प्रतिसरे᳓ण हन्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/05_yedhastAjjuhvati_jAtavedo.md">
-<details open><summary><h6>०५ येधस्ताज्जुह्वति जातवेदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/05_yedhastAjjuhvati_jAtavedo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -513,8 +513,8 @@ O Jatavedas, nether sacrificers, as foes assail us from the stead- fast quarter.
 वायु᳓मृत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓गेनान्प्रतिसरे᳓ण हन्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/06_ye-ntarixAjjuhvati_jAtavedo.md">
-<details open><summary><h6>०६ येऽन्तरिक्षाज्जुह्वति जातवेदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/06_ye-ntarixAjjuhvati_jAtavedo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -608,8 +608,8 @@ Those who pay sacrifice, O Jatavedas, from air assail us from the midway quarter
 सू᳓र्यमृत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓गेनान्प्रतिसरे᳓ण हन्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/07_ya_upariShTAjjuhvati.md">
-<details open><summary><h6>०७ य उपरिष्टाज्जुह्वति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/07_ya_upariShTAjjuhvati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -701,8 +701,8 @@ The sacrificers from above assail us, O Jatavedas, from the lofty quarter. For w
 ब्र᳓ह्मर्त्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓गेनान्प्रतिसरे᳓ण हन्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/08_ye_dishAmantardeshebhyo.md">
-<details open><summary><h6>०८ ये दिशामन्तर्देशेभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/08_ye_dishAmantardeshebhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

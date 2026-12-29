@@ -2,8 +2,8 @@
 title = "०८१ गर्भाधानम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/_index.md">
-<details open><summary><h2>०८१ गर्भाधानम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 81. For successful pregnancy: with an amulet.
@@ -45,8 +45,8 @@ A charm to facilitate child-birth
 प्रजां᳓ ध᳓नं च गृह्णानः᳓ परिहस्तो᳓ अभूदय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/01_yantAsi_yachChase.md">
-<details open><summary><h6>०१ यन्तासि यच्छसे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/01_yantAsi_yachChase.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -158,8 +158,8 @@ Thou art a grasper, holding fast both hands: drivest fiends away. A holder both 
 म᳓र्यादे पुत्र᳓मा᳓ धेहि तं᳓ त्व᳓मा᳓ गमयागमे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/02_parihasta_vi.md">
-<details open><summary><h6>०२ परिहस्त वि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/02_parihasta_vi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -278,8 +278,8 @@ Prepare accordantly, O Ring, the mother for the infant's birth. On the right way
 त्व᳓ष्टा त᳓मस्या आ᳓ बध्नाद्य᳓था पुत्रं᳓ ज᳓नादि᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/03_yaM_parihastamabibharaditiH.md">
-<details open><summary><h6>०३ यं परिहस्तमबिभरदितिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/03_yaM_parihastamabibharaditiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

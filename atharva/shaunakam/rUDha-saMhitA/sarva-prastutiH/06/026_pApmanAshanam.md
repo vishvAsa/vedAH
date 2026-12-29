@@ -2,8 +2,8 @@
 title = "०२६ पाप्मनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/026_pApmanAshanam/_index.md">
-<details open><summary><h2>०२६ पाप्मनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/026_pApmanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 26. Against evil.
@@ -45,8 +45,8 @@ To Affliction
 आ᳓ मा भद्र᳓स्य लोके᳓ पाप्मन्धेह्य᳓विह्रुतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/026_pApmanAshanam/01_ava_mA.md">
-<details open><summary><h6>०१ अव मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/026_pApmanAshanam/01_ava_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -134,8 +134,8 @@ Let me go free, O Misery: do thou, the mighty, pity us. Set me uninjured in the 
 पथा᳓म᳓नु व्याव᳓र्तनेऽन्यं᳓ पाप्मा᳓नु पद्यताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/026_pApmanAshanam/02_yo_naH.md">
-<details open><summary><h6>०२ यो नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/026_pApmanAshanam/02_yo_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -224,8 +224,8 @@ From thee, from thee who fliest not from us, O Misery, we fly. Then at the turni
 यं᳓ द्वे᳓षाम त᳓मृच्छतु य᳓मु द्विष्म᳓स्त᳓मि᳓ज्जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/026_pApmanAshanam/03_anyatrAsmannyuchyatu_sahasrAxo.md">
-<details open><summary><h6>०३ अन्यत्रास्मन्न्युच्यतु सहस्राक्षो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/026_pApmanAshanam/03_anyatrAsmannyuchyatu_sahasrAxo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

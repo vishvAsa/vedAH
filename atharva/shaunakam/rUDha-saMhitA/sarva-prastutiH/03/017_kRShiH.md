@@ -2,8 +2,8 @@
 title = "०१७ कृषिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/_index.md">
-<details open><summary><h2>०१७ कृषिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 17. For successful agriculture.
@@ -41,8 +41,8 @@ A farmer's song and prayer to speed the plough
 धी᳓रा देवे᳓षु सुम्नयौ᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/101/04_sIrA_yunjanti.md">
-<details open><summary><h6>०१ सीरा युञ्जन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/101/04_sIrA_yunjanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवा ऋत्विजो वा
@@ -482,8 +482,8 @@ Die es verstehen, spannen die Stränge an und legen die Joche gesondert auf, die
 विरा᳓जः श्नु᳓ष्टिः स᳓भरा असन्नो ने᳓दीय इ᳓त्सृण्यः᳙ पक्व᳓मा᳓ यवन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/02_yunakta_sIrA.md">
-<details open><summary><h6>०२ युनक्त सीरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/02_yunakta_sIrA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -712,8 +712,8 @@ And by our song may there be hearing, full of yield for us; nearer indeed let th
 उ᳓दि᳓द्वपतु गा᳓म᳓विं प्रस्था᳓वद्रथवा᳓हनं पी᳓बरीं च प्रफर्व्य᳙म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/03_lAngalaM_pavIravatsushImam.md">
-<details open><summary><h6>०३ लाङ्गलं पवीरवत्सुशीमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/03_lAngalaM_pavIravatsushImam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -836,8 +836,8 @@ The keen-shared plough that bringeth bliss, furnished with traces and with stilt
 सा᳓ नः प᳓यस्वती दुहामु᳓त्तरामुत्तरां स᳓माम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/057/07_indraH_sItAM.md">
-<details open><summary><h6>०४ इन्द्रः सीताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/057/07_indraH_sItAM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सीता
@@ -1176,8 +1176,8 @@ Es möge Indra in die Furche hineingreifen, die Richtung gebe ihr Puschan; sie m
 शु᳓नासीरा हवि᳓षा तो᳓शमाना सुपिप्पला᳓ ओ᳓षधीः कर्तमस्मै᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/05_shunaM_suphAlA.md">
-<details open><summary><h6>०५ शुनं सुफाला ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/05_shunaM_suphAlA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1278,8 +1278,8 @@ Happily let the shares turn up the ploughland, the ploughers happily follow the 
 शुनं᳓ वरत्रा᳓ बध्यन्तां शुन᳓म᳓ष्ट्रामु᳓दिङ्गय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/057/04_shunaM_vAhAH.md">
-<details open><summary><h6>०६ शुनं वाहाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/057/04_shunaM_vAhAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - शुनः
@@ -1600,8 +1600,8 @@ Zum Gedeihn seien die Zugstiere, zum Gedcihn die Männer, zum Gedeihen pflüge d
 य᳓द्दिवि᳓ चक्र᳓थुः प᳓यस्ते᳓ने᳓मा᳓मु᳓प सिञ्चतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/07_shunAsIreha_sma.md">
-<details open><summary><h6>०७ शुनासीरेह स्म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/07_shunAsIreha_sma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1690,8 +1690,8 @@ Suna and Sira, welcome ye this laud, and with the milk that ye have made in heav
 य᳓था नः सुम᳓ना अ᳓सो य᳓था नः सुफला᳓ भु᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/08_sIte_vandAmahe.md">
-<details open><summary><h6>०८ सीते वन्दामहे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/08_sIte_vandAmahe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1778,8 +1778,8 @@ Auspicious Sita, come thou near: we venerate and worship thee. That thou mayst b
 सा᳓ नः सीते प᳓यसाभ्या᳓ववृत्स्वो᳓र्जस्वती घृत᳓वत्पि᳓न्वमाना ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/09_ghRtena_sItA.md">
-<details open><summary><h6>०९ घृतेन सीता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/09_ghRtena_sItA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

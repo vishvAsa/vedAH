@@ -2,8 +2,8 @@
 title = "०१६ अक्षिरोगभैषजम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/_index.md">
-<details open><summary><h2>०१६ अक्षिरोगभैषजम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 16. To various plants (?).
@@ -49,8 +49,8 @@ A medical charm
 आ᳓ ते करम्भ᳓मद्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/01_Abayo_anAbayo.md">
-<details open><summary><h6>०१ आबयो अनाबयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/01_Abayo_anAbayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -135,8 +135,8 @@ O Abayu, non-Abayu, dire is thy juice, O Abayu; we eat the gruel made of thee.
 स᳓ हिन त्व᳓मसि य᳓स्त्व᳓मात्मा᳓नमा᳓वयः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/02_vihahlo_nAma.md">
-<details open><summary><h6>०२ विहह्लो नाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/02_vihahlo_nAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -232,8 +232,8 @@ Vihalha is thy father's name, thy mother's is Madavati. Yea, verily thou art not
 बभ्रु᳓श्च बभ्रु᳓कर्णश्चा᳓पेहि नि᳓राल ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/03_tauvilike-velayAvAyamailaba_ailayIt.md">
-<details open><summary><h6>०३ तौविलिकेऽवेलयावायमैलब ऐलयीत् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/03_tauvilike-velayAvAyamailaba_ailayIt.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -326,8 +326,8 @@ Go thou to rest, Tauvilika! This noisy cry hath sunk to rest. Go hence, depart, 
 नीलागलसा᳓ला ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/04_alasAlAsi_pUrvA.md">
-<details open><summary><h6>०४ अलसालासि पूर्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/04_alasAlAsi_pUrvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

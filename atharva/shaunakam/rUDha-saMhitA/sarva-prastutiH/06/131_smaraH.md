@@ -2,8 +2,8 @@
 title = "१३१ स्मरः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/_index.md">
-<details open><summary><h2>१३१ स्मरः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 131. To win a man's love.
@@ -40,8 +40,8 @@ Translated: Weber, Ind. Stud. v. 244; Grill, 58, 175; Griffith, i. 318; Bloomfie
 दे᳓वाः प्र᳓ हिणुत स्मर᳓मसौ᳓ मा᳓म᳓नु शोचतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/01_ni_shIrShato.md">
-<details open><summary><h6>०१ नि शीर्षतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/01_ni_shIrShato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -127,8 +127,8 @@ Down upon thee, from head to foot, I draw the pangs of long- ing love. Send fort
 दे᳓वाः प्र᳓ हिणुत स्मर᳓मसौ᳓ मा᳓म᳓नु शोचतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/02_anumate-nvidaM_manyasvAkUte.md">
-<details open><summary><h6>०२ अनुमतेऽन्विदं मन्यस्वाकूते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/02_anumate-nvidaM_manyasvAkUte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -218,8 +218,8 @@ Assent to this, O Heavenly Grace! Celestial Purpose, guide it well! Send forth t
 त᳓तस्त्वं᳓ पु᳓नरा᳓यसि पुत्रा᳓णां नो असः पिता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/03_yaddhAvasi_triyojanam.md">
-<details open><summary><h6>०३ यद्धावसि त्रियोजनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/03_yaddhAvasi_triyojanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

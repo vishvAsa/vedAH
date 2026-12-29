@@ -2,8 +2,8 @@
 title = "११६ ज्वरनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/116_jvaranAshanam/_index.md">
-<details open><summary><h2>११६ ज्वरनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/116_jvaranAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 116 (121). Against intermittent fever.
@@ -40,8 +40,8 @@ Translated: Grohmann, Ind. Stud. ix. 386, 414; Zimmer, p. 381; Henry, 45, 124; G
 न᳓मः शीता᳓य पूर्वकामकृ᳓त्वने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/116_jvaranAshanam/01_namo_rUrAya.md">
-<details open><summary><h6>०१ नमो रूराय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/116_jvaranAshanam/01_namo_rUrAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -128,8 +128,8 @@ Homage to him the burning one, shaker, exciter, violent! Homage to him the cold 
 यो᳓ अन्येद्यु᳓रुभयद्यु᳓रभ्ये᳓तीमं᳓ मण्डू᳓कमभ्ये᳙त्वव्रतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/116_jvaranAshanam/02_yo_anyedyurubhayadyurabhyetImam.md">
-<details open><summary><h6>०२ यो अन्येद्युरुभयद्युरभ्येतीमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/116_jvaranAshanam/02_yo_anyedyurubhayadyurabhyetImam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

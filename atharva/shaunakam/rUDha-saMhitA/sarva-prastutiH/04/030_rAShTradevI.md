@@ -2,8 +2,8 @@
 title = "०३० राष्ट्रदेवी"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/030_rAShTradevI/_index.md">
-<details open><summary><h2>०३० राष्ट्रदेवी ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/030_rAShTradevI/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 30. Self-laudation of Speech (?).
@@ -48,8 +48,8 @@ A glorification of vak or speech
 अह᳓म् इन्द्राग्नी᳓ अह᳓म् अश्वि᳓नोभा᳓ ॥ १॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/01_ahaM_rudrebhirvasubhishcharAmyahamAdityairuta.md">
-<details open><summary><h6>०१ अहं रुद्रेभिर्वसुभिश्चराम्यहमादित्यैरुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/01_ahaM_rudrebhirvasubhishcharAmyahamAdityairuta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -429,8 +429,8 @@ Ich wandre mit den Rudra's mit den Vasu's mit den Aditja's und mit allen Götter
 भू᳓रिस्थात्रां भू᳓र्य् आ-वेश᳓यन्तीम् ॥ ३॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/03_ahaM_rAShTrI.md">
-<details open><summary><h6>०२ अहं राष्ट्री ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/03_ahaM_rAShTrI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -795,8 +795,8 @@ Ich bin die Fürstin, Sammlerin der Güter, zuerst hab' ich erkannt die heil'gen
 तं᳓ ब्रह्मा᳓णं त᳓म् ऋ᳓षिं तं᳓ सुमेधा᳓म् ॥ ५॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/05_ahameva_svayamidaM.md">
-<details open><summary><h6>०३ अहमेव स्वयमिदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/05_ahameva_svayamidaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -1230,8 +1230,8 @@ Ich bin es, die ich selber das verkünde, was angenehm bei Göttern ist und Mens
 **श्रुधि᳓** श्रुत श्रद्धिवं᳓ ते **वदामि** ॥ ४॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/04_mayA_so.md">
-<details open><summary><h6>०४ मया सोऽन्नमत्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/04_mayA_so.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -1660,8 +1660,8 @@ Ich bin's, durch die man Speise isst und athmet, durch die man sieht und das ges
 अहं᳓ द्या᳓वा-पृथिवी᳓ **आ᳓विवेश** ॥ ६॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/06_ahaM_rudrAya.md">
-<details open><summary><h6>०५ अहं रुद्राय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/06_ahaM_rudrAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -2038,8 +2038,8 @@ Ich bin es, die des Rudra Bogen spannet, damit sein Pfeil den Gottesleugner tref
 +++(सुप्राव्ये - चतुर्थ्येकवचने यणि ‘उदात्तस्वरितयोर्यणः स्वरितोऽनुदात्तस्य' इति सुपः स्वरितत्वम्।)+++
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/02_ahaM_somamAhanasaM.md">
-<details open><summary><h6>०६ अहं सोममाहनसम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/02_ahaM_somamAhanasaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -2398,8 +2398,8 @@ Den Soma pfleg' ich, der von Säften strotzet, den Tvaschtar ich, den Puschan un
 ऽता᳓मूं᳓ द्यां᳓ वर्ष्म᳓णा+++(=vertex)+++**+उ᳓पस्पृशामि** ॥ ७॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/07_ahaM_suve.md">
-<details open><summary><h6>०७ अहं सुवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/07_ahaM_suve.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -2818,8 +2818,8 @@ Ich zeug' des Weltalls Vater in der Höhe, mein Sitz ist in den Wassern, in dem 
 +एता᳓वती महिना᳓ **स᳓म्बभूव** ॥ ८॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/08_ahameva_vAta.md">
-<details open><summary><h6>०८ अहमेव वातइव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/08_ahameva_vAta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी

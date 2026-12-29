@@ -2,8 +2,8 @@
 title = "०२१ छन्दांसि"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/021_ChandAMsi/_index.md">
-<details open><summary><h2>०२१ छन्दांसि ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/021_ChandAMsi/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 21. The meters.
@@ -44,8 +44,8 @@ A single line giving the names of the chief Vedic metres
 गायत्र्यु᳙ष्णि᳓गनुष्टु᳓ब्बृहती᳓ पङ्क्ति᳓स्त्रिष्टु᳓ब्ज᳓गत्यै ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/021_ChandAMsi/01_gAyatryuShNiganuShTubbRhatI.md">
-<details open><summary><h6>०१ गायत्र्युष्णिगनुष्टुब्बृहती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/021_ChandAMsi/01_gAyatryuShNiganuShTubbRhatI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

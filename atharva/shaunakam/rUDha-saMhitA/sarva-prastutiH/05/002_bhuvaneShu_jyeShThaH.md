@@ -2,8 +2,8 @@
 title = "००२ भुवनेषु ज्येष्ठः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/_index.md">
-<details open><summary><h2>००२ भुवनेषु ज्येष्ठः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. Mystic.
@@ -45,8 +45,8 @@ A glorification of Indra
 सद्यो᳓ जज्ञानो᳓ नि᳓ रिणाति श᳓त्रून᳓नु य᳓देनं म᳓दन्ति वि᳓श्व ऊ᳓माः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/01_tadidAsa_bhuvaneShu.md">
-<details open><summary><h6>०१ तदिदास भुवनेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/01_tadidAsa_bhuvaneShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ In all the worlds That was the best and highest whence sprang the Mighty One of 
 अ᳓व्यनच्च व्यन᳓च्च स᳓स्नि सं᳓ ते नवन्त प्र᳓भृता म᳓देषु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/02_vAvRdhAnaH_shavasA.md">
-<details open><summary><h6>०२ वावृधानः शवसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/02_vAvRdhAnaH_shavasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -518,8 +518,8 @@ An Macht erstarkend als der vielgewalt'ge, versetzt den Dämon er als Feind, in 
 स्वादोः᳓ स्वा᳓दीयः स्वादु᳓ना सृजा स᳓मदः᳓ सु᳓ म᳓धु म᳓धुनाभि᳓ योधीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/03_tve_kratumapi.md">
-<details open><summary><h6>०३ त्वे क्रतुमपि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/03_tve_kratumapi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1020,8 +1020,8 @@ Sie alle wecken in dir Geisteskräfte, wenn zweimal oder dreimal sie dir beisteh
 ओ᳓जीयः शुष्मिन्त्स्थिर᳓मा᳓ तनुष्व मा᳓ त्वा दभन्दुरे᳓वासः कशो᳓काः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/04_yadi_chinnu.md">
-<details open><summary><h6>०४ यदि चिन्नु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/04_yadi_chinnu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1113,8 +1113,8 @@ If verily in every war the sages joy and exult in thee who win- nest treasures, 
 चोद᳓यामि त आ᳓युधा व᳓चोभिः सं᳓ ते शिशामि ब्र᳓ह्मणा व᳓यांसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/05_tvayA_vayaM.md">
-<details open><summary><h6>०५ त्वया वयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/05_tvayA_vayaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1493,8 +1493,8 @@ Auf dich vertraun wir freudig in den Schlachten, erblickend vieles was des Kampf
 आ᳓ स्थापयत मात᳓रं जिगत्नु᳓म᳓त इन्वत क᳓र्वराणि भू᳓रि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/06_ni_taddadhiShe-vare.md">
-<details open><summary><h6>०६ नि तद्दधिषेऽवरे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/06_ni_taddadhiShe-vare.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1586,8 +1586,8 @@ Thou in that house, the highest or the lowest, which thy protec- tion guards, be
 आ᳓ दर्शति श᳓वसा भू᳓र्योजाः प्र᳓ सक्षति प्रतिमा᳓नं पृथिव्याः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/07_stuShva_varShmanpuruvartmAnam.md">
-<details open><summary><h6>०७ स्तुष्व वर्ष्मन्पुरुवर्त्मानम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/07_stuShva_varShmanpuruvartmAnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1679,8 +1679,8 @@ Praise in the height Him who hath many pathways, courageous, strongest, Aptya of
 महो᳓ गोत्र᳓स्य क्षयति स्वरा᳓जा तु᳓रश्चिद्वि᳓श्वमर्णवत्त᳓पस्वान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/08_imA_brahma.md">
-<details open><summary><h6>०८ इमा ब्रह्म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/08_imA_brahma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1772,8 +1772,8 @@ Brihaddiva, the foremost of light-winners, hath made these holy prayers, this st
 स्व᳓सारौ मातरि᳓भ्वरी अरिप्रे᳓ हिन्व᳓न्ति चैने श᳓वसा वर्ध᳓यन्ति च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/09_evA_mahAnbRhaddivo.md">
-<details open><summary><h6>०९ एवा महान्बृहद्दिवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/09_evA_mahAnbRhaddivo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः

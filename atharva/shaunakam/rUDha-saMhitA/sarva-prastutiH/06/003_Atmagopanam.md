@@ -2,8 +2,8 @@
 title = "००३ आत्मगोपनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/_index.md">
-<details open><summary><h2>००३ आत्मगोपनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 3. To various divinities: for protection.
@@ -45,8 +45,8 @@ A prayer to various deities for protection and prosperity
 अ᳓पां नपात्सिन्धवः सप्त᳓ पातन पा᳓तु नो वि᳓ष्णुरुत᳓ द्यौः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/01_pAtaM_na.md">
-<details open><summary><h6>०१ पातं न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/01_pAtaM_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -162,8 +162,8 @@ Guard us the Maruts! Guard us well, O Indra, Piishan, Aditi. Guard us, O Waters'
 पा᳓तु नो देवी᳓ सुभ᳓गा स᳓रस्वती पा᳓त्वग्निः᳓ शिवा᳓ ये᳓ अस्य पाय᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/02_pAtAM_no.md">
-<details open><summary><h6>०२ पातां नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/02_pAtAM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -299,8 +299,8 @@ May Heaven and Earth take care of us for victory, may Pressing- Stone and Soma s
 अ᳓पां नपाद᳓भिह्रुती ग᳓यस्य चिद्दे᳓व त्वष्टर्वर्ध᳓य सर्व᳓तातये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/03_pAtAM_no.md">
-<details open><summary><h6>०३ पातां नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/03_pAtAM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०१९ पावमानम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/_index.md">
-<details open><summary><h2>०१९ पावमानम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 19. For ceremonial purification.
@@ -45,8 +45,8 @@ A prayer for purification
 पुन᳓न्तु वि᳓श्वा भूता᳓नि प᳓वमानः पुनातु मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/01_punantu_mA.md">
-<details open><summary><h6>०१ पुनन्तु मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/01_punantu_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -137,8 +137,8 @@ Let the Gods purify me, let men purify me with a prayer. Cleanse me all creature
 अ᳓थो अरिष्ट᳓तातये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/02_pavamAnaH_punAtu.md">
-<details open><summary><h6>०२ पवमानः पुनातु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/02_pavamAnaH_punAtu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -218,8 +218,8 @@ May Pavamana make me pure for wisdom and for power and life, and unassailed secu
 अस्मा᳓न्पुनीहि च᳓क्षसे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/03_ubhAbhyAM_deva.md">
-<details open><summary><h6>०३ उभाभ्यां देव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/03_ubhAbhyAM_deva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

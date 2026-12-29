@@ -2,8 +2,8 @@
 title = "०११ संपत्कर्म"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/_index.md">
-<details open><summary><h2>०११ संपत्कर्म ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 11. ⌊Dialogue between⌋ Varuṇa and Atharvan.
@@ -41,8 +41,8 @@ A dialogue between Atharvan and Varuna
 पृ᳓श्निं वरुण द᳓क्षिणां ददावा᳓न्पु᳓नर्मघ त्वं᳓ म᳓नसाचिकित्सीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/01_kathaM_mahe.md">
-<details open><summary><h6>०१ कथं महे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/01_kathaM_mahe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -171,8 +171,8 @@ How, terrible in might, hast thou here spoken to the great God, how to the gold-
 के᳓न नु᳓ त्व᳓मथर्वन्का᳓व्येन के᳓न जाते᳓नासि जात᳓वेदाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/02_na_kAmena.md">
-<details open><summary><h6>०२ न कामेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/02_na_kAmena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -304,8 +304,8 @@ Not through desire do I revoke my present: I bring this brind- led cow to contem
 न᳓ मे दासो᳓ ना᳓र्यो महित्वा᳓ व्रतं᳓ मीमाय य᳓दहं᳓ धरिष्ये᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/03_satyamahaM_gabhIraH.md">
-<details open><summary><h6>०३ सत्यमहं गभीरः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/03_satyamahaM_gabhIraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -434,8 +434,8 @@ Truly I am profound in wisdom, truly I know by nature all existing creatures. No
 त्वं᳓ ता᳓ वि᳓श्वा भु᳓वनानि वेत्थ स᳓ चिन्नु᳓ त्व᳓ज्ज᳓नो मायी᳓ बिभाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/04_na_tvadanyaH.md">
-<details open><summary><h6>०४ न त्वदन्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/04_na_tvadanyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -564,8 +564,8 @@ None, self-dependent Varuna! existeth wiser than thou or sager by his wisdom. Th
 किं᳓ र᳓जस एना᳓ परो᳓ अन्य᳓दस्त्येना᳓ किं᳓ प᳓रेणा᳓वरममुर ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/05_tvaM_hyanga.md">
-<details open><summary><h6>०५ त्वं ह्यङ्ग ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/05_tvaM_hyanga.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -665,8 +665,8 @@ O self-dependent Varuna, wise director, thou knowest verily all generations. Wha
 त᳓त्ते विद्वा᳓न्वरुण प्र᳓ ब्रवीम्यधो᳓वचसः पण᳓यो भवन्तु नीचै᳓र्दासा᳓ उ᳓प सर्पन्तु भू᳓मिम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/06_ekaM_rajasa.md">
-<details open><summary><h6>०६ एकं रजस ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/06_ekaM_rajasa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -785,8 +785,8 @@ One thing there is beyond this air, and something beyond that one, most hard to 
 मो᳓ षु᳓ पणीँ᳓रभ्ये᳙ता᳓वतो भून्मा᳓ त्वा वोचन्नराध᳓सं ज᳓नासः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/07_tvaM_hyanga.md">
-<details open><summary><h6>०७ त्वं ह्यङ्ग ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/07_tvaM_hyanga.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -910,8 +910,8 @@ Many reproaches, Varuna, dost thou utter against the misers. who revoke their pr
 स्तोत्रं᳓ मे वि᳓श्वमा᳓ याहि श᳓चीभिरन्त᳓र्वि᳓श्वासु मा᳓नुषीषु दिक्षु᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/08_mA_mA.md">
-<details open><summary><h6>०८ मा मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/08_mA_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1004,8 +1004,8 @@ Let not men call me an illiberal giver. I give thee back the brindled cow, O sin
 देहि᳓ नु᳓ मे य᳓न्मे अ᳓दत्तो अ᳓सि यु᳓ज्यो मे सप्त᳓पदः स᳓खासि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/09_A_te.md">
-<details open><summary><h6>०९ आ ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/09_A_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1103,8 +1103,8 @@ Let hymns of praise ascend to thee, uplifted in every place of human habitation.
 द᳓दामि त᳓द्य᳓त्ते अ᳓दत्तो अ᳓स्मि यु᳓ज्यस्ते सप्त᳓पदः स᳓खास्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/10_samA_nau.md">
-<details open><summary><h6>१० समा नौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/10_samA_nau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1216,8 +1216,8 @@ One origin, Varuna! one bond unites us I know the nature of that common kinship.
 त᳓स्मा उ रा᳓धः कृणुहि सुप्रशस्तं᳓ स᳓खा नो असि परमं᳓ च ब᳓न्धुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/11_devo_devAya.md">
-<details open><summary><h6>११ देवो देवाय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/11_devo_devAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

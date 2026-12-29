@@ -2,8 +2,8 @@
 title = "००७ अरातिनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/_index.md">
-<details open><summary><h2>००७ अरातिनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7. Against niggardliness and its effects.
@@ -45,8 +45,8 @@ A charm to deprecate Arati or Malignity
 न᳓मो वीर्त्सा᳓या अ᳓समृद्धये न᳓मो अस्त्व᳓रातये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/01_A_no.md">
-<details open><summary><h6>०१ आ नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/01_A_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -135,8 +135,8 @@ Bring thou to us, bar not the way, Arati! Stay not the guerdon that is being bro
 न᳓मस्ते त᳓स्मै कृण्मो मा᳓ वनिं᳓ व्यथयीर्म᳓म ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/02_yamarAte_purodhatse.md">
-<details open><summary><h6>०२ यमराते पुरोधत्से ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/02_yamarAte_purodhatse.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -219,8 +219,8 @@ The man whom thou preferrest, O Arati, he who prates to us-- This man of thine, 
 अ᳓रातिमनुप्रे᳓मो वयं᳓ न᳓मो अस्त्व᳓रातये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/03_pra_No.md">
-<details open><summary><h6>०३ प्र णो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/03_pra_No.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -333,8 +333,8 @@ May our desire which Gods have roused fulfil itself by day and night. We seek to
 वा᳓चं जुष्टां᳓ म᳓धुमतीमवादिषं देवा᳓नां देव᳓हूतिषु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/04_sarasvatImanumatiM_bhagam.md">
-<details open><summary><h6>०४ सरस्वतीमनुमतिं भगम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/04_sarasvatImanumatiM_bhagam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -413,8 +413,8 @@ We, suppliant, call on Bhaga, on Sarasvati, Anumati, Pleasant words have I spoke
 श्रद्धा᳓ त᳓मद्य᳓ विन्दतु दत्ता᳓ सो᳓मेन बभ्रु᳓णा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/05_yaM_yAchAmyaham.md">
-<details open><summary><h6>०५ यं याचाम्यहम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/05_yaM_yAchAmyaham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -497,8 +497,8 @@ The portion that I crave with speech intelligent and full of power, May faith, p
 स᳓र्वे नो अद्य᳓ दि᳓त्सन्तो᳓ऽरातिं प्र᳓ति हर्यत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/06_mA_vanim.md">
-<details open><summary><h6>०६ मा वनिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/06_mA_vanim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -628,8 +628,8 @@ Do not thou make our words or wishes fruitless. Let the twain Indra Agni, bring 
 वे᳓द त्वाहं᳓ निमी᳓वन्तीं नितुद᳓न्तीमराते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/07_paro-pehyasamRddhe_vi.md">
-<details open><summary><h6>०७ परोऽपेह्यसमृद्धे वि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/07_paro-pehyasamRddhe_vi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -712,8 +712,8 @@ Misfortune! go thou far away: we turn thy harmful dart aside. I know thee well, 
 अ᳓राते चित्तं᳓ वी᳓र्त्सन्त्या᳓कूतिं पु᳓रुषस्य च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/08_uta_nagnA.md">
-<details open><summary><h6>०८ उत नग्ना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/08_uta_nagnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -798,8 +798,8 @@ Oft, coming as a naked girl thou hauntest people in their sleep, Baffling the th
 त᳓स्यै हिरण्यकेश्यै᳓ नि᳓रृत्या अकरं न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/09_yA_mahatI.md">
-<details open><summary><h6>०९ या महती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/09_yA_mahatI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -878,8 +878,8 @@ To her the mighty vast in size, who penetrates all points of space, To her mine 
 त᳓स्यै हि᳓रण्यद्रापये᳓ऽरात्या अकरं न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/10_hiraNyavarNA_subhagA.md">
-<details open><summary><h6>१० हिरण्यवर्णा सुभगा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/10_hiraNyavarNA_subhagA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

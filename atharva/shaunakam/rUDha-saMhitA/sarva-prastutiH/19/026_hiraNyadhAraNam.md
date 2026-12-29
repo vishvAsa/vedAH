@@ -2,8 +2,8 @@
 title = "०२६ हिरण्यधारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/_index.md">
-<details open><summary><h2>०२६ हिरण्यधारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 26. For long life etc.: with something golden.
@@ -45,8 +45,8 @@ A hymn accompanying investiture with an amulet of gold
 य᳓ एनद्वे᳓द स᳓ इ᳓देनमर्हति जरा᳓मृत्युर्भवति यो᳓ बिभ᳓र्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/01_agneH_prajAtam.md">
-<details open><summary><h6>०१ अग्नेः प्रजातम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/01_agneH_prajAtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -180,8 +180,8 @@ Gold that was born from Fire is immortal hath been deposited with mortal creatur
 त᳓त्त्वा चन्द्रं᳓ व᳓र्चसा सं᳓ सृजत्या᳓युष्मान्भवति यो᳓ बिभ᳓र्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/02_yaddhiraNyaM_sUryeNa.md">
-<details open><summary><h6>०२ यद्धिरण्यं सूर्येण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/02_yaddhiraNyaM_sUryeNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -308,8 +308,8 @@ The men of ancient time with children round them longed for this Gold, bright wi
 य᳓था हिरण्यते᳓जसा विभा᳓सासि ज᳓नाँ अ᳓नु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/03_AyuShe_tvA.md">
-<details open><summary><h6>०३ आयुषे त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/03_AyuShe_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -411,8 +411,8 @@ Long life and splendour let it bring energy and strength to thee. That thou mays
 इ᳓न्द्रो य᳓द्वृत्रहा᳓ वे᳓द त᳓त्त आयुष्यं᳙ भुवत्त᳓त्ते वर्चस्यं᳙ भुवत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/04_yadveda_rAjA.md">
-<details open><summary><h6>०४ यद्वेद राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/04_yadveda_rAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०४७ दीर्घायुः प्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/_index.md">
-<details open><summary><h2>०४७ दीर्घायुः प्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 47. For blessings: at the three daily libations.
@@ -45,8 +45,8 @@ To accompany the three daily libations
 स᳓ नः पावको᳓ द्र᳓विणे दधात्वा᳓युष्मन्तः सह᳓भक्षाः स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/01_agniH_prAtaHsavane.md">
-<details open><summary><h6>०१ अग्निः प्रातःसवने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/01_agniH_prAtaHsavane.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -272,8 +272,8 @@ May we that share the draught be long-lived.
 आ᳓युष्मन्तः प्रिय᳓मेषां व᳓दन्तो वयं᳓ देवा᳓नां सुमतौ᳓ स्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/02_vishve_devA.md">
-<details open><summary><h6>०२ विश्वे देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/02_vishve_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -386,8 +386,8 @@ May we enjoy the favour of the gods.
 ते᳓ सौधन्वनाः᳓ स्व᳙रानशानाः᳓ स्वि᳙ष्टिं नो अभि᳓ व᳓स्यो नयन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/03_idaM_tRtIyam.md">
-<details open><summary><h6>०३ इदं तृतीयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/03_idaM_tRtIyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

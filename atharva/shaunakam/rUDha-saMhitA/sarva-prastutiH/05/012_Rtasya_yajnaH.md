@@ -2,8 +2,8 @@
 title = "०१२ ऋतस्य यज्ञः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/012_Rtasya_yajnaH/_index.md">
-<details open><summary><h2>०१२ ऋतस्य यज्ञः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/012_Rtasya_yajnaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 12. Āprī-hymn: to various divinities.
@@ -41,8 +41,8 @@ An Apri or propitiatory hymn
 आ᳓ च व᳓ह मित्रमहश्चिकित्वा᳓न्त्वं᳓ दूतः᳓ कवि᳓रसि प्र᳓चेताः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/01_samiddho_adya.md">
-<details open><summary><h6>०१ समिद्धो अद्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/01_samiddho_adya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इध्मः समिद्धोग्निर्वा
@@ -617,8 +617,8 @@ Entflammt als Gott im Haus des Menschen heute, o Wesenkenner, opferst du den Gö
 म᳓न्मानि धीभि᳓रुत᳓ यज्ञ᳓मृन्ध᳓न्देवत्रा᳓ च कृणुह्यध्वरं᳓ नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/02_tanUnapAtpatha_Rtasya.md">
-<details open><summary><h6>०२ तनूनपात्पथ ऋतस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/02_tanUnapAtpatha_Rtasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - तनूनपात्
@@ -1193,8 +1193,8 @@ Sohn deiner selbst, des Rechts betretne Pfade mach hold, schönzung'ger, sie mit
 त्वं᳓ देवा᳓नामसि यह्व हो᳓ता स᳓ एनान्यक्षीषितो᳓ य᳓जीयान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/03_AjuhvAna_IDyo.md">
-<details open><summary><h6>०३ आजुह्वान ईड्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/03_AjuhvAna_IDyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इळः
@@ -1739,8 +1739,8 @@ Verehrungswerth und flehenswerth, o Agni, komm her vereint den Göttern, du geru
 व्यु᳙ प्रथते वितरं᳓ व᳓रीयो देवे᳓भ्यो अ᳓दितये स्योन᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/04_prAchInaM_barhiH.md">
-<details open><summary><h6>०४ प्राचीनं बर्हिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/04_prAchInaM_barhiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - बर्हिः
@@ -2311,8 +2311,8 @@ Man streut den Grassitz nach der Erde Osten an diesem Morgen bei des Tages Anbru
 दे᳓वीर्द्वारो बृहती᳓र्विश्वमिन्वा देवे᳓भ्यो भवत सुप्रायणाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/05_vyachasvatIrurviyA_vi.md">
-<details open><summary><h6>०५ व्यचस्वतीरुर्विया वि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/05_vyachasvatIrurviyA_vi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - देवीर्द्वारः
@@ -2860,8 +2860,8 @@ Die Götterthore mögen weit sich öffnen, so wie geschmückte Frauen ihren Gatt
 दिव्ये᳓ यो᳓षणे बृहती᳓ सुरुक्मे᳓ अ᳓धि श्रि᳓यं शुक्रपि᳓शं द᳓धाने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/06_A_suShvayantI.md">
-<details open><summary><h6>०६ आ सुष्वयन्ती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/06_A_suShvayantI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उषासानक्ता
@@ -3395,8 +3395,8 @@ Die eng verbundnen hehren Nacht und Morgen, sie mögen eilend auf den Platz sich
 प्रचोद᳓यन्ता विद᳓थेषु कारू᳓ प्राची᳓नं ज्यो᳓तिः प्रदि᳓शा दिश᳓न्ता ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/07_daivyA_hotArA.md">
-<details open><summary><h6>०७ दैव्या होतारा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/07_daivyA_hotArA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - दैव्यौ होतारौ प्रचेतसौ
@@ -3900,8 +3900,8 @@ Die Götterpriester, welche herrlich singend, zuerst in Stand des Menschen, Opfe
 तिस्रो᳓ देवी᳓र्बर्हि᳓रे᳓दं᳓ स्योनं᳓ स᳓रस्वतीः स्व᳓पसः सदन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/012_Rtasya_yajnaH/08_A_no.md">
-<details open><summary><h6>०८ आ नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/012_Rtasya_yajnaH/08_A_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4188,8 +4188,8 @@ let the three goddesses, Sarasvatī, of good works, sit upon this comfortable sa
 त᳓मद्य᳓ होतरिषितो᳓ य᳓जीयान्देवं᳓ त्व᳓ष्टारमिह᳓ यक्षि विद्वा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/09_ya_ime.md">
-<details open><summary><h6>०९ य इमे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/09_ya_ime.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - त्वष्टा
@@ -4758,8 +4758,8 @@ Der Erd' und Himmel, diese beiden Mütter und alle Wesen schön mit Farben schm�
 व᳓नस्प᳓तिः शमिता᳓ देवो᳓ अग्निः᳓ स्व᳓दन्तु हव्यं᳓ म᳓धुना घृते᳓न ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/10_upAvasRja_tmanyA.md">
-<details open><summary><h6>१० उपावसृज त्मन्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/10_upAvasRja_tmanyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वनस्पतिः
@@ -5299,8 +5299,8 @@ Nach deiner Art ergiess die Opfertränke der Ordnung nach der Götter Stätte sa
 अस्य᳓ हो᳓तुः प्रशि᳓ष्यृत᳓स्य वाचि᳓ स्वा᳓हाकृतं हवि᳓रदन्तु देवाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/11_sadyo_jAto.md">
-<details open><summary><h6>११ सद्यो जातो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/11_sadyo_jAto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - स्वाहाकृतयः

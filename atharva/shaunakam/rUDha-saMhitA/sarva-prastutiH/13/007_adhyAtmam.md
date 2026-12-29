@@ -2,8 +2,8 @@
 title = "००७ अध्यात्मम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/_index.md">
-<details open><summary><h2>००७ अध्यात्मम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7. Extolling the sun.
@@ -29,8 +29,8 @@ title = "००७ अध्यात्मम्"
 स᳓ वा᳓ अ᳓ह्नोऽजायत त᳓स्माद᳓हरजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/01_sa_vA.md">
-<details open><summary><h6>०१ स वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/01_sa_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -105,8 +105,8 @@ syllables.
 स᳓ वै᳓ रा᳓त्र्या अजायत त᳓स्माद्रा᳓त्रिरजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/02_sa_vai.md">
-<details open><summary><h6>०२ स वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/02_sa_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -178,8 +178,8 @@ syllables.
 स᳓ वा᳓ अन्त᳓रिक्षादजायत त᳓स्मादन्त᳓रिक्षमजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/03_sa_vA.md">
-<details open><summary><h6>०३ स वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/03_sa_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -254,8 +254,8 @@ make a *gāyatrī*.
 स᳓ वै᳓ वायो᳓रजायत त᳓स्माद्वायु᳓रजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/04_sa_vai.md">
-<details open><summary><h6>०४ स वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/04_sa_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -327,8 +327,8 @@ make a *gāyatrī*.
 स᳓ वै᳓ दिवो᳙जायत त᳓स्माद्द्यौ᳓र᳓धि अजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/05_sa_vai.md">
-<details open><summary><h6>०५ स वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/05_sa_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -402,8 +402,8 @@ Here again the Anukr. requires us to read *divò ‘j-*.
 स᳓ वै᳓ दिग्भ्यो᳙जायत त᳓स्माद्दि᳓शो᳙जायन्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/06_sa_vai.md">
-<details open><summary><h6>०६ स वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/06_sa_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -476,8 +476,8 @@ Here we are to make both elisions, in **a** and **b**.
 स᳓ वै᳓ भू᳓मेरजायत त᳓स्माद्भू᳓मिरजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/07_sa_vai.md">
-<details open><summary><h6>०७ स वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/07_sa_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -550,8 +550,8 @@ Nearly all our mss. (all save Bp.D.R.) accent *bhūmés* and *bhūmís*.
 स᳓ वा᳓ अग्ने᳓रजायत त᳓स्मादग्नि᳓रजायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/08_sa_vA.md">
-<details open><summary><h6>०८ स वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/08_sa_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -623,8 +623,8 @@ Nearly all our mss. (all save Bp.D.R.) accent *bhūmés* and *bhūmís*.
 स᳓ वा᳓ अद्भ्यो᳙जायत त᳓स्मादा᳓पोऽजायन्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/09_sa_vA.md">
-<details open><summary><h6>०९ स वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/09_sa_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -700,8 +700,8 @@ emended to *-uṣṇihāu*).
 स᳓ वा᳓ ऋग्भ्यो᳙जायत त᳓स्मादृ᳓चोऽजायन्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/10_sa_vA.md">
-<details open><summary><h6>१० स वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/10_sa_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -775,8 +775,8 @@ As to the meter, see the note to the preceding verse.
 स᳓ वै᳓ यज्ञा᳓दजायत त᳓स्माद्यज्ञो᳙जायत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/11_sa_vai.md">
-<details open><summary><h6>११ स वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/11_sa_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -849,8 +849,8 @@ The Anukr., as above, forces the elision *yajñò ‘j-*.
 स᳓ यज्ञ᳓स्त᳓स्य यज्ञः᳓ स᳓ यज्ञ᳓स्य शि᳓रस्कृत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/12_sa_yajnastasya.md">
-<details open><summary><h6>१२ स यज्ञस्तस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/12_sa_yajnastasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -924,8 +924,8 @@ of the sacrifice.
 स᳓ स्तनयति स᳓ वि᳓ द्योतते स᳓ उ अ᳓श्मानमस्यति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/13_sa_stanayati.md">
-<details open><summary><h6>१३ स स्तनयति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/13_sa_stanayati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1001,8 +1001,8 @@ Prāt. iii. 36.
 पापा᳓य वा भद्रा᳓य वा पु᳓रुषाया᳓सुराय वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/14_pApAya_vA.md">
-<details open><summary><h6>१४ पापाय वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/14_pApAya_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1076,8 +1076,8 @@ Asura.
 य᳓द्वा कृणो᳓ष्यो᳓षधीर्य᳓द्वा व᳓र्षसि भद्र᳓या य᳓द्वा जन्य᳓म᳓वीवृधः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/15_yadvA_kRNoShyoShadhIryadvA.md">
-<details open><summary><h6>१५ यद्वा कृणोष्योषधीर्यद्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/15_yadvA_kRNoShyoShadhIryadvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1161,8 +1161,8 @@ latter he also emends to *áv-*.⌋
 ता᳓वांस्ते मघवन्महिमो᳓पो ते तन्वः᳙ शत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/16_tAvAMste_maghavanmahimopo.md">
-<details open><summary><h6>१६ तावांस्ते मघवन्महिमोपो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/16_tAvAMste_maghavanmahimopo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1238,8 +1238,8 @@ required by the Anukr. ⌊It reads naturally as 9 + 8.⌋
 उ᳓पो ते ब᳓ध्वे ब᳓द्धानि य᳓दि वा᳓सि न्य᳙र्बुदम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/17_upo_te.md">
-<details open><summary><h6>१७ उपो ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/17_upo_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

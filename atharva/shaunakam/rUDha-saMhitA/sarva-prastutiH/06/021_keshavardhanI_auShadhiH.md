@@ -2,8 +2,8 @@
 title = "०२१ केशवर्धनी औषधिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/021_keshavardhanI_auShadhiH/_index.md">
-<details open><summary><h2>०२१ केशवर्धनी औषधिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/021_keshavardhanI_auShadhiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 21. To healing plants.
@@ -45,8 +45,8 @@ A charm to strengthen hair and promote its growth
 ता᳓साम᳓धि त्वचो᳓ अहं᳓ भेषजं᳓ स᳓मु जग्रभम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/021_keshavardhanI_auShadhiH/01_imA_yAstisraH.md">
-<details open><summary><h6>०१ इमा यास्तिस्रः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/021_keshavardhanI_auShadhiH/01_imA_yAstisraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -162,8 +162,8 @@ Of all the three terrestrial realms the ground is verily the best. I from the sk
 सो᳓मो भ᳓ग इव या᳓मेषु देवे᳓षु व᳓रुणो य᳓था ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/021_keshavardhanI_auShadhiH/02_shreShThamasi_bheShajAnAm.md">
-<details open><summary><h6>०२ श्रेष्ठमसि भेषजानाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/021_keshavardhanI_auShadhiH/02_shreShThamasi_bheShajAnAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -247,8 +247,8 @@ Thou art the best of medicines, most excellent of Plants art thou, As Soma 'mid 
 उत᳓ स्थ᳓ केशदृं᳓हणीर᳓थो ह केशव᳓र्धनीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/021_keshavardhanI_auShadhiH/03_revatIranAdhRShaH_siShAsavaH.md">
-<details open><summary><h6>०३ रेवतीरनाधृषः सिषासवः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/021_keshavardhanI_auShadhiH/03_revatIranAdhRShaH_siShAsavaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 रेव॑ती॒रना॑धृषः सिषा॒सवः॑ सिषासथ ।  

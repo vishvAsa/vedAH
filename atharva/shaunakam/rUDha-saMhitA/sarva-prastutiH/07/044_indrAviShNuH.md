@@ -2,8 +2,8 @@
 title = "०४४ इन्द्राविष्णुः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/044_indrAviShNuH/_index.md">
-<details open><summary><h2>०४४ इन्द्राविष्णुः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/044_indrAviShNuH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 44 (45). Extolling Indra and Vishṇu.
@@ -45,8 +45,8 @@ In praise of Indra and Vishnu
 इ᳓न्द्रश्च विष्णो य᳓द᳓पस्पृधेथां त्रेधा᳓ सह᳓स्रं वि᳓ त᳓दैरयेथाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/069/08_ubhA_jigyathurna.md">
-<details open><summary><h6>०१ उभा जिग्यथुर्न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/069/08_ubhA_jigyathurna.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्राविष्णू

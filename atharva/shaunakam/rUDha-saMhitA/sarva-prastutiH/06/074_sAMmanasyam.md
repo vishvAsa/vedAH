@@ -2,8 +2,8 @@
 title = "०७४ सांमनस्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/_index.md">
-<details open><summary><h2>०७४ सांमनस्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 74. For harmony.
@@ -46,8 +46,8 @@ A King's charm to secure the fidelity of his people
 सं᳓ वोऽयं᳓ ब्र᳓ह्मणस्प᳓तिर्भ᳓गः सं᳓ वो अजीगमत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/01_saM_vaH.md">
-<details open><summary><h6>०१ सं वः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/01_saM_vaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ Close gathered be your bodies: be your minds and vows in. unison! Here present B
 अ᳓थो भ᳓गस्य य᳓च्छ्रान्तं᳓ ते᳓न सं᳓ज्ञपयामि वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/02_sanjnapanaM_vo.md">
-<details open><summary><h6>०२ सञ्ज्ञपनं वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/02_sanjnapanaM_vo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -263,8 +263,8 @@ Let there be union of your minds, let there be union of your hearts: All that is
 एवा᳓ त्रिणामन्न᳓हृणीयमान इमा᳓ञ्ज᳓नान्त्सं᳓मनसस्कृधीह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/03_yathAdityA_vasubhiH.md">
-<details open><summary><h6>०३ यथादित्या वसुभिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/03_yathAdityA_vasubhiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

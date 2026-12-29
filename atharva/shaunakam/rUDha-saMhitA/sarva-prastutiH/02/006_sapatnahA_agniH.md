@@ -2,8 +2,8 @@
 title = "००६ सपत्नहाऽग्निः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/_index.md">
-<details open><summary><h2>००६ सपत्नहाऽग्निः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 6. Praise and prayer to Agni.
@@ -41,8 +41,8 @@ A prayer to Agni for protection
 सं᳓ दिव्ये᳓न दीदिहि रोचने᳓न वि᳓श्वा आ᳓ भाहि प्रदि᳓शश्च᳓तस्रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/01_samAstvAgna_Rtavo.md">
-<details open><summary><h6>०१ समास्त्वाग्न ऋतवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/01_samAstvAgna_Rtavo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -339,8 +339,8 @@ shine forth with divine radiance; illuminate all the four quarters.
 मा᳓ ते रिषन्नुपसत्ता᳓रो अग्ने ब्रह्मा᳓णस्ते यश᳓सः सन्तु मा᳓न्ये᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/02_saM_chedhyasvAgne.md">
-<details open><summary><h6>०२ सं चेध्यस्वाग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/02_saM_chedhyasvAgne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -663,8 +663,8 @@ and may not your attendant come to harm, O Agni; may your priests be glorious, n
 सपत्नहा᳓ग्ने अभिमातिजि᳓द्भव स्वे᳓ ग᳓ये जागृह्य᳓प्रयुछन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/03_tvAmagne_vRNate.md">
-<details open><summary><h6>०३ त्वामग्ने वृणते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/03_tvAmagne_vRNate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1009,8 +1009,8 @@ slaying rivals, O Agni, conquering plotters, watch heedfully in your own home.
 सजाता᳓नां मध्यमेष्ठा᳓ रा᳓ज्ञामग्ने विह᳓व्यो दीदिहीह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/04_xatreNAgne_svena.md">
-<details open><summary><h6>०४ क्षत्रेणाग्ने स्वेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/04_xatreNAgne_svena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1466,8 +1466,8 @@ O Agni, shine forth here to be invoked by kings.
 वि᳓श्वा ह्य᳙ग्ने दुरिता᳓ त᳓र त्व᳓म᳓थास्म᳓भ्यं सह᳓वीरं रयिं᳓ दाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/05_ati_niho.md">
-<details open><summary><h6>०५ अति निहो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/05_ati_niho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

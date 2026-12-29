@@ -2,8 +2,8 @@
 title = "१२६ दुन्दुभिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/126_dundubhiH/_index.md">
-<details open><summary><h2>१२६ दुन्दुभिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/126_dundubhiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 126. To the drum: for success against the foe.
@@ -40,8 +40,8 @@ Translated: by the RV. translators; and Griffith, 1.315—See also Bergaigne-Hen
 स᳓ दुन्दुभे सजू᳓रि᳓न्द्रेण देवै᳓र्दूरा᳓द्द᳓वीयो अ᳓प सेध श᳓त्रून् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/29_upa_shvAsaya.md">
-<details open><summary><h6>०१ उप श्वासय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/29_upa_shvAsaya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - दुन्दुभिः
@@ -658,8 +658,8 @@ Auf, schnaube an die Erde und den Himmel, dein nehme wahr ringsum die ausgedehnt
 अ᳓प सेध दुन्दुभे दुच्छु᳓नामित᳓ इ᳓न्द्रस्य मुष्टि᳓रसि वीड᳓यस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/30_A_krandaya.md">
-<details open><summary><h6>०२ आ क्रन्दय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/30_A_krandaya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - दुन्दुभिः
@@ -1250,8 +1250,8 @@ O dröhne Kraft uns zu, verleihe Stärke, Gefahren donnre fort, zurück sie stos
 स᳓म᳓श्वपर्णाः पतन्तु नो न᳓रोऽस्मा᳓कमिन्द्र रथि᳓नो जयन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/126_dundubhiH/03_prAmUM_jayAbhIme.md">
-<details open><summary><h6>०३ प्रामूं जयाभीमे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/126_dundubhiH/03_prAmUM_jayAbhIme.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

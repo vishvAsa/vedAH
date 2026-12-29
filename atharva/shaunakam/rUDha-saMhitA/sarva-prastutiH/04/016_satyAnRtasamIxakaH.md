@@ -2,8 +2,8 @@
 title = "०१६ सत्यानृतसमीक्षकः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/_index.md">
-<details open><summary><h2>०१६ सत्यानृतसमीक्षकः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 16. The power of the gods.
@@ -47,8 +47,8 @@ On the omnipresence and omniscience of Varuna
 य᳓स्ताय᳓न्म᳓न्यते च᳓रन्त्स᳓र्वं देवा᳓ इदं᳓ विदुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/01_bRhanneShAmadhiShThAtA_antikAdiva.md">
-<details open><summary><h6>०१ बृहन्नेषामधिष्ठाता अन्तिकादिव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/01_bRhanneShAmadhiShThAtA_antikAdiva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -146,8 +146,8 @@ The mighty Ruler of these worlds beholds as though from close at hand, The man w
 द्वौ᳓ संनिष᳓द्य य᳓न्मन्त्र᳓येते रा᳓जा त᳓द्वेद व᳓रुणस्तृती᳓यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/02_yastiShThati_charati.md">
-<details open><summary><h6>०२ यस्तिष्ठति चरति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/02_yastiShThati_charati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -252,8 +252,8 @@ If a man stands or walks or moves in secret, goes to his lying- down or his upri
 उतो᳓ समुद्रौ᳓ व᳓रुणस्य कुक्षी᳓ उता᳓स्मि᳓न्न᳓ल्प उदके᳓ नि᳓लीनः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/03_uteyaM_bhUmirvaruNasya.md">
-<details open><summary><h6>०३ उतेयं भूमिर्वरुणस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/03_uteyaM_bhUmirvaruNasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -346,8 +346,8 @@ This earth, too, is King Varuna's possession, and the high heaven whose ends are
 दिव᳓ स्प᳓शः प्र᳓ चरन्तीद᳓मस्य सहस्राक्षा᳓ अ᳓ति पश्यन्ति भू᳓मिम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/04_uta_yo.md">
-<details open><summary><h6>०४ उत यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/04_uta_yo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -441,8 +441,8 @@ If one should flee afar beyond the heaven, King Varuna would still be round abou
 सं᳓ख्याता अस्य निमि᳓षो ज᳓नानामक्षा᳓निव श्वघ्नी᳓ नि᳓ मिनोति ता᳓नि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/05_sarvaM_tadrAjA.md">
-<details open><summary><h6>०५ सर्वं तद्राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/05_sarvaM_tadrAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -542,8 +542,8 @@ All this the royal Varuna beholdeth, all between heaven and earth and all beyond
 छिन᳓न्तु स᳓र्वे अ᳓नृतं व᳓दन्तं यः᳓ सत्यवाद्य᳓ति तं᳓ सृजन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/06_ye_te.md">
-<details open><summary><h6>०६ ये ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/06_ye_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -676,8 +676,8 @@ Those fatal snares of thine which stand extended, threefold, O Varuna, seven by 
 आ᳓स्तां जाल्म᳓ उद᳓रं श्रंसयित्वा᳓ को᳓श इवाबन्धः᳓ परिकृत्य᳓मानः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/07_shatena_pAshairabhi.md">
-<details open><summary><h6>०७ शतेन पाशैरभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/07_shatena_pAshairabhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -780,8 +780,8 @@ Varuna, snare him with a hundred nooses! Man's watcher! let not him who lies esc
 यो᳓ दैवो᳓ व᳓रुणो य᳓श्च मा᳓नुषः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/08_yaH_samAmyo.md">
-<details open><summary><h6>०८ यः समाम्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/08_yaH_samAmyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -880,8 +880,8 @@ Varuna sends, and drives away, diseases: Varuna is both native and a stranger, V
 ता᳓नु ते स᳓र्वाननुसं᳓दिशामि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/09_taistvA_sarvairabhi.md">
-<details open><summary><h6>०९ तैस्त्वा सर्वैरभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/016_satyAnRtasamIxakaH/09_taistvA_sarvairabhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

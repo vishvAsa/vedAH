@@ -2,8 +2,8 @@
 title = "०२० रयिसंवर्धनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/_index.md">
-<details open><summary><h2>०२० रयिसंवर्धनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 20. To Agni and other gods: for various blessings.
@@ -45,8 +45,8 @@ A prayer for riches and general prosperity
 तं᳓ जान᳓न्नग्न आ᳓ रोहा᳓था नो वर्धया रयि᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/01_ayaM_te.md">
-<details open><summary><h6>०१ अयं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/01_ayaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -586,8 +586,8 @@ _______
 प्र᳓ णो यच्छ विशां पते धनदा᳓ असि नस्त्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/01_agne_achChA.md">
-<details open><summary><h6>०२ अग्ने अच्छा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/01_agne_achChA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1058,8 +1058,8 @@ Sprich hold, o Agni, hier uns zu, sei freundlich gegen uns gesinnt; Und schenk u
 प्र᳓ देवीः᳓ प्रो᳓त᳓ सूनृ᳓ता रयिं᳓ देवी᳓ दधातु मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/03_pra_No.md">
-<details open><summary><h6>०३ प्र णो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/03_pra_No.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1182,8 +1182,8 @@ Let Aryaman vouchsafe us, wealth, and Bhaga, and Brihaspati, The Goddesses grant
 आदित्यं᳓ वि᳓ष्णुं सू᳓र्यं ब्रह्मा᳓णं च बृ᳓हस्प᳓तिम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/03_somaM_rAjAnamavase_agniM.md">
-<details open><summary><h6>०४ सोमं राजानमवसेऽग्निम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/03_somaM_rAjAnamavase_agniM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1498,8 +1498,8 @@ Den König Soma rufen wir zur Huld den Agni durch Gesang, Aditja's, Vischnu, Sur
 त्वं᳓ नो देव दा᳓तवे रयिं᳓ दा᳓नाय चोदय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/06_tvaM_no.md">
-<details open><summary><h6>०५ त्वं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/06_tvaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1873,8 +1873,8 @@ Gebet und Opfer stärke du mit deinen Flammen, Agni, uns Und treibe du die Gött
 य᳓था नः स᳓र्व इ᳓ज्ज᳓नः सं᳓गत्यां सुम᳓ना अ᳓सद्दा᳓नकामश्च नो भु᳓वत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/06_indravAyU_ubhAviha.md">
-<details open><summary><h6>०६ इन्द्रवायू उभाविह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/06_indravAyU_ubhAviha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1972,8 +1972,8 @@ Both Indra here and Vayu we invoke with an auspicious call, That in assembly all
 सविता᳓रं च वाजि᳓नम्
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/05_aryamaNaM_bRhaspatimindraM.md">
-<details open><summary><h6>०७ अर्यमणं बृहस्पतिमिन्द्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/05_aryamaNaM_bRhaspatimindraM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2270,8 +2270,8 @@ Den Arjaman, Brihaspati und Indra treib' zum Schenken an; Den Wind, Vischnu, Sar
 उता᳓दित्सन्तं दापयतु प्रजान᳓न्रयिं᳓ च नः स᳓र्ववीरं नि᳓ यच्छ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/08_vAjasya_nu.md">
-<details open><summary><h6>०८ वाजस्य नु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/08_vAjasya_nu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2415,8 +2415,8 @@ Now have we reached the ordering of power, and all these worlds of life are held
 प्रा᳓पेयं स᳓र्वा आ᳓कूतीर्म᳓नसा हृ᳓दयेन च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/09_duhrAM_me.md">
-<details open><summary><h6>०९ दुह्रां मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/09_duhrAM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2531,8 +2531,8 @@ May heaven's five spacious regions pour their milk for me with all their might. 
 आ᳓ रुन्धां सर्व᳓तो वायु᳓स्त्व᳓ष्टा पो᳓षं दधातु मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/10_gosaniM_vAchamudeyam.md">
-<details open><summary><h6>१० गोसनिं वाचमुदेयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/10_gosaniM_vAchamudeyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

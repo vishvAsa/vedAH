@@ -2,8 +2,8 @@
 title = "०२५ गर्भाधानम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/_index.md">
-<details open><summary><h2>०२५ गर्भाधानम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 25. For successful conception.
@@ -45,8 +45,8 @@ A charm to facilitate conception
 शे᳓पो ग᳓र्भस्य रेतोधाः᳓ स᳓रौ पर्ण᳓मिवा᳓ दधत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/01_parvatAddivo_yonerangAdangAtsamAbhRtam.md">
-<details open><summary><h6>०१ पर्वताद्दिवो योनेरङ्गादङ्गात्समाभृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/01_parvatAddivo_yonerangAdangAtsamAbhRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ Let the man, sower of the germ, lay, as a feather on a shaft. Limb drawn from li
 एवा᳓ दधामि ते ग᳓र्भं त᳓स्मै त्वा᳓म᳓वसे हुवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/02_yatheyaM_pRthivI.md">
-<details open><summary><h6>०२ यथेयं पृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/02_yatheyaM_pRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -227,8 +227,8 @@ Even as this broad earth received the germ of all the things that be, Thus withi
 ग᳓र्भं ते अश्वि᳓नोभा᳓ धत्तां पु᳓ष्करस्रजा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/02_garbhaM_dhehi.md">
-<details open><summary><h6>०३ गर्भं धेहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/02_garbhaM_dhehi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - लिङ्गोक्तदेवताः (विष्णुत्वष्टृप्रजापतिसिनीवालीसरस्वत्यश्विनः) गर्भार्थाशीः
@@ -597,8 +597,8 @@ Gib Frucht ihr, o Sinivali, gib Frucht ihr, o Sarasvati, Das Ritterpaar im Blume
 ग᳓र्भं त इ᳓न्द्रश्चाग्नि᳓श्च ग᳓र्भं धाता᳓ दधातु ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/04_garbhaM_te.md">
-<details open><summary><h6>०४ गर्भं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/04_garbhaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -717,8 +717,8 @@ Let Mitra-Varuna and God Brihaspati lay the germ in thee. Indra and Agni lay the
 धाता᳓ ग᳓र्भं **दधातु** ते
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/01_viShNuryoniM_kalpayatu.md">
-<details open><summary><h6>०५ विष्णुर्योनिं कल्पयतु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/01_viShNuryoniM_kalpayatu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - लिङ्गोक्तदेवताः (विष्णुत्वष्टृप्रजापतिसिनीवालीसरस्वत्यश्विनः) गर्भार्थाशीः
@@ -1109,8 +1109,8 @@ Es bilde Vischnu deinen Schooss, Gestalten forme Tvaschtar dir, Es ströme dir P
 य᳓दि᳓न्द्रो वृत्रहा᳓ वे᳓द त᳓द्गर्भक᳓रणं पिब ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/06_yadveda_rAjA.md">
-<details open><summary><h6>०६ यद्वेद राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/06_yadveda_rAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1196,8 +1196,8 @@ Drink thou the procreative draught well-known to Varuna the King, Known to divin
 ग᳓र्भो वि᳓श्वस्य भूत᳓स्य सो᳓ अग्ने ग᳓र्भमे᳓ह᳓ धाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/07_garbho_asyoShadhInAm.md">
-<details open><summary><h6>०७ गर्भो अस्योषधीनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/07_garbho_asyoShadhInAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1286,8 +1286,8 @@ Thou art the germ of plants and herbs, thou art the germ of forest trees, The ge
 वृ᳓षासि वृष्ण्यावन्प्रजा᳓यै त्वा᳓ नयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/08_adhi_skanda.md">
-<details open><summary><h6>०८ अधि स्कन्द ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/08_adhi_skanda.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1402,8 +1402,8 @@ Rise up, put forth thy manly strength, and lay thy germ within the womb. A bull 
 अ᳓दुष्टे देवाः᳓ पुत्रं᳓ सोमपा᳓ उभयावि᳓नम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/09_vi_jihIShva.md">
-<details open><summary><h6>०९ वि जिहीष्व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/09_vi_jihIShva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1493,8 +1493,8 @@ Prepare thee, Barhatsama, let the germ be laid within thy side. The Soma-drinkin
 पु᳓मांसं पुत्र᳓मा᳓ धेहि दशमे᳓ मासि᳓ सू᳓तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/10_dhAtaH_shreShThena.md">
-<details open><summary><h6>१० धातः श्रेष्ठेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/10_dhAtaH_shreShThena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1613,8 +1613,8 @@ O Dhatar, thou Disposer, lay within the body of this dame. A male germ with the 
 पु᳓मांसं पुत्र᳓मा᳓ धेहि दशमे᳓ मासि᳓ सू᳓तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/11_tvaShTaH_shreShThena.md">
-<details open><summary><h6>११ त्वष्टः श्रेष्ठेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/11_tvaShTaH_shreShThena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1718,8 +1718,8 @@ Tvashtar, celestial artist, lay within the body of this dame. A male germ with t
 पु᳓मांसं पुत्र᳓मा᳓ धेहि दशमे᳓ मासि᳓ सू᳓तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/12_savitaH_shreShThena.md">
-<details open><summary><h6>१२ सवितः श्रेष्ठेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/12_savitaH_shreShThena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1807,8 +1807,8 @@ Savitar, vivifier, lay within the body of this dame A male germ with the noblest
 पु᳓मांसं पुत्र᳓मा᳓ धेहि दशमे᳓ मासि᳓ सू᳓तवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/13_prajApate_shreShThena.md">
-<details open><summary><h6>१३ प्रजापते श्रेष्ठेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/13_prajApate_shreShThena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

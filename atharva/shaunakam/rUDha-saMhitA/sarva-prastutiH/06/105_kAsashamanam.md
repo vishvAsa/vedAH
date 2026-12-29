@@ -2,8 +2,8 @@
 title = "१०५ कासशमनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/_index.md">
-<details open><summary><h2>१०५ कासशमनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 105. To get rid of cough.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 510; Zimmer, p. 385; Griffith, i.302; Bloomfield, 8, 513.
 एवा᳓ त्वं᳓ कासे प्र᳓ पत म᳓नसो᳓ऽनु प्रवाय्य᳙म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/01_yathA_mano.md">
-<details open><summary><h6>०१ यथा मनो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/01_yathA_mano.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -143,8 +143,8 @@ Rapidly as the fancy flies forth with conceptions of the mind. So following the 
 एवा᳓ त्वं᳓ कासे प्र᳓ पत पृथिव्या᳓ अ᳓नु संव᳓तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/02_yathA_bANaH.md">
-<details open><summary><h6>०२ यथा बाणः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/02_yathA_bANaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 यथा॒ बाणः॒ सुसं॑शितः परा॒पत॑त्याशु॒मत्।  
@@ -222,8 +222,8 @@ Rapidly as an arrow flies away with keenly-sharpened point, So swiftly flee away
 एवा᳓ त्वं᳓ कासे प्र᳓ पत समुद्र᳓स्या᳓नु विक्षर᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/03_yathA_sUryasya.md">
-<details open><summary><h6>०३ यथा सूर्यस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/03_yathA_sUryasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

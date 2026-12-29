@@ -2,8 +2,8 @@
 title = "०२२ हृद्रोग-कामिला-नाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/_index.md">
-<details open><summary><h2>०२२ हृद्रोग-कामिला-नाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 22. Against yellowness (jaundice).
@@ -41,8 +41,8 @@ A charm against jaundice
 गो᳓ रो᳓हितस्य व᳓र्णेन ते᳓न त्वा प᳓रि दध्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/01_anu_sUryamudayatAm.md">
-<details open><summary><h6>०१ अनु सूर्यमुदयताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/01_anu_sUryamudayatAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -167,8 +167,8 @@ As the Sun rises, let thy sore disease and yellowness depart. We compass and sur
 य᳓थाय᳓मरपा᳓ अ᳓सद᳓थो अ᳓हरितो भु᳓वत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/02_pari_tvA.md">
-<details open><summary><h6>०२ परि त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/02_pari_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -281,8 +281,8 @@ Ppp. has a different second half-verse: *yathā tvam arapā 'so atho
 रूपं᳓रूपं व᳓योवयस्ता᳓भिष्ट्वा प᳓रि दध्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/03_yA_rohiNIrdevatyA3.md">
-<details open><summary><h6>०३ या रोहिणीर्देवत्या३ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/03_yA_rohiNIrdevatyA3.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -370,8 +370,8 @@ Rohiṇī, our Aldebaran. Ppp. reads *rohiṇīr devatyā*, and in **b**
 अ᳓थो हा᳓रिद्रवेषु ते हरिमा᳓णं नि᳓ दध्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/12_shukeShu_me.md">
-<details open><summary><h6>०४ सुकेषु ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/12_shukeShu_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः

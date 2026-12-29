@@ -2,8 +2,8 @@
 title = "०६२ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/062_shatrunAshanam/_index.md">
-<details open><summary><h2>०६२ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/062_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 62 (64). To Agni: against enemies.
@@ -45,8 +45,8 @@ A prayer for the overthrow of enemies
 ना᳓भा पृथिव्यां᳓ नि᳓हितो द᳓विद्युतदधस्पदं᳓ कृणुतां ये᳓ पृतन्य᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/062_shatrunAshanam/01_ayamagniH_satpatirvRddhavRShNo.md">
-<details open><summary><h6>०१ अयमग्निः सत्पतिर्वृद्धवृष्णो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/062_shatrunAshanam/01_ayamagniH_satpatirvRddhavRShNo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "००७ गौः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/_index.md">
-<details open><summary><h2>००७ गौः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7. Extolling the ox.
@@ -51,8 +51,8 @@ A glorification of the typically bull and cow
 प्रजा᳓पतिश्च परमेष्ठी᳓ च शृ᳓ङ्गे इ᳓न्द्रः शि᳓रो अग्नि᳓र्लला᳓टं यमः᳓ कृ᳓काटम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/01_prajApatishcha_parameShThI.md">
-<details open><summary><h6>०१ प्रजापतिश्च परमेष्ठी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/01_prajApatishcha_parameShThI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -132,8 +132,8 @@ Prajapati and Parameshthin are the two horns, Indra is the head, Agni the forehe
 सो᳓मो रा᳓जा मस्ति᳓ष्को द्यौ᳓रुत्तरहनुः᳓ पृथिव्य᳙धरहनुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/02_somo_rAjA.md">
-<details open><summary><h6>०२ सोमो राजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/02_somo_rAjA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -208,8 +208,8 @@ King Soma is the brain, Sky is the upper jaw, Earth is the lower jaw.
 विद्यु᳓ज्जिह्वा᳓ मरु᳓तो द᳓न्ता रेव᳓तीर्ग्रीवाः᳓ कृ᳓त्तिका स्कन्धा᳓ घर्मो᳓ व᳓हः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/03_vidyujjihvA_maruto.md">
-<details open><summary><h6>०३ विद्युज्जिह्वा मरुतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/03_vidyujjihvA_maruto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -295,8 +295,8 @@ Lightning is the tongue, the Maruts are the teeth, Revati is the neck, the Kritt
 वि᳓श्वं वायुः᳓ स्वर्गो᳓ लोकः᳓ कृष्णद्रं᳓ विध᳓रणी निवेष्यः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/04_vishvaM_vAyuH.md">
-<details open><summary><h6>०४ विश्वं वायुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/04_vishvaM_vAyuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -375,8 +375,8 @@ His universe is Vayu, Svarga is his world, Krishpadram is the tendons and Verteb
 श्येनः᳓ क्रोडो᳙न्त᳓रिक्षं पाजस्यं᳙ बृ᳓हस्प᳓तिः ककु᳓द्बृहतीः᳓ की᳓कसाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/05_shyenaH_kroDontarixam.md">
-<details open><summary><h6>०५ श्येनः क्रोडोन्तरिक्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/05_shyenaH_kroDontarixam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -454,8 +454,8 @@ The Syena ceremony is the breast, Air is the region of the belly,. Brihaspati is
 देवा᳓नां प᳓त्नीः पृष्ट᳓य उपस᳓दः प᳓र्शवः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/06_devAnAM_patnIH.md">
-<details open><summary><h6>०६ देवानां पत्नीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/06_devAnAM_patnIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -527,8 +527,8 @@ The consorts of the Gods are the ribs, the attendants are ribs.
 मित्र᳓श्च व᳓रुणश्चां᳓सौ त्व᳓ष्टा चार्यमा᳓ च दोष᳓णी महादेवो᳓ बाहू᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/07_mitrashcha_varuNashchAMsau.md">
-<details open><summary><h6>०७ मित्रश्च वरुणश्चांसौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/07_mitrashcha_varuNashchAMsau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -608,8 +608,8 @@ Mitra and Varuna are the shoulder-blades. Tvashtar and Arya- man the fore-arms, 
 इन्द्राणी᳓ भस᳓द्वायुः᳓ पु᳓च्छं प᳓वमानो बा᳓लाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/08_indrANI_bhasadvAyuH.md">
-<details open><summary><h6>०८ इन्द्राणी भसद्वायुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/08_indrANI_bhasadvAyuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -684,8 +684,8 @@ Indrani is the hinder parts, Vayu the tail, Pavamana the hair.
 ब्र᳓ह्म च क्षत्रं᳓ च श्रो᳓णी ब᳓लमूरू᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/09_brahma_cha.md">
-<details open><summary><h6>०९ ब्रह्म च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/09_brahma_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -758,8 +758,8 @@ Priestly rank and princely power are the hips, and strength is. the thigh.
 धाता᳓ च सविता᳓ चाष्ठीव᳓न्तौ ज᳓ङ्घा गन्धर्वा᳓ अप्सर᳓सः कु᳓ष्ठिका अ᳓दितिः शफा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/10_dhAtA_cha.md">
-<details open><summary><h6>१० धाता च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/10_dhAtA_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -839,8 +839,8 @@ Dhatar and Savitar are the two knee-bones, the Gandharvas are the legs the Apsar
 चे᳓तो हृ᳓दयं य᳓कृन्मेधा᳓ व्रतं᳓ पुरीत᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/11_cheto_hRdayam.md">
-<details open><summary><h6>११ चेतो हृदयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/11_cheto_hRdayam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -914,8 +914,8 @@ Thought is the heart, intelligence is the liver, law the pericar- dium.
 क्षु᳓त्कुक्षि᳓रि᳓रा वनिष्ठुः᳓ प᳓र्वताः प्लाश᳓यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/12_xutkuxirirA_vaniShThuH.md">
-<details open><summary><h6>१२ क्षुत्कुक्षिरिरा वनिष्ठुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/12_xutkuxirirA_vaniShThuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -989,8 +989,8 @@ Hunger is the belly, refreshing drink is the rectum, mountains. are the inward p
 क्रो᳓धो वृक्कौ᳓ मन्यु᳓राण्डौ᳓ प्रजा᳓ शे᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/13_krodho_vRkkau.md">
-<details open><summary><h6>१३ क्रोधो वृक्कौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/13_krodho_vRkkau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1062,8 +1062,8 @@ Wrath is the kidneys, anger the testes, offspring the generative organ.
 नदी᳓ सूत्री᳓ वर्ष᳓स्य प᳓तय स्त᳓ना स्तनयित्नु᳓रू᳓धः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/14_nadI_sUtrI.md">
-<details open><summary><h6>१४ नदी सूत्री ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/14_nadI_sUtrI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1138,8 +1138,8 @@ The river is the womb, the Lords of the Rain are the breasts,. the thunder is th
 विश्व᳓व्यचाश्च᳓र्मौ᳓षधयो लो᳓मानि न᳓क्षत्राणि रूप᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/15_vishvavyachAshcharmauShadhayo_lomAni.md">
-<details open><summary><h6>१५ विश्वव्यचाश्चर्मौषधयो लोमानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/15_vishvavyachAshcharmauShadhayo_lomAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1212,8 +1212,8 @@ The All-embracing (Aditi) is the hide, the herbs are her hair,. and the Lunar Ma
 देवजना᳓ गु᳓दा मनुष्या᳙ आन्त्रा᳓ण्यत्रा᳓ उद᳓रम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/16_devajanA_gudA.md">
-<details open><summary><h6>१६ देवजना गुदा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/16_devajanA_gudA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1288,8 +1288,8 @@ The hosts of Gods are her entrails, man are her bowels, and demons her abdomen.
 र᳓क्षांसि लो᳓हितमितरजना᳓ ऊ᳓बध्यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/17_raxAMsi_lohitamitarajanA.md">
-<details open><summary><h6>१७ रक्षांसि लोहितमितरजना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/17_raxAMsi_lohitamitarajanA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1359,8 +1359,8 @@ Rakshasas are the blood, the Other Folk are the contents of the Stomach.
 अभ्रं᳓ पी᳓बो मज्जा᳓ निध᳓नम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/18_abhraM_pIbo.md">
-<details open><summary><h6>१८ अभ्रं पीबो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/18_abhraM_pIbo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1431,8 +1431,8 @@ The rain-cloud is her fat, her resting-place her marrow.
 अग्नि᳓रा᳓सीन उ᳓त्थितोऽश्वि᳓ना ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/19_agnirAsIna_utthito-shvinA.md">
-<details open><summary><h6>१९ अग्निरासीन उत्थितोऽश्विना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/19_agnirAsIna_utthito-shvinA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1503,8 +1503,8 @@ Sitting he is Agni, when he hath stood up he is the Asvins.
 इ᳓न्द्रः प्रा᳓ङ्ति᳓ष्ठन्दक्षिणा᳓ ति᳓ष्ठन्यमः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/20_indraH_prA~NtiShThandaxiNA.md">
-<details open><summary><h6>२० इन्द्रः प्राङ्तिष्ठन्दक्षिणा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/20_indraH_prA~NtiShThandaxiNA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1575,8 +1575,8 @@ Standing east-wards he is Indra, standing southwards, Yama.
 प्रत्य᳓ङ्ति᳓ष्ठन्धातो᳓दङ्ति᳓ष्ठन्त्सविता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/21_pratya~NtiShThandhAtoda~NtiShThantsavitA.md">
-<details open><summary><h6>२१ प्रत्यङ्तिष्ठन्धातोदङ्तिष्ठन्त्सविता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/21_pratya~NtiShThandhAtoda~NtiShThantsavitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1649,8 +1649,8 @@ Standing westwards he is Dhatar, standing northwards Savitar.
 तृ᳓णानि प्रा᳓प्तः सो᳓मो रा᳓जा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/22_tRNAni_prAptaH.md">
-<details open><summary><h6>२२ तृणानि प्राप्तः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/22_tRNAni_prAptaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1721,8 +1721,8 @@ When he hath got his grass he is King Soma.
 मित्र᳓ ई᳓क्षमाण आ᳓वृत्त आनन्दः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/23_mitra_IxamANa.md">
-<details open><summary><h6>२३ मित्र ईक्षमाण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/23_mitra_IxamANa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1794,8 +1794,8 @@ He is Mitra when he looks about him, and when he hath turned round he is joy.
 युज्य᳓मानो वैश्वदेवो᳓ युक्तः᳓ प्रजा᳓पतिर्वि᳓मुक्तः स᳓र्वम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/24_yujyamAno_vaishvadevo.md">
-<details open><summary><h6>२४ युज्यमानो वैश्वदेवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/24_yujyamAno_vaishvadevo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1868,8 +1868,8 @@ When he is yoking he belongs to the All-Gods, when yoked he is Prajapati, when u
 एत᳓द्वै᳓ विश्व᳓रूपं स᳓र्वरूपं गोरूप᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/25_etadvai_vishvarUpam.md">
-<details open><summary><h6>२५ एतद्वै विश्वरूपम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/25_etadvai_vishvarUpam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1941,8 +1941,8 @@ This verily is omniform, wearing all forms, bovine-formed.
 उ᳓पैनं विश्व᳓रूपाः स᳓र्वरूपाः पश᳓वस्तिष्ठन्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/26_upainaM_vishvarUpAH.md">
-<details open><summary><h6>२६ उपैनं विश्वरूपाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/26_upainaM_vishvarUpAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

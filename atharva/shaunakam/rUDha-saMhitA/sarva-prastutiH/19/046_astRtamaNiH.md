@@ -2,8 +2,8 @@
 title = "०४६ अस्तृतमणिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/_index.md">
-<details open><summary><h2>०४६ अस्तृतमणिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 46. With and to an amulet called ástṛta 'unsubdued.'
@@ -45,8 +45,8 @@ A charm accompanying investiture with an amulet that ensures safety and victory
 त᳓त्ते बध्नाम्या᳓युषे व᳓र्चस ओ᳓जसे च ब᳓लाय चा᳓स्तृतस्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/01_prajApatiShTvA_badhnAtprathamamastRtam.md">
-<details open><summary><h6>०१ प्रजापतिष्ट्वा बध्नात्प्रथममस्तृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/01_prajApatiShTvA_badhnAtprathamamastRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -183,8 +183,8 @@ For manly strength Prajapati bound thee on first, invincible. This for long life
 इ᳓न्द्र इव द᳓स्यून᳓व धूनुष्व पृतन्यतः᳓ स᳓र्वाञ्छ᳓त्रून्वि᳓ षहस्वा᳓स्तृतस्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/02_UrdhvastiShThatu_raxannapramAdamastRtemam.md">
-<details open><summary><h6>०२ ऊर्ध्वस्तिष्ठतु रक्षन्नप्रमादमस्तृतेमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/02_UrdhvastiShThatu_raxannapramAdamastRtemam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -333,8 +333,8 @@ Erect, invincible, be this man's watchful keeper: let not the Panis or the sorce
 त᳓स्मिन्नि᳓न्द्रः प᳓र्यदत्त च᳓क्षुः प्राण᳓म᳓थो ब᳓लम᳓स्तृतस्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/03_shataM_cha.md">
-<details open><summary><h6>०३ शतं च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/03_shataM_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -474,8 +474,8 @@ Indra hath lent the power of sight, and vital breath and strength to this. Whom 
 पु᳓नस्त्वा देवाः᳓ प्र᳓ णयन्तु स᳓र्वे᳓ऽस्तृतस्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/04_indrasya_tvA.md">
-<details open><summary><h6>०४ इन्द्रस्य त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/04_indrasya_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -599,8 +599,8 @@ Around thy limbs I place the mail of Indra who hath become the Gods' imperial So
 व्याघ्रः᳓ श᳓त्रूनभि᳓ तिष्ठ स᳓र्वान्य᳓स्त्वा पृतन्या᳓द᳓धरः सो᳓ अस्त्व᳓स्तृतस्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/05_asminmaNAvekashataM_vIryANi.md">
-<details open><summary><h6>०५ अस्मिन्मणावेकशतं वीर्याणि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/05_asminmaNAvekashataM_vIryANi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -735,8 +735,8 @@ One and a hundred manly powers, a thousand lives hath this Amulet, unconquered e
 शम्भू᳓श्च मयोभू᳓श्चो᳓र्जस्वांश्च प᳓यस्वांश्चा᳓स्तृतस्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/06_ghRtAdullupto_madhumAnpayasvAntsahasraprANaH.md">
-<details open><summary><h6>०६ घृतादुल्लुप्तो मधुमान्पयस्वान्त्सहस्रप्राणः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/06_ghRtAdullupto_madhumAnpayasvAntsahasraprANaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -852,8 +852,8 @@ Drawn forth from butter, rich in milk and sweetness, hundred- lived, thousand-ho
 सजाता᳓नामसद्वशी᳓ त᳓था त्वा सविता᳓ करद᳓स्तृतस्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/07_yathA_tvamuttaro-so.md">
-<details open><summary><h6>०७ यथा त्वमुत्तरोऽसो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/07_yathA_tvamuttaro-so.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

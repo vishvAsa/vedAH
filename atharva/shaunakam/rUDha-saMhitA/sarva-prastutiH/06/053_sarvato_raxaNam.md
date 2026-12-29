@@ -2,8 +2,8 @@
 title = "०५३ सर्वतो रक्षणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/_index.md">
-<details open><summary><h2>०५३ सर्वतो रक्षणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 53. For protection: to various gods.
@@ -45,8 +45,8 @@ A prayer for recovery and preservation of health and security
 अ᳓नु स्वधा᳓ चिकितां सो᳓मो अग्नि᳓र्वायु᳓र्नः पातु सविता᳓ भ᳓गश्च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/01_dyaushcha_ma.md">
-<details open><summary><h6>०१ द्यौश्च म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/01_dyaushcha_ma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -184,8 +184,8 @@ May Heaven and Earth, wise pair, may lofty Sukra grant me this thing by reason o
 वैश्वानरो᳓ नो अ᳓दब्धस्तनूपा᳓ अन्त᳓स्तिष्ठाति दुरिता᳓नि वि᳓श्वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/02_punaH_prANaH.md">
-<details open><summary><h6>०२ पुनः प्राणः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/02_punaH_prANaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -285,8 +285,8 @@ Again return to us our breath and spirit, again come back to us our life and vis
 त्व᳓ष्टा नो अ᳓त्र व᳓रीयः कृणोत्व᳓नु नो मार्ष्टु तन्वो᳙ य᳓द्वि᳓रिष्टम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/03_saM_varchasA.md">
-<details open><summary><h6>०३ सं वर्चसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/03_saM_varchasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

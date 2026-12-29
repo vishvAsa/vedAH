@@ -2,8 +2,8 @@
 title = "०१८ अध्यात्म-प्रकरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/_index.md">
-<details open><summary><h2>०१८ अध्यात्म-प्रकरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 18. Paryāya the eighteenth.
@@ -43,8 +43,8 @@ Vratya
 त᳓स्यव्रा᳓त्यस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/01_tasyavrAtyasya.md">
-<details open><summary><h6>०१ तस्यव्रात्यस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/01_tasyavrAtyasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -111,8 +111,8 @@ Of that Vratya.
 य᳓दस्यद᳓क्षिणम᳓क्ष्यसौ᳓ स᳓ आदित्यो᳓ य᳓दस्य सव्य᳓म᳓क्ष्यसौ᳓ स᳓ चन्द्र᳓माः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/02_yadasyadaxiNamaxyasau_sa.md">
-<details open><summary><h6>०२ यदस्यदक्षिणमक्ष्यसौ स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/02_yadasyadaxiNamaxyasau_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -192,8 +192,8 @@ The right eye is the Sun and the left eye is the Moon.
 यो᳙ऽस्यद᳓क्षिणः क᳓र्णोऽयं᳓ सो᳓ अग्नि᳓र्यो᳙ऽस्य सव्यः᳓ क᳓र्णोऽयं᳓ स᳓ प᳓वमानः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/03_yo-syadaxiNaH_karNo-yam.md">
-<details open><summary><h6>०३ योऽस्यदक्षिणः कर्णोऽयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/03_yo-syadaxiNaH_karNo-yam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -273,8 +273,8 @@ His right ear is Agni and his left ear is Pavamana.
 अहोरात्रे᳓ना᳓सिके दि᳓तिश्चा᳓दितिश्च शीर्षकपाले᳓ संवत्सरः᳓ शि᳓रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/04_ahorAtrenAsike_ditishchAditishcha.md">
-<details open><summary><h6>०४ अहोरात्रेनासिके दितिश्चादितिश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/04_ahorAtrenAsike_ditishchAditishcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -349,8 +349,8 @@ Day and Night are his nostrils. Diti and Aditi are his head and skull.
 अ᳓ह्नाप्रत्य᳓ङ्व्रा᳓त्यो रा᳓त्र्या प्रा᳓ङ्न᳓मो व्रा᳓त्याय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/05_ahnApratya~NvrAtyo_rAtryA.md">
-<details open><summary><h6>०५ अह्नाप्रत्यङ्व्रात्यो रात्र्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/05_ahnApratya~NvrAtyo_rAtryA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

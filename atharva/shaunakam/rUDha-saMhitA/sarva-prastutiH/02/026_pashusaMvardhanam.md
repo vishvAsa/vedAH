@@ -2,8 +2,8 @@
 title = "०२६ पशुसंवर्धनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/_index.md">
-<details open><summary><h2>०२६ पशुसंवर्धनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 26. For safety and increase of kine.
@@ -45,8 +45,8 @@ A benediction on homeward coming cattle
 त्व᳓ष्टा ये᳓षां रूपधे᳓यानि वे᳓दास्मि᳓न्ता᳓न्गोष्ठे᳓ सविता᳓ नि᳓ यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/01_eha_yantu.md">
-<details open><summary><h6>०१ एह यन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/01_eha_yantu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -172,8 +172,8 @@ Let them come home, the cattle that have wandered, whom Vayu hath delighted to a
 सिनीवाली᳓ नयत्वा᳓ग्रमेषामाजग्मु᳓षो अनुमते नि᳓ यच्छ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/02_imaM_goShTham.md">
-<details open><summary><h6>०२ इमं गोष्ठम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/02_imaM_goShTham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -267,8 +267,8 @@ Let the beasts stream together to this cow-pen. Brihaspati who knoweth lead them
 सं᳓ धान्य᳙स्य या᳓ स्फातिः᳓ संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/03_saM_sam.md">
-<details open><summary><h6>०३ सं सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/03_saM_sam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -388,8 +388,8 @@ Together stream the cattle! stream together horses and the men! Hitherward press
 सं᳓सिक्ता अस्मा᳓कं वीरा᳓ ध्रुवा᳓ गा᳓वो म᳓यि गो᳓पतौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/04_saM_sinchAmi.md">
-<details open><summary><h6>०४ सं सिञ्चामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/04_saM_sinchAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -481,8 +481,8 @@ I pour together milk of kine, with butter blending strength and juice. Well spri
 आ᳓हृता अस्मा᳓कं वीरा᳓ आ᳓ प᳓त्नीरिद᳓म᳓स्तकम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/05_A_harAmi.md">
-<details open><summary><h6>०५ आ हरामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/05_A_harAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "१२३ सौमनसम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/_index.md">
-<details open><summary><h2>१२३ सौमनसम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 123. For the success of an offering.
@@ -41,8 +41,8 @@ Translated: Muir, v. 293 (vss. 2,4,5); Ludwig, p. 302; Griffith, i. 313.
 अन्वागन्ता᳓ य᳓जमानः स्वस्ति᳓ तं᳓ स्म जानीत परमे᳓ व्यो᳙मन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/01_etaM_sadhasthAH.md">
-<details open><summary><h6>०१ एतं सधस्थाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/01_etaM_sadhasthAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -207,8 +207,8 @@ The sacrificer will follow after safely; recognise him in the highest firmament!
 अन्वागन्ता᳓ य᳓जमानः स्वस्ती᳙ष्टापूर्तं᳓ स्म कृणुतावि᳓रस्मै ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/02_jAnIta_smainam.md">
-<details open><summary><h6>०२ जानीत स्मैनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/02_jAnIta_smainam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -303,8 +303,8 @@ Do ye acknowledge him in highest heaven: ye know the world here present in assem
 यो᳓ अ᳓स्मि सो᳓ अस्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/03_devAH_pitaraH.md">
-<details open><summary><h6>०३ देवाः पितरः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/03_devAH_pitaraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -382,8 +382,8 @@ Gods are the Fathers, and the Fathers Gods. I am the very man I am.
 स᳓ यजे स᳓ दत्ता᳓न्मा᳓ यूषम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/04_sa_pachAmi.md">
-<details open><summary><h6>०४ स पचामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/04_sa_pachAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -467,8 +467,8 @@ I cook, I give, I offer up oblation. From what I gave let me not be disparted.
 विद्धि᳓ पूर्त᳓स्य नो राजन्त्स᳓ देव सुम᳓ना भव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/05_nAke_rAjanprati.md">
-<details open><summary><h6>०५ नाके राजन्प्रति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/05_nAke_rAjanprati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

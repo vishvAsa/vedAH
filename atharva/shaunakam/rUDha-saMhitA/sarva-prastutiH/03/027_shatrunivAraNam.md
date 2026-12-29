@@ -2,8 +2,8 @@
 title = "०२७ शत्रुनिवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/_index.md">
-<details open><summary><h2>०२७ शत्रुनिवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 27. The same: with imprecation on enemies.
@@ -47,8 +47,8 @@ A charm consigning an enemy to the serpents for punishment
 यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/01_prAchI_digagniradhipatirasito.md">
-<details open><summary><h6>०१ प्राची दिगग्निरधिपतिरसितो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/01_prAchI_digagniradhipatirasito.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -166,8 +166,8 @@ Worship to these the regents, these the warders, and to the arrows, yea, to thes
 यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/02_daxiNA_digindro-dhipatistirashchirAjI.md">
-<details open><summary><h6>०२ दक्षिणा दिगिन्द्रोऽधिपतिस्तिरश्चिराजी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/02_daxiNA_digindro-dhipatistirashchirAjI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -268,8 +268,8 @@ Worship to these the regents, these the warders, and to the arrows, yea, to thes
 यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/03_pratIchI_digvaruNo-dhipatiH.md">
-<details open><summary><h6>०३ प्रतीची दिग्वरुणोऽधिपतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/03_pratIchI_digvaruNo-dhipatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -370,8 +370,8 @@ Worship, etc.
 यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/04_udIchI_diksomo-dhipatiH.md">
-<details open><summary><h6>०४ उदीची दिक्सोमोऽधिपतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/04_udIchI_diksomo-dhipatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -476,8 +476,8 @@ Worship, etc.
 यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/05_dhruvA_digviShNuradhipatiH.md">
-<details open><summary><h6>०५ ध्रुवा दिग्विष्णुरधिपतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/05_dhruvA_digviShNuradhipatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -581,8 +581,8 @@ Worship, etc.
 यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/06_UrdhvA_digbRhaspatiradhipatiH.md">
-<details open><summary><h6>०६ ऊर्ध्वा दिग्बृहस्पतिरधिपतिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/06_UrdhvA_digbRhaspatiradhipatiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

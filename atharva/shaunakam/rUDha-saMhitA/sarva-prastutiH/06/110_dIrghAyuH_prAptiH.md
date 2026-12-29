@@ -2,8 +2,8 @@
 title = "११० दीर्घायुः प्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/110_dIrghAyuH_prAptiH/_index.md">
-<details open><summary><h2>११० दीर्घायुः प्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/110_dIrghAyuH_prAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 110. For a child born at an unlucky time.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 431; Zimmer, p. 321; Griffith, i. 305; Bloomfield, 109, 5
 स्वां᳓ चाग्ने तन्वं᳙ पिप्रा᳓यस्वास्म᳓भ्यं च सौ᳓भगमा᳓ यजस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/011/10_pratno_hi.md">
-<details open><summary><h6>०१ प्रत्नो हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/011/10_pratno_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -541,8 +541,8 @@ Denn als uralter Priester bei den Festen setz' nieder dich, zu preisen jetzt wie
 अ᳓त्येनं नेषद्दुरिता᳓नि वि᳓श्वा दीर्घायुत्वा᳓य शत᳓शारदाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/110_dIrghAyuH_prAptiH/02_jyeShThaghnyAM_jAto.md">
-<details open><summary><h6>०२ ज्येष्ठघ्न्यां जातो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/110_dIrghAyuH_prAptiH/02_jyeShThaghnyAM_jAto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -639,8 +639,8 @@ Neath Jyaishthaghni and Yama's Two Releasers this child was born: preserve him f
 स᳓ मा᳓ वधीत्पित᳓रं व᳓र्धमानो मा᳓ मात᳓रं प्र᳓ मिनीज्ज᳓नित्रीम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/110_dIrghAyuH_prAptiH/03_vyAghre-hnyajaniShTa_vIro.md">
-<details open><summary><h6>०३ व्याघ्रेऽह्न्यजनिष्ट वीरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/110_dIrghAyuH_prAptiH/03_vyAghre-hnyajaniShTa_vIro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

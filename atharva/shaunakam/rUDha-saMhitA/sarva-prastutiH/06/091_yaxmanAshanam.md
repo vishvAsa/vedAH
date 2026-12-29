@@ -2,8 +2,8 @@
 title = "०९१ यक्ष्मनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/091_yaxmanAshanam/_index.md">
-<details open><summary><h2>०९१ यक्ष्मनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/091_yaxmanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 91. For remedy from disease.
@@ -40,8 +40,8 @@ Translated: Grill, 14, 168; Griffith, i. 295; Bloomfield, 40, 507.
 ते᳓ना ते तन्वो᳙ र᳓पोऽपाची᳓नम᳓प व्यये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/091_yaxmanAshanam/01_imaM_yavamaShTAyogaiH.md">
-<details open><summary><h6>०१ इमं यवमष्टायोगैः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/091_yaxmanAshanam/01_imaM_yavamaShTAyogaiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -123,8 +123,8 @@ They made this barley ready with a team of eight, a team of six. With this I dri
 नीची᳓नमघ्न्या᳓ दुहे न्य᳙ग्भवतु ते र᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/091_yaxmanAshanam/02_nyagvAto_vAti.md">
-<details open><summary><h6>०२ न्यग्वातो वाति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/091_yaxmanAshanam/02_nyagvAto_vAti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -211,8 +211,8 @@ Vita breathes downward from above, and downward Surya sends his heat: Downward i
 ता᳓स्ते **कृण्वन्तु** भेषज᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/06_Apa_idvA.md">
-<details open><summary><h6>०३ आप इद्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/06_Apa_idvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः

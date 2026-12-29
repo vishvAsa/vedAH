@@ -2,8 +2,8 @@
 title = "०१२ शालानिर्माणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/_index.md">
-<details open><summary><h2>०१२ शालानिर्माणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 12. Accompanying the building of a house.
@@ -41,8 +41,8 @@ A benediction on a newly built house
 तां᳓ त्वा शाले स᳓र्ववीराः सुवी᳓रा अ᳓रिष्टवीरा उ᳓प सं᳓ चरेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/01_ihaiva_dhruvAm.md">
-<details open><summary><h6>०१ इहैव ध्रुवाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/01_ihaiva_dhruvAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -168,8 +168,8 @@ Here, even here I fix my firm-set dwelling; flowing with fatness may it stand in
 ऊ᳓र्जस्वती घृत᳓वती प᳓यस्वत्यु᳓च्छ्रयस्व महते᳓ सौ᳓भगाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/02_ihaiva_dhruvA.md">
-<details open><summary><h6>०२ इहैव ध्रुवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/02_ihaiva_dhruvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -263,8 +263,8 @@ Even here, O House, stand thou on firm foundation, wealthy in horses, rich in ki
 आ᳓ त्वा वत्सो᳓ गमेदा᳓ कुमार᳓ आ᳓ धेन᳓वः साय᳓मास्प᳓न्दमानाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/03_dharuNyasi_shAle.md">
-<details open><summary><h6>०३ धरुण्यसि शाले ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/03_dharuNyasi_shAle.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -396,8 +396,8 @@ A spacious store, O House, art thou, full of clean corn and lofty-roofed. Let th
 उक्ष᳓न्तूद्ना᳓ मरु᳓तो घृते᳓न भ᳓गो नो रा᳓जा नि᳓ कृषिं᳓ तनोतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/04_imAM_shAlAm.md">
-<details open><summary><h6>०४ इमां शालाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/04_imAM_shAlAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -536,8 +536,8 @@ This House may Savitar and Vayu stablish, Brihaspati who knows the way, and Indr
 तृ᳓णं व᳓साना सुम᳓ना असस्त्व᳓म᳓थास्म᳓भ्यं सह᳓वीरं रयिं᳓ दाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/05_mAnasya_patni.md">
-<details open><summary><h6>०५ मानस्य पत्नि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/05_mAnasya_patni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -637,8 +637,8 @@ with goodly men about us.
 मा᳓ ते रिषन्नुपसत्ता᳓रो गृहा᳓णां शाले शतं᳓ जीवेम शर᳓दः स᳓र्ववीराः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/06_Rtena_sthUNAmadhi.md">
-<details open><summary><h6>०६ ऋतेन स्थूणामधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/06_Rtena_sthUNAmadhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -741,8 +741,8 @@ all our men, a hundred autumns.
 ए᳓मां᳓ परिस्रु᳓तः कुम्भ᳓ आ᳓ दध्नः᳓ कल᳓शैरगुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/07_emAM_kumArastaruNa.md">
-<details open><summary><h6>०७ एमां कुमारस्तरुण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/07_emAM_kumArastaruNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -849,8 +849,8 @@ milk.
 इमां᳓ पातॄ᳓नमृ᳓तेना᳓ स᳓मङ्ग्धीष्टापूर्त᳓मभि᳓ रक्षात्येनाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/08_pUrNaM_nAri.md">
-<details open><summary><h6>०८ पूर्णं नारि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/08_pUrNaM_nAri.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -955,8 +955,8 @@ Bring hitherward, O dame, the well-filled pitcher, the stream of molten butter b
 गृहा᳓नु᳓प प्र᳓ सीदाम्यमृ᳓तेन सहा᳓ग्नि᳓ना ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/09_imA_ApaH.md">
-<details open><summary><h6>०९ इमा आपः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/09_imA_ApaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

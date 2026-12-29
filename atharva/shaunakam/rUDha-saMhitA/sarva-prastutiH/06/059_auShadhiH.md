@@ -2,8 +2,8 @@
 title = "०५९ औषधिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/_index.md">
-<details open><summary><h2>०५९ औषधिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 59. For protection to cattle.
@@ -45,8 +45,8 @@ A charm to protect cattle and men
 अ᳓धेनवे व᳓यसे श᳓र्म यच्छ च᳓तुष्पदे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/01_anaDudbhyastvaM_prathamam.md">
-<details open><summary><h6>०१ अनडुद्भ्यस्त्वं प्रथमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/01_anaDudbhyastvaM_prathamam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -159,8 +159,8 @@ First, O Arundhati, protect our oxen and milky kine: Protect each one that is in
 क᳓रत्प᳓यस्वन्तं गोष्ठ᳓मयक्ष्माँ᳓ उत᳓ पू᳓रुषान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/02_sharma_yachChatvoShadhiH.md">
-<details open><summary><h6>०२ शर्म यच्छत्वोषधिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/02_sharma_yachChatvoShadhiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -273,8 +273,8 @@ Let the Plant give us sheltering aid, Arundhati allied with Gods; Avert Consumpt
 सा᳓ नो रुद्र᳓स्यास्तां᳓ हेतिं᳓ दूरं᳓ नयतु गो᳓भ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/03_vishvarUpAM_subhagAmachChAvadAmi.md">
-<details open><summary><h6>०३ विश्वरूपां सुभगामच्छावदामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/03_vishvarUpAM_subhagAmachChAvadAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

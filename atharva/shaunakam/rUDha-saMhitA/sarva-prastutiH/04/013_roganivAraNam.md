@@ -2,8 +2,8 @@
 title = "०१३ रोगनिवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/013_roganivAraNam/_index.md">
-<details open><summary><h2>०१३ रोगनिवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/013_roganivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 13. For healing.
@@ -47,8 +47,8 @@ A charm to restore a sick man to health
 दे᳓वा जीव᳓यथा पु᳓नः
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/01_uta_devA.md">
-<details open><summary><h6>०१ उत देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/01_uta_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -403,8 +403,8 @@ Ihr Götter, den gesunkenen hebt ihr, o Götter, wieder auf, Und den, der Sünde
 द᳓क्षं ते अन्य᳓ आवा᳓तु व्यन्यो᳓ वातु य᳓द्र᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/02_dvAvimau_vAtau.md">
-<details open><summary><h6>०२ द्वाविमौ वातौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/02_dvAvimau_vAtau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -814,8 +814,8 @@ Zwei Winde sind es hier, die wehn, vom Meere und vom fernen Land; Der eine wehe 
 त्वं᳓ हि᳓ विश्वभेषज देवा᳓नां दूत᳓ ई᳓यसे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/03_A_vAta.md">
-<details open><summary><h6>०३ आ वात ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/03_A_vAta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1196,8 +1196,8 @@ Wind, wehe Arzenei herbei, Wind, wehe das Gebrechen fort; Denn du hast alle Arze
 त्रा᳓यन्तां वि᳓श्वा भूता᳓नि य᳓थाय᳓मरपा᳓ अ᳓सत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/05_trAyantAmiha_devAstrAyatAM.md">
-<details open><summary><h6>०४ त्रायन्तामिमं देवास्त्रायन्ताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/05_trAyantAmiha_devAstrAyatAM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1549,8 +1549,8 @@ Die Götter mögen helfen hier, es helfe auch der Maruts Schar, Und alle Wesen i
 द᳓क्षं त उग्र᳓मा᳓भारिषं प᳓रा य᳓क्ष्मं सुवामि ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/04_A_tvAgamaM.md">
-<details open><summary><h6>०५ आ त्वागमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/04_A_tvAgamaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1895,8 +1895,8 @@ comm. has *-rṣam*. Ppp. reads in **c** *te bhadram āriṣaṁ*, and, for
 अयं᳓ शिवा᳓भिमर्शनः
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/060/12_ayaM_me.md">
-<details open><summary><h6>०६ अयं मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/060/12_ayaM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - हस्तः
@@ -2210,8 +2210,8 @@ Heilvoll ist diese meine Hand, heilvoller noch die andre hier; Sie führt dir al
 अनामयित्नु᳓भ्यां ह᳓स्ताभ्यां ता᳓भ्यां त्वाभि᳓ मृशामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/013_roganivAraNam/07_hastAbhyAM_dashashAkhAbhyAm.md">
-<details open><summary><h6>०७ हस्ताभ्यां दशशाखाभ्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/013_roganivAraNam/07_hastAbhyAM_dashashAkhAbhyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

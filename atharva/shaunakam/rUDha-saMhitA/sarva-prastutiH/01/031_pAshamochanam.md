@@ -2,8 +2,8 @@
 title = "०३१ पाशमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/_index.md">
-<details open><summary><h2>०३१ पाशमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 31. To the divine guardians of the quarters.
@@ -45,8 +45,8 @@ A prayer for protection and general prosperity
 इदं᳓ भूत᳓स्या᳓ध्यक्षेभ्यो विधे᳓म हवि᳓षा वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/01_AshAnAmAshApAlebhyashchaturbhyo_amRtebhyaH.md">
-<details open><summary><h6>०१ आशानामाशापालेभ्यश्चतुर्भ्यो अमृतेभ्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/01_AshAnAmAshApAlebhyashchaturbhyo_amRtebhyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -129,8 +129,8 @@ Here will we serve with sacrifice the great Controllers of the world, The four i
 ते᳓ नो नि᳓रृत्याः पा᳓शेभ्यो मुञ्च᳓तां᳓हसोअंहसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/02_ya_AshAnAmAshApAlAshchatvAra.md">
-<details open><summary><h6>०२ य आशानामाशापालाश्चत्वार ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/02_ya_AshAnAmAshApAlAshchatvAra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -213,8 +213,8 @@ Ye, Guardians of the regions, Gods who keep the quarters of the heavens, Rescue 
 य᳓ आ᳓शानामाशापाल᳓स्तुरी᳓यो देवः᳓ स᳓ नः सुभूत᳓मे᳓ह᳓ वक्षत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/03_asrAmastvA_haviShA.md">
-<details open><summary><h6>०३ अस्रामस्त्वा हविषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/03_asrAmastvA_haviShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -311,8 +311,8 @@ I, free from stiffness, serve thee with oblation, not lame I sacri- fice with oi
 वि᳓श्वम्सुभूत᳓म्सुविद᳓त्रं नो अस्तु ज्यो᳓गेव᳓ दृशेम सू᳓र्यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/04_svasti_mAtra.md">
-<details open><summary><h6>०४ स्वस्ति मात्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/04_svasti_mAtra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

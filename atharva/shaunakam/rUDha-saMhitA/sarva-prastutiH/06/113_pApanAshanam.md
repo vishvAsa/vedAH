@@ -2,8 +2,8 @@
 title = "११३ पापनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/_index.md">
-<details open><summary><h2>११३ पापनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 113. For release from seizure (grā́hi).
@@ -36,8 +36,8 @@ In Pāipp. ⌊i.⌋ is found only the first half-verse, much corrupted. It is em
 त᳓तो य᳓दि त्वा ग्रा᳓हिरानशे᳓ तां᳓ ते देवा᳓ ब्र᳓ह्मणा नाशयन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/01_trite_devA.md">
-<details open><summary><h6>०१ त्रिते देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/01_trite_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ This sin the Gods wiped off and laid on Trita, and Trita wiped it off on human b
 नदी᳓नां फे᳓नाँ अ᳓नु ता᳓न्वि᳓ नश्य भ्रूणघ्नि᳓ पूषन्दुरिता᳓नि मृक्ष्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/02_marIchIrdhUmAnpra_vishAnu.md">
-<details open><summary><h6>०२ मरीचीर्धूमान्प्र विशानु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/02_marIchIrdhUmAnpra_vishAnu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -234,8 +234,8 @@ Enter the particles of light and vapours, go to the rising fogs or mists, O Evil
 त᳓तो य᳓दि त्वा ग्रा᳓हिरानशे᳓ तां᳓ ते देवा᳓ ब्र᳓ह्मणा नाशयन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/03_dvAdashadhA_nihitam.md">
-<details open><summary><h6>०३ द्वादशधा निहितम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/03_dvAdashadhA_nihitam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

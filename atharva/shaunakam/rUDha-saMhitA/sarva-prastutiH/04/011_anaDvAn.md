@@ -2,8 +2,8 @@
 title = "०११ अनड्वान्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/_index.md">
-<details open><summary><h2>०११ अनड्वान् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 11. In praise of the draft-ox.
@@ -45,8 +45,8 @@ A glorification of the sacrificial gharma or milk caldron
 अनड्वा᳓न्दाधार प्रदि᳓शः ष᳓डुर्वी᳓रनड्वा᳓न्वि᳓श्वं भु᳓वनमा᳓ विवेश ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/01_anaDvAndAdhAra_pRthivImuta.md">
-<details open><summary><h6>०१ अनड्वान्दाधार पृथिवीमुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/01_anaDvAndAdhAra_pRthivImuta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -183,8 +183,8 @@ The Bull supports the wide-spread earth and heaven, the Bull supports the spacio
 भूतं᳓ भविष्य᳓द्भु᳓वना दु᳓हानः स᳓र्वा देवा᳓नां चरति व्रता᳓नि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/02_anaDvAnindraH_sa.md">
-<details open><summary><h6>०२ अनड्वानिन्द्रः स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/02_anaDvAnindraH_sa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -318,8 +318,8 @@ The Bull is Indra o'er the beasts he watches. He, Sakra measures out three sever
 सुप्रजाः᳓ स᳓न्त्स᳓ उदारे᳓ न᳓ सर्षद्यो᳓ ना᳓श्नीया᳓दनडु᳓हो विजान᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/03_indro_jAto.md">
-<details open><summary><h6>०३ इन्द्रो जातो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/03_indro_jAto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -427,8 +427,8 @@ Being produced among mankind as Indra, the Caldron works heated and brightly glo
 पर्ज᳓न्यो धा᳓रा मरु᳓त ऊ᳓धो अस्य यज्ञः᳓ प᳓यो द᳓क्षिणा दो᳓हो अस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/04_anaDvAnduhe_sukRtasya.md">
-<details open><summary><h6>०४ अनड्वान्दुहे सुकृतस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/04_anaDvAnduhe_sukRtasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -556,8 +556,8 @@ The Ox pours milk out in the world of virtue: in earliest time, he, Pavam5na, sw
 यो᳓ विश्वजि᳓द्विश्वभृ᳓द्विश्व᳓कर्मा घर्मं᳓ नो ब्रूत यतम᳓श्च᳓तुष्पात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/05_yasya_neshe.md">
-<details open><summary><h6>०५ यस्य नेशे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/05_yasya_neshe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -688,8 +688,8 @@ That which not sacrifice nor sacrificer, not giver nor receiver rules and govern
 ते᳓न गेष्म सुकृत᳓स्य लोकं᳓ घर्म᳓स्य व्रते᳓न त᳓पसा यशस्य᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/06_yena_devAH.md">
-<details open><summary><h6>०६ येन देवाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/06_yena_devAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -787,8 +787,8 @@ May we, fame-seekers, reach the world of virtue by service of the Gharma and thr
 सो᳓ऽदृंहयत सो᳓ऽधारयत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/07_indro_rUpeNAgnirvahena.md">
-<details open><summary><h6>०७ इन्द्रो रूपेणाग्निर्वहेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/07_indro_rUpeNAgnirvahena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -897,8 +897,8 @@ Prajapati, supreme and sovran ruler, Indra by form and by his shoulder Agni, Cam
 एता᳓वदस्य प्राची᳓नं या᳓वान्प्रत्य᳓ङ्समा᳓हितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/08_madhyametadanaDuho_yatraiSha.md">
-<details open><summary><h6>०८ मध्यमेतदनडुहो यत्रैष ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/08_madhyametadanaDuho_yatraiSha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -989,8 +989,8 @@ The middle of the Bullock's neck, there where the shoulder-bar is placed, Extend
 प्रजां᳓ च लोकं᳓ चाप्नोति त᳓था सप्तऋष᳓यो विदुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/09_yo_vedAnaDuho.md">
-<details open><summary><h6>०९ यो वेदानडुहो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/09_yo_vedAnaDuho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1110,8 +1110,8 @@ He whosoever knows the seven exhaustless pourings of the Ox, Wins himself offspr
 श्र᳓मेणानड्वा᳓न्कीला᳓लं कीना᳓शश्चाभि᳓ गछतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/10_padbhiH_sedimavakrAmannirAm.md">
-<details open><summary><h6>१० पद्भिः सेदिमवक्रामन्निराम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/10_padbhiH_sedimavakrAmannirAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1203,8 +1203,8 @@ With feet subduing weariness, with legs extracting freshening draughts, Through 
 त᳓त्रो᳓प ब्र᳓ह्म यो᳓ वे᳓द त᳓द्वा᳓ अनडु᳓हो व्रत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/11_dvAdasha_vA.md">
-<details open><summary><h6>११ द्वादश वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/11_dvAdasha_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1298,8 +1298,8 @@ Assigned are these twelve nights, they say, as holy to Prajapati: Whoever knows 
 दो᳓हा ये᳓ अस्य संय᳓न्ति ता᳓न्विद्मा᳓नुपदस्वतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/12_duhe_sAyam.md">
-<details open><summary><h6>१२ दुहे सायम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/12_duhe_sAyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०४४ रोगनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/_index.md">
-<details open><summary><h2>०४४ रोगनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 44. For cessation of a disease.
@@ -41,8 +41,8 @@ A charm to remove disease
 अ᳓स्थुर्वृक्षा᳓ ऊर्ध्व᳓स्वप्नास्ति᳓ष्ठाद्रो᳓गो अयं᳓ त᳓व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/01_asthAddyaurasthAtpRthivyasthAdvishvamidaM_jagat.md">
-<details open><summary><h6>०१ अस्थाद्द्यौरस्थात्पृथिव्यस्थाद्विश्वमिदं जगत् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/01_asthAddyaurasthAtpRthivyasthAdvishvamidaM_jagat.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -126,8 +126,8 @@ Firm stood the heaven, firm stood the earth, firm stood this universal world. Fi
 श्रे᳓ष्ठमास्रावभेषजं᳓ व᳓सिष्ठं रोगना᳓शनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/02_shataM_yA.md">
-<details open><summary><h6>०२ शतं या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/02_shataM_yA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -213,8 +213,8 @@ Of all thy hundred remedies, a thousand remedies combined. This is the surest cu
 विषाणका᳓ ना᳓म वा᳓ असि पितॄणां᳓ मू᳓लादु᳓त्थिता वातीकृतना᳓शनी ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/03_rudrasya_mUtramasyamRtasya.md">
-<details open><summary><h6>०३ रुद्रस्य मूत्रमस्यमृतस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/03_rudrasya_mUtramasyamRtasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

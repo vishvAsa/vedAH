@@ -2,8 +2,8 @@
 title = "०४५ ईर्ष्यानिवारणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/045_IrShyAnivAraNam/_index.md">
-<details open><summary><h2>०४५ ईर्ष्यानिवारणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/045_IrShyAnivAraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 45 (46, 47). To cure jealousy.
@@ -41,8 +41,8 @@ A charm against jealousy
 दूरा᳓त्त्वा मन्य उ᳓द्भृतमीर्ष्या᳓या ना᳓म भेषज᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/045_IrShyAnivAraNam/01_janAdvishvajanInAtsindhutasparyAbhRtam_dUrAttvA.md">
-<details open><summary><h6>०१ जनाद्विश्वजनीनात्सिन्धुतस्पर्याभृतम् दूरात्त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/045_IrShyAnivAraNam/01_janAdvishvajanInAtsindhutasparyAbhRtam_dUrAttvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -154,8 +154,8 @@ Brought hitherward from Sindhu, from a folk of every mingled race, Fetched from 
 एता᳓मेत᳓स्येर्ष्या᳓मुद्ना᳓ग्नि᳓मिव शमय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/045_IrShyAnivAraNam/02_agnerivAsya_dahato.md">
-<details open><summary><h6>०२ अग्नेरिवास्य दहतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/045_IrShyAnivAraNam/02_agnerivAsya_dahato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 अ॒ग्नेरि॑वास्य॒ दह॑तो दा॒वस्य॒ दह॑तः॒ पृथ॑क्।  

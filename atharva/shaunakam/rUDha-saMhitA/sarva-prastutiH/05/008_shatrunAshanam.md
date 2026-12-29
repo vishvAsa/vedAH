@@ -2,8 +2,8 @@
 title = "००८ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/_index.md">
-<details open><summary><h2>००८ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 8. Against enemies: to Indra and other gods.
@@ -45,8 +45,8 @@ A charm for the discomfiture and destruction of hostile priests
 अ᳓ग्ने ताँ᳓ इह᳓ मादय स᳓र्व आ᳓ यन्तु मे ह᳓वम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/01_vaikankatenedhmena_devebhya.md">
-<details open><summary><h6>०१ वैकङ्कतेनेध्मेन देवेभ्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/01_vaikankatenedhmena_devebhya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -140,8 +140,8 @@ With fuel of Vikankata bring molten butter to the Gods. O Agni, make them joyful
 ते᳓भिः शकेम वीर्यं᳙ जा᳓तवेदस्त᳓नूवशिन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/02_indrA_yAhi.md">
-<details open><summary><h6>०२ इन्द्रा याहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/02_indrA_yAhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -275,8 +275,8 @@ O Indra, come unto my call, This will I do. So hear it thou. Let these exertions
 मा᳓ त᳓स्याग्नि᳓र्हव्यं᳓ वाक्षीद्ध᳓वं देवा᳓ अस्य मो᳓प गु᳓र्म᳓मैव᳓ ह᳓वमे᳓तन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/03_yadasAvamuto_devA.md">
-<details open><summary><h6>०३ यदसावमुतो देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/03_yadasAvamuto_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -408,8 +408,8 @@ Whatever plot from yonder, O ye Gods, that godless man would frame, Let not the 
 अ᳓विं वृ᳓क इव मथ्नीत स᳓ वो जी᳓वन्मा᳓ मोचि प्राण᳓मस्या᳓पि नह्यत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/04_ati_dhAvatAtisarA.md">
-<details open><summary><h6>०४ अति धावतातिसरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/04_ati_dhAvatAtisarA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -535,8 +535,8 @@ Run, ye Fxertions, farther on By Indra's order smite and slay. As a wolf worriet
 इ᳓न्द्र स᳓ ते अधस्पदं᳓ तं᳓ प्र᳓त्यस्यामि मृत्य᳓वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/05_yamamI_purodadhire.md">
-<details open><summary><h6>०५ यममी पुरोदधिरे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/05_yamamI_purodadhire.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -619,8 +619,8 @@ The Brahman whom those yonder have appointed priest, for injury, He, Indra! is b
 तनूपा᳓नं परिपा᳓णं कृण्वाना᳓ य᳓दुपोचिरे᳓ स᳓र्वं त᳓दरसं᳓ कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/06_yadi_preyurdevapurA.md">
-<details open><summary><h6>०६ यदि प्रेयुर्देवपुरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/06_yadi_preyurdevapurA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -741,8 +741,8 @@ If they have issued forth, strongholds of Gods, and made their shield of prayer,
 त्वं᳓ ता᳓निन्द्र वृत्रहन्प्रती᳓चः पु᳓नरा᳓ कृधि य᳓थामुं᳓ तृण᳓हाञ्ज᳓नम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/07_yAnasAvatisarAMshchakAra_kRNavachcha.md">
-<details open><summary><h6>०७ यानसावतिसरांश्चकार कृणवच्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/07_yAnasAvatisarAMshchakAra_kRNavachcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -831,8 +831,8 @@ Exertions which that man hath made, Exertions which he yet will make Turn them, 
 कृण्वे᳙ह᳓म᳓धरान्त᳓थामू᳓ञ्छश्वती᳓भ्यः स᳓माभ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/08_yathendra_udvAchanam.md">
-<details open><summary><h6>०८ यथेन्द्र उद्वाचनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/08_yathendra_udvAchanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -952,8 +952,8 @@ As Indra, having seized him, set his foot upon Udvachana, Even so for all the co
 अ᳓नु त्वेन्द्रा᳓ रभामहे स्या᳓म सुमतौ᳓ त᳓व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/09_atrainAnindra_vRtrahannugro.md">
-<details open><summary><h6>०९ अत्रैनानिन्द्र वृत्रहन्नुग्रो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/09_atrainAnindra_vRtrahannugro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

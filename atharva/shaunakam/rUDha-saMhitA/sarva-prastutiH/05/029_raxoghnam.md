@@ -2,8 +2,8 @@
 title = "०२९ रक्षोघ्नम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/_index.md">
-<details open><summary><h2>०२९ रक्षोघ्नम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 29. To Agni: against demons.
@@ -45,8 +45,8 @@ A charm for the destruction of malignant goblins
 त्वं᳓ भिष᳓ग्भेषज᳓स्यासि कर्ता᳓ त्व᳓या गा᳓म᳓श्वं पु᳓रुषं सनेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/01_purastAdyukto_vaha.md">
-<details open><summary><h6>०१ पुरस्ताद्युक्तो वह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/01_purastAdyukto_vaha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -140,8 +140,8 @@ Made ready in the east drive forth, take notice of what is hap- pening here, omn
 यो᳓ नो दिदे᳓व यतमो᳓ जघा᳓स य᳓था सो᳓ अस्य᳓ परिधि᳓ष्प᳓ताति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/02_tathA_tadagne.md">
-<details open><summary><h6>०२ तथा तदग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/02_tathA_tadagne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -238,8 +238,8 @@ Accordant with all Gods, O Jatavedas Agni, perform this work as we beseech thee,
 वि᳓श्वेभिर्देवैः᳓ सह᳓ संविदानः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/03_yathA_so.md">
-<details open><summary><h6>०३ यथा सो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/03_yathA_so.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -322,8 +322,8 @@ Unanimous, with all the Gods together, so do this thing O Agni Jatavedas, that t
 पिशाचो᳓ अस्य᳓ यतमो᳓ जघा᳓सा᳓ग्ने यविष्ठ प्र᳓ति तं᳓ शृणीहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/04_axyau_ni.md">
-<details open><summary><h6>०४ अक्ष्यौ नि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/04_axyau_ni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -451,8 +451,8 @@ Pierce both his eyes, pierce thou the heart within him, crush thou his teeth and
 त᳓दग्ने विद्वा᳓न्पु᳓नरा᳓ भर त्वं᳓ श᳓रीरे मांस᳓म᳓सुमे᳓रयामः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/05_yadasya_hRtam.md">
-<details open><summary><h6>०५ यदस्य हृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/05_yadasya_hRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -546,8 +546,8 @@ Whatever of his body hath been taken, plundered, borne off, or eaten by Pisachas
 त᳓दात्म᳓ना प्रज᳓या पिशाचा᳓ वि᳓ यातयन्तामगदो᳙य᳓मस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/06_Ame_supakve.md">
-<details open><summary><h6>०६ आमे सुपक्वे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/06_Ame_supakve.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -639,8 +639,8 @@ If some Pisacha in my food raw, ready, thoroughly cooked, or, spotty, hath decei
 त᳓दात्म᳓ना प्रज᳓या पिशाचा᳓ वि᳓ यातयन्तामगदो᳙य᳓मस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/07_xIre_mA.md">
-<details open><summary><h6>०७ क्षीरे मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/07_xIre_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -728,8 +728,8 @@ If one hath cheated me in milk or porridge, in food from grain or plants that ne
 त᳓दात्म᳓ना प्रज᳓या पिशाचा᳓ वि᳓ यातयन्तामगदो᳙य᳓मस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/08_apAM_mA.md">
-<details open><summary><h6>०८ अपां मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/08_apAM_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -809,8 +809,8 @@ If one, flesh eater, in a draught of water have wronged me lying in the bed of g
 त᳓दात्म᳓ना प्रज᳓या पिशाचा᳓ वि᳓ यातयन्तामगदो᳙य᳓मस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/09_divA_mA.md">
-<details open><summary><h6>०९ दिवा मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/09_divA_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -900,8 +900,8 @@ If one, flesh-eater, in the day or night-time have wronged me lying in the bed o
 त᳓मि᳓न्द्रो वाजी᳓ व᳓ज्रेण हन्तु छिन᳓त्तु सो᳓मः शि᳓रो अस्य धृष्णुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/10_kravyAdamagne_rudhiram.md">
-<details open><summary><h6>१० क्रव्यादमग्ने रुधिरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/10_kravyAdamagne_rudhiram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -990,8 +990,8 @@ O Agni Jatavedas, slay the bloody Pisacha, flesh-devourer, mind- destroyer, Stro
 सह᳓मूरान᳓नु दह क्रव्या᳓दो मा᳓ ते हेत्या᳓ मुक्षत दै᳓व्यायाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/19_sanAdagne_mRNasi.md">
-<details open><summary><h6>११ सनादग्ने मृणसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/19_sanAdagne_mRNasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -1394,8 +1394,8 @@ Du tilgst von je die Zaubergeister Agni, und nie besiegen dich im Kampf Gespenst
 गा᳓त्राण्यस्य वर्धन्तामंशु᳓रिवा᳓ प्यायतामय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/12_samAhara_jAtavedo.md">
-<details open><summary><h6>१२ समाहर जातवेदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/12_samAhara_jAtavedo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1478,8 +1478,8 @@ Collect, O Jatavedas, what hath been removed and borne away. Let this man's memb
 अ᳓ग्ने विरप्शि᳓नं मे᳓ध्यमयक्ष्मं᳓ कृणु जी᳓वतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/13_somasyeva_jAtavedo.md">
-<details open><summary><h6>१३ सोमस्येव जातवेदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/13_somasyeva_jAtavedo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1591,8 +1591,8 @@ Like as the Soma's tendril, thus, O Jatavedas let him swell, Let him live, Agni 
 ता᳓स्त्वं᳓ जुषस्व प्र᳓ति चैना गृहाण जातवेदः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/14_etAste_agne.md">
-<details open><summary><h6>१४ एतास्ते अग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/14_etAste_agne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1676,8 +1676,8 @@ Here, Agni, is the fuel, here are logs that crush Pisachas down. O Jatavedas, wi
 ज᳓हातु क्रव्या᳓द्रूपं᳓ यो᳓ अस्य मांसं᳓ जि᳓हीर्षति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/15_tArShTAghIragne_samidhaH.md">
-<details open><summary><h6>१५ तार्ष्टाघीरग्ने समिधः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/029_raxoghnam/15_tArShTAghIragne_samidhaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

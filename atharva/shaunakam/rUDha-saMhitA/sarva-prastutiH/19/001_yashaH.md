@@ -2,8 +2,8 @@
 title = "००१ यशः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/_index.md">
-<details open><summary><h2>००१ यशः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. With an oblation for confluence.
@@ -45,8 +45,8 @@ An accompaniment to the offering of a Mixt Oblation
 यज्ञ᳓मिमं᳓ वर्धयता गिरः संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/01_saMsaM_sravantu.md">
-<details open><summary><h6>०१ संसं स्रवन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/01_saMsaM_sravantu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ Let the streams flow together, let the winds and birds assembled come. Strengthe
 यज्ञ᳓मिमं᳓ वर्धयता गिरः संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/02_imaM_homA.md">
-<details open><summary><h6>०२ इमं होमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/02_imaM_homA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -223,8 +223,8 @@ O Burnt Oblations, aid, and ye, Blent Offerings, this my sacrifice. Strengthen t
 यज्ञ᳓मिमं᳓ च᳓तस्रः प्रदि᳓शो वर्धयन्तु संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/03_rUpaMrUpaM_vayovayaH.md">
-<details open><summary><h6>०३ रूपंरूपं वयोवयः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/03_rUpaMrUpaM_vayovayaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

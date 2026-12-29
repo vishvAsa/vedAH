@@ -2,8 +2,8 @@
 title = "०३९ संनति"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/_index.md">
-<details open><summary><h2>०३९ संनति ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 39. For various blessings.
@@ -45,8 +45,8 @@ A prayer to various deities for health, wealth, and prosperity
 य᳓था पृथिव्या᳓मग्न᳓ये सम᳓नमन्नेवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/01_pRthivyAmagnaye_samanamantsa.md">
-<details open><summary><h6>०१ पृथिव्यामग्नये समनमन्त्स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/01_pRthivyAmagnaye_samanamantsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -139,8 +139,8 @@ Agni no earth kath had mine homage. May he bless me. As I have bowed me down to 
 आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓षं रयिं᳓ स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/02_pRthivI_dhenustasyA.md">
-<details open><summary><h6>०२ पृथिवी धेनुस्तस्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/02_pRthivI_dhenustasyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -232,8 +232,8 @@ Earth is the Cow, her calf is Agni. May she with her calf Agni yield me food, st
 य᳓थान्त᳓रिक्षे वाय᳓वे सम᳓नमन्नेवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/03_antarixe_vAyave.md">
-<details open><summary><h6>०३ अन्तरिक्षे वायवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/03_antarixe_vAyave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -319,8 +319,8 @@ Vayu in air hath had mine homage. May he bless me. As I have bowed me down to Va
 आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓षं रयिं᳓ स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/04_antarixaM_dhenustasyA.md">
-<details open><summary><h6>०४ अन्तरिक्षं धेनुस्तस्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/04_antarixaM_dhenustasyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -410,8 +410,8 @@ Air is the Cow, her calf is Vayu. May she with her calf Vayu yield me food, stre
 य᳓था दिव्या᳙दित्या᳓य सम᳓नमन्नेवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/05_divyAdityAya_samanamantsa.md">
-<details open><summary><h6>०५ दिव्यादित्याय समनमन्त्स ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/05_divyAdityAya_samanamantsa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -497,8 +497,8 @@ The Sun in heaven hath had my homage. May he bless me. As I have bowed me down u
 आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓षं रयिं᳓ स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/06_dyaurdhenustasyA_Adityo.md">
-<details open><summary><h6>०६ द्यौर्धेनुस्तस्या आदित्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/06_dyaurdhenustasyA_Adityo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -587,8 +587,8 @@ Heaven is the Cow, her calf Aditya. May she yield with her calf the Sun food, st
 य᳓था दिक्षु᳓ चन्द्रा᳓य सम᳓नमन्नेवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/07_dixu_chandrAya.md">
-<details open><summary><h6>०७ दिक्षु चन्द्राय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/07_dixu_chandrAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -676,8 +676,8 @@ To Chandra in the quarters have I bowed me. May he bless me. As unto Chandra in 
 आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓षं रयिं᳓ स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/08_disho_dhenavastAsAm.md">
-<details open><summary><h6>०८ दिशो धेनवस्तासाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/08_disho_dhenavastAsAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -767,8 +767,8 @@ The quarters are the Cows, their calf is Chandra. May they yield with their calf
 नमस्कारे᳓ण न᳓मसा ते जुहोमि मा᳓ देवा᳓नां मिथुया᳓ कर्म भाग᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/09_agnAvagnishcharati_praviShTa.md">
-<details open><summary><h6>०९ अग्नावग्निश्चरति प्रविष्ट ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/09_agnAvagnishcharati_praviShTa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -877,8 +877,8 @@ Agni moves having entered into Agni, the Rishis' son, who guards from imprecatio
 सप्ता᳓स्या᳙नि त᳓व जातवेदस्ते᳓भ्यो जुहोमि स᳓ जुषस्व हव्य᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/10_hRdA_pUtam.md">
-<details open><summary><h6>१० हृदा पूतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/10_hRdA_pUtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

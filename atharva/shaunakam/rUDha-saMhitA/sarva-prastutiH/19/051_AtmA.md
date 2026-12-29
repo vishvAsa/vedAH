@@ -2,8 +2,8 @@
 title = "०५१ आत्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/051_AtmA/_index.md">
-<details open><summary><h2>०५१ आत्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/051_AtmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 51. Accompanying acceptance (?).
@@ -44,8 +44,8 @@ A sacrificial formula
 अ᳓युतोऽह᳓म᳓युतो म आत्मा᳓युतं मे च᳓क्षुर᳓युतं मे श्रो᳓त्रम᳓युतो मे प्राणो᳓ऽयुतो मेऽपानो᳓ऽयुतो मे व्यानो᳓ऽयुतोऽहं᳓ स᳓र्वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/051_AtmA/01_ayuto-hamayuto_ma.md">
-<details open><summary><h6>०१ अयुतोऽहमयुतो म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/051_AtmA/01_ayuto-hamayuto_ma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -174,8 +174,8 @@ Undisturbed am I, undisturbed is my soul, undisturbed mine eye, undisturbed mine
 देव᳓स्य त्वा सवितुः᳓ प्रसवे᳓ऽश्वि᳓नोर्बाहु᳓भ्यां पूष्णो᳓ ह᳓स्ताभ्यां प्र᳓सूत आ᳓ रभे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/051_AtmA/02_devasya_tvA.md">
-<details open><summary><h6>०२ देवस्य त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/051_AtmA/02_devasya_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

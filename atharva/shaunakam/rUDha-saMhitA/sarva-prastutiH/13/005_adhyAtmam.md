@@ -2,8 +2,8 @@
 title = "००५ अध्यात्मम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/_index.md">
-<details open><summary><h2>००५ अध्यात्मम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. Extolling the sun.
@@ -29,8 +29,8 @@ title = "००५ अध्यात्मम्"
 कीर्ति᳓श्च य᳓शश्चा᳓म्भश्च न᳓भश्च ब्राह्मणवर्चसं᳓ चा᳓न्नं चान्ना᳓द्यं च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/01_kIrtishcha_yashashchAmbhashcha.md">
-<details open><summary><h6>०१ कीर्तिश्च यशश्चाम्भश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/01_kIrtishcha_yashashchAmbhashcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -112,8 +112,8 @@ having the sense of 'might.'
 य᳓ एतं᳓ देव᳓मेकवृ᳓तं वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/02_ya_etam.md">
-<details open><summary><h6>०२ य एतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/02_ya_etam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -183,8 +183,8 @@ having the sense of 'might.'
 न᳓ द्विती᳓यो न᳓ तृती᳓यश्चतुर्थो᳓ ना᳓प्युच्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/03_na_dvitIyo.md">
-<details open><summary><h6>०३ न द्वितीयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/03_na_dvitIyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -257,8 +257,8 @@ having the sense of 'might.'
 न᳓ पञ्चमो᳓ न᳓ षष्ठः᳓ सप्तमो᳓ ना᳓प्युच्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/04_na_panchamo.md">
-<details open><summary><h6>०४ न पञ्चमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/04_na_panchamo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -329,8 +329,8 @@ having the sense of 'might.'
 ना᳓ष्टमो᳓ न᳓ नवमो᳓ दशमो᳓ ना᳓प्युच्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/05_nAShTamo_na.md">
-<details open><summary><h6>०५ नाष्टमो न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/05_nAShTamo_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -403,8 +403,8 @@ having the sense of 'might.'
 स᳓ स᳓र्वस्मै वि᳓ पश्यति य᳓च्च प्राण᳓ति य᳓च्च न᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/06_sa_sarvasmai.md">
-<details open><summary><h6>०६ स सर्वस्मै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/06_sa_sarvasmai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -481,8 +481,8 @@ not.
 त᳓मिदं᳓ नि᳓गतं स᳓हः स᳓ एष᳓ ए᳓क एकवृ᳓दे᳓क एव᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/07_tamidaM_nigatam.md">
-<details open><summary><h6>०७ तमिदं निगतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/07_tamidaM_nigatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -559,8 +559,8 @@ only.
 स᳓र्वे अस्मिन्देवा᳓ एकवृ᳓तो भवन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/08_sarve_asmindevA.md">
-<details open><summary><h6>०८ सर्वे अस्मिन्देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/005_adhyAtmam/08_sarve_asmindevA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

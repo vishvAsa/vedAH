@@ -2,8 +2,8 @@
 title = "०५६ विषभैषज्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/_index.md">
-<details open><summary><h2>०५६ विषभैषज्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 56 (58). Against poison of snakes and insects.
@@ -45,8 +45,8 @@ A charm against poisonous bites and stings
 त᳓त्कङ्क᳓पर्वणो विष᳓मियं᳓ वीरु᳓दनीनशत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/01_tirashchirAjerasitAtpRdAkoH_pari.md">
-<details open><summary><h6>०१ तिरश्चिराजेरसितात्पृदाकोः परि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/01_tirashchirAjerasitAtpRdAkoH_pari.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -129,8 +129,8 @@ Whether it came from viper, from black snake or snake with transverse stripes, O
 सा᳓ वि᳓ह्रुतस्य भेषज्य᳓थो मशकज᳓म्भनी ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/02_iyaM_vIrunmadhujAtA.md">
-<details open><summary><h6>०२ इयं वीरुन्मधुजाता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/02_iyaM_vIrunmadhujAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -237,8 +237,8 @@ Honey-born, honey-dropping, rich in honey, honeysweet, this herb, Is medicine th
 अर्भ᳓स्य तृप्रदंशि᳓नो मश᳓कस्यारसं᳓ विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/03_yato_daShTam.md">
-<details open><summary><h6>०३ यतो दष्टम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/03_yato_daShTam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -356,8 +356,8 @@ Whatever bit, or sucked thy blood, we summon thence away from thee The ineffectu
 ता᳓नि त्वं᳓ ब्रह्मणस्पत इषी᳓कामिव सं᳓ नमः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/04_ayaM_yo.md">
-<details open><summary><h6>०४ अयं यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/04_ayaM_yo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -447,8 +447,8 @@ Thou here who crookest wicked jaws, thou tortuous, jointless, limbless thing, Th
 विषं᳓ ह्य᳙स्या᳓दिष्य᳓थो एनमजीजभम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/05_arasasya_sharkoTasya.md">
-<details open><summary><h6>०५ अरसस्य शर्कोटस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/05_arasasya_sharkoTasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -555,8 +555,8 @@ This scorpion here that creeps along, low on the ground and powerless-- I have r
 अ᳓थ किं᳓ पाप᳓याऽमुया᳓ पु᳓च्छे बिभर्ष्यर्भक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/06_na_te.md">
-<details open><summary><h6>०६ न ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/06_na_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -676,8 +676,8 @@ No strength in thy two arms hast thou, nor in thy head, nor in thy waist: Then w
 स᳓र्वे भल ब्रवाथ शा᳓र्कोटमरसं᳓ विष᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/07_adanti_tvA.md">
-<details open><summary><h6>०७ अदन्ति त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/07_adanti_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -762,8 +762,8 @@ The emmets make a meal of thee and peahens tear and mangle thee: All ye are cryi
 आस्ये᳙ न᳓ ते विषं᳓ कि᳓मु ते पुच्छधा᳓वसत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/08_ya_ubhAbhyAm.md">
-<details open><summary><h6>०८ य उभाभ्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/08_ya_ubhAbhyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

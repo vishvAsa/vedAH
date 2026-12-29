@@ -2,8 +2,8 @@
 title = "०८२ जायाकामना"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/_index.md">
-<details open><summary><h2>०८२ जायाकामना ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 82. To obtain a wife.
@@ -45,8 +45,8 @@ A charm to win a bride
 इ᳓न्द्रस्य वृत्रघ्नो᳓ वन्वे वासव᳓स्य शत᳓क्रतोः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/01_AgachChata_Agatasya.md">
-<details open><summary><h6>०१ आगच्छत आगतस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/01_AgachChata_Agatasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -156,8 +156,8 @@ I call the name of him who comes, hath come, and still draws- nigh to us. Foe-sl
 ते᳓न मा᳓मब्रवीद्भ᳓गो जाया᳓मा᳓ वहतादि᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/02_yena_sUryAm.md">
-<details open><summary><h6>०२ येन सूर्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/02_yena_sUryAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -270,8 +270,8 @@ Thus Bhaga spake to me: Let him bring thee a consort by the path. Whereon the As
 ते᳓ना जनीयते᳓ जायां᳓ म᳓ह्यं धेहि शचीपते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/03_yaste-nkusho_vasudAno.md">
-<details open><summary><h6>०३ यस्तेऽङ्कुशो वसुदानो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/03_yaste-nkusho_vasudAno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

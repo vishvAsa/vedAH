@@ -2,8 +2,8 @@
 title = "१२१ सुकृतलोकप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/_index.md">
-<details open><summary><h2>१२१ सुकृतलोकप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 121. For release from evil.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 442; Zimmer, p. 182 (3 vss.); Griffith, i. 311.
 दुष्व᳓प्न्यं दुरितं᳓ निः᳓ष्वास्म᳓द᳓थ गच्छेम सुकृत᳓स्य लोक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/01_viShANA_pAshAnvi.md">
-<details open><summary><h6>०१ विषाणा पाशान्वि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/01_viShANA_pAshAnvi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -146,8 +146,8 @@ Spreading them out, untie the snares that hold us, Varuna's bonds, the upper and
 अयं᳓ त᳓स्माद्गा᳓र्हपत्यो नो अग्नि᳓रु᳓दि᳓न्नयाति सुकृत᳓स्य लोक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/02_yaddAruNi_badhyase.md">
-<details open><summary><h6>०२ यद्दारुणि बध्यसे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/02_yaddAruNi_badhyase.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -242,8 +242,8 @@ If thou art bound with cord or tied to timber, fixt in the earth, or by a word i
 प्रे᳓हा᳓मृ᳓तस्य यच्छतां प्रै᳓तु बद्धकमो᳓चनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/03_udagAtAM_bhagavatI.md">
-<details open><summary><h6>०३ उदगातां भगवती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/03_udagAtAM_bhagavatI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -356,8 +356,8 @@ The two auspicious stars whose name is called Releasers have gone up. Send Amrit
 यो᳓न्या इव प्र᳓च्युतो ग᳓र्भः पथः᳓ स᳓र्वाँ अ᳓नु क्षिय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/04_vi_jihIShva.md">
-<details open><summary><h6>०४ वि जिहीष्व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/04_vi_jihIShva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

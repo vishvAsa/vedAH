@@ -2,8 +2,8 @@
 title = "०७२ वाजीकरणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/_index.md">
-<details open><summary><h2>०७२ वाजीकरणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 72. For virile power.
@@ -45,8 +45,8 @@ A charm to restore or increase virile power
 एवा᳓ ते शे᳓पः स᳓हसाय᳓मर्को᳓ऽङ्गेना᳓ङ्गं सं᳓समकं कृणोतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/01_yathAsitaH_prathayate.md">
-<details open><summary><h6>०१ यथासितः प्रथयते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/01_yathAsitaH_prathayate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -174,8 +174,8 @@ Sicut anguis niger ad voluntatem se extendit, Asurarum arte magica formas novas 
 या᳓वत्प᳓रस्वतः प᳓सस्ता᳓वत्ते वर्धतां प᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/02_yathA_pasastAyAdaram.md">
-<details open><summary><h6>०२ यथा पसस्तायादरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/02_yathA_pasastAyAdaram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -288,8 +288,8 @@ Velut penis (tayadarus quem ventus permagnum fecit, quantus. est onagri penis, t
 या᳓वद᳓श्वस्य वाजि᳓नस्ता᳓वत्ते वर्धतां प᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/03_yAvadangInaM_pArasvatam.md">
-<details open><summary><h6>०३ यावदङ्गीनं पारस्वतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/03_yAvadangInaM_pArasvatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

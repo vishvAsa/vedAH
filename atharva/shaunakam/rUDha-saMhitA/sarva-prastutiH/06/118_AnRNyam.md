@@ -2,8 +2,8 @@
 title = "११८ आनृण्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/_index.md">
-<details open><summary><h2>११८ आनृण्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 118. For relief from guilt.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 455; Griffith, i. 310.
 उग्रंपश्ये᳓ उग्रजि᳓तौ त᳓दद्या᳓प्सर᳓साव᳓नु दत्तामृणं᳓ नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/01_yaddhastAbhyAM_chakRma.md">
-<details open><summary><h6>०१ यद्धस्ताभ्यां चकृम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/01_yaddhastAbhyAM_chakRma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -175,8 +175,8 @@ If we have sinned with both our hands, desiring to take the host of dice for our
 ऋणा᳓न्नो न᳓र्ण᳓मे᳓र्त्समानो यम᳓स्य लोके᳓ अ᳓धिरज्जुरा᳓यत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/02_ugrampashye_rAShTrabhRtkilbiShANi.md">
-<details open><summary><h6>०२ उग्रम्पश्ये राष्ट्रभृत्किल्बिषाणि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/02_ugrampashye_rAShTrabhRtkilbiShANi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -316,8 +316,8 @@ Stern viewers of their sins who rule the people, forgive us what hash happened a
 ते᳓ वा᳓चं वादिषुर्मो᳓त्तरां म᳓द्दे᳓वपत्नी अ᳓प्सरसाव᳓धीतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/03_yasmA_RNam.md">
-<details open><summary><h6>०३ यस्मा ऋणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/03_yasmA_RNam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

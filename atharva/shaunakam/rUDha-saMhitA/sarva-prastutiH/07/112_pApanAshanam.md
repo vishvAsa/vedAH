@@ -2,8 +2,8 @@
 title = "११२ पापनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/112_pApanAshanam/_index.md">
-<details open><summary><h2>११२ पापनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/112_pApanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 112 (117). For release from guilt and distress.
@@ -40,8 +40,8 @@ Translated: Henry, 44, 122; Griffith, i. 382.
 आ᳓पः सप्त᳓ सुस्रुवुर्देवी᳓स्ता᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/112_pApanAshanam/01_shumbhanI_dyAvApRthivI.md">
-<details open><summary><h6>०१ शुम्भनी द्यावापृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/112_pApanAshanam/01_shumbhanI_dyAvApRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -153,8 +153,8 @@ Radiant with light are Heaven and Earth, whose grace is nigh, whose sway is vast
 अ᳓थो यम᳓स्य प᳓ड्वीशाद्वि᳓श्वस्माद्देवकिल्बिषा᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/16_munchantu_mA.md">
-<details open><summary><h6>०२ मुञ्चन्तु मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/16_munchantu_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः

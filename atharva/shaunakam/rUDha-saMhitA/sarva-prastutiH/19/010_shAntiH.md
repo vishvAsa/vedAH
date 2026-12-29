@@ -2,8 +2,8 @@
 title = "०१० शान्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/010_shAntiH/_index.md">
-<details open><summary><h2>०१० शान्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/010_shAntiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 10. For well-being.
@@ -45,8 +45,8 @@ A prayer for the same
 श᳓मिन्द्रासो᳓मा सुविता᳓य शं᳓ योः᳓ शं᳓ न इ᳓न्द्रापूष᳓णा वा᳓जसातौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/01_shaM_na.md">
-<details open><summary><h6>०१ शं न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/01_shaM_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -507,8 +507,8 @@ Zum Heile sein mit Huld uns Indra, Agni, und die verehrten Varuna und Indra, Zu 
 शं᳓ नः सत्य᳓स्य सुय᳓मस्य शं᳓सः शं᳓ नो अर्यमा᳓ पुरुजातो᳓ अस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/02_shaM_no.md">
-<details open><summary><h6>०२ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/02_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1042,8 +1042,8 @@ Zum Heile sei uns Bhaga, sei uns Çansa, zum Heil die Güter und die Segensfüll
 शं᳓ नो देवा᳓नां सुह᳓वानि सन्तु
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/03_shaM_no.md">
-<details open><summary><h6>०३ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/03_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1520,8 +1520,8 @@ Zum Heil sei uns der Schöpfer und Erhalter, zum Heil durch eigne Kraft die beid
 शं᳓ नः सुकृ᳓तां सुकृता᳓नि सन्तु शं᳓ न इषिरो᳓ अभि᳓ वातु वा᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/04_shaM_no.md">
-<details open><summary><h6>०४ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/04_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1998,8 +1998,8 @@ Zum Heil uns Agni, dessen Antlitz leuchtet, zum Heil uns Mitra-Varuna, die Ritte
 शं᳓ नो र᳓जसस् प᳓तिर् अस्तु जिष्णुः᳓
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/05_shaM_no.md">
-<details open><summary><h6>०५ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/05_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2440,8 +2440,8 @@ Zum Heile sein beim Frühruf Erd' und Himmel, zum Heile uns die Luft, damit wir 
 शं᳓ नो रुद्रो᳓ रुद्रे᳓भिर्ज᳓लाषः शं᳓ नस्त्व᳓ष्टा ग्ना᳓भिरिह᳓ शृणोतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/06_shaM_na.md">
-<details open><summary><h6>०६ शं न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/06_shaM_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2876,8 +2876,8 @@ Zum Heil sei uns Gott Indra mit den Vasu's, mit den Aditja's Varuna, der Segner,
 शं᳓ नः स्व᳓रूणां मित᳓यो भवन्तु शं᳓ नः प्रस्वः᳙ श᳓म्वस्तु वे᳓दिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/07_shaM_naH.md">
-<details open><summary><h6>०७ शं नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/07_shaM_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -3363,8 +3363,8 @@ Zum Heile sei uns Soma, sei Gebet uns, zum Heile uns die Steine und die Opfer, Z
 शं᳓ नः प᳓र्वता ध्रुव᳓यो भवन्तु शं᳓ नः सि᳓न्धवः श᳓मु सन्त्वा᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/010_shAntiH/08_shaM_naH.md">
-<details open><summary><h6>०८ शं नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/010_shAntiH/08_shaM_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3458,8 +3458,8 @@ May the far-seeing Sun rise up to bless us: be the four quarters- of the heaven 
 शं᳓ नो वि᳓ष्णुः श᳓मु पूषा᳓ नो अस्तु शं᳓ नो भवि᳓त्रं श᳓म्वस्तु वायुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/09_shaM_no.md">
-<details open><summary><h6>०९ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/09_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -3941,8 +3941,8 @@ Durch ihr Gesetz sei Aditi uns heilvoll, zum Heile uns die glanzbegabten Maruts;
 शं᳓ नः पर्ज᳓न्यो भवतु प्रजा᳓भ्यः शं᳓ नः क्षे᳓त्रस्य प᳓तिरस्तु शम्भुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/10_shaM_no.md">
-<details open><summary><h6>१० शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/10_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः

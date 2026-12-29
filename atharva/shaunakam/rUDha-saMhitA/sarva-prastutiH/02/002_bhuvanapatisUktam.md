@@ -2,8 +2,8 @@
 title = "००२ भुवनपतिसूक्तम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/_index.md">
-<details open><summary><h2>००२ भुवनपतिसूक्तम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. To Gandharvas and Apsarases.
@@ -45,8 +45,8 @@ A charm to ensure success in gambling
 तं᳓ त्वा यौमि ब्र᳓ह्मणा दिव्य देव न᳓मस्ते अस्तु दिवि᳓ ते सध᳓स्थम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/01_divyo_gandharvo.md">
-<details open><summary><h6>०१ दिव्यो गन्धर्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/01_divyo_gandharvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -179,8 +179,8 @@ Lord of the World, divine Gandharva, only he should be honoured in the Tribes an
 मृडा᳓द्गन्धर्वो᳓ भु᳓वनस्य य᳓स्प᳓तिरे᳓क एव᳓ नमस्यः᳙ सुशे᳓वाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/02_divi_spRShTo.md">
-<details open><summary><h6>०२ दिवि स्पृष्टो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/02_divi_spRShTo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -276,8 +276,8 @@ Sky-reaching, like the Sun in brightness, holy, he who averts from us the Gods' 
 समुद्र᳓ आसां स᳓दनं म आहुर्य᳓तः सद्य᳓ आ᳓ च प᳓रा च य᳓न्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/03_anavadyAbhiH_samu.md">
-<details open><summary><h6>०३ अनवद्याभिः समु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/03_anavadyAbhiH_samu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -408,8 +408,8 @@ I came, I met these faultless, blameless beings: among the Apsarases was the Gan
 ता᳓भ्यो वो देवीर्न᳓म इ᳓त्कृणोमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/04_abhriye_didyunnaxatriye.md">
-<details open><summary><h6>०४ अभ्रिये दिद्युन्नक्षत्रिये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/04_abhriye_didyunnaxatriye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -495,8 +495,8 @@ Thou, Cloudy! ye who follow the Gandharva Visva-vasu, ye, Starry! Lightning-Flas
 ता᳓भ्यो गन्धर्व᳓भ्यो ऽप्सरा᳓भ्योऽकरं न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/05_yAH_klandAstamiShIchayo-xakAmA.md">
-<details open><summary><h6>०५ याः क्लन्दास्तमिषीचयोऽक्षकामा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/002_bhuvanapatisUktam/05_yAH_klandAstamiShIchayo-xakAmA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

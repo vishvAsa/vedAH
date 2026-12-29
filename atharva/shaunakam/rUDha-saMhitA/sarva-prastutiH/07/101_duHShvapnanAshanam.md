@@ -2,8 +2,8 @@
 title = "१०१ दुःष्वप्ननाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/101_duHShvapnanAshanam/_index.md">
-<details open><summary><h2>१०१ दुःष्वप्ननाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/101_duHShvapnanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 101 (106). As to food enjoyed in a dream.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 444; Henry, 40, 115; Griffith, i. 378.—Given by Bergaig
 स᳓र्वं त᳓दस्तु मे शिवं᳓ नहि᳓ त᳓द्दृष्य᳓ते दि᳓वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/101_duHShvapnanAshanam/01_yatsvapne_annamashnAmi.md">
-<details open><summary><h6>०१ यत्स्वप्ने अन्नमश्नामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/101_duHShvapnanAshanam/01_yatsvapne_annamashnAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०९६ चिकित्सा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/096_chikitsA/_index.md">
-<details open><summary><h2>०९६ चिकित्सा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/096_chikitsA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 96. For relief from sin and distress.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 506; Grill, 38, 168; Griffith, i. 297; Bloomfield, 44, 50
 बृ᳓हस्प᳓तिप्रसूतास्ता᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/096_chikitsA/01_yA_oShadhayaH.md">
-<details open><summary><h6>०१ या ओषधयः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/096_chikitsA/01_yA_oShadhayaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -127,8 +127,8 @@ The many plants of hundred shapes and forms that Soma rules as King, Commanded b
 अ᳓थो यम᳓स्य प᳓ड्वीशाद्वि᳓श्वस्माद्देवकिल्बिषा᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/16_munchantu_mA.md">
-<details open><summary><h6>०२ मुञ्चन्तु मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/16_munchantu_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -594,8 +594,8 @@ Befreit mich von des Fluches Drang und von dem Strick des Varuna, Von Jama's Net
 सो᳓मस्ता᳓नि स्वध᳓या नः पुनातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/096_chikitsA/03_yachchaxuShA_manasA.md">
-<details open><summary><h6>०३ यच्चक्षुषा मनसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/096_chikitsA/03_yachchaxuShA_manasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

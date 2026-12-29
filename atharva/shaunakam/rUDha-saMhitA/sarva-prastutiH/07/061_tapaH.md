@@ -2,8 +2,8 @@
 title = "०६१ तपः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/061_tapaH/_index.md">
-<details open><summary><h2>०६१ तपः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/061_tapaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 61 (63). For success of penance.
@@ -45,8 +45,8 @@ A prayer for sacred knowledge and its fruits
 प्रियाः᳓ श्रुत᳓स्य भूयास्मा᳓युष्मन्तः सुमेध᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/061_tapaH/01_yadagne_tapasA.md">
-<details open><summary><h6>०१ यदग्ने तपसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/061_tapaH/01_yadagne_tapasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -158,8 +158,8 @@ Since, Agni, with our fervent zeal we undergo austerity, May we be dear to Sacre
 श्रुता᳓नि शृण्व᳓न्तो वय᳓मा᳓युष्मन्तः सुमेध᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/061_tapaH/02_agne_tapastapyAmaha.md">
-<details open><summary><h6>०२ अग्ने तपस्तप्यामह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/061_tapaH/02_agne_tapastapyAmaha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

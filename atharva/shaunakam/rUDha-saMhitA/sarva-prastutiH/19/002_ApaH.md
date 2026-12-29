@@ -2,8 +2,8 @@
 title = "००२ आपः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/_index.md">
-<details open><summary><h2>००२ आपः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. Praise and prayer to the waters.
@@ -45,8 +45,8 @@ A hymn to all waters
 शं᳓ ते सनिष्यदा᳓ आ᳓पः श᳓मु ते सन्तु वर्ष्याः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/01_shaM_ta.md">
-<details open><summary><h6>०१ शं त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/01_shaM_ta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ Blest be the Streams from hills of snow, sweet be spring Waters unto thee. Sweet
 शं᳓ ते खनित्रि᳓मा आ᳓पः शं᳓ याः᳓ कुम्भे᳓भिरा᳓भृताः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/02_shaM_ta.md">
-<details open><summary><h6>०२ शं त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/02_shaM_ta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -259,8 +259,8 @@ Sweet unto thee be Waters of the waste and Waters of the pool. Sweet be the Wate
 भिष᳓ग्भ्यो भिष᳓क्तरा आ᳓पो अ᳓च्छा वदामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/03_anabhrayaH_khanamAnA.md">
-<details open><summary><h6>०३ अनभ्रयः खनमाना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/03_anabhrayaH_khanamAnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -346,8 +346,8 @@ To those who delve without a tool to dig, the wise, the deeply moved, To Waters 
 अपा᳓म᳓ह प्रणे᳓जने᳓ऽश्वा भवथ वाजि᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/04_apAmaha_divyAnAmapAm.md">
-<details open><summary><h6>०४ अपामह दिव्यानामपाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/04_apAmaha_divyAnAmapAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -432,8 +432,8 @@ Bathed in the Waters verily divine, in water of the streams, Bathed in the Water
 य᳓थैव᳓ तृप्यते म᳓यस्ता᳓स्त आ᳓ दत्त भेषजीः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/05_tA_apaH.md">
-<details open><summary><h6>०५ ता अपः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/05_tA_apaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

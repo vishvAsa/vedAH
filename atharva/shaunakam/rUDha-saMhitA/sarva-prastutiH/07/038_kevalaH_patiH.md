@@ -2,8 +2,8 @@
 title = "०३८ केवलः पतिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/_index.md">
-<details open><summary><h2>०३८ केवलः पतिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 38 (39). To win and fix a man's love: with a plant.
@@ -45,8 +45,8 @@ A maiden's love-charm
 परायतो᳓ निव᳓र्तनमायतः᳓ प्रतिन᳓न्दनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/01_idaM_khanAmi.md">
-<details open><summary><h6>०१ इदं खनामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/01_idaM_khanAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -157,8 +157,8 @@ I dig this Healing Herb that makes my lover look on me and weep; That bids the p
 ते᳓ना नि᳓ कुर्वे त्वा᳓महं᳓ य᳓था ते᳓ऽसानि सु᳓प्रिया ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/02_yenA_nichakra.md">
-<details open><summary><h6>०२ येना निचक्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/02_yenA_nichakra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -245,8 +245,8 @@ This Herb wherewith the Asuri drew Indra downward from the Gods, With this same 
 प्रती᳓ची वि᳓श्वान्देवा᳓न्तां᳓ त्वाच्छा᳓वदामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/03_pratIchI_somamasi.md">
-<details open><summary><h6>०३ प्रतीची सोममसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/03_pratIchI_somamasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -361,8 +361,8 @@ Thou art the peer of Soma, yea, thou art the equal of the Sun, The peer of all t
 म᳓मे᳓द᳓सस्त्वं᳓ के᳓वलो ना᳓न्या᳓सां कीर्त᳓याश्चन᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/04_ahaM_vadAmi.md">
-<details open><summary><h6>०४ अहं वदामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/04_ahaM_vadAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -456,8 +456,8 @@ I am the speaker here, not thou: speak thou where the assembly meets. Thou shalt
 इयं᳓ ह म᳓ह्यं त्वा᳓मो᳓षधिर्बद्ध्वे᳓व न्या᳓नयत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/05_yadi_vAsi.md">
-<details open><summary><h6>०५ यदि वासि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/05_yadi_vAsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "००५ ब्रह्मचर्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/_index.md">
-<details open><summary><h2>००५ ब्रह्मचर्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. Extolling the Vedic student (brahmacārin).
@@ -45,8 +45,8 @@ A glorification of the Brahmachgri or religious student
 स᳓ दाधार पृथिवीं᳓ दि᳓वं च स᳓ आचार्यं᳙ त᳓पसा पिपर्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/01_brahmachArIShNaMshcharati_rodasI.md">
-<details open><summary><h6>०१ ब्रह्मचारीष्णंश्चरति रोदसी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/01_brahmachArIShNaMshcharati_rodasI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -170,8 +170,8 @@ Stirring both worlds the Brahmachari moveth: in him the deities are all one-mind
 गन्धर्वा᳓ एनम᳓न्वायन्त्र᳓यस्त्रिंशत्त्रिशताः᳓ षट्सहस्राः᳓ स᳓र्वान्त्स᳓ देवां᳓स्त᳓पसा पिपर्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/02_brahmachAriNaM_pitaro.md">
-<details open><summary><h6>०२ ब्रह्मचारिणं पितरो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/02_brahmachAriNaM_pitaro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -263,8 +263,8 @@ After the Brahmachari go the Fathers, the heavenly hosts, all Gods in separate o
 तं᳓ रा᳓त्रीस्तिस्र᳓ उद᳓रे बिभर्ति तं᳓ जातं᳓ द्र᳓ष्टुमभिसं᳓यन्ति देवाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/03_AchArya_upanayamAno.md">
-<details open><summary><h6>०३ आचार्य उपनयमानो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/03_AchArya_upanayamAno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -352,8 +352,8 @@ The Master, welcoming his new disciple, into his bowels takes the Brahmachari. T
 ब्रह्मचारी᳓ समि᳓धा मे᳓खलया श्र᳓मेण लोकां᳓स्त᳓पसा पिपर्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/04_iyaM_samitpRthivI.md">
-<details open><summary><h6>०४ इयं समित्पृथिवी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/04_iyaM_samitpRthivI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -445,8 +445,8 @@ This log is earth, the second log is heaven: he fills the air's mid region with 
 त᳓स्माज्जातं᳓ ब्रा᳓ह्मणं ब्र᳓ह्म ज्येष्ठं᳓ देवा᳓श्च स᳓र्वे अमृ᳓तेन साक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/05_pUrvo_jAto.md">
-<details open><summary><h6>०५ पूर्वो जातो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/05_pUrvo_jAto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -570,8 +570,8 @@ The Brahmachari, earlier born than Brahma, sprang up through Fervour, robed in h
 स᳓ सद्य᳓ एति पू᳓र्वस्मादु᳓त्तरं समुद्रं᳓ लोका᳓न्त्संगृ᳓भ्य मु᳓हुराच᳓रिक्रत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/06_brahmachAryeti_samidhA.md">
-<details open><summary><h6>०६ ब्रह्मचार्येति समिधा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/06_brahmachAryeti_samidhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -692,8 +692,8 @@ Lighted by fuel goes the Brahmachari, clad in black-buck skin, consecrate, long-
 ग᳓र्भो भूत्वा᳓मृ᳓तस्य यो᳓नावि᳓न्द्रो ह भूत्वा᳓सुरांस्ततर्ह ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/07_brahmachArI_janayanbrahmApo.md">
-<details open><summary><h6>०७ ब्रह्मचारी जनयन्ब्रह्मापो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/07_brahmachArI_janayanbrahmApo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -812,8 +812,8 @@ The Brahmachari, fathering Prayer, world, Waters, Viraj, Praja- pati, and Parame
 ते᳓ रक्षति त᳓पसा ब्रह्मचारी᳓ त᳓स्मिन्देवाः᳓ सं᳓मनसो भवन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/08_AchAryastataxa_nabhasI.md">
-<details open><summary><h6>०८ आचार्यस्ततक्ष नभसी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/08_AchAryastataxa_nabhasI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -905,8 +905,8 @@ The Master fashioned both these cloudy regions, profound and spacious pair, the 
 ते᳓ कृत्वा᳓ समि᳓धावु᳓पास्ते त᳓योरा᳓र्पिता भु᳓वनानि वि᳓श्वा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/09_imAM_bhUmim.md">
-<details open><summary><h6>०९ इमां भूमिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/09_imAM_bhUmim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1030,8 +1030,8 @@ The Brahmachari first of all brought hither this ample earth as alms, and heaven
 तौ᳓ रक्षति त᳓पसा ब्रह्मचारी᳓ त᳓त्के᳓वलं कृणुते ब्र᳓ह्म विद्वा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/10_arvAganyaH_paro.md">
-<details open><summary><h6>१० अर्वागन्यः परो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/10_arvAganyaH_paro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1125,8 +1125,8 @@ Both treasuries of sacred lore lie hidden, one hitherward, beyond heaven's ridge
 त᳓योः श्रयन्ते रश्म᳓यो᳓ऽधि दृढा᳓स्ता᳓ना᳓ तिष्ठति त᳓पसा ब्रह्मचारी᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/11_arvAganya_ito.md">
-<details open><summary><h6>११ अर्वागन्य इतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/11_arvAganya_ito.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1257,8 +1257,8 @@ Hitherward one, hence from the earth the other, two Agnis meet between these clo
 ब्रह्मचारी᳓ सिञ्चति सा᳓नौ रे᳓तः पृथिव्यां᳓ ते᳓न जीवन्ति प्रदि᳓शश्च᳓तस्रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/12_abhikrandanstanayannaruNaH_shitingo.md">
-<details open><summary><h6>१२ अभिक्रन्दन्स्तनयन्नरुणः शितिङ्गो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/12_abhikrandanstanayannaruNaH_shitingo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1389,8 +1389,8 @@ Thundering, shouting, ruddy-hued, and pallid, he bears along the earth great man
 ता᳓सामर्चीं᳓षि पृ᳓थगभ्रे᳓ चरन्ति ता᳓सामा᳓ज्यं पु᳓रुषो वर्ष᳓मा᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/13_agnau_sUrye.md">
-<details open><summary><h6>१३ अग्नौ सूर्ये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/13_agnau_sUrye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1517,8 +1517,8 @@ The Brahmachari stores with fuel Waters, and Fire, and Sun, and Moon, and Matari
 जीमू᳓ता आसन्त्स᳓त्वानस्तै᳓रिदं᳓ स्व᳙रा᳓भृतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/14_AchAryo_mRtyurvaruNaH.md">
-<details open><summary><h6>१४ आचार्यो मृत्युर्वरुणः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/14_AchAryo_mRtyurvaruNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1635,8 +1635,8 @@ The Master is Death, Varuna, Soma, the plants of earth, and milk. The thunder-cl
 त᳓द्ब्रह्मचारी᳓ प्रा᳓यच्छत्स्वा᳓न्मित्रो᳓ अ᳓ध्यात्म᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/15_amA_ghRtam.md">
-<details open><summary><h6>१५ अमा घृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/15_amA_ghRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1731,8 +1731,8 @@ Varuna, made a Master, takes at home the butter to himself. Whatever with Prajap
 प्रजा᳓पतिर्वि᳓ राजति विरा᳓डि᳓न्द्रोऽभवद्वशी᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/16_AchAryo_brahmachArI.md">
-<details open><summary><h6>१६ आचार्यो ब्रह्मचारी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/16_AchAryo_brahmachArI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1812,8 +1812,8 @@ The pupil is the Master, yea, the pupil is Prajapati. Prajapati shines bright; t
 आचार्यो᳙ ब्रह्मच᳓र्येण ब्रह्मचारि᳓णमिच्छते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/17_brahmacharyeNa_tapasA.md">
-<details open><summary><h6>१७ ब्रह्मचर्येण तपसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/17_brahmacharyeNa_tapasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1916,8 +1916,8 @@ By Fervour and by self-restraint the King protects the realm he rules. By self-r
 अनड्वा᳓न्ब्रह्मच᳓र्येणा᳓श्वो घासं᳓ जिगीर्षति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/18_brahmacharyeNa_kanyA.md">
-<details open><summary><h6>१८ ब्रह्मचर्येण कन्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/18_brahmacharyeNa_kanyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2003,8 +2003,8 @@ By self-restraint a maiden finds a youth to be her wedded lord. By self-restrain
 इ᳓न्द्रो ह ब्रह्मच᳓र्येण देवे᳓भ्यः स्व᳙रा᳓भरत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/19_brahmacharyeNa_tapasA.md">
-<details open><summary><h6>१९ ब्रह्मचर्येण तपसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/19_brahmacharyeNa_tapasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2087,8 +2087,8 @@ By Fervour and by self-restraint the Gods draye Death away from them, And Indra 
 संवत्सरः᳓ सह᳓र्तु᳓भिस्ते᳓ जाता᳓ ब्रह्मचारि᳓णः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/20_oShadhayo_bhUtabhavyamahorAtre.md">
-<details open><summary><h6>२० ओषधयो भूतभव्यमहोरात्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/20_oShadhayo_bhUtabhavyamahorAtre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2194,8 +2194,8 @@ The plants, what is and what shall be, day, night, the tall tree of the wood, Th
 अपक्षाः᳓ पक्षि᳓णश्च ये᳓ ते᳓ जाता᳓ ब्रह्मचारि᳓णः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/21_pArthivA_divyAH.md">
-<details open><summary><h6>२१ पार्थिवा दिव्याः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/21_pArthivA_divyAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2288,8 +2288,8 @@ All creatures of the earth and heaven, tame animals and sylvan beasts, Winged an
 ता᳓न्त्स᳓र्वान्ब्र᳓ह्म रक्षति ब्रह्मचारि᳓ण्या᳓भृतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/22_pRthaksarve_prAjApatyAH.md">
-<details open><summary><h6>२२ पृथक्सर्वे प्राजापत्याः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/22_pRthaksarve_prAjApatyAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2399,8 +2399,8 @@ All children of Prajapati have breath distinctly in themselves. The Brahma that 
 त᳓स्माज्जातं᳓ ब्रा᳓ह्मणं ब्र᳓ह्म ज्येष्ठं᳓ देवा᳓श्च स᳓र्वे अमृ᳓तेन साक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/23_devAnAmetatpariShUtamanabhyArUDhaM_charati.md">
-<details open><summary><h6>२३ देवानामेतत्परिषूतमनभ्यारूढं चरति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/23_devAnAmetatpariShUtamanabhyArUDhaM_charati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2492,8 +2492,8 @@ Piled up on high, but never yet ascended, that power of deities is brightly shin
 प्राणापानौ᳓ जन᳓यन्ना᳓द्व्यानं᳓ वा᳓चं म᳓नो हृ᳓दयं ब्र᳓ह्म मेधा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/24_brahmachArI_brahma.md">
-<details open><summary><h6>२४ ब्रह्मचारी ब्रह्म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/24_brahmachArI_brahma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2585,8 +2585,8 @@ The Brahmachari wields the radiant Brahma wherein all Gods are woven close toget
 च᳓क्षुः श्रो᳓त्रं य᳓शो अस्मा᳓सु धेह्य᳓न्नं रे᳓तो लो᳓हितमुद᳓रम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/25_chaxuH_shrotram.md">
-<details open><summary><h6>२५ चक्षुः श्रोत्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/25_chaxuH_shrotram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2663,8 +2663,8 @@ Bestow on us the power of sight and hearing, glory and food and seed and blood a
 स᳓ स्नातो᳓ बभ्रुः᳓ पिङ्गलः᳓ पृथिव्यां᳓ बहु᳓ रोचते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/26_tAni_kalpad.md">
-<details open><summary><h6>२६ तानि कल्पद् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/26_tAni_kalpad.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

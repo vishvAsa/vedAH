@@ -1,8 +1,8 @@
 +++
 title = "०७८ दम्पत्यो रयिप्राप्तये प्रार्थना"
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/_index.md">
-<details open><summary><h2>०७८ दम्पत्यो रयिप्राप्तये प्रार्थना ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 78. For matrimonial happiness.
@@ -46,8 +46,8 @@ A nuptial benediction
 तां᳓ र᳓सेनाभि᳓ वर्धताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/01_tena_bhUtena.md">
-<details open><summary><h6>०१ तेन भूतेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/01_tena_bhUtena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -145,8 +145,8 @@ Let this man be again bedewed with this presented sacrifice. And comfort with th
 रय्या᳓ सह᳓स्रवर्चसेमौ᳓ स्ताम᳓नुपक्षितौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/02_abhi_vardhatAm.md">
-<details open><summary><h6>०२ अभि वर्धताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/02_abhi_vardhatAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -262,8 +262,8 @@ With life's sap let him comfort her, and raise her high with princely sway. In w
 त्व᳓ष्टा सह᳓स्रमा᳓युंषि दीर्घ᳓मा᳓युः कृणोतु वाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/03_tvaShTA_jAyAmajanayattvaShTAsyai.md">
-<details open><summary><h6>०३ त्वष्टा जायामजनयत्त्वष्टास्यै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/03_tvaShTA_jAyAmajanayattvaShTAsyai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

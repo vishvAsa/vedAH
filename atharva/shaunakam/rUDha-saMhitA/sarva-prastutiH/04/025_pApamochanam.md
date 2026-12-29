@@ -2,8 +2,8 @@
 title = "०२५ पापमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/_index.md">
-<details open><summary><h2>०२५ पापमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 25. Praise and prayer to Vāyu and Savitar.
@@ -45,8 +45,8 @@ A hymn of prayer and praise to Vayu and Savitar
 यौ᳓ वि᳓श्वस्य परिभू᳓ बभूव᳓थुस्तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/01_vAyoH_saviturvidathAni.md">
-<details open><summary><h6>०१ वायोः सवितुर्विदथानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/01_vAyoH_saviturvidathAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -279,8 +279,8 @@ who have become the two overlords of all: release us from transgression.
 य᳓योः प्रायं᳓ ना᳓न्वानशे क᳓श्चन᳓ तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/02_yayoH_sankhyAtA.md">
-<details open><summary><h6>०२ ययोः सङ्ख्याता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/02_yayoH_sankhyAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -374,8 +374,8 @@ Ye who have counted up the earth's expanses, and in the sky smoothed out the air
 युवं᳓ वायो सविता᳓ च भु᳓वनानि रक्षथस्तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/03_tava_vrate.md">
-<details open><summary><h6>०३ तव व्रते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/03_tava_vrate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -467,8 +467,8 @@ Beauteously bright! men rest in thy dominion when thou hast risen up and hastene
 सं᳓ ह्यू᳙र्ज᳓या सृज᳓थः सं᳓ ब᳓लेन तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/04_apeto_vAyo.md">
-<details open><summary><h6>०४ अपेतो वायो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/04_apeto_vAyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -599,8 +599,8 @@ Hence, Vayu, Savitar drive evil action, chase Simida away, drive off the demons.
 अयक्ष्म᳓तातिं म᳓ह इह᳓ धत्तं तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/05_rayiM_me.md">
-<details open><summary><h6>०५ रयिं मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/05_rayiM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -727,8 +727,8 @@ Of their own selves let Savitar and Vayu send favourable strength and wealth and
 अर्वा᳓ग्वाम᳓स्य प्रव᳓तो नि᳓ यच्छतं तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/06_pra_sumatim.md">
-<details open><summary><h6>०६ प्र सुमतिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/06_pra_sumatim.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -854,8 +854,8 @@ Ye, Savitar and Vayu, to assist us, enjoy the hymn and the delightful cheerer. C
 स्तौ᳓मि देवं᳓ सविता᳓रं च वायुं᳓ तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/07_upa_shreShThA.md">
-<details open><summary><h6>०७ उप श्रेष्ठा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/07_upa_shreShThA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

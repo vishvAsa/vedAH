@@ -2,8 +2,8 @@
 title = "०८५ अरिष्टनेमिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/085_ariShTanemiH/_index.md">
-<details open><summary><h2>०८५ अरिष्टनेमिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/085_ariShTanemiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 85 (90). Invocation of Tārkshya.
@@ -45,8 +45,8 @@ A charm to ensure victory in battle
 अ᳓रिष्टनेमिं पृतनाजि᳓माशुं᳓ स्वस्त᳓ये ता᳓र्क्ष्यमिहा᳓ हुवेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/178/01_tyamU_Shu.md">
-<details open><summary><h6>०१ त्यमू षु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/178/01_tyamU_Shu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - तार्क्ष्यः

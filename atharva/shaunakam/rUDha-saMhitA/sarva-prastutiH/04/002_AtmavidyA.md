@@ -2,8 +2,8 @@
 title = "००२ आत्मविद्या"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/_index.md">
-<details open><summary><h2>००२ आत्मविद्या ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. To the unknown god.
@@ -40,8 +40,8 @@ Translated: as a RV. hymn, by Max Müller, Ancient Sanskrit Literature (1859), p
 यो᳙ऽस्ये᳓शे द्विप᳓दो य᳓श्च᳓तुष्पदः क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/01_ya_AtmadA.md">
-<details open><summary><h6>०१ य आत्मदा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/01_ya_AtmadA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -147,8 +147,8 @@ oblation?'⌋
 य᳓स्य छाया᳓मृ᳓तं य᳓स्य मृत्युः᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/02_yaH_prANato.md">
-<details open><summary><h6>०२ यः प्राणतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/02_yaH_prANato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -241,8 +241,8 @@ control. The Anukr. passes without notice the deficiency in **b**.
 य᳓स्यासौ᳓ प᳓न्था र᳓जसो विमा᳓नः क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/03_yaM_krandasI.md">
-<details open><summary><h6>०३ यं क्रन्दसी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/03_yaM_krandasI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -342,8 +342,8 @@ but calls it simply *dyulokasthaḥ*.
 य᳓स्यासौ᳓ सू᳓रो वि᳓ततो महित्वा᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/04_yasya_dyaururvI.md">
-<details open><summary><h6>०४ यस्य द्यौरुर्वी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/04_yasya_dyaururvI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -445,8 +445,8 @@ irregularity of **b**.
 इमा᳓श्च प्रदि᳓शो य᳓स्य बाहू᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/05_yasya_vishve.md">
-<details open><summary><h6>०५ यस्य विश्वे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/05_yasya_vishve.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -547,8 +547,8 @@ make harsh and difficult resolutions.
 या᳓सु देवी᳓ष्व᳓धि देव᳓ आ᳓सीत्क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/06_Apo_agre.md">
-<details open><summary><h6>०६ आपो अग्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/06_Apo_agre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -652,8 +652,8 @@ of RV.⌋
 स᳓ दाधार पृथिवी᳓मुत᳓ द्यां᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/121/01_hiraNyagarbhaH_samavartatAgre.md">
-<details open><summary><h6>०७ हिरण्यगर्भः समवर्तताग्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/121/01_hiraNyagarbhaH_samavartatAgre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कः
@@ -1502,8 +1502,8 @@ Der Gold-entsprossne kam zuerst ins Dasein, geboren als der einz'ge Herr des Wel
 त᳓स्योत᳓ जा᳓यमानस्यो᳓ल्ब आसीद्धिरण्य᳓यः क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/08_Apo_vatsam.md">
-<details open><summary><h6>०८ आपो वत्सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/08_Apo_vatsam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

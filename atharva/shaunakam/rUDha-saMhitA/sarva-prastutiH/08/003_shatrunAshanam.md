@@ -2,8 +2,8 @@
 title = "००३ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/_index.md">
-<details open><summary><h2>००३ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 3. To Agni: against sorcerers and demons.
@@ -48,8 +48,8 @@ A prayer for the destruction of demons
 शि᳓शानो अग्निः᳓ क्र᳓तुभिः स᳓मिद्धः स᳓ नो दि᳓वा स᳓ रिषः᳓ पातु न᳓क्तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/01_raxohaNaM_vAjinamA.md">
-<details open><summary><h6>०१ रक्षोहणं वाजिनमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/01_raxohaNaM_vAjinamA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -453,8 +453,8 @@ Ich netz' mit Fett den starken Rakschastödter und geh den Freund um ausgedehnte
 आ᳓ जिह्व᳓या मू᳓रदेवान्रभस्व क्रव्या᳓दो वृष्ट्वा᳓पि धत्स्वास᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/02_ayodaMShTro_archiShA.md">
-<details open><summary><h6>०२ अयोदंष्ट्रो अर्चिषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/02_ayodaMShTro_archiShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -832,8 +832,8 @@ Mit ehernem Gebiss ergreif, entflammter, die Zauberer mit Glut, o Wesenkenner; M
 उता᳓न्त᳓रिक्षे प᳓रि याह्यग्ने ज᳓म्भैः सं᳓ धेह्यभि᳓ यातुधा᳓नान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/03_ubhobhayAvinnupa_dhehi.md">
-<details open><summary><h6>०३ उभोभयाविन्नुप धेहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/03_ubhobhayAvinnupa_dhehi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -1246,8 +1246,8 @@ Leg an die obern und die untern Zähne, versehn mit beiden, angefacht, verwunden
 प्र᳓ प᳓र्वाणि जातवेदः शृणीहि क्रव्या᳓त्क्रविष्णु᳓र्वि᳓ चिनोत्वेनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/04_agne_tvacham.md">
-<details open><summary><h6>०४ अग्ने त्वचम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/04_agne_tvacham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1370,8 +1370,8 @@ Pierce through the Yatudhana's skin, O Agni; let the destroying dart with fire c
 उता᳓न्त᳓रिक्षे प᳓तन्तं यातुधा᳓नं त᳓म᳓स्ता विध्य श᳓र्वा शि᳓शानः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/05_yatredAnIM_pashyasi.md">
-<details open><summary><h6>०५ यत्रेदानीं पश्यसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/05_yatredAnIM_pashyasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1491,8 +1491,8 @@ Where now thou seest, Agni Jatavedas! a Yatudhana, standing still or roaming. Or
 ता᳓भिर्विध्य हृ᳓दये यातुधा᳓नान्प्रतीचो᳓ बाहू᳓न्प्र᳓ति भङ्ग्ध्येषाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/06_yajnairiShUH_sannamamAno.md">
-<details open><summary><h6>०६ यज्ञैरिषूः सन्नममानो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/06_yajnairiShUH_sannamamAno.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1611,8 +1611,8 @@ Bending thy shafts through sacrifices, Agni! dipping thine arrows in the hymn to
 अ᳓ग्ने पू᳓र्वो नि᳓ जहि शो᳓शुचान आमा᳓दः क्ष्वि᳓ङ्कास्त᳓मदन्त्वे᳓नीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/07_utArabdhAntspRNuhi_jAtaveda.md">
-<details open><summary><h6>०७ उतारब्धान्त्स्पृणुहि जातवेद ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/07_utArabdhAntspRNuhi_jAtaveda.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1715,8 +1715,8 @@ Rescue the captives also, Jatavedas! yea, those whom Yatudha- nas' spears have c
 त᳓मा᳓ रभस्व समि᳓धा यविष्ठ नृच᳓क्षसश्च᳓क्षुषे रन्धयैनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/08_iha_pra.md">
-<details open><summary><h6>०८ इह प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/08_iha_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -2139,8 +2139,8 @@ Hier sprich es aus, o Agni, wer das sein mag, der Zauberer, der solche Dinge aus
 हिंस्रं᳓ र᳓क्षांस्यभि᳓ शो᳓शुचानं मा᳓ त्वा दभन्यातुधा᳓ना नृचक्षः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/09_tIxNenAgne_chaxuShA.md">
-<details open><summary><h6>०९ तीक्ष्णेनाग्ने चक्षुषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/09_tIxNenAgne_chaxuShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -2512,8 +2512,8 @@ Behüt mit scharfem Blick das Opfer, Agni, den guten Göttern führ es vor, o we
 त᳓स्याग्ने पृष्टी᳓र्ह᳓रसा शृणीहि त्रेधा᳓ मू᳓लं यातुधा᳓नस्य वृश्च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/10_nRchaxA_raxaH.md">
-<details open><summary><h6>१० नृचक्षा रक्षः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/10_nRchaxA_raxaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -2920,8 +2920,8 @@ Als Männerschauer blicke das Gespenst an bei Menschen und zerbrich ihm Kopf und
 त᳓मर्चि᳓षा स्फू᳓र्ज᳓यञ्जातवेदः समक्ष᳓मेनं गृणते᳓ नि᳓ युङ्ग्धि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/11_triryAtudhAnaH_prasitiM.md">
-<details open><summary><h6>११ त्रिर्यातुधानः प्रसितिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/11_triryAtudhAnaH_prasitiM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -3322,8 +3322,8 @@ Den Zaubrer bringe dreimal in dein Fangnetz, der den Gerechten schlägt durch Un
 त᳓या विध्य हृ᳓दये यातुधा᳓नान्
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/13_yadagne_adya.md">
-<details open><summary><h6>१२ यदग्ने अद्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/13_yadagne_adya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -3738,8 +3738,8 @@ Wenn paarweis' heut die Bösen fluchen, Agni, wenn redend rauhe Worte sie erzeug
 प᳓रार्चि᳓षा मू᳓रदेवाञ्छृणीहि प᳓रासुतृ᳓पः शो᳓शुचतः शृणीहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/13_parA_shRNIhi.md">
-<details open><summary><h6>१३ परा शृणीहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/13_parA_shRNIhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3836,8 +3836,8 @@ With fervent heat exterminate the demons: destroy the fiends with glow and flame
 वाचा᳓स्तेनं श᳓रव ऋच्छन्तु म᳓र्मन्वि᳓श्वस्यैतु प्र᳓सितिं यातुधा᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/15_parAdya_devA.md">
-<details open><summary><h6>१४ पराद्य देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/15_parAdya_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -4241,8 +4241,8 @@ Den Bösen mögen Götter heut zermalmen, die rauhen Flüche auf ihn selbst sich
 यो᳓ अघ्न्या᳓या भ᳓रति क्षीर᳓मग्ने ते᳓षां शीर्षा᳓णि ह᳓रसा᳓पि वृश्च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/16_yaH_pauruSheyeNa.md">
-<details open><summary><h6>१५ यः पौरुषेयेण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/16_yaH_pauruSheyeNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -4616,8 +4616,8 @@ Der Böse, welcher von dem Fleisch des Menschen, des Rosses und des Viehes sich 
 प᳓रैणान्देवः᳓ सविता᳓ ददातु प᳓रा भाग᳓मो᳓षधीनां जयन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/18_viShaM_gavAM.md">
-<details open><summary><h6>१६ विषं गवाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/18_viShaM_gavAM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -5026,8 +5026,8 @@ Das Gift der Kühe mög der Zaubrer trinken, vom ew'gen Wohlsein sei getrennt de
 पीयू᳓षमग्ने यतम᳓स्ति᳓तृप्सात्तं᳓ प्रत्य᳓ञ्चमर्चि᳓षा विध्य म᳓र्मणि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/17_saMvatsarINaM_paya.md">
-<details open><summary><h6>१७ संवत्सरीणं पय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/17_saMvatsarINaM_paya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -5432,8 +5432,8 @@ Die Milch der Kuh ergiesst sich alle Jahre; nicht trink von ihr der Böse, Mensc
 सह᳓मूरान᳓नु दह क्रव्या᳓दो मा᳓ ते हेत्या᳓ मुक्षत दै᳓व्यायाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/19_sanAdagne_mRNasi.md">
-<details open><summary><h6>१८ सनादग्ने मृणसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/19_sanAdagne_mRNasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -5836,8 +5836,8 @@ Du tilgst von je die Zaubergeister Agni, und nie besiegen dich im Kampf Gespenst
 प्र᳓ति त्ये᳓ ते अज᳓रासस्त᳓पिष्ठा अघ᳓शंसं शो᳓शुचतो दहन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/20_tvaM_no.md">
-<details open><summary><h6>१९ त्वं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/20_tvaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -6216,8 +6216,8 @@ Beschütz von unten, Agni, uns von oben, beschirme uns von hinten und von vorne,
 स᳓खा स᳓खायमज᳓रो जरिम्णे᳓ अ᳓ग्ने म᳓र्ताँ अ᳓मर्त्यस्त्वं᳓ नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/21_pashchAtpurastAdadharAdudaktAtkaviH_kAvyena.md">
-<details open><summary><h6>२० पश्चात्पुरस्तादधरादुतोत्तरात्कविः काव्येन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/21_pashchAtpurastAdadharAdudaktAtkaviH_kAvyena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -6624,8 +6624,8 @@ Von vorn, von hinten, oben und von unten mit Weisheit, weiser, schütz uns rings
 अथर्वव᳓ज्ज्यो᳓तिषा दै᳓व्येन सत्यं᳓ धू᳓र्वन्तमचि᳓तं न्यो᳙ष ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/12_tadagne_chaxuH.md">
-<details open><summary><h6>२१ तदग्ने चक्षुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/12_tadagne_chaxuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -7048,8 +7048,8 @@ Dies Auge, Agni, setze ein dem Sänger, mit dem du siehst den Huf-beraubten Nach
 धृष᳓द्वर्णं दिवे᳓दिवे हन्ता᳓रं भङ्गुरा᳓वतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/22_pari_tvAgne.md">
-<details open><summary><h6>२२ परि त्वाग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/22_pari_tvAgne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -7632,8 +7632,8 @@ Dich, starker Agni, setzen wir als Burg, o weiser, um uns her; Der kühn du glä
 अ᳓ग्ने तिग्मे᳓न शोचि᳓षा त᳓पुरग्राभिरर्चि᳓भिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/23_viSheNa_bhangurAvataH.md">
-<details open><summary><h6>२३ विषेण भङ्गुरावतः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/23_viSheNa_bhangurAvataH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -7944,8 +7944,8 @@ Vertilge die verderblichen, durch Gift und Brand die Geisterschar, Mit flammensp
 प्रा᳓देवीर्मायाः᳓ सहते दुरे᳓वाः शि᳓शीते शृ᳓ङ्गे र᳓क्षोभ्यो विनि᳓क्ष्वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/24_vi_jyotiShA.md">
-<details open><summary><h6>२४ वि ज्योतिषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/24_vi_jyotiShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -8039,8 +8039,8 @@ Agni shines far and wide with lofty splendour, and by his great- ness makes all 
 ता᳓भ्यां दुर्हा᳓र्दमभिदा᳓सन्तं किमीदि᳓नं प्रत्य᳓ञ्चमर्चि᳓षा जातवेदो वि᳓ निक्ष्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/25_ye_te.md">
-<details open><summary><h6>२५ ये ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/25_ye_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -8169,8 +8169,8 @@ Thy two unwasting horns, O Jatavedas, keen-pointed weapons, sharpened by devotio
 शु᳓चिः पावक᳓ ई᳓ड्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/015/10_agnI_raxAMsi.md">
-<details open><summary><h6>२६ अग्नी रक्षांसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/015/10_agnI_raxAMsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः

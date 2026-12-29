@@ -2,8 +2,8 @@
 title = "००२ रुद्रः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/_index.md">
-<details open><summary><h2>००२ रुद्रः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. To Rudra, especially as Bhava and śarva.
@@ -49,8 +49,8 @@ Prayer and praise to Bhava, Sarva and Rudra
 प्र᳓तिहितामा᳓यतां मा᳓ वि᳓ स्राष्टं मा᳓ नो हिंसिष्टं द्विप᳓दो मा᳓ च᳓तुष्पदः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/01_bhavAsharvau_mRDatam.md">
-<details open><summary><h6>०१ भवाशर्वौ मृडतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/01_bhavAsharvau_mRDatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -176,8 +176,8 @@ Bhava and Sarva, spare us, be not hostile. Homage to you, twin Lords of beasts a
 म᳓क्षिकास्ते पशुपते व᳓यांसि ते विघसे᳓ मा᳓ विदन्त ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/02_shune_kroShTre.md">
-<details open><summary><h6>०२ शुने क्रोष्ट्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/02_shune_kroShTre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -309,8 +309,8 @@ Cast not our bodies to the dog or jackal, nor, Lord of Beasts! to carrion-kites 
 न᳓मस्ते रुद्र कृण्मः सहस्राक्षा᳓यामर्त्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/03_krandAya_te.md">
-<details open><summary><h6>०३ क्रन्दाय ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/03_krandAya_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -430,8 +430,8 @@ We offer homage to thy shout, Bhava! thy breath, thy racking pains: Homage, Immo
 अभीवर्गा᳓द्दिव᳓स्प᳓र्यन्त᳓रिक्षाय ते न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/04_purastAtte_namaH.md">
-<details open><summary><h6>०४ पुरस्तात्ते नमः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/04_purastAtte_namaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -514,8 +514,8 @@ We offer reverence to thee from eastward, and from north and south, From all the
 त्वचे᳓ रूपा᳓य संदृ᳓शे प्रतीची᳓नाय ते न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/05_mukhAya_te.md">
-<details open><summary><h6>०५ मुखाय ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/05_mukhAya_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -598,8 +598,8 @@ Homage, O Bhava, Lord of Beasts, unto thy face and all thine eyes, To skin, and 
 दद्भ्यो᳓ गन्धा᳓य ते न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/06_angebhyasta_udarAya.md">
-<details open><summary><h6>०६ अङ्गेभ्यस्त उदराय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/06_angebhyasta_udarAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -701,8 +701,8 @@ We offer homage to thy limbs, thy belly, and thy tongue, and mouth we offer homa
 रुद्रे᳓णार्धकघाति᳓ना ते᳓न मा᳓ स᳓मरामहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/07_astrA_nIlashikhaNDena.md">
-<details open><summary><h6>०७ अस्त्रा नीलशिखण्डेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/07_astrA_nIlashikhaNDena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -813,8 +813,8 @@ Never may we contend with him, the mighty archer, thousand- eyed. Rudra who wear
 मा᳓ नोऽभि᳓ मांस्त न᳓मो अस्त्वस्मै ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/08_sa_no.md">
-<details open><summary><h6>०८ स नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/08_sa_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -938,8 +938,8 @@ May he, may Bhava from all sides avoid us, avoid us even as fire avoids the wate
 त᳓वेमे᳓ प᳓ञ्च पश᳓वो वि᳓भक्ता गा᳓वो अ᳓श्वाः पु᳓रुषा अजाव᳓यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/09_chaturnamo_aShTakRtvo.md">
-<details open><summary><h6>०९ चतुर्नमो अष्टकृत्वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/09_chaturnamo_aShTakRtvo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1063,8 +1063,8 @@ Four times, eight times be homage paid to Bhava, yea, Lord of Beasts, ten times 
 त᳓वेदं᳓ स᳓र्वमात्मन्व᳓द्य᳓त्प्राण᳓त्पृथिवी᳓म᳓नु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/10_tava_chatasraH.md">
-<details open><summary><h6>१० तव चतस्रः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/10_tava_chatasraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1154,8 +1154,8 @@ Thine the four regions, thine are earth and heaven, thine, Mighty One, this firm
 स᳓ नो मृड पशुपते न᳓मस्ते परः᳓ क्रोष्टा᳓रो अभिभाः᳓ श्वा᳓नः परो᳓ यन्त्वघरु᳓दो विकेश्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/11_uruH_kosho.md">
-<details open><summary><h6>११ उरुः कोशो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/11_uruH_kosho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1294,8 +1294,8 @@ Thine is this ample wealth-containing storehouse that holds with- in it all thes
 रुद्र᳓स्ये᳓षुश्चरति देवहेति᳓स्त᳓स्यै न᳓मो यतम᳓स्यां दिशी᳙तः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/12_dhanurbibharShi_haritam.md">
-<details open><summary><h6>१२ धनुर्बिभर्षि हरितम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/12_dhanurbibharShi_haritam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1414,8 +1414,8 @@ A yellow bow of gold thou wieldest, slaying its hundred, tufted God! smiting its
 पश्चा᳓दनुप्र᳓युङ्क्षे तं᳓ विद्ध᳓स्य पदनी᳓रिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/13_yobhiyAto_nilayate.md">
-<details open><summary><h6>१३ योभियातो निलयते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/13_yobhiyAto_nilayate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1527,8 +1527,8 @@ Thou, Rudra, followest close the foe who lies in wait to conquer thee. Even as a
 ता᳓भ्यां न᳓मो यतम᳓स्यां दिशी᳙तः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/14_bhavArudrau_sayujA.md">
-<details open><summary><h6>१४ भवारुद्रौ सयुजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/14_bhavArudrau_sayujA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1612,8 +1612,8 @@ Accordant and allies, Bhava and Rudra, with mighty strength ye go to deeds of va
 न᳓मस्ते रुद्र ति᳓ष्ठत आ᳓सीनायोत᳓ ते न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/15_namaste-stvAyate_namo.md">
-<details open><summary><h6>१५ नमस्तेऽस्त्वायते नमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/15_namaste-stvAyate_namo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1700,8 +1700,8 @@ Be homage, Rudra, unto thee approaching and departing hence! Homage to thee when
 भवा᳓य च शर्वा᳓य चोभा᳓भ्यामकरं न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/16_namaH_sAyam.md">
-<details open><summary><h6>१६ नमः सायम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/16_namaH_sAyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1784,8 +1784,8 @@ Homage at evening and at morn, homage at night, homage by day . To Bhava and to 
 मो᳓पाराम जिह्व᳓ये᳓यमानम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/17_sahasrAxamatipashyaM_purastAdrudramasyantam.md">
-<details open><summary><h6>१७ सहस्राक्षमतिपश्यं पुरस्ताद्रुद्रमस्यन्तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/17_sahasrAxamatipashyaM_purastAdrudramasyantam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1872,8 +1872,8 @@ Let us not outrage with our tongue far-seeing Rudra, thousand- eyed, Inspired wi
 पू᳓र्वे प्र᳓तीमो न᳓मो अस्त्वस्मै ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/18_shyAvAshvaM_kRShNamasitam.md">
-<details open><summary><h6>१८ श्यावाश्वं कृष्णमसितम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/18_shyAvAshvaM_kRShNamasitam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1991,8 +1991,8 @@ Foremost we go to meet his car, the chariot of the long-haired God, Drawn by bro
 अन्य᳓त्रास्म᳓द्दिव्यां᳓ शा᳓खां वि᳓ धूनु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/19_mA_no-bhi.md">
-<details open><summary><h6>१९ मा नोऽभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/19_mA_no-bhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2084,8 +2084,8 @@ Cast not thy club at us, thy heavenly weapon. Lord of Beasts, be not wroth with 
 मा᳓ त्व᳓या स᳓मरामहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/20_mA_no.md">
-<details open><summary><h6>२० मा नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/20_mA_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2197,8 +2197,8 @@ Do us no harm, but comfort us: avoid thou us, and be not wroth. Never let us con
 अन्य᳓त्रोग्र वि᳓ वर्तय पि᳓यारूणां प्रजां᳓ जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/21_mA_no.md">
-<details open><summary><h6>२१ मा नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/21_mA_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2285,8 +2285,8 @@ Covet not thou our kine or men, covet not thou our goats or sheep. Elsewhither, 
 अभिपूर्वं᳓ निर्ण᳓यते न᳓मो अस्त्वस्मै ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/22_yasya_takmA.md">
-<details open><summary><h6>२२ यस्य तक्मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/22_yasya_takmA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2403,8 +2403,8 @@ Homage to him whose weapon, Cough or Fever, assails one like the neighing of a s
 त᳓स्मै न᳓मो दश᳓भिः श᳓क्वरीभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/23_yontarixe_tiShThati.md">
-<details open><summary><h6>२३ योन्तरिक्षे तिष्ठति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/23_yontarixe_tiShThati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2487,8 +2487,8 @@ Homage be paid him with ten Sakvari verses who stands established in the air's m
 त᳓व यक्षं᳓ पशुपते अप्स्व᳙न्त᳓स्तु᳓भ्यं क्षरन्ति दिव्या᳓ आ᳓पो वृधे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/24_tubhyamAraNyAH_pashavo.md">
-<details open><summary><h6>२४ तुभ्यमारण्याः पशवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/24_tubhyamAraNyAH_pashavo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2585,8 +2585,8 @@ For thee were forest beasts and sylvan creatures placed in the wood, and small b
 न᳓ ते दूरं᳓ न᳓ परिष्ठा᳓स्ति ते भव सद्यः᳓ स᳓र्वान्प᳓रि पश्यसि भू᳓मिं पू᳓र्वस्माद्धंस्यु᳓त्तरस्मिन्समुद्रे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/25_shiMshumArA_ajagarAH.md">
-<details open><summary><h6>२५ शिंशुमारा अजगराः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/25_shiMshumArA_ajagarAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2697,8 +2697,8 @@ Porpoises, serpents, strange aquatic monsters, fishes, and things unclean at whi
 अन्य᳓त्रास्म᳓द्विद्यु᳓तं पातयैता᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/26_mA_no.md">
-<details open><summary><h6>२६ मा नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/26_mA_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2785,8 +2785,8 @@ O'erwhelm us not with Fever or with poison, nor, Rudra! with the fire that comes
 त᳓स्मै न᳓मो यतम᳓स्यां दिशी᳙तः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/27_bhavo_divo.md">
-<details open><summary><h6>२७ भवो दिवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/27_bhavo_divo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2876,8 +2876,8 @@ Ruler of heaven and Lord of earth is Bhava: Bhava hath filled the spacious air's
 यः᳓ श्रद्द᳓धाति स᳓न्ति देवा᳓ इ᳓ति च᳓तुष्पदे द्विप᳓देऽस्य मृड ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/28_bhava_rAjanyajamAnAya.md">
-<details open><summary><h6>२८ भव राजन्यजमानाय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/28_bhava_rAjanyajamAnAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2963,8 +2963,8 @@ King Bhava, favour him who offers worship, for thou art Pasupati, Lord of victim
 मा᳓ नो हिंसीः पित᳓रं मात᳓रं च स्वां᳓ तन्वं᳙ रुद्र मा᳓ रीरिषो नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/29_mA_no.md">
-<details open><summary><h6>२९ मा नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/29_mA_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3108,8 +3108,8 @@ Harm thou among us neither great nor little, not one who bears us, not our futur
 इदं᳓ महा᳓स्येभ्यः श्व᳓भ्यो अकरं न᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/30_rudrasyailabakArebhyo-saMsUktagilebhyaH_idam.md">
-<details open><summary><h6>३० रुद्रस्यैलबकारेभ्योऽसंसूक्तगिलेभ्यः इदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/30_rudrasyailabakArebhyo-saMsUktagilebhyaH_idam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3214,8 +3214,8 @@ This lowly reverence have I paid to Rudra's dogs with mighty mouths, Hounds terr
 न᳓मस्ते देव से᳓नाभ्यः स्वस्ति᳓ नो अ᳓भयं च नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/31_namaste_ghoShiNIbhyo.md">
-<details open><summary><h6>३१ नमस्ते घोषिणीभ्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/31_namaste_ghoShiNIbhyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

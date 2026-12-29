@@ -2,8 +2,8 @@
 title = "००१ दुःखमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/_index.md">
-<details open><summary><h2>००१ दुःखमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. Paryāya the first.
@@ -43,8 +43,8 @@ On the preparation and use of holy water, with, a prayer for purification and fr
 अ᳓तिसृष्टो अपां᳓वृषभो᳓ऽतिसृष्टा अग्न᳓यो दिव्याः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/01_atisRShTo_apAMvRShabho-tisRShTA.md">
-<details open><summary><h6>०१ अतिसृष्टो अपांवृषभोऽतिसृष्टा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/01_atisRShTo_apAMvRShabho-tisRShTA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -120,8 +120,8 @@ The Bull of the Waters hath been let go; the heavenly fires have been let go.
 रुज᳓न्परिरुज᳓न्मृण᳓न्प्रमृण᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/02_rujanparirujanmRNanpramRNan.md">
-<details open><summary><h6>०२ रुजन्परिरुजन्मृणन्प्रमृणन् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/02_rujanparirujanmRNanpramRNan.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -190,8 +190,8 @@ Breaking, breaking down, crushing, crushing to pieces,
 म्रोको᳓ मनोहा᳓खनो᳓ निर्दाह᳓ आत्मदू᳓षिस्तनूदू᳓षिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/03_mroko_manohAkhano.md">
-<details open><summary><h6>०३ म्रोको मनोहाखनो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/03_mroko_manohAkhano.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -270,8 +270,8 @@ Mroka, mind-destroying, rooting up, consuming, ruiner of the soul, ruiner of the
 इदं᳓ त᳓म᳓तिसृजामि तं᳓ मा᳓भ्य᳓वनिक्षि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/04_idaM_tamatisRjAmi.md">
-<details open><summary><h6>०४ इदं तमतिसृजामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/04_idaM_tamatisRjAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -343,8 +343,8 @@ Here I let him go: thou washest me clean of him.
 ते᳓नत᳓मभ्य᳓तिसृजामो यो᳙स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/05_tenatamabhyatisRjAmo_yosmAndveShTi.md">
-<details open><summary><h6>०५ तेनतमभ्यतिसृजामो योस्मान्द्वेष्टि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/05_tenatamabhyatisRjAmo_yosmAndveShTi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -427,8 +427,8 @@ With this we let him loose who hates us and whom we hate.
 अपा᳓म᳓ग्रमसिसमुद्रं᳓ वोऽभ्य᳓वसृजामि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/06_apAmagramasisamudraM_vo-bhyavasRjAmi.md">
-<details open><summary><h6>०६ अपामग्रमसिसमुद्रं वोऽभ्यवसृजामि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/06_apAmagramasisamudraM_vo-bhyavasRjAmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -501,8 +501,8 @@ Thou art in front of the waters. I let loose your sea.
 यो᳓प्स्व᳙ग्नि᳓र᳓ति तं᳓ सृजामि म्रोकं᳓ खनिं᳓ तनूदू᳓षिम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/07_yopsvagnirati_tam.md">
-<details open><summary><h6>०७ योप्स्वग्निरति तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/07_yopsvagnirati_tam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -580,8 +580,8 @@ I let loose the Agni who is within the waters, Mroka the up- rooter, the destroy
 यो᳓ व आपोऽग्नि᳓राविवे᳓श स᳓ एष᳓ य᳓द्वो घोरं᳓ त᳓देत᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/08_yo_va.md">
-<details open><summary><h6>०८ यो व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/08_yo_va.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -659,8 +659,8 @@ Your Agni who entered into the waters, even he here is that very dread of yours.
 इ᳓न्द्रस्य वइन्द्रिये᳓णाभि᳓ षिञ्चेत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/09_indrasya_vaindriyeNAbhi.md">
-<details open><summary><h6>०९ इन्द्रस्य वइन्द्रियेणाभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/09_indrasya_vaindriyeNAbhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -730,8 +730,8 @@ May he anoint you with Indra's own mighty power!
 अरिप्रा᳓ आ᳓पोअ᳓प रिप्र᳓मस्म᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/10_ariprA_Apoapa.md">
-<details open><summary><h6>१० अरिप्रा आपोअप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/10_ariprA_Apoapa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -802,8 +802,8 @@ May stainless waters cleanse us from defilement.
 प्रा᳓स्म᳓दे᳓नोवहन्तु प्र᳓ दुःष्व᳓प्न्यं वहन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/11_prAsmadenovahantu_pra.md">
-<details open><summary><h6>११ प्रास्मदेनोवहन्तु प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/11_prAsmadenovahantu_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -877,8 +877,8 @@ May they carry sin away from us, may they carry away from us the evil dream.
 शिवे᳓न माच᳓क्षुषा पश्यतापः शिव᳓या तन्वो᳓प स्पृशत त्व᳓चं मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/12_shivena_mAchaxuShA.md">
-<details open><summary><h6>१२ शिवेन माचक्षुषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/12_shivena_mAchaxuShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -956,8 +956,8 @@ Look on me with a friendly eye, O, Waters, and touch my skin with your auspiciou
 शिवा᳓नग्नी᳓नप्सुष᳓दो हवामहे म᳓यि क्षत्रं᳓ व᳓र्च आ᳓ धत्त देवीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/13_shivAnagnInapsuShado_havAmahe.md">
-<details open><summary><h6>१३ शिवानग्नीनप्सुषदो हवामहे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/13_shivAnagnInapsuShado_havAmahe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

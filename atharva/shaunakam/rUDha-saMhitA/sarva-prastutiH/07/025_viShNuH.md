@@ -2,8 +2,8 @@
 title = "०२५ विष्णुः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/025_viShNuH/_index.md">
-<details open><summary><h2>०२५ विष्णुः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/025_viShNuH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 25 (26). Praise to Vishṇu and Varuṇa.
@@ -45,8 +45,8 @@ Praise of Vishnu and Varuna
 यौ᳓ प᳓त्येते अ᳓प्रतीतौ स᳓होभिर्वि᳓ष्णुमगन्व᳓रुणं पूर्व᳓हूतिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/025_viShNuH/01_yayorojasA_skabhitA.md">
-<details open><summary><h6>०१ ययोरोजसा स्कभिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/025_viShNuH/01_yayorojasA_skabhitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -301,8 +301,8 @@ To those most mighty hath it gone, most manly in vigour, by whose strength the w
 पुरा᳓ देव᳓स्य ध᳓र्मणा स᳓होभिर्वि᳓ष्णुमगन्व᳓रुणं पूर्व᳓हूतिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/025_viShNuH/02_yasyedaM_pradishi.md">
-<details open><summary><h6>०२ यस्येदं प्रदिशि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/025_viShNuH/02_yasyedaM_pradishi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

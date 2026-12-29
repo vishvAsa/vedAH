@@ -2,8 +2,8 @@
 title = "०११ दीर्घायुः प्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/_index.md">
-<details open><summary><h2>०११ दीर्घायुः प्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 11. For relief from disease, and for long life.
@@ -45,8 +45,8 @@ A charm for the recovery of a dangerously sick man
 ग्रा᳓हिर्जग्रा᳓ह य᳓द्येत᳓देनं त᳓स्या इन्द्राग्नी प्र᳓ मुमुक्तमेनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/161/01_munchAmi_tvA.md">
-<details open><summary><h6>०१ मुञ्चामि त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/161/01_munchAmi_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राजयक्ष्मघ्नं
@@ -473,8 +473,8 @@ Damit du lebest, lös' ich dich durch Opfer von unerkannter und von schwerer Kra
 त᳓मा᳓ हरामि नि᳓रृतेरुप᳓स्थाद᳓स्पार्षमेनं शत᳓शारदाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/161/02_yadi_xitAyuryadi.md">
-<details open><summary><h6>०२ यदि क्षितायुर्यदि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/161/02_yadi_xitAyuryadi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राजयक्ष्मघ्नं
@@ -868,8 +868,8 @@ Wenn er halb todt ist oder heimgegangen, wenn er genaht ist schon dem Todesantli
 इ᳓न्द्रो य᳓थैनं शर᳓दो न᳓यात्य᳓ति वि᳓श्वस्य दुरित᳓स्य पार᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/03_sahasrAxeNa_shatavIryeNa.md">
-<details open><summary><h6>०३ सहस्राक्षेण शतवीर्येण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/03_sahasrAxeNa_shatavIryeNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -987,8 +987,8 @@ With sacrifice thousand-eyed and hundred-powered, bringing a hundred lives, have
 शतं᳓ त इ᳓न्द्रो अग्निः᳓ सविता᳓ बृ᳓हस्प᳓तिः शता᳓युषा हवि᳓षा᳓हार्षमेनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/04_shataM_jIva.md">
-<details open><summary><h6>०४ शतं जीव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/04_shataM_jIva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1115,8 +1115,8 @@ Live, waxing in thy strength a hundred autumns, live through a hundred springs, 
 व्य᳙न्ये᳓ यन्तु मृत्य᳓वो या᳓नाहु᳓रि᳓तरान्छत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/05_pra_vishatam.md">
-<details open><summary><h6>०५ प्र विशतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/05_pra_vishatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1210,8 +1210,8 @@ Breath, Respiration, come to him, as two car-oxen to their stall! Let all the ot
 श᳓रीरमस्या᳓ङ्गानि जर᳓से वहतं पु᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/06_ihaiva_stam.md">
-<details open><summary><h6>०६ इहैव स्तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/06_ihaiva_stam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1297,8 +1297,8 @@ Breath, Respiration, stay ye here. Go ye not hence away from him, Bring, so that
 जरा᳓ त्वा भद्रा᳓ नेष्ट व्य᳙न्ये᳓ यन्तु मृत्य᳓वो या᳓नाहु᳓रि᳓तरान्छत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/07_jarAyai_tvA.md">
-<details open><summary><h6>०७ जरायै त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/07_jarAyai_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1390,8 +1390,8 @@ I give thee over to old age, make thee the subject of old age. Let kindly old ag
 तं᳓ ते सत्य᳓स्य ह᳓स्ताभ्यामु᳓दमुञ्चद्बृ᳓हस्प᳓तिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/08_abhi_tvA.md">
-<details open><summary><h6>०८ अभि त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/08_abhi_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

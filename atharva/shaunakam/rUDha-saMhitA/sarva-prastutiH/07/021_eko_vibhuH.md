@@ -2,8 +2,8 @@
 title = "०२१ एको विभुः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/021_eko_vibhuH/_index.md">
-<details open><summary><h2>०२१ एको विभुः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/021_eko_vibhuH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 21 (22). In praise of the sun.
@@ -45,8 +45,8 @@ A funeral stanza
 स᳓ पूर्व्यो᳓ नू᳓तनमावि᳓वासत्तं᳓ वर्तनि᳓र᳓नु वावृत ए᳓कमि᳓त्पुरु᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/021_eko_vibhuH/01_sameta_vishve.md">
-<details open><summary><h6>०१ समेत विश्वे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/021_eko_vibhuH/01_sameta_vishve.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

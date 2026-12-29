@@ -2,8 +2,8 @@
 title = "०१८ वनस्पतिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/018_vanaspatiH/_index.md">
-<details open><summary><h2>०१८ वनस्पतिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/018_vanaspatiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 18. Against a rival wife: with a plant.
@@ -41,8 +41,8 @@ A jealous wife's incantation against a rival
 य᳓या सप᳓त्नीं बा᳓धते य᳓या संविन्द᳓ते प᳓तिम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/01_imAM_khanAmyoShadhiM.md">
-<details open><summary><h6>०१ इमां खनाम्योषधिम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/01_imAM_khanAmyoShadhiM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उपनिषत्सपत्नीबाधनं
@@ -386,8 +386,8 @@ Ich grabe diese Pflanze aus, dies Kraut, das reich an Kräften ist, Durch das di
 सप᳓त्नीं मे प᳓रा णुद प᳓तिं मे के᳓वलं कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/02_uttAnaparNe_subhage.md">
-<details open><summary><h6>०२ उत्तानपर्णे सुभगे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/02_uttAnaparNe_subhage.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उपनिषत्सपत्नीबाधनं
@@ -720,8 +720,8 @@ Breitblättrige, glückselige, du gottgesandte, kräftige, Die Mitfrau blase mir
 प᳓रामेव᳓ पराव᳓तं सप᳓त्नीं गमयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/018_vanaspatiH/03_nahi_te.md">
-<details open><summary><h6>०३ नहि ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/018_vanaspatiH/03_nahi_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -817,8 +817,8 @@ Indeed he hath not named her name: thou with this husband dalliest not, Far into
 अधः᳓ सप᳓त्नी या᳓ म᳓मा᳓धरा सा᳓धराभ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/03_uttarAhamuttara_uttareduttarAbhyaH.md">
-<details open><summary><h6>०४ उत्तराहमुत्तर उत्तरेदुत्तराभ्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/03_uttarAhamuttara_uttareduttarAbhyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उपनिषत्सपत्नीबाधनं
@@ -1165,8 +1165,8 @@ Ich bin voll Macht, o mächtige, und mächt'ger als die mächtigsten; Ohnmächti
 उभे᳓ स᳓हस्वती भूत्वा᳓ सप᳓त्नीं मे सहावहै ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/05_ahamasmi_sahamAnAtha.md">
-<details open><summary><h6>०५ अहमस्मि सहमानाथो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/05_ahamasmi_sahamAnAtha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उपनिषत्सपत्नीबाधनं
@@ -1518,8 +1518,8 @@ Ich bin es, die den Sieg gewinnt, und du, o Kraut, bist siegreich auch; Wir beid
 मा᳓म᳓नु प्र᳓ ते म᳓नो वत्सं᳓ गौ᳓रिव धावतु पथा᳓ वा᳓रिव धावतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/018_vanaspatiH/06_abhi_te-dhAm.md">
-<details open><summary><h6>०६ अभि तेऽधाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/018_vanaspatiH/06_abhi_te-dhAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

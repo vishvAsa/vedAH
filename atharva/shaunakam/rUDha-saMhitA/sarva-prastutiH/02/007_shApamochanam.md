@@ -2,8 +2,8 @@
 title = "००७ शापमोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/_index.md">
-<details open><summary><h2>००७ शापमोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7. Against curses and cursers: with a plant.
@@ -45,8 +45,8 @@ A counter-charm against imprecation and malignity
 आ᳓पो म᳓लमिव प्रा᳓णैक्षीत्स᳓र्वान्म᳓च्छप᳓थाँ अ᳓धि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/01_aghadviShTA_devajAtA.md">
-<details open><summary><h6>०१ अघद्विष्टा देवजाता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/01_aghadviShTA_devajAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -134,8 +134,8 @@ Hated by sinners, sprung from Gods, this Plant that turns the curse away Hath wa
 ब्रह्मा᳓ य᳓न्मन्युतः᳓ श᳓पात्स᳓र्वं त᳓न्नो अधस्पद᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/02_yashcha_sApatnaH.md">
-<details open><summary><h6>०२ यश्च सापत्नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/02_yashcha_sApatnaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -223,8 +223,8 @@ All curses of a rival, each curse of a female relative, Curse uttered by an augr
 ते᳓न सह᳓स्रकाण्डेन प᳓रि णः पाहि विश्व᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/03_divo_mUlamavatatam.md">
-<details open><summary><h6>०३ दिवो मूलमवततम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/03_divo_mUlamavatatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -307,8 +307,8 @@ Spread on the surface of the earth, downward from heaven thy root depends: With 
 अ᳓रातिर्नो मा᳓ तारीन्मा᳓ नस्तारिशु᳓रभि᳓मातयः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/04_pari_mAm.md">
-<details open><summary><h6>०४ परि माम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/04_pari_mAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -404,8 +404,8 @@ Guard on all sides this woman, guard my children, us, and all our wealth! Let no
 च᳓क्षुर्मन्त्रस्य दुर्हा᳓र्दः पृष्टी᳓र᳓पि शृणीमसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/05_shaptArametu_shapatho.md">
-<details open><summary><h6>०५ शप्तारमेतु शपथो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/05_shaptArametu_shapatho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

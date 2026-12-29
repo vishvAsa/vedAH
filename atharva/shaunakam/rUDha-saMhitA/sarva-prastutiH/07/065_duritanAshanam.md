@@ -2,8 +2,8 @@
 title = "०६५ दुरितनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/_index.md">
-<details open><summary><h2>०६५ दुरितनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 65 (67). To the plant apāmārgá: for cleansing.
@@ -45,8 +45,8 @@ A charm against imprecation and threatened evils
 स᳓र्वान्म᳓च्छप᳓थाँ अ᳓धि व᳓रीयो यावया इतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/01_pratIchInaphalo_hi.md">
-<details open><summary><h6>०१ प्रतीचीनफलो हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/01_pratIchInaphalo_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -131,8 +131,8 @@ With retroverted fruit hast thou, O Apamarga, sprung and grown. Hence into dista
 त्व᳓या त᳓द्विश्वतोमुखा᳓पामार्गा᳓प मृज्महे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/02_yadduShkRtaM_yachChamalam.md">
-<details open><summary><h6>०२ यद्दुष्कृतं यच्छमलम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/02_yadduShkRtaM_yachChamalam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -218,8 +218,8 @@ Whatever evil we have done, whatever vile or sinful act, With thee, O Apamarga, 
 अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द᳓प मृज्महे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/03_shyAvadatA_kunakhinA.md">
-<details open><summary><h6>०३ श्यावदता कुनखिना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/03_shyAvadatA_kunakhinA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

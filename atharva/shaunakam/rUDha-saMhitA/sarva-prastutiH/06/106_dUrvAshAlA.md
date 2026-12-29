@@ -2,8 +2,8 @@
 title = "१०६ दूर्वाशाला"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/_index.md">
-<details open><summary><h2>१०६ दूर्वाशाला ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 106. Against fire in the house.
@@ -40,8 +40,8 @@ Translated: Ludwig, Der Rigveda, iv. 422; Grill, 63, 170; Bloomfield, AJP. xi. 3
 उ᳓त्सो वा त᳓त्र जा᳓यतां ह्रदो᳓ वा पुण्ड᳓रीकवान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/01_Ayane_te.md">
-<details open><summary><h6>०१ आयने ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/01_Ayane_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -156,8 +156,8 @@ Let flowery Durva grass grow up about thine exit and approach. There let a sprin
 म᳓ध्ये ह्रद᳓स्य नो गृहाः᳓ पराची᳓ना मु᳓खा कृधि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/02_apAmidaM_nyayanam.md">
-<details open><summary><h6>०२ अपामिदं न्ययनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/02_apAmidaM_nyayanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -242,8 +242,8 @@ This is the place where waters meet, here is the gathering of the flood. Our hom
 शीत᳓ह्रदा हि᳓ नो भु᳓वोऽग्नि᳓ष्कृणोतु भेषज᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/03_himasya_tvA.md">
-<details open><summary><h6>०३ हिमस्य त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/03_himasya_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०२९ राष्ट्राभिवर्धनम्, सपत्नक्षयणं च"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/_index.md">
-<details open><summary><h2>०२९ राष्ट्राभिवर्धनम्, सपत्नक्षयणं च ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 29. For a chief's success: with an amulet.
@@ -45,8 +45,8 @@ A charm to secure the supremacy of a dethroned King
 ते᳓नास्मा᳓न्ब्रह्मणस्पते ऽभि᳓ राष्ट्रा᳓य वर्धय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/01_abhIvartena_haviShA.md">
-<details open><summary><h6>०१ अभीवर्तेन मणिना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/01_abhIvartena_haviShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -398,8 +398,8 @@ Durch Opfer, welches Sieg verleiht, durch das auch Indra Sieg gewann, Durch das 
 अभि᳓ पृतन्य᳓न्तं तिष्ठाभि᳓ यो᳓ नो दुरस्य᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/02_abhivRtya_sapatnAnabhi.md">
-<details open><summary><h6>०२ अभिवृत्य सपत्नानभि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/02_abhivRtya_sapatnAnabhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -748,8 +748,8 @@ Besiege, die uns feindlich sind und unsre Nebenbuhler auch; Dem, der uns angreif
 अभि᳓ त्वा वि᳓श्वा भूता᳓न्यभीवर्तो᳓ य᳓था᳓ससि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/03_abhi_tvA.md">
-<details open><summary><h6>०३ अभि त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/03_abhi_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -1113,8 +1113,8 @@ Zum Sieg hat dich Gott Savitar, zum Siege Soma dich geführt, Zum Siege alle Wes
 राष्ट्रा᳓य म᳓ह्यं बध्यतां सप᳓त्नेभ्यः पराभु᳓वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/04_abhIvarto_abhibhavaH.md">
-<details open><summary><h6>०४ अभीवर्तो अभिभवः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/04_abhIvarto_abhibhavaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1195,8 +1195,8 @@ Slayer of rivals, vanquisher, may that victorious Amulet Be bound on me for rega
 य᳓थाहं᳓ शत्रुहो᳓ ऽसान्यसपत्नः᳓ सपत्नहा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/05_udasau_sUryo.md">
-<details open><summary><h6>०५ उदसौ सूर्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/05_udasau_sUryo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1308,8 +1308,8 @@ Yon Sun hath mounted up on high, and this my word hath mounted up That I may smi
 य᳓थाह᳓मेषां᳓ वीरा᳓णां विरा᳓जानि ज᳓नस्य च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/06_sapatnaxayaNo_vRShAbhirAShTro.md">
-<details open><summary><h6>०६ सपत्नक्षयणो वृषाभिराष्ट्रो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/06_sapatnaxayaNo_vRShAbhirAShTro.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "००४ दीर्घायुःप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/_index.md">
-<details open><summary><h2>००४ दीर्घायुःप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 4. Against various evils: with a jan̄giḍá amulet.
@@ -45,8 +45,8 @@ A charm to ensure health and prosperity by wearing an amulet
 मणिं᳓ विष्कन्धदू᳓षणं जङ्गिडं᳓ बिभृमो वय᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/01_dIrghAyutvAya_bRhate.md">
-<details open><summary><h6>०१ दीर्घायुत्वाय बृहते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/01_dIrghAyutvAya_bRhate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -134,8 +134,8 @@ For length of life, for mighty joy, uninjured, ever showing strength. We wear Vi
 मणिः᳓ सह᳓स्रवीर्यः प᳓रि णः पातु विश्व᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/02_jangiDo_jambhAdvisharAdviShkandhAdabhishochanAt.md">
-<details open><summary><h6>०२ जङ्गिडो जम्भाद्विशराद्विष्कन्धादभिशोचनात् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/02_jangiDo_jambhAdvisharAdviShkandhAdabhishochanAt.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -222,8 +222,8 @@ Amulet of a thousand powers, Jangida save us, all around. From Jambha, and from 
 अयं᳓ नो विश्व᳓भेषजो जङ्गिडः᳓ पात्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/03_ayaM_viShkandham.md">
-<details open><summary><h6>०३ अयं विष्कन्धम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/03_ayaM_viShkandham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -307,8 +307,8 @@ This overcomes Vishkandha, this chases the greedy fiends away: May this our pana
 वि᳓ष्कन्धं स᳓र्वा र᳓क्षांसि व्यायामे᳓ सहामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/04_devairdattena_maNinA.md">
-<details open><summary><h6>०४ देवैर्दत्तेन मणिना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/04_devairdattena_maNinA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -388,8 +388,8 @@ With Jangida that brings delight, Amulet given by the Gods, We in the conflict o
 अ᳓रण्यादन्य᳓ आ᳓भृतः कृष्या᳓ अन्यो᳓ र᳓सेभ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/05_shaNashcha_mA.md">
-<details open><summary><h6>०५ शणश्च मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/05_shaNashcha_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -504,8 +504,8 @@ May Cannabis and Jangida preserve me from Vishkandha,-- that Brought to us from 
 अ᳓थो स᳓हस्वान् जङ्गिडः᳓ प्र᳓ ण आ᳓युंषि तारिषत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/06_kRtyAdUShirayaM_maNiratho.md">
-<details open><summary><h6>०६ कृत्यादूषिरयं मणिरथो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/004_dIrghAyuHprAptiH/06_kRtyAdUShirayaM_maNiratho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

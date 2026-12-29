@@ -2,8 +2,8 @@
 title = "०१९ अजरं क्षत्रम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/_index.md">
-<details open><summary><h2>०१९ अजरं क्षत्रम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 19. To help friends against enemies.
@@ -45,8 +45,8 @@ A glorification of the office of a king's household priest
 सं᳓शितं क्षत्र᳓मज᳓रमस्तु जिष्णु᳓र्ये᳓षाम᳓स्मि पुरो᳓हितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/01_saMshitaM_ma.md">
-<details open><summary><h6>०१ संशितं म ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/01_saMshitaM_ma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -171,8 +171,8 @@ Quickened is this my priest rank, quickened is manly strength and force, Quicken
 वृश्चा᳓मि श᳓त्रूणां बाहू᳓नने᳓न हवि᳓षाह᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/02_samahameShAM_rAShTram.md">
-<details open><summary><h6>०२ समहमेषां राष्ट्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/02_samahameShAM_rAShTram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -261,8 +261,8 @@ I quicken these men's princely sway, the might, the manly strength and force; I 
 क्षिणा᳓मि ब्र᳓ह्मणामि᳓त्रानु᳓न्नयामि स्वा᳓नह᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/03_nIchaiH_padyantAmadhare.md">
-<details open><summary><h6>०३ नीचैः पद्यन्तामधरे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/03_nIchaiH_padyantAmadhare.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -353,8 +353,8 @@ Down fall the men, low let them lie, who fight against our mighty prince, I ruin
 इ᳓न्द्रस्य व᳓ज्रात्ती᳓क्ष्णीयांसो ये᳓षाम᳓स्मि पुरो᳓हितः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/04_tIxNIyAMsaH_parashoragnestIxNatarA.md">
-<details open><summary><h6>०४ तीक्ष्णीयांसः परशोरग्नेस्तीक्ष्णतरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/04_tIxNIyAMsaH_parashoragnestIxNatarA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -465,8 +465,8 @@ Keener than is the axe's edge, keener than Agni's self are they, Keener than Ind
 एषां᳓ क्षत्र᳓मज᳓रमस्तु जिष्ण्वे᳙षां᳓ चित्तं᳓ वि᳓श्वेऽवन्तु देवाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/05_eShAmahamAyudhA_sam.md">
-<details open><summary><h6>०५ एषामहमायुधा सम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/05_eShAmahamAyudhA_sam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -599,8 +599,8 @@ The weapons of these men I whet and sharpen, with valiant heroes I increase thei
 देवा᳓ इ᳓न्द्रज्येष्ठा मरु᳓तो यन्तु से᳓नया ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/06_uddharShantAM_maghavanvAjinAnyudvIrANAm.md">
-<details open><summary><h6>०६ उद्धर्षन्तां मघवन्वाजिनान्युद्वीराणाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/06_uddharShantAM_maghavanvAjinAnyudvIrANAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -706,8 +706,8 @@ ketumantu udīratām;* with **e** and **f** as in our text.
 तीक्ष्णे᳓षवोऽबल᳓धन्वनो हतोग्रा᳓युधा अबला᳓नुग्र᳓बाहवः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/07_pretA_jayatA.md">
-<details open><summary><h6>०७ प्रेता जयता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/07_pretA_jayatA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -796,8 +796,8 @@ Advance and be victorious, men I Exceeding mighty be your arms! Smite with sharp
 ज᳓यामि᳓त्रान्प्र᳓ पद्यस्व जह्ये᳙षां व᳓रंवरं मा᳓मी᳓षां मोचि क᳓श्चन᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/08_avasRShTA_parA.md">
-<details open><summary><h6>०८ अवसृष्टा परा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/08_avasRShTA_parA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

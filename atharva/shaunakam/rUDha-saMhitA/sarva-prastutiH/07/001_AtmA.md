@@ -2,8 +2,8 @@
 title = "००१ आत्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/001_AtmA/_index.md">
-<details open><summary><h2>००१ आत्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/001_AtmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. Mystic.
@@ -45,8 +45,8 @@ Glorification of the power of prayer and to Agni
 तृती᳓येन ब्र᳓ह्मणा वावृधाना᳓स्तुरी᳓येणामन्वत ना᳓म धेनोः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/001_AtmA/01_dhItI_vA.md">
-<details open><summary><h6>०१ धीती वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/001_AtmA/01_dhItI_vA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -178,8 +178,8 @@ They who by thought have guided all that Speech hath best, or they who with thei
 स᳓ द्या᳓मौर्णोदन्त᳓रिक्षं स्वः᳙ स᳓ इदं᳓ वि᳓श्वमभवत्स᳓ आ᳓भवत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/001_AtmA/02_sa_veda.md">
-<details open><summary><h6>०२ स वेद ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/001_AtmA/02_sa_veda.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

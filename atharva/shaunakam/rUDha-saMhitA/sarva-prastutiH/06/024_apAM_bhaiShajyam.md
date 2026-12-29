@@ -2,8 +2,8 @@
 title = "०२४ अपां भैषज्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/_index.md">
-<details open><summary><h2>०२४ अपां भैषज्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 24. To the waters: for blessings.
@@ -45,8 +45,8 @@ To the Rivers
 आ᳓पो ह म᳓ह्यं त᳓द्देवी᳓र्द᳓दन्हृद्द्यो᳓तभेषज᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/01_himavataH_pra.md">
-<details open><summary><h6>०१ हिमवतः प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/01_himavataH_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -133,8 +133,8 @@ Forth from the Hills of Snow they stream, and meet in Sindhu here or there. To m
 आ᳓पस्त᳓त्स᳓र्वं नि᳓ष्करन्भिष᳓जां सु᳓भिषक्तमाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/02_yanme_axyorAdidyota.md">
-<details open><summary><h6>०२ यन्मे अक्ष्योरादिद्योत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/02_yanme_axyorAdidyota.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -224,8 +224,8 @@ Whatever rupture I have had that injured eyes or heels or toes. All this the Wat
 दत्त᳓ नस्त᳓स्य भेषजं᳓ ते᳓ना वो भुनजामहै ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/03_sindhupatnIH_sindhurAjnIH.md">
-<details open><summary><h6>०३ सिन्धुपत्नीः सिन्धुराज्ञीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/03_sindhupatnIH_sindhurAjnIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "००९ शान्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/_index.md">
-<details open><summary><h2>००९ शान्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 9. For appeasement and weal: to various divinities.
@@ -45,8 +45,8 @@ A prayer for general protection and prosperity
 शान्ता᳓ उदन्व᳓तीरा᳓पः शान्ता᳓ नः सन्त्वो᳓षधीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/01_shAntA_dyauH.md">
-<details open><summary><h6>०१ शान्ता द्यौः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/01_shAntA_dyauH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -131,8 +131,8 @@ Gentle be heaven, gentle be earth, gentle this spacious, atmosphere. Gentle be w
 शान्तं᳓ भूतं᳓ च भ᳓व्यं च स᳓र्वमेव᳓ श᳓मस्तु नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/02_shAntAni_pUrvarUpANi.md">
-<details open><summary><h6>०२ शान्तानि पूर्वरूपाणि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/02_shAntAni_pUrvarUpANi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -222,8 +222,8 @@ Gentle be signs of coming change, and that which is and is not. done! Gentle be 
 य᳓यैव᳓ ससृजे᳓ घोरं᳓ त᳓यैव᳓ शा᳓न्तिरस्तु नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/03_iyaM_yA.md">
-<details open><summary><h6>०३ इयं या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/03_iyaM_yA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -306,8 +306,8 @@ Quickened by Prayer, this Goddess Vak who standeth in the highest place, By whom
 ये᳓नैव᳓ ससृजे᳓ घोरं᳓ ते᳓नैव᳓ शा᳓न्तिरस्तु नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/04_idaM_yatparameShThinam.md">
-<details open><summary><h6>०४ इदं यत्परमेष्ठिनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/04_idaM_yatparameShThinam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -394,8 +394,8 @@ Or, made more keen by Prayer, this mind that standeth in the highest place, Wher
 यै᳓रेव᳓ ससृजे᳓ घोरं᳓ तै᳓रेव᳓ शा᳓न्तिरस्तु नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/05_imAni_yAni.md">
-<details open><summary><h6>०५ इमानि यानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/05_imAni_yAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -486,8 +486,8 @@ These five sense-organs with the mind as sixth, sharpened by Prayer, abiding in 
 शं᳓ न इ᳓न्द्रो बृ᳓हस्प᳓तिः शं᳓ नो भवत्वर्यमा᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/06_shaM_no.md">
-<details open><summary><h6>०६ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/06_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -580,8 +580,8 @@ Favour us Mitra, Varuna, and Vishnu, and Prajapati! Gracious* to us be Indra and
 उत्पा᳓ताः पा᳓र्थिवान्त᳓रिक्षाः शं᳓ नो दिवि᳓चरा ग्र᳓हाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/07_shaM_no.md">
-<details open><summary><h6>०७ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/07_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -681,8 +681,8 @@ Favour us Mitra, Varuna, Vivasvan, and the Finisher, Portents on earth and in th
 शं᳓ गा᳓वो लो᳓हितक्षीराः शं᳓ भू᳓मिर᳓व तीर्यतीः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/08_shaM_no.md">
-<details open><summary><h6>०८ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/08_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -788,8 +788,8 @@ Gracious to us be trembling earth, gracious the flaming meteor stroke! Gracious 
 शं᳓ नो नि᳓खाता वल्गाः᳓ श᳓मुल्का᳓ देशोपसर्गाः᳓ श᳓मु नो भवन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/09_naxatramulkAbhihataM_shamastu.md">
-<details open><summary><h6>०९ नक्षत्रमुल्काभिहतं शमस्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/09_naxatramulkAbhihataM_shamastu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -897,8 +897,8 @@ Gracious be meteor-stricken constellation, gracious to us be magic spells and wi
 शं᳓ नो मृत्यु᳓र्धूम᳓केतुः शं᳓ रुद्रा᳓स्तिग्म᳓तेजसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/10_shaM_no.md">
-<details open><summary><h6>१० शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/10_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -992,8 +992,8 @@ Kind be the Powers who seize the Moon, with Rahu be Adityas kind! Favour us Deat
 शं᳓ नो महर्ष᳓यो देवाः᳓ शं᳓ देवाः᳓ शं᳓ बृ᳓हस्प᳓तिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/11_shaM_rudrAH.md">
-<details open><summary><h6>११ शं रुद्राः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/11_shaM_rudrAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1086,8 +1086,8 @@ Rudras and Vasus favour us, Adityas, Agnis favour us! Favour us mighty Rishis, G
 वि᳓श्वे मे देवाः᳓ श᳓र्म यच्छन्तु स᳓र्वे मे देवाः᳓ श᳓र्म यच्छन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/12_brahma_prajApatirdhAtA.md">
-<details open><summary><h6>१२ ब्रह्म प्रजापतिर्धाता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/12_brahma_prajApatirdhAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1197,8 +1197,8 @@ Brahma, Dhatar, Prajapati, Worlds, Vedas, Agnis, Rishis Seven. All these have bl
 स᳓र्वाणि शं᳓ भवन्तु मे शं᳓ मे अस्त्व᳓भयं मे अस्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/13_yAni_kAni.md">
-<details open><summary><h6>१३ यानि कानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/13_yAni_kAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1286,8 +1286,8 @@ May all the Gods protect me, may the Gods united shield me well. May all allevia
 ता᳓भिः शा᳓न्तिभिः स᳓र्व शा᳓न्तिभिः श᳓मयामोऽहं᳓ य᳓दिह᳓ घोरं᳓ य᳓दिह᳓ क्रूरं᳓ य᳓दिह᳓ पापं᳓ त᳓च्छान्तं᳓ त᳓च्छिवं᳓ स᳓र्वमेव᳓ श᳓मस्तु नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/14_pRthivI_shAntirantarixam.md">
-<details open><summary><h6>१४ पृथिवी शान्तिरन्तरिक्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/14_pRthivI_shAntirantarixam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

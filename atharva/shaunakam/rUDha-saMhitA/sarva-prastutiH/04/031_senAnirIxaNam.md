@@ -2,8 +2,8 @@
 title = "०३१ सेनानिरीक्षणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/031_senAnirIxaNam/_index.md">
-<details open><summary><h2>०३१ सेनानिरीक्षणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/031_senAnirIxaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 31. Praise and prayer to fury (manyú).
@@ -41,8 +41,8 @@ A hymn to Manyu or Wrath
 तिग्मे᳓षव आ᳓युधा संशि᳓शाना उ᳓प प्र᳓ यन्तु न᳓रो अग्नि᳓रूपाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/01_tvayA_manyo.md">
-<details open><summary><h6>०१ त्वया मन्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/01_tvayA_manyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -460,8 +460,8 @@ Mit dir vereint, o Manju, mögen kommen die feuergleichen Männer, Freund der Ma
 हत्वा᳓य श᳓त्रून्वि᳓ भजस्व वे᳓द ओ᳓जो मि᳓मानो वि᳓ मृ᳓धो नुदस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/02_agniriva_manyo.md">
-<details open><summary><h6>०२ अग्निरिव मन्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/02_agniriva_manyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -878,8 +878,8 @@ Wie Feuer bist du glühend, starker Manju; gerufen sei, siegreicher, wie ein Fel
 उग्रं᳓ ते पा᳓जो नन्वा᳓ रुरुध्रे वशी᳓ व᳓शं नयासा एकज त्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/03_sahasva_manyo.md">
-<details open><summary><h6>०३ सहस्व मन्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/03_sahasva_manyo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -1327,8 +1327,8 @@ Besiege, Manju, unsre Widersacher; geh vor, den Feind zerbrechend, tödtend, til
 अ᳓कृत्तरुक्त्व᳓या युजा᳓ वयं᳓ द्युम᳓न्तं घो᳓षं विजया᳓य कृण्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/04_eko_bahUnAmasi.md">
-<details open><summary><h6>०४ एको बहूनामसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/04_eko_bahUnAmasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -1743,8 +1743,8 @@ Du wirst, als einz'ger unter vielen, angefleht; begeistre du zum Kampf, o Manju,
 प्रियं᳓ ते ना᳓म सहुरे गृणीमसि विद्मा᳓ त᳓मु᳓त्सं य᳓त आबभू᳓थ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/05_vijeShakRdindra_ivAnavabravo3_asmAkaM.md">
-<details open><summary><h6>०५ विजेषकृदिन्द्र इवानवब्रवोस्माकम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/05_vijeShakRdindra_ivAnavabravo3_asmAkaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -2159,8 +2159,8 @@ Wie Indra Sieg verschaffend und untadelhaft, sei du, o Manju, unser höchster He
 क्र᳓त्वा नो मन्यो सह᳓ मेद्ये᳙धि महाधन᳓स्य पुरुहूत संसृ᳓जि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/06_AbhUtyA_sahajA.md">
-<details open><summary><h6>०६ आभूत्या सहजा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/06_AbhUtyA_sahajA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -2548,8 +2548,8 @@ Entsandter Blitz! mit Tüchtigkeit geboren schon besitzest, übermächt'ger, du 
 भि᳓यो द᳓धाना हृ᳓दयेषु श᳓त्रवः प᳓राजितासो अ᳓प नि᳓ लयन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/07_saMsRShTaM_dhanamubhayaM.md">
-<details open><summary><h6>०७ संसृष्टं धनमुभयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/07_saMsRShTaM_dhanamubhayaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः

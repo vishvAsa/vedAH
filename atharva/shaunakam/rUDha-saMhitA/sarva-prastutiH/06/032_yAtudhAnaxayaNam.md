@@ -2,8 +2,8 @@
 title = "०३२ यातुधानक्षयणम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/_index.md">
-<details open><summary><h2>०३२ यातुधानक्षयणम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 32. Against demons.
@@ -45,8 +45,8 @@ A charm against fiends and goblins
 आरा᳓द्र᳓क्षांसि प्र᳓ति दह त्व᳓मग्ने न᳓ नो गृहा᳓णामु᳓प तीतपासि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/01_antardAve_juhutA.md">
-<details open><summary><h6>०१ अन्तर्दावे जुहुता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/01_antardAve_juhutA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -140,8 +140,8 @@ With butter, in his hall v4here fire is burning, perform that sacri- fice which 
 वीरु᳓द्वो विश्व᳓तोवीर्या यमे᳓न स᳓मजीगमत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/02_rudro_vo.md">
-<details open><summary><h6>०२ रुद्रो वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/02_rudro_vo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -235,8 +235,8 @@ Let Rudra break your necks, O ye Pisachas, and split your ribs asunder, Yatudhan
 मा᳓ ज्ञाता᳓रं मा᳓ प्रतिष्ठां᳓ विदन्त मिथो᳓ विघ्नाना᳓ उ᳓प यन्तु मृत्यु᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/03_abhayaM_mitrAvaruNAvihAstu.md">
-<details open><summary><h6>०३ अभयं मित्रावरुणाविहास्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/03_abhayaM_mitrAvaruNAvihAstu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

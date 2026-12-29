@@ -2,8 +2,8 @@
 title = "००८ यातुधाननाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/_index.md">
-<details open><summary><h2>००८ यातुधाननाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 8. To Agni and other gods: for the discovery of sorcerers.
@@ -45,8 +45,8 @@ To Indra, Brihaspati, Soma and Agni, for the destruction of sorcerers
 य᳓ इदं᳓ स्त्री᳓ पु᳓मान᳓करिह᳓ स᳓ स्तुवतां ज᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/01_idaM_haviryAtudhAnAnnadI.md">
-<details open><summary><h6>०१ इदं हविर्यातुधानान्नदी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/01_idaM_haviryAtudhAnAnnadI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -162,8 +162,8 @@ This sacrifice shall bring the Yatudhanas as the flood brings foam: Here let the
 बृ᳓हस्पते व᳓शे लब्ध्वा᳓ग्नीषोमा वि᳓ विध्यतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/02_ayaM_stuvAna.md">
-<details open><summary><h6>०२ अयं स्तुवान ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/02_ayaM_stuvAna.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -249,8 +249,8 @@ This one hath come confessing all: do ye receive him eagerly. Master him thou, B
 नि᳓ स्तुवान᳓स्य पातय प᳓रम᳓क्ष्युता᳓वरम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/03_yAtudhAnasya_somapa.md">
-<details open><summary><h6>०३ यातुधानस्य सोमप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/03_yAtudhAnasya_somapa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -347,8 +347,8 @@ O Soma-drinker, strike and bring the Yatudhana's progeny: Make the confessing si
 तां᳓स्त्वं᳓ ब्र᳓ह्मणा वावृधानो᳓ जह्ये᳙षां शतत᳓र्हमग्ने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/04_yatraiShAmagne_janimAni.md">
-<details open><summary><h6>०४ यत्रैषामग्ने जनिमानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/04_yatraiShAmagne_janimAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

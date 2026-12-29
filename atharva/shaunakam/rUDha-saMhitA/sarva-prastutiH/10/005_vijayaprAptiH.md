@@ -2,8 +2,8 @@
 title = "००५ विजयप्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/_index.md">
-<details open><summary><h2>+००५ विजयप्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. Preparation and use of water-thunderbolts.
@@ -55,8 +55,8 @@ A charm to overthrow a rival and gain strength, dignity, long life, children, an
 जिष्ण᳓वे यो᳓गाय ब्रह्मयोगै᳓र्वो युनज्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/01_indrasyauja_sthendrasya.md">
-<details open><summary><h6>०१ इन्द्रस्यौज स्थेन्द्रस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/01_indrasyauja_sthendrasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -176,8 +176,8 @@ Ye are the power of Indra, ye the force and strength of Indra, ye his hero might
 जिष्ण᳓वे यो᳓गाय क्षत्रयोगै᳓र्वो युनज्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/02_indrasyauja_sthendrasya.md">
-<details open><summary><h6>०२ इन्द्रस्यौज स्थेन्द्रस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/02_indrasyauja_sthendrasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -268,8 +268,8 @@ often elsewhere, typify the Brahman and Kshatriya classes or castes.
 जिष्ण᳓वे यो᳓गायेन्द्रयोगै᳓र्वो युनज्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/03_indrasyauja_sthendrasya.md">
-<details open><summary><h6>०३ इन्द्रस्यौज स्थेन्द्रस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/03_indrasyauja_sthendrasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -359,8 +359,8 @@ Ppp. reads in **c** *annayogāis*.
 जिष्ण᳓वे यो᳓गाय सोमयोगै᳓र्वो युनज्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/04_indrasyauja_sthendrasya.md">
-<details open><summary><h6>०४ इन्द्रस्यौज स्थेन्द्रस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/04_indrasyauja_sthendrasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -450,8 +450,8 @@ Ppp. has this time *brahmayogāis*.
 जिष्ण᳓वे यो᳓गायाप्सुयोगै᳓र्वो युनज्मि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/05_indrasyauja_sthendrasya.md">
-<details open><summary><h6>०५ इन्द्रस्यौज स्थेन्द्रस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/05_indrasyauja_sthendrasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -541,8 +541,8 @@ Ppp. reads *apāṁ yogāis*.
 जिष्ण᳓वे यो᳓गाय वि᳓श्वानि मा भूता᳓न्यु᳓प तिष्ठन्तु युक्ता᳓ म आप स्थ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/06_indrasyauja_sthendrasya.md">
-<details open><summary><h6>०६ इन्द्रस्यौज स्थेन्द्रस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/06_indrasyauja_sthendrasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -654,8 +654,8 @@ For the victorious enterprise let all creation stand by me. For me ye, Waters, a
 प्रजा᳓पतेर्वो धा᳓म्नास्मै᳓ लोका᳓य सादये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/07_agnerbhAga_stha.md">
-<details open><summary><h6>०७ अग्नेर्भाग स्थ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/07_agnerbhAga_stha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -771,8 +771,8 @@ Ye are the share of Agni. Grant, O heavenly Waters unto us the Waters' brilliant
 प्रजा᳓पतेर्वो धा᳓म्नास्मै᳓ लोका᳓य सादये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/08_indrasya_bhAga.md">
-<details open><summary><h6>०८ इन्द्रस्य भाग ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/08_indrasya_bhAga.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -885,8 +885,8 @@ Ye are the share of Agni. Grant, O heavenly Waters unto us the Waters' brilliant
 प्रजा᳓पतेर्वो धा᳓म्नास्मै᳓ लोका᳓य सादये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/09_somasya_bhAga.md">
-<details open><summary><h6>०९ सोमस्य भाग ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/09_somasya_bhAga.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -999,8 +999,8 @@ Ye are the share of Agni. Grant, O heavenly Waters unto us the Waters' brilliant
 प्रजा᳓पतेर्वो धा᳓म्नास्मै᳓ लोका᳓य सादये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/10_varuNasya_bhAga.md">
-<details open><summary><h6>१० वरुणस्य भाग ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/10_varuNasya_bhAga.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1113,8 +1113,8 @@ Ye are the share of Agni. Grant, O heavenly Waters unto us the Waters' brilliant
 प्रजा᳓पतेर्वो धा᳓म्नास्मै᳓ लोका᳓य सादये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/11_mitrAvaruNayorbhAga_stha.md">
-<details open><summary><h6>११ मित्रावरुणयोर्भाग स्थ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/11_mitrAvaruNayorbhAga_stha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1199,8 +1199,8 @@ Ye are the share of Agni. Grant, O heavenly Waters unto us the Waters' brilliant
 प्रजा᳓पतेर्वो धा᳓म्नास्मै᳓ लोका᳓य सादये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/12_yamasya_bhAga.md">
-<details open><summary><h6>१२ यमस्य भाग ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/12_yamasya_bhAga.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1313,8 +1313,8 @@ Ye are the share of Agni. Grant, O heavenly Waters unto us the Waters' brilliant
 प्रजा᳓पतेर्वो धा᳓म्नास्मै᳓ लोका᳓य सादये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/13_pitRRNAM_bhAga.md">
-<details open><summary><h6>१३ पितॄणां भाग ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/13_pitRRNAM_bhAga.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1427,8 +1427,8 @@ Ye are the share of Agni. Grant, O heavenly Waters unto us the Waters' brilliant
 प्रजा᳓पतेर्वो धा᳓म्नास्मै᳓ लोका᳓य सादये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/14_devasya_saviturbhAga.md">
-<details open><summary><h6>१४ देवस्य सवितुर्भाग ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/14_devasya_saviturbhAga.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1554,8 +1554,8 @@ quotation of vs. 7 in Kāuś. 49. 25, see above, note to vs. 6.
 तं᳓ वधेयं तं᳓ स्तृषीयाने᳓न ब्र᳓ह्मणाने᳓न क᳓र्मणान᳓या मेन्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/15_yo_va.md">
-<details open><summary><h6>१५ यो व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/15_yo_va.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1725,8 +1725,8 @@ Waters, your ceremonial share of Waters which the waters hold, which aids our sa
 तं᳓ वधेयं तं᳓ स्तृषीयाने᳓न ब्र᳓ह्मणाने᳓न क᳓र्मणान᳓या मेन्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/16_yo_va.md">
-<details open><summary><h6>१६ यो व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/16_yo_va.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1893,8 +1893,8 @@ etc. etc.
 तं᳓ वधेयं तं᳓ स्तृषीयाने᳓न ब्र᳓ह्मणाने᳓न क᳓र्मणान᳓या मेन्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/17_yo_va.md">
-<details open><summary><h6>१७ यो व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/17_yo_va.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2065,8 +2065,8 @@ the waters, etc. etc.
 तं᳓ वधेयं तं᳓ स्तृषीयाने᳓न ब्र᳓ह्मणाने᳓न क᳓र्मणान᳓या मेन्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/18_yo_va.md">
-<details open><summary><h6>१८ यो व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/18_yo_va.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2226,8 +2226,8 @@ etc. etc.
 तं᳓ वधेयं तं᳓ स्तृषीयाने᳓न ब्र᳓ह्मणाने᳓न क᳓र्मणान᳓या मेन्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/19_yo_va.md">
-<details open><summary><h6>१९ यो व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/19_yo_va.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2388,8 +2388,8 @@ the waters, etc. etc.
 तं᳓ वधेयं तं᳓ स्तृषीयाने᳓न ब्र᳓ह्मणाने᳓न क᳓र्मणान᳓या मेन्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/20_yo_va.md">
-<details open><summary><h6>२० यो व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/20_yo_va.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2554,8 +2554,8 @@ within the waters, etc. etc.
 तं᳓ वधेयं तं᳓ स्तृषीयाने᳓न ब्र᳓ह्मणाने᳓न क᳓र्मणान᳓या मेन्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/21_yo_va.md">
-<details open><summary><h6>२१ यो व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/21_yo_va.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2726,8 +2726,8 @@ over *agnáyo*.⌋
 आ᳓पो मा त᳓स्मात्स᳓र्वस्माद्दुरिता᳓त्पान्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/22_yadarvAchInaM_traihAyaNAdanRtam.md">
-<details open><summary><h6>२२ यदर्वाचीनं त्रैहायणादनृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/22_yadarvAchInaM_traihAyaNAdanRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2820,8 +2820,8 @@ Whatever evil I have done within this last triennium, From all that woe and mise
 अ᳓रिष्टाः स᳓र्वहायसो मा᳓ च नः किं᳓ चना᳓ममत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/23_samudraM_vaH.md">
-<details open><summary><h6>२३ समुद्रं वः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/23_samudraM_vaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2917,8 +2917,8 @@ Onward I urge your gathered floods: enter your own abiding- place, Uninjured and
 प्रा᳓स्म᳓दे᳓नो दुरितं᳓ सुप्र᳓तीकाः प्र᳓ दुःष्व᳓प्न्यं प्र᳓ म᳓लं वहन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/24_ariprA_Apo.md">
-<details open><summary><h6>२४ अरिप्रा आपो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/24_ariprA_Apo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3020,8 +3020,8 @@ May the pure Waters cleanse us from defilement, Fair to behold remove our sin an
 स᳓ मा᳓ जीवीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/25_viShNoH_kramo-si.md">
-<details open><summary><h6>२५ विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/25_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3128,8 +3128,8 @@ Thou art the step of Vishnu, rival-slayer, sharpened by earth, aglow with fire o
 स᳓ मा᳓ जीवीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/26_viShNoH_kramo-si.md">
-<details open><summary><h6>२६ विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/26_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3227,8 +3227,8 @@ Ours is superior place and ours is conquest: may I in all fights tread down spit
 स᳓ मा᳓ जि᳓वीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/27_viShNoH_kramo-si.md">
-<details open><summary><h6>२७ विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/27_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3329,8 +3329,8 @@ A single ms. (R.) reads *dyāúḥsaṁśitaḥ*.
 स᳓ मा᳓ जीवीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/28_viShNoH_kramo-si.md">
-<details open><summary><h6>२८ विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/28_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3430,8 +3430,8 @@ disportion him who etc. etc.
 स᳓ मा᳓ जीवीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/29_viShNoH_kramo-si.md">
-<details open><summary><h6>२९ विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/29_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3531,8 +3531,8 @@ disportion him who etc. etc.
 स᳓ मा᳓ जीवीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/30_viShNoH_kramo-si.md">
-<details open><summary><h6>३० विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/30_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3633,8 +3633,8 @@ Some of the mss. (E.s.m.R.K.) read in **a** *-hā ṛks-*.
 स᳓ मा᳓ जीवीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/31_viShNoH_kramo-si.md">
-<details open><summary><h6>३१ विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/31_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3734,8 +3734,8 @@ sacrifice we disportion him who etc. etc.
 स᳓ मा᳓ जीवीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/32_viShNoH_kramo-si.md">
-<details open><summary><h6>३२ विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/32_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3836,8 +3836,8 @@ Read in **b** *krame* (an accent-sign slipped out of place).
 स᳓ मा᳓ जीवीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/33_viShNoH_kramo-si.md">
-<details open><summary><h6>३३ विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/33_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3938,8 +3938,8 @@ Read *apó* at beginning of **b** (an accent-sign slipped out of place).
 स᳓ मा᳓ जीवीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/34_viShNoH_kramo-si.md">
-<details open><summary><h6>३४ विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/34_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4039,8 +4039,8 @@ him who etc. etc.
 स᳓ मा᳓ जीवीत्तं᳓ प्राणो᳓ जहातु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/35_viShNoH_kramo-si.md">
-<details open><summary><h6>३५ विष्णोः क्रमोऽसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/35_viShNoH_kramo-si.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4140,8 +4140,8 @@ disportion him who etc. etc.
 इद᳓मह᳓मामुष्यायण᳓स्यामु᳓ष्याः पुत्र᳓स्य व᳓र्चस्ते᳓जः प्राण᳓मा᳓युर्नि᳓  वेष्टयामीद᳓मेनमधरा᳓ञ्चं पादयामि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/36_jitamasmAkamudbhinnamasmAkamabhyaShThAM_vishvAH.md">
-<details open><summary><h6>३६ जितमस्माकमुद्भिन्नमस्माकमभ्यष्ठां विश्वाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/36_jitamasmAkamudbhinnamasmAkamabhyaShThAM_vishvAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4248,8 +4248,8 @@ With this I here invest the power and splendour, the life of that man and his vi
 सा᳓ मे द्र᳓विणं यच्छतु सा᳓ मे ब्राह्मणवर्चस᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/37_sUryasyAvRtamanvAvarte_daxiNAmanvAvRtam.md">
-<details open><summary><h6>३७ सूर्यस्यावृतमन्वावर्ते दक्षिणामन्वावृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/37_sUryasyAvRtamanvAvarte_daxiNAmanvAvRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4334,8 +4334,8 @@ I follow Surya's course in heaven, the course that takes him to the South. May t
 ता᳓ मे द्र᳓विणं यच्छन्तु ता᳓ मे ब्राह्मणवर्चस᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/38_disho_jyotiShmatIrabhyAvarte.md">
-<details open><summary><h6>३८ दिशो ज्योतिष्मतीरभ्यावर्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/38_disho_jyotiShmatIrabhyAvarte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4416,8 +4416,8 @@ I turn me to the regions bright with splendour. May they bestow upon me wealth a
 ते᳓ मे द्र᳓विणं यच्छन्तु ते᳓ मे ब्राह्मणवर्चस᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/39_saptaRShInabhyAvarte_te.md">
-<details open><summary><h6>३९ सप्तऋषीनभ्यावर्ते ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/39_saptaRShInabhyAvarte_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4493,8 +4493,8 @@ I turn me to the Rishis Seven. May they, etc.
 त᳓न्मे द्र᳓विणं यच्छन्तु त᳓न्मे ब्राह्मणवर्चस᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/40_brahmAbhyAvarte_tanme.md">
-<details open><summary><h6>४० ब्रह्माभ्यावर्ते तन्मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/40_brahmAbhyAvarte_tanme.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4570,8 +4570,8 @@ I turn me unto Prayer. May that, etc.
 ते᳓ मे द्र᳓विणं यच्छन्तु ते᳓ मे ब्राह्मणवर्चस᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/41_brAhmaNA.N_abhyAvarte.md">
-<details open><summary><h6>४१ ब्राह्मणाँ अभ्यावर्ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/41_brAhmaNA.N_abhyAvarte.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4649,8 +4649,8 @@ I turn me unto Brahmans. May they etc.
 व्या᳓त्ते परमेष्ठि᳓नो ब्र᳓ह्मणा᳓पीपदाम त᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/42_yaM_vayam.md">
-<details open><summary><h6>४२ यं वयम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/42_yaM_vayam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4734,8 +4734,8 @@ We hunt that man, we beat him down and slay him with our murderous blows. We wit
 इयं᳓ तं᳓ प्सात्वा᳓हुतिः समि᳓द्देवी᳓ स᳓हीयसी ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/43_vaishvAnarasya_daMShTrAbhyAm.md">
-<details open><summary><h6>४३ वैश्वानरस्य दंष्ट्राभ्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/43_vaishvAnarasya_daMShTrAbhyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4818,8 +4818,8 @@ Let the shot missile catch him with Vaisvanara's two mighty fangs. This offering
 सो᳓मु᳓मामुष्यायण᳓ममु᳓ष्याः पुत्र᳓म᳓न्ने प्राणे᳓ बधान ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/44_rAjno_varuNasya.md">
-<details open><summary><h6>४४ राज्ञो वरुणस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/44_rAjno_varuNasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -4904,8 +4904,8 @@ Thou art the bound of Varuna the King. Bind, such an one, the son of such a woma
 त᳓स्य नस्त्वं᳓ भुवस्पते संप्र᳓यच्छ प्रजापते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/45_yatte_annam.md">
-<details open><summary><h6>४५ यत्ते अन्नम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/45_yatte_annam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5023,8 +5023,8 @@ All food of thine, O Lord of Life, that lies, upon the face of earth, Thereof be
 प᳓यस्वानग्न आ᳓गमं तं᳓ मा सं᳓ सृज व᳓र्चसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/46_apo_divyA.md">
-<details open><summary><h6>४६ अपो दिव्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/46_apo_divyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5107,8 +5107,8 @@ Celestial Waters have I sought: with juice have I besprinkled them. With milk, O
 विद्यु᳓र्मे अस्य᳓ देवा᳓ इ᳓न्द्रो विद्यात्सह᳓ ऋ᳓षिभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/24_saM_mAgne.md">
-<details open><summary><h6>४७ सं माग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/24_saM_mAgne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -5553,8 +5553,8 @@ Benetze, Agni, mich mit Glanz, mit Alter und mit Kinderschar, Dess sei'n die Gö
 त᳓या विध्य हृ᳓दये यातुधा᳓नान्
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/13_yadagne_adya.md">
-<details open><summary><h6>४८ यदग्ने अद्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/13_yadagne_adya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -5969,8 +5969,8 @@ Wenn paarweis' heut die Bösen fluchen, Agni, wenn redend rauhe Worte sie erzeug
 प᳓रार्चिषा मू᳓रदेवाञ्छृणीहि प᳓रासुतृ᳓पः शो᳓शुचतः शृणीहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/49_parA_shRNIhi.md">
-<details open><summary><h6>४९ परा शृणीहि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/49_parA_shRNIhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6068,8 +6068,8 @@ Destroy the Yatudhanas with thy fervour, consume the demons with thy wrath, O Ag
 सो᳓ अस्या᳓ङ्गानि प्र᳓ शृणातु स᳓र्वा त᳓न्मे देवा᳓ अ᳓नु जानन्तु वि᳓श्वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/50_apAmasmai_vajram.md">
-<details open><summary><h6>५० अपामस्मै वज्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/50_apAmasmai_vajram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

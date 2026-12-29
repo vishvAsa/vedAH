@@ -2,8 +2,8 @@
 title = "०६४ दीर्घायुत्वम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/_index.md">
-<details open><summary><h2>०६४ दीर्घायुत्वम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 64. To Agni: with fuel.
@@ -45,8 +45,8 @@ A prayer to Agni for children, long life, and various blessings
 स᳓ मे श्रद्धां᳓ च मेधां᳓ च जात᳓वेदाः प्र᳓ यच्छतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/01_agne_samidhamAhArSham.md">
-<details open><summary><h6>०१ अग्ने समिधमाहार्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/01_agne_samidhamAhArSham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -143,8 +143,8 @@ For lofty Jatavedas I have brought the fuel hither first. May he who knoweth all
 त᳓था त्व᳓मस्मा᳓न्वर्धय प्रज᳓या च ध᳓नेन च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/02_idhmena_tvA.md">
-<details open><summary><h6>०२ इध्मेन त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/02_idhmena_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -228,8 +228,8 @@ With fuel and with flaming wood we, Jatavedas, strengthen thee; So do thou stren
 स᳓र्वं त᳓दस्तु मे शिवं᳓ त᳓ज्जुषस्व यविष्ठ्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/03_yadagne_yAni.md">
-<details open><summary><h6>०३ यदग्ने यानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/03_yadagne_yAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -525,8 +525,8 @@ may all that be clarified butter for you; relish that, O youngest one!
 आ᳓युरस्मा᳓सु धेह्यमृतत्व᳓माचार्या᳙य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/04_etAste_agne.md">
-<details open><summary><h6>०४ एतास्ते अग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/04_etAste_agne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

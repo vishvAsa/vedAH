@@ -2,8 +2,8 @@
 title = "०२४ समृद्घि-प्राप्तिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/_index.md">
-<details open><summary><h2>०२४ समृद्घि-प्राप्तिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 24. For abundance of grain.
@@ -45,8 +45,8 @@ A song of harvest
 अ᳓थो प᳓यस्वतीनामा᳓ भरेऽहं᳓ सहस्रशः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/01_payasvatIroShadhayaH_payasvanmAmakam.md">
-<details open><summary><h6>०१ पयस्वतीरोषधयः पयस्वन्मामकम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/01_payasvatIroShadhayaH_payasvanmAmakam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -129,8 +129,8 @@ The plants of earth are rich in milk, and rich in milk is this my word, So from 
 संभृ᳓त्वा ना᳓म यो᳓ देव᳓स्तं᳓ वयं᳓ हवामहे यो᳓यो अ᳓यज्वनो गृहे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/02_vedAhaM_payasvantam.md">
-<details open><summary><h6>०२ वेदाहं पयस्वन्तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/02_vedAhaM_payasvantam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -221,8 +221,8 @@ Him who is rich in milk I know. Abundant hath he made our corn. The God whose na
 वृष्टे᳓ शा᳓पं नदी᳓रिवेह᳓ स्फातिं᳓ समा᳓वहान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/03_imA_yAH.md">
-<details open><summary><h6>०३ इमा याः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/03_imA_yAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -309,8 +309,8 @@ All the five regions of the heavens, all the five races of man- kind, As after r
 एवा᳓स्मा᳓केदं᳓ धान्यं᳙ सह᳓स्रधारम᳓क्षितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/04_udutsaM_shatadhAram.md">
-<details open><summary><h6>०४ उदुत्सं शतधारम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/04_udutsaM_shatadhAram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -399,8 +399,8 @@ Open the well with hundred streams, exhaustless, with a thousand streams. So cau
 कृत᳓स्य कार्य᳙स्य चेह᳓ स्फातिं᳓ समा᳓वह ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/05_shatahasta_samAhara.md">
-<details open><summary><h6>०५ शतहस्त समाहर ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/05_shatahasta_samAhara.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -485,8 +485,8 @@ O Hundred-handed, gather up. O Thousand-handed, pour thou forth. Bring hither in
 ता᳓सां या᳓ स्फातिम᳓त्तमा त᳓या त्वाभि᳓ मृशामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/06_tisro_mAtrA.md">
-<details open><summary><h6>०६ तिस्रो मात्रा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/06_tisro_mAtrA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -600,8 +600,8 @@ Three sheaves are the Gandharvas' claim, the lady of the house hath four. We tou
 ता᳓विहा᳓ वहतां स्फातिं᳓ बहुं᳓ भूमा᳓नम᳓क्षितम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/07_upohashcha_samUhashcha.md">
-<details open><summary><h6>०७ उपोहश्च समूहश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/07_upohashcha_samUhashcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

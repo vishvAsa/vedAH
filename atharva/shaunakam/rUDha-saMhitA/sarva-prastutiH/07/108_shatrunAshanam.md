@@ -2,8 +2,8 @@
 title = "१०८ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/108_shatrunAshanam/_index.md">
-<details open><summary><h2>१०८ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/108_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 108 (113). Against enemies: to Agni.
@@ -40,8 +40,8 @@ Translated: Ludwig, p. 517; Henry, 42, 118; Griffith, i. 380.
 प्रती᳓च्येत्व᳓रणी दत्व᳓ती ता᳓न्मै᳓षामग्ने वा᳓स्तु भून्मो᳓ अ᳓पत्यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/108_shatrunAshanam/01_yo_nastAyaddipsati.md">
-<details open><summary><h6>०१ यो नस्तायद्दिप्सति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/108_shatrunAshanam/01_yo_nastAyaddipsati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -151,8 +151,8 @@ Whoso by stealth or openly would harm us, a friend who knows us, or a stranger, 
 वैश्वानरे᳓ण सयु᳓जा सजो᳓षास्ता᳓न्प्रती᳓चो नि᳓र्दह जातवेदः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/108_shatrunAshanam/02_yo_naH.md">
-<details open><summary><h6>०२ यो नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/108_shatrunAshanam/02_yo_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

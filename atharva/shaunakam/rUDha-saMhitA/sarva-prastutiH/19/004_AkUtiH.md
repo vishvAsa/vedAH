@@ -2,8 +2,8 @@
 title = "००४ आकूतिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/_index.md">
-<details open><summary><h2>००४ आकूतिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 4. To various divinities.
@@ -45,8 +45,8 @@ A prayer, accompanying sacrifice, for the attainment of a wish
 तां᳓ त एतां᳓ प्रथमो᳓ जोहवीमि ता᳓भिष्टुप्तो᳓ वहतु हव्य᳓मग्नि᳓रग्न᳓ये स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/01_yAmAhutiM_prathamAmatharvA.md">
-<details open><summary><h6>०१ यामाहुतिं प्रथमामथर्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/01_yAmAhutiM_prathamAmatharvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -156,8 +156,8 @@ The first oblation that Atharvan oared, earliest sacrifice paid by Jatavedas, Ev
 या᳓माशा᳓मे᳓मि के᳓वली सा᳓ मे अस्तु विदे᳓यमेनां म᳓नसि प्र᳓विष्टाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/02_AkUtiM_devIm.md">
-<details open><summary><h6>०२ आकूतिं देवीम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/02_AkUtiM_devIm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -258,8 +258,8 @@ In front I set Intention, blessed Goddess. Mother of thought, may she be prompt 
 अ᳓थो भ᳓गस्य नो धेह्य᳓थो नः सुह᳓वो भव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/03_AkUtyA_no.md">
-<details open><summary><h6>०३ आकूत्या नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/03_AkUtyA_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -346,8 +346,8 @@ With Purpose, O Prajapati, with Purpose come thou near to us. Bestow on us a sha
 य᳓स्य देवा᳓ देव᳓ताः संबभूवुः᳓ स᳓ सुप्र᳓णीताः का᳓मो अ᳓न्वेत्वस्मा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/04_bRhaspatirma_AkUtimAngirasaH.md">
-<details open><summary><h6>०४ बृहस्पतिर्म आकूतिमाङ्गिरसः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/04_bRhaspatirma_AkUtimAngirasaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

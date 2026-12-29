@@ -2,8 +2,8 @@
 title = "०९७ यज्ञः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/_index.md">
-<details open><summary><h2>०९७ यज्ञः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 97 (102). Accompanying an offering.
@@ -41,8 +41,8 @@ Translated: Ludwig, p. 429; Henry, 39, 111; Griffith, i. 376.
 ध्रुव᳓मयो ध्रुव᳓मुता᳓ शविष्ठैप्रविद्वा᳓न्यज्ञ᳓मु᳓प याहि सो᳓मम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/01_yadadya_tvA.md">
-<details open><summary><h6>०१ यदद्य त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/01_yadadya_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -147,8 +147,8 @@ As we have here elected thee, skilled Hotar! to-day as this our sacrifice procee
 सं᳓ ब्र᳓ह्मणा देव᳓हितं य᳓द᳓स्ति सं᳓ देवा᳓नां सुमतौ᳓ यज्ञि᳓यानाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/042/04_samindra_No.md">
-<details open><summary><h6>०२ समिन्द्र नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/042/04_samindra_No.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -680,8 +680,8 @@ Beschenk uns, Indra, holden Sinns mit Rindern, mit reichen Gebern und mit Heil, 
 जक्षिवां᳓सः पपिवां᳓सो म᳓धून्यस्मै᳓ धत्त वसवो व᳓सूनि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/03_yAnAvaha_ushato.md">
-<details open><summary><h6>०३ यानावह उशतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/03_yAnAvaha_ushato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -813,8 +813,8 @@ The willing Gods whom, God, thou hast brought hither, send thou to their own dwe
 व᳓हमाना भ᳓रमाणाः स्वा᳓ व᳓सूनि व᳓सुं घर्मं᳓ दि᳓वमा᳓ रोहता᳓नु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/04_sugA_vo.md">
-<details open><summary><h6>०४ सुगा वो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/04_sugA_vo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -923,8 +923,8 @@ Gods, we have made your seats of easy access, who, pleased with me, have come to
 स्वां᳓ यो᳓निं गच्छ स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/05_yajna_yajnam.md">
-<details open><summary><h6>०५ यज्ञ यज्ञम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/05_yajna_yajnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1171,8 +1171,8 @@ hail!
 सुवी᳓र्यः स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/06_eSha_te.md">
-<details open><summary><h6>०६ एष ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/06_eSha_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1306,8 +1306,8 @@ This is your sacrifice, O lord of the sacrifice, with the hymn of praise, with g
 दे᳓वा गातुविदो गातुं᳓ वित्त्वा᳓ गातु᳓मित ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/07_vaShaDDhutebhyo_vaShaDahutebhyaH.md">
-<details open><summary><h6>०७ वषड्ढुतेभ्यो वषडहुतेभ्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/07_vaShaDDhutebhyo_vaShaDahutebhyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1388,8 +1388,8 @@ Vashat to paid and yet unpaid oblations! Ye Gods who know the way, find and purs
 स्वा᳓हा दिवि᳓ स्वा᳓हा पृथिव्यां᳓ स्वा᳓हान्त᳓रिक्षे स्वा᳓हा वा᳓ते धां स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/08_manasaspata_imam.md">
-<details open><summary><h6>०८ मनसस्पत इमम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/08_manasaspata_imam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

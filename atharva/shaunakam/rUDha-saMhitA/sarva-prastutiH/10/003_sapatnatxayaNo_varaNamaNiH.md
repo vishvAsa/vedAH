@@ -2,8 +2,8 @@
 title = "००३ सपत्नत्क्षयणो वरणमणिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/_index.md">
-<details open><summary><h2>००३ सपत्नत्क्षयणो वरणमणिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 3. With an amulet of varaṇá.
@@ -46,8 +46,8 @@ Purusha, Primeval Man or humanity personified
 तेना᳓ रभस्व त्वं᳓ श᳓त्रून्प्र᳓ मृणीहि दुरस्यतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/01_ayaM_me.md">
-<details open><summary><h6>०१ अयं मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/01_ayaM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -161,8 +161,8 @@ Here is my charm the Varana, slayer of rivals, strong in act. With this grasp th
 अ᳓वारयन्त वरणे᳓न देवा᳓ अभ्याचार᳓म᳓सुराणां श्वः᳓ श्वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/02_praiNAnChRNIhi_pra.md">
-<details open><summary><h6>०२ प्रैणाञ्छृणीहि प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/02_praiNAnChRNIhi_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -252,8 +252,8 @@ Break them in pieces; grasp them and destroy them. This Amu- let shall go before
 स᳓ ते श᳓त्रून᳓धरान्पादयाति पू᳓र्वस्ता᳓न्दभ्नुहि ये᳓ त्वा द्विष᳓न्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/03_ayaM_maNirvaraNo.md">
-<details open><summary><h6>०३ अयं मणिर्वरणो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/03_ayaM_maNirvaraNo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -342,8 +342,8 @@ This charm, this Varana healeth all diseases, bright with a thou- sand eyes and 
 अयं᳓ त्वा स᳓र्वस्मात्पापा᳓द्वरणो᳓ वारयिष्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/04_ayaM_te.md">
-<details open><summary><h6>०४ अयं ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/04_ayaM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -427,8 +427,8 @@ This will stay witchcraft wrought for thee, will guard thee from the fear of man
 य᳓क्ष्मो यो᳓ अस्मि᳓न्ना᳓विष्टस्त᳓मु देवा᳓ अवीवरन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/05_varaNo_vArayAtA.md">
-<details open><summary><h6>०५ वरणो वारयाता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/05_varaNo_vArayAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -513,8 +513,8 @@ Guard against ill of varied kind is Varana this heavenly Plant. The Gods have st
 परिक्षवा᳓च्छकु᳓नेः पापवादा᳓दयं᳓ मणि᳓र्वरणो᳓ वारयिष्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/06_svapnaM_suptvA.md">
-<details open><summary><h6>०६ स्वप्नं सुप्त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/06_svapnaM_suptvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -606,8 +606,8 @@ If in thy sleep thou see an evil vision, oft as the beast repeats his loathed ap
 मृत्यो᳓रो᳓जीयसो वधा᳓द्वरणो᳓ वारयिष्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/07_arAtyAstvA_nirRtyA.md">
-<details open><summary><h6>०७ अरात्यास्त्वा निरृत्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/07_arAtyAstvA_nirRtyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -687,8 +687,8 @@ From Mischief, from Malignity, from incantation, from alarm, From death, from st
 त᳓तो नो वारयिष्यतेऽयं᳓ देवो᳓ व᳓नस्प᳓तिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/08_yanme_mAtA.md">
-<details open><summary><h6>०८ यन्मे माता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/08_yanme_mAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -812,8 +812,8 @@ Each sinful act that we have done,--my mother, father, and my friends,-- From al
 असू᳓र्तं र᳓जो अ᳓प्यगुस्ते᳓ यन्त्वधमं᳓ त᳓मः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/09_varaNena_pravyathitA.md">
-<details open><summary><h6>०९ वरणेन प्रव्यथिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/09_varaNena_pravyathitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -896,8 +896,8 @@ Affrighted by the Varana let my rivals near akin to me Pass to the region void o
 तं᳓ मायं᳓ वरणो᳓ मणिः᳓ प᳓रि पातु दिशो᳓दिशः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/10_ariShTo-hamariShTagurAyuShmAntsarvapUruShaH_tam.md">
-<details open><summary><h6>१० अरिष्टोऽहमरिष्टगुरायुष्मान्त्सर्वपूरुषः तम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/10_ariShTo-hamariShTagurAyuShmAntsarvapUruShaH_tam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1008,8 +1008,8 @@ Safe are my cattle, safe am I, long-lived with all my men around. This Varana, m
 स᳓ मे श᳓त्रून्वि᳓ बाधतामि᳓न्द्रो द᳓स्यूनिवा᳓सुरान् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/11_ayaM_me.md">
-<details open><summary><h6>११ अयं मे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/11_ayaM_me.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1095,8 +1095,8 @@ This Varana is on my breast, the sovran, the celestial Plant. Let it afflict my 
 स᳓ मे राष्ट्रं᳓ च क्षत्रं᳓ च पशू᳓नो᳓जश्च मे दधत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/12_imaM_bibharmi.md">
-<details open><summary><h6>१२ इमं बिभर्मि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/12_imaM_bibharmi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1182,8 +1182,8 @@ Through hundred autumn seasons, long to live, I wear this Varana. May it bestow 
 एवा᳓ सप᳓त्नान्मे भङ्ग्धि पू᳓र्वाञ्जाताँ᳓ उता᳓परान्वरण᳓स्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/13_yathA_vAto.md">
-<details open><summary><h6>१३ यथा वातो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/13_yathA_vAto.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1272,8 +1272,8 @@ As with its might the wind breaks down the trees, the sovrans of the wood, So br
 एवा᳓ सप᳓त्नान्मे प्साहि पू᳓र्वाञ्जाताँ᳓ उता᳓परान्वरण᳓स्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/14_yathA_vAtashchAgnishcha.md">
-<details open><summary><h6>१४ यथा वातश्चाग्निश्च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/14_yathA_vAtashchAgnishcha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1400,8 +1400,8 @@ As Agni and the wind devour the trees, the sovrans of the wood, Even so devour m
 पू᳓र्वाञ्जाताँ᳓ उता᳓परान्वरण᳓स्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/15_yathA_vAtena.md">
-<details open><summary><h6>१५ यथा वातेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/15_yathA_vAtena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1532,8 +1532,8 @@ As, shattered by the tempest, trees lie withering ruined on the ground. Thus ove
 य᳓ एनं पशु᳓षु दि᳓प्सन्ति ये᳓ चास्य राष्ट्रदिप्स᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/16_tAMstvaM_pra.md">
-<details open><summary><h6>१६ तांस्त्वं प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/16_tAMstvaM_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1654,8 +1654,8 @@ Cut them in pieces, Varana! before their destined term of life, Those who would 
 ते᳓जसा मा स᳓मुक्षतु य᳓शसा स᳓मनक्तु मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/17_yathA_sUryo.md">
-<details open><summary><h6>१७ यथा सूर्यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/17_yathA_sUryo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1753,8 +1753,8 @@ As Surya shines with brightest sheen, as splendour hath been stored in him, So m
 ते᳓जसा मा स᳓मुक्षतु य᳓शसा स᳓मनक्तु मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/18_yathA_yashashchandramasyAditye.md">
-<details open><summary><h6>१८ यथा यशश्चन्द्रमस्यादित्ये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/18_yathA_yashashchandramasyAditye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1883,8 +1883,8 @@ As glory dwelleth in the Moon and in the Sun who vieweth men, So may the Charm, 
 ते᳓जसा मा स᳓मुक्षतु य᳓शसा स᳓मनक्तु मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/19_yathA_yashaH.md">
-<details open><summary><h6>१९ यथा यशः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/19_yathA_yashaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1986,8 +1986,8 @@ As glory dwelleth in the Earth, and in this Jatavedas here, So may the Charm etc
 ते᳓जसा मा स᳓मुक्षतु य᳓शसा स᳓मनक्तु मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/20_yathA_yashaH.md">
-<details open><summary><h6>२० यथा यशः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/20_yathA_yashaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2116,8 +2116,8 @@ As glory dwelleth in a maid, and in this well-constructed car, So may the Charm,
 ते᳓जसा मा स᳓मुक्षतु य᳓शसा स᳓मनक्तु मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/21_yathA_yashaH.md">
-<details open><summary><h6>२१ यथा यशः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/21_yathA_yashaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2244,8 +2244,8 @@ As glory dwelleth in the draught of Soma and the honeyed. drink, So may the Char
 ते᳓जसा मा स᳓मुक्षतु य᳓शसा स᳓मनक्तु मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/22_yathA_yasho-gnihotre.md">
-<details open><summary><h6>२२ यथा यशोऽग्निहोत्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/22_yathA_yasho-gnihotre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2374,8 +2374,8 @@ As glory dwells in sacrifice to Agni, and the hallowing word, So may the Charm, 
 ते᳓जसा मा स᳓मुक्षतु य᳓शसा स᳓मनक्तु मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/23_yathA_yasho.md">
-<details open><summary><h6>२३ यथा यशो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/23_yathA_yasho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2469,8 +2469,8 @@ As glory is bestowed upon the patron and this sacrifice, So may the Charm, etc.
 ते᳓जसा मा स᳓मुक्षतु य᳓शसा स᳓मनक्तु मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/24_yathA_yashaH.md">
-<details open><summary><h6>२४ यथा यशः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/24_yathA_yashaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2598,8 +2598,8 @@ As glory dwelleth in the Lord of Life and in this God Supreme,. So may the Charm
 ते᳓जसा मा स᳓मुक्षतु य᳓शसा स᳓मनक्तु मा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/25_yathA_deveShvamRtam.md">
-<details open><summary><h6>२५ यथा देवेष्वमृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/25_yathA_deveShvamRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

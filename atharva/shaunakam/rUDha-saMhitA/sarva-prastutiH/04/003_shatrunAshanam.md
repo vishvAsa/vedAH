@@ -2,8 +2,8 @@
 title = "००३ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/_index.md">
-<details open><summary><h2>००३ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 3. Against wild beasts and thieves.
@@ -45,8 +45,8 @@ A Charm against tigers, wolves, thieves and other noxious creatures
 हि᳓रुग्घि᳓ य᳓न्ति सि᳓न्धवो हि᳓रुग्देवो᳓ व᳓नस्प᳓तिर्हि᳓रुङ्नमन्तु श᳓त्रवः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/01_uditastrayo_akramanvyAghraH.md">
-<details open><summary><h6>०१ उदितस्त्रयो अक्रमन्व्याघ्रः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/01_uditastrayo_akramanvyAghraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -142,8 +142,8 @@ down let our foemen bend and bow.
 प᳓रेण दत्व᳓ती र᳓ज्जुः प᳓रेणाघायु᳓रर्षतु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/02_pareNaitu_pathA.md">
-<details open><summary><h6>०२ परेणैतु पथा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/02_pareNaitu_pathA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -232,8 +232,8 @@ man!
 आ᳓त्स᳓र्वान्विंशतिं᳓ नखा᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/03_axyau_cha.md">
-<details open><summary><h6>०३ अक्ष्यौ च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/03_axyau_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -348,8 +348,8 @@ jaws and all the twenty claws we break.
 आ᳓दु ष्टेन᳓म᳓थो अ᳓हिं यातुधा᳓नम᳓थो वृ᳓कम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/04_vyAghraM_datvatAm.md">
-<details open><summary><h6>०४ व्याघ्रं दत्वताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/04_vyAghraM_datvatAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -461,8 +461,8 @@ wolf.
 पथा᳓मपध्वंसे᳓नैत्वि᳓न्द्रो व᳓ज्रेण हन्तु त᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/05_yo_adya.md">
-<details open><summary><h6>०५ यो अद्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/05_yo_adya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -551,8 +551,8 @@ bolt.
 निम्रु᳓क्ते गोधा᳓ भवतु नीचा᳓यच्छशयु᳓र्मृगः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/06_mUrNA_mRgasya.md">
-<details open><summary><h6>०६ मूर्णा मृगस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/06_mUrNA_mRgasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -653,8 +653,8 @@ pursues the hare!
 इन्द्रजाः᳓ सोमजा᳓ आथर्वण᳓मसि व्याघ्रज᳓म्भनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/07_yatsaMyamo_na.md">
-<details open><summary><h6>०७ यत्संयमो न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/07_yatsaMyamo_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

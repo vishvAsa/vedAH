@@ -2,8 +2,8 @@
 title = "०७४ गण्डमालाचिकित्सा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/_index.md">
-<details open><summary><h2>०७४ गण्डमालाचिकित्सा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 74 (78). Against apacíts: against jealousy: to Agni.
@@ -41,8 +41,8 @@ A charm to cure pustules, sores, or scrofulous swellings (apachitas)
 मु᳓नेर्देव᳓स्य मू᳓लेन स᳓र्वा विध्यामि ता᳓ अह᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/01_apachitAM_lohinInAm.md">
-<details open><summary><h6>०१ अपचितां लोहिनीनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/01_apachitAM_lohinInAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -129,8 +129,8 @@ Black is the mother, we have heard, from whom the red-hued Pustules sprang. With
 इदं᳓ जघन्या᳙मासामा᳓ छिनद्मि स्तु᳓कामिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/02_vidhyAmyAsAM_prathamAm.md">
-<details open><summary><h6>०२ विध्याम्यासां प्रथमाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/02_vidhyAmyAsAM_prathamAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -215,8 +215,8 @@ I pierce the foremost one of these, I perforate the middlemost, And here I cut t
 अ᳓थो यो᳓ मन्यु᳓ष्टे पते त᳓मु ते शमयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/03_tvAShTreNAhaM_vachasA.md">
-<details open><summary><h6>०३ त्वाष्ट्रेणाहं वचसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/03_tvAShTreNAhaM_vachasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -302,8 +302,8 @@ With spell that Tvashtar sent to us I have dispelled thy jealousy. We mitigate a
 तं᳓ त्वा वयं᳓ जातवेदः स᳓मिद्धं प्रजा᳓वन्त उ᳓प सदेम स᳓र्वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/04_vratena_tvam.md">
-<details open><summary><h6>०४ व्रतेन त्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/04_vratena_tvam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०१८ ब्रह्मरावी"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/_index.md">
-<details open><summary><h2>०१८ ब्रह्मरावी ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 18. The Brahman's cow.
@@ -45,8 +45,8 @@ The wickedness of oppressing and robbing Brahmans
 मा᳓ ब्राह्मण᳓स्य राजन्य गां᳓ जिघत्सो अनाद्या᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/01_naitAM_te.md">
-<details open><summary><h6>०१ नैतां ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/01_naitAM_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -130,8 +130,8 @@ The Gods, O Prince, have not bestowed this cow on thee to eat thereof. Seek not,
 स᳓ ब्राह्मण᳓स्य गा᳓मद्यादद्य᳓ जीवानि मा᳓ श्वः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/02_axadrugdho_rAjanyaH.md">
-<details open><summary><h6>०२ अक्षद्रुग्धो राजन्यः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/02_axadrugdho_rAjanyaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -212,8 +212,8 @@ A base Rajanya, spoiled at dice, and ruined by himself, may eat. The Brahman's c
 सा᳓ ब्राह्मण᳓स्य राजन्य तृष्टै᳓षा᳓ गौ᳓रनाद्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/03_AviShTitAghaviShA_pRdAkUriva.md">
-<details open><summary><h6>०३ आविष्टिताघविषा पृदाकूरिव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/03_AviShTitAghaviShA_pRdAkUriva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -294,8 +294,8 @@ The Brahman's cow is like a snake, charged with due poison, clothed with skin. R
 यो᳓ ब्राह्मणं᳓ म᳓न्यते अ᳓न्नमेव᳓ स᳓ विष᳓स्य पिबति तैमात᳓स्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/04_nirvai_xatram.md">
-<details open><summary><h6>०४ निर्वै क्षत्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/04_nirvai_xatram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -390,8 +390,8 @@ She takes away his strength, she mars his splendour, she ruins everything like f
 सं᳓ त᳓स्ये᳓न्द्रो हृ᳓दयेऽग्नि᳓मिन्ध उभे᳓ एनं द्विष्टो न᳓भसी च᳓रन्तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/05_ya_enam.md">
-<details open><summary><h6>०५ य एनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/05_ya_enam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -518,8 +518,8 @@ Whoever smites him, deeming him a weakling-blasphemer, coveting his wealth throu
 सो᳓मो ह्य᳙स्य दायाद᳓ इ᳓न्द्रो अस्याभिशस्तिपाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/06_na_brAhmaNo.md">
-<details open><summary><h6>०६ न ब्राह्मणो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/06_na_brAhmaNo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -633,8 +633,8 @@ No Brahman must be injured, safe as fire from him who loves himself. For Soma is
 अ᳓न्नं यो᳓ ब्रह्म᳓णां मल्वः᳓ स्वाद्व᳙द्मी᳓ति म᳓न्यते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/07_shatApAShThAM_ni.md">
-<details open><summary><h6>०७ शतापाष्ठां नि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/07_shatApAShThAM_ni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -752,8 +752,8 @@ The fool who eats the Brahmans' food and thinks it pleasant to the taste, Eats, 
 ते᳓भिर्ब्रह्मा᳓ विध्यति देवपीयू᳓न् हृद्बलै᳓र्ध᳓नुर्भिर्देव᳓जूतैः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/08_jihvA_jyA.md">
-<details open><summary><h6>०८ जिह्वा ज्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/08_jihvA_jyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -874,8 +874,8 @@ His voice an arrow's neck, his tongue a bowstring, his windpipes fire-enveloped 
 अनुहा᳓य त᳓पसा मन्यु᳓ना चोत᳓ दुरा᳓द᳓व भिन्दन्त्येनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/09_tIxNeShavo_brAhmaNA.md">
-<details open><summary><h6>०९ तीक्ष्णेषवो ब्राह्मणा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/09_tIxNeShavo_brAhmaNA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -964,8 +964,8 @@ Keen arrows have the Brahmans, armed with missiles: the shaft, when they dischar
 ते᳓ ब्राह्मण᳓स्य गां᳓ जग्ध्वा᳓ वैतहव्याः᳓ प᳓राभवन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/10_ye_sahasramarAjannAsandashashatA.md">
-<details open><summary><h6>१० ये सहस्रमराजन्नासन्दशशता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/10_ye_sahasramarAjannAsandashashatA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1050,8 +1050,8 @@ They who, themselves ten hundred, were the rulers of a thousand men, The Vaitaha
 ये᳓ के᳓सरप्राबन्धायाश्चरमा᳓जाम᳓पेचिरन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/11_gaureva_tAnhanyamAnA.md">
-<details open><summary><h6>११ गौरेव तान्हन्यमाना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/11_gaureva_tAnhanyamAnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1163,8 +1163,8 @@ The cow, indeed, when she was slain o'erthrew those Vaitahavyas, who Cooked the 
 प्रजां᳓ हिंसित्वा᳓ ब्रा᳓ह्मणीमसंभव्यं᳓ प᳓राभवन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/12_ekashataM_tA.md">
-<details open><summary><h6>१२ एकशतं ता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/12_ekashataM_tA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1274,8 +1274,8 @@ One and a hundred were the folk, those whom the earth shook off from her: When t
 यो᳓ ब्राह्मणं᳓ देव᳓बन्धुं हिन᳓स्ति न᳓ स᳓ पितृया᳓णम᳓प्येति लोक᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/13_devapIyushcharati_martyeShu.md">
-<details open><summary><h6>१३ देवपीयुश्चरति मर्त्येषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/13_devapIyushcharati_martyeShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1365,8 +1365,8 @@ Among mankind the Gods' despiser moveth: he hath drunk poison, naught but bone i
 हन्ता᳓भि᳓शस्ते᳓न्द्रस्त᳓था त᳓द्वेध᳓सो विदुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/14_agnirvai_naH.md">
-<details open><summary><h6>१४ अग्निर्वै नः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/14_agnirvai_naH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1453,8 +1453,8 @@ Agni, in sooth, is called our guide, Soma is called our next of kin. Indra quell
 सा᳓ ब्राह्मण᳓स्ये᳓षुर्घोरा᳓ त᳓या विध्यति पी᳓यतः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/15_iShuriva_digdhA.md">
-<details open><summary><h6>१५ इषुरिव दिग्धा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/15_iShuriva_digdhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

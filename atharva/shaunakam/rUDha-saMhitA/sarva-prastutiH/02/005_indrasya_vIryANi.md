@@ -2,8 +2,8 @@
 title = "००५ इन्द्रस्य वीर्याणि"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/_index.md">
-<details open><summary><h2>००५ इन्द्रस्य वीर्याणि ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. Praise and prayer to Indra.
@@ -45,8 +45,8 @@ Invitation to, and praise of Indra
 पि᳓बा सुत᳓स्य मते᳓रिह᳓ मधो᳓श्चकान᳓श्चा᳓रुर्म᳓दाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/01_indra_juShasva.md">
-<details open><summary><h6>०१ इन्द्र जुषस्व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/01_indra_juShasva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -145,8 +145,8 @@ Indra, be gracious, drive thou forth, come, Hero, with thy two bay steeds. Taste
 अस्य᳓ सुत᳓स्य स्व᳙र्णो᳓प त्वा म᳓दाः सुवा᳓चो अगुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/02_indra_jaTharam.md">
-<details open><summary><h6>०२ इन्द्र जठरम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/02_indra_jaTharam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -244,8 +244,8 @@ O Indra, even as one athirst, fill thee with meath as 'twere from heaven. Sweet-
 बिभे᳓द वलं᳓ भृ᳓गुर्न᳓ ससहे श᳓त्रून्म᳓दे सो᳓मस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/03_indrasturAShANmitro_vRtram.md">
-<details open><summary><h6>०३ इन्द्रस्तुराषाण्मित्रो वृत्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/03_indrasturAShANmitro_vRtram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -348,8 +348,8 @@ Swift-conquering Indra, Mitra like, smote, as a Yati, Vritra dead. Like Bhrigu h
 श्रुधी᳓ ह᳓वं गि᳓रो मे जुषस्वे᳓न्द्र स्वयु᳓ग्भिर्म᳓त्स्वेह᳓ महे᳓ र᳓णाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/04_A_tvA.md">
-<details open><summary><h6>०४ आ त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/04_A_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -471,8 +471,8 @@ O Indra, let the juices enter thee. Fill full thy belly, sate thee, mighty one! 
 अ᳓हन्न᳓हिम᳓न्वप᳓स्ततर्द प्र᳓ वक्ष᳓णा अभिनत्प᳓र्वतानाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/01_indrasya_nu.md">
-<details open><summary><h6>०५ इन्द्रस्य नु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/01_indrasya_nu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -928,8 +928,8 @@ Jetzt will ich Indra's Heldenthaten singen, die ersten, die des Blitzes Herr vol
 वाश्रा᳓ इव धेन᳓वः स्य᳓न्दमाना अ᳓ञ्जः समुद्र᳓म᳓व जग्मुरा᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/02_ahannahiM_parvate.md">
-<details open><summary><h6>०६ अहन्नहिं पर्वते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/02_ahannahiM_parvate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1355,8 +1355,8 @@ Er schlug den Drachen, welcher auf dem Berg lag; die Waffe saust, die Tvaschtar 
 अ᳓हन्न् एनम् प्रथमजा᳓म् अ᳓हीनाम्
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/03_vRShAyamANo_avRNIta_somaM.md">
-<details open><summary><h6>०७ वृषायमाणो अवृणीत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/03_vRShAyamANo_avRNIta_somaM.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः

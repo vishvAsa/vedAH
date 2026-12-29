@@ -2,8 +2,8 @@
 title = "०१८ दवृष्टिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/018_davRShTiH/_index.md">
-<details open><summary><h2>०१८ दवृष्टिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/018_davRShTiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 18 (19). For rain, etc.
@@ -41,8 +41,8 @@ A prayer for rain
 उद्नो᳓ दिव्य᳓स्य नो धातरी᳓शानो वि᳓ ष्या दृ᳓तिम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/018_davRShTiH/01_pra_nabhasva.md">
-<details open><summary><h6>०१ प्र नभस्व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/018_davRShTiH/01_pra_nabhasva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -144,8 +144,8 @@ Burst open, Prithvi, and cleave asunder this celestial cloud. Untie, O Dhatar--f
 आ᳓पश्चिदस्मै घृत᳓मि᳓त्क्षरन्ति य᳓त्र सो᳓मः स᳓दमि᳓त्त᳓त्र भद्र᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/018_davRShTiH/02_na_ghraMstatApa.md">
-<details open><summary><h6>०२ न घ्रंस्तताप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/018_davRShTiH/02_na_ghraMstatApa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

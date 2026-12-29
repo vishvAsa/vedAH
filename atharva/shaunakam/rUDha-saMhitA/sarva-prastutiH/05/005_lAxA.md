@@ -2,8 +2,8 @@
 title = "००५ लाक्षा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/_index.md">
-<details open><summary><h2>००५ लाक्षा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 5. To a healing plant, lākṣā.
@@ -45,8 +45,8 @@ A charm to mend a broken bone
 सिलाची᳓ ना᳓म वा᳓ असि सा᳓ देवा᳓नामसि स्व᳓सा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/01_rAtrI_mAtA.md">
-<details open><summary><h6>०१ रात्री माता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/01_rAtrI_mAtA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -166,8 +166,8 @@ Aryaman is thy grandsire, Night thy mother, and the Cloud thy sire. Thy name is 
 भर्त्री᳓ हि᳓ श᳓श्वताम᳓सि ज᳓नानां च न्य᳓ञ्चनी ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/02_yastvA_pibati.md">
-<details open><summary><h6>०२ यस्त्वा पिबति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/02_yastvA_pibati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -281,8 +281,8 @@ Whoever drinketh thee hath life: thou savest and protectest man. As nursing moth
 ज᳓यन्ती प्रत्याति᳓ष्ठन्ती स्प᳓रणी ना᳓म वा᳓ असि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/03_vRxaMvRxamA_rohasi.md">
-<details open><summary><h6>०३ वृक्षंवृक्षमा रोहसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/03_vRxaMvRxamA_rohasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -363,8 +363,8 @@ Thou clingest close to every tree, as a fond damsel clasps her love. Thy name is
 त᳓स्य त्व᳓मसि नि᳓ष्कृतिः से᳓मं᳓ नि᳓ष्कृधि पू᳓रुषम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/04_yaddaNDena_yadiShvA.md">
-<details open><summary><h6>०४ यद्दण्डेन यदिष्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/04_yaddaNDena_yadiShvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -453,8 +453,8 @@ Whatever wound the arrow, or the staff, or violence inflicts, Thereof thou art t
 भद्रा᳓न्न्यग्रो᳓धात्पर्णा᳓त्सा᳓ न ए᳓ह्यरुन्धति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/05_bhadrAtplaxAnnistiShThasyashvatthAtkhadirAddhav.md">
-<details open><summary><h6>०५ भद्रात्प्लक्षान्निस्तिष्ठस्यश्वत्थात्खदिराद्धवात् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/05_bhadrAtplaxAnnistiShThasyashvatthAtkhadirAddhav.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -539,8 +539,8 @@ Thou springest from blest Plaxa, or Asvattha, Dhava, Khadira, Parna, or blest Ny
 रुतं᳓ गच्छासि निष्कृते नि᳓ष्कृतिर्ना᳓म वा᳓ असि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/06_hiraNyavarNe_subhage.md">
-<details open><summary><h6>०६ हिरण्यवर्णे सुभगे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/06_hiraNyavarNe_subhage.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -625,8 +625,8 @@ Gold-coloured, bringing happy fate, most lovely, brilliant as the Sun, Mayst tho
 अपा᳓मसि स्व᳓सा लाक्षे वा᳓तो हात्मा᳓ बभूव ते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/07_hiraNyavarNe_subhage.md">
-<details open><summary><h6>०७ हिरण्यवर्णे सुभगे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/07_hiraNyavarNe_subhage.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -738,8 +738,8 @@ Gold-coloured, bringing happy fate, odorous, hairy-bodied one, The sister of the
 अ᳓श्वो यम᳓स्य यः᳓ श्याव᳓स्त᳓स्य हास्ना᳓स्युक्षिता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/08_silAchI_nAma.md">
-<details open><summary><h6>०८ सिलाची नाम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/08_silAchI_nAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -858,8 +858,8 @@ Silachi is thy name: thy sire, O goat-brown! is a damsel's son. Thou hast been s
 सरा᳓ पतत्रि᳓णी भूत्वा᳓ सा᳓ न ए᳓ह्यरुन्धति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/09_ashvasyAsnaH_sampatitA.md">
-<details open><summary><h6>०९ अश्वस्यास्नः सम्पतिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/09_ashvasyAsnaH_sampatitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

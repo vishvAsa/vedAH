@@ -2,8 +2,8 @@
 title = "०२० यक्ष्मनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/_index.md">
-<details open><summary><h2>०२० यक्ष्मनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 20. Against fever (takmán).
@@ -45,8 +45,8 @@ A charm against fever
 अन्य᳓मस्म᳓दिच्छतु कं᳓ चिदव्रत᳓स्त᳓पुर्वधाय न᳓मो अस्तु तक्म᳓ने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/01_agnerivAsya_dahata.md">
-<details open><summary><h6>०१ अग्नेरिवास्य दहत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/01_agnerivAsya_dahata.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -145,8 +145,8 @@ He goes away as 'twere from this fierce burning fire, inebriated and lamenting h
 न᳓मो दिवे᳓ न᳓मः पृथिव्यै᳓ न᳓म ओ᳓षधीभ्यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/02_namo_rudrAya.md">
-<details open><summary><h6>०२ नमो रुद्राय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/02_namo_rudrAya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -231,8 +231,8 @@ To Rudra and to Fever be our worship paid: worship be paid to Varuna the splendi
 त᳓स्मै तेऽरुणा᳓य बभ्र᳓वे न᳓मः कृणोमि व᳓न्याय तक्म᳓ने ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/03_ayaM_yo.md">
-<details open><summary><h6>०३ अयं यो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/03_ayaM_yo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

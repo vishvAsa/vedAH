@@ -2,8 +2,8 @@
 title = "००३ आस्रावस्य"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/_index.md">
-<details open><summary><h2>००३ आस्रावस्य ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 3. For relief from flux: with a certain remedy.
@@ -46,8 +46,8 @@ A water-cure charm
 त᳓त्ते कृणोमि भेषजं᳓ सु᳓भेषजं य᳓था᳓ससि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/01_ado_yadavadhAvatyavatkamadhi.md">
-<details open><summary><h6>०१ अदो यदवधावत्यवत्कमधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/01_ado_yadavadhAvatyavatkamadhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ That little spring of water which is running downward from the hill I turn to he
 ते᳓षामसि त्व᳓मुत्तम᳓मनास्राव᳓म᳓रोगणम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/02_AdangA_kuvidangA.md">
-<details open><summary><h6>०२ आदङ्गा कुविदङ्गा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/02_AdangA_kuvidangA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -228,8 +228,8 @@ Hither and onward! Well! Come on! Among thy hundred remedies Most excellent of a
 त᳓दास्राव᳓स्य भेषजं᳓ त᳓दु रो᳓गमनीनशत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/03_nIchaiH_khanantyasurA.md">
-<details open><summary><h6>०३ नीचैः खनन्त्यसुरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/03_nIchaiH_khanantyasurA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -320,8 +320,8 @@ The Asuras bury deep in earth this mighty thing that healeth wounds. This is the
 त᳓दास्राव᳓स्य भेषजं᳓ त᳓दु रो᳓गमशीशमत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/04_upajIkA_udbharanti.md">
-<details open><summary><h6>०४ उपजीका उद्भरन्ति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/04_upajIkA_udbharanti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -414,8 +414,8 @@ The emmets from the water-flood produce this healing medicine: This is the cure 
 त᳓दास्राव᳓स्य भेषजं᳓ त᳓दु रो᳓गमनीनशत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/05_arusrANamidaM_mahatpRthivyA.md">
-<details open><summary><h6>०५ अरुस्राणमिदं महत्पृथिव्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/05_arusrANamidaM_mahatpRthivyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -526,8 +526,8 @@ Mighty is this wound-healing balm: from out the earth was it produced. This is t
 इ᳓न्द्रस्य व᳓ज्रो अ᳓प हन्तु रक्ष᳓स आरा᳓द्वि᳓सृष्टा इ᳓षवः पतन्तु रक्ष᳓साम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/06_shaM_no.md">
-<details open><summary><h6>०६ शं नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/06_shaM_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

@@ -2,8 +2,8 @@
 title = "०१६ सुरक्षा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/_index.md">
-<details open><summary><h2>०१६ सुरक्षा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 16. For protection.
@@ -44,8 +44,8 @@ A prayer for general protection
 प्रा᳓णापानौ मृत्यो᳓र्मा पातं स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/01_prANApAnau_mRtyormA.md">
-<details open><summary><h6>०१ प्राणापानौ मृत्योर्मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/01_prANApAnau_mRtyormA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -125,8 +125,8 @@ Guard me from death, Inhaling and Exhaling! All bliss to you!
 द्या᳓वापृथिवी उ᳓पश्रुत्या मा पातं स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/02_dyAvApRthivI_upashrutyA.md">
-<details open><summary><h6>०२ द्यावापृथिवी उपश्रुत्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/02_dyAvApRthivI_upashrutyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -221,8 +221,8 @@ you!
 सू᳓र्य च᳓क्षुषा मा पाहि स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/03_sUrya_chaxuShA.md">
-<details open><summary><h6>०३ सूर्य चक्षुषा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/03_sUrya_chaxuShA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -295,8 +295,8 @@ thee!
 अ᳓ग्ने वैश्वानर वि᳓श्वैर्मा देवैः᳓ पाहि स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/04_agne_vaishvAnara.md">
-<details open><summary><h6>०४ अग्ने वैश्वानर ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/04_agne_vaishvAnara.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -372,8 +372,8 @@ Agni Vaisvānara, with all Gods preserve me! All hail to thee!
 वि᳓श्वम्भर वि᳓श्वेन मा भ᳓रसा पाहि स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/05_vishvambhara_vishvena.md">
-<details open><summary><h6>०५ विश्वम्भर विश्वेन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/05_vishvambhara_vishvena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

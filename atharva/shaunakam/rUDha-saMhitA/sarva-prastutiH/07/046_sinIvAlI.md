@@ -2,8 +2,8 @@
 title = "०४६ सिनीवाली"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/046_sinIvAlI/_index.md">
-<details open><summary><h2>०४६ सिनीवाली ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/046_sinIvAlI/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 46 (48). To Sinīvāli (goddess of the new moon).
@@ -47,8 +47,8 @@ A charm for offspring and prosperity
 प्रजां᳓ देवि **दिदिड्ढि**+++(=उपचिनु)+++ नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/032/06_sinIvAli_pRthuShTuke.md">
-<details open><summary><h6>०१ सिनीवालि पृथुष्टुके ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/032/06_sinIvAli_pRthuShTuke.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सिनीवाली
@@ -560,8 +560,8 @@ Breitflechtige Sinīvālī, die du der Götter Schwester bist, Geniess' den darg
 सिनीवाल्यै᳓ **जुहोतन** ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/032/07_yA_subAhuH.md">
-<details open><summary><h6>०२ या सुबाहुः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/032/07_yA_subAhuH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सिनीवाली
@@ -985,8 +985,8 @@ Die schön an Fingern, schön an Arm, die leicht gebiert, die viel gebiert, Der 
 प᳓तिं देवि रा᳓धसे चोदयस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/046_sinIvAlI/03_yA_vishpatnIndramasi.md">
-<details open><summary><h6>०३ या विश्पत्नीन्द्रमसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/046_sinIvAlI/03_yA_vishpatnIndramasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 The Queen of the folks, you are Indra’s equal, the goddess with a thousand tresses, coming to us. O wife of Viṣṇu, to you, these offerings \[are\] made. O goddess, urge your husband to be liberal \[towards us\].

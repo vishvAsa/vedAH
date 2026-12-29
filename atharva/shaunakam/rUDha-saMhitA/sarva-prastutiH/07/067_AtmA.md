@@ -2,8 +2,8 @@
 title = "०६७ आत्मा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/067_AtmA/_index.md">
-<details open><summary><h2>०६७ आत्मा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/067_AtmA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 67 (69). For recovery of sense, etc.
@@ -45,8 +45,8 @@ A priest's prayer to the Agnayo Dhishnyah
 पु᳓नरग्न᳓यो धि᳓ष्ण्या यथास्थाम᳓ कल्पयन्तामिहै᳓व᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/067_AtmA/01_punarmaitvindriyaM_punarAtmA.md">
-<details open><summary><h6>०१ पुनर्मैत्विन्द्रियं पुनरात्मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/067_AtmA/01_punarmaitvindriyaM_punarAtmA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

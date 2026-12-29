@@ -2,8 +2,8 @@
 title = "०१२ राष्ट्रसभा"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/_index.md">
-<details open><summary><h2>०१२ राष्ट्रसभा ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 12 (13). For success in the assembly.
@@ -45,8 +45,8 @@ A prayer for influence at deliberative and religious meetings
 ये᳓ना संग᳓च्छा उ᳓प मा स᳓ शिक्षाच्चा᳓रु वदानि पितरः सं᳓गतेषु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/01_sabhA_cha.md">
-<details open><summary><h6>०१ सभा च ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/01_sabhA_cha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -144,8 +144,8 @@ In concord may Prajapati's two daughters, Gathering and As- sembly, both protect
 ये᳓ ते के᳓ च सभास᳓दस्ते मे सन्तु स᳓वाचसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/02_vidma_te.md">
-<details open><summary><h6>०२ विद्म ते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/02_vidma_te.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -235,8 +235,8 @@ We know thy name, O Conference: thy name is interchange of talk. Let all the com
 अस्याः᳓ स᳓र्वस्याः संस᳓दो मा᳓मिन्द्र भगि᳓नं कृणु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/03_eShAmahaM_samAsInAnAm.md">
-<details open><summary><h6>०३ एषामहं समासीनानाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/03_eShAmahaM_samAsInAnAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -319,8 +319,8 @@ Of these men seated here I make the splendour and the lore mine own. Indra, make
 त᳓द्व आ᳓ वर्तयामसि म᳓यि वो रमतां म᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/04_yadvo_manaH.md">
-<details open><summary><h6>०४ यद्वो मनः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/04_yadvo_manaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

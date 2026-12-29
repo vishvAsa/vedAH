@@ -2,8 +2,8 @@
 title = "००९ आञ्जनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/_index.md">
-<details open><summary><h2>००९ आञ्जनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 9. For protection etc.: with a certain ointment.
@@ -41,8 +41,8 @@ A charm addressed to a precious ointment for safety and wealth
 वि᳓श्वेभिर्देवै᳓र्दत्तं᳓ परिधि᳓र्जी᳓वनाय क᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/01_ehi_jIvam.md">
-<details open><summary><h6>०१ एहि जीवम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/01_ehi_jIvam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -139,8 +139,8 @@ Approach! thou art the mountain's eye, the living thing that saveth us; A gift b
 अ᳓श्वानाम᳓र्वतां परिपा᳓णाय तस्थिषे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/02_paripANaM_puruShANAm.md">
-<details open><summary><h6>०२ परिपाणं पुरुषाणाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/02_paripANaM_puruShANAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -245,8 +245,8 @@ Thou art the safeguard of the men, thou art the safeguard of the kine, Thou stan
 उता᳓मृ᳓तस्य त्वं᳓ वेत्था᳓थो असि जीवभो᳓जनम᳓थो हरितभेषज᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/03_utAsi_paripANam.md">
-<details open><summary><h6>०३ उतासि परिपाणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/03_utAsi_paripANam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -337,8 +337,8 @@ Thou, also, Salve! art a defence that rends and crushes sorcerers. Thou knowest,
 त᳓तो य᳓क्ष्मं वि᳓ बाधस उग्रो᳓ मध्यमशी᳓रिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/04_yasyAnjana_prasarpasyangamangam.md">
-<details open><summary><h6>०४ यस्याञ्जन प्रसर्पस्यङ्गमङ्गम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/04_yasyAnjana_prasarpasyangamangam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -464,8 +464,8 @@ Whomso thou creepest over, Salve! member by member, joint by joint, From him, li
 नै᳓नं वि᳓ष्कन्धमश्नुते य᳓स्त्वा बि᳓भर्त्याञ्जन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/05_nainaM_prApnoti.md">
-<details open><summary><h6>०५ नैनं प्राप्नोति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/05_nainaM_prApnoti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -583,8 +583,8 @@ No imprecation reaches him, no magic, no tormenting fiend, O Salve, Vishkandha s
 दुर्हा᳓र्दश्च᳓क्षुषो घोरा᳓त्त᳓स्मान्नः पाह्याञ्जन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/06_asanmantrAdduShvapnyAdduShkRtAchChamalAduta.md">
-<details open><summary><h6>०६ असन्मन्त्राद्दुष्वप्न्याद्दुष्कृताच्छमलादुत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/06_asanmantrAdduShvapnyAdduShkRtAchChamalAduta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -669,8 +669,8 @@ From lying speech, from evil dream, from wicked act and sinfulness, From hostile
 सने᳓यम᳓श्वं गा᳓मह᳓मात्मा᳓नं त᳓व पूरुष ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/07_idaM_vidvAnAnjana.md">
-<details open><summary><h6>०७ इदं विद्वानाञ्जन ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/07_idaM_vidvAnAnjana.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -794,8 +794,8 @@ I, knowing this, O Salve, will speak the very truth and not a lie: May I obtain 
 व᳓र्षिष्ठः प᳓र्वतानां त्रिककु᳓न्ना᳓म ते पिता᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/08_trayo_dAsA.md">
-<details open><summary><h6>०८ त्रयो दासा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/08_trayo_dAsA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -881,8 +881,8 @@ Three are the slaves that serve the Salve, Fever, Consumption, and the Snake. Th
 यातूं᳓श्च स᳓र्वाञ्जम्भ᳓यत्स᳓र्वाश्च यातुधान्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/09_yadAnjanaM_traikakudam.md">
-<details open><summary><h6>०९ यदाञ्जनं त्रैककुदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/09_yadAnjanaM_traikakudam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1007,8 +1007,8 @@ Sprung from the Snowy Mountain's side, this Ointment of the Three-peaked hill. C
 उभे᳓ ते भद्रे᳓ ना᳓म्नी ता᳓भ्यां नः पाह्याञ्जन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/10_yadi_vAsi.md">
-<details open><summary><h6>१० यदि वासि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/009_Anjanam/10_yadi_vAsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

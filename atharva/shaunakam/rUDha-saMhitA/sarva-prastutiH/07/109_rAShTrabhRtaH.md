@@ -2,8 +2,8 @@
 title = "१०९ राष्ट्रभृतः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/_index.md">
-<details open><summary><h2>१०९ राष्ट्रभृतः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 109 (114). ⌊For success with the dice.⌋
@@ -40,8 +40,8 @@ Translated: Muir, v. 429 (vss. 1-4); Ludwig, p. 456; Henry, 42, 118; Griffith, i
 घृते᳓न क᳓लिं शिक्षामि स᳓ नो मृडातीदृ᳓शे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/01_idamugrAya_babhrave.md">
-<details open><summary><h6>०१ इदमुग्राय बभ्रवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/01_idamugrAya_babhrave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -157,8 +157,8 @@ My homage to the strong, the brown, the sovran lord among the dice! Butter on Ka
 यथाभागं᳓ हव्य᳓दातिं जुषाणा᳓ म᳓दन्ति देवा᳓ उभ᳓यानि हव्या᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/02_ghRtamapsarAbhyo_vaha.md">
-<details open><summary><h6>०२ घृतमप्सराभ्यो वह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/02_ghRtamapsarAbhyo_vaha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -253,8 +253,8 @@ Bear butter to the Apsarases, O Agni, and to the Dice bear dust and sand and wat
 ता᳓ मे ह᳓स्तौ सं᳓ सृजन्तु घृते᳓न सप᳓त्नं मे कितवं᳓ रन्धयन्तु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/03_apsarasaH_sadhamAdam.md">
-<details open><summary><h6>०३ अप्सरसः सधमादम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/03_apsarasaH_sadhamAdam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -345,8 +345,8 @@ The Apsarases take pleasure in the banquet between the Sun and. the libation-hol
 वृक्ष᳓मिवाश᳓न्या जहि यो᳓ अस्मा᳓न्प्रतिदी᳓व्यति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/04_AdinavaM_pratidIvne.md">
-<details open><summary><h6>०४ आदिनवं प्रतिदीव्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/04_AdinavaM_pratidIvne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -463,8 +463,8 @@ Evil be mine opponent's luck! Sprinkle thou butter over us. Strike, as a tree wi
 स᳓ नो देवो᳓ हवि᳓रिदं᳓ जुषाणो᳓ गन्धर्वे᳓भिः सधमा᳓दं मदेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/05_yo_no.md">
-<details open><summary><h6>०५ यो नो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/05_yo_no.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -558,8 +558,8 @@ The God who found for us this wealth for gambling, to cast the dice and count th
 ते᳓भ्यो व इन्दवो हवि᳓षा विधेम वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/06_saMvasava_iti.md">
-<details open><summary><h6>०६ संवसव इति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/06_saMvasava_iti.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -691,8 +691,8 @@ Fellow-inhabitants, such is your title, for Dice with looks of power support dom
 अक्षा᳓न्य᳓द्बभ्रू᳓नाल᳓भे ते᳓ नो मृडन्त्वीदृ᳓शे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/07_devAnyannAthito_huve.md">
-<details open><summary><h6>०७ देवान्यन्नाथितो हुवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/07_devAnyannAthito_huve.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

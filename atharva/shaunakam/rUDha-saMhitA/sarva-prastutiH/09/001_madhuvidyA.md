@@ -2,8 +2,8 @@
 title = "००१ मधुविद्या"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/_index.md">
-<details open><summary><h2>००१ मधुविद्या ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. To the honey-whip etc.
@@ -46,8 +46,8 @@ A glorification of the Asvins' whip and a prayer for blessings
 तां᳓ चायित्वा᳓मृ᳓तं व᳓सानां हृद्भिः᳓ प्रजाः᳓ प्र᳓ति नन्दन्ति स᳓र्वाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/01_divaspRthivyA.md">
-<details open><summary><h6>०१ दिवस्पृथिव्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/01_divaspRthivyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ The Asvins' Honey-whip was born from heaven and earth, from middle air, and ocea
 य᳓त ऐ᳓ति मधुकशा᳓ र᳓राणा त᳓त्प्राण᳓स्त᳓दमृ᳓तं नि᳓विष्टम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/02_mahatpayo_vishvarUpamasyAH.md">
-<details open><summary><h6>०२ महत्पयो विश्वरूपमस्याः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/02_mahatpayo_vishvarUpamasyAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -264,8 +264,8 @@ They call thee earth's great strength in every form, they call thee too the ocea
 अग्ने᳓र्वा᳓तान्मधुकशा᳓ हि᳓ जज्ञे᳓ मरु᳓तामुग्रा᳓ नप्तिः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/03_pashyantyasyAshcharitaM_pRthivyAm.md">
-<details open><summary><h6>०३ पश्यन्त्यस्याश्चरितं पृथिव्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/03_pashyantyasyAshcharitaM_pRthivyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -353,8 +353,8 @@ In sundry spots, repeatedly reflecting, men view upon the earth: her course and 
 हि᳓रण्यवर्णा मधुकशा᳓ घृता᳓ची महा᳓न्भ᳓र्गश्चरति म᳓र्त्येषु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/04_mAtAdityAnAM_duhitA.md">
-<details open><summary><h6>०४ मातादित्यानां दुहिता ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/04_mAtAdityAnAM_duhitA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -472,8 +472,8 @@ Daughter of Vasus, mother of Adityas, centre of Amrit breath of living creatures
 तं᳓ जातं᳓ त᳓रुणं पिपर्ति माता᳓ स᳓ जातो᳓ वि᳓श्वा भु᳓वना वि᳓ चष्टे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/05_madhoH_kashAmajanayanta.md">
-<details open><summary><h6>०५ मधोः कशामजनयन्त ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/05_madhoH_kashAmajanayanta.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -595,8 +595,8 @@ The deities begat the Whip of Honey: her embryo assumed all forms and fashions. 
 ब्रह्मा᳓ सुमेधाः᳓ सो᳓ अस्मिन्मदेत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/06_kastaM_pra.md">
-<details open><summary><h6>०६ कस्तं प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/06_kastaM_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -689,8 +689,8 @@ Who understandeth well, who hath perceived it, her heart's un- injured Soma-hold
 ऊ᳓र्जं दुहाते अ᳓नपस्पुरन्तौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/07_sa_tau.md">
-<details open><summary><h6>०७ स तौ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/07_sa_tau.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -808,8 +808,8 @@ He understandeth them, he hath perceived them, her breasts that pour a thousand 
 त्री᳓न्घर्मा᳓नभि᳓ वावशाना᳓ मि᳓माति मायुं᳓ प᳓यते प᳓योभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/08_hinkarikratI_bRhatI.md">
-<details open><summary><h6>०८ हिङ्करिक्रती बृहती ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/08_hinkarikratI_bRhatI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -928,8 +928,8 @@ She who with voice upraised in constant clamour, mighty, life- giving, goes unto
 ते᳓ वर्षन्ति ते᳓ वर्षयन्ति तद्वि᳓दे का᳓ममू᳓र्जमा᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/09_yAmApInAmupasIdantyApaH_shAkvarA.md">
-<details open><summary><h6>०९ यामापीनामुपसीदन्त्यापः शाक्वरा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/09_yAmApInAmupasIdantyApaH_shAkvarA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1049,8 +1049,8 @@ On whom, well-fed, the Waters wait in worship, and steers and self-refulgent bul
 अग्ने᳓र्वा᳓तान्मधुकशा᳓ हि᳓ जज्ञे᳓ मरु᳓तामुग्रा᳓ नप्तिः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/10_stanayitnuste_vAkprajApate.md">
-<details open><summary><h6>१० स्तनयित्नुस्ते वाक्प्रजापते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/10_stanayitnuste_vAkprajApate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1142,8 +1142,8 @@ The thunder is thy voice, O Lord of Creatures: a Bull, thou castest on the earth
 एवा᳓ मे अश्विना व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/11_yathA_somaH.md">
-<details open><summary><h6>११ यथा सोमः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/11_yathA_somaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1222,8 +1222,8 @@ As at the morning sacrifice the Asvins twain love Soma well, Even so may both th
 एवा᳓ म इन्द्राग्नी व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/12_yathA_somo.md">
-<details open><summary><h6>१२ यथा सोमो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/12_yathA_somo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1330,8 +1330,8 @@ As at the second sacrifice Indra and Agni love him well, Let the pair, Indra Agn
 एवा᳓ म ऋभवो व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/13_yathA_somastRtIye.md">
-<details open><summary><h6>१३ यथा सोमस्तृतीये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/13_yathA_somastRtIye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1444,8 +1444,8 @@ As at third sacrifice Soma is the Ribhus' well-beloved one, Even so may they, th
 प᳓यस्वानग्न आ᳓गमं तं᳓ मा सं᳓ सृज व᳓र्चसा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/14_madhu_janiShIya.md">
-<details open><summary><h6>१४ मधु जनिषीय ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/14_madhu_janiShIya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1559,8 +1559,8 @@ Fain would I bring forth sweetness, fain would make it mine. Bringing milk, Agni
 विद्यु᳓र्मे अस्य᳓ देवा᳓ इ᳓न्द्रो विद्यात्सह᳓ ऋ᳓षिभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/24_saM_mAgne.md">
-<details open><summary><h6>१५ सं माग्ने ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/24_saM_mAgne.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2003,8 +2003,8 @@ Benetze, Agni, mich mit Glanz, mit Alter und mit Kinderschar, Dess sei'n die Gö
 एवा᳓ मे अश्विना व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/16_yathA_madhu.md">
-<details open><summary><h6>१६ यथा मधु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/16_yathA_madhu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2087,8 +2087,8 @@ As honey-bees collect and add fresh honey to their honey store, Even so may both
 एवा᳓ मे अश्विना व᳓र्चस्ते᳓जो ब᳓लमो᳓जश्च ध्रियताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/17_yathA_maxA.md">
-<details open><summary><h6>१७ यथा मक्षा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/17_yathA_maxA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2205,8 +2205,8 @@ As over honey flies besmear this honey which the bees have made, So may both Asv
 सु᳓रायां सिच्य᳓मानायां य᳓त्त᳓त्र म᳓धु त᳓न्म᳓यि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/18_yadgiriShu_parvateShu.md">
-<details open><summary><h6>१८ यद्गिरिषु पर्वतेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/18_yadgiriShu_parvateShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2292,8 +2292,8 @@ May all the sweetness that is found in hills and mountains, steeds and kine, And
 य᳓था व᳓र्चस्वतीं वा᳓चमाव᳓दानि ज᳓नाँ अ᳓नु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/19_ashvinA_sAragheNa.md">
-<details open><summary><h6>१९ अश्विना सारघेण ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/19_ashvinA_sAragheNa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2402,8 +2402,8 @@ May both the Asvins, Lords of Light, balm me with honey of the bees, That I may 
 तां᳓ पश᳓व उ᳓प जीवन्ति स᳓र्वे ते᳓नो से᳓षमू᳓र्जं पिपर्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/20_stanayitnuste_vAkprajApate.md">
-<details open><summary><h6>२० स्तनयित्नुस्ते वाक्प्रजापते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/20_stanayitnuste_vAkprajApate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2501,8 +2501,8 @@ The thunder is thy voice, O Lord of Creatures: a Bull, thou castest strength on 
 पृथिवी᳓ दण्डो᳙न्त᳓रिक्षं ग᳓र्भो द्यौः᳓ क᳓शा विद्यु᳓त्प्रकशो᳓ हिरण्य᳓यो बिन्दुः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/21_pRthivI_daNDontarixam.md">
-<details open><summary><h6>२१ पृथिवी दण्डोन्तरिक्षम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/21_pRthivI_daNDontarixam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2582,8 +2582,8 @@ The Whip itself is Heaven, Earth is the handle, the point of juncture is the Air
 ब्राह्मण᳓श्च रा᳓जा च धेनु᳓श्चानड्वां᳓श्च व्रीहि᳓श्च य᳓वश्च म᳓धु सप्तम᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/22_yo_vai.md">
-<details open><summary><h6>२२ यो वै ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/22_yo_vai.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2682,8 +2682,8 @@ Whoever knows the Whip's seven kinds of honey, becomes himself a man endowed wit
 म᳓धुमतो लोका᳓ञ्जयति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/23_madhumAnbhavati_madhumadasyAhAryam.md">
-<details open><summary><h6>२३ मधुमान्भवति मधुमदस्याहार्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/23_madhumAnbhavati_madhumadasyAhAryam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2764,8 +2764,8 @@ Sweet is the man, sweet are his goods and chattels: he who knows this conquers t
 अ᳓न्वेनं प्रजा᳓ अ᳓नु प्रजा᳓पतिर्बुध्यते य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/24_yadvIdhre_stanayati.md">
-<details open><summary><h6>२४ यद्वीध्रे स्तनयति ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/001_madhuvidyA/24_yadvIdhre_stanayati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

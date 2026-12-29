@@ -2,8 +2,8 @@
 title = "००९ दुःखनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/_index.md">
-<details open><summary><h2>००९ दुःखनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 9. Against viṣkandha and other evils.
@@ -45,8 +45,8 @@ A charm against rheumatism (vishkondha)
 य᳓थाभिचक्र᳓ देवा᳓स्त᳓था᳓प कृणुता पु᳓नः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/01_karshaphasya_vishaphasya.md">
-<details open><summary><h6>०१ कर्शफस्य विशफस्य ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/01_karshaphasya_vishaphasya.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -167,8 +167,8 @@ Heaven is the sire, the mother Earth, of Karsapha and Visapha. As ye have brough
 कृणो᳓मि व᳓ध्रि वि᳓ष्कन्धं मुष्काबर्हो᳓ ग᳓वामिव ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/02_ashreShmANo_adhArayantathA.md">
-<details open><summary><h6>०२ अश्रेष्माणो अधारयन्तथा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/02_ashreShmANo_adhArayantathA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -281,8 +281,8 @@ The bands hold fast without a knot: this is the way that Manu- used. I make Vish
 श्रवस्युं᳓ शु᳓ष्मं काबवं᳓ व᳓ध्रिं कृण्वन्तु बन्धु᳓रः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/03_pishange_sUtre.md">
-<details open><summary><h6>०३ पिशङ्गे सूत्रे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/03_pishange_sUtre.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -375,8 +375,8 @@ Then to a tawny-coloured string the wise and skilful bind a brush. Let bandages 
 शु᳓नां कपि᳓रिव दू᳓षणो ब᳓न्धुरा काबव᳓स्य च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/04_yenA_shravasyavashcharatha.md">
-<details open><summary><h6>०४ येना श्रवस्यवश्चरथ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/04_yenA_shravasyavashcharatha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 येना॑ श्रवस्यव॒श्चर॑थ दे॒वा इ॑वासुरमा॒यया॑ ।  
@@ -479,8 +479,8 @@ Ye who move active in your strength like Gods with Asuras' magic powers, Even as
 उ᳓दाश᳓वो र᳓था इव शप᳓थेभिः सरिष्यथ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/05_duShTyai_hi.md">
-<details open><summary><h6>०५ दुष्ट्यै हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/05_duShTyai_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -594,8 +594,8 @@ Yea, I will chide thee to thy shame, I will disgrace the Kabava. Under our impra
 ते᳓षां त्वा᳓म᳓ग्र उ᳓ज्जहरुर्मणिं᳓ विष्कन्धदू᳓षणम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/06_ekashataM_viShkandhAni.md">
-<details open><summary><h6>०६ एकशतं विष्कन्धानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/06_ekashataM_viShkandhAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

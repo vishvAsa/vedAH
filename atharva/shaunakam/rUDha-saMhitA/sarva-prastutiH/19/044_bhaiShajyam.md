@@ -2,8 +2,8 @@
 title = "०४४ भैषज्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/_index.md">
-<details open><summary><h2>०४४ भैषज्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 44. With an ointment: against diseases etc.
@@ -45,8 +45,8 @@ A curative and protective charm
 त᳓दाञ्जन त्वं᳓ शन्ताते श᳓मा᳓पो अ᳓भयं कृतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/01_AyuSho-si_prataraNam.md">
-<details open><summary><h6>०१ आयुषोऽसि प्रतरणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/01_AyuSho-si_prataraNam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -143,8 +143,8 @@ Thou art the lengthening of life, thy name is Universal Cure: Then, Ointment! se
 स᳓र्वं ते य᳓क्ष्मम᳓ङ्गेभ्यो बहि᳓र्नि᳓र्हन्त्वा᳓ञ्जनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/02_yo_harimA.md">
-<details open><summary><h6>०२ यो हरिमा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/02_yo_harimA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -235,8 +235,8 @@ The yellow hue, the feverish heat, the shooting pain that rends II the limbs, Al
 कृणो᳓त्व᳓प्रमायुकं र᳓थजूतिम᳓नागसम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/03_AnjanaM_pRthivyAm.md">
-<details open><summary><h6>०३ आञ्जनं पृथिव्याम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/03_AnjanaM_pRthivyAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -338,8 +338,8 @@ Let the Salve born upon the earth, benignant, giving life to man. Make the swift
 नि᳓रृते नि᳓रृत्या नः पा᳓शेभ्यो मुञ्च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/04_prANa_prANam.md">
-<details open><summary><h6>०४ प्राण प्राणम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/04_prANa_prANam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -429,8 +429,8 @@ Preserve our breath, O Vital Breath, have mercy on our life, O Life. From snares
 वा᳓तः प्राणः᳓ सू᳓र्यश्च᳓क्षुर्दिव᳓स्प᳓यः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/05_sindhorgarbho-si_vidyutAm.md">
-<details open><summary><h6>०५ सिन्धोर्गर्भोऽसि विद्युताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/05_sindhorgarbho-si_vidyutAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -518,8 +518,8 @@ Thou art the babe of Sindhu, thou art lightnings' flower, wind, breath, and Sun:
 न᳓ त्वा तरन्त्यो᳓षधयो बा᳓ह्याः पर्वती᳓या उत᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/06_devAnjana_traikakudam.md">
-<details open><summary><h6>०६ देवाञ्जन त्रैककुदम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/06_devAnjana_traikakudam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -639,8 +639,8 @@ Gods' Ointment from the Three Peaked Hill, preserve thou me on every side. No pl
 अ᳓मीवाः स᳓र्वाश्चात᳓यन्नाश᳓यदभिभा᳓ इतः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/07_vIdaM_madhyamavAsRpadraxohAmIvachAtanaH.md">
-<details open><summary><h6>०७ वीदं मध्यमवासृपद्रक्षोहामीवचातनः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/07_vIdaM_madhyamavAsRpadraxohAmIvachAtanaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -768,8 +768,8 @@ Now hath it gently crept within, fiend-slaying, chasing malady. And driving all 
 त᳓स्मात्सहस्रवीर्य मुञ्च᳓ नः प᳓र्यं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/08_bahvidaM_rAjanvaruNAnRtamAha.md">
-<details open><summary><h6>०८ बह्विदं राजन्वरुणानृतमाह ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/08_bahvidaM_rAjanvaruNAnRtamAha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -866,8 +866,8 @@ Full many a falsehood, O thou King Varuna, man hath uttered here: Do thou who ha
 त᳓स्मात्सहस्रवीर्य मुञ्च᳓ नः प᳓र्यं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/09_yadApo_aghnyA.md">
-<details open><summary><h6>०९ यदापो अघ्न्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/09_yadApo_aghnyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -940,8 +940,8 @@ If we have cried, O Waters! Cows! if we have cried, O Varuna! For this endowed w
 तौ᳓ त्वानुग᳓त्य दूरं᳓ भोगा᳓य पु᳓नरो᳓हतुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/10_mitrashcha_tvA.md">
-<details open><summary><h6>१० मित्रश्च त्वा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/10_mitrashcha_tvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

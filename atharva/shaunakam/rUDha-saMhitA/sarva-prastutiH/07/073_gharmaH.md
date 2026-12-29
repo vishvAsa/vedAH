@@ -2,8 +2,8 @@
 title = "०७३ घर्मः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/_index.md">
-<details open><summary><h2>०७३ घर्मः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 73 (77). With a heated offering to the Aśvins.
@@ -45,8 +45,8 @@ An invitation to the Asvins
 वयं᳓ हि᳓ वां पुरुद᳓मासो अश्विना ह᳓वामहे सधमा᳓देषु कार᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/01_samiddho_agnirvRShaNA.md">
-<details open><summary><h6>०१ समिद्धो अग्निर्वृषणा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/01_samiddho_agnirvRShaNA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -176,8 +176,8 @@ Inflamed is Agni, Heroes! charioteer of heaven. The caldron boils: the meath is 
 दुह्य᳓न्ते नूनं᳓ वृषणेह᳓ धेन᳓वो द᳓स्रा म᳓दन्ति वेध᳓सः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/02_samiddho_agnirashvinA.md">
-<details open><summary><h6>०२ समिद्धो अग्निरश्विना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/02_samiddho_agnirashvinA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -296,8 +296,8 @@ Asvins, the fire is all aglow: your caldron hath been heated;. come! Here, even 
 त᳓मु वि᳓श्वे अमृ᳓तासो जुषाणा᳓ गन्धर्व᳓स्य प्र᳓त्यास्ना᳓ रिहन्ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/03_svAhAkRtaH_shuchirdeveShu.md">
-<details open><summary><h6>०३ स्वाहाकृतः शुचिर्देवेषु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/03_svAhAkRtaH_shuchirdeveShu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -418,8 +418,8 @@ Pure with the Gods is sacrifice with cry of Hail! That is the Asvins' cup whence
 मा᳓ध्वी धर्तारा विदथस्य सत्पती तप्तं᳓ घर्मं᳓ पिबतं रोचने दिवः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/04_yadusriyAsvAhutaM_ghRtam.md">
-<details open><summary><h6>०४ यदुस्रियास्वाहुतं घृतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/04_yadusriyAsvAhutaM_ghRtam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -554,8 +554,8 @@ Milk, molten butter offered when the mornings break,--this is your portion, Asvi
 म᳓धोर्दुग्ध᳓स्याश्विना तना᳓या वीतं᳓ पातं᳓ प᳓यस उस्रि᳓यायाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/05_tapto_vAm.md">
-<details open><summary><h6>०५ तप्तो वाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/05_tapto_vAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -686,8 +686,8 @@ Let the warm drink approach you with its Hotar-priest: let the Adhvaryu come to 
 वि᳓ ना᳓कमख्यत्सविता᳓ व᳓रेण्योऽनुप्रया᳓णमुष᳓सो वि᳓ राजति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/06_upa_drava.md">
-<details open><summary><h6>०६ उप द्रव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/06_upa_drava.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -793,8 +793,8 @@ Come hither, quickly come, thou milker of the kine; into the caldron pour milk o
 श्रे᳓ष्ठं सवं᳓ सविता᳓ साविषन्नोऽभी᳙द्धो घर्म᳓स्त᳓दु षु᳓ प्र᳓ वोचत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/26_upa_hvaye.md">
-<details open><summary><h6>०७ उप ह्वये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/26_upa_hvaye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1283,8 +1283,8 @@ Ich rufe herbei diese schönmilchende Kuh und der schönhändige Kuhmelker [der 
 दुहा᳓मश्वि᳓भ्यां प᳓यो अघ्न्ये᳓यं᳓ सा᳓ वर्धतां महते᳓ सौ᳓भगाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/27_hinkRNvatI_vasupatnI.md">
-<details open><summary><h6>०८ हिङ्कृण्वती वसुपत्नी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/27_hinkRNvatI_vasupatnI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1707,8 +1707,8 @@ Die Schatzherrin der Schätze, beim Suchen des Kalbes ihr »Hing« ertönen lass
 वि᳓श्वा अग्ने अभियु᳓जो विह᳓त्य शत्रूयता᳓मा᳓ भरा भो᳓जनानि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/004/05_juShTo_damUnA.md">
-<details open><summary><h6>०९ जुष्टो दमूना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/004/05_juShTo_damUnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2190,8 +2190,8 @@ Als lieber Hausfreund und als Gast im Hause komm kundig her zu diesem unsern Opf
 सं᳓ जास्पत्यं᳓ सुय᳓ममा᳓ कृणुष्व शत्रूयता᳓मभि᳓ तिष्ठा म᳓हांसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/028/03_agne_shardha.md">
-<details open><summary><h6>१० अग्ने शर्ध ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/028/03_agne_shardha.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2783,8 +2783,8 @@ Erweise kühn zu hohem Glück dich, Agni; es seien dein die höchsten Herrlichke
 अद्धि᳓ तृ᳓णमघ्न्ये विश्वदा᳓नीं पिब शुद्ध᳓मुदक᳓माच᳓रन्ती ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/40_sUyavasAdbhagavatI_hi.md">
-<details open><summary><h6>११ सूयवसाद्भगवती हि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/40_sUyavasAdbhagavatI_hi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः

@@ -2,8 +2,8 @@
 title = "००२ शत्रुसेनासंमोहनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/_index.md">
-<details open><summary><h2>००२ शत्रुसेनासंमोहनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 2. Against enemies.
@@ -45,8 +45,8 @@ A rifaccimento or recension of I
 स᳓ चित्ता᳓नि मोहयतु प᳓रेषां नि᳓र्हस्तांश्च कृणवज्जात᳓वेदाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/01_agnirno_dUtaH.md">
-<details open><summary><h6>०१ अग्निर्नो दूतः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/01_agnirno_dUtaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -167,8 +167,8 @@ May Agni, he who knows, our envoy, meet them, burning against ill-will and impre
 वि᳓ वो धमत्वो᳓कसः प्र᳓ वो धमतु सर्व᳓तः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/02_ayamagniramUmuhadyAni_chittAni.md">
-<details open><summary><h6>०२ अयमग्निरमूमुहद्यानि चित्तानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/02_ayamagniramUmuhadyAni_chittAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -284,8 +284,8 @@ This Agni hath bewildered all the senses that were in your hearts: Now let him b
 अग्ने᳓र्वा᳓तस्य ध्रा᳓ज्या ता᳓न्वि᳓षूचो वि᳓ नाशय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/03_indra_chittAni.md">
-<details open><summary><h6>०३ इन्द्र चित्तानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/03_indra_chittAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -400,8 +400,8 @@ Dazing their senses, Indra, come hitherward with the wish and will. With Agni's,
 अ᳓थो य᳓दद्यै᳓षां हृदि᳓ त᳓देषां प᳓रि नि᳓र्जहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/04_vyAkUtaya_eShAmitAtho.md">
-<details open><summary><h6>०४ व्याकूतय एषामिताथो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/04_vyAkUtaya_eShAmitAtho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -492,8 +492,8 @@ Vanish, ye hopes and plans of theirs, be ye confounded, all their thoughts! What
 अभि᳓ प्रे᳓हि नि᳓र्दह हृत्सु᳓ शो᳓कैर्ग्रा᳓ह्यामि᳓त्रांस्त᳓मसा विध्य श᳓त्रून् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/05_amIShAM_chittAni.md">
-<details open><summary><h6>०५ अमीषां चित्तानि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/05_amIShAM_chittAni.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -597,8 +597,8 @@ Bewildering the senses of our foemen, seize on their bodies and depart, O Apva! 
 तां᳓ विध्यत त᳓मसा᳓पव्रतेन य᳓थैषामन्यो᳓ अन्यं᳓ न᳓ जाना᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/06_asau_yA.md">
-<details open><summary><h6>०६ असौ या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/06_asau_yA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

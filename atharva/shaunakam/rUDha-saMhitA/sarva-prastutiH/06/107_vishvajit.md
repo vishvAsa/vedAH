@@ -2,8 +2,8 @@
 title = "१०७ विश्वजित्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/_index.md">
-<details open><summary><h2>१०७ विश्वजित् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 107. For protection: to various divinities.
@@ -40,8 +40,8 @@ Translated: Griffith, i. 303.
 त्रा᳓यमाणे द्विपा᳓च्च स᳓र्वं नो र᳓क्ष च᳓तुष्पाद्य᳓च्च नः स्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/01_vishvajittrAyamANAyai_mA.md">
-<details open><summary><h6>०१ विश्वजित्त्रायमाणायै मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/01_vishvajittrAyamANAyai_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -129,8 +129,8 @@ Entrust me, Visvajit, to Trayamana. Guard, Trayamana, all our men, guard all our
 वि᳓श्वजिद्द्विपा᳓च्च स᳓र्वं नो र᳓क्ष च᳓तुष्पाद्य᳓च्च नः स्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/02_trAyamANe_vishvajite.md">
-<details open><summary><h6>०२ त्रायमाणे विश्वजिते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/02_trAyamANe_vishvajite.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -216,8 +216,8 @@ To Visvajit entrust me, Trayamana. O Visvajit, guard all our men, etc.
 क᳓ल्याणि द्विपा᳓च्च स᳓र्वं नो र᳓क्ष च᳓तुष्पाद्य᳓च्च नः स्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/03_vishvajitkalyANyai_mA.md">
-<details open><summary><h6>०३ विश्वजित्कल्याण्यै मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/03_vishvajitkalyANyai_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -330,8 +330,8 @@ To Visvajit entrust me, O Kalyani. Guard, O Kalyani, all our men, etc.
 स᳓र्वविद्द्विपा᳓च्च स᳓र्वं नो र᳓क्ष च᳓तुष्पाद्य᳓च्च नः स्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/04_kalyANi_sarvavide.md">
-<details open><summary><h6>०४ कल्याणि सर्वविदे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/04_kalyANi_sarvavide.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

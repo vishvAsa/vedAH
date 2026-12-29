@@ -2,8 +2,8 @@
 title = "०५२ कामः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/_index.md">
-<details open><summary><h2>०५२ कामः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 52. Of and to desire (kā́ma).
@@ -41,8 +41,8 @@ A hymn to Kama or Desire
 स᳓ काम का᳓मेन बृहता᳓ स᳓योनी राय᳓स्पो᳓षं य᳓जमानाय धेहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/01_kAmastadagre_samavartata.md">
-<details open><summary><h6>०१ कामस्तदग्रे समवर्तत ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/01_kAmastadagre_samavartata.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -138,8 +138,8 @@ Thereafter rose Desire in the beginning, Desire the primal seed and germ of Spir
 त्व᳓मुग्रः᳓ पृ᳓तनासु सासहिः᳓ स᳓ह ओ᳓जो य᳓जमानाय धेहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/02_tvaM_kAma.md">
-<details open><summary><h6>०२ त्वं काम ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/02_tvaM_kAma.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -272,8 +272,8 @@ Thou, Kama, art victorious, famous, potent, splendid, a friend. to him who seeks
 आ᳓स्मा अशृण्वन्ना᳓शाः का᳓मेनाजनयन्त्स्वः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/03_dUrAchchakamAnAya_pratipANAyAxaye.md">
-<details open><summary><h6>०३ दूराच्चकमानाय प्रतिपाणायाक्षये ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/03_dUrAchchakamAnAya_pratipANAyAxaye.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -399,8 +399,8 @@ They heard his prayers, and they begot, by Kama, heavenly- light for him. Who fr
 य᳓दमी᳓षामदो᳓ म᳓नस्त᳓दै᳓तू᳓प मा᳓मिह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/04_kAmena_mA.md">
-<details open><summary><h6>०४ कामेन मा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/04_kAmena_mA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -492,8 +492,8 @@ O Kama, with whatever wish we make this offering to thee, May it be all fulfille
 त᳓न्नः स᳓र्वं स᳓मृध्यताम᳓थैत᳓स्य हवि᳓षो वीहि स्वा᳓हा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/05_yatkAma_kAmayamAnA.md">
-<details open><summary><h6>०५ यत्काम कामयमाना ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/05_yatkAma_kAmayamAnA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

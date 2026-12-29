@@ -2,8 +2,8 @@
 title = "०३६ शतवारो मणिः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/_index.md">
-<details open><summary><h2>०३६ शतवारो मणिः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 36. With a śatávāra-amulet: for protection etc.
@@ -45,8 +45,8 @@ A charm against disease and evil spirits
 आरो᳓हन्व᳓र्चसा सह᳓ मणि᳓र्दुर्णामचा᳓तनः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/01_shatavAro_anInashadyaxmAnraxAMsi.md">
-<details open><summary><h6>०१ शतवारो अनीनशद्यक्ष्मान्रक्षांसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/01_shatavAro_anInashadyaxmAnraxAMsi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -136,8 +136,8 @@ The Hundred-haired hath banished hence fiends and Consump- tions by its might. W
 म᳓ध्येन य᳓क्ष्मं बाधते नै᳓नं पाप्मा᳓ति तत्रति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/02_shRngAbhyAM_raxo.md">
-<details open><summary><h6>०२ शृङ्गाभ्यां रक्षो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/02_shRngAbhyAM_raxo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -226,8 +226,8 @@ It drives off demons with its horns and sorceresses with its root, It stays Cons
 स᳓र्वान् दुर्णामहा᳓ मणिः᳓ शत᳓वारो अनीनशत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/03_ye_yaxmAso.md">
-<details open><summary><h6>०३ ये यक्ष्मासो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/03_ye_yaxmAso.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -309,8 +309,8 @@ Consumptions, light and serious, and those which sounds accompany, All these the
 दुर्णा᳓म्नः स᳓र्वान्हत्वा᳓व र᳓क्षांसि धूनुते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/04_shataM_vIrAnajanayachChatam.md">
-<details open><summary><h6>०४ शतं वीरानजनयच्छतम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/04_shataM_vIrAnajanayachChatam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -424,8 +424,8 @@ A hundred men hath it produced, hundred Consumptions chased away, All fiends of 
 दुर्णा᳓म्नः स᳓र्वांस्तृड्ढ्वा᳓व र᳓क्षांस्यक्रमीत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/05_hiraNyashRnga_RShabhaH.md">
-<details open><summary><h6>०५ हिरण्यशृङ्ग ऋषभः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/05_hiraNyashRnga_RShabhaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -537,8 +537,8 @@ The Bull that weareth horns of gold, this Amulet with hundred hairs, Hath cleft 
 शतं᳓ शश्वन्व᳓तीनां शत᳓वारेण वारये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/06_shatamahaM_durNAmnInAm.md">
-<details open><summary><h6>०६ शतमहं दुर्णाम्नीनाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/06_shatamahaM_durNAmnInAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

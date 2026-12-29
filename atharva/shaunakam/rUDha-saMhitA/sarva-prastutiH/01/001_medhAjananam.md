@@ -2,8 +2,8 @@
 title = "००१ मेधाजननम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/_index.md">
-<details open><summary><h2>००१ मेधाजननम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 1. For the retention of sacred learning.
@@ -45,8 +45,8 @@ A prayer to Vachaspati for divine illumination and help.
 वाच᳓स्प᳓तिर्ब᳓ला ते᳓षां तन्वो᳙ अद्य᳓ दधातु मे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/01_ye_triShaptAH.md">
-<details open><summary><h6>०१ ये त्रिषप्ताः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/01_ye_triShaptAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -218,8 +218,8 @@ may the lord of speech place their strength of bodies in me today.
 व᳓सोष्पते नि᳓ रमय म᳓य्येवा᳓स्तु म᳓यि श्रुत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/02_punarehi_vAchaspate.md">
-<details open><summary><h6>०२ पुनरेहि वाचस्पते ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/02_punarehi_vAchaspate.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -310,8 +310,8 @@ Come thou again, Vachaspati, come with divine intelligence. Vasoshpati, repose t
 वाच᳓स्प᳓तिर्नि᳓ यच्छतु म᳓य्येवा᳓स्तु म᳓यि श्रुत᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/03_ihaivAbhi_vi.md">
-<details open><summary><h6>०३ इहैवाभि वि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/03_ihaivAbhi_vi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -402,8 +402,8 @@ Here, even here, spread sheltering arms like the two bow-ends strained with cord
 सं᳓ श्रुते᳓न गमेमहि मा᳓ श्रुते᳓न वि᳓ राधिषि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/04_upahUto_vAchaspatirupAsmAnvAchaspatirhvayatAm.md">
-<details open><summary><h6>०४ उपहूतो वाचस्पतिरुपास्मान्वाचस्पतिर्ह्वयताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/04_upahUto_vAchaspatirupAsmAnvAchaspatirhvayatAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
