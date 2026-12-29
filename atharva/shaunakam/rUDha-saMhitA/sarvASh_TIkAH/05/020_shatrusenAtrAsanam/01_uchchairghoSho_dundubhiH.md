@@ -90,7 +90,7 @@ Formed out of wood, compact with straps of leather, loud is the: War-drum as he 
 - ज्या᳓ (*Whitney*, *TS*-2/6, *RV*-1/12, *TB*-0/1, *AV*-1/11, *SB-M*-1/18, *SB-K*-2/17, *VS-M*-1/4, *VS-K*-1/4, *MS*-1/13)
 - इ᳓ष्यन् (*RV*-2, *AV*-1)
 - अभि᳓ (*TS*-345, *RV*-754, *TB*-251, *TK*-15, *AV*-269, *SB-M*-607, *SB-K*-605, *VS-M*-97, *VS-K*-111, *KS*-42, *MS*-330)
-- तंस्त᳓न् (फिषोऽन्त उदात्तः फि॰ १.१)
+- तंस्त᳓न् (प्रत्ययस्वरः पा॰ ३.१.३)
 - ई᳓भिः (*KS*-1)
 </details>
 
