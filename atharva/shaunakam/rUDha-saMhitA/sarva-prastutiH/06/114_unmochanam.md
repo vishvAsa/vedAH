@@ -2,8 +2,8 @@
 title = "११४ उन्मोचनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/_index.md">
-<details open><summary><h2>११४ उन्मोचनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 114. Against disability in sacrifice.
@@ -36,8 +36,8 @@ The whole hymn is found in TB. (in ii. 4. 48-9), with mā for nas in c as the on
 आ᳓दित्यास्त᳓स्मान्नो यूय᳓मृत᳓स्यर्ते᳓न मुञ्चत ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/01_yaddevA_devaheDanam.md">
-<details open><summary><h6>०१ यद्देवा देवहेडनम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/01_yaddevA_devaheDanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -171,8 +171,8 @@ release me through the cosmic order of the cosmic order!
 यज्ञं᳓ य᳓द्यज्ञवाहसः शि᳓क्षन्तो नो᳓पशेकिम᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/02_RtasyartenAdityA_yajatrA.md">
-<details open><summary><h6>०२ ऋतस्यर्तेनादित्या यजत्रा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/02_RtasyartenAdityA_yajatrA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -263,8 +263,8 @@ Here set us free, O holy ones, Adityas, by the right of Law. When striving, brin
 अकामा᳓ विश्वे वो देवाः शि᳓क्षन्तो नो᳓प शेकिम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/03_medasvatA_yajamAnAH.md">
-<details open><summary><h6>०३ मेदस्वता यजमानाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/03_medasvatA_yajamAnAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -348,7 +348,7 @@ involuntarily, O All-Gods,
 - जु᳓ह्वतः (अभ्यस्तानामादिः पा॰ ६.१.१८९, *RV*-1/2, *AV*-3, *MS*-2)
 - अकामाः᳓ (*TS*-1, *AV*-1/2)
 - वः (अनुदात्तम्, पा॰ ८.१.२१, *TS*-190, *RV*-565, *TK*-6, *AV*-273, *VS-M*-114, *VS-K*-69, *KS*-78, *MS*-182)
-- विश्वेदेवाः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- विश्वेदेवाः (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - शि᳓क्षन्तः (अभ्यस्तानामादिः पा॰ ६.१.१८९, *AV*-2)
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-758, *RV*-2095, *TK*-49, *AV*-648, *VS-M*-183, *VS-K*-153, *KS*-90, *MS*-728)
 - उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-723, *RV*-487, *TK*-39, *AV*-248, *VS-M*-68, *VS-K*-60, *KS*-93, *MS*-468)

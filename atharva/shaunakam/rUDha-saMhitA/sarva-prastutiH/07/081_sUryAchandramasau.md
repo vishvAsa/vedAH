@@ -2,8 +2,8 @@
 title = "०८१ सूर्याचन्द्रमसौ"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/_index.md">
-<details open><summary><h2>०८१ सूर्याचन्द्रमसौ ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 81 (86). To the sun and moon.
@@ -45,8 +45,8 @@ A hymn to the New Moon
 वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓रन्यो᳓ विद᳓धज्जायसे न᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/18_pUrvAparaM_charato.md">
-<details open><summary><h6>०१ पूर्वापरं चरतो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/18_pUrvAparaM_charato.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमार्कौ
@@ -190,13 +190,13 @@ vidádhat ← √dhā- 1 (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-- पूर्वापर᳓म्
+- पूर्वापर᳓म् (फिषोऽन्त उदात्तः फि॰ १.१)
 - चरतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-12, *AV*-7, *VS-M*-1, *VS-K*-1, *MS*-1)
 - माय᳓या (*TS*-0/7, *RV*-20/63, *TK*-1, *AV*-10/24, *VS-M*-1/4, *VS-K*-1/4, *KS*-1/2, *MS*-1/7)
 - एतौ᳓ (क्त प्रत्ययस्वरः पा॰ ३.१.३, *TS*-22/742, *RV*-2/166, *TK*-2/83, *AV*-8/142, *VS-M*-0/34, *VS-K*-0/31, *KS*-4/108, *MS*-40/976)
 - शि᳓शू (*TS*-0/9, *RV*-1/44, *AV*-3/6, *VS-M*-0/8, *VS-K*-0/9, *KS*-0/2, *MS*-0/3)
 - क्री᳓डन्तौ (शतृ पा॰ ३.१.४ / ६.१.१९७, *TS*-0/1, *RV*-2/8, *AV*-4, *MS*-0/2)
-- प᳓रियातः
+- प᳓रियातः (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - अध्वर᳓म् (*TS*-9/27, *RV*-49/196, *TK*-0/2, *AV*-5/21, *VS-M*-11/29, *VS-K*-9/21, *KS*-0/2, *MS*-10/25)
 - वि᳓श्वानि (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-16/274, *RV*-117/1116, *TK*-0/123, *AV*-16/352, *VS-M*-10/224, *VS-K*-8/207, *KS*-1/39, *MS*-10/213)
 - अन्यः᳓ (*TS*-28/164, *RV*-58/176, *TK*-0/1, *AV*-33/108, *VS-M*-8/32, *VS-K*-8/33, *KS*-4/22, *MS*-36/196)
@@ -562,8 +562,8 @@ Nacheinander umwandern mit ihrer Zaubermacht diese beiden munteren Kinder [Sonne
 भागं᳓ देवे᳓भ्यो वि᳓ दधास्याय᳓न्प्र᳓ चन्द्रमस्तिरसे दीर्घ᳓मा᳓युः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/19_navonavo_bhavati.md">
-<details open><summary><h6>०२ नवोनवो भवसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/19_navonavo_bhavati.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - चन्द्रमाः
@@ -1117,8 +1117,8 @@ Immer wieder neu wird er geboren, als der Tage Banner geht er den Morgenröthen 
 अ᳓नूनं दर्श मा कृधि प्रज᳓या च ध᳓नेन च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/03_somasyAMsho_yudhAm.md">
-<details open><summary><h6>०३ सोमस्यांशो युधाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/03_somasyAMsho_yudhAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1211,8 +1211,8 @@ O spray of Soma, Lord of Wars! all-perfect verily art thou. Make me all-perfect,
 स᳓मग्रः स᳓मन्तो भूयासं गो᳓भिर᳓श्वैः प्रज᳓या पशु᳓भिर्गृहै᳓र्ध᳓नेन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/04_darshosi_darshatosi.md">
-<details open><summary><h6>०४ दर्शोसि दर्शतोसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/04_darshosi_darshatosi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1299,8 +1299,8 @@ Thou art the New Moon, fair to see, thou art complete in every part. May I be pe
 आ᳓ वयं᳓ प्यासिषीमहि गो᳓भिर᳓श्वैः प्रज᳓या पशु᳓भिर्गृहै᳓र्ध᳓नेन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/05_yo3-smAndveShTi_yam.md">
-<details open><summary><h6>०५ यो३ऽस्मान्द्वेष्टि यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/05_yo3-smAndveShTi_yam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1397,8 +1397,8 @@ Inflate thee with his vital breath who hathes us and whom we detest. May we grow
 ते᳓नास्मा᳓नि᳓न्द्रो व᳓रुणो बृ᳓हस्प᳓तिरा᳓ प्याययन्तु भु᳓वनस्य गोपाः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/06_yaM_devA.md">
-<details open><summary><h6>०६ यं देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/06_yaM_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

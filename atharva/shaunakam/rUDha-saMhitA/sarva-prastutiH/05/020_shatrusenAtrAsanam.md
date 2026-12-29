@@ -2,8 +2,8 @@
 title = "०२० शत्रुसेनात्रासनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/_index.md">
-<details open><summary><h2>०२० शत्रुसेनात्रासनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 20. To the war-drum.
@@ -45,8 +45,8 @@ A hymn to the War-drum to secure victory
 वा᳓चं क्षुणुवानो᳓ दम᳓यन्त्सप᳓त्नान्त्सिंह᳓ इव जेष्य᳓न्नभि᳓ तंस्तनीहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/01_uchchairghoSho_dundubhiH.md">
-<details open><summary><h6>०१ उच्चैर्घोषो दुन्दुभिः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/01_uchchairghoSho_dundubhiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -134,7 +134,7 @@ Formed out of wood, compact with straps of leather, loud is the: War-drum as he 
 - ज्या᳓ (*Whitney*, *TS*-2/6, *RV*-1/12, *TB*-0/1, *AV*-1/11, *SB-M*-1/18, *SB-K*-2/17, *VS-M*-1/4, *VS-K*-1/4, *MS*-1/13)
 - इ᳓ष्यन् (*RV*-2, *AV*-1)
 - अभि᳓ (*TS*-345, *RV*-754, *TB*-251, *TK*-15, *AV*-269, *SB-M*-607, *SB-K*-605, *VS-M*-97, *VS-K*-111, *KS*-42, *MS*-330)
-- तंस्त᳓न् (फिषोऽन्त उदात्तः फि॰ १.१)
+- तंस्त᳓न् (प्रत्ययस्वरः पा॰ ३.१.३)
 - ई᳓भिः (*KS*-1)
 </details>
 
@@ -176,8 +176,8 @@ Formed out of wood, compact with straps of leather, loud is the: War-drum as he 
 वृ᳓षा त्वं᳓ व᳓ध्रयस्ते सप᳓त्ना ऐन्द्र᳓स्ते शु᳓ष्मो अभिमातिषाहः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/02_siMha_ivAstAnIddruvayo.md">
-<details open><summary><h6>०२ सिंह इवास्तानीद्द्रुवयो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/02_siMha_ivAstAnIddruvayo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -306,8 +306,8 @@ The fastened frame hath roared as 'twere a lion, like a bull bel- lowing to meet
 शुचा᳓ विध्य हृ᳓दयं प᳓रेषां हित्वा᳓ ग्रा᳓मान्प्र᳓च्युता यन्तु श᳓त्रवः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/03_vRSheva_yUthe.md">
-<details open><summary><h6>०३ वृषेव यूथे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/03_vRSheva_yUthe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -430,8 +430,8 @@ Like a bull marked by strength among the cattle, roar seeking kine and gathering
 दै᳓वीं वा᳓चं दुन्दुभ आ᳓ गुरस्व वेधाः᳓ श᳓त्रूणामु᳓प भरस्व वे᳓दः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/04_sanjayanpRtanA_UrdhvamAyurgRhyA.md">
-<details open><summary><h6>०४ सञ्जयन्पृतना ऊर्ध्वमायुर्गृह्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/04_sanjayanpRtanA_UrdhvamAyurgRhyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -557,8 +557,8 @@ Victorious in the battle, loudly roaring, seizing what may be seized, look all a
 ना᳓री पुत्रं᳓ धावतु हस्तगृ᳓ह्यामित्री᳓ भीता᳓ समरे᳓ वधा᳓नाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/05_dundubhervAchaM_prayatAm.md">
-<details open><summary><h6>०५ दुन्दुभेर्वाचं प्रयताम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/05_dundubhervAchaM_prayatAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -674,8 +674,8 @@ Hearing the Drum's far-reaching voice resounding, let the foe's dame, waked by t
 अमित्रसेना᳓मभिज᳓ञ्जभानो द्युम᳓द्वद दुन्दुभे सूनृ᳓तावत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/06_pUrvo_dundubhe.md">
-<details open><summary><h6>०६ पूर्वो दुन्दुभे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/06_pUrvo_dundubhe.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -769,8 +769,8 @@ Thou, first of all, O Drum, thy voice shalt utter: over the ridge of earth speak
 अभि᳓ क्रन्द स्तन᳓योत्पि᳓पानः श्लोककृ᳓न्मित्रतू᳓र्याय स्वर्धी᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/07_antareme_nabhasI.md">
-<details open><summary><h6>०७ अन्तरेमे नभसी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/07_antareme_nabhasI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -893,8 +893,8 @@ Loud be thy roar between the earth and heaven. Swift let thy sounds go forth in 
 इ᳓न्द्रमेदी स᳓त्वनो नि᳓ ह्वयस्व मित्रै᳓रमि᳓त्राँ अ᳓व जङ्घनीहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/08_dhIbhiH_kRtaH.md">
-<details open><summary><h6>०८ धीभिः कृतः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/08_dhIbhiH_kRtaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -984,8 +984,8 @@ He shall send forth his voice whom art hath fashioned. Make thou the weapons of 
 श्रे᳓यो वन्वनो᳓ वयु᳓नानि विद्वा᳓न्कीर्तिं᳓ बहु᳓भ्यो वि᳓ हर द्विराजे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/09_sankrandanaH_pravado.md">
-<details open><summary><h6>०९ सङ्क्रन्दनः प्रवदो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/09_sankrandanaH_pravado.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1103,8 +1103,8 @@ Resonant, roaring, with thy powerful weapons, warning, and heard by troops in ma
 अंशू᳓निव ग्रा᳓वाधिष᳓वणे अ᳓द्रिर्गव्य᳓न्दुन्दुभे᳓ऽधि नृत्य वे᳓दः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/10_shreyaHketo_vasujitsahIyAntsangrAmajitsaMshito.md">
-<details open><summary><h6>१० श्रेयःकेतो वसुजित्सहीयान्त्सङ्ग्रामजित्संशितो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/10_shreyaHketo_vasujitsahIyAntsangrAmajitsaMshito.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1199,8 +1199,8 @@ Bent on advantage, mightier, gaining treasures, victor in war, the spell hath ma
 वाग्वी᳓व म᳓न्त्रं प्र᳓ भरस्व वा᳓चं᳓ सां᳓ग्रामजित्याये᳓षमु᳓द्वदेह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/11_shatrUShANnIShADabhimAtiShAho_gaveShaNaH.md">
-<details open><summary><h6>११ शत्रूषाण्नीषाडभिमातिषाहो गवेषणः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/11_shatrUShANnIShADabhimAtiShAho_gaveShaNaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1274,7 +1274,7 @@ Foe-conqueror, victor, vanquishing opponents, seeker of booty, mastering, destro
 - प्र᳓ (*TS*-780, *RV*-1193, *TB*-368, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1608, *VS-M*-203, *VS-K*-195, *KS*-144, *MS*-798)
 - जनयस्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वा᳓जिन् (*TS*-0/8, *RV*-1, *TB*-0/10, *SB-M*-1/14, *SB-K*-0/8, *VS-M*-1/8, *VS-K*-1/8, *KS*-1, *MS*-0/7)
-- साङ्ग्रामजित्या᳓य (फिषोऽन्त उदात्तः फि॰ १.१)
+- साङ्ग्रामजित्या᳓य (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - इ᳓षम् (*TS*-27/55, *RV*-98/219, *TB*-13/19, *AV*-13/25, *SB-M*-12/41, *SB-K*-13/41, *VS-M*-16/39, *VS-K*-23/47, *KS*-5/8, *MS*-23/60)
 - उ᳓त् (*TS*-274, *RV*-293, *TB*-161, *TK*-6, *AV*-293, *SB-M*-684, *SB-K*-668, *VS-M*-114, *VS-K*-85, *KS*-61, *MS*-322)
 - वदे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-1, *TB*-1, *AV*-2, *SB-M*-11, *SB-K*-7, *KS*-1, *MS*-1)
@@ -1319,8 +1319,8 @@ Foe-conqueror, victor, vanquishing opponents, seeker of booty, mastering, destro
 इ᳓न्द्रेण गुप्तो᳓ विद᳓था निचिक्यद्धृद्द्यो᳓तनो द्विषतां᳓ याहि शी᳓भम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/12_achyutachyutsamado_gamiShTho.md">
-<details open><summary><h6>१२ अच्युतच्युत्समदो गमिष्ठो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/12_achyutachyutsamado_gamiShTho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

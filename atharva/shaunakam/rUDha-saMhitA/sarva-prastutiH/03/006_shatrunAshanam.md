@@ -2,8 +2,8 @@
 title = "००६ शत्रुनाशनम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/_index.md">
-<details open><summary><h2>००६ शत्रुनाशनम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 6. Against enemies: with aśvatthá.
@@ -41,8 +41,8 @@ Address to an amulet which is to secure the defeat of the wearer's enemies
 स᳓ हन्तु श᳓त्रून्मामका᳓न्या᳓नहं᳓ द्वे᳓ष्मि ये᳓ च मा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/01_pumAnpuMsaH_parijAto-shvatthaH.md">
-<details open><summary><h6>०१ पुमान्पुंसः परिजातोऽश्वत्थः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/01_pumAnpuMsaH_parijAto-shvatthaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -164,8 +164,8 @@ Masculine springs from masculine, Asvattha grows from Kha- dira, May it destroy 
 इ᳓न्द्रेण वृत्रघ्ना᳓ मेदी᳓ मित्रे᳓ण व᳓रुणेन च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/02_tAnashvattha_niH.md">
-<details open><summary><h6>०२ तानश्वत्थ निः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/02_tAnashvattha_niH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -255,8 +255,8 @@ Crush down my foes, Asvattha! Rend, O Burster, those who storm and rage, With In
 एवा᳓ ता᳓न्त्स᳓र्वान्नि᳓र्भङ्ग्धि या᳓नहं᳓ द्वे᳓ष्मि ये᳓ च मा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/03_yathAshvattha_nirabhano-ntarmahatyarNave.md">
-<details open><summary><h6>०३ यथाश्वत्थ निरभनोऽन्तर्महत्यर्णवे ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/03_yathAshvattha_nirabhano-ntarmahatyarNave.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -353,8 +353,8 @@ As thou hast rent and torn apart, Asvattha! in the mighty sea, So rend asundar a
 ते᳓नाश्वत्थ त्व᳓या वयं᳓ सप᳓त्नान्त्सहिषीमहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/04_yaH_sahamAnashcharasi.md">
-<details open><summary><h6>०४ यः सहमानश्चरसि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/04_yaH_sahamAnashcharasi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -463,8 +463,8 @@ Thou who like some victorious bull displayest thy surpassing might, With thee, w
 अ᳓श्वत्थ श᳓त्रून्मामका᳓न्या᳓नहं᳓ द्वे᳓ष्मि ये᳓ च मा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/05_sinAtvenAnnirRtirmRtyoH_pAshairamokyaiH.md">
-<details open><summary><h6>०५ सिनात्वेनान्निरृतिर्मृत्योः पाशैरमोक्यैः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/05_sinAtvenAnnirRtirmRtyoH_pAshairamokyaiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -580,8 +580,8 @@ Nirriti bind them with the bonds of Death which never may be loosed. Mine enemie
 एवा᳓ मे श᳓त्रोर्मूर्धा᳓नं वि᳓ष्वग्भिन्द्धि स᳓हस्व च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/06_yathAshvattha_vAnaspatyAnArohankRNuShe-dharAn.md">
-<details open><summary><h6>०६ यथाश्वत्थ वानस्पत्यानारोहन्कृणुषेऽधरान् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/06_yathAshvattha_vAnaspatyAnArohankRNuShe-dharAn.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -677,8 +677,8 @@ As thou, Asvastha!, mountest on the trees and overthrowest them, So do thou brea
 न᳓ वैबाध᳓प्रणुत्तानां पु᳓नरस्ति निव᳓र्तनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/07_te-dharAnchaH_pra.md">
-<details open><summary><h6>०७ तेऽधराञ्चः प्र ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/07_te-dharAnchaH_pra.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -792,8 +792,8 @@ Let them drift downward like a boat torn from the rope that fastened it. There i
 प्रै᳓णान्वृक्ष᳓स्य शा᳓खयाश्वत्थ᳓स्य नुदामहे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/08_praiNAnnude_manasA.md">
-<details open><summary><h6>०८ प्रैणान्नुदे मनसा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/08_praiNAnnude_manasA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -856,14 +856,14 @@ With mental power I drive them forth, drive them with intellect and charm. We ba
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-- प्रैणा᳓न् (फिषोऽन्त उदात्तः फि॰ १.१)
+- प्रैणा᳓न् (प्रत्ययस्वरः पा॰ ३.१.३)
 - नुदामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - म᳓नसा (*TS*-58/141, *RV*-116/238, *TB*-28/54, *TK*-2/17, *AV*-59/161, *SB-M*-91/343, *SB-K*-70/312, *VS-M*-30/86, *VS-K*-30/78, *KS*-10/28, *MS*-58/134)
 - प्र᳓ (*TS*-780, *RV*-1193, *TB*-368, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1608, *VS-M*-203, *VS-K*-195, *KS*-144, *MS*-798)
 - चित्ते᳓न (*TS*-0/10, *RV*-0/9, *TB*-0/5, *AV*-1/31, *SB-M*-0/11, *SB-K*-0/11, *VS-M*-0/9, *VS-K*-0/6, *KS*-0/1, *MS*-2/15)
 - प्र᳓ (*TS*-780, *RV*-1193, *TB*-368, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1608, *VS-M*-203, *VS-K*-195, *KS*-144, *MS*-798)
 - ब्र᳓ह्मणा (*TS*-63/157, *RV*-31/237, *TB*-35/84, *TK*-8/38, *AV*-82/266, *SB-M*-62/420, *SB-K*-56/455, *VS-M*-10/55, *VS-K*-7/51, *KS*-10/34, *MS*-58/227)
-- प्रैणा᳓न् (फिषोऽन्त उदात्तः फि॰ १.१)
+- प्रैणा᳓न् (प्रत्ययस्वरः पा॰ ३.१.३)
 - वृक्ष᳓स्य (*TS*-2/10, *RV*-3/27, *TB*-3, *AV*-3/34, *SB-M*-3/19, *SB-K*-4/15, *VS-M*-2/9, *VS-K*-2/8, *KS*-2/10, *MS*-2/9)
 - शा᳓खया (*TS*-0/3, *RV*-0/3, *AV*-1/7, *SB-M*-4/16, *SB-K*-1/9, *VS-M*-0/1, *VS-K*-0/1, *KS*-0/1, *MS*-0/2)
 - अश्वत्थ᳓स्य (*TS*-0/5, *RV*-0/2, *TB*-3/5, *AV*-1/9, *SB-M*-2/8, *SB-K*-2/12, *VS-M*-0/2, *VS-K*-0/1, *KS*-0/5, *MS*-1/9)

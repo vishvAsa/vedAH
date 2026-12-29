@@ -2,8 +2,8 @@
 title = "०६४ सांमनस्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/064_sAMmanasyam/_index.md">
-<details open><summary><h2>०६४ सांमनस्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/064_sAMmanasyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 64. For concord.
@@ -45,8 +45,8 @@ To promote unanimity in an assembly
 देवा᳓ भागं᳓ य᳓था पू᳓र्वे संजानाना᳓ उपा᳓सते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/064_sAMmanasyam/01_saM_jAnIdhvam.md">
-<details open><summary><h6>०१ सं जानीध्वम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/064_sAMmanasyam/01_saM_jAnIdhvam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -133,8 +133,8 @@ Agree and be united: let your minds be all of one accord, Even as the Gods of an
 समाने᳓न वो हवि᳓षा जुहोमि समानं᳓ चे᳓तो अभिसं᳓विशध्वम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/064_sAMmanasyam/02_samAno_mantraH.md">
-<details open><summary><h6>०२ समानो मन्त्रः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/064_sAMmanasyam/02_samAno_mantraH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -230,8 +230,8 @@ The rede is common, common the assembly, common the law, so be their thoughts un
 य᳓था वः सु᳓सहा᳓सति
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/191/04_samAnI_va.md">
-<details open><summary><h6>०३ समानी व ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/191/04_samAnI_va.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - संज्ञानं
@@ -375,7 +375,7 @@ yáthā ← yáthā (invariable)
 - म᳓नः (*TS*-65, *RV*-90/92, *TK*-11, *AV*-75, *VS-M*-41, *VS-K*-33, *KS*-18, *MS*-55)
 - य᳓था (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-123, *RV*-238, *TK*-5, *AV*-254, *VS-M*-27, *VS-K*-24, *KS*-26, *MS*-109)
 - वः (अनुदात्तम्, पा॰ ८.१.२१, *TS*-190, *RV*-565, *TK*-6, *AV*-273, *VS-M*-114, *VS-K*-69, *KS*-78, *MS*-182)
-- सु᳓-सहा᳓
+- सु᳓-सहा᳓ (सन्दिग्ध-विच्छेदः)
 - सति (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-1, *MS*-1)
 </details>
 

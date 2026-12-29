@@ -2,8 +2,8 @@
 title = "०७९ अमावास्या"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/_index.md">
-<details open><summary><h2>०७९ अमावास्या ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 79 (84). To Amāvāsyā (night or goddess of new moon).
@@ -45,8 +45,8 @@ A hymn to the New Moon
 ते᳓ना नो यज्ञं᳓ पिपृहि विश्ववारे रयिं᳓ नो धेहि सुभगे सुवी᳓रम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/01_yatte_devA.md">
-<details open><summary><h6>०१ यत्ते देवा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/01_yatte_devA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -176,15 +176,15 @@ ________________
 - ते॒ (अनुदात्तम्, पा॰ ८.१.२२, *TS*-541, *RV*-1280, *TK*-35, *AV*-1022, *VS-M*-391, *VS-K*-300, *KS*-163, *MS*-513)
 - दे॒वाः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-376, *RV*-238, *TK*-12, *AV*-283, *VS-M*-108, *VS-K*-98, *KS*-62, *MS*-417)
 - अद॑धुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-10, *AV*-3, *VS-M*-1)
-- भा॒ग॒धेय॒मिति॑
+- भा॒ग॒धेय॒मिति॑ (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - भाग-धेय॑म् (*TS*-24, *RV*-4, *AV*-9, *KS*-5, *MS*-17)
-- अमा॑वास्य॒ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
-- इत्यमा॑-वा॒स्ये॒ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- अमा॑वास्य॒ (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
+- इत्यमा॑-वा॒स्ये॒ (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - सव्ँ॒वस॑न्त॒ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *AV*-2)
 - इति॑ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-1796, *RV*-83, *TK*-117, *AV*-1303, *VS-M*-2, *VS-K*-1, *KS*-161, *MS*-1810)
 - सं-वस॑न्तः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-2, *AV*-2)
-- म॒हि॒त्वेति॑
-- महि-त्वा
+- म॒हि॒त्वेति॑ (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
+- महि-त्वा (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - सा (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *RV*-2, *KS*-2, *MS*-11)
 - नः॒ (अनुदात्तम्, पा॰ ८.१.२१, *TS*-587, *RV*-2404, *TK*-10, *AV*-1015, *VS-M*-440, *VS-K*-368, *KS*-117, *MS*-431)
 - य॒ज्ञम् (*TS*-263, *RV*-186, *TK*-3, *AV*-81, *VS-M*-88, *VS-K*-85, *KS*-29, *MS*-267)
@@ -198,7 +198,7 @@ ________________
 - सु॒भ॒ग॒ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-2, *RV*-6, *AV*-1, *VS-M*-1, *VS-K*-1, *MS*-1)
 - इति॑ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-1796, *RV*-83, *TK*-117, *AV*-1303, *VS-M*-2, *VS-K*-1, *KS*-161, *MS*-1810)
 - सु-भ॒गे॒ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-3, *RV*-1, *AV*-5, *MS*-1)
-- सु॒वीर॒मिति॑
+- सु॒वीर॒मिति॑ (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - सु-वीर॑म् (*TS*-7, *RV*-24, *AV*-3, *VS-M*-4, *VS-K*-5, *MS*-2)
 </details>
 
@@ -266,8 +266,8 @@ ________________
 म᳓यि देवा᳓ उभ᳓ये साध्या᳓श्चे᳓न्द्रज्येष्ठाः स᳓मगच्छन्त स᳓र्वे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/02_ahamevAsmyamAvAsyA_mAmA.md">
-<details open><summary><h6>०२ अहमेवास्म्यमावास्या मामा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/02_ahamevAsmyamAvAsyA_mAmA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -391,8 +391,8 @@ I am the New Moon's Night, the good and pious are my in- habitants, these dwell 
 अमावास्या᳙यै हवि᳓षा विधेमो᳓र्जं दु᳓हाना प᳓यसा न आ᳓गन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/03_AganrAtrI_sangamanI.md">
-<details open><summary><h6>०३ आगन्रात्री सङ्गमनी ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/03_AganrAtrI_sangamanI.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -520,8 +520,8 @@ The Night hath come, the gatherer of treasures, bestowing strength, prosperity, 
 य᳓त्कामास्ते जुहुम᳓स्त᳓न्नो अस्तु वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/04_amAvAsye_na.md">
-<details open><summary><h6>०४ अमावास्ये न ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/04_amAvAsye_na.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

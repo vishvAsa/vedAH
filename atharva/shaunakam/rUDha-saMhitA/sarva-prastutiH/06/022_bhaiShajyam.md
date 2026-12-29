@@ -2,8 +2,8 @@
 title = "०२२ भैषज्यम्"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/_index.md">
-<details open><summary><h2>०२२ भैषज्यम् ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 22. To the Maruts.
@@ -45,8 +45,8 @@ To the Maruts or Storm-Gods
 त᳓ आ᳓ववृत्रन्त्स᳓दनादृत᳓स्या᳓दि᳓द्घृते᳓न पृथिवीं᳓ व्यू᳙दुः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/01_kRShNaM_niyAnam.md">
-<details open><summary><h6>०१ कृष्णं नियानम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/01_kRShNaM_niyAnam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -177,8 +177,8 @@ Dark the descent; the strong-winged birds are golden: they fly aloft to heaven, 
 ऊ᳓र्जं च त᳓त्र सुमतिं᳓ च पिन्वत य᳓त्रा नरो मरुतः सिञ्च᳓था म᳓धु ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/02_payasvatIH_kRNuthApa.md">
-<details open><summary><h6>०२ पयस्वतीः कृणुथाप ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/02_payasvatIH_kRNuthApa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -307,8 +307,8 @@ Ye make floods rich in milk, make plants propitious, what time ye stir, O golden
 ए᳓जाति ग्ल᳓हा कन्ये᳙व तुन्नै᳓रुं तुन्दाना᳓ प᳓त्येव जाया᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/03_udapruto_marutastA.N.md">
-<details open><summary><h6>०३ उदप्रुतो मरुतस्ताँ ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/03_udapruto_marutastA.N.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -410,10 +410,10 @@ O Maruts, send ye down, streaming with water rain which, may, filling all the sl
 - पृ᳓ण (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, तुदादिभ्यः शः पा॰ ३.१.७७, *TS*-2)
 - अ᳓थ (*TS*-161, *RV*-117, *TB*-145, *TK*-34, *AV*-68, *SB-M*-3814, *SB-K*-3585, *VS-M*-17, *VS-K*-14, *KS*-35, *MS*-481)
 - ए᳓जाति (*AV*-1)
-- गल्हा᳓ (फिषोऽन्त उदात्तः फि॰ १.१)
+- गल्हा᳓ (प्रत्ययस्वरः पा॰ ३.१.३)
 - कन्या᳙ (*Whitney*, *TS*-2, *RV*-6, *AV*-4, *MS*-1)
 - इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-81, *TK*-3, *AV*-2, *SB-M*-812, *SB-K*-747, *VS-M*-2, *VS-K*-2, *KS*-48, *MS*-222)
-- तुन्नैरु᳓न् (फिषोऽन्त उदात्तः फि॰ १.१)
+- तुन्नैरु᳓न् (सन्दिग्ध-विच्छेदः)
 - तुन्दाना᳓ (*AV*-1)
 - प᳓ति (*Whitney*, *MW*, *TS*-32/79, *RV*-152/193, *TB*-12/15, *TK*-1/7, *AV*-94/129, *SB-M*-53/63, *SB-K*-53/63, *VS-M*-37/70, *VS-K*-51/79, *KS*-6/31, *MS*-30/66)
 - एव᳓ (*TS*-3243, *RV*-173, *TB*-1828, *TK*-77, *AV*-335, *SB-M*-9573, *SB-K*-8681, *VS-M*-24, *VS-K*-14, *KS*-430, *MS*-2373)

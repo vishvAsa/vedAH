@@ -2,8 +2,8 @@
 title = "०१४ सविता"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/_index.md">
-<details open><summary><h2>०१४ सविता ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 14 (15). Prayer and praise to Savitar.
@@ -45,8 +45,8 @@ A prayer to Savitar for prosperity
 अ᳓र्चामि सत्य᳓सवं रत्नधा᳓मभि᳓ प्रियं᳓ मति᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/01_abhi_tyam.md">
-<details open><summary><h6>०१ अभि त्यम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/01_abhi_tyam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -229,8 +229,8 @@ I sing, of true instigation, bestower of jewels, towards [his] beloved thought.
 हि᳓रण्यपाणिरमिमीत सुक्र᳓तुः कृपा᳓त्स्वः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/02_urdhvA_yasyAmatirbhA.md">
-<details open><summary><h6>०२ उर्ध्वा यस्यामतिर्भा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/02_urdhvA_yasyAmatirbhA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -419,8 +419,8 @@ golden-handed, of good insight, he measured out the heaven with [his] fair shape
 अ᳓थास्म᳓भ्यं सवितर्वा᳓र्याणि दिवो᳓दिव आ᳓ सुवा भू᳓रि पश्वः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/03_sAvIrhi_deva.md">
-<details open><summary><h6>०३ सावीर्हि देव ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/03_sAvIrhi_deva.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -507,7 +507,7 @@ then impel for us, O Savitṛ, desirable things day by day, abundant in cattle.
 - हि᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-456, *RV*-662, *TK*-6, *AV*-155, *VS-M*-48, *VS-K*-41, *KS*-58, *MS*-694)
 - देव (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-57, *RV*-123, *TK*-2, *AV*-24, *VS-M*-45, *VS-K*-36, *KS*-12, *MS*-47)
 - प्र-सवा᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९, *TS*-1/40, *RV*-0/16, *AV*-0/6, *VS-M*-2/34, *VS-K*-2/33, *KS*-1/17, *MS*-12/45)
-- पित्रे
+- पित्रे (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - वर्ष्मा᳓णम् (*TS*-0/1, *RV*-3/4, *AV*-1/3, *KS*-0/1, *MS*-0/1)
 - अस्मै (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२, *TS*-286, *RV*-132, *TK*-11, *AV*-65, *VS-M*-11, *VS-K*-11, *KS*-24, *MS*-121)
 - वरिमा᳓णम् (*TS*-1/2, *RV*-2/3, *AV*-1/4, *VS-M*-1/9, *VS-K*-1/9, *KS*-0/1, *MS*-1/2)
@@ -627,8 +627,8 @@ then impel for us, O Savitṛ, desirable things day by day, abundant in cattle.
 पि᳓बात्सो᳓मं मम᳓ददेनमिष्टे᳓ प᳓रिज्मा चित्क्रमते अस्य ध᳓र्मणि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/04_damUnA_devaH.md">
-<details open><summary><h6>०४ दमूना देवः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/04_damUnA_devaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation

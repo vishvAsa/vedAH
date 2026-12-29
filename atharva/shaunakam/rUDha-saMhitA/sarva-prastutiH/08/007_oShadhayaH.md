@@ -2,8 +2,8 @@
 title = "००७ ओषधयः"
 
 +++
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/_index.md">
-<details open><summary><h2>००७ ओषधयः ...{Loading}...</h2></summary>
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/_index.md">
+<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
 <details><summary>Whitney subject</summary>
 
 7. To the plants: for some one's restoration to health.
@@ -50,8 +50,8 @@ A charm to restore a sick man to health
 अ᳓सिक्नीः कृष्णा᳓ ओ᳓षधीः स᳓र्वा अच्छा᳓वदामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/01_yA_babhravo.md">
-<details open><summary><h6>०१ या बभ्रवो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/01_yA_babhravo.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -133,8 +133,8 @@ The tawny-coloured, and the pale, the variegated and the red, The dusky-tinted, 
 या᳓सां द्यौ᳓ष्पिता᳓ पृथिवी᳓ माता᳓ समुद्रो᳓ मू᳓लं वीरु᳓धां बभू᳓व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/02_trAyantAmimaM_puruSham.md">
-<details open><summary><h6>०२ त्रायन्तामिमं पुरुषम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/02_trAyantAmimaM_puruSham.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -221,8 +221,8 @@ This man let them deliver from Consumption which the Gods have sent. The father 
 ता᳓स्ते य᳓क्ष्ममेनस्य᳙म᳓ङ्गादङ्गादनीनशन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/03_Apo_agram.md">
-<details open><summary><h6>०३ आपो अग्रम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/03_Apo_agram.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -304,8 +304,8 @@ The Waters are the best, and heavenly Plants. From every limb of thine have they
 अंशुम᳓तीः काण्डि᳓नीर्या᳓ वि᳓शाखा ह्व᳓यामि ते वीरु᳓धो वैश्वदेवी᳓रुग्राः᳓ पुरुषजी᳓वनीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/04_prastRNatI_stambinIrekashungAH.md">
-<details open><summary><h6>०४ प्रस्तृणती स्तम्बिनीरेकशुङ्गाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/04_prastRNatI_stambinIrekashungAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -427,8 +427,8 @@ I speak to Healing Herbs spreading, and bushy, to creepers, and to those whose s
 ते᳓नेम᳓मस्मा᳓द्य᳓क्ष्मात्पु᳓रुषं मुञ्चतौषधीर᳓थो कृणोमि भेषज᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/05_yadvaH_sahaH.md">
-<details open><summary><h6>०५ यद्वः सहः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/05_yadvaH_sahaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -517,8 +517,8 @@ The conquering strength, the power and might which ye, victo- rious Plants, poss
 अरुन्धती᳓मुन्न᳓यन्तीं पुष्पां᳓ म᳓धुमतीमिह᳓ हुवेऽस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/06_jIvalAM_naghAriShAm.md">
-<details open><summary><h6>०६ जीवलां नघारिषाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/06_jIvalAM_naghAriShAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -607,8 +607,8 @@ The living Plant that giveth life, that driveth malady away, Arundhatr, the resc
 य᳓थेमं᳓ पार᳓यामसि पु᳓रुषं दुरिता᳓द᳓धि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/07_ihA_yantu.md">
-<details open><summary><h6>०७ इहा यन्तु ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/07_ihA_yantu.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -691,8 +691,8 @@ Hitherward let the sapient come, the friendly sharers o f my speech. That we may
 ध्रुवाः᳓ सह᳓स्रनाम्नी᳓र्भेषजीः᳓ सन्त्वा᳓भृताः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/08_agnerghAso_apAm.md">
-<details open><summary><h6>०८ अग्नेर्घासो अपाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/08_agnerghAso_apAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -772,8 +772,8 @@ Germ of the Waters, Agni's food, Plants ever growing fresh and new, Sure, healin
 व्यृ᳙षन्तु दुरितं᳓ तीक्ष्णशृङ्ग्यः᳙ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/09_avakolbA_udakAtmAna.md">
-<details open><summary><h6>०९ अवकोल्बा उदकात्मान ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/09_avakolbA_udakAtmAna.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -825,7 +825,7 @@ Let Plants whose soul is water, girt with Avakas, piercing with their sharp horn
 - वै᳓ (*TS*-2126, *RV*-26, *TB*-1356, *TK*-135, *AV*-194, *SB-M*-7365, *SB-K*-7402, *VS-M*-2, *VS-K*-1, *KS*-312, *MS*-3720)
 - उद᳓कात्मानः (*MW*)
 - ओ᳓षधयः (*TS*-63/161, *RV*-3/65, *TB*-31/67, *TK*-0/1, *AV*-26/98, *SB-M*-91/192, *SB-K*-91/202, *VS-M*-21/49, *VS-K*-15/46, *KS*-11/26, *MS*-67/155)
-- व्यजृष᳓न्तीः (फिषोऽन्त उदात्तः फि॰ १.१)
+- व्यजृष᳓न्तीः (सन्दिग्ध-विच्छेदः)
 - दुः-इत᳓म् (*TS*-0/3, *RV*-5/26, *TB*-1, *AV*-10/32, *SB-M*-0/2, *SB-K*-0/1, *VS-M*-0/2, *VS-K*-0/1, *MS*-0/5)
 - तीक्ष्ण-शृङ्ग्यः᳙ (*AV*-1/2)
 </details>
@@ -868,8 +868,8 @@ Let Plants whose soul is water, girt with Avakas, piercing with their sharp horn
 अ᳓थो बलासना᳓शनीः कृत्यादू᳓षणीश्च या᳓स्ता᳓ इहा᳓ यन्त्वो᳓षधीः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/10_unmunchantIrvivaruNA_ugrA.md">
-<details open><summary><h6>१० उन्मुञ्चन्तीर्विवरुणा उग्रा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/10_unmunchantIrvivaruNA_ugrA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -989,8 +989,8 @@ Strong, antidotes of poison, those releasers, free from Varuna, And those that d
 त्रा᳓यन्तामस्मि᳓न्ग्रा᳓मे गा᳓म᳓श्वं पु᳓रुषं पशु᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/11_apakrItAH_sahIyasIrvIrudho.md">
-<details open><summary><h6>११ अपक्रीताः सहीयसीर्वीरुधो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/11_apakrItAH_sahIyasIrvIrudho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1072,8 +1072,8 @@ Let purchased Plants of mightier power, Plants that are praised for excellence. 
 म᳓धुमत्पर्णं᳓ म᳓धुमत्पु᳓ष्पमासां म᳓धोः स᳓म्भक्ता अमृ᳓तस्य भक्षो᳓ घृत᳓म᳓न्नं दुह्रतां गो᳓पुरोगवम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/12_madhumanmUlaM_madhumadagramAsAm.md">
-<details open><summary><h6>१२ मधुमन्मूलं मधुमदग्रमासाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/12_madhumanmUlaM_madhumadagramAsAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1206,8 +1206,8 @@ Sweet is their root, sweet are these Plants' top branches, sweet also is their i
 ता᳓ मा सहस्रपर्ण्यो᳙ मृत्यो᳓र्मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/13_yAvatIH_kiyatIshchemAH.md">
-<details open><summary><h6>१३ यावतीः कियतीश्चेमाः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/13_yAvatIH_kiyatIshchemAH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1318,8 +1318,8 @@ These Plants that grow upon the earth, whate'er their number and their size, Let
 अ᳓मीवाः स᳓र्वा र᳓क्षांस्य᳓प हन्त्व᳓धि दूर᳓मस्म᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/14_vaiyAghro_maNirvIrudhAm.md">
-<details open><summary><h6>१४ वैयाघ्रो मणिर्वीरुधाम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/14_vaiyAghro_maNirvIrudhAm.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1403,8 +1403,8 @@ May the Plants' Tiger-amulet, protective, guardian from the curse, Beat off the 
 ग᳓वां य᳓क्ष्मः पु᳓रुषाणां वीरु᳓द्भिर᳓तिनुत्तो नाव्या᳙ एतु स्रोत्याः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/15_siMhasyeva_stanathoH.md">
-<details open><summary><h6>१५ सिंहस्येव स्तनथोः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/15_siMhasyeva_stanathoH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1522,8 +1522,8 @@ Before the gathered Plants they fly and scatter, as though a lion's roar or fire
 भू᳓मिं सन्तन्वती᳓रित या᳓सां रा᳓जा व᳓नस्प᳓तिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/16_mumuchAnA_oShadhayo-gnervaishvAnarAdadhi.md">
-<details open><summary><h6>१६ मुमुचाना ओषधयोऽग्नेर्वैश्वानरादधि ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/16_mumuchAnA_oShadhayo-gnervaishvAnarAdadhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1611,8 +1611,8 @@ Emancipated from the sway of Agni, of Vaisvanara, go, covering the earth, ye Pla
 ता᳓ नः प᳓यस्वतीः शिवा᳓ ओ᳓षधीः सन्तु शं᳓ हृदे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/17_yA_rohantyAngirasIH.md">
-<details open><summary><h6>१७ या रोहन्त्याङ्गिरसीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/17_yA_rohantyAngirasIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1697,8 +1697,8 @@ May these be pleasant to our heart, auspicious, rich in store of milk, These Pla
 अ᳓ज्ञाता जानीम᳓श्च या᳓ या᳓सु विद्म᳓ च सं᳓भृतम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/18_yAshchAhaM_veda.md">
-<details open><summary><h6>१८ याश्चाहं वेद ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/18_yAshchAhaM_veda.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1788,8 +1788,8 @@ The Plants I know myself, the plants that with mine eye I look upon, Plants yet 
 य᳓थेमं᳓ पार᳓यामसि पु᳓रुषं दुरिता᳓द᳓धि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/19_sarvAH_samagrA.md">
-<details open><summary><h6>१९ सर्वाः समग्रा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/19_sarvAH_samagrA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1871,8 +1871,8 @@ Let all the congregated Plants attend and mark mine utterance, That we may rescu
 व्रीहि᳓र्य᳓वश्च भेषजौ᳓ दिवस्पुत्रा᳓व᳓मर्त्यौ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/20_ashvattho_darbho.md">
-<details open><summary><h6>२० अश्वत्थो दर्भो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/20_ashvattho_darbho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1955,8 +1955,8 @@ Asvattha, Darbha, King of Plants, is Soma, deathless sacrifice Barley and Rice a
 यदा᳓ वः पृश्निमातरः पर्ज᳓न्यो रे᳓तसा᳓वति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/21_ujjihIdhve_stanayatyabhikrandatyoShadhIH.md">
-<details open><summary><h6>२१ उज्जिहीध्वे स्तनयत्यभिक्रन्दत्योषधीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/21_ujjihIdhve_stanayatyabhikrandatyoShadhIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2065,8 +2065,8 @@ Lift yourselves up, ye Healing Plants, loud is the thunder's crash and roar. Whe
 अ᳓थो कृणोमि भेषजं᳓ य᳓था᳓सच्छत᳓हायनः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/22_tasyAmRtasyemaM_balam.md">
-<details open><summary><h6>२२ तस्यामृतस्येमं बलम् ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/22_tasyAmRtasyemaM_balam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2174,8 +2174,8 @@ We give the essence of that stream of nectar of this man to drink: So I prepare 
 सर्पा᳓ गन्धर्वा᳓ या᳓ विदु᳓स्ता᳓ अस्मा᳓ अ᳓वसे हुवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/23_varAho_veda.md">
-<details open><summary><h6>२३ वराहो वेद ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/23_varAho_veda.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2262,8 +2262,8 @@ Well doth the wild boar know a Plant, the mungoose knows the Healing Herb. I cal
 मृगा᳓ या᳓ विदु᳓रो᳓षधीस्ता᳓ अस्मा᳓ अ᳓वसे हुवे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/24_yAH_suparNA.md">
-<details open><summary><h6>२४ याः सुपर्णा ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/24_yAH_suparNA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2374,8 +2374,8 @@ Plants of Angirases which hawks, celestial Plants which eagles. know; Plants kno
 ता᳓वतीस्तु᳓भ्यमो᳓षधीः श᳓र्म य᳓च्छन्त्वा᳓भृताः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/25_yAvatInAmoShadhInAM_gAvaH.md">
-<details open><summary><h6>२५ यावतीनामोषधीनां गावः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/25_yAvatInAmoShadhInAM_gAvaH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2459,8 +2459,8 @@ The multitude of herbs whereon the Cows whom none may slaughter feed, all that a
 ता᳓वतीर्विश्व᳓भेषजीरा᳓ भरामि त्वा᳓मभि᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/26_yAvatIShu_manuShyA.md">
-<details open><summary><h6>२६ यावतीषु मनुष्या ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/26_yAvatIShu_manuShyA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2540,8 +2540,8 @@ Hitherward unto thee I bring the Plants that cure all maladies, All Plants where
 संमात᳓र इव दुह्रामस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/27_puShpavatIH_prasUmatIH.md">
-<details open><summary><h6>२७ पुष्पवतीः प्रसूमतीः ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/27_puShpavatIH_prasUmatIH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2621,8 +2621,8 @@ Let Plants with flower and Plants with bud, the fruitful and the fruitless, all,
 अ᳓थो य᳓मस्य प᳓ड्वीशाद्वि᳓श्वस्माद्देवकिल्बिषा᳓त् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/28_uttvAhArShaM_panchashalAdatho.md">
-<details open><summary><h6>२८ उत्त्वाहार्षं पञ्चशलादथो ...{Loading}...</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/28_uttvAhArShaM_panchashalAdatho.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
