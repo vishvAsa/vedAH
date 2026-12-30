@@ -12,14 +12,14 @@ unicode_script = "devanagari"
 | ग्रन्थः | स्थलम् (Repo / Path) | परीक्षित-मन्त्राः (व्यत्यस्ताः) | व्यत्यस्त-पदानि / कुल-पदानि | औसत-संशोधनांशः | स्वर-कोशः (`.babylon`) |
 |---|---|---:|---:|---:|---|
 | **तैत्तिरीयारण्यकम् (TA)** | `vedAH_yajuH/{content,static}/taittirIyam/sArasvata-vibhAgaH/AraNyakam/` | 1,631 (772) | 3,037 / 14,458 | **21.01%** | न (सन्दिग्ध-स्वरात्) |
-| **वैखानस-मन्त्रसंहिता** | `vedAH_yajuH/content/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/` | 4,894 (3,206) | 9,071 / 51,234 | **17.71%** | न |
+| **वैखानस-मन्त्रसंहिता** | `vedAH_yajuH/content/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/` | 4,894 (3,205) | 9,069 / 51,204 | **17.71%** | न |
 | **शाकल-खिलम्** | `vedAH_Rk/content/shAkalam/khilam/sarva-prastutiH/` | 507 (307) | 660 / 8,095 | **8.15%** | न |
 | **काण्व-शतपथ-ब्राह्मणम् (ŚB-K)** | `vedAH_yajuH/{content,static}/vAjasaneyam/kANvam/` | 15,282 (7,682) | 14,789 / 275,317 | **5.37%** | आम् (`SB-K`) |
 | **एकाग्निकाण्डम् (EK)** | `vedAH_yajuH/{content,static}/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/` | 488 (179) | 291 / 5,800 | **5.02%** | न |
 | **आश्वलायनी-अधिकमन्त्राः** | `vedAH_Rk/content/AshvalAyanI/shAkala-bhedaH/adhika-mantrAH/sarva-prastutiH/` | 212 (105) | 149 / 3,159 | **4.72%** | न |
-| **काठक-संहिता (KS)** | `vedAH_yajuH/{content,static}/kAThakam/kaTha-kapiShTalAH/saMhitA/` | 2,399 (500) | 715 / 35,137 | **2.03%** | आम् (`KS`, सस्वरांशाः एव) |
+| **काठक-संहिता (KS)** | `vedAH_yajuH/{content,static}/kAThakam/kaTha-kapiShTalAH/saMhitA/` | 2,399 (499) | 714 / 35,121 | **2.03%** | आम् (`KS`, सस्वरांशाः एव) |
 | **माध्यन्दिन-शतपथ-ब्राह्मणम् (ŚB-M)** | `vedAH_yajuH/{content,static}/vAjasaneyam/mAdhyandinam/` | 21,954 (2,099) | 2,795 / 281,094 | **0.99%** | आम् (`SB-M`) |
-| **मैत्रायणी-संहिता (MS)** | `vedAH_yajuH/{content,static}/maitrAyaNIyam/saMhitA/` | 23,449 (737) | 766 / 128,829 | **0.59%** | आम् (`MS`, सस्वरांशाः एव) |
+| **मैत्रायणी-संहिता (MS)** | `vedAH_yajuH/{content,static}/maitrAyaNIyam/saMhitA/` | 23,449 (737) | 766 / 128,788 | **0.59%** | आम् (`MS`, सस्वरांशाः एव) |
 
 - *टिप्पनी*: एतेषां शाखा-विशिष्टाः (`पद-पाठः (यान्त्रिकः - <शाखा>)`) पाठाः `vedAH_Rk`, `vedAH`, `vedAH_yajuH` इत्येतेषां साझेषु `static/.../sarvASh_TIkAH/` सञ्चिकासु अपि आश्रिताः सन्ति; तेऽपि उपरि स्व-स्व-शाखायां गणिताः ।
 
