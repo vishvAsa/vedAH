@@ -170,6 +170,26 @@ Harih Aum. Aum, the word, is all this. A clear explanation of it (is the followi
 
 तस्य प्रथमपादस्वरूपम्
 </details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+This commentary sets out to explain the worship of Bhagavān, who is denoted by the complete and constituent forms of Praṇava, for the qualified mumukṣu, so that he may attain supreme bliss after the removal of every affliction. It first explains the entity denoted by the complete Praṇava. The word "etat" (this), because it is heard here, is connected with "yat" (that). In "Om iti", the word "uktam" (called) is understood. Brahman is called Om because of the derivation "otam jagad asmin"---the universe is woven into it. That Brahman is akṣara, imperishable and real; the entire universe, consisting of sentient and insentient entities and denoted by "idam" (this), is woven into the imperishable. Hence it is called "sarvam", the whole.
+
+Why is Brahman, denoted by Oṃkāra, called akṣara? The word is derived as "na kṣarati"---that which does not perish. The intended meaning is that it remains eternally of one nature in all three divisions of time. The commentary first states this and then gives the basis for the designation. "Vyākhyānam" is that by which something is explained specifically; here it is the explanation establishing why the entity denoted by "Om ity etat" appropriately bears the name akṣara.
+
+What is that explanation? The Brahman called Om is "bhūtam", existing in the past; "bhavat", existing in the present; and "bhaviṣyat", existing in the future---in short, it remains ever of the same nature, and therefore is called akṣara. The word "iti" is connected with "upavyākhyānam".
+
+Could something other than this also possess the completeness stated by "sarvam"? No. "Oṃkāra" is that which is expressed or made known by the utterance Om. The grammatical derivation and citations explain its form and gender. The meaning is that the imperishable denoted by Om alone is the whole, and not anything else. The phrase "yad anyat" further clarifies that the quality of remaining unchanged beyond the three divisions of time, already stated through "bhūtam" and the following words, belongs to no other entity. Whatever other thing is beyond the changes produced by the three divisions of time is also Oṃkāra alone---the Brahman called akṣara and denoted by Om. There is no other entity of that kind.
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+मुमुक्षोरधिकारिणो निखिलक्लेशनिवृत्तिपूर्वकं परमानन्दावाप्तये समस्तव्यस्तप्रणवप्रतिपाद्यभगवदुपासनं वक्तुं प्रवृत्तेयम् आदौ समस्तप्रणवप्रतिपाद्यं तावदाह -- **ओमित्येतदिति** । एतदिति श्रवणाद्यदित्यन्वेति । **ओमिति**, उक्तमिति शेषः । ओतं जगदस्मिन्निति व्युत्पत्त्या ओमित्युक्तं यद् ब्रह्म तदक्षरं सत्यं इदंशब्दवाच्यस्य सर्वस्य चिदचिदात्मकप्रपञ्चस्याक्षरे ओतत्वात्सर्वम् । केन निमित्तेनोङ्कारवाच्यं ब्रह्माक्षरमुच्यत इत्यतो न क्षरतीत्यक्षरमिति व्युत्पत्त्या कालत्रयेऽप्येकप्रकारतया नित्यत्वेनेति भावेन प्रतिज्ञापूर्वकं प्रवृत्तिनिमित्तमाह -- **तस्येति** । विशिष्य आख्यायतेऽनेनेति **व्याख्यानं** प्रवृत्तिनिमित्तं तस्य ओमित्येतत्प्रतिपाद्यस्याक्षरशब्दार्थत्वे उपपन्नं व्याख्यानमुच्यत इत्यर्थः । तत्किमित्यत आह -- **भूतमिति** । ओमित्युक्तं ब्रह्म **भूतं** -- अतीतकालेऽपि विद्यमानं, **भवत्** -- वर्तमानकालेऽपि सत्, **भविष्यत्** -- आगामिकालेऽपि सत् । शश्वदेकप्रकारमिति यावत् । अतोऽक्षरमुच्यत इत्यर्थः । **इति**शब्दस्योपव्याख्यानमित्यन्वयः । यदक्षरस्य सर्वत्वमुक्तं तदन्यस्याऽप्यस्ति किमित्यतो नेत्याह -- **सर्वमिति** । ओमित्याक्रियते प्रतिपाद्यत इत्योङ्कारः । कृत् कर्मणि घञ् । **"अचो ञ्णिति" (अष्टा. ७.२.११५)** इति वृद्धिः । **"घञन्ताः पुँसि" (लिङ्गानु.)** इति पुल्लिङ्गता । ओमित्युच्यमानमक्षरमेव सर्वं; न त्वन्यदित्यर्थः । भूतमित्यादिनोक्तं शश्वदेकप्रकारत्वरूपं कालत्रयातीतत्वमक्षरपदप्रवृत्तिनिमित्तमपि नान्यस्येत्याह -- **यच्चान्यदिति** । कालत्रयकृतविकारातीतं यदन्यद्वस्त्वस्ति तदप्योङ्कार एव ओमित्युच्यमानमक्षराख्यं ब्रह्मैव । न ततोऽन्यत्तादृशमित्यर्थः ॥१॥
+</details>
+
+</details>
 </details>
 
 ## २
@@ -250,6 +270,24 @@ All this is verily Brahman. This Ātman is Brahman. This Ātman has four quarter
 भेदाध्यवसायात् । तदोङ्कार एव सर्वमिति युक्तमुक्तमिति भावः । एवं प्रणवं स्तुत्वा, अथोपासनमुपदेष्टुमुपक्रमते - सोऽयमात्मा चतुष्पात् इत्यादिना । सः ब्रह्मात्मक- तया प्रस्तुतः अयमात्मा प्रत्यगात्मा, चतुष्पात् चत्वारः पादा यस्य तथोक्तः ॥
 
 अथ द्वितीयः खण्डः
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+The completeness of Brahman, denoted by the word Om, was stated in the preceding sentence. The question "How is this so?" is answered by indicating scriptural authority: "All this is indeed Brahman." "Etat" refers to the imperishable Brahman denoted by Oṃkāra; it is "sarvam", the complete whole. This is well known from passages such as "That supreme, great Brahman", "This indeed is the supreme Brahman of the seers", and "That is full; this is full".
+
+One might object that, since individual selves experience freedom in their actions, there must be some controller even in their case. The answer is given by "ayam": the Self who is present as the one who receives or supports even Brahmā and the others is this very Brahman previously denoted by Om, and no other entity. This completes the explanation of what is denoted by the complete Praṇava.
+
+Having thus described, for the purpose of meditation, what is denoted by the complete Praṇava, the text now introduces the forms of Bhagavān denoted by its constituent parts---A, U, M and the nāda---which will be discussed in the third section through the passage beginning "akāra, ukāra and makāra". It says, "So 'yam ātmā catuṣpāt": this Self, the imperishable Brahman denoted by the complete syllable Om and present as the controller of Brahmā and others, has four pādas, or parts, which are intrinsic forms of that Self. The grammatical note explains the form of the word "pāda". The meaning is that the Self, as the controller of all individual selves, exists in the respective bodies in four forms.
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+सर्वमोङ्कार एवेत्यत्र ओम्पदवाच्यस्य ब्रह्मणः पूर्णत्वमुक्तम् । तत्कुत इत्याशङ्कां प्रमाणसूचनेन निराकृत्याह -- **सर्वं ह्येतद्ब्रह्मेति** । **एतत्** -- ओङ्कारपदवाच्यमक्षराख्यं ब्रह्म **सर्वं** पूर्णं हि । **"परमं यो महद्ब्रह्म" (स.ना.पू.पी. ८)** **"तदेतद्ब्रह्म परमं कवीनां", "पूर्णमदः पूर्णमिदम्" (बृ.उ. ५.१.१)** इत्यादिषु प्रसिद्धमित्यर्थः । ननु जीवानामपि क्रियासु स्वातन्त्र्यानुभवेन तत्रापि कश्चिदस्ति नियन्तेत्यत आह -- **अयमिति** । ब्रह्मादिष्वादानकर्तृतया स्थितोऽप्यात्मा अयं **ब्रह्म** प्रागुक्त ओम्पदवाच्यं ब्रह्मैव, न त्वन्यः कश्चिदित्यर्थः । इति समस्तप्रणवप्रतिपाद्योक्तिः । एवं समस्तप्रणवप्रतिपाद्यमुपासनार्थं निरूप्येदानीं तस्यैकदेशैरकारोकारमकारनादैः प्रतिपाद्यानां विश्वादिभगवद्रूपाणामुपासनं **"अकार उकारो मकार"(मा.उ ८)** इत्यादिना तृतीयखण्डे वक्तुं तानि रूपाण्याह -- **सोऽयमिति** । **सोऽयं** समस्तोम्पदवाच्योऽक्षरनामा ब्रह्मादिषु नियामकतया स्थित **आत्मा चतुष्पात्** चत्वारः पादाः अंशाः स्वरूपभूता यस्य स चतुष्पात् । पादपदस्य **"सङ्ख्यासुपूर्वस्य"** **(अष्टा. ५.४.१४०)** इत्यन्तलोपः । सर्वजीवनियामकतया तत्तद्देहेषु चतूरूपतया तिष्ठतीत्यर्थः ॥२॥
+</details>
+
 </details>
 </details>
 
@@ -396,6 +434,24 @@ The first quarter (Pāda) is Vaiśwānara whose sphere (of activity) is the waki
 स्थूलं रूपादिकं भुङ्क्त इति स्थूलभुक् । वैश्वानरो विश्वेषामयं नरो विश्वे वा नरा यस्य विश्वश्चासौ नरश्चेति [ वा ] विश्वानरः, स एव वैश्वानरः । अथवा विश्वेषां नरशब्दवाच्यानां चतुर्विधानां स्थूलानां देहानामधिष्ठाताऽयं वैश्वानरः प्रथमः पादः । आत्मनोऽयं सर्वैः सुकरावगत्वात्प्रथमोऽशः ।  
 इदानीं द्वितीयं पादमाह-स्वप्नस्थानः स्वप्नं जागरितवासनाजन्यं स्थानं यस्य स स्वप्नस्थानः । अन्तः प्रज्ञोऽन्तर्मनसवासनाविलासे प्रज्ञा बुद्धैर्यस्य सोऽन्तः प्रज्ञः । सप्ताङ्ग
 </details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+The text now explains in sequence the locations, functions, forms, objects of enjoyment and names of the four forms. "Jāgaritasthāna" means one whose locus is the waking state. The eye is called the waking locus because the self wakes while situated there; the grammatical form denotes a locus. Thus "jāgaritasthāna" means one whose location is the eye.
+
+"Bahiṣprajña" means one who makes known and knows external objects, indicated by the word "bahiḥ". The grammatical derivation is supplied from the root meaning "to know". "Saptāṅga" means having seven limbs: four hands, two feet and the elephant-trunk-like central feature. "Ekonaviṃśatimukha" means having nineteen faces: the central face is elephant-shaped, while the two sides have nine human faces each.
+
+"Sthūlabhuk" means one who enjoys gross objects and causes them to be enjoyed. "Vaiśvānara" is explained through a grammatical and semantic derivation: the root "viś" is taken in the sense of knowing, since roots can have several meanings; the gross object is that which is knowable by all and is called "viśva". The one related to it as enjoyer is "vaiśva". "Nara" is explained as that which does not decay, from the root "rīṅ" meaning decay. The compound thus yields "Vaiśvānara", with the cited grammatical rule accounting for the long vowel. "Prathamaḥ pādaḥ" is to be understood as "the first form of the Self", with "of the Self" carried forward in this and the following descriptions. It is the first form of the Self who is present in all bodies as their indwelling controller.
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+कानि तेषां स्थानानि ? कश्च व्यापारः ? कीदृशानि तानि रूपाणि ? किं तेषां भोग्यम् ? कानि नामानीत्येतत्सर्वं क्रमेणाह -- **जागरितेति** । यत्र स्थित्वा जागर्ति तच्चक्षुर्जागरितम् । अधिकरणे क्तप्रत्ययः । तदेव स्थानं यस्य स **जागरितस्थानः** । चक्षुःस्थान इत्यर्थः । **बहिःप्रज्ञः** -- बहिश्शब्दोदितबाह्यार्थान् प्रज्ञापयति जानाति चेति बहिःप्रज्ञः । जानातेरन्तर्णीतण्यर्थात् । **"इगुपधज्ञाप्रीकिरः कः" (अष्टा.. ३.१.१३५)** इति कप्रत्ययः । **"आतो लोप इटि च" (अष्टा. ६.४.६४)** इत्याकारलोपः । **सप्ताङ्गः** -- चत्वारो हस्ताः, द्वौ पादौ, गजमुखत्वाद्गजहस्त एक इति सप्ताङ्गः । **एकोनविंशतिमुखः** -- मध्यममुखं गजमुखाकारं पार्श्वद्वयेन तु नवनवमुखानि पुरुषमुखाकाराणि इति विवेकः । **स्थूलभुक्** -- स्थूलान् भोगान् भुङ्क्ते भोजयति चेति स्थूलभुक् । **वैश्वानरः** -- विश्यते गम्यते सर्वैर्ज्ञायते इति विशतेः कर्मणि वप्रत्ययः । अनेकार्थत्वाद्धातूनां विशतिरत्र गत्यर्थस्सन् ज्ञानपरः । विश्वं सर्वैर्ज्ञेयं स्थूलं वस्तूच्यते । भोक्तृतया तत्सम्बन्धी वैश्वः । न रीयते न क्षीयत इति नरः । **"रीङ् क्षये" (पा.धा)** डप्रत्ययः । वैश्वश्चासौ नरश्चेति । **"नरे सञ्ज्ञायाम्" (अष्टा. ६.३.१२९)** इति सूत्रेण भाष्योक्तनिरुक्तिबलाद्वा दीर्घे वैश्वानरः । प्रथमः पादः आत्मन इति विपरिणामेनात्रोत्तरत्र चानुषङ्गः । सर्वदेहेष्वादानकर्तृत्वेन स्थितस्यात्मनः प्रथमं रूपमित्यर्थः ॥१॥
+</details>
+
+</details>
 </details>
 
 ## ४
@@ -433,6 +489,22 @@ The second quarter (Pāda) is the Taijasa whose sphere (of activity) is the drea
 
 स्वप्नस्थानः स्वप्नः जागरितवासनाजन्यः स्थानं यस्य स तथा । अन्तःप्रज्ञः अन्तर्हृदि मानसविषयेषु प्रज्ञा बुद्धिर्यस्य स तथा । सप्ताङ्गः एकोनविंशतिमुख इति पदद्वयं पूर्ववद्व्याख्येयम् । प्रविविक्तभुक् प्रविविक्तं स्थूलात्सूक्ष्मं वासनामयं भुक्त इति तथा । तैजसः तेजसि वासनामयप्रज्ञायामाश्रयत्वेन वर्तमानः द्वितीयः पादः जागरितानन्तर्भावित्वादात्मनो द्वितीयोंऽशः ।  
 तृतीयं पादमाह—
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+"Svapnasthāna" is the locus in which the individual self, while situated, sees the objects of dream; the one whose locus is that state is called "svapnasthāna". The commentary identifies this locus as the region of the throat. "Antaḥprajña" means one who makes known and knows objects arising from impressions produced by the cognition of external objects. The word "antaḥ" here refers to objects prompted by such internal impressions. The statement that dream objects arise from impressions formed in waking life is intended as a general rule, not an exceptionless claim, as the Praśna Upaniṣad says that one sees everything seen and unseen, heard and unheard, experienced and unexperienced.
+
+The descriptions "seven-limbed" and "nineteen-faced" are as explained earlier. "Praviviktabhuk" means one who enjoys and causes to be enjoyed dream objects, which are distinct from external objects because they arise from impressions. Since it is associated with the mind, which is luminous, this form of the Self is called "Taijasa". It is the second pāda, that is, the second form of the Self.
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+**स्वप्नेति । स्वप्नस्थानः** -- यत्र स्थित्वा जीवः स्वप्नपदार्थान्पश्यति तत्स्वप्नस्थानम् । तदेव स्थानं यस्य सः, कण्ठदेशस्थ इत्यर्थः । **अन्तःप्रज्ञः** -- अन्तःशब्दोऽत्र बाह्यार्थज्ञानजन्यवासनाप्रयुक्तार्थपरः । तान्वासनाजन्यानर्थान् ज्ञापयति जानाति चेत्यन्तःप्रज्ञः । प्रज्ञ इति जानातेः कः । अत्र स्वाप्निकपदार्थानां जाग्रद्वासनाजन्यत्वोक्तिः प्रायिकत्वाभिप्राया । **"दृष्टं चादृष्टं च श्रुतं चाश्रुतं चानुभूतं चाननुभूतं च सर्वं पश्यति" (प्र.उ ४.५)** इति श्रुतेः । सप्ताङ्ग एकोनविंशतिमुख इति प्राग्वत् । **प्रविविक्तभुक्** -- वासनाजन्यतया बाह्यार्थेभ्यो विविक्तान् स्वाप्नार्थान् भुङ्क्ते भोजयति चेति प्रविविक्तभुक् । तेजोमयचित्तस्थतया चित्तसम्बन्धित्वेन **तैजस**नामा आत्मनो **द्वितीयः पादः** -- द्वितीयं रूपमित्यर्थः ॥२॥
+</details>
+
 </details>
 </details>
 
@@ -560,6 +632,26 @@ The deep-sleep state (suṣupta-sthāna), unified (ekī-bhūta), just (eva) a co
 
 शक्यमित्यर्थः । प्रपञ्चोपशमं प्रपञ्चस्य कार्यकारणात्मकस्योपशमोऽभावो यस्मिंस्तत्प्रपञ्चोपशमम् । [ शान्तं स्पष्टम् ] । शिवं स्वयंप्रकाशमानन्दात्मस्वरूपत्वान्मङ्गलम् । अद्वैतमानन्दात्मव्यतिरिक्तशून्यं चतुर्थं तुरीयं पादं मन्यन्ते संख्याशून्यमपि पूर्वापेक्षयाऽवगच्छन्ति स वस्तुतस्त्वतुरीयरूपोऽप्यविद्यया चतुष्पादात्माऽऽनन्दात्माऽस्मत्प्रत्ययव्यवहारयोग्यः स तुरीयरूपोऽपगतसमस्तविशेषो विज्ञेयो विशेषेण साक्षात्कर्तव्यः ।  
 प्रमाणक्रिया स्वविषये भावरूपमतिशयमाधत्ते चेदपनयार्थक्रियात्वाविशेषाच्छिदिरपि च्छेद्यसंयोगापनयातिरिक्तमतिशयमादध्यात् । न च संयोगविनाशातिरिक्ते विभागे सम्प्रतिपत्तिरस्ति । प्राकट्यस्य च प्रकाशत्वे ज्ञानवन्नार्थनिष्ठत्वमप्रकाशत्वे तेनार्थेन नार्थोऽस्तीति भावः ।
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+To explain the location of the third pāda, the text first describes the state itself. "Yatra" means "in the state in which". "Suptaḥ" means one who is asleep, covered by ignorance; alternatively, it means one who has attained Bhagavān, whose nature is bliss. This is supported by the Bṛhadāraṇyaka passage "embraced by the knowing Self". "Kañcana kāmam" means any desired object; the sleeper does not desire any such object and does not see any dream object. This is an indicative expression: he sees nothing other than his own Self. That state is called "suṣupta", and the one whose locus is deep sleep is "suṣuptasthāna". The commentary locates it at the tip of the heart-lotus.
+
+"Ekībhūta" means that it has attained a state of commonality with Vaiśvānara and Taijasa with respect to such features as knowledge and bliss. "Prajñānaghana" is explained with reference to the Viṣṇu Purāṇa statement that another, third power, called avidyā or karma, envelops the power of the individual knower. The individual self, enveloped by this karmic covering, is called "ghana". During deep sleep, the one who knows and makes known that dense state of the individual self is called "prajñānaghana". The commentary then gives the grammatical derivation from the root "jñā", including the relevant rule for the kṛt suffix. Alternatively, since "ghanaprajña" is mentioned later, the compound may be understood in reverse as "ghanaprajña"; on that reading, the derivation is again explained grammatically.
+
+"Ānandamaya" means abundant in bliss, that is, completely blissful, as is familiar from the passage "from which words turn back". "Ānandabhuk" means one who enjoys bliss, and causes it to be enjoyed, without the enjoyment of sense-objects. Thus the enjoyment of gross and distinct objects is, in this form, a kind of play of one who eternally experiences complete bliss. "Cetomukha" means having knowledge as its face; "face" is indicative of all the faculties, which are of the nature of knowledge. These two qualities---being full of bliss and having knowledge as its face---are also to be contemplated in the two forms described earlier and in the fourth form to be explained later.
+
+"Prājña" means one who does not make things known in an especially differentiated way: he does not reveal anything external or dreamlike apart from the individual self. The grammatical derivation is supplied from the root "jñā". This is the third pāda, the third form of the Self.
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+तृतीयपादस्य स्थानं वक्तुं स्थानस्वरूपं तावदाह -- **यत्रेति** । **यत्र** देशे **सुप्तः** -- अज्ञानावृतः सुखरूपं भगवन्तं प्राप्त इति वा । **"प्राज्ञेनात्मना सम्परिष्वक्तः" (बृ.उ ४.३.२१)** इत्यादेः । **कञ्चन** -- कमपि **कामं** -- काम्यमानमर्थं **न कामयते** -- न कञ्चन स्वप्नपदार्थं पश्यति । उपलक्षणमेतत् । स्वात्मानं विना किमपि न पश्यतीत्यर्थः । तत्स्थानं **सुषुप्त**मित्युच्यते । सुषुप्तमेव स्थानं यस्य सः **सुषुप्तस्थानः** । हृत्कर्णिकाग्रस्थ इति यावत् । **एकीभूतः** -- वैश्वानरतैजसाभ्यां सामान्येन ज्ञानानन्दादिरूपेणैकीभावं प्राप्तः । **प्रज्ञानघनः** -- **"अविद्या कर्मसञ्ज्ञाऽन्या तृतीया शक्तिरिष्यते । यया क्षेत्रज्ञशक्तिस्सा वेष्टिता" ॥ (वि.पु ६.७.६२)** इत्युक्तकर्मवेष्टनावृतो जीवो घन इत्युच्यते । सुषुप्तिवेलायां घनं तज्जीवस्वरूपं जानाति प्रज्ञापयति च जीवस्येति **प्रज्ञानघनः** । प्रपूर्वादन्तर्णीतण्यर्थात् **"ज्ञा अवबोधने" (पा.धा ८.३७)** इति धातोः **"कृत्यल्युटो बहुलम्" (अष्टा. ३.३.११३)** इति बहुलग्रहणात् कर्मणि ल्युटि अनादेशे प्रज्ञानः । प्रज्ञापितः घनः जीवो येन सः प्रज्ञानघन इति विग्रहः । यद्वा "घनप्रज्ञ" इति वक्ष्यमाणत्वादिहापि प्रज्ञानघन इत्यस्य घनप्रज्ञान इति विपरीतसमासो ध्येयः । तथात्वे त्वन्तर्णीतण्यर्थात् कर्मणि ल्युट् । **आनन्दमयः** -- आनन्दप्रचुरः पूर्णानन्द इति यावत् । **"यतो वाचो निवर्तन्ते" (तै.आ ५.१४.९)** इत्यादौ प्रसिद्धमिति **हे**रर्थः । **आनन्दभुक्** -- विषयभोगान्विनैव आनन्दं भुङ्क्ते भोजयति चेति आनन्दभुक् । अतः स्थूलभुक्त्वं प्रविविक्तभुक्त्वं च नित्यपूर्णानन्दानुभवरूपस्य क्रीडारूपम् इति भावः । **चेतोमुखः** -- ज्ञानरूपमुखः । मुख इत्युपलक्षणं ज्ञानरूपसर्वावयव इत्यर्थः । एतदानन्दमयत्वचेतोमुखत्वरूपविशेषणद्वयं प्रागुक्तरूपद्वये **"नान्तःप्रज्ञं"(मा.उ ७)** इति वक्ष्यमाणचतुर्थरूपे च ध्येयम् । **प्राज्ञः** -- प्रकर्षेण न ज्ञापयतीति प्राज्ञः । जीवस्वरूपातिरिक्तं बाह्यं स्वाप्नं वा किमपि न ज्ञापयतीति प्राज्ञनामक इत्यर्थः । प्रपूर्वात् नञुपपदात् अन्तर्णीतण्यर्थात् ज्ञाधातोः **"आतश्चोपसर्गे" (अष्टा. ३.१.१३६)** इति कप्रत्ययः । आत्मन**स्तृतीयः पादः** तृतीयं रूपम् ॥३॥
+</details>
+
 </details>
 </details>
 
@@ -772,6 +864,22 @@ This is the Lord of all; this is the knower of all; this is the controller withi
 सर्वस्य कारणत्वादुक्तं प्राज्ञमेव स्तौति—  
 एषः प्राज्ञः सर्वेश्वरः सर्वस्य नियंता एषः प्राज्ञः सर्वज्ञः सर्वं जानातीति सर्वज्ञः एषः प्राज्ञः अंतर्यामी अन्तरनुप्रविश्य सर्वभूतयमयिता एषः प्राज्ञः सर्वस्य योनिः चेतनाचेतनात्मकनिखिलजगतः कारणम् । उक्तसर्वकारणत्वे हेतुमाह—प्रभवेति । हि यस्मात् भूतानां चेतनाचेतनानां प्रभवाप्ययौ उत्पत्तिविनाशौ इतो भवत इति शेषः ।  
 चतुर्थपादमाह—
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+Having explained the three forms, the text will explain the fourth pāda beginning with "na antaḥprajñam". Before doing so, it states the greatness of all four forms, including the fourth to be described later. "Eṣa" refers to the Self having the four forms already mentioned and yet to be mentioned. The repetition of "eṣa" conveys emphasis and rejects the view that these qualities are merely products of ignorance.
+
+"Sarveśvara" means the Lord of all things, including all that is indicated by the four states beginning with waking. "Sarvajña" means one who knows all this in its essential nature and in its modes. "Antaryāmin" means the inner controller. "Sarvasya yoniḥ" means the cause of everything. The latter is explained by "prabhavāpyayau hi bhūtānām": because he is indeed the cause of the origination and dissolution of beings, he is the source of all.
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+एवं रूपत्रयं निरूप्य चतुर्थपादं **"नान्तःप्रज्ञम्"(मा.उ ७)** इत्यादिना निरूपयिष्यन् वैश्वानरादिरूपाणामुक्तस्थानव्यापाराद्यर्थेषु श्लोकान्विवक्षुः मध्ये वक्ष्यमाणचतुर्थरूपेण सह चतुर्णां रूपाणां महिमानमाह -- **एष** इति । **एषः** उक्तवक्ष्यमाणचतूरूपात्मा । एष इत्यस्याभ्यासस्तात्पर्यार्थः । तेनैषां गुणानाम् आविद्यकत्वपक्षव्युदासः । **सर्वेश्वरः** -- जाग्रदादिचतुष्टयोपलक्षितसर्ववस्तुशेषी । **सर्वज्ञः** -- सर्वमिदं स्वरूपतः प्रकारतश्च वेत्तीत्यर्थः । **अन्तर्यामी** -- अन्तर्नियन्ता । **सर्वस्य योनिः** -- कारणमित्यर्थः । अस्य विवरणं -- **प्रभवाप्ययौ हि भूतानामि**ति । हि -- यस्मात्प्रभवाप्ययहेतुः अतस्सर्वस्य योनिरित्यर्थः ॥४॥
+</details>
+
 </details>
 </details>
 
@@ -1241,6 +1349,28 @@ Turiya is not that which is conscious of the internal (subjective) world, nor th
 नांतःप्रज्ञं स्वमावस्थायां मनोविरचितविषयज्ञानशून्यं न बहिःप्रज्ञं जागरिते इंद्रियजन्यविषयज्ञानरहितं नोभयतःप्रज्ञं जागरितस्वप्नयोः संध्यवस्थावबोधरहितं न प्रज्ञानघनं सुषुप्तावस्थायां जाग्रत्त्वप्रज्ञानानां कारणरूपेण घनीभावानाश्रयं न प्रज्ञं युगपत्सर्वविषयज्ञातृत्वशून्यं नाप्रज्ञं न ज्ञानाभावरूपं अदृष्टं ज्ञानेन्द्रियाविषयभूतं अव्यवहार्यं अर्थक्रियारहितं अग्राह्यं कर्मेन्द्रियैरगम्यं अलक्षणं अलिङ्गं अनुमेयं इति यावत् । अचिन्त्यं अन्तःकरणवृत्त्यविषयभूतं अव्यपदेश्यं शब्दशक्त्यविषयभूतं एकात्मप्रत्ययसारं जाग्रदाद्यवस्थास्वेक एवात्मेत्याकारकः प्रत्ययोऽव्यभिचारिज्ञानमेव सारं प्रमाणं यस्मिन् तत्तथा । यद्वा एक आत्मप्रत्यय एव सारं प्रमाणं यस्याधिगमे तत्तुरीयमेकात्मप्रत्ययसारं आत्मेत्येवोपासीतेति श्रुतेः । प्रपंचोपशमं प्रपंचस्य कार्यकारणरूपस्योपशमोऽभावो यस्मिंस्तत्तथा शांतं अविक्रियं शिवं आनन्दस्वरूपं अद्वैतं भेदशून्यं चतुर्थं तुरीयं पादं मन्यन्ते संख्याविषयत्वाभावेपि पूर्वोक्तपादत्रयापेक्षया चतुर्थमिति कल्पयन्ते शास्त्रविदः सः वस्तुतः अतुरीयरूपोप्यविद्यया चतुर्थपादत्वेन कल्पितः आत्मा असत्प्रत्ययविषयः सः तुरीयरूपः विज्ञेयः मुमुक्षुभिः साक्षात्कर्तव्य इत्यर्थः ।  
 एवं तत्त्वज्ञानसमर्थानामुत्तममध्यमाधिकारिणां त्रिभिः पादैरात्मन्यध्यारोपितस्य प्रपंचस्य चतुर्थपादेनापवादाद्विज्ञेयमात्मतत्त्वमुक्तम् इदानीं तु येऽधमाधिकारिणोऽसंभावनादिदोषादुपदेशप्रमाणाभ्यामुपस्थापितमप्यात्मतत्त्वं न जानंति तेषामनुकंपयाऽऽरोपदृष्टिमेवावष्टभ्यात्मोंकारयोरभेददृष्टिं विधत्ते—
 </details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+The text now describes the fourth pāda of the Self. "Na antaḥprajñam" means that it is not the one who reveals internal objects, namely dream objects. "Na bahiḥprajñam" means that it is not the revealer of waking objects. "Na ubhayataḥprajñam" means that it does not reveal both external objects such as sound and internal dream objects. The commentary says that the activities of these states belong to the two forms of the Lord called Viśva and Taijasa; they are not present in Turīya.
+
+"Na prajñānaghanam" is to be understood by taking the compound in the reverse order, as "ghanaprajña": that which reveals the dense, ignorance-covered state of the sleeping individual self. Turīya is not that. "Na aprajñam" does not mean that it is incapable of revealing anything. Rather, it is not "aprajña", a non-knower; it is indeed a revealer. It performs the activity of granting liberated souls all the knowledge appropriate to them.
+
+"Adṛṣṭa" means that, unlike the three forms beginning with Viśva, the fourth is not inferred from effects such as the revelation of external and internal objects. Alternatively, it is not an object of the sight of those who are not liberated. "Avyavahārya" and "agrāhya" mean that, without liberation, there can be no transaction concerning or apprehension of this form. "Alakṣaṇa" means that it has no inferential mark, since it lacks the activities of waking and the other states that could serve as indicators. Therefore it is "acintya", beyond thought, and for that very reason "avyapadeśya", impossible to designate.
+
+"Aikātmyapratyayasāra" is explained as having the knowledge of the one, principal, complete Self as its essence, and bliss as its core. "Prapañcopaśama" is explained as the cessation or pacification of the expanded realm of worldly existence; alternatively, it is that which brings to an end the undesirable world of bodily bondage for the liberated self. "Śānta" means free from the six waves of affliction. It is "śiva", auspicious, because it is of the nature of happiness and free from suffering. "Advaita" means that from which false cognition of duality is absent, or that which opposes such false cognition. It removes erroneous notions such as "I" and "mine".
+
+The Upaniṣad-knowers regard this kind of Self as the fourth pāda. Having explained, with all their accompanying details, the four forms promised by "so 'yam ātmā catuṣpāt"---Viśva, Taijasa, Prājña and Turīya---the text concludes that this Self must certainly be known. "Sa ātmā" refers to the Self with these four forms; "sa vijñeyaḥ" means that it must be known distinctly and in its fourfold character by those seeking liberation.
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+चतुर्थपादमात्मन आह -- **नान्तरिति** । अन्तःप्रज्ञापयतीत्यन्तःप्रज्ञः, स्वप्नार्थप्रदर्शकः । स नेत्यर्थः । **न बहिःप्रज्ञं** जाग्रदर्थप्रदर्शको न भवति । **नोभयतःप्रज्ञं** -- बाह्यशब्दादिकं जानन् स्वाप्नार्थांश्च यदा पश्यति, साऽपि काचिद्दशा उभयत इत्यनेन गृह्यते । उभयतः बाह्याभ्यन्तररूपार्थान् प्रज्ञापयतीति **उभयतःप्रज्ञम्** । स नेति नोभयतःप्रज्ञम् । एतद्दशाव्यापारो विश्वतैजसाख्येश्वररूपद्वयकर्तृको ज्ञेयः । सोऽपि तुर्ये नास्तीत्यर्थः । **न प्रज्ञानघनं** -- प्राग्वद्विपरीतसमासः कर्तव्यः । घनप्रज्ञानमिति घनं अज्ञानावृतं सुप्तजीवस्वरूपं प्रज्ञापयतीति घनप्रज्ञानम् । तन्न भवतीति नप्रज्ञानघनमित्युच्यते । **नप्रज्ञम्**; प्रकर्षेण ज्ञापयति मानसवासनामयं ध्येयमिति प्रज्ञम्; तन्नेति नप्रज्ञम् । अयमपि स्वाप्निकव्यापारतुल्यतया तैजसाख्यभगवद्रूपव्यापारो द्रष्टव्यः । सोऽपि तुर्ये नेत्यर्थः । इदमुपलक्षणं जाग्रत्कालीननिर्विषयकेवलात्मस्फुरणरूपजडीभावाख्यावस्थानस्यापि । इदमपि सुषुप्तिव्यापारतुल्यतया प्राज्ञाख्यभगवद्व्यापारो ज्ञेयः । सोऽपि तुर्ये नास्तीति ध्येयम् । एवं विश्वतैजसप्राज्ञाख्यरूपत्रयव्यापारान् बाह्याभ्यन्तरपदार्थस्वरूपज्ञापन सुप्तस्वरूपज्ञापनरूपान्, किञ्चिद्बाह्यकिञ्चित्स्वाप्नोभयरूपव्यापारं, समाधिस्थनिरन्तरज्ञानसन्तत्युत्पादनरूपव्यापारं जडीभावरूपव्यापारं चाकुर्वदित्यर्थः । **नोभयतःप्रज्ञ**मित्यत्र किं स्वरूपकर्तृकं व्यापारद्वयमस्य नेत्युच्यते । तद्विचारणीयं तद्धि किं निर्व्यापारमेव चतुर्थं रूपं ? नेत्याह -- **नाप्रज्ञमि**ति । अप्रज्ञापकं नेति **नाप्रज्ञं प**्रज्ञापकमेव । मुक्तानां तद्योग्यसर्वज्ञानप्रदानरूपव्यापारकर्तेत्यर्थः । **अदृष्टं** विश्वादिरूपत्रयं बाह्यान्तरपदार्थज्ञापनतद्व्ययरूपकार्यलिङ्गेनानुमेयम् । न तथा चतुर्थं रूपं दृश्यमित्यदृष्टमिति वा । अमुक्तदृष्ट्यगोचरत्वाद्वा अदृष्टमित्यर्थः । **अव्यवहार्यमग्राह्यमि**ति । मुक्तिं विना तद्रूपविषयकग्रहणव्यवहारयोः अभावादव्यवहार्यमग्राह्यमित्युच्यते । **अलक्षणं**; लक्षणं अनुमापकम् । जाग्रदादिप्रवृत्तिरूपानुमापकराहित्यादलक्षणम् । अत एवा**चिन्त्यम्** । अचिन्त्यत्वादेव **अव्यपदेश्यम्** । व्यपदेष्टुमशक्यम् । **ऐकात्म्यप्रत्ययसारं** -- एकः प्रधानः । आत्मा पूर्णः, एकश्चासावात्मा चैकात्मा । एकात्मैव ऐकात्म्यम् । स्वार्थे ष्यञ् प्रत्ययः ज्ञानरूपः । सारः आनन्दरूप इत्यैकात्म्यप्रत्ययसारम् । **प्रपञ्चोपशमं** -- **"पचि विस्तारे" (पा.धा १६५२)** प्रपञ्चः विस्तृतः व्याप्त इति यावत् । उपशब्दोऽत्र उत्कृष्टवाची । **शमः** -- सुखं उत्कृष्टानन्दरूपम् । प्रपञ्चश्चासावुपशमश्च प्रपञ्चोपशमः, तम् । मुक्तात्मनो देहबन्धाद्यनिष्टप्रपञ्चमुपशमयतीति प्रपञ्चोपशममिति वा । **शान्तं** ऊर्मिषट्करहितम् । निर्दुःखसुखरूपत्वा**च्छिवम्** । **अद्वैतं** -- द्वीति भावप्रधानम् । द्वित्वेन वस्तुतत्त्वापेक्षया अन्यात्मकत्वरूपद्वितीयप्रकारेण इतं ज्ञातं वस्तु द्वीतं, **"इण् गतौ" (पा.धा १०४५)** द्वीतस्येदं द्वैतं मिथ्याज्ञानम्; न विद्यते मिथ्याज्ञानं यस्मात्तदद्वैतम् । मिथ्याज्ञानविरोधि वा । अहम्ममतादिमिथ्याध्यवसायनिवर्तकमिति यावत् । एतादृशमात्मानं चतुर्थं पादं मन्यन्ते औपनिषदा इत्यर्थः । **"सोऽयमात्मा चतुष्पात्" (मा.उ २)** इति प्रतिज्ञातं विश्वतैजसप्राज्ञतुरीयाख्यरूपचतुष्टयं सपरिकरं निरूप्य रूपत्रयविषये मन्त्रानुदाहृत्य चतुर्थविषये मन्त्रानुदाहरिष्यन् इदानीं चतूरूप आत्मा अवश्यं ज्ञातव्य इति वदन्नुपसंहरति -- **स आत्मेति** । य इति शेषः । चतूरूपो य आत्मा स विज्ञेयः । विविधतया चतुर्विधतया विशेषेण च मुमुक्षुभिर्ज्ञेय इत्यर्थः ॥५॥
+</details>
+
+</details>
 </details>
 
 ## ८
@@ -1320,6 +1450,22 @@ the fourths, the elements: the letter a, the letter u, the letter m.
 उक्ताभेदं दृढीकर्तुं व्यतिहारेण निर्दिशति-मात्राश्चेति । मात्राश्च पादाः चकार एवार्थकः मात्रा अकाराद्याः पादाः विश्वादिपादस्वरूपा एवेत्यर्थः । अर्ध-मात्रायास्तुरीयपादत्वात्तुरीयस्य च पूर्वपादत्रयादत्यंतविलक्षणत्वादेवार्धमात्रां त्यक्त्वा शेषमात्रा विभजते अकार इति । अकार उकारो मकार इत्याकारिका मात्राः संतीत्यर्थः ।  
 अकारादिमात्राणां पादरूपताविभागमाह—
 </details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+Having explained the four forms of the Self denoted by the complete Praṇava, the text now restates the subject and introduces the greatness of those forms as denoted by the constituent parts of Praṇava, namely A and the other elements. "So 'yam" refers to the Self already described as having four forms. Since it is uttered as Om, it is called Oṃkāra. "Adhyakṣaram" means that which is above or beyond all, and which is imperishable; the neuter gender follows from the inherent form of the word "akṣara".
+
+What kind of akṣara is it? "Adhimātram": that which has mātrās, or constituent parts, in abundance. What are these mātrās? "Pādā mātrāḥ": the forms called Viśva and the others are the mātrās. What are the pādas? They are the forms denoted by A and the other sounds. "A" is that which is uttered or denoted as "a", and it denotes Viśva. In the same way, U denotes Taijasa and M denotes Prājña. These are mentioned illustratively; Turīya, denoted by the nāda, is also to be understood from the continuation of the text. Thus Viśva, Taijasa, Prājña and Turīya are the pādas referred to as mātrās in the word "adhimātram".
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+एवं समस्तोङ्कारप्रतिपाद्यस्यात्मनो विश्वादिरूपचतुष्टयं निरूप्य तेषां रूपाणां अकारादिप्रणवांशप्रतिपाद्यत्वादिमाहात्म्यं वक्तुमुक्तमनुवदति -- **सोऽयमि**ति । ओमित्याक्रियमाणतया ओङ्कारशब्दितस्सोऽयं चतुरात्मकत्वेनोक्त आत्मा **अध्यक्षरं** -- अधि सर्वतोऽधिकं च तदक्षरं अविनाशि चेत्यध्यक्षरम् । अक्षरशब्दस्वाभाव्यान्नपुंसकलिङ्गता । कीदृशमक्षरमित्याह -- **अधिमात्रमि**ति । अधि अधिकाः मात्राः अंशा यस्य तदधिमात्रम् । मात्राः का इत्यत आह -- **पादा मात्रा** इति । पद्यन्त इति पादाः । विश्वादिरूपाणि मात्रा इत्युक्ता इत्यर्थः । पादाः कीदृशा इत्यतोऽकारादिप्रतिपाद्या विश्वादय इत्याह -- **मात्राश्च पादा अकार** इति । अ इत्याक्रियते प्रतिपाद्यत इत्यकारः विश्वः । एवमुक्तदिशा उकारः तैजसः । मकारः प्राज्ञः । उपलक्षणमिदम् । नादबोध्यस्तुरीयोऽपि वाक्यशेषोक्त्या ग्राह्यः । एते विश्वतैजसप्राज्ञतुरीयाः पादाः मात्राशब्देन अधिमात्रमित्यत्रोक्ता इत्यर्थः ॥१॥
+</details>
+
+</details>
 </details>
 
 ## ९
@@ -1394,6 +1540,24 @@ He obtains, verily, indeed, all desires, he becomes first—he who knows this.
 <details><summary>श्रीवत्सगोत्रश्रीनिवासशिष्यः - व्याख्या</summary>
 
 जागरितं स्थानं यस्य स जागरितस्थानः वैश्वानरः विश्वश्चासौ नरश्चेति विश्वानरः विश्वानर एव वैश्वानरः वायसादिवत् । अकारः अकारसंज्ञकः प्रथमा मात्रा ओंकारस्याद्यमात्रारूप इत्यर्थः । अकारवैश्वानरयोरभेदहेतुं तयोः साम्यमाह-आप्तेरिति । आप्तेर्व्याप्तेः अकारो वै सर्वा वागिति श्रुतेः अकारस्य व्यापकत्वं वैश्वानरस्यापि सप्तांगत्वेन व्यापकत्वं पूर्वोक्तमिति हेत्वर्थः । हेत्वंतरमाह-आदीति । आदिमत्त्वाद्वा वाशब्दः पक्षांतरे अकारः उकाराद्यपेक्षयाऽऽदिमान् वैश्वानरस्तु तैजसाद्यपेक्षयाऽऽदिमान् तस्य भाव आदिमत्त्वं तस्मात् आदिमत्त्वसाम्यादित्यर्थः । यद्वा अआइई इत्येवमाद्यपेक्षया अकारस्यादिमत्त्वं ज्ञेयम् । विश्वाकारयोरैक्यज्ञानवतः सादृश्यविकल्पात्फलभेदमाह-आप्नोतीति । यः पुरुषः एवं उक्तप्रकारेण विश्वाकारयोरैक्यं वेद जानाति सः ह प्रसिद्धान् वै निश्चयेन सर्वान् अखिलान् कामान् काम्यमानान् पुत्र-दारादिपदार्थान् आप्नोति प्राप्नोति आदिश्च महतामध्ये प्रथमो भवतीत्यर्थः ।
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+The form denoted by the letter A is identified by stating its locus: "Jāgaritasthānaḥ Vaiśvānaraḥ". A, the sound uttered as "a", is the first mātrā, the first constituent part of the imperishable denoted by Praṇava. There is no redundancy in the statement: the waking-locus Vaiśvānara, already identified as the first form, is now assigned to the first mātrā and shown to be denoted by A. The same method applies to the following forms.
+
+Two reasons are given for Vaiśvānara being denoted by A: "āpteḥ" and "ādimattvāt". A is so called because it causes the objects of enjoyment appropriate to each individual self to be obtained for their enjoyment. The grammatical derivation is given from the root "āp", meaning to pervade or obtain, with the causative sense and the relevant suffix and sound change. Alternatively, A is the first sound because Prājña and Taijasa are its predecessors in the sense explained here. When the self rises from deep sleep or dream, Viśva becomes distinct from Prājña or Taijasa respectively and comes to the location of the right eye; thus Viśva is regarded as having those two as its antecedents.
+
+The result for one who knows Vaiśvānara as denoted by A for these two reasons is then stated. The qualified meditator who knows this relation obtains---or causes to be obtained---all the objects of desire appropriate to him. "Ādiś ca" means that Viśva also becomes his beginning or source: through the manifestation of his true nature, the knower comes forth in the liberated state, and this knowledge becomes the originating cause of that attainment. Alternatively, "asya" may be carried forward with "ādiś ca", while "sa jñānī" is understood with "āpnoti".
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+तत्रावर्णप्रतिपाद्यं रूपं स्थानोक्त्या निर्दिशति -- **जागरितेति । अकारः** 'अ' इत्याक्रियमाणः **प्रथमा मात्रा** -- प्रणवप्रतिपाद्यस्याक्षरस्य प्रथमांश इत्यर्थः । अत्र जागरितस्थानं प्रथममात्रां वैश्वानरमुद्दिश्य अकार इत्यवर्णप्रतिपाद्यत्वं विधीयत इत्यपौनरुक्त्यम् । एवमग्रेऽपि । वैश्वानरस्यावर्णवाच्यत्वे निमित्तद्वयमाह -- **आप्तेरादिमत्त्वाद्वे**ति । तत्तज्जीवयोग्यभोग्यविषयान् भोगाय आपयति -- प्रापयतीति \'अ\' इत्युच्यते विश्व इत्यर्थः । **"आप्लृ व्याप्तौ" (पा.धा १२६१)** इति धातोरन्तर्णीतण्यर्थात् डप्रत्यये टिलोपे च 'अ' इति रूपमिति भावः । प्राज्ञस्तैजसश्चादी अस्येत्यादिमान् । तस्माद्वा 'अ' इत्युच्यत इत्यर्थः । सुषुप्तौ स्वप्ने च प्राज्ञतैजसाभ्यामेकीभूतो विश्वस्सुप्तेरुत्थाने प्राज्ञात्, स्वप्नादुत्थाने च तैजसाद्विविक्तस्सन् दक्षिणाक्षिस्थानमायातीति तयोरादितया विश्वस्य ताभ्यामादिमत्त्वमिति भावः । एतन्निमित्तद्वययुक्तत्वेन अवर्णवाच्यं जानतः फलमाह -- **आप्नोति ह वा** इति । यः अधिकारी एवं अकारवाच्यत्वं विश्वस्य वेद; अस्येति शेषः । स वैश्वानरः अस्य वेदितुः सर्वान् कामान् स्वयोग्यसर्वकामान् आप्नोति -- प्रापयति । अन्तर्णीतणिच् । **आदिश्च** -- एवं वेदितुः विश्वः आदिश्च भवति । आविर्भूतस्वरूपतया मुक्तरूपेण तत उत्पद्यते तज्ज्ञानीति तस्यायमादिकारणं भवतीत्यर्थः । यद्वा आदिश्चेत्यत्रैव अस्येति शेषः । आप्नोतीत्यत्र तु स ज्ञानीति शेषो ध्येयः ॥२॥
+</details>
+
 </details>
 </details>
 
@@ -1486,6 +1650,22 @@ He exalts, verily, indeed, the continuity of knowledge; and he becomes equal (sa
 <details><summary>श्रीवत्सगोत्रश्रीनिवासशिष्यः - व्याख्या</summary>
 
 स्वप्नस्थानस्तैजसः पूर्वं चतुर्थमंत्रे‘उक्तः तैजसो द्वितीयः पादः उकारो द्वितीया मात्रा उकारसंज्ञकद्वितीयमात्रास्वरूप एव । उकारतैजसयोरैक्ये हेतुमाह-उत्कर्षादिति । उत्कर्षात् उकारस्याकारादूर्ध्वपाठेनोत्कर्षः तैजसस्य तु विश्वात्सूक्ष्मत्वेनोत्कर्षः तस्मादकारतैजसयोरुत्कर्षसाम्यादित्यर्थः । उभयत्वाद्वा इति पक्षान्तरे विश्वाकाराभ्यां तैजसोकारयोर्द्वितीयत्वात् तैजसोकारयोरैक्यज्ञानवतः फलमाह य इति । यः पुरुषः एवं उक्तप्रकारेण तैजसोकारयोरैक्यं वेद जानाति ह वै प्रसिद्धः सः ज्ञानसंततिं शिष्यप्रशिष्यादिद्वारा ज्ञानस्य संतानं उत्कर्षति वर्द्धयति समानश्च शत्रुमित्रयोस्तुल्यश्च भवतीति स्पष्टं । प्रत्येकं हेतुफलमुक्त्वा हेतुद्वयसमुच्चयज्ञानफलमाह-अस्येति । अस्य उत्कर्षोभयत्वाभ्यां तैजसोकारयोरेकत्वविदः कुले शिष्यप्रशिष्यादिरूपान्वये अब्रह्मवित् ब्रह्मज्ञानरहितो न भवतीति योजना ।
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+The second pāda is now explained. Taijasa, the second form of the Self, is the second mātrā and is denoted by U, the sound uttered as "u". Two reasons are given for its being denoted by U: "utkarṣāt" and "ubhayatvāt". It draws the individual self away from attachment to the body present in the waking state and leads it into the realm of dream; this is the reason based on elevation or drawing upward. Alternatively, it provides both the sleep-like inward cognition and the experience of objects formed from impressions; this is the reason based on its being connected with both.
+
+The result for one who knows Taijasa as denoted by U for these two reasons is stated next. Such a knower attains an uninterrupted stream of knowledge---continuity or permanence of knowledge. He raises himself out of bodily bondage. The expression "samānaś ca bhavati" is explained with reference to the traditional statement cited here: he becomes equal to, and included among, all those who attain liberation. This is so because he is free from defects and is regarded with favour. "In his family there is no one who does not know Brahman" means that the lineage is characterised by the continuity of knowledge of Brahman.
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+अथ द्वितीयपादमाह -- **स्वप्नेति** । **द्वितीया मात्रा** आत्मनो द्वितीयांशस्तैजसः, **उकारः** -- उरित्याक्रियमाणत्वादुकारः । उवर्णवाच्यत्वे निमित्तमाह -- **उत्कर्षादुभयत्वाद्वे**ति । जाग्रद्दशायां विद्यमानदेहाभिमानादत्याज्यदेहाभिमानं त्याजयित्वा स्वप्नमण्डले जीवं कर्षतीत्युत्कर्षणाद्धेतोर्वा, बाह्यज्ञप्तिरूपनिद्रां वासनामयविषयानुभवं च प्रयच्छतीत्युभयहेतुत्वाद्वा उरित्युच्यते तैजस इत्यर्थः । तथा वेदितुः फलमाह -- **उत्कर्षति ह वा** इति । योऽधिकारी एवं निमित्तद्वययुक्ततयोकारवाच्यतैजसं वेद स ज्ञानी **ज्ञानसन्ततिं** -- ज्ञानधारां ज्ञाननित्यत्वमिति यावत् । आप्नोतीत्यनुषङ्गः । **उत्कर्षति** -- देहबन्धादात्मानमुत्कर्षति उद्धरति । **"उत्कृष्य च समानश्च मानमन्तर्गतिः स्मृता"** इति स्मृत्युक्तेर्मानसहितः **समानः** -- सर्वमोक्षिणामन्तर्गतश्च भवति । दोषाभावात्प्रीत्या चेति भावः । **अस्य** -- ज्ञानिनः **कुले अब्रह्मविन्न भवति** । ब्रह्मज्ञानसन्ततिरेव भवतीत्यर्थः ॥३॥
+</details>
+
 </details>
 </details>
 
@@ -1863,6 +2043,22 @@ He, verily, indeed, erects (minoti) this whole world, and he becomes its immergi
 <details><summary>श्रीवत्सगोत्रश्रीनिवासशिष्यः - व्याख्या</summary>
 
 सुषुप्तस्थानः प्राज्ञः तृतीयपादत्वेन यः पूर्वोक्तः सः मकारस्तृतीया मात्रा ओंकारस्य तृतीयमात्रारूपो मकारस्वरूप इत्यर्थः । प्राज्ञमकारयोरैक्ये सामान्यं हेतुमाह-मितेरिति । मितेः यथा यवाः प्रवेशनिर्गमनाभ्यां प्रस्थपरिमितपात्रेण मीयंते तथा विश्वतैजसावपि लयोत्पत्तिभ्यां प्राज्ञेन मीयेते एवमोंकारसमाप्तावकारोकारौ मकारे प्रविष्टाविव भवतः पुनरोंकारोच्चारणे कृते सति मकारान्निर्गताविव च लक्ष्येते एवमिति हेतोरुभयत्र तुल्यत्वात् अपीतेर्वा शब्दः पूर्ववत्पक्षांतरे । अपीतिर्नाम स्वसिन्नेकीभावः । ओंकारस्योच्चारणेऽकारोकारावंतिमाक्षरे मकारे एकीभूताविव लक्षेते तथा विश्वतैजसावपि सुषुप्तकाले प्राज्ञे एकीभूताविव भवतः । सामान्यद्वयद्वारेण प्राज्ञमकारयोरेकत्वज्ञानवतः फलभेदमाह मिनोतीति । यः पुरुषः एवं सामान्यद्वयद्वारेणोक्तं प्राज्ञमकारयोरैक्यं वेद जानाति स इदं विविधप्रत्ययगम्यं सर्वं निखिलं जगत् ह इति प्रसिद्धेन वै इति निश्चयेन मिनोति जगतो मायामयत्वात्मकयथार्थत्वरूपं जानाति । अपीतिश्च अप्येति लीयते जगदस्मिन्निति व्युत्पत्त्या जगत्कारणात्मा च भवतीत्यर्थः । अंगभूतोक्तोपासनत्रयस्य विभागेन फलोक्तिस्तु प्रणवब्रह्मणोरभेदध्यानरूपप्रधानोपासनस्य स्तुत्यर्थ इत्यभिप्रायः ।
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+The third pāda is now explained. Prājña, the third form of the Self, is the third mātrā and is denoted by M, the sound uttered as "ma". Why? Because of "miti" or "apīti". M is so called either because it causes the individual self to enter into itself, or because it is the cause of the dissolution of mental cognition, which is called "apīti".
+
+The qualified person who knows Prājña as denoted by M for these two reasons causes the whole of this world to enter into himself in the appropriate manner. Although individual selves are atomic, those who are qualified can pervade by their radiance, as the sun does; the meaning is that, upon liberation, he gathers them within himself. "He also becomes the place of dissolution" means that he brings about the dissolution of undesirable things such as suffering.
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+तृतीयपादमाह -- **सुषुप्तेति । तृतीया मात्रा** -- आत्मनस्तृतीयोऽंशः मकारः म इत्याक्रियमाणः । कुतः ? **मितेरपीतेर्वा** । स्वात्मनि जीवमन्तर्गमयतीति स्वान्तर्गमनहेतोर्वा । वृत्तिज्ञानस्यापीतेः अप्ययशब्दितलयकारणाद्वा म इत्याक्रियत इत्यर्थः । **यः** -- अधिकारी, **एवं** -- निमित्तद्वययुक्तत्वेन मकारवाच्यं प्राज्ञं वेद स ज्ञानी इदं सर्वं यथायोग्यं जगत् **मिनोति** -- स्वान्तर्गमयति जीवानामणुत्वेऽप्यधिकारिणः सूर्यादेरिव प्रकाशतो व्याप्तिरस्तीति तन्मध्येऽन्तर्गमयति मुक्तस्सन्निति भावः । **अपीतिश्च भवति** -- अप्ययकृच्च भवति दुःखाद्यनिष्टस्येत्यर्थः ॥४॥
+</details>
+
 </details>
 </details>
 
@@ -2792,5 +2988,23 @@ He who knows this, with his self enters the Self—yea, he who knows this!
 त्रम् । तद्विदामपि पराजयदर्शनादित्याह-दिश इति चेति । धातुवादो मन्त्रवादश्चेत्यादयो वादा वस्तुभूता भवन्तीति केचित् । तदपि कल्पनामात्रम् । ताम्रादिस्वभावे स्थिते नष्टे च कनकादिस्वभावासम्भवात् । मन्त्रवादेऽपि कालदष्टो न जीवति । अकालदष्टः स्वयमेवोत्थास्यतीत्यभ्युपगमाद्व्यामोहमात्रमित्याह-वादा इतीति । भुवनानि चतुर्दश वस्तूनीति भुवनकोशविदः । तदपि कल्पनामात्रम् । तेषामदृष्टत्वात् । न च तेभ्यस्तद्दर्शनम् । तेषां मिथो विप्रतिपत्तिदर्शनादित्याह-भुवनानीति ।  
 मन एवाऽऽत्मेति लोकायतभेदः । तदपि भ्रान्तिमात्रम् । तस्य स्वातन्त्र्ये क्लेशप्राप्त्यनुपपत्तेः अस्वातन्त्र्ये च घटवदनात्मत्वात्करणत्वाच्च दीपवदात्मत्वायोगादित्याह-मन इति । बुद्धइरेवाऽऽत्मेति बौद्धाः । तेषामपि भ्रान्तिमात्रमेव । तत्सुषुप्ते व्यभिचाराद्वेद्यस्य च घटवदतिरिक्तवेद्यत्वादित्याहबुद्धिरिति । चित्तमेव बाह्याकारशून्यं विज्ञानम् । तदेवाऽऽत्मेत्यपरे । तत्रापि प्रागुक्तन्यायाविशेषात्तुल्यं भ्रान्तित्वमित्याह-चित्तमिति । धर्माधर्मौ विधिनिषेधचोदनागम्यौ परमार्थाविति मीमांसकाः । तदपि कल्पनामात्रम् । देशकालादिषु धर्माधर्मयोर्विप्रतिपत्तिदर्शनादित्याह-धर्मेति ।  
 प्रधानं मूलप्रकृतिः । महदहङ्कारतन्मात्राणीति सप्तप्रकृतिविकृतयः । पञ्च ज्ञानेन्द्रियाणि । पञ्च कर्मेन्द्रियाणि । पञ्च विषयाः । मनश्चैकमिति षोडश विकाराः । पुरुषस्तु दृशिस्वभाव इति पञ्चविंशतिसङ्ख्याकः प्रपञ्चो वस्त्विति साङ्ख्याः । तच्च कल्पनामात्रम् । पञ्चविंशतिविशेषणस्या व्यावर्तकत्वे वैयर्थ्याद्व्यावर्तकत्वे च व्यावत्य्रप्रमित्यप्रमित्योरनुपपत्तेरित्याह-पञ्चविंशक इति । पातञ्जलाः पुनरीश्वरमधिकं पश्यन्तः षड्विंशतिपदार्था इति कल्पयन्ति । तदयुक्तम् । ईश्वरस्य पुरुषान्तर्भावादधिकत्वानुपपत्तेः । अनन्तर्भावे च घटवदनीश्वरत्वप्रसङ्गादित्याह—षड्विंश इति चेति । पाशुपतास्तु रागाविद्यानियतिकालकलामायाधिकास्त एवैकत्रिंशत्पदार्था इति ब्रुवते । तन्न । क्लेशत्वेऽपि रागाविद्ययोरवान्तरभेदवदस्मितादेरपि तद्भिन्नत्वेन सङ्ख्यातिरेकात्तस्य रागोपलक्षितत्वे तस्याप्यविद्योपलक्षितत्वेन न्यूनतापाताद्विद्यामाययोश्चैकत्वादवान्तरभेदे च
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः (कूरनारायणः)</summary>
+
+<details><summary>१४-अहोबिल-नारायणः (EN)</summary>
+
+The qualities of Turīya stated earlier, beginning with "na antaḥprajñam", are now reiterated before explaining that Turīya is denoted by the nāda. The words from "amātra" through "advaita" are a restatement. "Oṃkāra" is intended to convey that Turīya is denoted by the nāda, a constituent part of Praṇava. The words "amātra" and the others are to be explained as before. Their repetition shows that the qualities already stated for Turīya---such as being beyond ordinary transaction---also apply to the meditator, and are fully realised in liberation. Just as Viśva and the other forms are denoted by A and the other sounds, Turīya is denoted by the nāda, a constituent of Oṃkāra.
+
+The result of meditating on Turīya as denoted by the nāda is stated in "ātmaiva". The qualified person who knows Oṃkāra as without a mātrā and beyond ordinary transaction---that is, as Turīya denoted by the nāda---becomes established in his own pure nature. He gives up possessive identification with the body, house and other things. "Ātmanā" means by the Supreme Self, that is, by his grace. "Ātmānam" refers to the Turīya Self, known through the nāda. "Saṃviśati" means that he enters or attains it. Having attained it, he remains happily, enjoying by his own will, both inwardly and outwardly, the objects of enjoyment appropriate to him. The repetition "ya evaṃ veda, ya evaṃ veda" serves to emphasise and firmly establish the instruction concerning this form of meditation.
+</details>
+
+<details><summary>१४-अहोबिल-नारायणः - भाष्यम्</summary>
+
+**"नान्तःप्रज्ञम्"(मा.उ ७)** इत्यादिनोक्ततुरीये गुणानुवादपूर्वकं तुरीयस्य नादप्रतिपाद्यत्वमाह -- **अमात्र** इति । अद्वैत इत्येतदन्तमनुवादः । ओङ्कार इति प्रणवैकदेशनादप्रतिपाद्यत्वं विवक्षितम् । अमात्रादिपदानां पूर्ववद्व्याख्या । तदनुवादस्तु तुरीये पूर्वमुक्तमव्यवहार्यत्वादिकमुपासकस्यापि समं मुक्ताविति प्रदर्शनायेति ज्ञेयम् । यथा विश्वादीनामकारादिवाच्यत्वं एवमोङ्कारैकदेशनादवाच्यत्वं तुरीयस्येत्यर्थः । नादप्रतिपाद्यत्वेन तुरीयोपासकस्य फलमाह -- **आत्मे**ति । **यः** -- अधिका**र्येवं** -- अमात्रत्वाव्यवहार्यत्वादिना ओङ्कारं -- ओङ्कारैकदेशनादप्रतिपाद्यं **वेद** -- जानाति सः -- **आत्मैव सन्** शुद्धस्वरूप एव सन् देहगेहादावन्यत्र ममताद्यभिमानत्यागी भूत्वा इति यावत् । **आत्मना** -- परमात्मना । तत्प्रसादेनेति यावत् । **आत्मानं** -- नादबोध्यं तुरीयात्मानं **संविशति** -- प्रविशति । प्रविश्य बहिरन्तः स्वेच्छया स्वयोग्यभोग्यान्भुञ्जानः सन् सुखमास्त इति भावः । य एवं वेदेति द्विरुक्तिरुक्तविधोपासनोपदेशावधारणार्था ॥१॥
+
+**॥ इति श्रीपरमहंसपरिव्राजकाचार्यश्रीवत्साङ्कमुनिकृतौ माण्डूक्योपनिषद्भाष्ये चतुर्थः खण्डः ॥**
+</details>
+
 </details>
 </details>
